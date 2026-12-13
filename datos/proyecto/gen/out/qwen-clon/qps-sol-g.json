@@ -1,0 +1,692 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Si el Sol se apagara ahora mismo, durante ocho minutos y veinte segundos no te darías cuenta, porque eso es lo que tarda su luz en llegar a la Tierra. Y de pronto: oscuridad total. La Tierra saldría disparada en línea recta por el espacio. Las plantas dejarían de hacer fotosíntesis, y la mayoría moriría en pocas semanas, aunque los árboles grandes podrían aguantar décadas. En una semana, el planeta estaría a menos dieciocho grados, y en un año, a unos setenta y tres grados bajo cero. ¿Y Cali, la del calorcito? También congelada. Pero el mar no se congelaría todo: el hielo de arriba protegería el agua de abajo. Y cerca de los volcanes del fondo del mar, algunos bichitos seguirían vivos. Seguime, que la próxima pregunta es: ¿qué pasaría si cayera un meteorito en Colombia?",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.12,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 0.22,
+   "dur": 0.12
+  },
+  {
+   "palabra": "se",
+   "inicio": 0.34,
+   "dur": 0.1
+  },
+  {
+   "palabra": "apagara",
+   "inicio": 0.44,
+   "dur": 0.4
+  },
+  {
+   "palabra": "ahora",
+   "inicio": 0.84,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mismo,",
+   "inicio": 1.02,
+   "dur": 0.32
+  },
+  {
+   "palabra": "durante",
+   "inicio": 1.5,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 1.64,
+   "dur": 0.48
+  },
+  {
+   "palabra": "minutos",
+   "inicio": 2.12,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.46,
+   "dur": 0.32
+  },
+  {
+   "palabra": "veinte",
+   "inicio": 2.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "segundos",
+   "inicio": 3.04,
+   "dur": 0.42
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.46,
+   "dur": 0.34
+  },
+  {
+   "palabra": "te",
+   "inicio": 3.8,
+   "dur": 0.12
+  },
+  {
+   "palabra": "darías",
+   "inicio": 3.92,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cuenta,",
+   "inicio": 4.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "porque",
+   "inicio": 4.68,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eso",
+   "inicio": 4.88,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 5.18,
+   "dur": 0.06
+  },
+  {
+   "palabra": "lo",
+   "inicio": 5.24,
+   "dur": 0.1
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.34,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tarda",
+   "inicio": 5.44,
+   "dur": 0.28
+  },
+  {
+   "palabra": "su",
+   "inicio": 5.72,
+   "dur": 0.14
+  },
+  {
+   "palabra": "luz",
+   "inicio": 5.86,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.06,
+   "dur": 0.14
+  },
+  {
+   "palabra": "llegar",
+   "inicio": 6.2,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.36,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.48,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Tierra.",
+   "inicio": 6.56,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 7.396,
+   "dur": 0.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.516,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pronto:",
+   "inicio": 7.596,
+   "dur": 0.26
+  },
+  {
+   "palabra": "oscuridad",
+   "inicio": 8.016,
+   "dur": 0.44
+  },
+  {
+   "palabra": "total.",
+   "inicio": 8.456,
+   "dur": 0.22
+  },
+  {
+   "palabra": "La",
+   "inicio": 9.383,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 9.703,
+   "dur": 0.28
+  },
+  {
+   "palabra": "saldría",
+   "inicio": 9.983,
+   "dur": 0.44
+  },
+  {
+   "palabra": "disparada",
+   "inicio": 10.423,
+   "dur": 0.5
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.923,
+   "dur": 0.16
+  },
+  {
+   "palabra": "línea",
+   "inicio": 11.083,
+   "dur": 0.16
+  },
+  {
+   "palabra": "recta",
+   "inicio": 11.243,
+   "dur": 0.38
+  },
+  {
+   "palabra": "por",
+   "inicio": 11.623,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.763,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espacio.",
+   "inicio": 11.863,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Las",
+   "inicio": 12.759,
+   "dur": 0.14
+  },
+  {
+   "palabra": "plantas",
+   "inicio": 12.899,
+   "dur": 0.54
+  },
+  {
+   "palabra": "dejarían",
+   "inicio": 13.439,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.839,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hacer",
+   "inicio": 13.959,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fotosíntesis,",
+   "inicio": 14.119,
+   "dur": 0.78
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.259,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.279,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mayoría",
+   "inicio": 15.359,
+   "dur": 0.32
+  },
+  {
+   "palabra": "moriría",
+   "inicio": 15.679,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.159,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pocas",
+   "inicio": 16.239,
+   "dur": 0.26
+  },
+  {
+   "palabra": "semanas,",
+   "inicio": 16.499,
+   "dur": 0.26
+  },
+  {
+   "palabra": "aunque",
+   "inicio": 17.239,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 17.439,
+   "dur": 0.22
+  },
+  {
+   "palabra": "árboles",
+   "inicio": 17.659,
+   "dur": 0.28
+  },
+  {
+   "palabra": "grandes",
+   "inicio": 17.939,
+   "dur": 0.3
+  },
+  {
+   "palabra": "podrían",
+   "inicio": 18.239,
+   "dur": 0.48
+  },
+  {
+   "palabra": "aguantar",
+   "inicio": 18.719,
+   "dur": 0.44
+  },
+  {
+   "palabra": "décadas.",
+   "inicio": 19.159,
+   "dur": 0.36
+  },
+  {
+   "palabra": "En",
+   "inicio": 20.098,
+   "dur": 0.54
+  },
+  {
+   "palabra": "una",
+   "inicio": 20.638,
+   "dur": 0.14
+  },
+  {
+   "palabra": "semana,",
+   "inicio": 20.778,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.398,
+   "dur": 0.08
+  },
+  {
+   "palabra": "planeta",
+   "inicio": 21.478,
+   "dur": 0.28
+  },
+  {
+   "palabra": "estaría",
+   "inicio": 21.758,
+   "dur": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.238,
+   "dur": 0.16
+  },
+  {
+   "palabra": "menos",
+   "inicio": 22.398,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dieciocho",
+   "inicio": 22.558,
+   "dur": 0.56
+  },
+  {
+   "palabra": "grados,",
+   "inicio": 23.118,
+   "dur": 0.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.758,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 23.998,
+   "dur": 0.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.118,
+   "dur": 0.14
+  },
+  {
+   "palabra": "año,",
+   "inicio": 24.258,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.718,
+   "dur": 0.1
+  },
+  {
+   "palabra": "unos",
+   "inicio": 24.818,
+   "dur": 0.14
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 24.958,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.398,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tres",
+   "inicio": 25.478,
+   "dur": 0.18
+  },
+  {
+   "palabra": "grados",
+   "inicio": 25.658,
+   "dur": 0.34
+  },
+  {
+   "palabra": "bajo",
+   "inicio": 25.998,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cero.",
+   "inicio": 26.138,
+   "dur": 0.38
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 27.102,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cali,",
+   "inicio": 27.242,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.762,
+   "dur": 0.16
+  },
+  {
+   "palabra": "del",
+   "inicio": 27.922,
+   "dur": 0.16
+  },
+  {
+   "palabra": "calorcito?",
+   "inicio": 28.082,
+   "dur": 0.44
+  },
+  {
+   "palabra": "También",
+   "inicio": 29.308,
+   "dur": 0.26
+  },
+  {
+   "palabra": "congelada.",
+   "inicio": 29.568,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 30.72,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.72,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mar",
+   "inicio": 30.72,
+   "dur": 0.06
+  },
+  {
+   "palabra": "no",
+   "inicio": 30.72,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 30.72,
+   "dur": 0.06
+  },
+  {
+   "palabra": "congelaría",
+   "inicio": 30.72,
+   "dur": 0.06
+  },
+  {
+   "palabra": "todo:",
+   "inicio": 30.72,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hielo",
+   "inicio": 30.94,
+   "dur": 2.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.22,
+   "dur": 0.1
+  },
+  {
+   "palabra": "arriba",
+   "inicio": 33.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "protegería",
+   "inicio": 33.56,
+   "dur": 0.82
+  },
+  {
+   "palabra": "el",
+   "inicio": 34.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "agua",
+   "inicio": 34.5,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 34.72,
+   "dur": 0.12
+  },
+  {
+   "palabra": "abajo.",
+   "inicio": 34.84,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Y",
+   "inicio": 35.708,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 35.828,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.048,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 36.208,
+   "dur": 0.08
+  },
+  {
+   "palabra": "volcanes",
+   "inicio": 36.288,
+   "dur": 0.44
+  },
+  {
+   "palabra": "del",
+   "inicio": 36.728,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fondo",
+   "inicio": 36.848,
+   "dur": 0.28
+  },
+  {
+   "palabra": "del",
+   "inicio": 37.128,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mar,",
+   "inicio": 37.288,
+   "dur": 0.16
+  },
+  {
+   "palabra": "algunos",
+   "inicio": 37.608,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bichitos",
+   "inicio": 37.748,
+   "dur": 0.42
+  },
+  {
+   "palabra": "seguirían",
+   "inicio": 38.168,
+   "dur": 0.38
+  },
+  {
+   "palabra": "vivos.",
+   "inicio": 38.548,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 39.443,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 40.063,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 40.143,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 40.243,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 40.423,
+   "dur": 0.36
+  },
+  {
+   "palabra": "es:",
+   "inicio": 40.783,
+   "dur": 0.24
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 41.023,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 41.223,
+   "dur": 0.3
+  },
+  {
+   "palabra": "si",
+   "inicio": 41.523,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cayera",
+   "inicio": 41.643,
+   "dur": 0.36
+  },
+  {
+   "palabra": "un",
+   "inicio": 42.003,
+   "dur": 0.12
+  },
+  {
+   "palabra": "meteorito",
+   "inicio": 42.123,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 42.523,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Colombia?",
+   "inicio": 42.603,
+   "dur": 0.22
+  }
+ ]
+}
