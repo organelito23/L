@@ -1,0 +1,767 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Si salieras al espacio sin traje, ¿explotarías como en las películas? No. Tu piel es elástica: te hinchás, pero no reventás. Lo primero: no aguantés la respiración. El aire de tus pulmones se expande y los puede romper, así que hay que botarlo todo. Después, la saliva de tu lengua empieza a hervir... sin calor, porque allá no hay presión. Y no te congelás de una: en el vacío el calor se va muy despacio. El problema es el oxígeno: en unos quince segundos te desmayás. En los años sesenta, a un técnico de la NASA se le despresurizó el traje en una cámara de vacío. Alcanzó a sentir la saliva hirviéndole en la lengua... y se desmayó. Le devolvieron la presión rápido, y se salvó. Así que aguantarías más o menos dos minutos, si te rescatan rápido. Seguime, que la próxima pregunta es: ¿qué pasaría si la Tierra dejara de girar?",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "salieras",
+   "inicio": 0.12,
+   "dur": 0.36
+  },
+  {
+   "palabra": "al",
+   "inicio": 0.48,
+   "dur": 0.08
+  },
+  {
+   "palabra": "espacio",
+   "inicio": 0.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sin",
+   "inicio": 0.8,
+   "dur": 0.2
+  },
+  {
+   "palabra": "traje,",
+   "inicio": 1.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "¿explotarías",
+   "inicio": 1.46,
+   "dur": 0.5
+  },
+  {
+   "palabra": "como",
+   "inicio": 1.96,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.16,
+   "dur": 0.08
+  },
+  {
+   "palabra": "las",
+   "inicio": 2.24,
+   "dur": 0.1
+  },
+  {
+   "palabra": "películas?",
+   "inicio": 2.34,
+   "dur": 0.58
+  },
+  {
+   "palabra": "No.",
+   "inicio": 3.446,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Tu",
+   "inicio": 4.273,
+   "dur": 0.16
+  },
+  {
+   "palabra": "piel",
+   "inicio": 4.433,
+   "dur": 0.18
+  },
+  {
+   "palabra": "es",
+   "inicio": 4.613,
+   "dur": 0.14
+  },
+  {
+   "palabra": "elástica:",
+   "inicio": 4.753,
+   "dur": 0.5
+  },
+  {
+   "palabra": "te",
+   "inicio": 5.473,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hinchás,",
+   "inicio": 5.573,
+   "dur": 0.44
+  },
+  {
+   "palabra": "pero",
+   "inicio": 6.253,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 6.413,
+   "dur": 0.16
+  },
+  {
+   "palabra": "reventás.",
+   "inicio": 6.573,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 7.656,
+   "dur": 0.44
+  },
+  {
+   "palabra": "primero:",
+   "inicio": 8.096,
+   "dur": 0.36
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.756,
+   "dur": 0.1
+  },
+  {
+   "palabra": "aguantés",
+   "inicio": 8.856,
+   "dur": 0.56
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.416,
+   "dur": 0.22
+  },
+  {
+   "palabra": "respiración.",
+   "inicio": 9.636,
+   "dur": 0.6
+  },
+  {
+   "palabra": "El",
+   "inicio": 10.912,
+   "dur": 0.56
+  },
+  {
+   "palabra": "aire",
+   "inicio": 11.472,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.652,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tus",
+   "inicio": 11.792,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pulmones",
+   "inicio": 11.912,
+   "dur": 0.42
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.332,
+   "dur": 0.16
+  },
+  {
+   "palabra": "expande",
+   "inicio": 12.492,
+   "dur": 0.58
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.072,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 13.152,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puede",
+   "inicio": 13.272,
+   "dur": 0.2
+  },
+  {
+   "palabra": "romper,",
+   "inicio": 13.472,
+   "dur": 0.36
+  },
+  {
+   "palabra": "así",
+   "inicio": 13.932,
+   "dur": 0.08
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.012,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hay",
+   "inicio": 14.132,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.152,
+   "dur": 0.06
+  },
+  {
+   "palabra": "botarlo",
+   "inicio": 14.212,
+   "dur": 0.42
+  },
+  {
+   "palabra": "todo.",
+   "inicio": 14.632,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Después,",
+   "inicio": 15.473,
+   "dur": 0.7
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.373,
+   "dur": 0.12
+  },
+  {
+   "palabra": "saliva",
+   "inicio": 16.493,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.693,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tu",
+   "inicio": 16.913,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lengua",
+   "inicio": 17.013,
+   "dur": 0.3
+  },
+  {
+   "palabra": "empieza",
+   "inicio": 17.313,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.513,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hervir...",
+   "inicio": 17.773,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sin",
+   "inicio": 18.153,
+   "dur": 0.4
+  },
+  {
+   "palabra": "calor,",
+   "inicio": 18.553,
+   "dur": 0.32
+  },
+  {
+   "palabra": "porque",
+   "inicio": 19.033,
+   "dur": 0.18
+  },
+  {
+   "palabra": "allá",
+   "inicio": 19.213,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.413,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hay",
+   "inicio": 19.593,
+   "dur": 0.1
+  },
+  {
+   "palabra": "presión.",
+   "inicio": 19.693,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20.655,
+   "dur": 0.12
+  },
+  {
+   "palabra": "no",
+   "inicio": 20.775,
+   "dur": 0.1
+  },
+  {
+   "palabra": "te",
+   "inicio": 20.875,
+   "dur": 0.1
+  },
+  {
+   "palabra": "congelás",
+   "inicio": 20.975,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.355,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una:",
+   "inicio": 21.475,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.955,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.055,
+   "dur": 0.08
+  },
+  {
+   "palabra": "vacío",
+   "inicio": 22.135,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.515,
+   "dur": 0.1
+  },
+  {
+   "palabra": "calor",
+   "inicio": 22.615,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 22.855,
+   "dur": 0.18
+  },
+  {
+   "palabra": "va",
+   "inicio": 23.035,
+   "dur": 0.12
+  },
+  {
+   "palabra": "muy",
+   "inicio": 23.155,
+   "dur": 0.12
+  },
+  {
+   "palabra": "despacio.",
+   "inicio": 23.275,
+   "dur": 0.46
+  },
+  {
+   "palabra": "El",
+   "inicio": 24.281,
+   "dur": 0.16
+  },
+  {
+   "palabra": "problema",
+   "inicio": 24.441,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 24.781,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.981,
+   "dur": 0.08
+  },
+  {
+   "palabra": "oxígeno:",
+   "inicio": 25.061,
+   "dur": 0.66
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.801,
+   "dur": 0.1
+  },
+  {
+   "palabra": "unos",
+   "inicio": 25.901,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quince",
+   "inicio": 26.041,
+   "dur": 0.36
+  },
+  {
+   "palabra": "segundos",
+   "inicio": 26.401,
+   "dur": 0.3
+  },
+  {
+   "palabra": "te",
+   "inicio": 26.701,
+   "dur": 0.3
+  },
+  {
+   "palabra": "desmayás.",
+   "inicio": 27.001,
+   "dur": 0.5
+  },
+  {
+   "palabra": "En",
+   "inicio": 28.08,
+   "dur": 0.42
+  },
+  {
+   "palabra": "los",
+   "inicio": 28.5,
+   "dur": 0.1
+  },
+  {
+   "palabra": "años",
+   "inicio": 28.6,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sesenta,",
+   "inicio": 28.78,
+   "dur": 0.6
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.62,
+   "dur": 0.08
+  },
+  {
+   "palabra": "un",
+   "inicio": 29.7,
+   "dur": 0.1
+  },
+  {
+   "palabra": "técnico",
+   "inicio": 29.8,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.28,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.38,
+   "dur": 0.1
+  },
+  {
+   "palabra": "NASA",
+   "inicio": 30.48,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 30.76,
+   "dur": 0.38
+  },
+  {
+   "palabra": "le",
+   "inicio": 31.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "despresurizó",
+   "inicio": 31.26,
+   "dur": 0.62
+  },
+  {
+   "palabra": "el",
+   "inicio": 31.88,
+   "dur": 0.08
+  },
+  {
+   "palabra": "traje",
+   "inicio": 31.96,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 32.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "una",
+   "inicio": 32.66,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cámara",
+   "inicio": 32.8,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.1,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vacío.",
+   "inicio": 33.28,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Alcanzó",
+   "inicio": 34.133,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 34.593,
+   "dur": 0.06
+  },
+  {
+   "palabra": "sentir",
+   "inicio": 34.653,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.833,
+   "dur": 0.16
+  },
+  {
+   "palabra": "saliva",
+   "inicio": 34.993,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hirviéndole",
+   "inicio": 35.273,
+   "dur": 0.56
+  },
+  {
+   "palabra": "en",
+   "inicio": 35.833,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.933,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lengua...",
+   "inicio": 36.013,
+   "dur": 0.84
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.853,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 36.913,
+   "dur": 0.1
+  },
+  {
+   "palabra": "desmayó.",
+   "inicio": 37.013,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Le",
+   "inicio": 37.989,
+   "dur": 0.12
+  },
+  {
+   "palabra": "devolvieron",
+   "inicio": 38.109,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.409,
+   "dur": 0.12
+  },
+  {
+   "palabra": "presión",
+   "inicio": 38.529,
+   "dur": 0.28
+  },
+  {
+   "palabra": "rápido,",
+   "inicio": 38.809,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.429,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 39.449,
+   "dur": 0.06
+  },
+  {
+   "palabra": "salvó.",
+   "inicio": 39.509,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Así",
+   "inicio": 40.422,
+   "dur": 0.276
+  },
+  {
+   "palabra": "que",
+   "inicio": 40.729,
+   "dur": 0.276
+  },
+  {
+   "palabra": "aguantarías",
+   "inicio": 41.035,
+   "dur": 0.276
+  },
+  {
+   "palabra": "más",
+   "inicio": 41.342,
+   "dur": 0.276
+  },
+  {
+   "palabra": "o",
+   "inicio": 41.649,
+   "dur": 0.276
+  },
+  {
+   "palabra": "menos",
+   "inicio": 41.955,
+   "dur": 0.276
+  },
+  {
+   "palabra": "dos",
+   "inicio": 42.262,
+   "dur": 0.276
+  },
+  {
+   "palabra": "minutos,",
+   "inicio": 42.569,
+   "dur": 0.276
+  },
+  {
+   "palabra": "si",
+   "inicio": 42.875,
+   "dur": 0.276
+  },
+  {
+   "palabra": "te",
+   "inicio": 43.182,
+   "dur": 0.276
+  },
+  {
+   "palabra": "rescatan",
+   "inicio": 43.489,
+   "dur": 0.276
+  },
+  {
+   "palabra": "rápido.",
+   "inicio": 43.795,
+   "dur": 0.276
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 44.828,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 45.448,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 45.548,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 45.648,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 45.868,
+   "dur": 0.48
+  },
+  {
+   "palabra": "es:",
+   "inicio": 46.348,
+   "dur": 0.34
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 46.688,
+   "dur": 0.66
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 47.348,
+   "dur": 0.44
+  },
+  {
+   "palabra": "si",
+   "inicio": 47.788,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 47.908,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 48.048,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dejara",
+   "inicio": 48.288,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 48.668,
+   "dur": 0.12
+  },
+  {
+   "palabra": "girar?",
+   "inicio": 48.788,
+   "dur": 0.36
+  }
+ ]
+}
