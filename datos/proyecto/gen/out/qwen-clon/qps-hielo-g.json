@@ -1,0 +1,762 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Si se derritiera todo el hielo del planeta, el mar subiría unos setenta metros. Eso es como un edificio de veinte pisos. Las ciudades de la costa, como Cartagena, quedarían bajo el agua, y pasaría lo mismo desde Florida hasta Bangladesh. ¿Y Cali? Tranquilo: Cali está a unos mil setenta metros sobre el mar, así que te salvás. Pero no te pongás tan feliz: tres cuartas partes del agua dulce del planeta están guardadas en glaciares. Y en Colombia ya está pasando: desde finales del siglo diecinueve hemos perdido cerca del noventa por ciento de nuestros glaciares. Solo quedan seis nevados, y el glaciar Conejeras, en el Santa Isabel, desapareció en el 2024. Lo bueno: derretir todo el hielo tomaría muchos siglos, y los científicos lo ven poco probable, aunque podría pasar si seguimos quemando petróleo y carbón. Seguime, que la próxima pregunta es: ¿qué pasaría si desaparecieran todos los humanos?",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "se",
+   "inicio": 0.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "derritiera",
+   "inicio": 0.26,
+   "dur": 0.44
+  },
+  {
+   "palabra": "todo",
+   "inicio": 0.7,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hielo",
+   "inicio": 1.2,
+   "dur": 0.2
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.4,
+   "dur": 0.08
+  },
+  {
+   "palabra": "planeta,",
+   "inicio": 1.48,
+   "dur": 0.46
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.4,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mar",
+   "inicio": 2.48,
+   "dur": 0.12
+  },
+  {
+   "palabra": "subiría",
+   "inicio": 2.6,
+   "dur": 0.42
+  },
+  {
+   "palabra": "unos",
+   "inicio": 3.02,
+   "dur": 0.12
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 3.14,
+   "dur": 0.44
+  },
+  {
+   "palabra": "metros.",
+   "inicio": 3.58,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Eso",
+   "inicio": 4.446,
+   "dur": 0.06
+  },
+  {
+   "palabra": "es",
+   "inicio": 4.482,
+   "dur": 0.06
+  },
+  {
+   "palabra": "como",
+   "inicio": 4.518,
+   "dur": 0.06
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.554,
+   "dur": 0.06
+  },
+  {
+   "palabra": "edificio",
+   "inicio": 4.622,
+   "dur": 0.94
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.562,
+   "dur": 0.08
+  },
+  {
+   "palabra": "veinte",
+   "inicio": 5.651,
+   "dur": 0.081
+  },
+  {
+   "palabra": "pisos.",
+   "inicio": 5.822,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Las",
+   "inicio": 6.87,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ciudades",
+   "inicio": 7.03,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.41,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.51,
+   "dur": 0.12
+  },
+  {
+   "palabra": "costa,",
+   "inicio": 7.63,
+   "dur": 0.58
+  },
+  {
+   "palabra": "como",
+   "inicio": 8.21,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cartagena,",
+   "inicio": 8.39,
+   "dur": 0.6
+  },
+  {
+   "palabra": "quedarían",
+   "inicio": 9.15,
+   "dur": 0.3
+  },
+  {
+   "palabra": "bajo",
+   "inicio": 9.45,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.59,
+   "dur": 0.16
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 9.75,
+   "dur": 0.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.17,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 10.17,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lo",
+   "inicio": 10.55,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 10.67,
+   "dur": 0.2
+  },
+  {
+   "palabra": "desde",
+   "inicio": 10.87,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Florida",
+   "inicio": 11.07,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 11.43,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Bangladesh.",
+   "inicio": 11.91,
+   "dur": 0.22
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 12.965,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Cali?",
+   "inicio": 13.125,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Tranquilo:",
+   "inicio": 14.088,
+   "dur": 0.233
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 14.346,
+   "dur": 0.233
+  },
+  {
+   "palabra": "está",
+   "inicio": 14.605,
+   "dur": 0.233
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.864,
+   "dur": 0.233
+  },
+  {
+   "palabra": "unos",
+   "inicio": 15.122,
+   "dur": 0.233
+  },
+  {
+   "palabra": "mil",
+   "inicio": 15.381,
+   "dur": 0.233
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 15.639,
+   "dur": 0.233
+  },
+  {
+   "palabra": "metros",
+   "inicio": 15.898,
+   "dur": 0.233
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 16.157,
+   "dur": 0.233
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.415,
+   "dur": 0.233
+  },
+  {
+   "palabra": "mar,",
+   "inicio": 16.674,
+   "dur": 0.233
+  },
+  {
+   "palabra": "así",
+   "inicio": 16.933,
+   "dur": 0.233
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.191,
+   "dur": 0.233
+  },
+  {
+   "palabra": "te",
+   "inicio": 17.45,
+   "dur": 0.233
+  },
+  {
+   "palabra": "salvás.",
+   "inicio": 17.708,
+   "dur": 0.233
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 18.65,
+   "dur": 0.06
+  },
+  {
+   "palabra": "no",
+   "inicio": 18.65,
+   "dur": 0.2
+  },
+  {
+   "palabra": "te",
+   "inicio": 18.85,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pongás",
+   "inicio": 18.99,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tan",
+   "inicio": 19.31,
+   "dur": 0.12
+  },
+  {
+   "palabra": "feliz:",
+   "inicio": 19.43,
+   "dur": 0.3
+  },
+  {
+   "palabra": "tres",
+   "inicio": 20.35,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuartas",
+   "inicio": 20.53,
+   "dur": 0.4
+  },
+  {
+   "palabra": "partes",
+   "inicio": 20.93,
+   "dur": 0.3
+  },
+  {
+   "palabra": "del",
+   "inicio": 21.23,
+   "dur": 0.22
+  },
+  {
+   "palabra": "agua",
+   "inicio": 21.45,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dulce",
+   "inicio": 21.63,
+   "dur": 0.34
+  },
+  {
+   "palabra": "del",
+   "inicio": 21.97,
+   "dur": 0.08
+  },
+  {
+   "palabra": "planeta",
+   "inicio": 22.05,
+   "dur": 0.38
+  },
+  {
+   "palabra": "están",
+   "inicio": 22.43,
+   "dur": 0.3
+  },
+  {
+   "palabra": "guardadas",
+   "inicio": 22.73,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 23.15,
+   "dur": 0.16
+  },
+  {
+   "palabra": "glaciares.",
+   "inicio": 23.31,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Y",
+   "inicio": 24.368,
+   "dur": 0.1
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.468,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Colombia",
+   "inicio": 24.528,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ya",
+   "inicio": 24.808,
+   "dur": 0.2
+  },
+  {
+   "palabra": "está",
+   "inicio": 25.008,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pasando:",
+   "inicio": 25.208,
+   "dur": 0.44
+  },
+  {
+   "palabra": "desde",
+   "inicio": 26.088,
+   "dur": 0.18
+  },
+  {
+   "palabra": "finales",
+   "inicio": 26.268,
+   "dur": 0.46
+  },
+  {
+   "palabra": "del",
+   "inicio": 26.728,
+   "dur": 0.12
+  },
+  {
+   "palabra": "siglo",
+   "inicio": 26.848,
+   "dur": 0.2
+  },
+  {
+   "palabra": "diecinueve",
+   "inicio": 27.048,
+   "dur": 0.58
+  },
+  {
+   "palabra": "hemos",
+   "inicio": 27.628,
+   "dur": 0.26
+  },
+  {
+   "palabra": "perdido",
+   "inicio": 27.888,
+   "dur": 0.54
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 28.428,
+   "dur": 0.18
+  },
+  {
+   "palabra": "del",
+   "inicio": 28.608,
+   "dur": 0.26
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 28.868,
+   "dur": 0.34
+  },
+  {
+   "palabra": "por",
+   "inicio": 29.208,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 29.348,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.548,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nuestros",
+   "inicio": 29.748,
+   "dur": 0.16
+  },
+  {
+   "palabra": "glaciares.",
+   "inicio": 29.908,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 31.163,
+   "dur": 0.18
+  },
+  {
+   "palabra": "quedan",
+   "inicio": 31.343,
+   "dur": 0.4
+  },
+  {
+   "palabra": "seis",
+   "inicio": 31.743,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nevados,",
+   "inicio": 31.863,
+   "dur": 0.58
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.643,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 32.663,
+   "dur": 0.1
+  },
+  {
+   "palabra": "glaciar",
+   "inicio": 32.763,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Conejeras,",
+   "inicio": 33.123,
+   "dur": 0.56
+  },
+  {
+   "palabra": "en",
+   "inicio": 33.843,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 33.963,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Santa",
+   "inicio": 34.023,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Isabel,",
+   "inicio": 34.183,
+   "dur": 0.46
+  },
+  {
+   "palabra": "desapareció",
+   "inicio": 35.043,
+   "dur": 0.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 35.643,
+   "dur": 0.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 35.723,
+   "dur": 0.08
+  },
+  {
+   "palabra": "2024.",
+   "inicio": 35.803,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 37.016,
+   "dur": 0.34
+  },
+  {
+   "palabra": "bueno:",
+   "inicio": 37.356,
+   "dur": 0.2
+  },
+  {
+   "palabra": "derretir",
+   "inicio": 37.756,
+   "dur": 0.46
+  },
+  {
+   "palabra": "todo",
+   "inicio": 38.216,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 38.456,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hielo",
+   "inicio": 38.636,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tomaría",
+   "inicio": 38.896,
+   "dur": 0.26
+  },
+  {
+   "palabra": "muchos",
+   "inicio": 39.156,
+   "dur": 0.18
+  },
+  {
+   "palabra": "siglos,",
+   "inicio": 39.336,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.976,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 39.976,
+   "dur": 0.1
+  },
+  {
+   "palabra": "científicos",
+   "inicio": 40.076,
+   "dur": 0.56
+  },
+  {
+   "palabra": "lo",
+   "inicio": 40.636,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ven",
+   "inicio": 40.716,
+   "dur": 0.16
+  },
+  {
+   "palabra": "poco",
+   "inicio": 40.876,
+   "dur": 0.18
+  },
+  {
+   "palabra": "probable,",
+   "inicio": 41.056,
+   "dur": 0.52
+  },
+  {
+   "palabra": "aunque",
+   "inicio": 41.916,
+   "dur": 0.16
+  },
+  {
+   "palabra": "podría",
+   "inicio": 42.076,
+   "dur": 0.38
+  },
+  {
+   "palabra": "pasar",
+   "inicio": 42.456,
+   "dur": 0.3
+  },
+  {
+   "palabra": "si",
+   "inicio": 42.756,
+   "dur": 0.22
+  },
+  {
+   "palabra": "seguimos",
+   "inicio": 42.976,
+   "dur": 0.32
+  },
+  {
+   "palabra": "quemando",
+   "inicio": 43.296,
+   "dur": 0.36
+  },
+  {
+   "palabra": "petróleo",
+   "inicio": 43.656,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 44.076,
+   "dur": 0.1
+  },
+  {
+   "palabra": "carbón.",
+   "inicio": 44.176,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 45.124,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 45.564,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 45.684,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 45.784,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 46.044,
+   "dur": 0.44
+  },
+  {
+   "palabra": "es:",
+   "inicio": 46.484,
+   "dur": 0.24
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 46.724,
+   "dur": 0.46
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 47.184,
+   "dur": 0.36
+  },
+  {
+   "palabra": "si",
+   "inicio": 47.544,
+   "dur": 0.14
+  },
+  {
+   "palabra": "desaparecieran",
+   "inicio": 47.684,
+   "dur": 0.74
+  },
+  {
+   "palabra": "todos",
+   "inicio": 48.424,
+   "dur": 0.22
+  },
+  {
+   "palabra": "los",
+   "inicio": 48.644,
+   "dur": 0.18
+  },
+  {
+   "palabra": "humanos?",
+   "inicio": 48.824,
+   "dur": 0.3
+  }
+ ]
+}
