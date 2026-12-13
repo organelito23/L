@@ -1,0 +1,787 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Es la mujer más linda del camino... hasta que se ríe. Puede ser la Muelona. La cuentan en los pueblos de montaña, sobre todo en el Huila y el Tolima. Es una mujer linda, de pelo largo, con una mirada que te deja quieto. Sale a los caminos al anochecer, entre las seis y las ocho. Y busca a los mujeriegos, a los infieles, a los jugadores y a los borrachos. Te habla bonito... te lleva a un lugar solo... Y cuando la tenés cerquita, le ves la boca: unos dientes enormes, como de caballo... o colmillos de fiera. Y con esos dientes... te despedaza. Lo primero que se oye es su risa, una risa burlona que retumba en la noche. Y el que se salva, dicen que queda loco del susto. Así que si de noche oís una risa en el camino... seguí derecho para tu casa. Seguime, que la próxima leyenda es la Candileja.",
+ "palabras": [
+  {
+   "palabra": "Es",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 0.28,
+   "dur": 0.2
+  },
+  {
+   "palabra": "más",
+   "inicio": 0.48,
+   "dur": 0.28
+  },
+  {
+   "palabra": "linda",
+   "inicio": 0.76,
+   "dur": 0.38
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.14,
+   "dur": 0.16
+  },
+  {
+   "palabra": "camino...",
+   "inicio": 1.3,
+   "dur": 0.86
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 2.16,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.6,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.78,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ríe.",
+   "inicio": 2.9,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Puede",
+   "inicio": 3.786,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ser",
+   "inicio": 4.006,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.226,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Muelona.",
+   "inicio": 4.406,
+   "dur": 0.36
+  },
+  {
+   "palabra": "La",
+   "inicio": 5.381,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 5.561,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.961,
+   "dur": 0.1
+  },
+  {
+   "palabra": "los",
+   "inicio": 6.061,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pueblos",
+   "inicio": 6.181,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.641,
+   "dur": 0.08
+  },
+  {
+   "palabra": "montaña,",
+   "inicio": 6.721,
+   "dur": 0.54
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 7.681,
+   "dur": 0.3
+  },
+  {
+   "palabra": "todo",
+   "inicio": 7.981,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.261,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.501,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Huila",
+   "inicio": 8.601,
+   "dur": 0.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.001,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.141,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Tolima.",
+   "inicio": 9.241,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Es",
+   "inicio": 10.147,
+   "dur": 0.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.307,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 10.447,
+   "dur": 0.24
+  },
+  {
+   "palabra": "linda,",
+   "inicio": 10.687,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.507,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pelo",
+   "inicio": 11.667,
+   "dur": 0.18
+  },
+  {
+   "palabra": "largo,",
+   "inicio": 11.847,
+   "dur": 0.34
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.687,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 12.827,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mirada",
+   "inicio": 12.967,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.307,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 13.447,
+   "dur": 0.12
+  },
+  {
+   "palabra": "deja",
+   "inicio": 13.567,
+   "dur": 0.22
+  },
+  {
+   "palabra": "quieto.",
+   "inicio": 13.787,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Sale",
+   "inicio": 14.735,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.015,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 15.135,
+   "dur": 0.12
+  },
+  {
+   "palabra": "caminos",
+   "inicio": 15.255,
+   "dur": 0.42
+  },
+  {
+   "palabra": "al",
+   "inicio": 15.675,
+   "dur": 0.14
+  },
+  {
+   "palabra": "anochecer,",
+   "inicio": 15.815,
+   "dur": 0.62
+  },
+  {
+   "palabra": "entre",
+   "inicio": 16.775,
+   "dur": 0.4
+  },
+  {
+   "palabra": "las",
+   "inicio": 17.175,
+   "dur": 0.24
+  },
+  {
+   "palabra": "seis",
+   "inicio": 17.415,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.735,
+   "dur": 0.22
+  },
+  {
+   "palabra": "las",
+   "inicio": 17.955,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ocho.",
+   "inicio": 18.115,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Y",
+   "inicio": 19.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "busca",
+   "inicio": 19.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.42,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 19.58,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mujeriegos,",
+   "inicio": 19.66,
+   "dur": 0.74
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.7,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 20.72,
+   "dur": 0.16
+  },
+  {
+   "palabra": "infieles,",
+   "inicio": 20.88,
+   "dur": 0.7
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.12,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 22.14,
+   "dur": 0.16
+  },
+  {
+   "palabra": "jugadores",
+   "inicio": 22.3,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.82,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.18,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 23.24,
+   "dur": 0.16
+  },
+  {
+   "palabra": "borrachos.",
+   "inicio": 23.4,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Te",
+   "inicio": 24.592,
+   "dur": 0.12
+  },
+  {
+   "palabra": "habla",
+   "inicio": 24.712,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bonito...",
+   "inicio": 24.892,
+   "dur": 0.84
+  },
+  {
+   "palabra": "te",
+   "inicio": 25.732,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 25.932,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.172,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 26.312,
+   "dur": 0.06
+  },
+  {
+   "palabra": "lugar",
+   "inicio": 26.372,
+   "dur": 0.22
+  },
+  {
+   "palabra": "solo...",
+   "inicio": 26.592,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Y",
+   "inicio": 27.893,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 28.013,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.173,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tenés",
+   "inicio": 28.353,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cerquita,",
+   "inicio": 28.653,
+   "dur": 0.54
+  },
+  {
+   "palabra": "le",
+   "inicio": 29.533,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ves",
+   "inicio": 29.653,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.813,
+   "dur": 0.14
+  },
+  {
+   "palabra": "boca:",
+   "inicio": 29.953,
+   "dur": 0.94
+  },
+  {
+   "palabra": "unos",
+   "inicio": 30.893,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dientes",
+   "inicio": 31.073,
+   "dur": 0.4
+  },
+  {
+   "palabra": "enormes,",
+   "inicio": 31.473,
+   "dur": 0.72
+  },
+  {
+   "palabra": "como",
+   "inicio": 32.413,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 32.653,
+   "dur": 0.14
+  },
+  {
+   "palabra": "caballo...",
+   "inicio": 32.793,
+   "dur": 0.88
+  },
+  {
+   "palabra": "o",
+   "inicio": 33.673,
+   "dur": 0.2
+  },
+  {
+   "palabra": "colmillos",
+   "inicio": 33.873,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 34.293,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fiera.",
+   "inicio": 34.393,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Y",
+   "inicio": 35.308,
+   "dur": 0.3
+  },
+  {
+   "palabra": "con",
+   "inicio": 35.608,
+   "dur": 0.16
+  },
+  {
+   "palabra": "esos",
+   "inicio": 35.768,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dientes...",
+   "inicio": 35.968,
+   "dur": 1.12
+  },
+  {
+   "palabra": "te",
+   "inicio": 37.088,
+   "dur": 0.4
+  },
+  {
+   "palabra": "despedaza.",
+   "inicio": 37.488,
+   "dur": 0.64
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 38.766,
+   "dur": 0.12
+  },
+  {
+   "palabra": "primero",
+   "inicio": 38.886,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 39.166,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 39.366,
+   "dur": 0.16
+  },
+  {
+   "palabra": "oye",
+   "inicio": 39.526,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 39.826,
+   "dur": 0.18
+  },
+  {
+   "palabra": "su",
+   "inicio": 40.006,
+   "dur": 0.14
+  },
+  {
+   "palabra": "risa,",
+   "inicio": 40.146,
+   "dur": 0.44
+  },
+  {
+   "palabra": "una",
+   "inicio": 41.006,
+   "dur": 0.14
+  },
+  {
+   "palabra": "risa",
+   "inicio": 41.146,
+   "dur": 0.36
+  },
+  {
+   "palabra": "burlona",
+   "inicio": 41.506,
+   "dur": 0.5
+  },
+  {
+   "palabra": "que",
+   "inicio": 42.006,
+   "dur": 0.18
+  },
+  {
+   "palabra": "retumba",
+   "inicio": 42.186,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 42.586,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 42.706,
+   "dur": 0.08
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 42.786,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 43.624,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 43.764,
+   "dur": 0.1
+  },
+  {
+   "palabra": "que",
+   "inicio": 43.864,
+   "dur": 0.12
+  },
+  {
+   "palabra": "se",
+   "inicio": 43.984,
+   "dur": 0.12
+  },
+  {
+   "palabra": "salva,",
+   "inicio": 44.104,
+   "dur": 0.74
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 45.024,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 45.364,
+   "dur": 0.2
+  },
+  {
+   "palabra": "queda",
+   "inicio": 45.564,
+   "dur": 0.22
+  },
+  {
+   "palabra": "loco",
+   "inicio": 45.784,
+   "dur": 0.4
+  },
+  {
+   "palabra": "del",
+   "inicio": 46.184,
+   "dur": 0.14
+  },
+  {
+   "palabra": "susto.",
+   "inicio": 46.324,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Así",
+   "inicio": 47.325,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 47.592,
+   "dur": 0.24
+  },
+  {
+   "palabra": "si",
+   "inicio": 47.859,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 48.126,
+   "dur": 0.24
+  },
+  {
+   "palabra": "noche",
+   "inicio": 48.393,
+   "dur": 0.24
+  },
+  {
+   "palabra": "oís",
+   "inicio": 48.66,
+   "dur": 0.24
+  },
+  {
+   "palabra": "una",
+   "inicio": 48.927,
+   "dur": 0.24
+  },
+  {
+   "palabra": "risa",
+   "inicio": 49.194,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 49.461,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 49.728,
+   "dur": 0.24
+  },
+  {
+   "palabra": "camino...",
+   "inicio": 49.995,
+   "dur": 0.24
+  },
+  {
+   "palabra": "seguí",
+   "inicio": 50.262,
+   "dur": 0.24
+  },
+  {
+   "palabra": "derecho",
+   "inicio": 50.529,
+   "dur": 0.24
+  },
+  {
+   "palabra": "para",
+   "inicio": 50.796,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tu",
+   "inicio": 51.064,
+   "dur": 0.24
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 51.331,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 52.288,
+   "dur": 0.54
+  },
+  {
+   "palabra": "que",
+   "inicio": 53.208,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 53.288,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 53.408,
+   "dur": 0.28
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 53.688,
+   "dur": 0.6
+  },
+  {
+   "palabra": "es",
+   "inicio": 54.288,
+   "dur": 0.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 54.568,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Candileja.",
+   "inicio": 54.728,
+   "dur": 0.58
+  }
+ ]
+}
