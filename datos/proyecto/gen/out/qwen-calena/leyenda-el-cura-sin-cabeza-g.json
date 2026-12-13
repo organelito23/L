@@ -1,0 +1,757 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En algunos pueblos de Colombia hay misas de madrugada... que nadie debería ver. Es el Cura sin Cabeza. Lo cuentan en pueblos coloniales: Santa Fe de Antioquia, Popayán, Pasto, Cartagena... Dicen que en la Colonia hubo un cura de malos hábitos... y por eso le cortaron la cabeza. Otros dicen que era un cura codicioso que saqueaba tumbas indígenas buscando oro... y quedó maldito. Y en las noches sin luna, aparece una capillita donde antes no había nada. Adentro, un cura da misa en latín... de espaldas. Y cuando se voltea... no tiene cabeza. Dicen que al que lo ve se le va la voz por semanas, y que más de uno quedó loco. ¿Y cómo te defendés? Dicen que no hay defensa. Solo quedarte quieto y calmado. Así que si de madrugada oís una misa donde no hay iglesia... no entrés. Seguime, que la próxima leyenda es el Duende.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "algunos",
+   "inicio": 0.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pueblos",
+   "inicio": 0.4,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.88,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Colombia",
+   "inicio": 0.98,
+   "dur": 0.42
+  },
+  {
+   "palabra": "hay",
+   "inicio": 1.4,
+   "dur": 0.32
+  },
+  {
+   "palabra": "misas",
+   "inicio": 1.72,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.14,
+   "dur": 0.1
+  },
+  {
+   "palabra": "madrugada...",
+   "inicio": 2.24,
+   "dur": 0.86
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.1,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 3.38,
+   "dur": 0.38
+  },
+  {
+   "palabra": "debería",
+   "inicio": 3.76,
+   "dur": 0.52
+  },
+  {
+   "palabra": "ver.",
+   "inicio": 4.28,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Es",
+   "inicio": 4.969,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.169,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Cura",
+   "inicio": 5.289,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sin",
+   "inicio": 5.629,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cabeza.",
+   "inicio": 5.809,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 6.851,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 7.051,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.471,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pueblos",
+   "inicio": 7.571,
+   "dur": 0.44
+  },
+  {
+   "palabra": "coloniales:",
+   "inicio": 8.011,
+   "dur": 0.7
+  },
+  {
+   "palabra": "Santa",
+   "inicio": 9.111,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Fe",
+   "inicio": 9.391,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.691,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Antioquia,",
+   "inicio": 9.811,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Popayán,",
+   "inicio": 10.491,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Pasto,",
+   "inicio": 11.271,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Cartagena...",
+   "inicio": 11.871,
+   "dur": 0.64
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 13.235,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.675,
+   "dur": 0.12
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.795,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.895,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Colonia",
+   "inicio": 13.995,
+   "dur": 0.46
+  },
+  {
+   "palabra": "hubo",
+   "inicio": 14.455,
+   "dur": 0.34
+  },
+  {
+   "palabra": "un",
+   "inicio": 14.795,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cura",
+   "inicio": 14.875,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.195,
+   "dur": 0.08
+  },
+  {
+   "palabra": "malos",
+   "inicio": 15.275,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hábitos...",
+   "inicio": 15.675,
+   "dur": 0.84
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.515,
+   "dur": 0.26
+  },
+  {
+   "palabra": "por",
+   "inicio": 16.775,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eso",
+   "inicio": 16.935,
+   "dur": 0.14
+  },
+  {
+   "palabra": "le",
+   "inicio": 17.075,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cortaron",
+   "inicio": 17.195,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.635,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cabeza.",
+   "inicio": 17.755,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Otros",
+   "inicio": 18.726,
+   "dur": 0.34
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 19.066,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.326,
+   "dur": 0.2
+  },
+  {
+   "palabra": "era",
+   "inicio": 19.526,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 19.666,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cura",
+   "inicio": 19.766,
+   "dur": 0.28
+  },
+  {
+   "palabra": "codicioso",
+   "inicio": 20.046,
+   "dur": 0.64
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.686,
+   "dur": 0.2
+  },
+  {
+   "palabra": "saqueaba",
+   "inicio": 20.886,
+   "dur": 0.48
+  },
+  {
+   "palabra": "tumbas",
+   "inicio": 21.366,
+   "dur": 0.46
+  },
+  {
+   "palabra": "indígenas",
+   "inicio": 21.826,
+   "dur": 0.58
+  },
+  {
+   "palabra": "buscando",
+   "inicio": 22.406,
+   "dur": 0.28
+  },
+  {
+   "palabra": "oro...",
+   "inicio": 22.686,
+   "dur": 1.12
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.806,
+   "dur": 0.36
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 24.166,
+   "dur": 0.3
+  },
+  {
+   "palabra": "maldito.",
+   "inicio": 24.466,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Y",
+   "inicio": 25.6,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.78,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 25.9,
+   "dur": 0.16
+  },
+  {
+   "palabra": "noches",
+   "inicio": 26.06,
+   "dur": 0.44
+  },
+  {
+   "palabra": "sin",
+   "inicio": 26.5,
+   "dur": 0.12
+  },
+  {
+   "palabra": "luna,",
+   "inicio": 26.62,
+   "dur": 0.38
+  },
+  {
+   "palabra": "aparece",
+   "inicio": 27.34,
+   "dur": 0.48
+  },
+  {
+   "palabra": "una",
+   "inicio": 27.82,
+   "dur": 0.24
+  },
+  {
+   "palabra": "capillita",
+   "inicio": 28.06,
+   "dur": 0.58
+  },
+  {
+   "palabra": "donde",
+   "inicio": 28.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "antes",
+   "inicio": 28.82,
+   "dur": 0.42
+  },
+  {
+   "palabra": "no",
+   "inicio": 29.24,
+   "dur": 0.32
+  },
+  {
+   "palabra": "había",
+   "inicio": 29.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 29.8,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Adentro,",
+   "inicio": 30.749,
+   "dur": 0.6
+  },
+  {
+   "palabra": "un",
+   "inicio": 31.529,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cura",
+   "inicio": 31.609,
+   "dur": 0.38
+  },
+  {
+   "palabra": "da",
+   "inicio": 31.989,
+   "dur": 0.06
+  },
+  {
+   "palabra": "misa",
+   "inicio": 32.049,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 32.469,
+   "dur": 0.06
+  },
+  {
+   "palabra": "latín...",
+   "inicio": 32.529,
+   "dur": 1.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.609,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espaldas.",
+   "inicio": 33.709,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Y",
+   "inicio": 34.929,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 35.069,
+   "dur": 0.22
+  },
+  {
+   "palabra": "se",
+   "inicio": 35.289,
+   "dur": 0.2
+  },
+  {
+   "palabra": "voltea...",
+   "inicio": 35.489,
+   "dur": 1.0
+  },
+  {
+   "palabra": "no",
+   "inicio": 36.489,
+   "dur": 0.38
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 36.869,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cabeza.",
+   "inicio": 37.049,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 38.065,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 38.405,
+   "dur": 0.12
+  },
+  {
+   "palabra": "al",
+   "inicio": 38.525,
+   "dur": 0.1
+  },
+  {
+   "palabra": "que",
+   "inicio": 38.625,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lo",
+   "inicio": 38.745,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ve",
+   "inicio": 38.865,
+   "dur": 0.16
+  },
+  {
+   "palabra": "se",
+   "inicio": 39.025,
+   "dur": 0.14
+  },
+  {
+   "palabra": "le",
+   "inicio": 39.165,
+   "dur": 0.1
+  },
+  {
+   "palabra": "va",
+   "inicio": 39.265,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 39.405,
+   "dur": 0.08
+  },
+  {
+   "palabra": "voz",
+   "inicio": 39.485,
+   "dur": 0.22
+  },
+  {
+   "palabra": "por",
+   "inicio": 39.705,
+   "dur": 0.2
+  },
+  {
+   "palabra": "semanas,",
+   "inicio": 39.905,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.685,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 40.925,
+   "dur": 0.12
+  },
+  {
+   "palabra": "más",
+   "inicio": 41.045,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 41.245,
+   "dur": 0.16
+  },
+  {
+   "palabra": "uno",
+   "inicio": 41.405,
+   "dur": 0.22
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 41.625,
+   "dur": 0.34
+  },
+  {
+   "palabra": "loco.",
+   "inicio": 41.965,
+   "dur": 0.28
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 42.854,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 43.014,
+   "dur": 0.2
+  },
+  {
+   "palabra": "te",
+   "inicio": 43.214,
+   "dur": 0.14
+  },
+  {
+   "palabra": "defendés?",
+   "inicio": 43.354,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 44.55,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 44.95,
+   "dur": 0.1
+  },
+  {
+   "palabra": "no",
+   "inicio": 45.05,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hay",
+   "inicio": 45.19,
+   "dur": 0.08
+  },
+  {
+   "palabra": "defensa.",
+   "inicio": 45.27,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 46.356,
+   "dur": 0.32
+  },
+  {
+   "palabra": "quedarte",
+   "inicio": 46.676,
+   "dur": 0.48
+  },
+  {
+   "palabra": "quieto",
+   "inicio": 47.156,
+   "dur": 0.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 47.796,
+   "dur": 0.08
+  },
+  {
+   "palabra": "calmado.",
+   "inicio": 47.876,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Así",
+   "inicio": 49.548,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 49.548,
+   "dur": 0.06
+  },
+  {
+   "palabra": "si",
+   "inicio": 49.548,
+   "dur": 0.06
+  },
+  {
+   "palabra": "de",
+   "inicio": 49.548,
+   "dur": 0.06
+  },
+  {
+   "palabra": "madrugada",
+   "inicio": 49.548,
+   "dur": 0.06
+  },
+  {
+   "palabra": "oís",
+   "inicio": 49.548,
+   "dur": 0.06
+  },
+  {
+   "palabra": "una",
+   "inicio": 49.548,
+   "dur": 0.06
+  },
+  {
+   "palabra": "misa",
+   "inicio": 49.548,
+   "dur": 0.06
+  },
+  {
+   "palabra": "donde",
+   "inicio": 49.548,
+   "dur": 0.06
+  },
+  {
+   "palabra": "no",
+   "inicio": 49.548,
+   "dur": 0.94
+  },
+  {
+   "palabra": "hay",
+   "inicio": 50.569,
+   "dur": 0.729
+  },
+  {
+   "palabra": "iglesia...",
+   "inicio": 51.379,
+   "dur": 0.729
+  },
+  {
+   "palabra": "no",
+   "inicio": 52.19,
+   "dur": 0.729
+  },
+  {
+   "palabra": "entrés.",
+   "inicio": 53.0,
+   "dur": 0.729
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 54.99,
+   "dur": 0.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 55.93,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 56.07,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 56.19,
+   "dur": 0.3
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 56.49,
+   "dur": 0.64
+  },
+  {
+   "palabra": "es",
+   "inicio": 57.13,
+   "dur": 0.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 57.45,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Duende.",
+   "inicio": 57.59,
+   "dur": 0.36
+  }
+ ]
+}
