@@ -1,0 +1,662 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Hay una ciudad a la que le dicen la Sucursal del Cielo… y nadie sabe quién lo dijo primero. Es Cali. Y hay tres teorías. La primera: el clima. En Cali la temperatura media ronda los veinticinco grados todo el año, y le llega la brisa del mar Pacífico. La segunda: la gente. En mil novecientos setenta y uno, Cali recibió los Juegos Panamericanos: casi tres mil atletas de treinta y dos países. Y dicen que los caleños los atendieron como en su casa. La tercera: la rumba. Salsa, feria y alegría… ¡un pedacito de cielo! El apodo se hizo famoso en la segunda mitad del siglo veinte. Y vos, ¿con cuál te quedás? Seguime, que la próxima de Cali es: ¿por qué a Cali le dicen la Sultana del Valle?",
+ "palabras": [
+  {
+   "palabra": "Hay",
+   "inicio": 0.021,
+   "dur": 0.186
+  },
+  {
+   "palabra": "una",
+   "inicio": 0.228,
+   "dur": 0.186
+  },
+  {
+   "palabra": "ciudad",
+   "inicio": 0.435,
+   "dur": 0.186
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.642,
+   "dur": 0.186
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.849,
+   "dur": 0.186
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.056,
+   "dur": 0.186
+  },
+  {
+   "palabra": "le",
+   "inicio": 1.263,
+   "dur": 0.186
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 1.47,
+   "dur": 0.186
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.677,
+   "dur": 0.186
+  },
+  {
+   "palabra": "Sucursal",
+   "inicio": 1.884,
+   "dur": 0.186
+  },
+  {
+   "palabra": "del",
+   "inicio": 2.091,
+   "dur": 0.186
+  },
+  {
+   "palabra": "Cielo…",
+   "inicio": 2.298,
+   "dur": 0.186
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.505,
+   "dur": 0.186
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 2.712,
+   "dur": 0.186
+  },
+  {
+   "palabra": "sabe",
+   "inicio": 2.918,
+   "dur": 0.186
+  },
+  {
+   "palabra": "quién",
+   "inicio": 3.125,
+   "dur": 0.186
+  },
+  {
+   "palabra": "lo",
+   "inicio": 3.332,
+   "dur": 0.186
+  },
+  {
+   "palabra": "dijo",
+   "inicio": 3.539,
+   "dur": 0.186
+  },
+  {
+   "palabra": "primero.",
+   "inicio": 3.746,
+   "dur": 0.186
+  },
+  {
+   "palabra": "Es",
+   "inicio": 4.59,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Cali.",
+   "inicio": 4.75,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Y",
+   "inicio": 5.66,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hay",
+   "inicio": 5.82,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tres",
+   "inicio": 5.9,
+   "dur": 0.2
+  },
+  {
+   "palabra": "teorías.",
+   "inicio": 6.1,
+   "dur": 0.48
+  },
+  {
+   "palabra": "La",
+   "inicio": 7.207,
+   "dur": 0.12
+  },
+  {
+   "palabra": "primera:",
+   "inicio": 7.327,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.907,
+   "dur": 0.08
+  },
+  {
+   "palabra": "clima.",
+   "inicio": 7.987,
+   "dur": 0.36
+  },
+  {
+   "palabra": "En",
+   "inicio": 8.909,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 9.349,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.589,
+   "dur": 0.1
+  },
+  {
+   "palabra": "temperatura",
+   "inicio": 9.689,
+   "dur": 0.46
+  },
+  {
+   "palabra": "media",
+   "inicio": 10.149,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ronda",
+   "inicio": 10.489,
+   "dur": 0.36
+  },
+  {
+   "palabra": "los",
+   "inicio": 10.849,
+   "dur": 0.16
+  },
+  {
+   "palabra": "veinticinco",
+   "inicio": 11.009,
+   "dur": 0.54
+  },
+  {
+   "palabra": "grados",
+   "inicio": 11.549,
+   "dur": 0.38
+  },
+  {
+   "palabra": "todo",
+   "inicio": 11.929,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.049,
+   "dur": 0.16
+  },
+  {
+   "palabra": "año,",
+   "inicio": 12.209,
+   "dur": 0.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.509,
+   "dur": 0.32
+  },
+  {
+   "palabra": "le",
+   "inicio": 12.829,
+   "dur": 0.08
+  },
+  {
+   "palabra": "llega",
+   "inicio": 12.909,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.069,
+   "dur": 0.12
+  },
+  {
+   "palabra": "brisa",
+   "inicio": 13.189,
+   "dur": 0.26
+  },
+  {
+   "palabra": "del",
+   "inicio": 13.449,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mar",
+   "inicio": 13.589,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Pacífico.",
+   "inicio": 13.729,
+   "dur": 0.6
+  },
+  {
+   "palabra": "La",
+   "inicio": 14.811,
+   "dur": 0.14
+  },
+  {
+   "palabra": "segunda:",
+   "inicio": 14.951,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.371,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gente.",
+   "inicio": 15.451,
+   "dur": 0.2
+  },
+  {
+   "palabra": "En",
+   "inicio": 16.279,
+   "dur": 0.58
+  },
+  {
+   "palabra": "mil",
+   "inicio": 16.859,
+   "dur": 0.16
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 17.019,
+   "dur": 0.6
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 17.619,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.919,
+   "dur": 0.14
+  },
+  {
+   "palabra": "uno,",
+   "inicio": 18.059,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 18.379,
+   "dur": 0.22
+  },
+  {
+   "palabra": "recibió",
+   "inicio": 18.599,
+   "dur": 0.4
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.999,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Juegos",
+   "inicio": 19.119,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Panamericanos:",
+   "inicio": 19.359,
+   "dur": 1.1
+  },
+  {
+   "palabra": "casi",
+   "inicio": 20.459,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tres",
+   "inicio": 20.719,
+   "dur": 0.3
+  },
+  {
+   "palabra": "mil",
+   "inicio": 21.019,
+   "dur": 0.22
+  },
+  {
+   "palabra": "atletas",
+   "inicio": 21.239,
+   "dur": 0.58
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.819,
+   "dur": 0.14
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 21.959,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.279,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dos",
+   "inicio": 22.359,
+   "dur": 0.1
+  },
+  {
+   "palabra": "países.",
+   "inicio": 22.459,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 23.542,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 23.662,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.842,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 23.982,
+   "dur": 0.12
+  },
+  {
+   "palabra": "caleños",
+   "inicio": 24.102,
+   "dur": 0.36
+  },
+  {
+   "palabra": "los",
+   "inicio": 24.462,
+   "dur": 0.08
+  },
+  {
+   "palabra": "atendieron",
+   "inicio": 24.542,
+   "dur": 0.38
+  },
+  {
+   "palabra": "como",
+   "inicio": 24.922,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.122,
+   "dur": 0.12
+  },
+  {
+   "palabra": "su",
+   "inicio": 25.242,
+   "dur": 0.08
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 25.322,
+   "dur": 0.22
+  },
+  {
+   "palabra": "La",
+   "inicio": 26.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tercera:",
+   "inicio": 26.32,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.82,
+   "dur": 0.1
+  },
+  {
+   "palabra": "rumba.",
+   "inicio": 26.92,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Salsa,",
+   "inicio": 27.825,
+   "dur": 0.38
+  },
+  {
+   "palabra": "feria",
+   "inicio": 28.205,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.645,
+   "dur": 0.1
+  },
+  {
+   "palabra": "alegría…",
+   "inicio": 28.745,
+   "dur": 1.04
+  },
+  {
+   "palabra": "¡un",
+   "inicio": 29.785,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pedacito",
+   "inicio": 29.905,
+   "dur": 0.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.425,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cielo!",
+   "inicio": 30.505,
+   "dur": 0.22
+  },
+  {
+   "palabra": "El",
+   "inicio": 31.388,
+   "dur": 0.56
+  },
+  {
+   "palabra": "apodo",
+   "inicio": 31.948,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 32.228,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hizo",
+   "inicio": 32.308,
+   "dur": 0.14
+  },
+  {
+   "palabra": "famoso",
+   "inicio": 32.448,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 32.808,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.168,
+   "dur": 0.08
+  },
+  {
+   "palabra": "segunda",
+   "inicio": 33.248,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mitad",
+   "inicio": 33.448,
+   "dur": 0.28
+  },
+  {
+   "palabra": "del",
+   "inicio": 33.728,
+   "dur": 0.3
+  },
+  {
+   "palabra": "siglo",
+   "inicio": 34.028,
+   "dur": 0.26
+  },
+  {
+   "palabra": "veinte.",
+   "inicio": 34.288,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Y",
+   "inicio": 35.229,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vos,",
+   "inicio": 35.369,
+   "dur": 0.2
+  },
+  {
+   "palabra": "¿con",
+   "inicio": 36.009,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuál",
+   "inicio": 36.149,
+   "dur": 0.16
+  },
+  {
+   "palabra": "te",
+   "inicio": 36.309,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quedás?",
+   "inicio": 36.449,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 37.349,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 37.989,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.069,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 38.169,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 38.409,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 38.629,
+   "dur": 0.32
+  },
+  {
+   "palabra": "es:",
+   "inicio": 38.949,
+   "dur": 0.16
+  },
+  {
+   "palabra": "¿por",
+   "inicio": 39.109,
+   "dur": 0.5
+  },
+  {
+   "palabra": "qué",
+   "inicio": 39.609,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 39.829,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 39.929,
+   "dur": 0.28
+  },
+  {
+   "palabra": "le",
+   "inicio": 40.209,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 40.309,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 40.509,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Sultana",
+   "inicio": 40.669,
+   "dur": 0.46
+  },
+  {
+   "palabra": "del",
+   "inicio": 41.129,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Valle?",
+   "inicio": 41.289,
+   "dur": 0.32
+  }
+ ]
+}
