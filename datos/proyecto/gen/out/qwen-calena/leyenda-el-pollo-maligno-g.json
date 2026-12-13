@@ -1,0 +1,852 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Hay un pollo en el Huila que, según cómo pía... alguien se va a morir. Es el Pollo Maligno, del Huila. Casi nunca se deja ver. Lo conocés por el canto. Los que dicen que lo han visto lo pintan con alas de gallinazo, cabeza de murciélago y cresta de gallo. Y su canto es un aviso. Si pía agudito... se va a morir un niño. Si pía grueso... se muere un adulto. Y ojo: si lo oís cerquita, es que está lejos. Pero si lo oís lejos... es que lo tenés encima. Dicen que aparece cuando los hombres se juntan de noche a tomar trago y a jugar cartas. Y si alguno se pone de chistoso a imitarle el canto... lo maldice. Unos dicen que rezarle a San Miguel Arcángel lo espanta. Otros, que eso lo pone más bravo, y que lo mejor es correr. Así que si de noche oís un pío pío lejitos... no te quedés a escuchar. Seguime, que la próxima leyenda es la Muelona.",
+ "palabras": [
+  {
+   "palabra": "Hay",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pollo",
+   "inicio": 0.32,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.62,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.76,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Huila",
+   "inicio": 0.86,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que,",
+   "inicio": 1.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "según",
+   "inicio": 1.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 2.22,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pía...",
+   "inicio": 2.5,
+   "dur": 0.98
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 3.48,
+   "dur": 0.22
+  },
+  {
+   "palabra": "se",
+   "inicio": 3.7,
+   "dur": 0.22
+  },
+  {
+   "palabra": "va",
+   "inicio": 3.92,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.04,
+   "dur": 0.06
+  },
+  {
+   "palabra": "morir.",
+   "inicio": 4.1,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Es",
+   "inicio": 4.931,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.091,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Pollo",
+   "inicio": 5.231,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Maligno,",
+   "inicio": 5.451,
+   "dur": 0.58
+  },
+  {
+   "palabra": "del",
+   "inicio": 6.131,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Huila.",
+   "inicio": 6.251,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Casi",
+   "inicio": 7.17,
+   "dur": 0.3
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 7.47,
+   "dur": 0.3
+  },
+  {
+   "palabra": "se",
+   "inicio": 7.77,
+   "dur": 0.28
+  },
+  {
+   "palabra": "deja",
+   "inicio": 8.05,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ver.",
+   "inicio": 8.25,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 9.04,
+   "dur": 0.2
+  },
+  {
+   "palabra": "conocés",
+   "inicio": 9.24,
+   "dur": 0.42
+  },
+  {
+   "palabra": "por",
+   "inicio": 9.66,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.86,
+   "dur": 0.14
+  },
+  {
+   "palabra": "canto.",
+   "inicio": 10.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Los",
+   "inicio": 10.991,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.151,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 11.311,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.591,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lo",
+   "inicio": 11.751,
+   "dur": 0.14
+  },
+  {
+   "palabra": "han",
+   "inicio": 11.891,
+   "dur": 0.14
+  },
+  {
+   "palabra": "visto",
+   "inicio": 12.031,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lo",
+   "inicio": 12.291,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pintan",
+   "inicio": 12.471,
+   "dur": 0.36
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.831,
+   "dur": 0.16
+  },
+  {
+   "palabra": "alas",
+   "inicio": 12.991,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.311,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gallinazo,",
+   "inicio": 13.391,
+   "dur": 0.52
+  },
+  {
+   "palabra": "cabeza",
+   "inicio": 14.211,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.591,
+   "dur": 0.2
+  },
+  {
+   "palabra": "murciélago",
+   "inicio": 14.791,
+   "dur": 0.58
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.371,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cresta",
+   "inicio": 15.531,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.831,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gallo.",
+   "inicio": 15.951,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Y",
+   "inicio": 16.792,
+   "dur": 0.12
+  },
+  {
+   "palabra": "su",
+   "inicio": 16.912,
+   "dur": 0.1
+  },
+  {
+   "palabra": "canto",
+   "inicio": 17.012,
+   "dur": 0.38
+  },
+  {
+   "palabra": "es",
+   "inicio": 17.392,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 17.552,
+   "dur": 0.16
+  },
+  {
+   "palabra": "aviso.",
+   "inicio": 17.712,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Si",
+   "inicio": 18.685,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pía",
+   "inicio": 18.905,
+   "dur": 0.28
+  },
+  {
+   "palabra": "agudito...",
+   "inicio": 19.185,
+   "dur": 1.08
+  },
+  {
+   "palabra": "se",
+   "inicio": 20.265,
+   "dur": 0.5
+  },
+  {
+   "palabra": "va",
+   "inicio": 20.765,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.965,
+   "dur": 0.06
+  },
+  {
+   "palabra": "morir",
+   "inicio": 21.025,
+   "dur": 0.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.345,
+   "dur": 0.1
+  },
+  {
+   "palabra": "niño.",
+   "inicio": 21.445,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Si",
+   "inicio": 22.381,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pía",
+   "inicio": 22.601,
+   "dur": 0.28
+  },
+  {
+   "palabra": "grueso...",
+   "inicio": 22.881,
+   "dur": 0.98
+  },
+  {
+   "palabra": "se",
+   "inicio": 23.861,
+   "dur": 0.24
+  },
+  {
+   "palabra": "muere",
+   "inicio": 24.101,
+   "dur": 0.3
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.401,
+   "dur": 0.14
+  },
+  {
+   "palabra": "adulto.",
+   "inicio": 24.541,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Y",
+   "inicio": 25.572,
+   "dur": 0.6
+  },
+  {
+   "palabra": "ojo:",
+   "inicio": 26.172,
+   "dur": 0.06
+  },
+  {
+   "palabra": "si",
+   "inicio": 26.172,
+   "dur": 0.32
+  },
+  {
+   "palabra": "lo",
+   "inicio": 26.492,
+   "dur": 0.66
+  },
+  {
+   "palabra": "oís",
+   "inicio": 27.152,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cerquita,",
+   "inicio": 27.372,
+   "dur": 0.46
+  },
+  {
+   "palabra": "es",
+   "inicio": 28.152,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.192,
+   "dur": 0.16
+  },
+  {
+   "palabra": "está",
+   "inicio": 28.352,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lejos.",
+   "inicio": 28.532,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 29.59,
+   "dur": 0.2
+  },
+  {
+   "palabra": "si",
+   "inicio": 29.79,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lo",
+   "inicio": 30.03,
+   "dur": 0.18
+  },
+  {
+   "palabra": "oís",
+   "inicio": 30.21,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lejos...",
+   "inicio": 30.39,
+   "dur": 0.62
+  },
+  {
+   "palabra": "es",
+   "inicio": 31.01,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 31.31,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lo",
+   "inicio": 31.45,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tenés",
+   "inicio": 31.59,
+   "dur": 0.28
+  },
+  {
+   "palabra": "encima.",
+   "inicio": 31.87,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 32.892,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 33.292,
+   "dur": 0.12
+  },
+  {
+   "palabra": "aparece",
+   "inicio": 33.412,
+   "dur": 0.36
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 33.772,
+   "dur": 0.26
+  },
+  {
+   "palabra": "los",
+   "inicio": 34.032,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hombres",
+   "inicio": 34.252,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 34.532,
+   "dur": 0.2
+  },
+  {
+   "palabra": "juntan",
+   "inicio": 34.732,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 35.112,
+   "dur": 0.1
+  },
+  {
+   "palabra": "noche",
+   "inicio": 35.212,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 35.452,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tomar",
+   "inicio": 35.592,
+   "dur": 0.22
+  },
+  {
+   "palabra": "trago",
+   "inicio": 35.812,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.192,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 36.332,
+   "dur": 0.08
+  },
+  {
+   "palabra": "jugar",
+   "inicio": 36.412,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cartas.",
+   "inicio": 36.592,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Y",
+   "inicio": 37.793,
+   "dur": 0.12
+  },
+  {
+   "palabra": "si",
+   "inicio": 37.913,
+   "dur": 0.1
+  },
+  {
+   "palabra": "alguno",
+   "inicio": 38.013,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 38.393,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pone",
+   "inicio": 38.473,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 38.653,
+   "dur": 0.14
+  },
+  {
+   "palabra": "chistoso",
+   "inicio": 38.793,
+   "dur": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 39.273,
+   "dur": 0.08
+  },
+  {
+   "palabra": "imitarle",
+   "inicio": 39.353,
+   "dur": 0.46
+  },
+  {
+   "palabra": "el",
+   "inicio": 39.813,
+   "dur": 0.08
+  },
+  {
+   "palabra": "canto...",
+   "inicio": 39.893,
+   "dur": 1.16
+  },
+  {
+   "palabra": "lo",
+   "inicio": 41.053,
+   "dur": 0.06
+  },
+  {
+   "palabra": "maldice.",
+   "inicio": 41.113,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Unos",
+   "inicio": 42.191,
+   "dur": 0.36
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 42.551,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 42.811,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rezarle",
+   "inicio": 42.971,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 43.491,
+   "dur": 0.08
+  },
+  {
+   "palabra": "San",
+   "inicio": 43.571,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Miguel",
+   "inicio": 43.671,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Arcángel",
+   "inicio": 43.991,
+   "dur": 0.62
+  },
+  {
+   "palabra": "lo",
+   "inicio": 44.611,
+   "dur": 0.12
+  },
+  {
+   "palabra": "espanta.",
+   "inicio": 44.731,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Otros,",
+   "inicio": 45.911,
+   "dur": 0.213
+  },
+  {
+   "palabra": "que",
+   "inicio": 46.148,
+   "dur": 0.213
+  },
+  {
+   "palabra": "eso",
+   "inicio": 46.385,
+   "dur": 0.213
+  },
+  {
+   "palabra": "lo",
+   "inicio": 46.622,
+   "dur": 0.213
+  },
+  {
+   "palabra": "pone",
+   "inicio": 46.858,
+   "dur": 0.213
+  },
+  {
+   "palabra": "más",
+   "inicio": 47.095,
+   "dur": 0.213
+  },
+  {
+   "palabra": "bravo,",
+   "inicio": 47.332,
+   "dur": 0.213
+  },
+  {
+   "palabra": "y",
+   "inicio": 47.569,
+   "dur": 0.213
+  },
+  {
+   "palabra": "que",
+   "inicio": 47.806,
+   "dur": 0.213
+  },
+  {
+   "palabra": "lo",
+   "inicio": 48.043,
+   "dur": 0.213
+  },
+  {
+   "palabra": "mejor",
+   "inicio": 48.28,
+   "dur": 0.213
+  },
+  {
+   "palabra": "es",
+   "inicio": 48.516,
+   "dur": 0.213
+  },
+  {
+   "palabra": "correr.",
+   "inicio": 48.753,
+   "dur": 0.213
+  },
+  {
+   "palabra": "Así",
+   "inicio": 49.653,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 49.653,
+   "dur": 0.06
+  },
+  {
+   "palabra": "si",
+   "inicio": 49.653,
+   "dur": 0.06
+  },
+  {
+   "palabra": "de",
+   "inicio": 49.653,
+   "dur": 0.06
+  },
+  {
+   "palabra": "noche",
+   "inicio": 49.653,
+   "dur": 0.06
+  },
+  {
+   "palabra": "oís",
+   "inicio": 49.653,
+   "dur": 0.06
+  },
+  {
+   "palabra": "un",
+   "inicio": 49.653,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pío",
+   "inicio": 49.653,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pío",
+   "inicio": 49.653,
+   "dur": 0.06
+  },
+  {
+   "palabra": "lejitos...",
+   "inicio": 49.653,
+   "dur": 0.06
+  },
+  {
+   "palabra": "no",
+   "inicio": 49.653,
+   "dur": 0.9
+  },
+  {
+   "palabra": "te",
+   "inicio": 50.553,
+   "dur": 2.7
+  },
+  {
+   "palabra": "quedés",
+   "inicio": 53.253,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 53.573,
+   "dur": 0.06
+  },
+  {
+   "palabra": "escuchar.",
+   "inicio": 53.613,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 54.659,
+   "dur": 0.54
+  },
+  {
+   "palabra": "que",
+   "inicio": 55.379,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 55.479,
+   "dur": 0.14
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 55.619,
+   "dur": 0.3
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 55.919,
+   "dur": 0.54
+  },
+  {
+   "palabra": "es",
+   "inicio": 56.459,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 56.659,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Muelona.",
+   "inicio": 56.779,
+   "dur": 0.44
+  }
+ ]
+}
