@@ -1,0 +1,767 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Si hicieras un hueco que atravesara la Tierra desde Cali, saldrías en Indonesia, en la isla de Sumatra. Ese es el punto exacto al otro lado del mundo. Pero el hueco más profundo que hemos hecho es el de Kola, en Rusia: doce kilómetros, y les tomó casi veinte años. Y la Tierra mide más de doce mil kilómetros de ancho. Además, en el centro hace unos seis mil grados, tan caliente como la superficie del Sol. Ahora, imaginate que sí lo logramos, y le sacamos el aire al túnel. Te tirás desde Cali y vas cogiendo velocidad: en el centro irías a más de ocho kilómetros por segundo. Treinta y ocho minutos después, llegás a Sumatra. Pero ojo: si no te agarrás del borde, te devolvés, y te quedás yendo y viniendo como un péndulo. Seguime, que la próxima pregunta es: ¿qué pasaría si se fuera la luz en toda Colombia?",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hicieras",
+   "inicio": 0.16,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.44,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hueco",
+   "inicio": 0.6,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.88,
+   "dur": 0.1
+  },
+  {
+   "palabra": "atravesara",
+   "inicio": 0.98,
+   "dur": 0.46
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.44,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 1.64,
+   "dur": 0.28
+  },
+  {
+   "palabra": "desde",
+   "inicio": 1.92,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali,",
+   "inicio": 2.02,
+   "dur": 0.38
+  },
+  {
+   "palabra": "saldrías",
+   "inicio": 2.66,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.06,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Indonesia,",
+   "inicio": 3.18,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.84,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.9,
+   "dur": 0.1
+  },
+  {
+   "palabra": "isla",
+   "inicio": 4.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.12,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Sumatra.",
+   "inicio": 4.2,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Ese",
+   "inicio": 5.226,
+   "dur": 0.22
+  },
+  {
+   "palabra": "es",
+   "inicio": 5.446,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.546,
+   "dur": 0.1
+  },
+  {
+   "palabra": "punto",
+   "inicio": 5.646,
+   "dur": 0.2
+  },
+  {
+   "palabra": "exacto",
+   "inicio": 5.846,
+   "dur": 0.5
+  },
+  {
+   "palabra": "al",
+   "inicio": 6.346,
+   "dur": 0.08
+  },
+  {
+   "palabra": "otro",
+   "inicio": 6.426,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lado",
+   "inicio": 6.586,
+   "dur": 0.2
+  },
+  {
+   "palabra": "del",
+   "inicio": 6.786,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mundo.",
+   "inicio": 6.986,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 7.816,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.816,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hueco",
+   "inicio": 8.076,
+   "dur": 0.36
+  },
+  {
+   "palabra": "más",
+   "inicio": 8.436,
+   "dur": 0.12
+  },
+  {
+   "palabra": "profundo",
+   "inicio": 8.556,
+   "dur": 0.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.036,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hemos",
+   "inicio": 9.176,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hecho",
+   "inicio": 9.336,
+   "dur": 0.26
+  },
+  {
+   "palabra": "es",
+   "inicio": 9.596,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.896,
+   "dur": 0.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.016,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Kola,",
+   "inicio": 10.136,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.716,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Rusia:",
+   "inicio": 10.736,
+   "dur": 0.28
+  },
+  {
+   "palabra": "doce",
+   "inicio": 11.436,
+   "dur": 0.32
+  },
+  {
+   "palabra": "kilómetros,",
+   "inicio": 11.756,
+   "dur": 0.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.916,
+   "dur": 0.06
+  },
+  {
+   "palabra": "les",
+   "inicio": 12.956,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tomó",
+   "inicio": 13.096,
+   "dur": 0.3
+  },
+  {
+   "palabra": "casi",
+   "inicio": 13.396,
+   "dur": 0.16
+  },
+  {
+   "palabra": "veinte",
+   "inicio": 13.556,
+   "dur": 0.46
+  },
+  {
+   "palabra": "años.",
+   "inicio": 14.016,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.857,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.997,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 15.077,
+   "dur": 0.34
+  },
+  {
+   "palabra": "mide",
+   "inicio": 15.417,
+   "dur": 0.32
+  },
+  {
+   "palabra": "más",
+   "inicio": 15.737,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.897,
+   "dur": 0.22
+  },
+  {
+   "palabra": "doce",
+   "inicio": 16.117,
+   "dur": 0.42
+  },
+  {
+   "palabra": "mil",
+   "inicio": 16.537,
+   "dur": 0.14
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 16.677,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.137,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ancho.",
+   "inicio": 17.297,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Además,",
+   "inicio": 18.089,
+   "dur": 0.06
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.145,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.201,
+   "dur": 0.06
+  },
+  {
+   "palabra": "centro",
+   "inicio": 18.257,
+   "dur": 0.06
+  },
+  {
+   "palabra": "hace",
+   "inicio": 18.363,
+   "dur": 0.48
+  },
+  {
+   "palabra": "unos",
+   "inicio": 18.876,
+   "dur": 0.295
+  },
+  {
+   "palabra": "seis",
+   "inicio": 19.204,
+   "dur": 0.295
+  },
+  {
+   "palabra": "mil",
+   "inicio": 19.532,
+   "dur": 0.295
+  },
+  {
+   "palabra": "grados,",
+   "inicio": 19.86,
+   "dur": 0.295
+  },
+  {
+   "palabra": "tan",
+   "inicio": 20.483,
+   "dur": 0.48
+  },
+  {
+   "palabra": "caliente",
+   "inicio": 20.963,
+   "dur": 0.46
+  },
+  {
+   "palabra": "como",
+   "inicio": 21.423,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.583,
+   "dur": 0.1
+  },
+  {
+   "palabra": "superficie",
+   "inicio": 21.683,
+   "dur": 0.54
+  },
+  {
+   "palabra": "del",
+   "inicio": 22.223,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Sol.",
+   "inicio": 22.323,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Ahora,",
+   "inicio": 23.152,
+   "dur": 0.22
+  },
+  {
+   "palabra": "imaginate",
+   "inicio": 23.372,
+   "dur": 0.64
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.012,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sí",
+   "inicio": 24.152,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lo",
+   "inicio": 24.312,
+   "dur": 0.12
+  },
+  {
+   "palabra": "logramos,",
+   "inicio": 24.432,
+   "dur": 0.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.072,
+   "dur": 0.24
+  },
+  {
+   "palabra": "le",
+   "inicio": 25.312,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sacamos",
+   "inicio": 25.392,
+   "dur": 0.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.752,
+   "dur": 0.16
+  },
+  {
+   "palabra": "aire",
+   "inicio": 25.912,
+   "dur": 0.12
+  },
+  {
+   "palabra": "al",
+   "inicio": 26.032,
+   "dur": 0.12
+  },
+  {
+   "palabra": "túnel.",
+   "inicio": 26.152,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Te",
+   "inicio": 27.028,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tirás",
+   "inicio": 27.148,
+   "dur": 0.34
+  },
+  {
+   "palabra": "desde",
+   "inicio": 27.488,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 27.608,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.088,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vas",
+   "inicio": 28.288,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cogiendo",
+   "inicio": 28.408,
+   "dur": 0.4
+  },
+  {
+   "palabra": "velocidad:",
+   "inicio": 28.808,
+   "dur": 0.5
+  },
+  {
+   "palabra": "en",
+   "inicio": 29.568,
+   "dur": 0.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.648,
+   "dur": 0.12
+  },
+  {
+   "palabra": "centro",
+   "inicio": 29.768,
+   "dur": 0.24
+  },
+  {
+   "palabra": "irías",
+   "inicio": 30.008,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.408,
+   "dur": 0.24
+  },
+  {
+   "palabra": "más",
+   "inicio": 30.648,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.828,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 30.948,
+   "dur": 0.26
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 31.208,
+   "dur": 0.38
+  },
+  {
+   "palabra": "por",
+   "inicio": 31.588,
+   "dur": 0.22
+  },
+  {
+   "palabra": "segundo.",
+   "inicio": 31.808,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Treinta",
+   "inicio": 32.822,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.122,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 33.222,
+   "dur": 0.2
+  },
+  {
+   "palabra": "minutos",
+   "inicio": 33.422,
+   "dur": 0.22
+  },
+  {
+   "palabra": "después,",
+   "inicio": 33.642,
+   "dur": 0.4
+  },
+  {
+   "palabra": "llegás",
+   "inicio": 34.262,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 34.542,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Sumatra.",
+   "inicio": 34.622,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 35.582,
+   "dur": 0.072
+  },
+  {
+   "palabra": "ojo:",
+   "inicio": 35.734,
+   "dur": 0.24
+  },
+  {
+   "palabra": "si",
+   "inicio": 36.394,
+   "dur": 0.06
+  },
+  {
+   "palabra": "no",
+   "inicio": 36.454,
+   "dur": 0.12
+  },
+  {
+   "palabra": "te",
+   "inicio": 36.574,
+   "dur": 0.08
+  },
+  {
+   "palabra": "agarrás",
+   "inicio": 36.654,
+   "dur": 0.32
+  },
+  {
+   "palabra": "del",
+   "inicio": 36.974,
+   "dur": 0.1
+  },
+  {
+   "palabra": "borde,",
+   "inicio": 37.074,
+   "dur": 0.36
+  },
+  {
+   "palabra": "te",
+   "inicio": 37.634,
+   "dur": 0.12
+  },
+  {
+   "palabra": "devolvés,",
+   "inicio": 37.754,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.494,
+   "dur": 0.08
+  },
+  {
+   "palabra": "te",
+   "inicio": 38.574,
+   "dur": 0.08
+  },
+  {
+   "palabra": "quedás",
+   "inicio": 38.654,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yendo",
+   "inicio": 38.934,
+   "dur": 0.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.174,
+   "dur": 0.12
+  },
+  {
+   "palabra": "viniendo",
+   "inicio": 39.294,
+   "dur": 0.3
+  },
+  {
+   "palabra": "como",
+   "inicio": 39.594,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 39.774,
+   "dur": 0.1
+  },
+  {
+   "palabra": "péndulo.",
+   "inicio": 39.874,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 40.863,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 41.483,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 41.583,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 41.683,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 41.883,
+   "dur": 0.5
+  },
+  {
+   "palabra": "es:",
+   "inicio": 42.383,
+   "dur": 0.3
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 42.683,
+   "dur": 0.54
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 43.223,
+   "dur": 0.42
+  },
+  {
+   "palabra": "si",
+   "inicio": 43.643,
+   "dur": 0.12
+  },
+  {
+   "palabra": "se",
+   "inicio": 43.763,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fuera",
+   "inicio": 43.883,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 44.043,
+   "dur": 0.14
+  },
+  {
+   "palabra": "luz",
+   "inicio": 44.183,
+   "dur": 0.14
+  },
+  {
+   "palabra": "en",
+   "inicio": 44.323,
+   "dur": 0.14
+  },
+  {
+   "palabra": "toda",
+   "inicio": 44.463,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Colombia?",
+   "inicio": 44.603,
+   "dur": 0.4
+  }
+ ]
+}
