@@ -1,0 +1,2 @@
+# una línea por motor: motor: guion1, guion2
+qwen-clon: cali-capital-salsa-gancho, cali-cholado-gancho, cali-cristo-rey-gancho, cali-ermita-gancho, cali-feria-gancho, cali-gato-novias-gancho, cali-jovita-gancho, cali-pandebono-gancho, cali-petronio-gancho, cali-sucursal-cielo-gancho, cali-sultana-valle-gancho, cali-tres-cruces-gancho, cali-un-dia-gancho

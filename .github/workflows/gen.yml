@@ -1,0 +1,68 @@
+name: Generar voz
+
+on:
+  push:
+    paths:
+      - "datos/proyecto/gen/pedido.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    working-directory: datos/proyecto/gen
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.p.outputs.matriz }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          inc = []
+          for l in open("pedido.txt", encoding="utf-8"):
+              l = l.strip()
+              if not l or l.startswith("#") or ":" not in l: continue
+              m, gs = l.split(":", 1)
+              if m.strip() not in ("qwen-calena", "qwen-clon"): continue
+              inc += [{"motor": m.strip(), "guion": g.strip()} for g in gs.split(",") if g.strip()]
+          print("matriz=" + json.dumps({"include": inc}))
+          PY
+  voz:
+    needs: plan
+    if: needs.plan.outputs.matriz != '{"include": []}'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.plan.outputs.matriz) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar
+        run: |
+          sudo apt-get install -y -q sox ffmpeg >/dev/null
+          python -m venv /tmp/q
+          /tmp/q/bin/pip install -q torch torchaudio --extra-index-url https://download.pytorch.org/whl/cpu
+          /tmp/q/bin/pip install -q -U qwen-tts openai-whisper soundfile
+      - name: Narrar
+        run: |
+          [ -f "out/${{ matrix.motor }}/${{ matrix.guion }}.mp3" ] && [ "${FORZAR:-0}" != "1" ] && { echo "ya existe"; exit 0; }
+          /tmp/q/bin/python run.py "${{ matrix.motor }}" "${{ matrix.guion }}"
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out 2>/dev/null || true
+          if git diff --cached --quiet; then echo "nada nuevo"; exit 0; fi
+          git commit -m "Voz ${{ matrix.motor }} ${{ matrix.guion }} [skip ci]"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((RANDOM % 30 + 5)); done
