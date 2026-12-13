@@ -1,0 +1,697 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Si se secara el río Cauca, en Cali casi todas las llaves se quedarían secas: más de tres de cada cuatro caleños toman agua de ese río. Y no es solo Cali: el Cauca atraviesa nueve departamentos, desde el Cauca hasta Bolívar, donde se junta con el río Magdalena. En el Valle, casi ocho de cada diez litros que se sacan de los ríos van para el campo y las fábricas, como la caña. Sin río, el campo se secaría. ¿Y eso ya pasó? Casi. En dos mil diecinueve, cuando cerraron las compuertas de Hidroituango, en Antioquia, el río bajó tanto que murieron más de seis mil peces. Por eso la represa de Salvajina guarda agua para mantener el río cuando no llueve. Seguime, que la próxima pregunta es: ¿cómo sería un día de tu vida en Cali?",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "se",
+   "inicio": 0.14,
+   "dur": 0.06
+  },
+  {
+   "palabra": "secara",
+   "inicio": 0.216,
+   "dur": 0.144
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.52,
+   "dur": 0.08
+  },
+  {
+   "palabra": "río",
+   "inicio": 0.6,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Cauca,",
+   "inicio": 0.8,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.4,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 1.5,
+   "dur": 0.3
+  },
+  {
+   "palabra": "casi",
+   "inicio": 1.8,
+   "dur": 0.1
+  },
+  {
+   "palabra": "todas",
+   "inicio": 1.9,
+   "dur": 0.32
+  },
+  {
+   "palabra": "las",
+   "inicio": 2.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "llaves",
+   "inicio": 2.4,
+   "dur": 0.3
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.7,
+   "dur": 0.16
+  },
+  {
+   "palabra": "quedarían",
+   "inicio": 2.86,
+   "dur": 0.34
+  },
+  {
+   "palabra": "secas:",
+   "inicio": 3.2,
+   "dur": 0.46
+  },
+  {
+   "palabra": "más",
+   "inicio": 3.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.08,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tres",
+   "inicio": 4.18,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.36,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cada",
+   "inicio": 4.48,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 4.66,
+   "dur": 0.32
+  },
+  {
+   "palabra": "caleños",
+   "inicio": 4.98,
+   "dur": 0.46
+  },
+  {
+   "palabra": "toman",
+   "inicio": 5.44,
+   "dur": 0.36
+  },
+  {
+   "palabra": "agua",
+   "inicio": 5.8,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ese",
+   "inicio": 6.22,
+   "dur": 0.12
+  },
+  {
+   "palabra": "río.",
+   "inicio": 6.34,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Y",
+   "inicio": 7.082,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 7.222,
+   "dur": 0.12
+  },
+  {
+   "palabra": "es",
+   "inicio": 7.342,
+   "dur": 0.14
+  },
+  {
+   "palabra": "solo",
+   "inicio": 7.482,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cali:",
+   "inicio": 7.622,
+   "dur": 0.5
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.582,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cauca",
+   "inicio": 8.682,
+   "dur": 0.38
+  },
+  {
+   "palabra": "atraviesa",
+   "inicio": 9.062,
+   "dur": 0.44
+  },
+  {
+   "palabra": "nueve",
+   "inicio": 9.502,
+   "dur": 0.28
+  },
+  {
+   "palabra": "departamentos,",
+   "inicio": 9.782,
+   "dur": 0.64
+  },
+  {
+   "palabra": "desde",
+   "inicio": 10.542,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.642,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cauca",
+   "inicio": 10.822,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 11.122,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Bolívar,",
+   "inicio": 11.262,
+   "dur": 0.44
+  },
+  {
+   "palabra": "donde",
+   "inicio": 11.862,
+   "dur": 0.12
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.982,
+   "dur": 0.18
+  },
+  {
+   "palabra": "junta",
+   "inicio": 12.162,
+   "dur": 0.44
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.602,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.802,
+   "dur": 0.12
+  },
+  {
+   "palabra": "río",
+   "inicio": 12.922,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Magdalena.",
+   "inicio": 13.062,
+   "dur": 0.48
+  },
+  {
+   "palabra": "En",
+   "inicio": 14.137,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.517,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Valle,",
+   "inicio": 14.657,
+   "dur": 0.3
+  },
+  {
+   "palabra": "casi",
+   "inicio": 15.117,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 15.297,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.677,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cada",
+   "inicio": 15.757,
+   "dur": 0.18
+  },
+  {
+   "palabra": "diez",
+   "inicio": 15.937,
+   "dur": 0.22
+  },
+  {
+   "palabra": "litros",
+   "inicio": 16.157,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.557,
+   "dur": 0.14
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.697,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sacan",
+   "inicio": 16.777,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.137,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 17.177,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ríos",
+   "inicio": 17.317,
+   "dur": 0.36
+  },
+  {
+   "palabra": "van",
+   "inicio": 17.677,
+   "dur": 0.2
+  },
+  {
+   "palabra": "para",
+   "inicio": 17.877,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.057,
+   "dur": 0.14
+  },
+  {
+   "palabra": "campo",
+   "inicio": 18.197,
+   "dur": 0.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.437,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 18.557,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fábricas,",
+   "inicio": 18.697,
+   "dur": 0.58
+  },
+  {
+   "palabra": "como",
+   "inicio": 19.617,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.817,
+   "dur": 0.14
+  },
+  {
+   "palabra": "caña.",
+   "inicio": 19.957,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Sin",
+   "inicio": 20.839,
+   "dur": 0.16
+  },
+  {
+   "palabra": "río,",
+   "inicio": 20.999,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.319,
+   "dur": 0.06
+  },
+  {
+   "palabra": "campo",
+   "inicio": 21.379,
+   "dur": 0.16
+  },
+  {
+   "palabra": "se",
+   "inicio": 21.539,
+   "dur": 0.14
+  },
+  {
+   "palabra": "secaría.",
+   "inicio": 21.679,
+   "dur": 0.4
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 22.723,
+   "dur": 0.12
+  },
+  {
+   "palabra": "eso",
+   "inicio": 22.843,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ya",
+   "inicio": 22.983,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pasó?",
+   "inicio": 23.083,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Casi.",
+   "inicio": 23.977,
+   "dur": 0.28
+  },
+  {
+   "palabra": "En",
+   "inicio": 24.825,
+   "dur": 0.42
+  },
+  {
+   "palabra": "dos",
+   "inicio": 25.245,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mil",
+   "inicio": 25.365,
+   "dur": 0.16
+  },
+  {
+   "palabra": "diecinueve,",
+   "inicio": 25.525,
+   "dur": 0.48
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 26.165,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cerraron",
+   "inicio": 26.205,
+   "dur": 0.46
+  },
+  {
+   "palabra": "las",
+   "inicio": 26.665,
+   "dur": 0.08
+  },
+  {
+   "palabra": "compuertas",
+   "inicio": 26.745,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.145,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Hidroituango,",
+   "inicio": 27.345,
+   "dur": 0.64
+  },
+  {
+   "palabra": "en",
+   "inicio": 28.165,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Antioquia,",
+   "inicio": 28.225,
+   "dur": 0.5
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.125,
+   "dur": 0.1
+  },
+  {
+   "palabra": "río",
+   "inicio": 29.225,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bajó",
+   "inicio": 29.365,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tanto",
+   "inicio": 29.625,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.805,
+   "dur": 0.24
+  },
+  {
+   "palabra": "murieron",
+   "inicio": 30.045,
+   "dur": 0.36
+  },
+  {
+   "palabra": "más",
+   "inicio": 30.405,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.585,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seis",
+   "inicio": 30.765,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mil",
+   "inicio": 30.885,
+   "dur": 0.32
+  },
+  {
+   "palabra": "peces.",
+   "inicio": 31.205,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Por",
+   "inicio": 32.168,
+   "dur": 0.3
+  },
+  {
+   "palabra": "eso",
+   "inicio": 32.468,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.648,
+   "dur": 0.26
+  },
+  {
+   "palabra": "represa",
+   "inicio": 32.908,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.368,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Salvajina",
+   "inicio": 33.388,
+   "dur": 0.44
+  },
+  {
+   "palabra": "guarda",
+   "inicio": 33.828,
+   "dur": 0.36
+  },
+  {
+   "palabra": "agua",
+   "inicio": 34.188,
+   "dur": 0.16
+  },
+  {
+   "palabra": "para",
+   "inicio": 34.348,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mantener",
+   "inicio": 34.568,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 34.908,
+   "dur": 0.24
+  },
+  {
+   "palabra": "río",
+   "inicio": 35.148,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 35.428,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 35.608,
+   "dur": 0.3
+  },
+  {
+   "palabra": "llueve.",
+   "inicio": 35.908,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 36.875,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 37.495,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.595,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 37.695,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 37.875,
+   "dur": 0.4
+  },
+  {
+   "palabra": "es:",
+   "inicio": 38.275,
+   "dur": 0.3
+  },
+  {
+   "palabra": "¿cómo",
+   "inicio": 38.575,
+   "dur": 0.74
+  },
+  {
+   "palabra": "sería",
+   "inicio": 39.315,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 39.595,
+   "dur": 0.2
+  },
+  {
+   "palabra": "día",
+   "inicio": 39.795,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 39.975,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tu",
+   "inicio": 40.095,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vida",
+   "inicio": 40.215,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 40.455,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali?",
+   "inicio": 40.555,
+   "dur": 0.28
+  }
+ ]
+}
