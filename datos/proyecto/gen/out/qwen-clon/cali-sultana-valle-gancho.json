@@ -1,0 +1,737 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "¿Qué tiene que ver un sultán con una ciudad de Colombia? Más de lo que creés. A Cali le dicen la Sultana del Valle. Primero: ¿qué es una sultana? Según la Real Academia Española, es la esposa del sultán, o la que, sin serlo, tiene su misma importancia. O sea: ¡como una reina! Ahora, la historia. A Cali la fundó Sebastián de Belalcázar, el veinticinco de julio de mil quinientos treinta y seis. Belalcázar nació en un pueblo que hoy queda en Córdoba, en el sur de España, una tierra donde por siglos mandaron reinos árabes, con califas y sultanes. Y se dice que de ahí, de esos conquistadores del sur de España, le quedó a Cali el apodo. O sea: Cali es la reina del valle. Seguime, que la próxima de Cali es: ¿por qué a Cali le dicen la capital mundial de la salsa?",
+ "palabras": [
+  {
+   "palabra": "¿Qué",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 0.12,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.3,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ver",
+   "inicio": 0.44,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.62,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sultán",
+   "inicio": 0.72,
+   "dur": 0.42
+  },
+  {
+   "palabra": "con",
+   "inicio": 1.14,
+   "dur": 0.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 1.3,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ciudad",
+   "inicio": 1.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.68,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Colombia?",
+   "inicio": 1.8,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Más",
+   "inicio": 2.778,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.958,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lo",
+   "inicio": 3.038,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.078,
+   "dur": 0.1
+  },
+  {
+   "palabra": "creés.",
+   "inicio": 3.178,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.082,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 4.222,
+   "dur": 0.26
+  },
+  {
+   "palabra": "le",
+   "inicio": 4.482,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 4.582,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.782,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Sultana",
+   "inicio": 4.922,
+   "dur": 0.34
+  },
+  {
+   "palabra": "del",
+   "inicio": 5.262,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Valle.",
+   "inicio": 5.382,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Primero:",
+   "inicio": 6.268,
+   "dur": 0.42
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 6.868,
+   "dur": 0.12
+  },
+  {
+   "palabra": "es",
+   "inicio": 6.988,
+   "dur": 0.1
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.088,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sultana?",
+   "inicio": 7.208,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Según",
+   "inicio": 8.353,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.653,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Real",
+   "inicio": 8.773,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Academia",
+   "inicio": 8.913,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Española,",
+   "inicio": 9.313,
+   "dur": 0.8
+  },
+  {
+   "palabra": "es",
+   "inicio": 10.113,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.333,
+   "dur": 0.08
+  },
+  {
+   "palabra": "esposa",
+   "inicio": 10.413,
+   "dur": 0.36
+  },
+  {
+   "palabra": "del",
+   "inicio": 10.773,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sultán,",
+   "inicio": 10.913,
+   "dur": 0.86
+  },
+  {
+   "palabra": "o",
+   "inicio": 11.773,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.993,
+   "dur": 0.1
+  },
+  {
+   "palabra": "que,",
+   "inicio": 12.093,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sin",
+   "inicio": 12.473,
+   "dur": 0.12
+  },
+  {
+   "palabra": "serlo,",
+   "inicio": 12.593,
+   "dur": 0.36
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 13.093,
+   "dur": 0.14
+  },
+  {
+   "palabra": "su",
+   "inicio": 13.233,
+   "dur": 0.16
+  },
+  {
+   "palabra": "misma",
+   "inicio": 13.393,
+   "dur": 0.22
+  },
+  {
+   "palabra": "importancia.",
+   "inicio": 13.613,
+   "dur": 0.66
+  },
+  {
+   "palabra": "O",
+   "inicio": 14.867,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sea:",
+   "inicio": 15.007,
+   "dur": 0.16
+  },
+  {
+   "palabra": "¡como",
+   "inicio": 15.447,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 15.627,
+   "dur": 0.06
+  },
+  {
+   "palabra": "reina!",
+   "inicio": 15.687,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Ahora,",
+   "inicio": 16.581,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.941,
+   "dur": 0.06
+  },
+  {
+   "palabra": "historia.",
+   "inicio": 16.981,
+   "dur": 0.22
+  },
+  {
+   "palabra": "A",
+   "inicio": 17.899,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 18.059,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.299,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fundó",
+   "inicio": 18.399,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Sebastián",
+   "inicio": 18.659,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.099,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Belalcázar,",
+   "inicio": 19.179,
+   "dur": 0.6
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.339,
+   "dur": 0.06
+  },
+  {
+   "palabra": "veinticinco",
+   "inicio": 20.399,
+   "dur": 0.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.919,
+   "dur": 0.12
+  },
+  {
+   "palabra": "julio",
+   "inicio": 21.039,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.299,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mil",
+   "inicio": 21.359,
+   "dur": 0.1
+  },
+  {
+   "palabra": "quinientos",
+   "inicio": 21.459,
+   "dur": 0.36
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 21.819,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.139,
+   "dur": 0.1
+  },
+  {
+   "palabra": "seis.",
+   "inicio": 22.239,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Belalcázar",
+   "inicio": 23.0,
+   "dur": 0.84
+  },
+  {
+   "palabra": "nació",
+   "inicio": 23.84,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.14,
+   "dur": 0.08
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.22,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pueblo",
+   "inicio": 24.3,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.54,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hoy",
+   "inicio": 24.78,
+   "dur": 0.12
+  },
+  {
+   "palabra": "queda",
+   "inicio": 24.9,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.1,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Córdoba,",
+   "inicio": 25.26,
+   "dur": 0.5
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.94,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.96,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sur",
+   "inicio": 26.08,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.28,
+   "dur": 0.12
+  },
+  {
+   "palabra": "España,",
+   "inicio": 26.4,
+   "dur": 0.34
+  },
+  {
+   "palabra": "una",
+   "inicio": 26.98,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tierra",
+   "inicio": 27.1,
+   "dur": 0.26
+  },
+  {
+   "palabra": "donde",
+   "inicio": 27.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "por",
+   "inicio": 27.58,
+   "dur": 0.26
+  },
+  {
+   "palabra": "siglos",
+   "inicio": 27.84,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mandaron",
+   "inicio": 28.1,
+   "dur": 0.4
+  },
+  {
+   "palabra": "reinos",
+   "inicio": 28.5,
+   "dur": 0.48
+  },
+  {
+   "palabra": "árabes,",
+   "inicio": 28.98,
+   "dur": 0.78
+  },
+  {
+   "palabra": "con",
+   "inicio": 29.88,
+   "dur": 0.18
+  },
+  {
+   "palabra": "califas",
+   "inicio": 30.06,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.48,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sultanes.",
+   "inicio": 30.58,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Y",
+   "inicio": 31.621,
+   "dur": 0.12
+  },
+  {
+   "palabra": "se",
+   "inicio": 31.741,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dice",
+   "inicio": 31.821,
+   "dur": 0.14
+  },
+  {
+   "palabra": "que",
+   "inicio": 31.961,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 32.161,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ahí,",
+   "inicio": 32.321,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 32.581,
+   "dur": 0.08
+  },
+  {
+   "palabra": "esos",
+   "inicio": 32.661,
+   "dur": 0.14
+  },
+  {
+   "palabra": "conquistadores",
+   "inicio": 32.801,
+   "dur": 0.68
+  },
+  {
+   "palabra": "del",
+   "inicio": 33.481,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sur",
+   "inicio": 33.661,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.941,
+   "dur": 0.56
+  },
+  {
+   "palabra": "España,",
+   "inicio": 34.501,
+   "dur": 0.26
+  },
+  {
+   "palabra": "le",
+   "inicio": 34.861,
+   "dur": 0.08
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 34.941,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 35.201,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 35.301,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 35.541,
+   "dur": 0.12
+  },
+  {
+   "palabra": "apodo.",
+   "inicio": 35.661,
+   "dur": 0.34
+  },
+  {
+   "palabra": "O",
+   "inicio": 36.62,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sea:",
+   "inicio": 36.76,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 37.04,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 37.38,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.54,
+   "dur": 0.12
+  },
+  {
+   "palabra": "reina",
+   "inicio": 37.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "del",
+   "inicio": 37.96,
+   "dur": 0.16
+  },
+  {
+   "palabra": "valle.",
+   "inicio": 38.12,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 39.015,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 39.655,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 39.735,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 39.835,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 40.095,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 40.295,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es:",
+   "inicio": 40.635,
+   "dur": 0.8
+  },
+  {
+   "palabra": "¿por",
+   "inicio": 41.435,
+   "dur": 0.08
+  },
+  {
+   "palabra": "qué",
+   "inicio": 41.515,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 41.655,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 41.715,
+   "dur": 0.28
+  },
+  {
+   "palabra": "le",
+   "inicio": 41.995,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 42.075,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 42.255,
+   "dur": 0.14
+  },
+  {
+   "palabra": "capital",
+   "inicio": 42.395,
+   "dur": 0.28
+  },
+  {
+   "palabra": "mundial",
+   "inicio": 42.675,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 43.055,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 43.155,
+   "dur": 0.1
+  },
+  {
+   "palabra": "salsa?",
+   "inicio": 43.255,
+   "dur": 0.2
+  }
+ ]
+}
