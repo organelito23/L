@@ -1,0 +1,837 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "En mil novecientos cincuenta y seis, seis camiones de dinamita explotaron en Cali… y dicen que de ahí nació su fiesta más grande. Hay dos versiones. La primera: el siete de agosto de ese año, los camiones explotaron cerca de la estación del ferrocarril. Fue una tragedia terrible, y muchos dicen que la Feria nació para devolverle la alegría a la ciudad. La segunda: en diciembre de mil novecientos cincuenta y siete se inauguró la Plaza de Toros, y el gobernador le encargó a Joaquín Paz Borrero armar una fiesta alrededor. Al principio la llamaban la Feria de la Caña. Hubo reinas de la caña, comparsas, cabalgata, y el primer desfile llevaba carretas de madera tiradas por bueyes. Después llegaron las casetas, la salsa, y hoy la Feria arranca cada veinticinco de diciembre con el Salsódromo. O sea: Cali se inventó su propia forma de cerrar el año, bailando. Seguime, que la próxima de Cali es: ¿quién puso un gato gigante a la orilla del río?",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mil",
+   "inicio": 0.14,
+   "dur": 0.1
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 0.24,
+   "dur": 0.52
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 0.76,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.12,
+   "dur": 0.1
+  },
+  {
+   "palabra": "seis,",
+   "inicio": 1.22,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seis",
+   "inicio": 1.92,
+   "dur": 0.18
+  },
+  {
+   "palabra": "camiones",
+   "inicio": 2.1,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.5,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dinamita",
+   "inicio": 2.66,
+   "dur": 0.4
+  },
+  {
+   "palabra": "explotaron",
+   "inicio": 3.06,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.54,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Cali…",
+   "inicio": 3.66,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.14,
+   "dur": 0.32
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 4.46,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.62,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.84,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 5.2,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nació",
+   "inicio": 5.3,
+   "dur": 0.28
+  },
+  {
+   "palabra": "su",
+   "inicio": 5.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fiesta",
+   "inicio": 5.74,
+   "dur": 0.3
+  },
+  {
+   "palabra": "más",
+   "inicio": 6.04,
+   "dur": 0.16
+  },
+  {
+   "palabra": "grande.",
+   "inicio": 6.2,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Hay",
+   "inicio": 7.15,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dos",
+   "inicio": 7.27,
+   "dur": 0.14
+  },
+  {
+   "palabra": "versiones.",
+   "inicio": 7.41,
+   "dur": 0.6
+  },
+  {
+   "palabra": "La",
+   "inicio": 8.543,
+   "dur": 0.44
+  },
+  {
+   "palabra": "primera:",
+   "inicio": 8.983,
+   "dur": 0.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.603,
+   "dur": 0.1
+  },
+  {
+   "palabra": "siete",
+   "inicio": 9.703,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.923,
+   "dur": 0.18
+  },
+  {
+   "palabra": "agosto",
+   "inicio": 10.103,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.423,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ese",
+   "inicio": 10.563,
+   "dur": 0.12
+  },
+  {
+   "palabra": "año,",
+   "inicio": 10.683,
+   "dur": 0.3
+  },
+  {
+   "palabra": "los",
+   "inicio": 11.143,
+   "dur": 0.08
+  },
+  {
+   "palabra": "camiones",
+   "inicio": 11.223,
+   "dur": 0.36
+  },
+  {
+   "palabra": "explotaron",
+   "inicio": 11.583,
+   "dur": 0.6
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 12.183,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.383,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.603,
+   "dur": 0.08
+  },
+  {
+   "palabra": "estación",
+   "inicio": 12.683,
+   "dur": 0.34
+  },
+  {
+   "palabra": "del",
+   "inicio": 13.023,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ferrocarril.",
+   "inicio": 13.163,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Fue",
+   "inicio": 14.354,
+   "dur": 0.099
+  },
+  {
+   "palabra": "una",
+   "inicio": 14.563,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tragedia",
+   "inicio": 14.588,
+   "dur": 0.227
+  },
+  {
+   "palabra": "terrible,",
+   "inicio": 14.841,
+   "dur": 0.227
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.094,
+   "dur": 0.227
+  },
+  {
+   "palabra": "muchos",
+   "inicio": 15.346,
+   "dur": 0.227
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 15.599,
+   "dur": 0.227
+  },
+  {
+   "palabra": "que",
+   "inicio": 15.852,
+   "dur": 0.227
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.105,
+   "dur": 0.227
+  },
+  {
+   "palabra": "Feria",
+   "inicio": 16.357,
+   "dur": 0.227
+  },
+  {
+   "palabra": "nació",
+   "inicio": 16.61,
+   "dur": 0.227
+  },
+  {
+   "palabra": "para",
+   "inicio": 16.863,
+   "dur": 0.227
+  },
+  {
+   "palabra": "devolverle",
+   "inicio": 17.116,
+   "dur": 0.227
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.368,
+   "dur": 0.227
+  },
+  {
+   "palabra": "alegría",
+   "inicio": 17.621,
+   "dur": 0.227
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.874,
+   "dur": 0.227
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.127,
+   "dur": 0.227
+  },
+  {
+   "palabra": "ciudad.",
+   "inicio": 18.379,
+   "dur": 0.227
+  },
+  {
+   "palabra": "La",
+   "inicio": 19.31,
+   "dur": 0.34
+  },
+  {
+   "palabra": "segunda:",
+   "inicio": 19.65,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.21,
+   "dur": 0.06
+  },
+  {
+   "palabra": "diciembre",
+   "inicio": 20.27,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.61,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mil",
+   "inicio": 20.73,
+   "dur": 0.14
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 20.87,
+   "dur": 0.44
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 21.31,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.61,
+   "dur": 0.08
+  },
+  {
+   "palabra": "siete",
+   "inicio": 21.69,
+   "dur": 0.26
+  },
+  {
+   "palabra": "se",
+   "inicio": 22.07,
+   "dur": 0.08
+  },
+  {
+   "palabra": "inauguró",
+   "inicio": 22.15,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.55,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Plaza",
+   "inicio": 22.65,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.83,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Toros,",
+   "inicio": 23.01,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.51,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.67,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gobernador",
+   "inicio": 23.75,
+   "dur": 0.44
+  },
+  {
+   "palabra": "le",
+   "inicio": 24.19,
+   "dur": 0.12
+  },
+  {
+   "palabra": "encargó",
+   "inicio": 24.31,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.63,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Joaquín",
+   "inicio": 24.71,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Paz",
+   "inicio": 25.03,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Borrero",
+   "inicio": 25.23,
+   "dur": 0.42
+  },
+  {
+   "palabra": "armar",
+   "inicio": 25.65,
+   "dur": 0.36
+  },
+  {
+   "palabra": "una",
+   "inicio": 26.01,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fiesta",
+   "inicio": 26.11,
+   "dur": 0.3
+  },
+  {
+   "palabra": "alrededor.",
+   "inicio": 26.41,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Al",
+   "inicio": 27.389,
+   "dur": 0.12
+  },
+  {
+   "palabra": "principio",
+   "inicio": 27.509,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.829,
+   "dur": 0.24
+  },
+  {
+   "palabra": "llamaban",
+   "inicio": 28.069,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.429,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Feria",
+   "inicio": 28.569,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.909,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.049,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Caña.",
+   "inicio": 29.169,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Hubo",
+   "inicio": 30.138,
+   "dur": 0.06
+  },
+  {
+   "palabra": "reinas",
+   "inicio": 30.138,
+   "dur": 0.06
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.138,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.138,
+   "dur": 0.06
+  },
+  {
+   "palabra": "caña,",
+   "inicio": 30.138,
+   "dur": 0.06
+  },
+  {
+   "palabra": "comparsas,",
+   "inicio": 30.138,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cabalgata,",
+   "inicio": 30.138,
+   "dur": 0.06
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.138,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.138,
+   "dur": 0.58
+  },
+  {
+   "palabra": "primer",
+   "inicio": 30.718,
+   "dur": 2.5
+  },
+  {
+   "palabra": "desfile",
+   "inicio": 33.218,
+   "dur": 0.46
+  },
+  {
+   "palabra": "llevaba",
+   "inicio": 33.678,
+   "dur": 0.3
+  },
+  {
+   "palabra": "carretas",
+   "inicio": 33.978,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 34.418,
+   "dur": 0.08
+  },
+  {
+   "palabra": "madera",
+   "inicio": 34.498,
+   "dur": 0.28
+  },
+  {
+   "palabra": "tiradas",
+   "inicio": 34.778,
+   "dur": 0.32
+  },
+  {
+   "palabra": "por",
+   "inicio": 35.098,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bueyes.",
+   "inicio": 35.258,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Después",
+   "inicio": 36.58,
+   "dur": 0.06
+  },
+  {
+   "palabra": "llegaron",
+   "inicio": 36.64,
+   "dur": 0.36
+  },
+  {
+   "palabra": "las",
+   "inicio": 37.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "casetas,",
+   "inicio": 37.14,
+   "dur": 0.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.9,
+   "dur": 0.08
+  },
+  {
+   "palabra": "salsa,",
+   "inicio": 37.98,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.28,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hoy",
+   "inicio": 38.66,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.74,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Feria",
+   "inicio": 38.86,
+   "dur": 0.26
+  },
+  {
+   "palabra": "arranca",
+   "inicio": 39.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "cada",
+   "inicio": 39.44,
+   "dur": 0.18
+  },
+  {
+   "palabra": "veinticinco",
+   "inicio": 39.62,
+   "dur": 0.66
+  },
+  {
+   "palabra": "de",
+   "inicio": 40.28,
+   "dur": 0.1
+  },
+  {
+   "palabra": "diciembre",
+   "inicio": 40.38,
+   "dur": 0.34
+  },
+  {
+   "palabra": "con",
+   "inicio": 40.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 40.94,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Salsódromo.",
+   "inicio": 41.06,
+   "dur": 0.48
+  },
+  {
+   "palabra": "O",
+   "inicio": 42.023,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sea:",
+   "inicio": 42.163,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 42.723,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 42.923,
+   "dur": 0.06
+  },
+  {
+   "palabra": "inventó",
+   "inicio": 42.943,
+   "dur": 0.36
+  },
+  {
+   "palabra": "su",
+   "inicio": 43.303,
+   "dur": 0.1
+  },
+  {
+   "palabra": "propia",
+   "inicio": 43.403,
+   "dur": 0.2
+  },
+  {
+   "palabra": "forma",
+   "inicio": 43.603,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 43.883,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cerrar",
+   "inicio": 44.063,
+   "dur": 0.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 44.383,
+   "dur": 0.1
+  },
+  {
+   "palabra": "año,",
+   "inicio": 44.483,
+   "dur": 0.22
+  },
+  {
+   "palabra": "bailando.",
+   "inicio": 44.903,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 45.815,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 46.475,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 46.535,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 46.635,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 46.875,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 47.055,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es:",
+   "inicio": 47.355,
+   "dur": 0.16
+  },
+  {
+   "palabra": "¿quién",
+   "inicio": 47.515,
+   "dur": 0.68
+  },
+  {
+   "palabra": "puso",
+   "inicio": 48.195,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 48.435,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gato",
+   "inicio": 48.555,
+   "dur": 0.24
+  },
+  {
+   "palabra": "gigante",
+   "inicio": 48.795,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 49.235,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 49.315,
+   "dur": 0.06
+  },
+  {
+   "palabra": "orilla",
+   "inicio": 49.355,
+   "dur": 0.24
+  },
+  {
+   "palabra": "del",
+   "inicio": 49.595,
+   "dur": 0.14
+  },
+  {
+   "palabra": "río?",
+   "inicio": 49.735,
+   "dur": 0.32
+  }
+ ]
+}
