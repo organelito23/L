@@ -1,0 +1,887 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "En Colombia encontraron un meteorito... y lo usaron de yunque. ¿Pero qué pasaría si cayera uno grande? Depende del tamaño. Todos los días caen a la Tierra unas cuarenta y ocho toneladas de material del espacio, pero casi todo se quema en el aire. Y en Colombia ya pasó: en mil ochocientos diez, en Santa Rosa de Viterbo, Boyacá, encontraron un meteorito de hierro... y lo usaron de yunque en una herrería. Hoy está en el Museo Nacional, en Bogotá. Pero si fuera como el de Rusia en dos mil trece, de unos diecisiete metros, explotaría en el aire y la onda reventaría vidrios: hubo unos mil doscientos heridos. Si fuera como el de Tunguska, tumbaría el bosque en un área casi cuatro veces más grande que todo Cali. Y si fuera como el de los dinosaurios... mejor ni pensarlo. Tranquilo: en dos mil veintidós, la NASA chocó una nave contra un asteroide y le cambió el camino. Seguime, que la próxima pregunta es: ¿qué pasaría si hicieras un hueco que atravesara la Tierra desde Cali?",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Colombia",
+   "inicio": 0.36,
+   "dur": 0.32
+  },
+  {
+   "palabra": "encontraron",
+   "inicio": 0.68,
+   "dur": 0.5
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.18,
+   "dur": 0.1
+  },
+  {
+   "palabra": "meteorito...",
+   "inicio": 1.28,
+   "dur": 0.6
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.88,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lo",
+   "inicio": 2.08,
+   "dur": 0.1
+  },
+  {
+   "palabra": "usaron",
+   "inicio": 2.18,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.44,
+   "dur": 0.08
+  },
+  {
+   "palabra": "yunque.",
+   "inicio": 2.52,
+   "dur": 0.34
+  },
+  {
+   "palabra": "¿Pero",
+   "inicio": 3.343,
+   "dur": 0.12
+  },
+  {
+   "palabra": "qué",
+   "inicio": 3.463,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 3.583,
+   "dur": 0.36
+  },
+  {
+   "palabra": "si",
+   "inicio": 3.943,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cayera",
+   "inicio": 4.103,
+   "dur": 0.32
+  },
+  {
+   "palabra": "uno",
+   "inicio": 4.423,
+   "dur": 0.12
+  },
+  {
+   "palabra": "grande?",
+   "inicio": 4.543,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Depende",
+   "inicio": 5.662,
+   "dur": 0.34
+  },
+  {
+   "palabra": "del",
+   "inicio": 6.002,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tamaño.",
+   "inicio": 6.142,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Todos",
+   "inicio": 7.045,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 7.185,
+   "dur": 0.14
+  },
+  {
+   "palabra": "días",
+   "inicio": 7.325,
+   "dur": 0.14
+  },
+  {
+   "palabra": "caen",
+   "inicio": 7.465,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.725,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.765,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 7.845,
+   "dur": 0.32
+  },
+  {
+   "palabra": "unas",
+   "inicio": 8.165,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cuarenta",
+   "inicio": 8.445,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.945,
+   "dur": 0.06
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 9.005,
+   "dur": 0.22
+  },
+  {
+   "palabra": "toneladas",
+   "inicio": 9.225,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.685,
+   "dur": 0.16
+  },
+  {
+   "palabra": "material",
+   "inicio": 9.845,
+   "dur": 0.34
+  },
+  {
+   "palabra": "del",
+   "inicio": 10.185,
+   "dur": 0.14
+  },
+  {
+   "palabra": "espacio,",
+   "inicio": 10.325,
+   "dur": 0.46
+  },
+  {
+   "palabra": "pero",
+   "inicio": 11.245,
+   "dur": 0.24
+  },
+  {
+   "palabra": "casi",
+   "inicio": 11.485,
+   "dur": 0.2
+  },
+  {
+   "palabra": "todo",
+   "inicio": 11.685,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.925,
+   "dur": 0.18
+  },
+  {
+   "palabra": "quema",
+   "inicio": 12.105,
+   "dur": 0.22
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.325,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.425,
+   "dur": 0.08
+  },
+  {
+   "palabra": "aire.",
+   "inicio": 12.505,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Y",
+   "inicio": 13.203,
+   "dur": 0.12
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.323,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Colombia",
+   "inicio": 13.443,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ya",
+   "inicio": 13.543,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pasó:",
+   "inicio": 13.763,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.663,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mil",
+   "inicio": 14.723,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ochocientos",
+   "inicio": 14.863,
+   "dur": 0.54
+  },
+  {
+   "palabra": "diez,",
+   "inicio": 15.403,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.803,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Santa",
+   "inicio": 15.823,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Rosa",
+   "inicio": 16.043,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.323,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Viterbo,",
+   "inicio": 16.523,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Boyacá,",
+   "inicio": 17.263,
+   "dur": 0.46
+  },
+  {
+   "palabra": "encontraron",
+   "inicio": 17.803,
+   "dur": 0.46
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.263,
+   "dur": 0.1
+  },
+  {
+   "palabra": "meteorito",
+   "inicio": 18.363,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.783,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hierro...",
+   "inicio": 18.903,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.403,
+   "dur": 0.44
+  },
+  {
+   "palabra": "lo",
+   "inicio": 19.843,
+   "dur": 0.08
+  },
+  {
+   "palabra": "usaron",
+   "inicio": 19.923,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.163,
+   "dur": 0.14
+  },
+  {
+   "palabra": "yunque",
+   "inicio": 20.303,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.643,
+   "dur": 0.08
+  },
+  {
+   "palabra": "una",
+   "inicio": 20.723,
+   "dur": 0.14
+  },
+  {
+   "palabra": "herrería.",
+   "inicio": 20.863,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Hoy",
+   "inicio": 21.844,
+   "dur": 0.22
+  },
+  {
+   "palabra": "está",
+   "inicio": 22.064,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.244,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.364,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Museo",
+   "inicio": 22.424,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Nacional,",
+   "inicio": 22.664,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 23.364,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Bogotá.",
+   "inicio": 23.424,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 24.401,
+   "dur": 0.16
+  },
+  {
+   "palabra": "si",
+   "inicio": 24.561,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fuera",
+   "inicio": 24.681,
+   "dur": 0.2
+  },
+  {
+   "palabra": "como",
+   "inicio": 24.881,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.121,
+   "dur": 0.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.241,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Rusia",
+   "inicio": 25.341,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.601,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dos",
+   "inicio": 25.741,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mil",
+   "inicio": 25.841,
+   "dur": 0.16
+  },
+  {
+   "palabra": "trece,",
+   "inicio": 26.001,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.501,
+   "dur": 0.06
+  },
+  {
+   "palabra": "unos",
+   "inicio": 26.541,
+   "dur": 0.12
+  },
+  {
+   "palabra": "diecisiete",
+   "inicio": 26.661,
+   "dur": 0.52
+  },
+  {
+   "palabra": "metros,",
+   "inicio": 27.181,
+   "dur": 0.34
+  },
+  {
+   "palabra": "explotaría",
+   "inicio": 27.781,
+   "dur": 0.58
+  },
+  {
+   "palabra": "en",
+   "inicio": 28.361,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.461,
+   "dur": 0.1
+  },
+  {
+   "palabra": "aire",
+   "inicio": 28.561,
+   "dur": 0.18
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.741,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.001,
+   "dur": 0.12
+  },
+  {
+   "palabra": "onda",
+   "inicio": 29.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "reventaría",
+   "inicio": 29.321,
+   "dur": 0.52
+  },
+  {
+   "palabra": "vidrios:",
+   "inicio": 29.841,
+   "dur": 0.46
+  },
+  {
+   "palabra": "hubo",
+   "inicio": 30.781,
+   "dur": 0.3
+  },
+  {
+   "palabra": "unos",
+   "inicio": 31.081,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mil",
+   "inicio": 31.201,
+   "dur": 0.24
+  },
+  {
+   "palabra": "doscientos",
+   "inicio": 31.441,
+   "dur": 0.52
+  },
+  {
+   "palabra": "heridos.",
+   "inicio": 31.961,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Si",
+   "inicio": 32.831,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fuera",
+   "inicio": 32.991,
+   "dur": 0.24
+  },
+  {
+   "palabra": "como",
+   "inicio": 33.231,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 33.451,
+   "dur": 0.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.531,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Tunguska,",
+   "inicio": 33.631,
+   "dur": 0.56
+  },
+  {
+   "palabra": "tumbaría",
+   "inicio": 34.371,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 34.751,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bosque",
+   "inicio": 34.871,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 35.291,
+   "dur": 0.46
+  },
+  {
+   "palabra": "un",
+   "inicio": 35.751,
+   "dur": 0.12
+  },
+  {
+   "palabra": "área",
+   "inicio": 35.871,
+   "dur": 0.18
+  },
+  {
+   "palabra": "casi",
+   "inicio": 36.051,
+   "dur": 0.36
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 36.411,
+   "dur": 0.3
+  },
+  {
+   "palabra": "veces",
+   "inicio": 36.711,
+   "dur": 0.32
+  },
+  {
+   "palabra": "más",
+   "inicio": 37.031,
+   "dur": 0.22
+  },
+  {
+   "palabra": "grande",
+   "inicio": 37.251,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 37.591,
+   "dur": 0.12
+  },
+  {
+   "palabra": "todo",
+   "inicio": 37.711,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Cali.",
+   "inicio": 37.931,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Y",
+   "inicio": 38.866,
+   "dur": 0.12
+  },
+  {
+   "palabra": "si",
+   "inicio": 38.986,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fuera",
+   "inicio": 39.086,
+   "dur": 0.18
+  },
+  {
+   "palabra": "como",
+   "inicio": 39.266,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 39.526,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 39.666,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 39.726,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dinosaurios...",
+   "inicio": 39.826,
+   "dur": 0.94
+  },
+  {
+   "palabra": "mejor",
+   "inicio": 40.766,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ni",
+   "inicio": 41.106,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pensarlo.",
+   "inicio": 41.326,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Tranquilo:",
+   "inicio": 42.483,
+   "dur": 0.255
+  },
+  {
+   "palabra": "en",
+   "inicio": 42.767,
+   "dur": 0.255
+  },
+  {
+   "palabra": "dos",
+   "inicio": 43.05,
+   "dur": 0.255
+  },
+  {
+   "palabra": "mil",
+   "inicio": 43.333,
+   "dur": 0.255
+  },
+  {
+   "palabra": "veintidós,",
+   "inicio": 43.617,
+   "dur": 0.255
+  },
+  {
+   "palabra": "la",
+   "inicio": 44.155,
+   "dur": 0.48
+  },
+  {
+   "palabra": "NASA",
+   "inicio": 44.635,
+   "dur": 0.48
+  },
+  {
+   "palabra": "chocó",
+   "inicio": 45.115,
+   "dur": 0.36
+  },
+  {
+   "palabra": "una",
+   "inicio": 45.475,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nave",
+   "inicio": 45.615,
+   "dur": 0.2
+  },
+  {
+   "palabra": "contra",
+   "inicio": 45.815,
+   "dur": 0.26
+  },
+  {
+   "palabra": "un",
+   "inicio": 46.075,
+   "dur": 0.18
+  },
+  {
+   "palabra": "asteroide",
+   "inicio": 46.255,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 46.755,
+   "dur": 0.18
+  },
+  {
+   "palabra": "le",
+   "inicio": 46.935,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cambió",
+   "inicio": 47.035,
+   "dur": 0.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 47.435,
+   "dur": 0.08
+  },
+  {
+   "palabra": "camino.",
+   "inicio": 47.515,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 48.531,
+   "dur": 0.5
+  },
+  {
+   "palabra": "que",
+   "inicio": 49.171,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 49.271,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 49.371,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 49.571,
+   "dur": 0.48
+  },
+  {
+   "palabra": "es:",
+   "inicio": 50.051,
+   "dur": 0.32
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 50.371,
+   "dur": 0.56
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 50.931,
+   "dur": 0.4
+  },
+  {
+   "palabra": "si",
+   "inicio": 51.331,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hicieras",
+   "inicio": 51.491,
+   "dur": 0.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 51.811,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hueco",
+   "inicio": 51.951,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 52.311,
+   "dur": 0.1
+  },
+  {
+   "palabra": "atravesara",
+   "inicio": 52.411,
+   "dur": 0.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 52.911,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 53.051,
+   "dur": 0.3
+  },
+  {
+   "palabra": "desde",
+   "inicio": 53.351,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cali?",
+   "inicio": 53.491,
+   "dur": 0.4
+  }
+ ]
+}
