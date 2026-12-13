@@ -1,0 +1,712 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Si se acabara el café en Colombia, unas quinientas cincuenta y siete mil familias que viven de cultivarlo se quedarían sin trabajo. Y no es poquito: en un año, Colombia sacó casi quince millones de sacos de café. Además, cada colombiano se toma unos dos kilos y medio de café al año. Imaginate las mañanas sin tinto: oficinas dormidas y bostezos por todo lado. Y perderíamos parte de un patrimonio: el Paisaje Cultural Cafetero, que la UNESCO declaró patrimonio de la humanidad, y que llega hasta el Valle del Cauca. ¿Y eso podría pasar? Un estudio calcula que, por el cambio climático, la tierra buena para el café en el mundo se podría reducir a la mitad. Por eso los científicos ya están buscando cafés más resistentes. Seguime, que la próxima pregunta es: ¿qué pasaría si se secara el río Cauca?",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "se",
+   "inicio": 0.14,
+   "dur": 0.1
+  },
+  {
+   "palabra": "acabara",
+   "inicio": 0.24,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.62,
+   "dur": 0.08
+  },
+  {
+   "palabra": "café",
+   "inicio": 0.7,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.88,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Colombia,",
+   "inicio": 1.02,
+   "dur": 0.4
+  },
+  {
+   "palabra": "unas",
+   "inicio": 1.58,
+   "dur": 0.1
+  },
+  {
+   "palabra": "quinientas",
+   "inicio": 1.68,
+   "dur": 0.48
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 2.16,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.58,
+   "dur": 0.06
+  },
+  {
+   "palabra": "siete",
+   "inicio": 2.64,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mil",
+   "inicio": 2.78,
+   "dur": 0.2
+  },
+  {
+   "palabra": "familias",
+   "inicio": 2.98,
+   "dur": 0.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "viven",
+   "inicio": 3.6,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.84,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cultivarlo",
+   "inicio": 3.92,
+   "dur": 0.58
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.5,
+   "dur": 0.42
+  },
+  {
+   "palabra": "quedarían",
+   "inicio": 4.92,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sin",
+   "inicio": 5.3,
+   "dur": 0.14
+  },
+  {
+   "palabra": "trabajo.",
+   "inicio": 5.44,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Y",
+   "inicio": 6.326,
+   "dur": 0.12
+  },
+  {
+   "palabra": "no",
+   "inicio": 6.446,
+   "dur": 0.1
+  },
+  {
+   "palabra": "es",
+   "inicio": 6.546,
+   "dur": 0.1
+  },
+  {
+   "palabra": "poquito:",
+   "inicio": 6.646,
+   "dur": 0.22
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.226,
+   "dur": 0.08
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.306,
+   "dur": 0.14
+  },
+  {
+   "palabra": "año,",
+   "inicio": 7.446,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Colombia",
+   "inicio": 7.686,
+   "dur": 0.32
+  },
+  {
+   "palabra": "sacó",
+   "inicio": 8.006,
+   "dur": 0.34
+  },
+  {
+   "palabra": "casi",
+   "inicio": 8.346,
+   "dur": 0.16
+  },
+  {
+   "palabra": "quince",
+   "inicio": 8.506,
+   "dur": 0.36
+  },
+  {
+   "palabra": "millones",
+   "inicio": 8.866,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.086,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sacos",
+   "inicio": 9.266,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.546,
+   "dur": 0.06
+  },
+  {
+   "palabra": "café.",
+   "inicio": 9.606,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Además,",
+   "inicio": 10.519,
+   "dur": 0.279
+  },
+  {
+   "palabra": "cada",
+   "inicio": 10.829,
+   "dur": 0.279
+  },
+  {
+   "palabra": "colombiano",
+   "inicio": 11.139,
+   "dur": 0.279
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.728,
+   "dur": 0.06
+  },
+  {
+   "palabra": "toma",
+   "inicio": 11.749,
+   "dur": 0.185
+  },
+  {
+   "palabra": "unos",
+   "inicio": 11.954,
+   "dur": 0.185
+  },
+  {
+   "palabra": "dos",
+   "inicio": 12.16,
+   "dur": 0.185
+  },
+  {
+   "palabra": "kilos",
+   "inicio": 12.365,
+   "dur": 0.185
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.57,
+   "dur": 0.185
+  },
+  {
+   "palabra": "medio",
+   "inicio": 12.776,
+   "dur": 0.185
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.981,
+   "dur": 0.185
+  },
+  {
+   "palabra": "café",
+   "inicio": 13.186,
+   "dur": 0.185
+  },
+  {
+   "palabra": "al",
+   "inicio": 13.392,
+   "dur": 0.185
+  },
+  {
+   "palabra": "año.",
+   "inicio": 13.597,
+   "dur": 0.185
+  },
+  {
+   "palabra": "Imaginate",
+   "inicio": 14.437,
+   "dur": 0.48
+  },
+  {
+   "palabra": "las",
+   "inicio": 14.917,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mañanas",
+   "inicio": 15.037,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sin",
+   "inicio": 15.377,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tinto:",
+   "inicio": 15.557,
+   "dur": 0.42
+  },
+  {
+   "palabra": "oficinas",
+   "inicio": 16.137,
+   "dur": 0.32
+  },
+  {
+   "palabra": "dormidas",
+   "inicio": 16.457,
+   "dur": 0.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.017,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bostezos",
+   "inicio": 17.177,
+   "dur": 0.34
+  },
+  {
+   "palabra": "por",
+   "inicio": 17.517,
+   "dur": 0.18
+  },
+  {
+   "palabra": "todo",
+   "inicio": 17.697,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lado.",
+   "inicio": 17.877,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.772,
+   "dur": 0.14
+  },
+  {
+   "palabra": "perderíamos",
+   "inicio": 18.912,
+   "dur": 0.52
+  },
+  {
+   "palabra": "parte",
+   "inicio": 19.432,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.832,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 19.992,
+   "dur": 0.06
+  },
+  {
+   "palabra": "patrimonio:",
+   "inicio": 20.052,
+   "dur": 0.88
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.992,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Paisaje",
+   "inicio": 21.112,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Cultural",
+   "inicio": 21.492,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Cafetero,",
+   "inicio": 21.812,
+   "dur": 0.64
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.732,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.072,
+   "dur": 0.12
+  },
+  {
+   "palabra": "UNESCO",
+   "inicio": 23.192,
+   "dur": 0.36
+  },
+  {
+   "palabra": "declaró",
+   "inicio": 23.552,
+   "dur": 0.44
+  },
+  {
+   "palabra": "patrimonio",
+   "inicio": 23.992,
+   "dur": 0.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.552,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.632,
+   "dur": 0.08
+  },
+  {
+   "palabra": "humanidad,",
+   "inicio": 24.712,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.372,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.412,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llega",
+   "inicio": 25.532,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 25.752,
+   "dur": 0.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.072,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Valle",
+   "inicio": 26.192,
+   "dur": 0.18
+  },
+  {
+   "palabra": "del",
+   "inicio": 26.372,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cauca.",
+   "inicio": 26.512,
+   "dur": 0.34
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 27.393,
+   "dur": 0.12
+  },
+  {
+   "palabra": "eso",
+   "inicio": 27.513,
+   "dur": 0.1
+  },
+  {
+   "palabra": "podría",
+   "inicio": 27.613,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pasar?",
+   "inicio": 27.853,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Un",
+   "inicio": 28.84,
+   "dur": 0.14
+  },
+  {
+   "palabra": "estudio",
+   "inicio": 28.98,
+   "dur": 0.2
+  },
+  {
+   "palabra": "calcula",
+   "inicio": 29.18,
+   "dur": 0.5
+  },
+  {
+   "palabra": "que,",
+   "inicio": 29.68,
+   "dur": 0.14
+  },
+  {
+   "palabra": "por",
+   "inicio": 30.02,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cambio",
+   "inicio": 30.26,
+   "dur": 0.24
+  },
+  {
+   "palabra": "climático,",
+   "inicio": 30.5,
+   "dur": 0.56
+  },
+  {
+   "palabra": "la",
+   "inicio": 31.18,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tierra",
+   "inicio": 31.24,
+   "dur": 0.26
+  },
+  {
+   "palabra": "buena",
+   "inicio": 31.5,
+   "dur": 0.32
+  },
+  {
+   "palabra": "para",
+   "inicio": 31.82,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 32.04,
+   "dur": 0.16
+  },
+  {
+   "palabra": "café",
+   "inicio": 32.2,
+   "dur": 0.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 32.52,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 32.64,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mundo",
+   "inicio": 32.74,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 33.02,
+   "dur": 0.22
+  },
+  {
+   "palabra": "podría",
+   "inicio": 33.24,
+   "dur": 0.32
+  },
+  {
+   "palabra": "reducir",
+   "inicio": 33.56,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 34.08,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.18,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mitad.",
+   "inicio": 34.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Por",
+   "inicio": 35.101,
+   "dur": 0.36
+  },
+  {
+   "palabra": "eso",
+   "inicio": 35.461,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 35.621,
+   "dur": 0.14
+  },
+  {
+   "palabra": "científicos",
+   "inicio": 35.761,
+   "dur": 0.52
+  },
+  {
+   "palabra": "ya",
+   "inicio": 36.281,
+   "dur": 0.08
+  },
+  {
+   "palabra": "están",
+   "inicio": 36.361,
+   "dur": 0.14
+  },
+  {
+   "palabra": "buscando",
+   "inicio": 36.501,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cafés",
+   "inicio": 36.781,
+   "dur": 0.48
+  },
+  {
+   "palabra": "más",
+   "inicio": 37.261,
+   "dur": 0.16
+  },
+  {
+   "palabra": "resistentes.",
+   "inicio": 37.421,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 38.7,
+   "dur": 0.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 39.34,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 39.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 39.54,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 39.74,
+   "dur": 0.5
+  },
+  {
+   "palabra": "es:",
+   "inicio": 40.24,
+   "dur": 0.34
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 40.58,
+   "dur": 0.62
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 41.2,
+   "dur": 0.46
+  },
+  {
+   "palabra": "si",
+   "inicio": 41.66,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 41.86,
+   "dur": 0.14
+  },
+  {
+   "palabra": "secara",
+   "inicio": 42.0,
+   "dur": 0.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 42.52,
+   "dur": 0.3
+  },
+  {
+   "palabra": "río",
+   "inicio": 42.82,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Cauca?",
+   "inicio": 43.08,
+   "dur": 0.46
+  }
+ ]
+}
