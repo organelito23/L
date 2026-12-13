@@ -1,0 +1,607 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "El rey del currulao trabajaba manejando un tren… y hoy su nombre es el de un festival gigante. Es el Petronio Álvarez, el festival de música del Pacífico más importante, y se hace en Cali. Pero, ¿quién era Petronio? Un músico de Buenaventura, que trabajó como maquinista de tren, y compuso Mi Buenaventura. Le decían el rey del currulao. El festival empezó en mil novecientos noventa y siete, en el teatro Los Cristales. Ahí compiten grupos de marimba, de chirimía, de violines caucanos y de música libre. Y ojo: la música de marimba del Pacífico es patrimonio de la humanidad. O sea: en agosto, Cali suena a Pacífico. Seguime, que la próxima de Cali es: ¿de dónde salió el pandebono?",
+ "palabras": [
+  {
+   "palabra": "El",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "rey",
+   "inicio": 0.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "del",
+   "inicio": 0.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "currulao",
+   "inicio": 0.64,
+   "dur": 0.46
+  },
+  {
+   "palabra": "trabajaba",
+   "inicio": 1.1,
+   "dur": 0.4
+  },
+  {
+   "palabra": "manejando",
+   "inicio": 1.5,
+   "dur": 0.48
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.98,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tren…",
+   "inicio": 2.08,
+   "dur": 0.58
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.66,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hoy",
+   "inicio": 2.92,
+   "dur": 0.1
+  },
+  {
+   "palabra": "su",
+   "inicio": 3.02,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nombre",
+   "inicio": 3.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 3.42,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.68,
+   "dur": 0.1
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.78,
+   "dur": 0.1
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.88,
+   "dur": 0.06
+  },
+  {
+   "palabra": "festival",
+   "inicio": 3.94,
+   "dur": 0.28
+  },
+  {
+   "palabra": "gigante.",
+   "inicio": 4.22,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Es",
+   "inicio": 5.381,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.381,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Petronio",
+   "inicio": 5.381,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Álvarez,",
+   "inicio": 5.381,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.381,
+   "dur": 0.22
+  },
+  {
+   "palabra": "festival",
+   "inicio": 5.601,
+   "dur": 0.76
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.361,
+   "dur": 1.18
+  },
+  {
+   "palabra": "música",
+   "inicio": 7.541,
+   "dur": 0.34
+  },
+  {
+   "palabra": "del",
+   "inicio": 7.881,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Pacífico",
+   "inicio": 8.041,
+   "dur": 0.6
+  },
+  {
+   "palabra": "más",
+   "inicio": 8.641,
+   "dur": 0.2
+  },
+  {
+   "palabra": "importante,",
+   "inicio": 8.841,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.881,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 9.941,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hace",
+   "inicio": 10.021,
+   "dur": 0.12
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.141,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali.",
+   "inicio": 10.241,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Pero,",
+   "inicio": 11.085,
+   "dur": 0.16
+  },
+  {
+   "palabra": "¿quién",
+   "inicio": 11.365,
+   "dur": 0.26
+  },
+  {
+   "palabra": "era",
+   "inicio": 11.625,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Petronio?",
+   "inicio": 11.745,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Un",
+   "inicio": 12.845,
+   "dur": 0.14
+  },
+  {
+   "palabra": "músico",
+   "inicio": 12.985,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.285,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Buenaventura,",
+   "inicio": 13.365,
+   "dur": 0.64
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.365,
+   "dur": 0.06
+  },
+  {
+   "palabra": "trabajó",
+   "inicio": 14.425,
+   "dur": 0.36
+  },
+  {
+   "palabra": "como",
+   "inicio": 14.785,
+   "dur": 0.12
+  },
+  {
+   "palabra": "maquinista",
+   "inicio": 14.905,
+   "dur": 0.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.405,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tren,",
+   "inicio": 15.505,
+   "dur": 0.22
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.225,
+   "dur": 0.06
+  },
+  {
+   "palabra": "compuso",
+   "inicio": 16.285,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Mi",
+   "inicio": 16.665,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Buenaventura.",
+   "inicio": 16.785,
+   "dur": 0.64
+  },
+  {
+   "palabra": "Le",
+   "inicio": 17.957,
+   "dur": 0.18
+  },
+  {
+   "palabra": "decían",
+   "inicio": 18.137,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.417,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rey",
+   "inicio": 18.537,
+   "dur": 0.22
+  },
+  {
+   "palabra": "del",
+   "inicio": 18.757,
+   "dur": 0.1
+  },
+  {
+   "palabra": "currulao.",
+   "inicio": 18.857,
+   "dur": 0.48
+  },
+  {
+   "palabra": "El",
+   "inicio": 19.824,
+   "dur": 0.48
+  },
+  {
+   "palabra": "festival",
+   "inicio": 20.304,
+   "dur": 0.32
+  },
+  {
+   "palabra": "empezó",
+   "inicio": 20.624,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.044,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mil",
+   "inicio": 21.124,
+   "dur": 0.14
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 21.264,
+   "dur": 0.56
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 21.824,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.144,
+   "dur": 0.06
+  },
+  {
+   "palabra": "siete,",
+   "inicio": 22.184,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.644,
+   "dur": 0.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.964,
+   "dur": 0.1
+  },
+  {
+   "palabra": "teatro",
+   "inicio": 23.064,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Los",
+   "inicio": 23.444,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cristales.",
+   "inicio": 23.584,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Ahí",
+   "inicio": 24.703,
+   "dur": 0.166
+  },
+  {
+   "palabra": "compiten",
+   "inicio": 24.888,
+   "dur": 0.166
+  },
+  {
+   "palabra": "grupos",
+   "inicio": 25.073,
+   "dur": 0.166
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.424,
+   "dur": 0.22
+  },
+  {
+   "palabra": "marimba,",
+   "inicio": 25.644,
+   "dur": 0.58
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.444,
+   "dur": 0.12
+  },
+  {
+   "palabra": "chirimía,",
+   "inicio": 26.564,
+   "dur": 0.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.424,
+   "dur": 0.06
+  },
+  {
+   "palabra": "violines",
+   "inicio": 27.464,
+   "dur": 0.36
+  },
+  {
+   "palabra": "caucanos",
+   "inicio": 27.824,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.364,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.584,
+   "dur": 0.08
+  },
+  {
+   "palabra": "música",
+   "inicio": 28.664,
+   "dur": 0.28
+  },
+  {
+   "palabra": "libre.",
+   "inicio": 28.944,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Y",
+   "inicio": 29.926,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ojo:",
+   "inicio": 30.206,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.686,
+   "dur": 0.06
+  },
+  {
+   "palabra": "música",
+   "inicio": 30.746,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.946,
+   "dur": 0.18
+  },
+  {
+   "palabra": "marimba",
+   "inicio": 31.126,
+   "dur": 0.32
+  },
+  {
+   "palabra": "del",
+   "inicio": 31.446,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Pacífico",
+   "inicio": 31.546,
+   "dur": 0.46
+  },
+  {
+   "palabra": "es",
+   "inicio": 32.006,
+   "dur": 0.06
+  },
+  {
+   "palabra": "patrimonio",
+   "inicio": 32.066,
+   "dur": 0.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 32.666,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.746,
+   "dur": 0.08
+  },
+  {
+   "palabra": "humanidad.",
+   "inicio": 32.826,
+   "dur": 0.38
+  },
+  {
+   "palabra": "O",
+   "inicio": 33.765,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sea:",
+   "inicio": 33.925,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 34.265,
+   "dur": 0.06
+  },
+  {
+   "palabra": "agosto,",
+   "inicio": 34.325,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 34.745,
+   "dur": 0.2
+  },
+  {
+   "palabra": "suena",
+   "inicio": 34.945,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 35.125,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Pacífico.",
+   "inicio": 35.185,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 36.036,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 36.676,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.756,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 36.856,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 37.056,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 37.256,
+   "dur": 0.32
+  },
+  {
+   "palabra": "es:",
+   "inicio": 37.576,
+   "dur": 0.18
+  },
+  {
+   "palabra": "¿de",
+   "inicio": 37.756,
+   "dur": 0.42
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 38.176,
+   "dur": 0.1
+  },
+  {
+   "palabra": "salió",
+   "inicio": 38.276,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 38.576,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pandebono?",
+   "inicio": 38.656,
+   "dur": 0.54
+  }
+ ]
+}
