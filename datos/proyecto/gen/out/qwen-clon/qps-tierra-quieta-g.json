@@ -1,0 +1,652 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Ahora mismo, aquí en Colombia, cerquita de la línea del ecuador, vas a unos mil seiscientos kilómetros por hora... y ni lo sentís. Si la Tierra frenara de golpe, vos no frenarías. Vos, el agua, el aire, las casas: todo seguiría a esa velocidad, como cuando un bus frena en seco, pero mil veces peor. Los únicos medio a salvo serían los de los polos, que casi no giran. Y si frenara despacito, igual sería rarísimo: el día duraría seis meses, y la noche otros seis. Los océanos se irían para los polos, y en toda la mitad del planeta saldría un continente gigante. Tranquilo: los científicos dicen que no hay ninguna fuerza natural que pueda frenarla. Seguime, que la próxima pregunta es: ¿qué pasaría si la Luna desapareciera?",
+ "palabras": [
+  {
+   "palabra": "Ahora",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mismo,",
+   "inicio": 0.2,
+   "dur": 0.28
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 0.64,
+   "dur": 0.14
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.78,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Colombia,",
+   "inicio": 0.88,
+   "dur": 0.4
+  },
+  {
+   "palabra": "cerquita",
+   "inicio": 1.5,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.84,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.94,
+   "dur": 0.08
+  },
+  {
+   "palabra": "línea",
+   "inicio": 2.02,
+   "dur": 0.18
+  },
+  {
+   "palabra": "del",
+   "inicio": 2.2,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ecuador,",
+   "inicio": 2.34,
+   "dur": 0.46
+  },
+  {
+   "palabra": "vas",
+   "inicio": 3.08,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.22,
+   "dur": 0.08
+  },
+  {
+   "palabra": "unos",
+   "inicio": 3.3,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mil",
+   "inicio": 3.42,
+   "dur": 0.26
+  },
+  {
+   "palabra": "seiscientos",
+   "inicio": 3.68,
+   "dur": 0.56
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 4.24,
+   "dur": 0.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 4.6,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hora...",
+   "inicio": 4.88,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.18,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ni",
+   "inicio": 5.36,
+   "dur": 0.06
+  },
+  {
+   "palabra": "lo",
+   "inicio": 5.42,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sentís.",
+   "inicio": 5.56,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Si",
+   "inicio": 6.513,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.633,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 6.753,
+   "dur": 0.2
+  },
+  {
+   "palabra": "frenara",
+   "inicio": 6.953,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.293,
+   "dur": 0.08
+  },
+  {
+   "palabra": "golpe,",
+   "inicio": 7.373,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vos",
+   "inicio": 7.873,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.113,
+   "dur": 0.18
+  },
+  {
+   "palabra": "frenarías.",
+   "inicio": 8.293,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 9.359,
+   "dur": 0.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.978,
+   "dur": 0.1
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 10.079,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.478,
+   "dur": 0.08
+  },
+  {
+   "palabra": "aire,",
+   "inicio": 10.558,
+   "dur": 0.2
+  },
+  {
+   "palabra": "las",
+   "inicio": 11.019,
+   "dur": 0.06
+  },
+  {
+   "palabra": "casas:",
+   "inicio": 11.079,
+   "dur": 0.44
+  },
+  {
+   "palabra": "todo",
+   "inicio": 11.919,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seguiría",
+   "inicio": 12.199,
+   "dur": 0.6
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.798,
+   "dur": 0.12
+  },
+  {
+   "palabra": "esa",
+   "inicio": 12.919,
+   "dur": 0.12
+  },
+  {
+   "palabra": "velocidad,",
+   "inicio": 13.038,
+   "dur": 0.48
+  },
+  {
+   "palabra": "como",
+   "inicio": 13.519,
+   "dur": 0.36
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 13.878,
+   "dur": 0.26
+  },
+  {
+   "palabra": "un",
+   "inicio": 14.138,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bus",
+   "inicio": 14.318,
+   "dur": 0.16
+  },
+  {
+   "palabra": "frena",
+   "inicio": 14.478,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.859,
+   "dur": 0.12
+  },
+  {
+   "palabra": "seco,",
+   "inicio": 14.978,
+   "dur": 0.46
+  },
+  {
+   "palabra": "pero",
+   "inicio": 15.579,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mil",
+   "inicio": 15.599,
+   "dur": 0.18
+  },
+  {
+   "palabra": "veces",
+   "inicio": 15.779,
+   "dur": 0.24
+  },
+  {
+   "palabra": "peor.",
+   "inicio": 16.019,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Los",
+   "inicio": 16.98,
+   "dur": 0.14
+  },
+  {
+   "palabra": "únicos",
+   "inicio": 17.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "medio",
+   "inicio": 17.44,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.66,
+   "dur": 0.14
+  },
+  {
+   "palabra": "salvo",
+   "inicio": 17.8,
+   "dur": 0.32
+  },
+  {
+   "palabra": "serían",
+   "inicio": 18.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.4,
+   "dur": 0.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.48,
+   "dur": 0.1
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.58,
+   "dur": 0.12
+  },
+  {
+   "palabra": "polos,",
+   "inicio": 18.7,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.2,
+   "dur": 0.38
+  },
+  {
+   "palabra": "casi",
+   "inicio": 19.58,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.82,
+   "dur": 0.18
+  },
+  {
+   "palabra": "giran.",
+   "inicio": 20.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20.943,
+   "dur": 0.16
+  },
+  {
+   "palabra": "si",
+   "inicio": 21.103,
+   "dur": 0.06
+  },
+  {
+   "palabra": "frenara",
+   "inicio": 21.163,
+   "dur": 0.4
+  },
+  {
+   "palabra": "despacito,",
+   "inicio": 21.563,
+   "dur": 0.6
+  },
+  {
+   "palabra": "igual",
+   "inicio": 22.263,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sería",
+   "inicio": 22.423,
+   "dur": 0.38
+  },
+  {
+   "palabra": "rarísimo:",
+   "inicio": 22.803,
+   "dur": 0.84
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.103,
+   "dur": 0.2
+  },
+  {
+   "palabra": "día",
+   "inicio": 24.303,
+   "dur": 0.18
+  },
+  {
+   "palabra": "duraría",
+   "inicio": 24.483,
+   "dur": 0.48
+  },
+  {
+   "palabra": "seis",
+   "inicio": 24.963,
+   "dur": 0.42
+  },
+  {
+   "palabra": "meses,",
+   "inicio": 25.383,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.163,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.223,
+   "dur": 0.16
+  },
+  {
+   "palabra": "noche",
+   "inicio": 26.383,
+   "dur": 0.22
+  },
+  {
+   "palabra": "otros",
+   "inicio": 26.603,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seis.",
+   "inicio": 26.883,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Los",
+   "inicio": 27.977,
+   "dur": 0.12
+  },
+  {
+   "palabra": "océanos",
+   "inicio": 28.097,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 28.477,
+   "dur": 0.14
+  },
+  {
+   "palabra": "irían",
+   "inicio": 28.617,
+   "dur": 0.2
+  },
+  {
+   "palabra": "para",
+   "inicio": 28.817,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 28.957,
+   "dur": 0.14
+  },
+  {
+   "palabra": "polos,",
+   "inicio": 29.097,
+   "dur": 0.6
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.697,
+   "dur": 0.12
+  },
+  {
+   "palabra": "en",
+   "inicio": 29.817,
+   "dur": 0.1
+  },
+  {
+   "palabra": "toda",
+   "inicio": 29.917,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.037,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mitad",
+   "inicio": 30.177,
+   "dur": 0.18
+  },
+  {
+   "palabra": "del",
+   "inicio": 30.357,
+   "dur": 0.2
+  },
+  {
+   "palabra": "planeta",
+   "inicio": 30.557,
+   "dur": 0.28
+  },
+  {
+   "palabra": "saldría",
+   "inicio": 30.837,
+   "dur": 0.68
+  },
+  {
+   "palabra": "un",
+   "inicio": 31.517,
+   "dur": 0.08
+  },
+  {
+   "palabra": "continente",
+   "inicio": 31.597,
+   "dur": 0.5
+  },
+  {
+   "palabra": "gigante.",
+   "inicio": 32.097,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Tranquilo:",
+   "inicio": 33.075,
+   "dur": 0.5
+  },
+  {
+   "palabra": "los",
+   "inicio": 33.935,
+   "dur": 0.14
+  },
+  {
+   "palabra": "científicos",
+   "inicio": 34.075,
+   "dur": 0.6
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 34.675,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 34.855,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 35.035,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hay",
+   "inicio": 35.155,
+   "dur": 0.06
+  },
+  {
+   "palabra": "ninguna",
+   "inicio": 35.215,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fuerza",
+   "inicio": 35.495,
+   "dur": 0.28
+  },
+  {
+   "palabra": "natural",
+   "inicio": 35.775,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 36.235,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pueda",
+   "inicio": 36.375,
+   "dur": 0.2
+  },
+  {
+   "palabra": "frenarla.",
+   "inicio": 36.575,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 37.668,
+   "dur": 0.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 38.308,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.388,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 38.508,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 38.748,
+   "dur": 0.56
+  },
+  {
+   "palabra": "es:",
+   "inicio": 39.308,
+   "dur": 0.26
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 39.568,
+   "dur": 0.6
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 40.168,
+   "dur": 0.4
+  },
+  {
+   "palabra": "si",
+   "inicio": 40.568,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 40.768,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Luna",
+   "inicio": 40.908,
+   "dur": 0.18
+  },
+  {
+   "palabra": "desapareciera?",
+   "inicio": 41.088,
+   "dur": 0.68
+  }
+ ]
+}
