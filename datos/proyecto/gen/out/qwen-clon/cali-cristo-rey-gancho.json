@@ -1,0 +1,752 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Hay un Cristo de cuatrocientas sesenta y cuatro toneladas cuidando una ciudad entera. Es el Cristo Rey de Cali. Está en el cerro de Los Cristales, y mide veintiséis metros, contando el pedestal. Lo inauguraron en mil novecientos cincuenta y tres. La idea fue de un sacerdote jesuita, el padre José María Arteaga, para recordar los cincuenta años de paz después de la Guerra de los Mil Días. Lo hicieron dos hermanos italianos, los Tazzioli, con hierro y concreto. Pesa cuatrocientas sesenta y cuatro toneladas, y de mano a mano mide veintiún metros. Y ojo: el Cristo de Río de Janeiro es más alto, pero al de Cali también le llueven visitas: solo en el dos mil veinticinco, más de doscientas sesenta mil personas subieron a verlo. O sea: Cali vive con un abrazo gigante encima. Seguime, que la próxima de Cali es: ¿cómo nació la Feria de Cali?",
+ "palabras": [
+  {
+   "palabra": "Hay",
+   "inicio": 0.007,
+   "dur": 0.06
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.073,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Cristo",
+   "inicio": 0.2,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.52,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cuatrocientas",
+   "inicio": 0.72,
+   "dur": 0.56
+  },
+  {
+   "palabra": "sesenta",
+   "inicio": 1.28,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.6,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 1.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "toneladas",
+   "inicio": 1.82,
+   "dur": 0.58
+  },
+  {
+   "palabra": "cuidando",
+   "inicio": 2.4,
+   "dur": 0.42
+  },
+  {
+   "palabra": "una",
+   "inicio": 2.82,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ciudad",
+   "inicio": 2.94,
+   "dur": 0.18
+  },
+  {
+   "palabra": "entera.",
+   "inicio": 3.12,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Es",
+   "inicio": 4.03,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.19,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Cristo",
+   "inicio": 4.31,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Rey",
+   "inicio": 4.59,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.83,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Cali.",
+   "inicio": 4.99,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Está",
+   "inicio": 5.947,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.147,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.247,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cerro",
+   "inicio": 6.327,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.547,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Los",
+   "inicio": 6.587,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Cristales,",
+   "inicio": 6.667,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.427,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mide",
+   "inicio": 7.487,
+   "dur": 0.2
+  },
+  {
+   "palabra": "veintiséis",
+   "inicio": 7.687,
+   "dur": 0.44
+  },
+  {
+   "palabra": "metros,",
+   "inicio": 8.127,
+   "dur": 0.28
+  },
+  {
+   "palabra": "contando",
+   "inicio": 8.487,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.867,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pedestal.",
+   "inicio": 8.947,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 9.939,
+   "dur": 0.12
+  },
+  {
+   "palabra": "inauguraron",
+   "inicio": 10.059,
+   "dur": 0.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.659,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mil",
+   "inicio": 10.879,
+   "dur": 0.16
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 11.039,
+   "dur": 0.52
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 11.559,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.919,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tres.",
+   "inicio": 11.979,
+   "dur": 0.16
+  },
+  {
+   "palabra": "La",
+   "inicio": 12.764,
+   "dur": 0.48
+  },
+  {
+   "palabra": "idea",
+   "inicio": 13.244,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fue",
+   "inicio": 13.404,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.684,
+   "dur": 0.1
+  },
+  {
+   "palabra": "un",
+   "inicio": 13.784,
+   "dur": 0.06
+  },
+  {
+   "palabra": "sacerdote",
+   "inicio": 13.844,
+   "dur": 0.44
+  },
+  {
+   "palabra": "jesuita,",
+   "inicio": 14.284,
+   "dur": 0.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.984,
+   "dur": 0.06
+  },
+  {
+   "palabra": "padre",
+   "inicio": 15.004,
+   "dur": 0.22
+  },
+  {
+   "palabra": "José",
+   "inicio": 15.224,
+   "dur": 0.18
+  },
+  {
+   "palabra": "María",
+   "inicio": 15.404,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Arteaga,",
+   "inicio": 15.664,
+   "dur": 0.5
+  },
+  {
+   "palabra": "para",
+   "inicio": 16.704,
+   "dur": 0.14
+  },
+  {
+   "palabra": "recordar",
+   "inicio": 16.844,
+   "dur": 0.44
+  },
+  {
+   "palabra": "los",
+   "inicio": 17.284,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 17.384,
+   "dur": 0.38
+  },
+  {
+   "palabra": "años",
+   "inicio": 17.764,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.964,
+   "dur": 0.12
+  },
+  {
+   "palabra": "paz",
+   "inicio": 18.084,
+   "dur": 0.2
+  },
+  {
+   "palabra": "después",
+   "inicio": 18.284,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.524,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.684,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Guerra",
+   "inicio": 18.784,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.924,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 19.064,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Mil",
+   "inicio": 19.124,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Días.",
+   "inicio": 19.264,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 20.186,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hicieron",
+   "inicio": 20.306,
+   "dur": 0.3
+  },
+  {
+   "palabra": "dos",
+   "inicio": 20.606,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hermanos",
+   "inicio": 20.926,
+   "dur": 0.44
+  },
+  {
+   "palabra": "italianos,",
+   "inicio": 21.366,
+   "dur": 0.58
+  },
+  {
+   "palabra": "los",
+   "inicio": 22.026,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Tazzioli,",
+   "inicio": 22.126,
+   "dur": 0.52
+  },
+  {
+   "palabra": "con",
+   "inicio": 23.026,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hierro",
+   "inicio": 23.146,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.566,
+   "dur": 0.06
+  },
+  {
+   "palabra": "concreto.",
+   "inicio": 23.626,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Pesa",
+   "inicio": 24.76,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cuatrocientas",
+   "inicio": 24.98,
+   "dur": 0.52
+  },
+  {
+   "palabra": "sesenta",
+   "inicio": 25.5,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.86,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 25.92,
+   "dur": 0.14
+  },
+  {
+   "palabra": "toneladas,",
+   "inicio": 26.06,
+   "dur": 0.58
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.84,
+   "dur": 0.06
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.88,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mano",
+   "inicio": 26.96,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 27.12,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mano",
+   "inicio": 27.2,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mide",
+   "inicio": 27.4,
+   "dur": 0.28
+  },
+  {
+   "palabra": "veintiún",
+   "inicio": 27.68,
+   "dur": 0.42
+  },
+  {
+   "palabra": "metros.",
+   "inicio": 28.1,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 28.949,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ojo:",
+   "inicio": 29.129,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.029,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Cristo",
+   "inicio": 30.109,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.369,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Río",
+   "inicio": 30.529,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.669,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Janeiro",
+   "inicio": 30.769,
+   "dur": 0.16
+  },
+  {
+   "palabra": "es",
+   "inicio": 30.929,
+   "dur": 0.2
+  },
+  {
+   "palabra": "más",
+   "inicio": 31.129,
+   "dur": 0.1
+  },
+  {
+   "palabra": "alto,",
+   "inicio": 31.229,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pero",
+   "inicio": 31.729,
+   "dur": 0.06
+  },
+  {
+   "palabra": "al",
+   "inicio": 31.749,
+   "dur": 0.1
+  },
+  {
+   "palabra": "de",
+   "inicio": 31.849,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 31.949,
+   "dur": 0.28
+  },
+  {
+   "palabra": "también",
+   "inicio": 32.229,
+   "dur": 0.2
+  },
+  {
+   "palabra": "le",
+   "inicio": 32.429,
+   "dur": 0.16
+  },
+  {
+   "palabra": "llueven",
+   "inicio": 32.589,
+   "dur": 0.26
+  },
+  {
+   "palabra": "visitas:",
+   "inicio": 32.849,
+   "dur": 0.58
+  },
+  {
+   "palabra": "solo",
+   "inicio": 33.609,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 33.869,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 34.029,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dos",
+   "inicio": 34.109,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mil",
+   "inicio": 34.249,
+   "dur": 0.18
+  },
+  {
+   "palabra": "veinticinco,",
+   "inicio": 34.429,
+   "dur": 0.68
+  },
+  {
+   "palabra": "más",
+   "inicio": 35.409,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 35.549,
+   "dur": 0.16
+  },
+  {
+   "palabra": "doscientas",
+   "inicio": 35.709,
+   "dur": 0.42
+  },
+  {
+   "palabra": "sesenta",
+   "inicio": 36.129,
+   "dur": 0.38
+  },
+  {
+   "palabra": "mil",
+   "inicio": 36.509,
+   "dur": 0.18
+  },
+  {
+   "palabra": "personas",
+   "inicio": 36.689,
+   "dur": 0.44
+  },
+  {
+   "palabra": "subieron",
+   "inicio": 37.129,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 37.529,
+   "dur": 0.12
+  },
+  {
+   "palabra": "verlo.",
+   "inicio": 37.649,
+   "dur": 0.36
+  },
+  {
+   "palabra": "O",
+   "inicio": 38.553,
+   "dur": 0.06
+  },
+  {
+   "palabra": "sea:",
+   "inicio": 38.553,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 38.553,
+   "dur": 0.94
+  },
+  {
+   "palabra": "vive",
+   "inicio": 39.493,
+   "dur": 0.16
+  },
+  {
+   "palabra": "con",
+   "inicio": 39.653,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 39.893,
+   "dur": 0.12
+  },
+  {
+   "palabra": "abrazo",
+   "inicio": 40.013,
+   "dur": 0.38
+  },
+  {
+   "palabra": "gigante",
+   "inicio": 40.393,
+   "dur": 0.42
+  },
+  {
+   "palabra": "encima.",
+   "inicio": 40.813,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 41.864,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 42.484,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 42.584,
+   "dur": 0.08
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 42.664,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 42.884,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 43.064,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es:",
+   "inicio": 43.364,
+   "dur": 0.2
+  },
+  {
+   "palabra": "¿cómo",
+   "inicio": 43.564,
+   "dur": 0.56
+  },
+  {
+   "palabra": "nació",
+   "inicio": 44.124,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 44.464,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Feria",
+   "inicio": 44.584,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 44.884,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Cali?",
+   "inicio": 44.964,
+   "dur": 0.32
+  }
+ ]
+}
