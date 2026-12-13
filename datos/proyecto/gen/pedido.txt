@@ -1,3 +1,3 @@
 # una línea por motor: motor: guion1, guion2
-qwen-clon: cali-capital-salsa-gancho, cali-cholado-gancho, cali-cristo-rey-gancho, cali-ermita-gancho, cali-feria-gancho, cali-gato-novias-gancho, cali-jovita-gancho, cali-pandebono-gancho, cali-petronio-gancho, cali-sucursal-cielo-gancho, cali-sultana-valle-gancho, cali-tres-cruces-gancho, cali-un-dia-gancho
-# 1797204001
+qwen-calena: leyenda-el-cura-sin-cabeza-g, leyenda-el-duende-g, leyenda-el-hombre-caiman-g, leyenda-el-pollo-maligno-g, leyenda-el-sombreron-g, leyenda-juan-machete-g, leyenda-la-candileja-g, leyenda-la-madre-de-agua-g, leyenda-la-muelona-g
+qwen-clon: qps-cafe-g, qps-chicle-g, qps-hielo-g, qps-hueco-negro-g, qps-hueco-tierra-g, qps-humanos-g, qps-meteorito-g, qps-rayo-g, qps-rio-cauca-g, qps-sin-agua-g, qps-sin-dormir-g, qps-sin-luna-g, qps-sin-traje-g, qps-sol-g, qps-tierra-quieta-g, qps-zancudos-g
