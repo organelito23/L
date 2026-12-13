@@ -1,0 +1,697 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Cuentan que un DJ aceleró los discos… y una ciudad entera aprendió a bailar salsa más rápido. Ojo: la salsa no nació en Cali. Nació entre Cuba, Puerto Rico y Nueva York. Pero en mil novecientos sesenta y ocho, Richie Ray y Bobby Cruz tocaron en Cali, y la ciudad se enloqueció. Y aquí viene lo bueno: cuentan que los discos llegaban a treinta y tres revoluciones, y un DJ caleño los puso a cuarenta y cinco. ¡Más rápido! Por eso el caleño baila con los pies a mil. Hoy Cali tiene más de cien escuelas de salsa, y la salsa caleña es patrimonio cultural de toda Colombia. Como dice la canción: no sé dónde nació la salsa, pero sé dónde vive. Seguime, que la próxima de Cali es: ¿cuál es la historia de la Ermita de Cali?",
+ "palabras": [
+  {
+   "palabra": "Cuentan",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.54,
+   "dur": 0.12
+  },
+  {
+   "palabra": "DJ",
+   "inicio": 0.66,
+   "dur": 0.24
+  },
+  {
+   "palabra": "aceleró",
+   "inicio": 0.9,
+   "dur": 0.64
+  },
+  {
+   "palabra": "los",
+   "inicio": 1.54,
+   "dur": 0.14
+  },
+  {
+   "palabra": "discos…",
+   "inicio": 1.68,
+   "dur": 0.74
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.42,
+   "dur": 0.54
+  },
+  {
+   "palabra": "una",
+   "inicio": 2.96,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ciudad",
+   "inicio": 3.08,
+   "dur": 0.16
+  },
+  {
+   "palabra": "entera",
+   "inicio": 3.24,
+   "dur": 0.4
+  },
+  {
+   "palabra": "aprendió",
+   "inicio": 3.64,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.1,
+   "dur": 0.08
+  },
+  {
+   "palabra": "bailar",
+   "inicio": 4.18,
+   "dur": 0.38
+  },
+  {
+   "palabra": "salsa",
+   "inicio": 4.56,
+   "dur": 0.18
+  },
+  {
+   "palabra": "más",
+   "inicio": 4.74,
+   "dur": 0.4
+  },
+  {
+   "palabra": "rápido.",
+   "inicio": 5.14,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Ojo:",
+   "inicio": 6.095,
+   "dur": 0.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.475,
+   "dur": 0.08
+  },
+  {
+   "palabra": "salsa",
+   "inicio": 6.555,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 6.755,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nació",
+   "inicio": 6.915,
+   "dur": 0.22
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.135,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali.",
+   "inicio": 7.235,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Nació",
+   "inicio": 8.208,
+   "dur": 0.24
+  },
+  {
+   "palabra": "entre",
+   "inicio": 8.448,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cuba,",
+   "inicio": 8.588,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Puerto",
+   "inicio": 9.088,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Rico",
+   "inicio": 9.248,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.588,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Nueva",
+   "inicio": 9.788,
+   "dur": 0.2
+  },
+  {
+   "palabra": "York.",
+   "inicio": 9.988,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 10.764,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.924,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mil",
+   "inicio": 11.064,
+   "dur": 0.16
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 11.224,
+   "dur": 0.52
+  },
+  {
+   "palabra": "sesenta",
+   "inicio": 11.744,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.064,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ocho,",
+   "inicio": 12.164,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Richie",
+   "inicio": 12.704,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Ray",
+   "inicio": 13.004,
+   "dur": 0.12
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.124,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Bobby",
+   "inicio": 13.364,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Cruz",
+   "inicio": 13.564,
+   "dur": 0.3
+  },
+  {
+   "palabra": "tocaron",
+   "inicio": 13.864,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.344,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali,",
+   "inicio": 14.444,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.824,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.904,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ciudad",
+   "inicio": 15.024,
+   "dur": 0.16
+  },
+  {
+   "palabra": "se",
+   "inicio": 15.184,
+   "dur": 0.14
+  },
+  {
+   "palabra": "enloqueció.",
+   "inicio": 15.324,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 16.312,
+   "dur": 0.1
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 16.412,
+   "dur": 0.14
+  },
+  {
+   "palabra": "viene",
+   "inicio": 16.552,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lo",
+   "inicio": 16.772,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bueno:",
+   "inicio": 16.892,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 17.532,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.932,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.052,
+   "dur": 0.12
+  },
+  {
+   "palabra": "discos",
+   "inicio": 18.172,
+   "dur": 0.34
+  },
+  {
+   "palabra": "llegaban",
+   "inicio": 18.512,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.832,
+   "dur": 0.06
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 18.872,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.172,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tres",
+   "inicio": 19.232,
+   "dur": 0.16
+  },
+  {
+   "palabra": "revoluciones,",
+   "inicio": 19.392,
+   "dur": 0.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.472,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 20.652,
+   "dur": 0.08
+  },
+  {
+   "palabra": "DJ",
+   "inicio": 20.732,
+   "dur": 0.2
+  },
+  {
+   "palabra": "caleño",
+   "inicio": 20.932,
+   "dur": 0.44
+  },
+  {
+   "palabra": "los",
+   "inicio": 21.372,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puso",
+   "inicio": 21.492,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.772,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cuarenta",
+   "inicio": 21.852,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.212,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cinco.",
+   "inicio": 22.252,
+   "dur": 0.22
+  },
+  {
+   "palabra": "¡Más",
+   "inicio": 23.147,
+   "dur": 0.24
+  },
+  {
+   "palabra": "rápido!",
+   "inicio": 23.387,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Por",
+   "inicio": 24.451,
+   "dur": 0.18
+  },
+  {
+   "palabra": "eso",
+   "inicio": 24.631,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.791,
+   "dur": 0.1
+  },
+  {
+   "palabra": "caleño",
+   "inicio": 24.891,
+   "dur": 0.3
+  },
+  {
+   "palabra": "baila",
+   "inicio": 25.191,
+   "dur": 0.26
+  },
+  {
+   "palabra": "con",
+   "inicio": 25.451,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 25.571,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pies",
+   "inicio": 25.671,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.851,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mil.",
+   "inicio": 26.011,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Hoy",
+   "inicio": 26.846,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 27.026,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 27.346,
+   "dur": 0.12
+  },
+  {
+   "palabra": "más",
+   "inicio": 27.466,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.666,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cien",
+   "inicio": 27.806,
+   "dur": 0.16
+  },
+  {
+   "palabra": "escuelas",
+   "inicio": 27.966,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.346,
+   "dur": 0.06
+  },
+  {
+   "palabra": "salsa,",
+   "inicio": 28.406,
+   "dur": 0.26
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.926,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.946,
+   "dur": 0.1
+  },
+  {
+   "palabra": "salsa",
+   "inicio": 29.046,
+   "dur": 0.16
+  },
+  {
+   "palabra": "caleña",
+   "inicio": 29.206,
+   "dur": 0.52
+  },
+  {
+   "palabra": "es",
+   "inicio": 29.726,
+   "dur": 0.06
+  },
+  {
+   "palabra": "patrimonio",
+   "inicio": 29.786,
+   "dur": 0.54
+  },
+  {
+   "palabra": "cultural",
+   "inicio": 30.326,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.666,
+   "dur": 0.2
+  },
+  {
+   "palabra": "toda",
+   "inicio": 30.866,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Colombia.",
+   "inicio": 31.046,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Como",
+   "inicio": 32.069,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dice",
+   "inicio": 32.249,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.409,
+   "dur": 0.14
+  },
+  {
+   "palabra": "canción:",
+   "inicio": 32.549,
+   "dur": 0.32
+  },
+  {
+   "palabra": "no",
+   "inicio": 33.189,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sé",
+   "inicio": 33.469,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 33.609,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nació",
+   "inicio": 33.789,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.029,
+   "dur": 0.12
+  },
+  {
+   "palabra": "salsa,",
+   "inicio": 34.149,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pero",
+   "inicio": 34.849,
+   "dur": 0.06
+  },
+  {
+   "palabra": "sé",
+   "inicio": 34.889,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 35.029,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vive.",
+   "inicio": 35.189,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 36.109,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 36.769,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.829,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 36.929,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 37.209,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 37.389,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es:",
+   "inicio": 37.689,
+   "dur": 0.84
+  },
+  {
+   "palabra": "¿cuál",
+   "inicio": 38.529,
+   "dur": 0.2
+  },
+  {
+   "palabra": "es",
+   "inicio": 38.729,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.829,
+   "dur": 0.08
+  },
+  {
+   "palabra": "historia",
+   "inicio": 38.909,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 39.149,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 39.329,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Ermita",
+   "inicio": 39.409,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 39.729,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali?",
+   "inicio": 39.829,
+   "dur": 0.32
+  }
+ ]
+}
