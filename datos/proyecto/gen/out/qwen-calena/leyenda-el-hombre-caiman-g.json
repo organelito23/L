@@ -1,0 +1,757 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Un pescador quiso espiar a las mujeres del río... y terminó con cuerpo de caimán. Es el Hombre Caimán, de Plato, Magdalena. Dicen que Saúl Montenegro, un pescador, quería espiar sin que lo vieran a las mujeres que se bañaban en el río. Fue donde un brujo en la Alta Guajira. Le dio dos botellas: la roja lo volvía caimán, y la blanca lo devolvía a hombre. Pero el amigo que tenía la blanca se asustó... y la botella se rompió. Solo unas gotas le cayeron en la cabeza. Y quedó así: cabeza de hombre... y cuerpo de caimán. Su mamá le llevaba comida todas las noches, hasta que se murió de tristeza. Y él se dejó llevar por el río hasta Bocas de Ceniza. Así que si en el río ves un caimán que te mira como persona... salite del agua. Seguime, que la próxima leyenda es el Sombrerón.",
+ "palabras": [
+  {
+   "palabra": "Un",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "pescador",
+   "inicio": 0.36,
+   "dur": 0.48
+  },
+  {
+   "palabra": "quiso",
+   "inicio": 0.84,
+   "dur": 0.4
+  },
+  {
+   "palabra": "espiar",
+   "inicio": 1.24,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.68,
+   "dur": 0.08
+  },
+  {
+   "palabra": "las",
+   "inicio": 1.76,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mujeres",
+   "inicio": 1.92,
+   "dur": 0.3
+  },
+  {
+   "palabra": "del",
+   "inicio": 2.22,
+   "dur": 0.24
+  },
+  {
+   "palabra": "río...",
+   "inicio": 2.46,
+   "dur": 0.74
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "terminó",
+   "inicio": 3.42,
+   "dur": 0.44
+  },
+  {
+   "palabra": "con",
+   "inicio": 3.86,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 4.04,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "caimán.",
+   "inicio": 4.56,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Es",
+   "inicio": 5.454,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.654,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Hombre",
+   "inicio": 5.814,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Caimán,",
+   "inicio": 6.094,
+   "dur": 0.54
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.914,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Plato,",
+   "inicio": 7.154,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Magdalena.",
+   "inicio": 7.974,
+   "dur": 0.64
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 9.275,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.655,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Saúl",
+   "inicio": 9.815,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Montenegro,",
+   "inicio": 10.315,
+   "dur": 0.66
+  },
+  {
+   "palabra": "un",
+   "inicio": 11.215,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pescador,",
+   "inicio": 11.375,
+   "dur": 0.54
+  },
+  {
+   "palabra": "quería",
+   "inicio": 12.355,
+   "dur": 0.38
+  },
+  {
+   "palabra": "espiar",
+   "inicio": 12.735,
+   "dur": 0.48
+  },
+  {
+   "palabra": "sin",
+   "inicio": 13.215,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.375,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lo",
+   "inicio": 13.535,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vieran",
+   "inicio": 13.655,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.055,
+   "dur": 0.08
+  },
+  {
+   "palabra": "las",
+   "inicio": 14.135,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mujeres",
+   "inicio": 14.255,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.595,
+   "dur": 0.26
+  },
+  {
+   "palabra": "se",
+   "inicio": 14.855,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bañaban",
+   "inicio": 14.995,
+   "dur": 0.54
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.535,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.675,
+   "dur": 0.12
+  },
+  {
+   "palabra": "río.",
+   "inicio": 15.795,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Fue",
+   "inicio": 16.62,
+   "dur": 0.16
+  },
+  {
+   "palabra": "donde",
+   "inicio": 16.78,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 16.96,
+   "dur": 0.2
+  },
+  {
+   "palabra": "brujo",
+   "inicio": 17.16,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.56,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.64,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Alta",
+   "inicio": 17.76,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Guajira.",
+   "inicio": 18.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Le",
+   "inicio": 18.946,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dio",
+   "inicio": 19.106,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dos",
+   "inicio": 19.306,
+   "dur": 0.22
+  },
+  {
+   "palabra": "botellas:",
+   "inicio": 19.526,
+   "dur": 0.56
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.366,
+   "dur": 0.22
+  },
+  {
+   "palabra": "roja",
+   "inicio": 20.586,
+   "dur": 0.32
+  },
+  {
+   "palabra": "lo",
+   "inicio": 20.906,
+   "dur": 0.12
+  },
+  {
+   "palabra": "volvía",
+   "inicio": 21.026,
+   "dur": 0.4
+  },
+  {
+   "palabra": "caimán,",
+   "inicio": 21.426,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.106,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.366,
+   "dur": 0.1
+  },
+  {
+   "palabra": "blanca",
+   "inicio": 22.466,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lo",
+   "inicio": 22.846,
+   "dur": 0.12
+  },
+  {
+   "palabra": "devolvía",
+   "inicio": 22.966,
+   "dur": 0.56
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.526,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hombre.",
+   "inicio": 23.606,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 24.463,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.463,
+   "dur": 0.06
+  },
+  {
+   "palabra": "amigo",
+   "inicio": 24.463,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.463,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 24.463,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.463,
+   "dur": 0.06
+  },
+  {
+   "palabra": "blanca",
+   "inicio": 24.463,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 24.463,
+   "dur": 0.06
+  },
+  {
+   "palabra": "asustó...",
+   "inicio": 24.463,
+   "dur": 0.06
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.463,
+   "dur": 1.56
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.023,
+   "dur": 1.24
+  },
+  {
+   "palabra": "botella",
+   "inicio": 27.263,
+   "dur": 0.46
+  },
+  {
+   "palabra": "se",
+   "inicio": 27.723,
+   "dur": 0.24
+  },
+  {
+   "palabra": "rompió.",
+   "inicio": 27.963,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 28.954,
+   "dur": 0.34
+  },
+  {
+   "palabra": "unas",
+   "inicio": 29.294,
+   "dur": 0.26
+  },
+  {
+   "palabra": "gotas",
+   "inicio": 29.554,
+   "dur": 0.48
+  },
+  {
+   "palabra": "le",
+   "inicio": 30.034,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cayeron",
+   "inicio": 30.214,
+   "dur": 0.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.654,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.754,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cabeza.",
+   "inicio": 30.834,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Y",
+   "inicio": 32.866,
+   "dur": 0.12
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 32.986,
+   "dur": 0.28
+  },
+  {
+   "palabra": "así:",
+   "inicio": 33.266,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cabeza",
+   "inicio": 33.886,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 34.266,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hombre...",
+   "inicio": 34.386,
+   "dur": 0.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.986,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 35.206,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 35.586,
+   "dur": 0.24
+  },
+  {
+   "palabra": "caimán.",
+   "inicio": 35.826,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Su",
+   "inicio": 36.869,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mamá",
+   "inicio": 37.069,
+   "dur": 0.34
+  },
+  {
+   "palabra": "le",
+   "inicio": 37.409,
+   "dur": 0.06
+  },
+  {
+   "palabra": "llevaba",
+   "inicio": 37.449,
+   "dur": 0.32
+  },
+  {
+   "palabra": "comida",
+   "inicio": 37.769,
+   "dur": 0.42
+  },
+  {
+   "palabra": "todas",
+   "inicio": 38.189,
+   "dur": 0.42
+  },
+  {
+   "palabra": "las",
+   "inicio": 38.609,
+   "dur": 0.3
+  },
+  {
+   "palabra": "noches,",
+   "inicio": 38.909,
+   "dur": 0.78
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 39.689,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 39.989,
+   "dur": 0.16
+  },
+  {
+   "palabra": "se",
+   "inicio": 40.149,
+   "dur": 0.12
+  },
+  {
+   "palabra": "murió",
+   "inicio": 40.269,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 40.569,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tristeza.",
+   "inicio": 40.669,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Y",
+   "inicio": 41.801,
+   "dur": 0.28
+  },
+  {
+   "palabra": "él",
+   "inicio": 42.081,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 42.261,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dejó",
+   "inicio": 42.381,
+   "dur": 0.26
+  },
+  {
+   "palabra": "llevar",
+   "inicio": 42.641,
+   "dur": 0.24
+  },
+  {
+   "palabra": "por",
+   "inicio": 42.881,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 43.081,
+   "dur": 0.16
+  },
+  {
+   "palabra": "río",
+   "inicio": 43.241,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 43.541,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Bocas",
+   "inicio": 43.801,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 44.201,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Ceniza.",
+   "inicio": 44.301,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Así",
+   "inicio": 45.304,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 45.724,
+   "dur": 0.16
+  },
+  {
+   "palabra": "si",
+   "inicio": 45.884,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 46.044,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 46.164,
+   "dur": 0.12
+  },
+  {
+   "palabra": "río",
+   "inicio": 46.284,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ves",
+   "inicio": 46.544,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 46.724,
+   "dur": 0.16
+  },
+  {
+   "palabra": "caimán",
+   "inicio": 46.884,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 47.304,
+   "dur": 0.12
+  },
+  {
+   "palabra": "te",
+   "inicio": 47.424,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mira",
+   "inicio": 47.564,
+   "dur": 0.16
+  },
+  {
+   "palabra": "como",
+   "inicio": 47.724,
+   "dur": 0.22
+  },
+  {
+   "palabra": "persona...",
+   "inicio": 47.944,
+   "dur": 1.44
+  },
+  {
+   "palabra": "salite",
+   "inicio": 49.384,
+   "dur": 0.32
+  },
+  {
+   "palabra": "del",
+   "inicio": 49.704,
+   "dur": 0.18
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 49.884,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 50.701,
+   "dur": 0.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 51.381,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 51.461,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 51.561,
+   "dur": 0.28
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 51.841,
+   "dur": 0.56
+  },
+  {
+   "palabra": "es",
+   "inicio": 52.401,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 52.661,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Sombrerón.",
+   "inicio": 52.841,
+   "dur": 0.6
+  }
+ ]
+}
