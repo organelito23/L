@@ -1,0 +1,692 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Imaginate vivir en una ciudad donde hace calor todo el año… y la noche termina bailando salsa. Te levantás y ya hace calor: en Cali la temperatura promedio anda por los veinticinco grados todo el año. Desayunás pandebono con chocolate. Al mediodía, para el calor, una lulada bien fría o un cholado: hielo raspado, frutas, leche condensada y helado. En la tarde subís al Cristo Rey, de veintiséis metros, que mira la ciudad desde mil novecientos cincuenta y tres. Bajás y saludás al Gato del Río, de Hernando Tejada, que mide más de tres metros. Y en la noche, a bailar: Cali es conocida como la capital mundial de la salsa. Y si es diciembre, del veinticinco al treinta, ¡Feria de Cali! Seguime, que la próxima de Cali es: ¿por qué el Gato del Río tiene novias?",
+ "palabras": [
+  {
+   "palabra": "Imaginate",
+   "inicio": 0.24,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vivir",
+   "inicio": 0.46,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.66,
+   "dur": 0.2
+  },
+  {
+   "palabra": "una",
+   "inicio": 0.86,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ciudad",
+   "inicio": 0.96,
+   "dur": 0.2
+  },
+  {
+   "palabra": "donde",
+   "inicio": 1.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hace",
+   "inicio": 1.36,
+   "dur": 0.2
+  },
+  {
+   "palabra": "calor",
+   "inicio": 1.56,
+   "dur": 0.32
+  },
+  {
+   "palabra": "todo",
+   "inicio": 1.88,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.02,
+   "dur": 0.16
+  },
+  {
+   "palabra": "año…",
+   "inicio": 2.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.54,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.9,
+   "dur": 0.08
+  },
+  {
+   "palabra": "noche",
+   "inicio": 2.98,
+   "dur": 0.16
+  },
+  {
+   "palabra": "termina",
+   "inicio": 3.14,
+   "dur": 0.42
+  },
+  {
+   "palabra": "bailando",
+   "inicio": 3.56,
+   "dur": 0.34
+  },
+  {
+   "palabra": "salsa.",
+   "inicio": 3.9,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Te",
+   "inicio": 4.743,
+   "dur": 0.1
+  },
+  {
+   "palabra": "levantás",
+   "inicio": 4.843,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.343,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ya",
+   "inicio": 5.503,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hace",
+   "inicio": 5.683,
+   "dur": 0.18
+  },
+  {
+   "palabra": "calor:",
+   "inicio": 5.863,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.643,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 6.823,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.083,
+   "dur": 0.1
+  },
+  {
+   "palabra": "temperatura",
+   "inicio": 7.183,
+   "dur": 0.42
+  },
+  {
+   "palabra": "promedio",
+   "inicio": 7.603,
+   "dur": 0.6
+  },
+  {
+   "palabra": "anda",
+   "inicio": 8.203,
+   "dur": 0.26
+  },
+  {
+   "palabra": "por",
+   "inicio": 8.463,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 8.663,
+   "dur": 0.12
+  },
+  {
+   "palabra": "veinticinco",
+   "inicio": 8.783,
+   "dur": 0.58
+  },
+  {
+   "palabra": "grados",
+   "inicio": 9.363,
+   "dur": 0.36
+  },
+  {
+   "palabra": "todo",
+   "inicio": 9.723,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.843,
+   "dur": 0.14
+  },
+  {
+   "palabra": "año.",
+   "inicio": 9.983,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Desayunás",
+   "inicio": 10.699,
+   "dur": 0.54
+  },
+  {
+   "palabra": "pandebono",
+   "inicio": 11.239,
+   "dur": 0.54
+  },
+  {
+   "palabra": "con",
+   "inicio": 11.779,
+   "dur": 0.12
+  },
+  {
+   "palabra": "chocolate.",
+   "inicio": 11.899,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Al",
+   "inicio": 12.962,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mediodía,",
+   "inicio": 13.122,
+   "dur": 0.5
+  },
+  {
+   "palabra": "para",
+   "inicio": 13.762,
+   "dur": 0.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.842,
+   "dur": 0.1
+  },
+  {
+   "palabra": "calor,",
+   "inicio": 13.942,
+   "dur": 0.26
+  },
+  {
+   "palabra": "una",
+   "inicio": 14.382,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lulada",
+   "inicio": 14.502,
+   "dur": 0.36
+  },
+  {
+   "palabra": "bien",
+   "inicio": 14.862,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fría",
+   "inicio": 15.042,
+   "dur": 0.44
+  },
+  {
+   "palabra": "o",
+   "inicio": 15.482,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 15.642,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cholado:",
+   "inicio": 15.742,
+   "dur": 0.58
+  },
+  {
+   "palabra": "hielo",
+   "inicio": 16.422,
+   "dur": 0.36
+  },
+  {
+   "palabra": "raspado,",
+   "inicio": 16.782,
+   "dur": 0.56
+  },
+  {
+   "palabra": "frutas,",
+   "inicio": 17.462,
+   "dur": 0.44
+  },
+  {
+   "palabra": "leche",
+   "inicio": 18.002,
+   "dur": 0.18
+  },
+  {
+   "palabra": "condensada",
+   "inicio": 18.182,
+   "dur": 0.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.822,
+   "dur": 0.14
+  },
+  {
+   "palabra": "helado.",
+   "inicio": 18.962,
+   "dur": 0.3
+  },
+  {
+   "palabra": "En",
+   "inicio": 19.857,
+   "dur": 0.52
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.377,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tarde",
+   "inicio": 20.477,
+   "dur": 0.2
+  },
+  {
+   "palabra": "subís",
+   "inicio": 20.677,
+   "dur": 0.42
+  },
+  {
+   "palabra": "al",
+   "inicio": 21.097,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cristo",
+   "inicio": 21.237,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Rey,",
+   "inicio": 21.517,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.017,
+   "dur": 0.2
+  },
+  {
+   "palabra": "veintiséis",
+   "inicio": 22.217,
+   "dur": 0.44
+  },
+  {
+   "palabra": "metros,",
+   "inicio": 22.657,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.117,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mira",
+   "inicio": 23.177,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.337,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ciudad",
+   "inicio": 23.497,
+   "dur": 0.18
+  },
+  {
+   "palabra": "desde",
+   "inicio": 23.677,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mil",
+   "inicio": 23.937,
+   "dur": 0.2
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 24.137,
+   "dur": 0.54
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 24.677,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.997,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tres.",
+   "inicio": 25.077,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Bajás",
+   "inicio": 25.839,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.219,
+   "dur": 0.08
+  },
+  {
+   "palabra": "saludás",
+   "inicio": 26.299,
+   "dur": 0.34
+  },
+  {
+   "palabra": "al",
+   "inicio": 26.639,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Gato",
+   "inicio": 26.739,
+   "dur": 0.22
+  },
+  {
+   "palabra": "del",
+   "inicio": 26.959,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Río,",
+   "inicio": 27.119,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.419,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Hernando",
+   "inicio": 27.519,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Tejada,",
+   "inicio": 27.879,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.439,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mide",
+   "inicio": 28.479,
+   "dur": 0.32
+  },
+  {
+   "palabra": "más",
+   "inicio": 28.799,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.979,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tres",
+   "inicio": 29.139,
+   "dur": 0.24
+  },
+  {
+   "palabra": "metros.",
+   "inicio": 29.379,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Y",
+   "inicio": 30.324,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.804,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.864,
+   "dur": 0.08
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 30.944,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 31.364,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bailar:",
+   "inicio": 31.464,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 32.104,
+   "dur": 0.42
+  },
+  {
+   "palabra": "es",
+   "inicio": 32.525,
+   "dur": 0.08
+  },
+  {
+   "palabra": "conocida",
+   "inicio": 32.604,
+   "dur": 0.44
+  },
+  {
+   "palabra": "como",
+   "inicio": 33.044,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.244,
+   "dur": 0.14
+  },
+  {
+   "palabra": "capital",
+   "inicio": 33.384,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mundial",
+   "inicio": 33.644,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 34.104,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.244,
+   "dur": 0.12
+  },
+  {
+   "palabra": "salsa.",
+   "inicio": 34.364,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Y",
+   "inicio": 35.266,
+   "dur": 0.16
+  },
+  {
+   "palabra": "si",
+   "inicio": 35.426,
+   "dur": 0.06
+  },
+  {
+   "palabra": "es",
+   "inicio": 35.486,
+   "dur": 0.08
+  },
+  {
+   "palabra": "diciembre,",
+   "inicio": 35.566,
+   "dur": 0.42
+  },
+  {
+   "palabra": "del",
+   "inicio": 36.326,
+   "dur": 0.22
+  },
+  {
+   "palabra": "veinticinco",
+   "inicio": 36.546,
+   "dur": 0.68
+  },
+  {
+   "palabra": "al",
+   "inicio": 37.226,
+   "dur": 0.1
+  },
+  {
+   "palabra": "treinta,",
+   "inicio": 37.326,
+   "dur": 0.3
+  },
+  {
+   "palabra": "¡Feria",
+   "inicio": 37.946,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 38.206,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Cali!",
+   "inicio": 38.326,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 39.181,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 39.821,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 39.901,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 40.001,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 40.281,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 40.481,
+   "dur": 0.26
+  },
+  {
+   "palabra": "es:",
+   "inicio": 40.741,
+   "dur": 0.16
+  },
+  {
+   "palabra": "¿por",
+   "inicio": 40.901,
+   "dur": 0.5
+  },
+  {
+   "palabra": "qué",
+   "inicio": 41.401,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 41.641,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Gato",
+   "inicio": 41.981,
+   "dur": 0.3
+  },
+  {
+   "palabra": "del",
+   "inicio": 42.281,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Río",
+   "inicio": 42.401,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 42.601,
+   "dur": 0.28
+  },
+  {
+   "palabra": "novias?",
+   "inicio": 42.881,
+   "dur": 0.42
+  }
+ ]
+}
