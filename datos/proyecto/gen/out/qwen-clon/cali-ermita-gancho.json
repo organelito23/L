@@ -1,0 +1,737 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Un terremoto tumbó esta iglesia… y la gente la volvió a levantar vendiendo empanadas. Es la Ermita de Cali, esa iglesia que parece de cuento, al lado del río. Primero, ahí había una capillita, desde mil quinientos noventa y dos. Pero el siete de junio de mil novecientos veinticinco, un terremoto la tumbó. Y aquí viene lo raro: cuentan que la pared donde estaba el Señor de la Caña quedó en pie. Entonces una señora caleña, doña Francisca Borrero, y su hija armaron una colecta: vendieron empanadas, y hasta los niños de los colegios donaron ladrillos. La nueva Ermita se inspiró en la catedral de Ulm, en Alemania, y sus vitrales vinieron de Ámsterdam. La terminaron en mil novecientos cuarenta y dos. O sea: a la Ermita la levantó la gente. Seguime, que la próxima de Cali es: ¿quién fue Jovita, la reina eterna de Cali?",
+ "palabras": [
+  {
+   "palabra": "Un",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "terremoto",
+   "inicio": 0.16,
+   "dur": 0.6
+  },
+  {
+   "palabra": "tumbó",
+   "inicio": 0.76,
+   "dur": 0.56
+  },
+  {
+   "palabra": "esta",
+   "inicio": 1.32,
+   "dur": 0.18
+  },
+  {
+   "palabra": "iglesia…",
+   "inicio": 1.5,
+   "dur": 0.66
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.16,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.58,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gente",
+   "inicio": 2.68,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.86,
+   "dur": 0.14
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 3.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.3,
+   "dur": 0.06
+  },
+  {
+   "palabra": "levantar",
+   "inicio": 3.32,
+   "dur": 0.42
+  },
+  {
+   "palabra": "vendiendo",
+   "inicio": 3.74,
+   "dur": 0.38
+  },
+  {
+   "palabra": "empanadas.",
+   "inicio": 4.12,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Es",
+   "inicio": 5.141,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.341,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Ermita",
+   "inicio": 5.461,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.801,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Cali,",
+   "inicio": 5.921,
+   "dur": 0.4
+  },
+  {
+   "palabra": "esa",
+   "inicio": 6.601,
+   "dur": 0.08
+  },
+  {
+   "palabra": "iglesia",
+   "inicio": 6.681,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.961,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parece",
+   "inicio": 7.081,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.321,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cuento,",
+   "inicio": 7.541,
+   "dur": 0.46
+  },
+  {
+   "palabra": "al",
+   "inicio": 8.221,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lado",
+   "inicio": 8.341,
+   "dur": 0.14
+  },
+  {
+   "palabra": "del",
+   "inicio": 8.481,
+   "dur": 0.22
+  },
+  {
+   "palabra": "río.",
+   "inicio": 8.701,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Primero,",
+   "inicio": 9.83,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 10.25,
+   "dur": 0.12
+  },
+  {
+   "palabra": "había",
+   "inicio": 10.37,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.51,
+   "dur": 0.14
+  },
+  {
+   "palabra": "capillita,",
+   "inicio": 10.65,
+   "dur": 0.64
+  },
+  {
+   "palabra": "desde",
+   "inicio": 11.47,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mil",
+   "inicio": 11.59,
+   "dur": 0.24
+  },
+  {
+   "palabra": "quinientos",
+   "inicio": 11.83,
+   "dur": 0.46
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 12.29,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.71,
+   "dur": 0.06
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 12.77,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 13.468,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.468,
+   "dur": 0.22
+  },
+  {
+   "palabra": "siete",
+   "inicio": 13.688,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.008,
+   "dur": 0.2
+  },
+  {
+   "palabra": "junio",
+   "inicio": 14.208,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.488,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mil",
+   "inicio": 14.548,
+   "dur": 0.12
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 14.668,
+   "dur": 0.5
+  },
+  {
+   "palabra": "veinticinco,",
+   "inicio": 15.168,
+   "dur": 0.58
+  },
+  {
+   "palabra": "un",
+   "inicio": 15.808,
+   "dur": 0.08
+  },
+  {
+   "palabra": "terremoto",
+   "inicio": 15.888,
+   "dur": 0.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.368,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tumbó.",
+   "inicio": 16.508,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Y",
+   "inicio": 17.437,
+   "dur": 0.1
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 17.537,
+   "dur": 0.14
+  },
+  {
+   "palabra": "viene",
+   "inicio": 17.677,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lo",
+   "inicio": 17.897,
+   "dur": 0.14
+  },
+  {
+   "palabra": "raro:",
+   "inicio": 18.037,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 18.557,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.837,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.937,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pared",
+   "inicio": 19.037,
+   "dur": 0.22
+  },
+  {
+   "palabra": "donde",
+   "inicio": 19.257,
+   "dur": 0.12
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 19.377,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.617,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Señor",
+   "inicio": 19.757,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.957,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.137,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Caña",
+   "inicio": 20.237,
+   "dur": 0.28
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 20.517,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.757,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pie.",
+   "inicio": 20.837,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Entonces",
+   "inicio": 21.62,
+   "dur": 0.258
+  },
+  {
+   "palabra": "una",
+   "inicio": 21.906,
+   "dur": 0.258
+  },
+  {
+   "palabra": "señora",
+   "inicio": 22.451,
+   "dur": 0.24
+  },
+  {
+   "palabra": "caleña,",
+   "inicio": 22.691,
+   "dur": 0.64
+  },
+  {
+   "palabra": "doña",
+   "inicio": 23.411,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Francisca",
+   "inicio": 23.631,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Borrero,",
+   "inicio": 24.071,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.911,
+   "dur": 0.24
+  },
+  {
+   "palabra": "su",
+   "inicio": 25.151,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hija",
+   "inicio": 25.311,
+   "dur": 0.36
+  },
+  {
+   "palabra": "armaron",
+   "inicio": 25.671,
+   "dur": 0.5
+  },
+  {
+   "palabra": "una",
+   "inicio": 26.171,
+   "dur": 0.2
+  },
+  {
+   "palabra": "colecta:",
+   "inicio": 26.371,
+   "dur": 0.66
+  },
+  {
+   "palabra": "vendieron",
+   "inicio": 27.171,
+   "dur": 0.32
+  },
+  {
+   "palabra": "empanadas,",
+   "inicio": 27.491,
+   "dur": 0.62
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.331,
+   "dur": 0.06
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 28.351,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 28.551,
+   "dur": 0.2
+  },
+  {
+   "palabra": "niños",
+   "inicio": 28.751,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.991,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 29.151,
+   "dur": 0.12
+  },
+  {
+   "palabra": "colegios",
+   "inicio": 29.271,
+   "dur": 0.74
+  },
+  {
+   "palabra": "donaron",
+   "inicio": 30.011,
+   "dur": 0.48
+  },
+  {
+   "palabra": "ladrillos.",
+   "inicio": 30.491,
+   "dur": 0.52
+  },
+  {
+   "palabra": "La",
+   "inicio": 31.493,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nueva",
+   "inicio": 31.613,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Ermita",
+   "inicio": 31.793,
+   "dur": 0.48
+  },
+  {
+   "palabra": "se",
+   "inicio": 32.273,
+   "dur": 0.18
+  },
+  {
+   "palabra": "inspiró",
+   "inicio": 32.453,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 32.933,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.013,
+   "dur": 0.1
+  },
+  {
+   "palabra": "catedral",
+   "inicio": 33.113,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.593,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Ulm,",
+   "inicio": 33.713,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 34.153,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Alemania,",
+   "inicio": 34.273,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.913,
+   "dur": 0.06
+  },
+  {
+   "palabra": "sus",
+   "inicio": 34.913,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vitrales",
+   "inicio": 35.053,
+   "dur": 0.44
+  },
+  {
+   "palabra": "vinieron",
+   "inicio": 35.493,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 35.793,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Ámsterdam.",
+   "inicio": 35.953,
+   "dur": 0.3
+  },
+  {
+   "palabra": "La",
+   "inicio": 36.977,
+   "dur": 0.1
+  },
+  {
+   "palabra": "terminaron",
+   "inicio": 37.077,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 37.497,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mil",
+   "inicio": 37.717,
+   "dur": 0.22
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 37.937,
+   "dur": 0.44
+  },
+  {
+   "palabra": "cuarenta",
+   "inicio": 38.377,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.737,
+   "dur": 0.06
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 38.757,
+   "dur": 0.12
+  },
+  {
+   "palabra": "O",
+   "inicio": 39.534,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sea:",
+   "inicio": 39.674,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 40.314,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 40.574,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Ermita",
+   "inicio": 40.654,
+   "dur": 0.52
+  },
+  {
+   "palabra": "la",
+   "inicio": 41.174,
+   "dur": 0.22
+  },
+  {
+   "palabra": "levantó",
+   "inicio": 41.394,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 41.814,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gente.",
+   "inicio": 41.914,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 42.767,
+   "dur": 0.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 43.407,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 43.487,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 43.587,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 43.787,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 43.967,
+   "dur": 0.28
+  },
+  {
+   "palabra": "es:",
+   "inicio": 44.247,
+   "dur": 0.14
+  },
+  {
+   "palabra": "¿quién",
+   "inicio": 44.387,
+   "dur": 0.64
+  },
+  {
+   "palabra": "fue",
+   "inicio": 45.027,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Jovita,",
+   "inicio": 45.147,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 45.627,
+   "dur": 0.06
+  },
+  {
+   "palabra": "reina",
+   "inicio": 45.667,
+   "dur": 0.26
+  },
+  {
+   "palabra": "eterna",
+   "inicio": 45.927,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 46.247,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali?",
+   "inicio": 46.347,
+   "dur": 0.34
+  }
+ ]
+}
