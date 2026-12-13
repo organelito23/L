@@ -1,0 +1,627 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Dicen que este postre nació para quitar el guayabo, o sea, la resaca… y hoy dos ciudades se pelean por él. Es el cholado, y en Cali le decimos cholao. Cuentan que empezó en Jamundí, como un raspao: hielo raspado con melado. Después le pusieron tres frutas, y le decían las tres niñas. Y hasta le decían mataguayabo. Luego una familia, los Velasco, lo llevó a Cali, y le metió más y más frutas, leche condensada y galleta. Hoy las Canchas Panamericanas son famosas por sus cholados. ¿Y el nombre? Una teoría dice que viene de cholo y helado. O sea: Jamundí y Cali se pelean el cholao, pero todos lo disfrutamos. Seguime, que la próxima de Cali es: ¿qué es el Petronio Álvarez?",
+ "palabras": [
+  {
+   "palabra": "Dicen",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.28,
+   "dur": 0.1
+  },
+  {
+   "palabra": "este",
+   "inicio": 0.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "postre",
+   "inicio": 0.5,
+   "dur": 0.48
+  },
+  {
+   "palabra": "nació",
+   "inicio": 0.98,
+   "dur": 0.4
+  },
+  {
+   "palabra": "para",
+   "inicio": 1.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "quitar",
+   "inicio": 1.56,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.86,
+   "dur": 0.08
+  },
+  {
+   "palabra": "guayabo,",
+   "inicio": 1.94,
+   "dur": 0.42
+  },
+  {
+   "palabra": "o",
+   "inicio": 2.48,
+   "dur": 0.06
+  },
+  {
+   "palabra": "sea,",
+   "inicio": 2.48,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.66,
+   "dur": 0.1
+  },
+  {
+   "palabra": "resaca…",
+   "inicio": 2.76,
+   "dur": 0.88
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.64,
+   "dur": 0.06
+  },
+  {
+   "palabra": "hoy",
+   "inicio": 3.68,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dos",
+   "inicio": 3.8,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ciudades",
+   "inicio": 3.94,
+   "dur": 0.42
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.36,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pelean",
+   "inicio": 4.48,
+   "dur": 0.3
+  },
+  {
+   "palabra": "por",
+   "inicio": 4.78,
+   "dur": 0.22
+  },
+  {
+   "palabra": "él.",
+   "inicio": 5.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Es",
+   "inicio": 5.623,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.783,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cholado,",
+   "inicio": 5.883,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.423,
+   "dur": 0.06
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.483,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 6.603,
+   "dur": 0.28
+  },
+  {
+   "palabra": "le",
+   "inicio": 6.883,
+   "dur": 0.08
+  },
+  {
+   "palabra": "decimos",
+   "inicio": 6.963,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cholao.",
+   "inicio": 7.263,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Cuentan",
+   "inicio": 8.349,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.629,
+   "dur": 0.12
+  },
+  {
+   "palabra": "empezó",
+   "inicio": 8.749,
+   "dur": 0.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.069,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Jamundí,",
+   "inicio": 9.229,
+   "dur": 0.54
+  },
+  {
+   "palabra": "como",
+   "inicio": 9.829,
+   "dur": 0.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.949,
+   "dur": 0.12
+  },
+  {
+   "palabra": "raspao:",
+   "inicio": 10.069,
+   "dur": 0.46
+  },
+  {
+   "palabra": "hielo",
+   "inicio": 10.609,
+   "dur": 0.24
+  },
+  {
+   "palabra": "raspado",
+   "inicio": 10.849,
+   "dur": 0.36
+  },
+  {
+   "palabra": "con",
+   "inicio": 11.209,
+   "dur": 0.14
+  },
+  {
+   "palabra": "melado.",
+   "inicio": 11.349,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Después",
+   "inicio": 12.356,
+   "dur": 0.247
+  },
+  {
+   "palabra": "le",
+   "inicio": 12.63,
+   "dur": 0.247
+  },
+  {
+   "palabra": "pusieron",
+   "inicio": 12.905,
+   "dur": 0.247
+  },
+  {
+   "palabra": "tres",
+   "inicio": 13.179,
+   "dur": 0.247
+  },
+  {
+   "palabra": "frutas,",
+   "inicio": 13.453,
+   "dur": 0.247
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.728,
+   "dur": 0.247
+  },
+  {
+   "palabra": "le",
+   "inicio": 14.002,
+   "dur": 0.247
+  },
+  {
+   "palabra": "decían",
+   "inicio": 14.276,
+   "dur": 0.247
+  },
+  {
+   "palabra": "las",
+   "inicio": 14.551,
+   "dur": 0.247
+  },
+  {
+   "palabra": "tres",
+   "inicio": 14.825,
+   "dur": 0.247
+  },
+  {
+   "palabra": "niñas.",
+   "inicio": 15.099,
+   "dur": 0.247
+  },
+  {
+   "palabra": "Y",
+   "inicio": 16.07,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 16.19,
+   "dur": 0.12
+  },
+  {
+   "palabra": "le",
+   "inicio": 16.31,
+   "dur": 0.12
+  },
+  {
+   "palabra": "decían",
+   "inicio": 16.43,
+   "dur": 0.3
+  },
+  {
+   "palabra": "mataguayabo.",
+   "inicio": 16.73,
+   "dur": 0.88
+  },
+  {
+   "palabra": "Luego",
+   "inicio": 18.152,
+   "dur": 0.102
+  },
+  {
+   "palabra": "una",
+   "inicio": 18.265,
+   "dur": 0.102
+  },
+  {
+   "palabra": "familia,",
+   "inicio": 18.48,
+   "dur": 0.28
+  },
+  {
+   "palabra": "los",
+   "inicio": 19.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Velasco,",
+   "inicio": 19.1,
+   "dur": 0.46
+  },
+  {
+   "palabra": "lo",
+   "inicio": 19.62,
+   "dur": 0.06
+  },
+  {
+   "palabra": "llevó",
+   "inicio": 19.68,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.9,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Cali,",
+   "inicio": 19.96,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.5,
+   "dur": 0.06
+  },
+  {
+   "palabra": "le",
+   "inicio": 20.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "metió",
+   "inicio": 20.64,
+   "dur": 0.3
+  },
+  {
+   "palabra": "más",
+   "inicio": 20.94,
+   "dur": 0.18
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.12,
+   "dur": 0.06
+  },
+  {
+   "palabra": "más",
+   "inicio": 21.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "frutas,",
+   "inicio": 21.32,
+   "dur": 0.48
+  },
+  {
+   "palabra": "leche",
+   "inicio": 21.9,
+   "dur": 0.2
+  },
+  {
+   "palabra": "condensada",
+   "inicio": 22.1,
+   "dur": 0.74
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.84,
+   "dur": 0.1
+  },
+  {
+   "palabra": "galleta.",
+   "inicio": 22.94,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Hoy",
+   "inicio": 23.832,
+   "dur": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 23.992,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Canchas",
+   "inicio": 24.152,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Panamericanas",
+   "inicio": 24.432,
+   "dur": 0.68
+  },
+  {
+   "palabra": "son",
+   "inicio": 25.112,
+   "dur": 0.1
+  },
+  {
+   "palabra": "famosas",
+   "inicio": 25.212,
+   "dur": 0.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 25.572,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sus",
+   "inicio": 25.772,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cholados.",
+   "inicio": 25.912,
+   "dur": 0.44
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 26.894,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 27.034,
+   "dur": 0.08
+  },
+  {
+   "palabra": "nombre?",
+   "inicio": 27.114,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Una",
+   "inicio": 28.007,
+   "dur": 0.16
+  },
+  {
+   "palabra": "teoría",
+   "inicio": 28.167,
+   "dur": 0.44
+  },
+  {
+   "palabra": "dice",
+   "inicio": 28.607,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.847,
+   "dur": 0.18
+  },
+  {
+   "palabra": "viene",
+   "inicio": 29.027,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.227,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cholo",
+   "inicio": 29.327,
+   "dur": 0.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.727,
+   "dur": 0.4
+  },
+  {
+   "palabra": "helado.",
+   "inicio": 30.127,
+   "dur": 0.32
+  },
+  {
+   "palabra": "O",
+   "inicio": 31.016,
+   "dur": 0.256
+  },
+  {
+   "palabra": "sea:",
+   "inicio": 31.301,
+   "dur": 0.256
+  },
+  {
+   "palabra": "Jamundí",
+   "inicio": 31.585,
+   "dur": 0.256
+  },
+  {
+   "palabra": "y",
+   "inicio": 31.869,
+   "dur": 0.256
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 32.154,
+   "dur": 0.256
+  },
+  {
+   "palabra": "se",
+   "inicio": 32.438,
+   "dur": 0.256
+  },
+  {
+   "palabra": "pelean",
+   "inicio": 32.723,
+   "dur": 0.256
+  },
+  {
+   "palabra": "el",
+   "inicio": 33.007,
+   "dur": 0.256
+  },
+  {
+   "palabra": "cholao,",
+   "inicio": 33.292,
+   "dur": 0.256
+  },
+  {
+   "palabra": "pero",
+   "inicio": 33.576,
+   "dur": 0.256
+  },
+  {
+   "palabra": "todos",
+   "inicio": 33.861,
+   "dur": 0.256
+  },
+  {
+   "palabra": "lo",
+   "inicio": 34.145,
+   "dur": 0.256
+  },
+  {
+   "palabra": "disfrutamos.",
+   "inicio": 34.43,
+   "dur": 0.256
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 35.42,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 36.06,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.14,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 36.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.48,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 36.66,
+   "dur": 0.32
+  },
+  {
+   "palabra": "es:",
+   "inicio": 36.98,
+   "dur": 0.66
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 37.64,
+   "dur": 0.16
+  },
+  {
+   "palabra": "es",
+   "inicio": 37.8,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 37.9,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Petronio",
+   "inicio": 38.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Álvarez?",
+   "inicio": 38.36,
+   "dur": 0.36
+  }
+ ]
+}
