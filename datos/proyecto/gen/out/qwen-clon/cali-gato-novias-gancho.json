@@ -1,0 +1,672 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Hay un gato gigante de bronce que tiene más de quince novias. Y no es chiste. En mil novecientos noventa y seis, el maestro Hernando Tejada le dejó a Cali un gato de bronce gigante, de tres toneladas, a la orilla del río Cali. Dos años después, Tejada murió. Y el gato se quedó solito… diez años. Hasta que en dos mil seis llegaron quince gatas, pintadas por artistas colombianos como Omar Rayo y Maripaz Jaramillo. Las primeras las hizo Alejandro Valencia, sobrino de Tejada. Y la gente las bautizó: ¡las novias del gato! Hoy ya son más de quince, cada una con su nombre. O sea, el gato no está solo: ¡tiene novias pa' rato! Seguime, que la próxima de Cali es: ¿por qué hay tres cruces en un cerro de Cali?",
+ "palabras": [
+  {
+   "palabra": "Hay",
+   "inicio": 0.071,
+   "dur": 0.639
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.42,
+   "dur": 0.06
+  },
+  {
+   "palabra": "gato",
+   "inicio": 1.42,
+   "dur": 0.06
+  },
+  {
+   "palabra": "gigante",
+   "inicio": 1.42,
+   "dur": 0.06
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.42,
+   "dur": 0.06
+  },
+  {
+   "palabra": "bronce",
+   "inicio": 1.42,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.42,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 1.42,
+   "dur": 0.2
+  },
+  {
+   "palabra": "más",
+   "inicio": 1.62,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.8,
+   "dur": 0.1
+  },
+  {
+   "palabra": "quince",
+   "inicio": 1.91,
+   "dur": 0.09
+  },
+  {
+   "palabra": "novias.",
+   "inicio": 2.1,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 3.07,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.21,
+   "dur": 0.1
+  },
+  {
+   "palabra": "es",
+   "inicio": 3.31,
+   "dur": 0.1
+  },
+  {
+   "palabra": "chiste.",
+   "inicio": 3.41,
+   "dur": 0.3
+  },
+  {
+   "palabra": "En",
+   "inicio": 4.263,
+   "dur": 0.4
+  },
+  {
+   "palabra": "mil",
+   "inicio": 4.663,
+   "dur": 0.06
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 4.723,
+   "dur": 0.44
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 5.163,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.483,
+   "dur": 0.08
+  },
+  {
+   "palabra": "seis,",
+   "inicio": 5.563,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.983,
+   "dur": 0.26
+  },
+  {
+   "palabra": "maestro",
+   "inicio": 6.243,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Hernando",
+   "inicio": 6.583,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Tejada",
+   "inicio": 7.083,
+   "dur": 0.38
+  },
+  {
+   "palabra": "le",
+   "inicio": 7.463,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dejó",
+   "inicio": 7.563,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.783,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 7.843,
+   "dur": 0.36
+  },
+  {
+   "palabra": "un",
+   "inicio": 8.203,
+   "dur": 0.36
+  },
+  {
+   "palabra": "gato",
+   "inicio": 8.563,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.803,
+   "dur": 0.08
+  },
+  {
+   "palabra": "bronce",
+   "inicio": 8.883,
+   "dur": 0.34
+  },
+  {
+   "palabra": "gigante,",
+   "inicio": 9.223,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.723,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tres",
+   "inicio": 9.803,
+   "dur": 0.28
+  },
+  {
+   "palabra": "toneladas,",
+   "inicio": 10.083,
+   "dur": 0.64
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.983,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.103,
+   "dur": 0.08
+  },
+  {
+   "palabra": "orilla",
+   "inicio": 11.183,
+   "dur": 0.22
+  },
+  {
+   "palabra": "del",
+   "inicio": 11.403,
+   "dur": 0.16
+  },
+  {
+   "palabra": "río",
+   "inicio": 11.563,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cali.",
+   "inicio": 11.743,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Dos",
+   "inicio": 12.578,
+   "dur": 0.099
+  },
+  {
+   "palabra": "años",
+   "inicio": 12.787,
+   "dur": 0.18
+  },
+  {
+   "palabra": "después,",
+   "inicio": 12.967,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Tejada",
+   "inicio": 13.547,
+   "dur": 0.36
+  },
+  {
+   "palabra": "murió.",
+   "inicio": 13.907,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.832,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.952,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gato",
+   "inicio": 15.052,
+   "dur": 0.22
+  },
+  {
+   "palabra": "se",
+   "inicio": 15.272,
+   "dur": 0.1
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 15.372,
+   "dur": 0.2
+  },
+  {
+   "palabra": "solito…",
+   "inicio": 15.572,
+   "dur": 0.68
+  },
+  {
+   "palabra": "diez",
+   "inicio": 16.252,
+   "dur": 0.34
+  },
+  {
+   "palabra": "años.",
+   "inicio": 16.592,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Hasta",
+   "inicio": 17.588,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.788,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.948,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dos",
+   "inicio": 18.048,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mil",
+   "inicio": 18.208,
+   "dur": 0.22
+  },
+  {
+   "palabra": "seis",
+   "inicio": 18.428,
+   "dur": 0.3
+  },
+  {
+   "palabra": "llegaron",
+   "inicio": 18.728,
+   "dur": 0.54
+  },
+  {
+   "palabra": "quince",
+   "inicio": 19.268,
+   "dur": 0.44
+  },
+  {
+   "palabra": "gatas,",
+   "inicio": 19.708,
+   "dur": 0.4
+  },
+  {
+   "palabra": "pintadas",
+   "inicio": 20.368,
+   "dur": 0.44
+  },
+  {
+   "palabra": "por",
+   "inicio": 20.808,
+   "dur": 0.22
+  },
+  {
+   "palabra": "artistas",
+   "inicio": 21.028,
+   "dur": 0.44
+  },
+  {
+   "palabra": "colombianos",
+   "inicio": 21.468,
+   "dur": 0.5
+  },
+  {
+   "palabra": "como",
+   "inicio": 21.968,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Omar",
+   "inicio": 22.108,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Rayo",
+   "inicio": 22.348,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.668,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Maripaz",
+   "inicio": 22.788,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Jaramillo.",
+   "inicio": 23.188,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Las",
+   "inicio": 24.181,
+   "dur": 0.12
+  },
+  {
+   "palabra": "primeras",
+   "inicio": 24.301,
+   "dur": 0.4
+  },
+  {
+   "palabra": "las",
+   "inicio": 24.701,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hizo",
+   "inicio": 24.801,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Alejandro",
+   "inicio": 24.941,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Valencia,",
+   "inicio": 25.341,
+   "dur": 0.44
+  },
+  {
+   "palabra": "sobrino",
+   "inicio": 26.041,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.401,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Tejada.",
+   "inicio": 26.501,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Y",
+   "inicio": 27.368,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.488,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gente",
+   "inicio": 27.588,
+   "dur": 0.2
+  },
+  {
+   "palabra": "las",
+   "inicio": 27.788,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bautizó:",
+   "inicio": 27.968,
+   "dur": 0.5
+  },
+  {
+   "palabra": "¡las",
+   "inicio": 29.028,
+   "dur": 0.22
+  },
+  {
+   "palabra": "novias",
+   "inicio": 29.248,
+   "dur": 0.26
+  },
+  {
+   "palabra": "del",
+   "inicio": 29.508,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gato!",
+   "inicio": 29.648,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Hoy",
+   "inicio": 30.576,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ya",
+   "inicio": 30.756,
+   "dur": 0.08
+  },
+  {
+   "palabra": "son",
+   "inicio": 30.836,
+   "dur": 0.12
+  },
+  {
+   "palabra": "más",
+   "inicio": 30.956,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 31.116,
+   "dur": 0.1
+  },
+  {
+   "palabra": "quince,",
+   "inicio": 31.216,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cada",
+   "inicio": 31.696,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 31.836,
+   "dur": 0.16
+  },
+  {
+   "palabra": "con",
+   "inicio": 31.996,
+   "dur": 0.18
+  },
+  {
+   "palabra": "su",
+   "inicio": 32.176,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nombre.",
+   "inicio": 32.276,
+   "dur": 0.3
+  },
+  {
+   "palabra": "O",
+   "inicio": 33.229,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sea,",
+   "inicio": 33.369,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 33.689,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gato",
+   "inicio": 33.769,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 34.029,
+   "dur": 0.14
+  },
+  {
+   "palabra": "está",
+   "inicio": 34.169,
+   "dur": 0.2
+  },
+  {
+   "palabra": "solo:",
+   "inicio": 34.369,
+   "dur": 0.3
+  },
+  {
+   "palabra": "¡tiene",
+   "inicio": 34.829,
+   "dur": 0.22
+  },
+  {
+   "palabra": "novias",
+   "inicio": 35.049,
+   "dur": 0.34
+  },
+  {
+   "palabra": "pa'",
+   "inicio": 35.389,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rato!",
+   "inicio": 35.609,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 36.383,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 37.003,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.063,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 37.163,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 37.503,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 37.703,
+   "dur": 0.36
+  },
+  {
+   "palabra": "es:",
+   "inicio": 38.063,
+   "dur": 0.72
+  },
+  {
+   "palabra": "¿por",
+   "inicio": 38.783,
+   "dur": 0.1
+  },
+  {
+   "palabra": "qué",
+   "inicio": 38.883,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hay",
+   "inicio": 39.023,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tres",
+   "inicio": 39.143,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cruces",
+   "inicio": 39.283,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 39.663,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 39.823,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cerro",
+   "inicio": 39.963,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 40.243,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Cali?",
+   "inicio": 40.323,
+   "dur": 0.34
+  }
+ ]
+}
