@@ -1,0 +1,812 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "¿Qué pasaría si desaparecieran todos los humanos de un momento a otro? Las ciudades cambiarían más rápido de lo que creés. Primero, se apagarían las luces, porque las plantas de energía necesitan gente y combustible. En unas treinta y seis horas, el metro de Nueva York quedaría inundado, porque nadie prendería las bombas de agua. ¿Y los perros? La mayoría no duraría mucho solos. Los gatos, en cambio, estarían bien. Los cultivos volverían a ser silvestres, los insectos se multiplicarían y las vacas morirían en masa. En unos veinte años, los postes de la luz se caerían, y los árboles crecerían dentro de las casas. Imaginate la Sexta de Cali convertida en selva: según el escritor Alan Weisman, en unos quinientos años las calles serían bosques. ¿Y qué quedaría de nosotros? Estatuas de bronce, ollas de cerámica y una capa de plástico que podría durar miles de años. Seguime, que la próxima pregunta es: ¿qué pasaría si el Sol se apagara?",
+ "palabras": [
+  {
+   "palabra": "¿Qué",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 0.12,
+   "dur": 0.4
+  },
+  {
+   "palabra": "si",
+   "inicio": 0.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "desaparecieran",
+   "inicio": 0.7,
+   "dur": 0.64
+  },
+  {
+   "palabra": "todos",
+   "inicio": 1.34,
+   "dur": 0.28
+  },
+  {
+   "palabra": "los",
+   "inicio": 1.62,
+   "dur": 0.2
+  },
+  {
+   "palabra": "humanos",
+   "inicio": 1.82,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.04,
+   "dur": 0.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.24,
+   "dur": 0.06
+  },
+  {
+   "palabra": "momento",
+   "inicio": 2.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "otro?",
+   "inicio": 2.68,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Las",
+   "inicio": 3.564,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ciudades",
+   "inicio": 3.684,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cambiarían",
+   "inicio": 3.984,
+   "dur": 0.46
+  },
+  {
+   "palabra": "más",
+   "inicio": 4.444,
+   "dur": 0.48
+  },
+  {
+   "palabra": "rápido",
+   "inicio": 4.924,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.284,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lo",
+   "inicio": 5.464,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.464,
+   "dur": 0.12
+  },
+  {
+   "palabra": "creés.",
+   "inicio": 5.584,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Primero,",
+   "inicio": 6.462,
+   "dur": 0.42
+  },
+  {
+   "palabra": "se",
+   "inicio": 6.982,
+   "dur": 0.08
+  },
+  {
+   "palabra": "apagarían",
+   "inicio": 7.062,
+   "dur": 0.4
+  },
+  {
+   "palabra": "las",
+   "inicio": 7.462,
+   "dur": 0.14
+  },
+  {
+   "palabra": "luces,",
+   "inicio": 7.602,
+   "dur": 0.34
+  },
+  {
+   "palabra": "porque",
+   "inicio": 8.082,
+   "dur": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 8.242,
+   "dur": 0.12
+  },
+  {
+   "palabra": "plantas",
+   "inicio": 8.362,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.742,
+   "dur": 0.06
+  },
+  {
+   "palabra": "energía",
+   "inicio": 8.802,
+   "dur": 0.26
+  },
+  {
+   "palabra": "necesitan",
+   "inicio": 9.062,
+   "dur": 0.64
+  },
+  {
+   "palabra": "gente",
+   "inicio": 9.702,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.002,
+   "dur": 0.22
+  },
+  {
+   "palabra": "combustible.",
+   "inicio": 10.222,
+   "dur": 0.54
+  },
+  {
+   "palabra": "En",
+   "inicio": 11.371,
+   "dur": 0.52
+  },
+  {
+   "palabra": "unas",
+   "inicio": 11.899,
+   "dur": 0.068
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 11.975,
+   "dur": 0.068
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.051,
+   "dur": 0.068
+  },
+  {
+   "palabra": "seis",
+   "inicio": 12.127,
+   "dur": 0.068
+  },
+  {
+   "palabra": "horas,",
+   "inicio": 12.271,
+   "dur": 0.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.111,
+   "dur": 0.18
+  },
+  {
+   "palabra": "metro",
+   "inicio": 13.291,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.611,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Nueva",
+   "inicio": 13.731,
+   "dur": 0.22
+  },
+  {
+   "palabra": "York",
+   "inicio": 13.951,
+   "dur": 0.28
+  },
+  {
+   "palabra": "quedaría",
+   "inicio": 14.231,
+   "dur": 0.34
+  },
+  {
+   "palabra": "inundado,",
+   "inicio": 14.571,
+   "dur": 0.5
+  },
+  {
+   "palabra": "porque",
+   "inicio": 15.171,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 15.331,
+   "dur": 0.32
+  },
+  {
+   "palabra": "prendería",
+   "inicio": 15.651,
+   "dur": 0.52
+  },
+  {
+   "palabra": "las",
+   "inicio": 16.171,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bombas",
+   "inicio": 16.291,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.711,
+   "dur": 0.1
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 16.811,
+   "dur": 0.26
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 17.703,
+   "dur": 0.1
+  },
+  {
+   "palabra": "los",
+   "inicio": 17.803,
+   "dur": 0.1
+  },
+  {
+   "palabra": "perros?",
+   "inicio": 17.903,
+   "dur": 0.34
+  },
+  {
+   "palabra": "La",
+   "inicio": 18.901,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mayoría",
+   "inicio": 19.001,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.241,
+   "dur": 0.26
+  },
+  {
+   "palabra": "duraría",
+   "inicio": 19.501,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mucho",
+   "inicio": 19.761,
+   "dur": 0.16
+  },
+  {
+   "palabra": "solos.",
+   "inicio": 19.921,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Los",
+   "inicio": 20.843,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gatos,",
+   "inicio": 20.983,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.523,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cambio,",
+   "inicio": 21.603,
+   "dur": 0.22
+  },
+  {
+   "palabra": "estarían",
+   "inicio": 21.923,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bien.",
+   "inicio": 22.183,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Los",
+   "inicio": 22.945,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cultivos",
+   "inicio": 23.085,
+   "dur": 0.5
+  },
+  {
+   "palabra": "volverían",
+   "inicio": 23.585,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.965,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ser",
+   "inicio": 24.045,
+   "dur": 0.14
+  },
+  {
+   "palabra": "silvestres,",
+   "inicio": 24.185,
+   "dur": 0.66
+  },
+  {
+   "palabra": "los",
+   "inicio": 25.305,
+   "dur": 0.06
+  },
+  {
+   "palabra": "insectos",
+   "inicio": 25.365,
+   "dur": 0.48
+  },
+  {
+   "palabra": "se",
+   "inicio": 25.845,
+   "dur": 0.08
+  },
+  {
+   "palabra": "multiplicarían",
+   "inicio": 25.925,
+   "dur": 0.84
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.765,
+   "dur": 0.22
+  },
+  {
+   "palabra": "las",
+   "inicio": 26.985,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vacas",
+   "inicio": 27.125,
+   "dur": 0.3
+  },
+  {
+   "palabra": "morirían",
+   "inicio": 27.425,
+   "dur": 0.46
+  },
+  {
+   "palabra": "en",
+   "inicio": 27.885,
+   "dur": 0.08
+  },
+  {
+   "palabra": "masa.",
+   "inicio": 27.965,
+   "dur": 0.18
+  },
+  {
+   "palabra": "En",
+   "inicio": 28.728,
+   "dur": 0.14
+  },
+  {
+   "palabra": "unos",
+   "inicio": 28.868,
+   "dur": 0.16
+  },
+  {
+   "palabra": "veinte",
+   "inicio": 29.028,
+   "dur": 0.34
+  },
+  {
+   "palabra": "años,",
+   "inicio": 29.368,
+   "dur": 0.28
+  },
+  {
+   "palabra": "los",
+   "inicio": 29.768,
+   "dur": 0.08
+  },
+  {
+   "palabra": "postes",
+   "inicio": 29.848,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.228,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.288,
+   "dur": 0.1
+  },
+  {
+   "palabra": "luz",
+   "inicio": 30.388,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 30.588,
+   "dur": 0.08
+  },
+  {
+   "palabra": "caerían,",
+   "inicio": 30.668,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 31.508,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 31.568,
+   "dur": 0.12
+  },
+  {
+   "palabra": "árboles",
+   "inicio": 31.688,
+   "dur": 0.38
+  },
+  {
+   "palabra": "crecerían",
+   "inicio": 32.068,
+   "dur": 0.52
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 32.588,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 32.828,
+   "dur": 0.24
+  },
+  {
+   "palabra": "las",
+   "inicio": 33.068,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casas.",
+   "inicio": 33.168,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Imaginate",
+   "inicio": 34.076,
+   "dur": 0.86
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.936,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Sexta",
+   "inicio": 35.076,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 35.416,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 35.476,
+   "dur": 0.28
+  },
+  {
+   "palabra": "convertida",
+   "inicio": 35.756,
+   "dur": 0.58
+  },
+  {
+   "palabra": "en",
+   "inicio": 36.336,
+   "dur": 0.1
+  },
+  {
+   "palabra": "selva:",
+   "inicio": 36.436,
+   "dur": 0.44
+  },
+  {
+   "palabra": "según",
+   "inicio": 36.956,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 37.116,
+   "dur": 0.14
+  },
+  {
+   "palabra": "escritor",
+   "inicio": 37.256,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Alan",
+   "inicio": 37.676,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Weisman,",
+   "inicio": 37.976,
+   "dur": 0.74
+  },
+  {
+   "palabra": "en",
+   "inicio": 38.796,
+   "dur": 0.08
+  },
+  {
+   "palabra": "unos",
+   "inicio": 38.876,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quinientos",
+   "inicio": 39.016,
+   "dur": 0.4
+  },
+  {
+   "palabra": "años",
+   "inicio": 39.416,
+   "dur": 0.24
+  },
+  {
+   "palabra": "las",
+   "inicio": 39.656,
+   "dur": 0.18
+  },
+  {
+   "palabra": "calles",
+   "inicio": 39.836,
+   "dur": 0.42
+  },
+  {
+   "palabra": "serían",
+   "inicio": 40.256,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bosques.",
+   "inicio": 40.516,
+   "dur": 0.42
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 41.498,
+   "dur": 0.16
+  },
+  {
+   "palabra": "qué",
+   "inicio": 41.658,
+   "dur": 0.12
+  },
+  {
+   "palabra": "quedaría",
+   "inicio": 41.778,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 42.138,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nosotros?",
+   "inicio": 42.238,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Estatuas",
+   "inicio": 43.336,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 43.756,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bronce,",
+   "inicio": 43.856,
+   "dur": 0.46
+  },
+  {
+   "palabra": "ollas",
+   "inicio": 44.436,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 44.636,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cerámica",
+   "inicio": 44.716,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 45.236,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 45.356,
+   "dur": 0.1
+  },
+  {
+   "palabra": "capa",
+   "inicio": 45.456,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 45.776,
+   "dur": 0.06
+  },
+  {
+   "palabra": "plástico",
+   "inicio": 45.796,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 46.196,
+   "dur": 0.14
+  },
+  {
+   "palabra": "podría",
+   "inicio": 46.336,
+   "dur": 0.28
+  },
+  {
+   "palabra": "durar",
+   "inicio": 46.616,
+   "dur": 0.3
+  },
+  {
+   "palabra": "miles",
+   "inicio": 46.916,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 47.076,
+   "dur": 0.2
+  },
+  {
+   "palabra": "años.",
+   "inicio": 47.276,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 48.088,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 48.528,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 48.628,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 48.748,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 49.008,
+   "dur": 0.42
+  },
+  {
+   "palabra": "es:",
+   "inicio": 49.428,
+   "dur": 0.28
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 49.708,
+   "dur": 0.6
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 50.308,
+   "dur": 0.44
+  },
+  {
+   "palabra": "si",
+   "inicio": 50.748,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 50.948,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 51.088,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 51.268,
+   "dur": 0.22
+  },
+  {
+   "palabra": "apagara?",
+   "inicio": 51.488,
+   "dur": 0.38
+  }
+ ]
+}
