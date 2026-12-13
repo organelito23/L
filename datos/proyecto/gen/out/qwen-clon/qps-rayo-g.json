@@ -1,0 +1,592 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Si te cayera un rayo, te tocaría algo de treinta mil grados: cinco veces más caliente que la superficie del Sol. Y te atraviesa en un abrir y cerrar de ojos. Lo más peligroso: el corazón se te puede parar. Por fuera, te puede quemar, romperte los tímpanos... y dejarte en la piel unas marcas rojas como ramas de árbol, que duran horas o días. Lo increíble: casi nueve de cada diez personas sobreviven, pero muchas quedan con problemas para siempre. Y un guardabosques gringo, Roy Sullivan, sobrevivió a siete rayos. Así que si truena, metete a una casa o a un carro cerrado. Seguime, que la próxima pregunta es: ¿qué pasaría si te tragaras un chicle?",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 0.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cayera",
+   "inicio": 0.26,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.5,
+   "dur": 0.1
+  },
+  {
+   "palabra": "rayo,",
+   "inicio": 0.6,
+   "dur": 0.36
+  },
+  {
+   "palabra": "te",
+   "inicio": 1.14,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tocaría",
+   "inicio": 1.2,
+   "dur": 0.42
+  },
+  {
+   "palabra": "algo",
+   "inicio": 1.62,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.84,
+   "dur": 0.12
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 1.96,
+   "dur": 0.3
+  },
+  {
+   "palabra": "mil",
+   "inicio": 2.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "grados:",
+   "inicio": 2.44,
+   "dur": 0.7
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 3.3,
+   "dur": 0.36
+  },
+  {
+   "palabra": "veces",
+   "inicio": 3.66,
+   "dur": 0.14
+  },
+  {
+   "palabra": "más",
+   "inicio": 3.8,
+   "dur": 0.2
+  },
+  {
+   "palabra": "caliente",
+   "inicio": 4.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.4,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.52,
+   "dur": 0.08
+  },
+  {
+   "palabra": "superficie",
+   "inicio": 4.6,
+   "dur": 0.54
+  },
+  {
+   "palabra": "del",
+   "inicio": 5.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Sol.",
+   "inicio": 5.26,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 6.122,
+   "dur": 0.12
+  },
+  {
+   "palabra": "te",
+   "inicio": 6.242,
+   "dur": 0.1
+  },
+  {
+   "palabra": "atraviesa",
+   "inicio": 6.342,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.722,
+   "dur": 0.08
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.802,
+   "dur": 0.08
+  },
+  {
+   "palabra": "abrir",
+   "inicio": 6.882,
+   "dur": 0.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.082,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cerrar",
+   "inicio": 7.222,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.462,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ojos.",
+   "inicio": 7.562,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 8.407,
+   "dur": 0.36
+  },
+  {
+   "palabra": "más",
+   "inicio": 8.767,
+   "dur": 0.18
+  },
+  {
+   "palabra": "peligroso:",
+   "inicio": 8.947,
+   "dur": 0.68
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.687,
+   "dur": 0.06
+  },
+  {
+   "palabra": "corazón",
+   "inicio": 9.747,
+   "dur": 0.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.107,
+   "dur": 0.2
+  },
+  {
+   "palabra": "te",
+   "inicio": 10.307,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puede",
+   "inicio": 10.407,
+   "dur": 0.18
+  },
+  {
+   "palabra": "parar.",
+   "inicio": 10.587,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Por",
+   "inicio": 11.404,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fuera,",
+   "inicio": 11.524,
+   "dur": 0.26
+  },
+  {
+   "palabra": "te",
+   "inicio": 11.924,
+   "dur": 0.08
+  },
+  {
+   "palabra": "puede",
+   "inicio": 12.004,
+   "dur": 0.2
+  },
+  {
+   "palabra": "quemar,",
+   "inicio": 12.204,
+   "dur": 0.38
+  },
+  {
+   "palabra": "romperte",
+   "inicio": 12.684,
+   "dur": 0.36
+  },
+  {
+   "palabra": "los",
+   "inicio": 13.044,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tímpanos...",
+   "inicio": 13.164,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.704,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dejarte",
+   "inicio": 13.944,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.244,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.304,
+   "dur": 0.08
+  },
+  {
+   "palabra": "piel",
+   "inicio": 14.384,
+   "dur": 0.16
+  },
+  {
+   "palabra": "unas",
+   "inicio": 14.544,
+   "dur": 0.16
+  },
+  {
+   "palabra": "marcas",
+   "inicio": 14.704,
+   "dur": 0.34
+  },
+  {
+   "palabra": "rojas",
+   "inicio": 15.044,
+   "dur": 0.36
+  },
+  {
+   "palabra": "como",
+   "inicio": 15.404,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ramas",
+   "inicio": 15.564,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.864,
+   "dur": 0.1
+  },
+  {
+   "palabra": "árbol,",
+   "inicio": 15.964,
+   "dur": 0.64
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.664,
+   "dur": 0.06
+  },
+  {
+   "palabra": "duran",
+   "inicio": 16.724,
+   "dur": 0.34
+  },
+  {
+   "palabra": "horas",
+   "inicio": 17.064,
+   "dur": 0.24
+  },
+  {
+   "palabra": "o",
+   "inicio": 17.304,
+   "dur": 0.16
+  },
+  {
+   "palabra": "días.",
+   "inicio": 17.464,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 18.334,
+   "dur": 0.34
+  },
+  {
+   "palabra": "increíble:",
+   "inicio": 18.674,
+   "dur": 0.56
+  },
+  {
+   "palabra": "casi",
+   "inicio": 19.354,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nueve",
+   "inicio": 19.454,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.894,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cada",
+   "inicio": 20.014,
+   "dur": 0.14
+  },
+  {
+   "palabra": "diez",
+   "inicio": 20.154,
+   "dur": 0.28
+  },
+  {
+   "palabra": "personas",
+   "inicio": 20.434,
+   "dur": 0.4
+  },
+  {
+   "palabra": "sobreviven,",
+   "inicio": 20.834,
+   "dur": 0.78
+  },
+  {
+   "palabra": "pero",
+   "inicio": 21.954,
+   "dur": 0.16
+  },
+  {
+   "palabra": "muchas",
+   "inicio": 22.114,
+   "dur": 0.22
+  },
+  {
+   "palabra": "quedan",
+   "inicio": 22.334,
+   "dur": 0.48
+  },
+  {
+   "palabra": "con",
+   "inicio": 22.814,
+   "dur": 0.1
+  },
+  {
+   "palabra": "problemas",
+   "inicio": 22.914,
+   "dur": 0.32
+  },
+  {
+   "palabra": "para",
+   "inicio": 23.234,
+   "dur": 0.26
+  },
+  {
+   "palabra": "siempre.",
+   "inicio": 23.494,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Y",
+   "inicio": 24.464,
+   "dur": 0.48
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.944,
+   "dur": 0.12
+  },
+  {
+   "palabra": "guardabosques",
+   "inicio": 25.064,
+   "dur": 0.58
+  },
+  {
+   "palabra": "gringo,",
+   "inicio": 25.644,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Roy",
+   "inicio": 26.284,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Sullivan,",
+   "inicio": 26.484,
+   "dur": 0.36
+  },
+  {
+   "palabra": "sobrevivió",
+   "inicio": 27.184,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 27.704,
+   "dur": 0.12
+  },
+  {
+   "palabra": "siete",
+   "inicio": 27.824,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rayos.",
+   "inicio": 27.964,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Así",
+   "inicio": 29.099,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.299,
+   "dur": 0.18
+  },
+  {
+   "palabra": "si",
+   "inicio": 29.679,
+   "dur": 0.06
+  },
+  {
+   "palabra": "truena,",
+   "inicio": 29.7,
+   "dur": 0.191
+  },
+  {
+   "palabra": "metete",
+   "inicio": 29.913,
+   "dur": 0.191
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.126,
+   "dur": 0.191
+  },
+  {
+   "palabra": "una",
+   "inicio": 30.338,
+   "dur": 0.191
+  },
+  {
+   "palabra": "casa",
+   "inicio": 30.551,
+   "dur": 0.191
+  },
+  {
+   "palabra": "o",
+   "inicio": 30.764,
+   "dur": 0.191
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.976,
+   "dur": 0.191
+  },
+  {
+   "palabra": "un",
+   "inicio": 31.189,
+   "dur": 0.191
+  },
+  {
+   "palabra": "carro",
+   "inicio": 31.402,
+   "dur": 0.191
+  },
+  {
+   "palabra": "cerrado.",
+   "inicio": 31.614,
+   "dur": 0.191
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 32.468,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 33.108,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.188,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 33.308,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 33.508,
+   "dur": 0.46
+  },
+  {
+   "palabra": "es:",
+   "inicio": 33.968,
+   "dur": 0.32
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 34.288,
+   "dur": 0.46
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 34.748,
+   "dur": 0.38
+  },
+  {
+   "palabra": "si",
+   "inicio": 35.128,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 35.268,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tragaras",
+   "inicio": 35.408,
+   "dur": 0.38
+  },
+  {
+   "palabra": "un",
+   "inicio": 35.788,
+   "dur": 0.1
+  },
+  {
+   "palabra": "chicle?",
+   "inicio": 35.888,
+   "dur": 0.28
+  }
+ ]
+}
