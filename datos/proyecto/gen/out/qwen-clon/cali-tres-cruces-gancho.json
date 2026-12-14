@@ -1,0 +1,742 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "En un cerro de Colombia pusieron tres cruces gigantes… para espantar a un demonio. Cuenta la leyenda que en Cali andaba suelto un demonio: el Buziraco. Había plagas, incendios y cosechas perdidas, y la gente le echaba la culpa a él. Entonces, en mil ochocientos treinta y siete, los frailes Juan y Vicente Cuesta subieron tres cruces de guadua al cerro, para espantarlo. En mil novecientos veinticinco, un terremoto tumbó las cruces… y según la leyenda, ¡el demonio se soltó! Por eso el padre Marco Tulio Collazos las mandó a hacer de concreto: la del centro mide veintiséis metros, igualita al Cristo Rey, y está desde mil novecientos treinta y ocho. Hoy, cada tres de mayo, la gente sube al cerro en peregrinación, a casi mil quinientos metros de altura. Seguime, que la próxima de Cali es: ¿por qué a Cali le dicen la Sucursal del Cielo?",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cerro",
+   "inicio": 0.26,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.54,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Colombia",
+   "inicio": 0.58,
+   "dur": 0.32
+  },
+  {
+   "palabra": "pusieron",
+   "inicio": 0.9,
+   "dur": 0.4
+  },
+  {
+   "palabra": "tres",
+   "inicio": 1.3,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cruces",
+   "inicio": 1.48,
+   "dur": 0.36
+  },
+  {
+   "palabra": "gigantes…",
+   "inicio": 1.84,
+   "dur": 0.7
+  },
+  {
+   "palabra": "para",
+   "inicio": 2.54,
+   "dur": 0.3
+  },
+  {
+   "palabra": "espantar",
+   "inicio": 2.84,
+   "dur": 0.58
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.54,
+   "dur": 0.12
+  },
+  {
+   "palabra": "demonio.",
+   "inicio": 3.66,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Cuenta",
+   "inicio": 4.667,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.967,
+   "dur": 0.1
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 5.067,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.487,
+   "dur": 0.14
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.627,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 5.707,
+   "dur": 0.32
+  },
+  {
+   "palabra": "andaba",
+   "inicio": 6.027,
+   "dur": 0.26
+  },
+  {
+   "palabra": "suelto",
+   "inicio": 6.287,
+   "dur": 0.3
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.587,
+   "dur": 0.08
+  },
+  {
+   "palabra": "demonio:",
+   "inicio": 6.667,
+   "dur": 0.5
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.327,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Buziraco.",
+   "inicio": 7.407,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Había",
+   "inicio": 8.434,
+   "dur": 0.06
+  },
+  {
+   "palabra": "plagas,",
+   "inicio": 8.434,
+   "dur": 0.06
+  },
+  {
+   "palabra": "incendios",
+   "inicio": 8.434,
+   "dur": 0.06
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.434,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cosechas",
+   "inicio": 8.434,
+   "dur": 0.06
+  },
+  {
+   "palabra": "perdidas,",
+   "inicio": 8.434,
+   "dur": 0.06
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.434,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.434,
+   "dur": 0.44
+  },
+  {
+   "palabra": "gente",
+   "inicio": 8.922,
+   "dur": 0.426
+  },
+  {
+   "palabra": "le",
+   "inicio": 9.394,
+   "dur": 0.426
+  },
+  {
+   "palabra": "echaba",
+   "inicio": 9.867,
+   "dur": 0.426
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.34,
+   "dur": 0.426
+  },
+  {
+   "palabra": "culpa",
+   "inicio": 10.813,
+   "dur": 0.426
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.286,
+   "dur": 0.426
+  },
+  {
+   "palabra": "él.",
+   "inicio": 11.759,
+   "dur": 0.426
+  },
+  {
+   "palabra": "Entonces,",
+   "inicio": 13.107,
+   "dur": 0.06
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.107,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mil",
+   "inicio": 13.401,
+   "dur": 0.309
+  },
+  {
+   "palabra": "ochocientos",
+   "inicio": 13.745,
+   "dur": 0.309
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 14.088,
+   "dur": 0.309
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.431,
+   "dur": 0.309
+  },
+  {
+   "palabra": "siete,",
+   "inicio": 14.775,
+   "dur": 0.309
+  },
+  {
+   "palabra": "los",
+   "inicio": 15.427,
+   "dur": 0.16
+  },
+  {
+   "palabra": "frailes",
+   "inicio": 15.587,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Juan",
+   "inicio": 15.947,
+   "dur": 0.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.187,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Vicente",
+   "inicio": 16.327,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Cuesta",
+   "inicio": 16.687,
+   "dur": 0.44
+  },
+  {
+   "palabra": "subieron",
+   "inicio": 17.127,
+   "dur": 0.36
+  },
+  {
+   "palabra": "tres",
+   "inicio": 17.487,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cruces",
+   "inicio": 17.687,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.067,
+   "dur": 0.1
+  },
+  {
+   "palabra": "guadua",
+   "inicio": 18.167,
+   "dur": 0.32
+  },
+  {
+   "palabra": "al",
+   "inicio": 18.487,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cerro,",
+   "inicio": 18.587,
+   "dur": 0.34
+  },
+  {
+   "palabra": "para",
+   "inicio": 19.127,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espantarlo.",
+   "inicio": 19.227,
+   "dur": 0.68
+  },
+  {
+   "palabra": "En",
+   "inicio": 20.486,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mil",
+   "inicio": 20.666,
+   "dur": 0.2
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 20.866,
+   "dur": 0.56
+  },
+  {
+   "palabra": "veinticinco,",
+   "inicio": 21.426,
+   "dur": 0.7
+  },
+  {
+   "palabra": "un",
+   "inicio": 22.186,
+   "dur": 0.1
+  },
+  {
+   "palabra": "terremoto",
+   "inicio": 22.286,
+   "dur": 0.42
+  },
+  {
+   "palabra": "tumbó",
+   "inicio": 22.706,
+   "dur": 0.34
+  },
+  {
+   "palabra": "las",
+   "inicio": 23.046,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cruces…",
+   "inicio": 23.166,
+   "dur": 0.66
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.826,
+   "dur": 0.34
+  },
+  {
+   "palabra": "según",
+   "inicio": 24.166,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.366,
+   "dur": 0.18
+  },
+  {
+   "palabra": "leyenda,",
+   "inicio": 24.546,
+   "dur": 0.46
+  },
+  {
+   "palabra": "¡el",
+   "inicio": 25.126,
+   "dur": 0.1
+  },
+  {
+   "palabra": "demonio",
+   "inicio": 25.226,
+   "dur": 0.4
+  },
+  {
+   "palabra": "se",
+   "inicio": 25.626,
+   "dur": 0.1
+  },
+  {
+   "palabra": "soltó!",
+   "inicio": 25.726,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Por",
+   "inicio": 26.569,
+   "dur": 0.14
+  },
+  {
+   "palabra": "eso",
+   "inicio": 26.709,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.929,
+   "dur": 0.32
+  },
+  {
+   "palabra": "padre",
+   "inicio": 27.249,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Marco",
+   "inicio": 27.449,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Tulio",
+   "inicio": 27.749,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Collazos",
+   "inicio": 28.189,
+   "dur": 0.54
+  },
+  {
+   "palabra": "las",
+   "inicio": 28.729,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mandó",
+   "inicio": 28.849,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.169,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hacer",
+   "inicio": 29.249,
+   "dur": 0.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.369,
+   "dur": 0.1
+  },
+  {
+   "palabra": "concreto:",
+   "inicio": 29.469,
+   "dur": 0.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.109,
+   "dur": 0.3
+  },
+  {
+   "palabra": "del",
+   "inicio": 30.409,
+   "dur": 0.1
+  },
+  {
+   "palabra": "centro",
+   "inicio": 30.509,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mide",
+   "inicio": 30.709,
+   "dur": 0.34
+  },
+  {
+   "palabra": "veintiséis",
+   "inicio": 31.049,
+   "dur": 0.52
+  },
+  {
+   "palabra": "metros,",
+   "inicio": 31.569,
+   "dur": 0.32
+  },
+  {
+   "palabra": "igualita",
+   "inicio": 32.049,
+   "dur": 0.36
+  },
+  {
+   "palabra": "al",
+   "inicio": 32.409,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Cristo",
+   "inicio": 32.489,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Rey,",
+   "inicio": 32.689,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.309,
+   "dur": 0.06
+  },
+  {
+   "palabra": "está",
+   "inicio": 33.349,
+   "dur": 0.18
+  },
+  {
+   "palabra": "desde",
+   "inicio": 33.529,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mil",
+   "inicio": 33.689,
+   "dur": 0.26
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 33.949,
+   "dur": 0.52
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 34.469,
+   "dur": 0.22
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.689,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ocho.",
+   "inicio": 34.769,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 35.47,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cada",
+   "inicio": 35.93,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tres",
+   "inicio": 36.13,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.37,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mayo,",
+   "inicio": 36.47,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.87,
+   "dur": 0.06
+  },
+  {
+   "palabra": "gente",
+   "inicio": 36.93,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sube",
+   "inicio": 37.09,
+   "dur": 0.3
+  },
+  {
+   "palabra": "al",
+   "inicio": 37.39,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cerro",
+   "inicio": 37.47,
+   "dur": 0.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 37.79,
+   "dur": 0.06
+  },
+  {
+   "palabra": "peregrinación,",
+   "inicio": 37.83,
+   "dur": 0.68
+  },
+  {
+   "palabra": "a",
+   "inicio": 38.89,
+   "dur": 0.16
+  },
+  {
+   "palabra": "casi",
+   "inicio": 39.05,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mil",
+   "inicio": 39.19,
+   "dur": 0.26
+  },
+  {
+   "palabra": "quinientos",
+   "inicio": 39.45,
+   "dur": 0.4
+  },
+  {
+   "palabra": "metros",
+   "inicio": 39.85,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 40.09,
+   "dur": 0.18
+  },
+  {
+   "palabra": "altura.",
+   "inicio": 40.27,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 41.23,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 41.87,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 41.95,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 42.05,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 42.31,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 42.53,
+   "dur": 0.28
+  },
+  {
+   "palabra": "es:",
+   "inicio": 42.81,
+   "dur": 0.18
+  },
+  {
+   "palabra": "¿por",
+   "inicio": 42.99,
+   "dur": 0.5
+  },
+  {
+   "palabra": "qué",
+   "inicio": 43.49,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 43.67,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 43.77,
+   "dur": 0.28
+  },
+  {
+   "palabra": "le",
+   "inicio": 44.05,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 44.13,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 44.33,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Sucursal",
+   "inicio": 44.49,
+   "dur": 0.46
+  },
+  {
+   "palabra": "del",
+   "inicio": 44.95,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Cielo?",
+   "inicio": 45.07,
+   "dur": 0.4
+  }
+ ]
+}
