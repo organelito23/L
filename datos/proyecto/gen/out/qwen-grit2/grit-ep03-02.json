@@ -1,0 +1,307 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Today's question: what would happen if you were frozen for forty six thousand years? We'll go step by step. The freeze. The ice. The long wait. And the thaw. And at the end, I'll tell you why some scientists aren't fully convinced. Including the part where I'm a little jealous.",
+ "lineas": [
+  {
+   "texto": "Today's question: what would happen if you were frozen for forty six thousand years?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.817
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 5.317,
+   "dur": 1.162
+  },
+  {
+   "texto": "The freeze.",
+   "parrafo": 0,
+   "t0": 6.929,
+   "dur": 0.724
+  },
+  {
+   "texto": "The ice.",
+   "parrafo": 0,
+   "t0": 8.103,
+   "dur": 0.766
+  },
+  {
+   "texto": "The long wait.",
+   "parrafo": 0,
+   "t0": 9.319,
+   "dur": 1.012
+  },
+  {
+   "texto": "And the thaw.",
+   "parrafo": 0,
+   "t0": 10.781,
+   "dur": 1.175
+  },
+  {
+   "texto": "And at the end, I'll tell you why some scientists aren't fully convinced.",
+   "parrafo": 0,
+   "t0": 12.406,
+   "dur": 3.661
+  },
+  {
+   "texto": "Including the part where I'm a little jealous.",
+   "parrafo": 0,
+   "t0": 16.517,
+   "dur": 2.455
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Today's",
+   "inicio": 0.0,
+   "dur": 0.44
+  },
+  {
+   "palabra": "question:",
+   "inicio": 0.44,
+   "dur": 0.38
+  },
+  {
+   "palabra": "what",
+   "inicio": 1.3,
+   "dur": 0.2
+  },
+  {
+   "palabra": "would",
+   "inicio": 1.5,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happen",
+   "inicio": 1.68,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 2.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 2.2,
+   "dur": 0.14
+  },
+  {
+   "palabra": "were",
+   "inicio": 2.34,
+   "dur": 0.1
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 2.44,
+   "dur": 0.36
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "forty",
+   "inicio": 3.08,
+   "dur": 0.28
+  },
+  {
+   "palabra": "six",
+   "inicio": 3.36,
+   "dur": 0.28
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 3.64,
+   "dur": 0.36
+  },
+  {
+   "palabra": "years?",
+   "inicio": 4.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 5.317,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 5.497,
+   "dur": 0.12
+  },
+  {
+   "palabra": "step",
+   "inicio": 5.617,
+   "dur": 0.22
+  },
+  {
+   "palabra": "by",
+   "inicio": 5.837,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 6.037,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.929,
+   "dur": 0.14
+  },
+  {
+   "palabra": "freeze.",
+   "inicio": 7.069,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.103,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ice.",
+   "inicio": 8.263,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.319,
+   "dur": 0.12
+  },
+  {
+   "palabra": "long",
+   "inicio": 9.439,
+   "dur": 0.28
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 9.719,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 10.781,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.161,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thaw.",
+   "inicio": 11.361,
+   "dur": 0.4
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.406,
+   "dur": 0.16
+  },
+  {
+   "palabra": "at",
+   "inicio": 12.566,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.706,
+   "dur": 0.16
+  },
+  {
+   "palabra": "end,",
+   "inicio": 12.866,
+   "dur": 0.24
+  },
+  {
+   "palabra": "I'll",
+   "inicio": 13.226,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tell",
+   "inicio": 13.346,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 13.526,
+   "dur": 0.2
+  },
+  {
+   "palabra": "why",
+   "inicio": 13.726,
+   "dur": 0.14
+  },
+  {
+   "palabra": "some",
+   "inicio": 13.866,
+   "dur": 0.22
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 14.086,
+   "dur": 0.52
+  },
+  {
+   "palabra": "aren't",
+   "inicio": 14.606,
+   "dur": 0.58
+  },
+  {
+   "palabra": "fully",
+   "inicio": 15.186,
+   "dur": 0.16
+  },
+  {
+   "palabra": "convinced.",
+   "inicio": 15.346,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Including",
+   "inicio": 16.517,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.897,
+   "dur": 0.3
+  },
+  {
+   "palabra": "part",
+   "inicio": 17.197,
+   "dur": 0.2
+  },
+  {
+   "palabra": "where",
+   "inicio": 17.397,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 17.597,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.797,
+   "dur": 0.08
+  },
+  {
+   "palabra": "little",
+   "inicio": 17.877,
+   "dur": 0.26
+  },
+  {
+   "palabra": "jealous.",
+   "inicio": 18.137,
+   "dur": 0.4
+  }
+ ]
+}
