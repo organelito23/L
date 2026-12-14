@@ -1,0 +1,171 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "One of the hardest jolts a person is known to have survived was a little over two hundred, in a race car crash, for a split second. And only just.",
+ "lineas": [
+  {
+   "texto": "One of the hardest jolts a person is known to have survived was a little over two hundred, in a race car crash, for a split second.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 7.868
+  },
+  {
+   "texto": "And only just.",
+   "parrafo": 0,
+   "t0": 8.318,
+   "dur": 1.126
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "One",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 0.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hardest",
+   "inicio": 0.44,
+   "dur": 0.34
+  },
+  {
+   "palabra": "jolts",
+   "inicio": 0.78,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.28,
+   "dur": 0.08
+  },
+  {
+   "palabra": "person",
+   "inicio": 1.36,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "known",
+   "inicio": 1.84,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.02,
+   "dur": 0.18
+  },
+  {
+   "palabra": "have",
+   "inicio": 2.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "survived",
+   "inicio": 2.32,
+   "dur": 0.44
+  },
+  {
+   "palabra": "was",
+   "inicio": 2.76,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.22,
+   "dur": 0.14
+  },
+  {
+   "palabra": "little",
+   "inicio": 3.36,
+   "dur": 0.18
+  },
+  {
+   "palabra": "over",
+   "inicio": 3.54,
+   "dur": 0.34
+  },
+  {
+   "palabra": "two",
+   "inicio": 3.88,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hundred,",
+   "inicio": 4.14,
+   "dur": 0.44
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.92,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.06,
+   "dur": 0.12
+  },
+  {
+   "palabra": "race",
+   "inicio": 5.18,
+   "dur": 0.26
+  },
+  {
+   "palabra": "car",
+   "inicio": 5.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "crash,",
+   "inicio": 5.68,
+   "dur": 0.42
+  },
+  {
+   "palabra": "for",
+   "inicio": 6.46,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.64,
+   "dur": 0.12
+  },
+  {
+   "palabra": "split",
+   "inicio": 6.76,
+   "dur": 0.26
+  },
+  {
+   "palabra": "second.",
+   "inicio": 7.02,
+   "dur": 0.5
+  },
+  {
+   "palabra": "And",
+   "inicio": 8.318,
+   "dur": 0.18
+  },
+  {
+   "palabra": "only",
+   "inicio": 8.498,
+   "dur": 0.3
+  },
+  {
+   "palabra": "just.",
+   "inicio": 8.798,
+   "dur": 0.32
+  }
+ ]
+}
