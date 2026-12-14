@@ -1,0 +1,446 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "You've probably read that tardigrades survive a hundred and fifty one degrees. That number comes from an old experiment, and newer tests tell a different story. In 2020, a team at the University of Copenhagen tested a tough species in its paused state. Twenty four hours at sixty three degrees killed half of them. One hour at eighty three degrees did the same. So a full Moon day in direct sunlight? That would likely cook a lot of us.",
+ "lineas": [
+  {
+   "texto": "You've probably read that tardigrades survive a hundred and fifty one degrees.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.016
+  },
+  {
+   "texto": "That number comes from an old experiment, and newer tests tell a different story.",
+   "parrafo": 0,
+   "t0": 4.466,
+   "dur": 4.272
+  },
+  {
+   "texto": "In 2020, a team at the University of Copenhagen tested a tough species in its paused state.",
+   "parrafo": 1,
+   "t0": 9.188,
+   "dur": 5.687
+  },
+  {
+   "texto": "Twenty four hours at sixty three degrees killed half of them.",
+   "parrafo": 1,
+   "t0": 15.325,
+   "dur": 3.019
+  },
+  {
+   "texto": "One hour at eighty three degrees did the same.",
+   "parrafo": 1,
+   "t0": 18.794,
+   "dur": 2.957
+  },
+  {
+   "texto": "So a full Moon day in direct sunlight?",
+   "parrafo": 2,
+   "t0": 22.201,
+   "dur": 2.493
+  },
+  {
+   "texto": "That would likely cook a lot of us.",
+   "parrafo": 2,
+   "t0": 25.194,
+   "dur": 1.959
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "You've",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "probably",
+   "inicio": 0.3,
+   "dur": 0.36
+  },
+  {
+   "palabra": "read",
+   "inicio": 0.66,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that",
+   "inicio": 0.98,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 1.18,
+   "dur": 0.64
+  },
+  {
+   "palabra": "survive",
+   "inicio": 1.82,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.16,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 2.4,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 2.84,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one",
+   "inicio": 3.04,
+   "dur": 0.28
+  },
+  {
+   "palabra": "degrees.",
+   "inicio": 3.32,
+   "dur": 0.22
+  },
+  {
+   "palabra": "That",
+   "inicio": 4.466,
+   "dur": 0.2
+  },
+  {
+   "palabra": "number",
+   "inicio": 4.666,
+   "dur": 0.26
+  },
+  {
+   "palabra": "comes",
+   "inicio": 4.926,
+   "dur": 0.26
+  },
+  {
+   "palabra": "from",
+   "inicio": 5.186,
+   "dur": 0.22
+  },
+  {
+   "palabra": "an",
+   "inicio": 5.406,
+   "dur": 0.14
+  },
+  {
+   "palabra": "old",
+   "inicio": 5.546,
+   "dur": 0.22
+  },
+  {
+   "palabra": "experiment,",
+   "inicio": 5.766,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.646,
+   "dur": 0.2
+  },
+  {
+   "palabra": "newer",
+   "inicio": 6.846,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tests",
+   "inicio": 7.066,
+   "dur": 0.38
+  },
+  {
+   "palabra": "tell",
+   "inicio": 7.446,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.726,
+   "dur": 0.12
+  },
+  {
+   "palabra": "different",
+   "inicio": 7.846,
+   "dur": 0.24
+  },
+  {
+   "palabra": "story.",
+   "inicio": 8.086,
+   "dur": 0.38
+  },
+  {
+   "palabra": "In",
+   "inicio": 9.188,
+   "dur": 0.14
+  },
+  {
+   "palabra": "2020,",
+   "inicio": 9.328,
+   "dur": 0.56
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.228,
+   "dur": 0.12
+  },
+  {
+   "palabra": "team",
+   "inicio": 10.348,
+   "dur": 0.26
+  },
+  {
+   "palabra": "at",
+   "inicio": 10.608,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.768,
+   "dur": 0.08
+  },
+  {
+   "palabra": "University",
+   "inicio": 10.848,
+   "dur": 0.48
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.328,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Copenhagen",
+   "inicio": 11.548,
+   "dur": 0.62
+  },
+  {
+   "palabra": "tested",
+   "inicio": 12.168,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.488,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tough",
+   "inicio": 12.708,
+   "dur": 0.26
+  },
+  {
+   "palabra": "species",
+   "inicio": 12.968,
+   "dur": 0.5
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.468,
+   "dur": 0.28
+  },
+  {
+   "palabra": "its",
+   "inicio": 13.748,
+   "dur": 0.14
+  },
+  {
+   "palabra": "paused",
+   "inicio": 13.888,
+   "dur": 0.4
+  },
+  {
+   "palabra": "state.",
+   "inicio": 14.288,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Twenty",
+   "inicio": 15.325,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 15.545,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hours",
+   "inicio": 15.845,
+   "dur": 0.22
+  },
+  {
+   "palabra": "at",
+   "inicio": 16.065,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 16.325,
+   "dur": 0.28
+  },
+  {
+   "palabra": "three",
+   "inicio": 16.605,
+   "dur": 0.32
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 16.925,
+   "dur": 0.28
+  },
+  {
+   "palabra": "killed",
+   "inicio": 17.205,
+   "dur": 0.34
+  },
+  {
+   "palabra": "half",
+   "inicio": 17.545,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 17.805,
+   "dur": 0.16
+  },
+  {
+   "palabra": "them.",
+   "inicio": 17.965,
+   "dur": 0.18
+  },
+  {
+   "palabra": "One",
+   "inicio": 18.794,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hour",
+   "inicio": 19.014,
+   "dur": 0.36
+  },
+  {
+   "palabra": "at",
+   "inicio": 19.374,
+   "dur": 0.26
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 19.634,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three",
+   "inicio": 19.894,
+   "dur": 0.3
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 20.194,
+   "dur": 0.38
+  },
+  {
+   "palabra": "did",
+   "inicio": 20.574,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.874,
+   "dur": 0.18
+  },
+  {
+   "palabra": "same.",
+   "inicio": 21.054,
+   "dur": 0.36
+  },
+  {
+   "palabra": "So",
+   "inicio": 22.201,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.461,
+   "dur": 0.2
+  },
+  {
+   "palabra": "full",
+   "inicio": 22.661,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Moon",
+   "inicio": 22.921,
+   "dur": 0.28
+  },
+  {
+   "palabra": "day",
+   "inicio": 23.201,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 23.541,
+   "dur": 0.22
+  },
+  {
+   "palabra": "direct",
+   "inicio": 23.761,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sunlight?",
+   "inicio": 24.021,
+   "dur": 0.38
+  },
+  {
+   "palabra": "That",
+   "inicio": 25.194,
+   "dur": 0.18
+  },
+  {
+   "palabra": "would",
+   "inicio": 25.374,
+   "dur": 0.14
+  },
+  {
+   "palabra": "likely",
+   "inicio": 25.514,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cook",
+   "inicio": 25.794,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.094,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lot",
+   "inicio": 26.274,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 26.474,
+   "dur": 0.18
+  },
+  {
+   "palabra": "us.",
+   "inicio": 26.654,
+   "dur": 0.18
+  }
+ ]
+}
