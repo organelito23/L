@@ -1,0 +1,412 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The age didn't come from the worm itself. It came from radiocarbon dating of plant bits in the burrow. Between about forty five and a half and forty seven and a half thousand years old. Some scientists aren't fully convinced. Could a younger worm have sneaked into the sample somehow? The team says they took the sample carefully, deep inside frozen ground. But it's fair to ask. And it's not alone.",
+ "lineas": [
+  {
+   "texto": "The age didn't come from the worm itself.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.493
+  },
+  {
+   "texto": "It came from radiocarbon dating of plant bits in the burrow.",
+   "parrafo": 0,
+   "t0": 2.943,
+   "dur": 3.207
+  },
+  {
+   "texto": "Between about forty five and a half and forty seven and a half thousand years old.",
+   "parrafo": 0,
+   "t0": 6.6,
+   "dur": 3.871
+  },
+  {
+   "texto": "Some scientists aren't fully convinced.",
+   "parrafo": 0,
+   "t0": 10.922,
+   "dur": 2.135
+  },
+  {
+   "texto": "Could a younger worm have sneaked into the sample somehow?",
+   "parrafo": 0,
+   "t0": 13.506,
+   "dur": 2.731
+  },
+  {
+   "texto": "The team says they took the sample carefully, deep inside frozen ground.",
+   "parrafo": 0,
+   "t0": 16.738,
+   "dur": 4.292
+  },
+  {
+   "texto": "But it's fair to ask.",
+   "parrafo": 0,
+   "t0": 21.479,
+   "dur": 1.27
+  },
+  {
+   "texto": "And it's not alone.",
+   "parrafo": 0,
+   "t0": 23.199,
+   "dur": 1.175
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "age",
+   "inicio": 0.12,
+   "dur": 0.36
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 0.48,
+   "dur": 0.44
+  },
+  {
+   "palabra": "come",
+   "inicio": 0.92,
+   "dur": 0.16
+  },
+  {
+   "palabra": "from",
+   "inicio": 1.08,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.32,
+   "dur": 0.14
+  },
+  {
+   "palabra": "worm",
+   "inicio": 1.46,
+   "dur": 0.26
+  },
+  {
+   "palabra": "itself.",
+   "inicio": 1.72,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It",
+   "inicio": 2.943,
+   "dur": 0.14
+  },
+  {
+   "palabra": "came",
+   "inicio": 3.083,
+   "dur": 0.24
+  },
+  {
+   "palabra": "from",
+   "inicio": 3.323,
+   "dur": 0.18
+  },
+  {
+   "palabra": "radiocarbon",
+   "inicio": 3.503,
+   "dur": 0.78
+  },
+  {
+   "palabra": "dating",
+   "inicio": 4.283,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.503,
+   "dur": 0.22
+  },
+  {
+   "palabra": "plant",
+   "inicio": 4.723,
+   "dur": 0.28
+  },
+  {
+   "palabra": "bits",
+   "inicio": 5.003,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.323,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.503,
+   "dur": 0.08
+  },
+  {
+   "palabra": "burrow.",
+   "inicio": 5.583,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Between",
+   "inicio": 6.6,
+   "dur": 0.24
+  },
+  {
+   "palabra": "about",
+   "inicio": 6.84,
+   "dur": 0.32
+  },
+  {
+   "palabra": "forty",
+   "inicio": 7.16,
+   "dur": 0.3
+  },
+  {
+   "palabra": "five",
+   "inicio": 7.46,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.74,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.92,
+   "dur": 0.1
+  },
+  {
+   "palabra": "half",
+   "inicio": 8.02,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.3,
+   "dur": 0.14
+  },
+  {
+   "palabra": "forty",
+   "inicio": 8.44,
+   "dur": 0.26
+  },
+  {
+   "palabra": "seven",
+   "inicio": 8.7,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.02,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.18,
+   "dur": 0.1
+  },
+  {
+   "palabra": "half",
+   "inicio": 9.28,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 9.48,
+   "dur": 0.32
+  },
+  {
+   "palabra": "years",
+   "inicio": 9.8,
+   "dur": 0.22
+  },
+  {
+   "palabra": "old.",
+   "inicio": 10.02,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Some",
+   "inicio": 10.922,
+   "dur": 0.26
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 11.182,
+   "dur": 0.52
+  },
+  {
+   "palabra": "aren't",
+   "inicio": 11.702,
+   "dur": 0.48
+  },
+  {
+   "palabra": "fully",
+   "inicio": 12.182,
+   "dur": 0.14
+  },
+  {
+   "palabra": "convinced.",
+   "inicio": 12.322,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Could",
+   "inicio": 13.506,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.666,
+   "dur": 0.08
+  },
+  {
+   "palabra": "younger",
+   "inicio": 13.746,
+   "dur": 0.22
+  },
+  {
+   "palabra": "worm",
+   "inicio": 13.966,
+   "dur": 0.34
+  },
+  {
+   "palabra": "have",
+   "inicio": 14.306,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sneaked",
+   "inicio": 14.486,
+   "dur": 0.38
+  },
+  {
+   "palabra": "into",
+   "inicio": 14.866,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.026,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sample",
+   "inicio": 15.206,
+   "dur": 0.32
+  },
+  {
+   "palabra": "somehow?",
+   "inicio": 15.526,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.738,
+   "dur": 0.12
+  },
+  {
+   "palabra": "team",
+   "inicio": 16.858,
+   "dur": 0.32
+  },
+  {
+   "palabra": "says",
+   "inicio": 17.178,
+   "dur": 0.3
+  },
+  {
+   "palabra": "they",
+   "inicio": 17.478,
+   "dur": 0.24
+  },
+  {
+   "palabra": "took",
+   "inicio": 17.718,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.958,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sample",
+   "inicio": 18.118,
+   "dur": 0.34
+  },
+  {
+   "palabra": "carefully,",
+   "inicio": 18.458,
+   "dur": 0.56
+  },
+  {
+   "palabra": "deep",
+   "inicio": 19.278,
+   "dur": 0.2
+  },
+  {
+   "palabra": "inside",
+   "inicio": 19.478,
+   "dur": 0.38
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 19.858,
+   "dur": 0.44
+  },
+  {
+   "palabra": "ground.",
+   "inicio": 20.298,
+   "dur": 0.4
+  },
+  {
+   "palabra": "But",
+   "inicio": 21.479,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it's",
+   "inicio": 21.639,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fair",
+   "inicio": 21.839,
+   "dur": 0.14
+  },
+  {
+   "palabra": "to",
+   "inicio": 21.979,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ask.",
+   "inicio": 22.139,
+   "dur": 0.42
+  },
+  {
+   "palabra": "And",
+   "inicio": 23.199,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it's",
+   "inicio": 23.359,
+   "dur": 0.18
+  },
+  {
+   "palabra": "not",
+   "inicio": 23.539,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alone.",
+   "inicio": 23.719,
+   "dur": 0.24
+  }
+ ]
+}
