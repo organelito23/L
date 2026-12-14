@@ -1,0 +1,487 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The ground is a tiny bit radioactive, naturally. Over thousands of years, small bits of damage add up, and a paused body can't fix them. That's why forty six thousand years shocked everyone. Before this, the record for a worm like this was a few decades. For you, the closest thing is a human embryo. In 2025, a baby was born from an embryo that had been frozen for more than thirty years. Thirty years, as a tiny cluster of cells, in liquid nitrogen. That's amazing.",
+ "lineas": [
+  {
+   "texto": "The ground is a tiny bit radioactive, naturally.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.479
+  },
+  {
+   "texto": "Over thousands of years, small bits of damage add up, and a paused body can't fix them.",
+   "parrafo": 0,
+   "t0": 3.929,
+   "dur": 6.354
+  },
+  {
+   "texto": "That's why forty six thousand years shocked everyone.",
+   "parrafo": 0,
+   "t0": 10.733,
+   "dur": 2.934
+  },
+  {
+   "texto": "Before this, the record for a worm like this was a few decades.",
+   "parrafo": 0,
+   "t0": 14.117,
+   "dur": 3.894
+  },
+  {
+   "texto": "For you, the closest thing is a human embryo.",
+   "parrafo": 0,
+   "t0": 18.461,
+   "dur": 3.214
+  },
+  {
+   "texto": "In 2025, a baby was born from an embryo that had been frozen for more than thirty years.",
+   "parrafo": 0,
+   "t0": 22.126,
+   "dur": 5.252
+  },
+  {
+   "texto": "Thirty years, as a tiny cluster of cells, in liquid nitrogen.",
+   "parrafo": 0,
+   "t0": 27.827,
+   "dur": 4.176
+  },
+  {
+   "texto": "That's amazing.",
+   "parrafo": 0,
+   "t0": 32.453,
+   "dur": 1.201
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ground",
+   "inicio": 0.14,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.52,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.78,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 0.88,
+   "dur": 0.44
+  },
+  {
+   "palabra": "bit",
+   "inicio": 1.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "radioactive,",
+   "inicio": 1.56,
+   "dur": 0.6
+  },
+  {
+   "palabra": "naturally.",
+   "inicio": 2.56,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Over",
+   "inicio": 3.929,
+   "dur": 1.02
+  },
+  {
+   "palabra": "thousands",
+   "inicio": 4.949,
+   "dur": 0.64
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.589,
+   "dur": 0.32
+  },
+  {
+   "palabra": "years,",
+   "inicio": 5.909,
+   "dur": 0.32
+  },
+  {
+   "palabra": "small",
+   "inicio": 6.449,
+   "dur": 0.3
+  },
+  {
+   "palabra": "bits",
+   "inicio": 6.749,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.989,
+   "dur": 0.18
+  },
+  {
+   "palabra": "damage",
+   "inicio": 7.169,
+   "dur": 0.34
+  },
+  {
+   "palabra": "add",
+   "inicio": 7.509,
+   "dur": 0.38
+  },
+  {
+   "palabra": "up,",
+   "inicio": 7.889,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.269,
+   "dur": 0.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.349,
+   "dur": 0.1
+  },
+  {
+   "palabra": "paused",
+   "inicio": 8.449,
+   "dur": 0.36
+  },
+  {
+   "palabra": "body",
+   "inicio": 8.809,
+   "dur": 0.36
+  },
+  {
+   "palabra": "can't",
+   "inicio": 9.169,
+   "dur": 0.4
+  },
+  {
+   "palabra": "fix",
+   "inicio": 9.569,
+   "dur": 0.18
+  },
+  {
+   "palabra": "them.",
+   "inicio": 9.749,
+   "dur": 0.3
+  },
+  {
+   "palabra": "That's",
+   "inicio": 10.733,
+   "dur": 0.28
+  },
+  {
+   "palabra": "why",
+   "inicio": 11.013,
+   "dur": 0.1
+  },
+  {
+   "palabra": "forty",
+   "inicio": 11.113,
+   "dur": 0.3
+  },
+  {
+   "palabra": "six",
+   "inicio": 11.413,
+   "dur": 0.28
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 11.693,
+   "dur": 0.38
+  },
+  {
+   "palabra": "years",
+   "inicio": 12.073,
+   "dur": 0.3
+  },
+  {
+   "palabra": "shocked",
+   "inicio": 12.373,
+   "dur": 0.32
+  },
+  {
+   "palabra": "everyone.",
+   "inicio": 12.693,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Before",
+   "inicio": 14.117,
+   "dur": 0.28
+  },
+  {
+   "palabra": "this,",
+   "inicio": 14.397,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.177,
+   "dur": 0.16
+  },
+  {
+   "palabra": "record",
+   "inicio": 15.337,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 15.597,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.857,
+   "dur": 0.12
+  },
+  {
+   "palabra": "worm",
+   "inicio": 15.977,
+   "dur": 0.24
+  },
+  {
+   "palabra": "like",
+   "inicio": 16.217,
+   "dur": 0.24
+  },
+  {
+   "palabra": "this",
+   "inicio": 16.457,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 16.737,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.937,
+   "dur": 0.14
+  },
+  {
+   "palabra": "few",
+   "inicio": 17.077,
+   "dur": 0.16
+  },
+  {
+   "palabra": "decades.",
+   "inicio": 17.237,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 18.461,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 18.661,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.361,
+   "dur": 0.1
+  },
+  {
+   "palabra": "closest",
+   "inicio": 19.461,
+   "dur": 0.42
+  },
+  {
+   "palabra": "thing",
+   "inicio": 19.881,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.181,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.341,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 20.461,
+   "dur": 0.24
+  },
+  {
+   "palabra": "embryo.",
+   "inicio": 20.701,
+   "dur": 0.7
+  },
+  {
+   "palabra": "In",
+   "inicio": 22.126,
+   "dur": 0.14
+  },
+  {
+   "palabra": "2025,",
+   "inicio": 22.266,
+   "dur": 0.64
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.306,
+   "dur": 0.08
+  },
+  {
+   "palabra": "baby",
+   "inicio": 23.386,
+   "dur": 0.26
+  },
+  {
+   "palabra": "was",
+   "inicio": 23.646,
+   "dur": 0.26
+  },
+  {
+   "palabra": "born",
+   "inicio": 23.906,
+   "dur": 0.24
+  },
+  {
+   "palabra": "from",
+   "inicio": 24.146,
+   "dur": 0.22
+  },
+  {
+   "palabra": "an",
+   "inicio": 24.366,
+   "dur": 0.12
+  },
+  {
+   "palabra": "embryo",
+   "inicio": 24.486,
+   "dur": 0.54
+  },
+  {
+   "palabra": "that",
+   "inicio": 25.026,
+   "dur": 0.1
+  },
+  {
+   "palabra": "had",
+   "inicio": 25.126,
+   "dur": 0.14
+  },
+  {
+   "palabra": "been",
+   "inicio": 25.266,
+   "dur": 0.14
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 25.406,
+   "dur": 0.32
+  },
+  {
+   "palabra": "for",
+   "inicio": 25.726,
+   "dur": 0.28
+  },
+  {
+   "palabra": "more",
+   "inicio": 26.006,
+   "dur": 0.2
+  },
+  {
+   "palabra": "than",
+   "inicio": 26.206,
+   "dur": 0.18
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 26.386,
+   "dur": 0.26
+  },
+  {
+   "palabra": "years.",
+   "inicio": 26.646,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Thirty",
+   "inicio": 27.827,
+   "dur": 0.44
+  },
+  {
+   "palabra": "years,",
+   "inicio": 28.267,
+   "dur": 0.42
+  },
+  {
+   "palabra": "as",
+   "inicio": 28.887,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.987,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 29.127,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cluster",
+   "inicio": 29.467,
+   "dur": 0.48
+  },
+  {
+   "palabra": "of",
+   "inicio": 29.947,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cells,",
+   "inicio": 30.167,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 30.727,
+   "dur": 0.1
+  },
+  {
+   "palabra": "liquid",
+   "inicio": 30.827,
+   "dur": 0.3
+  },
+  {
+   "palabra": "nitrogen.",
+   "inicio": 31.127,
+   "dur": 0.5
+  },
+  {
+   "palabra": "That's",
+   "inicio": 32.453,
+   "dur": 0.32
+  },
+  {
+   "palabra": "amazing.",
+   "inicio": 32.773,
+   "dur": 0.32
+  }
+ ]
+}
