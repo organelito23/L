@@ -1,0 +1,477 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "In 2021, a different tiny animal called a rotifer was revived from Siberian permafrost after about twenty four thousand years. Scientists also froze the lab favorite, C. elegans, after the same drying trick. After four hundred and eighty days at minus eighty, they woke up just fine. And my family's record? In 2014, scientists in Japan woke up tardigrades from Antarctic moss that had been frozen for thirty years. Thirty years. That was impressive. And then a worm showed up with forty six thousand.",
+ "lineas": [
+  {
+   "texto": "In 2021, a different tiny animal called a rotifer was revived from Siberian permafrost after about twenty four thousand years.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 7.723
+  },
+  {
+   "texto": "Scientists also froze the lab favorite, C. elegans, after the same drying trick.",
+   "parrafo": 0,
+   "t0": 8.173,
+   "dur": 4.854
+  },
+  {
+   "texto": "After four hundred and eighty days at minus eighty, they woke up just fine.",
+   "parrafo": 0,
+   "t0": 13.477,
+   "dur": 4.278
+  },
+  {
+   "texto": "And my family's record?",
+   "parrafo": 0,
+   "t0": 18.204,
+   "dur": 1.288
+  },
+  {
+   "texto": "In 2014, scientists in Japan woke up tardigrades from Antarctic moss that had been frozen for thirty years.",
+   "parrafo": 0,
+   "t0": 19.993,
+   "dur": 7.577
+  },
+  {
+   "texto": "Thirty years.",
+   "parrafo": 0,
+   "t0": 28.02,
+   "dur": 0.885
+  },
+  {
+   "texto": "That was impressive.",
+   "parrafo": 0,
+   "t0": 29.355,
+   "dur": 1.29
+  },
+  {
+   "texto": "And then a worm showed up with forty six thousand.",
+   "parrafo": 0,
+   "t0": 31.095,
+   "dur": 2.859
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "In",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "2021,",
+   "inicio": 0.14,
+   "dur": 0.68
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.12,
+   "dur": 0.1
+  },
+  {
+   "palabra": "different",
+   "inicio": 1.22,
+   "dur": 0.3
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 1.52,
+   "dur": 0.32
+  },
+  {
+   "palabra": "animal",
+   "inicio": 1.84,
+   "dur": 0.48
+  },
+  {
+   "palabra": "called",
+   "inicio": 2.32,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.62,
+   "dur": 0.08
+  },
+  {
+   "palabra": "rotifer",
+   "inicio": 2.7,
+   "dur": 0.5
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.2,
+   "dur": 0.24
+  },
+  {
+   "palabra": "revived",
+   "inicio": 3.44,
+   "dur": 0.36
+  },
+  {
+   "palabra": "from",
+   "inicio": 3.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Siberian",
+   "inicio": 4.08,
+   "dur": 0.6
+  },
+  {
+   "palabra": "permafrost",
+   "inicio": 4.68,
+   "dur": 0.68
+  },
+  {
+   "palabra": "after",
+   "inicio": 5.36,
+   "dur": 0.44
+  },
+  {
+   "palabra": "about",
+   "inicio": 5.8,
+   "dur": 0.24
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 6.04,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four",
+   "inicio": 6.34,
+   "dur": 0.26
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 6.6,
+   "dur": 0.36
+  },
+  {
+   "palabra": "years.",
+   "inicio": 6.96,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 8.173,
+   "dur": 0.52
+  },
+  {
+   "palabra": "also",
+   "inicio": 8.693,
+   "dur": 0.54
+  },
+  {
+   "palabra": "froze",
+   "inicio": 9.233,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.553,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lab",
+   "inicio": 9.793,
+   "dur": 0.2
+  },
+  {
+   "palabra": "favorite,",
+   "inicio": 9.993,
+   "dur": 0.36
+  },
+  {
+   "palabra": "C.",
+   "inicio": 10.553,
+   "dur": 0.12
+  },
+  {
+   "palabra": "elegans,",
+   "inicio": 10.793,
+   "dur": 0.44
+  },
+  {
+   "palabra": "after",
+   "inicio": 11.453,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.733,
+   "dur": 0.18
+  },
+  {
+   "palabra": "same",
+   "inicio": 11.913,
+   "dur": 0.28
+  },
+  {
+   "palabra": "drying",
+   "inicio": 12.193,
+   "dur": 0.34
+  },
+  {
+   "palabra": "trick.",
+   "inicio": 12.533,
+   "dur": 0.26
+  },
+  {
+   "palabra": "After",
+   "inicio": 13.477,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four",
+   "inicio": 13.777,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 14.117,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.457,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 14.657,
+   "dur": 0.24
+  },
+  {
+   "palabra": "days",
+   "inicio": 14.897,
+   "dur": 0.38
+  },
+  {
+   "palabra": "at",
+   "inicio": 15.277,
+   "dur": 0.2
+  },
+  {
+   "palabra": "minus",
+   "inicio": 15.477,
+   "dur": 0.26
+  },
+  {
+   "palabra": "eighty,",
+   "inicio": 15.737,
+   "dur": 0.38
+  },
+  {
+   "palabra": "they",
+   "inicio": 16.337,
+   "dur": 0.1
+  },
+  {
+   "palabra": "woke",
+   "inicio": 16.437,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up",
+   "inicio": 16.657,
+   "dur": 0.2
+  },
+  {
+   "palabra": "just",
+   "inicio": 16.857,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 17.097,
+   "dur": 0.38
+  },
+  {
+   "palabra": "And",
+   "inicio": 18.204,
+   "dur": 0.16
+  },
+  {
+   "palabra": "my",
+   "inicio": 18.364,
+   "dur": 0.14
+  },
+  {
+   "palabra": "family's",
+   "inicio": 18.504,
+   "dur": 0.48
+  },
+  {
+   "palabra": "record?",
+   "inicio": 18.984,
+   "dur": 0.22
+  },
+  {
+   "palabra": "In",
+   "inicio": 19.993,
+   "dur": 0.16
+  },
+  {
+   "palabra": "2014,",
+   "inicio": 20.153,
+   "dur": 0.98
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 21.673,
+   "dur": 0.48
+  },
+  {
+   "palabra": "in",
+   "inicio": 22.153,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Japan",
+   "inicio": 22.533,
+   "dur": 0.38
+  },
+  {
+   "palabra": "woke",
+   "inicio": 22.913,
+   "dur": 0.38
+  },
+  {
+   "palabra": "up",
+   "inicio": 23.293,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 23.493,
+   "dur": 0.7
+  },
+  {
+   "palabra": "from",
+   "inicio": 24.193,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Antarctic",
+   "inicio": 24.413,
+   "dur": 0.64
+  },
+  {
+   "palabra": "moss",
+   "inicio": 25.053,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 25.333,
+   "dur": 0.32
+  },
+  {
+   "palabra": "had",
+   "inicio": 25.653,
+   "dur": 0.12
+  },
+  {
+   "palabra": "been",
+   "inicio": 25.773,
+   "dur": 0.16
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 25.933,
+   "dur": 0.36
+  },
+  {
+   "palabra": "for",
+   "inicio": 26.293,
+   "dur": 0.28
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 26.573,
+   "dur": 0.32
+  },
+  {
+   "palabra": "years.",
+   "inicio": 26.893,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Thirty",
+   "inicio": 28.02,
+   "dur": 0.22
+  },
+  {
+   "palabra": "years.",
+   "inicio": 28.24,
+   "dur": 0.38
+  },
+  {
+   "palabra": "That",
+   "inicio": 29.355,
+   "dur": 0.2
+  },
+  {
+   "palabra": "was",
+   "inicio": 29.555,
+   "dur": 0.18
+  },
+  {
+   "palabra": "impressive.",
+   "inicio": 29.735,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 31.095,
+   "dur": 0.16
+  },
+  {
+   "palabra": "then",
+   "inicio": 31.255,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 31.395,
+   "dur": 0.12
+  },
+  {
+   "palabra": "worm",
+   "inicio": 31.515,
+   "dur": 0.3
+  },
+  {
+   "palabra": "showed",
+   "inicio": 31.815,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up",
+   "inicio": 32.115,
+   "dur": 0.22
+  },
+  {
+   "palabra": "with",
+   "inicio": 32.335,
+   "dur": 0.2
+  },
+  {
+   "palabra": "forty",
+   "inicio": 32.535,
+   "dur": 0.32
+  },
+  {
+   "palabra": "six",
+   "inicio": 32.855,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thousand.",
+   "inicio": 33.175,
+   "dur": 0.44
+  }
+ ]
+}
