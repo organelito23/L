@@ -1,0 +1,147 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Let's look at the scoreboard. The breakup, the heat, the fall, the wait. For a human body with no protection, every stage is red.",
+ "lineas": [
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.409
+  },
+  {
+   "texto": "The breakup, the heat, the fall, the wait.",
+   "parrafo": 0,
+   "t0": 1.859,
+   "dur": 3.83
+  },
+  {
+   "texto": "For a human body with no protection, every stage is red.",
+   "parrafo": 0,
+   "t0": 6.139,
+   "dur": 4.119
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Let's",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 0.28,
+   "dur": 0.14
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 0.64,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.859,
+   "dur": 0.14
+  },
+  {
+   "palabra": "breakup,",
+   "inicio": 1.999,
+   "dur": 0.56
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.039,
+   "dur": 0.08
+  },
+  {
+   "palabra": "heat,",
+   "inicio": 3.119,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.939,
+   "dur": 0.06
+  },
+  {
+   "palabra": "fall,",
+   "inicio": 3.979,
+   "dur": 0.44
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.899,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 5.019,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 6.139,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.359,
+   "dur": 0.14
+  },
+  {
+   "palabra": "human",
+   "inicio": 6.499,
+   "dur": 0.24
+  },
+  {
+   "palabra": "body",
+   "inicio": 6.739,
+   "dur": 0.36
+  },
+  {
+   "palabra": "with",
+   "inicio": 7.099,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 7.359,
+   "dur": 0.26
+  },
+  {
+   "palabra": "protection,",
+   "inicio": 7.619,
+   "dur": 0.6
+  },
+  {
+   "palabra": "every",
+   "inicio": 8.719,
+   "dur": 0.32
+  },
+  {
+   "palabra": "stage",
+   "inicio": 9.039,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.419,
+   "dur": 0.32
+  },
+  {
+   "palabra": "red.",
+   "inicio": 9.739,
+   "dur": 0.32
+  }
+ ]
+}
