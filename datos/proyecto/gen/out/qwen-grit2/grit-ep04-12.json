@@ -1,0 +1,367 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "In direct sunlight in space, about two to eight years. In the dark, like inside a rock, maybe around fifty. And some rocks travel between Mars and Earth. A few of the fastest trips might take only months or years. So the scientists gave their idea a name. Massapanspermia. Life traveling between planets in clumps, like a little ark. It's not proven.",
+ "lineas": [
+  {
+   "texto": "In direct sunlight in space, about two to eight years.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.207
+  },
+  {
+   "texto": "In the dark, like inside a rock, maybe around fifty.",
+   "parrafo": 0,
+   "t0": 3.657,
+   "dur": 3.744
+  },
+  {
+   "texto": "And some rocks travel between Mars and Earth.",
+   "parrafo": 0,
+   "t0": 7.851,
+   "dur": 2.418
+  },
+  {
+   "texto": "A few of the fastest trips might take only months or years.",
+   "parrafo": 0,
+   "t0": 10.719,
+   "dur": 3.559
+  },
+  {
+   "texto": "So the scientists gave their idea a name.",
+   "parrafo": 0,
+   "t0": 14.727,
+   "dur": 2.514
+  },
+  {
+   "texto": "Massapanspermia.",
+   "parrafo": 0,
+   "t0": 17.692,
+   "dur": 1.724
+  },
+  {
+   "texto": "Life traveling between planets in clumps, like a little ark.",
+   "parrafo": 0,
+   "t0": 19.866,
+   "dur": 3.333
+  },
+  {
+   "texto": "It's not proven.",
+   "parrafo": 0,
+   "t0": 23.649,
+   "dur": 1.328
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "In",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "direct",
+   "inicio": 0.16,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sunlight",
+   "inicio": 0.46,
+   "dur": 0.48
+  },
+  {
+   "palabra": "in",
+   "inicio": 0.94,
+   "dur": 0.24
+  },
+  {
+   "palabra": "space,",
+   "inicio": 1.18,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 1.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "two",
+   "inicio": 1.82,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "eight",
+   "inicio": 2.28,
+   "dur": 0.22
+  },
+  {
+   "palabra": "years.",
+   "inicio": 2.5,
+   "dur": 0.36
+  },
+  {
+   "palabra": "In",
+   "inicio": 3.657,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.817,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dark,",
+   "inicio": 3.937,
+   "dur": 0.32
+  },
+  {
+   "palabra": "like",
+   "inicio": 4.477,
+   "dur": 0.16
+  },
+  {
+   "palabra": "inside",
+   "inicio": 4.637,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.977,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rock,",
+   "inicio": 5.157,
+   "dur": 0.32
+  },
+  {
+   "palabra": "maybe",
+   "inicio": 5.837,
+   "dur": 0.3
+  },
+  {
+   "palabra": "around",
+   "inicio": 6.137,
+   "dur": 0.38
+  },
+  {
+   "palabra": "fifty.",
+   "inicio": 6.517,
+   "dur": 0.38
+  },
+  {
+   "palabra": "And",
+   "inicio": 7.851,
+   "dur": 0.18
+  },
+  {
+   "palabra": "some",
+   "inicio": 8.031,
+   "dur": 0.22
+  },
+  {
+   "palabra": "rocks",
+   "inicio": 8.251,
+   "dur": 0.28
+  },
+  {
+   "palabra": "travel",
+   "inicio": 8.531,
+   "dur": 0.36
+  },
+  {
+   "palabra": "between",
+   "inicio": 8.891,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Mars",
+   "inicio": 9.211,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.571,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Earth.",
+   "inicio": 9.811,
+   "dur": 0.26
+  },
+  {
+   "palabra": "A",
+   "inicio": 10.719,
+   "dur": 0.14
+  },
+  {
+   "palabra": "few",
+   "inicio": 10.859,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.079,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.219,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fastest",
+   "inicio": 11.339,
+   "dur": 0.42
+  },
+  {
+   "palabra": "trips",
+   "inicio": 11.759,
+   "dur": 0.4
+  },
+  {
+   "palabra": "might",
+   "inicio": 12.159,
+   "dur": 0.3
+  },
+  {
+   "palabra": "take",
+   "inicio": 12.459,
+   "dur": 0.24
+  },
+  {
+   "palabra": "only",
+   "inicio": 12.699,
+   "dur": 0.28
+  },
+  {
+   "palabra": "months",
+   "inicio": 12.979,
+   "dur": 0.38
+  },
+  {
+   "palabra": "or",
+   "inicio": 13.359,
+   "dur": 0.22
+  },
+  {
+   "palabra": "years.",
+   "inicio": 13.579,
+   "dur": 0.36
+  },
+  {
+   "palabra": "So",
+   "inicio": 14.727,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.927,
+   "dur": 0.14
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 15.067,
+   "dur": 0.44
+  },
+  {
+   "palabra": "gave",
+   "inicio": 15.507,
+   "dur": 0.36
+  },
+  {
+   "palabra": "their",
+   "inicio": 15.867,
+   "dur": 0.2
+  },
+  {
+   "palabra": "idea",
+   "inicio": 16.067,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.427,
+   "dur": 0.24
+  },
+  {
+   "palabra": "name.",
+   "inicio": 16.667,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Massapanspermia.",
+   "inicio": 17.692,
+   "dur": 1.42
+  },
+  {
+   "palabra": "Life",
+   "inicio": 19.866,
+   "dur": 0.28
+  },
+  {
+   "palabra": "traveling",
+   "inicio": 20.146,
+   "dur": 0.44
+  },
+  {
+   "palabra": "between",
+   "inicio": 20.586,
+   "dur": 0.28
+  },
+  {
+   "palabra": "planets",
+   "inicio": 20.866,
+   "dur": 0.48
+  },
+  {
+   "palabra": "in",
+   "inicio": 21.346,
+   "dur": 0.2
+  },
+  {
+   "palabra": "clumps,",
+   "inicio": 21.546,
+   "dur": 0.46
+  },
+  {
+   "palabra": "like",
+   "inicio": 22.186,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.366,
+   "dur": 0.14
+  },
+  {
+   "palabra": "little",
+   "inicio": 22.506,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ark.",
+   "inicio": 22.666,
+   "dur": 0.34
+  },
+  {
+   "palabra": "It's",
+   "inicio": 23.649,
+   "dur": 0.26
+  },
+  {
+   "palabra": "not",
+   "inicio": 23.909,
+   "dur": 0.2
+  },
+  {
+   "palabra": "proven.",
+   "inicio": 24.109,
+   "dur": 0.4
+  }
+ ]
+}
