@@ -1,0 +1,682 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Nunca ganó un reinado de belleza… y aun así, una ciudad entera la volvió su reina. Se llamaba Jovita Feijóo. Nació en mil novecientos diez, cerca de Palmira, y llegó a Cali muy pobre. Pero caminaba por el centro con flores, collares y corona, y decía que era la reina de Cali. Cuentan que paraba el tráfico para cruzar la calle, y que la gente le regalaba vestidos. En mil novecientos sesenta y ocho, los estudiantes de la Universidad del Valle la coronaron reina de la simpatía. Cuando murió, en mil novecientos setenta, miles de caleños la despidieron. Hoy tiene su estatua en el Parque de los Estudiantes, y hasta un libro sobre su vida. O sea: Cali eligió a su propia reina. Seguime, que la próxima de Cali es: ¿de dónde salió el cholado?",
+ "palabras": [
+  {
+   "palabra": "Nunca",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ganó",
+   "inicio": 0.36,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.6,
+   "dur": 0.06
+  },
+  {
+   "palabra": "reinado",
+   "inicio": 0.64,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.96,
+   "dur": 0.1
+  },
+  {
+   "palabra": "belleza…",
+   "inicio": 1.06,
+   "dur": 0.62
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.68,
+   "dur": 0.2
+  },
+  {
+   "palabra": "aun",
+   "inicio": 1.88,
+   "dur": 0.1
+  },
+  {
+   "palabra": "así,",
+   "inicio": 1.98,
+   "dur": 0.28
+  },
+  {
+   "palabra": "una",
+   "inicio": 2.4,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ciudad",
+   "inicio": 2.48,
+   "dur": 0.24
+  },
+  {
+   "palabra": "entera",
+   "inicio": 2.72,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.14,
+   "dur": 0.24
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 3.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "su",
+   "inicio": 3.68,
+   "dur": 0.1
+  },
+  {
+   "palabra": "reina.",
+   "inicio": 3.78,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Se",
+   "inicio": 4.664,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llamaba",
+   "inicio": 4.784,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Jovita",
+   "inicio": 5.124,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Feijóo.",
+   "inicio": 5.604,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Nació",
+   "inicio": 6.692,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.952,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mil",
+   "inicio": 7.052,
+   "dur": 0.06
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 7.112,
+   "dur": 0.48
+  },
+  {
+   "palabra": "diez,",
+   "inicio": 7.592,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 7.832,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.972,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Palmira,",
+   "inicio": 8.152,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.792,
+   "dur": 0.06
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 8.852,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.992,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 9.092,
+   "dur": 0.22
+  },
+  {
+   "palabra": "muy",
+   "inicio": 9.312,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pobre.",
+   "inicio": 9.432,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 10.398,
+   "dur": 0.099
+  },
+  {
+   "palabra": "caminaba",
+   "inicio": 10.607,
+   "dur": 0.32
+  },
+  {
+   "palabra": "por",
+   "inicio": 10.927,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.047,
+   "dur": 0.1
+  },
+  {
+   "palabra": "centro",
+   "inicio": 11.147,
+   "dur": 0.18
+  },
+  {
+   "palabra": "con",
+   "inicio": 11.327,
+   "dur": 0.22
+  },
+  {
+   "palabra": "flores,",
+   "inicio": 11.547,
+   "dur": 0.42
+  },
+  {
+   "palabra": "collares",
+   "inicio": 12.387,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.807,
+   "dur": 0.22
+  },
+  {
+   "palabra": "corona,",
+   "inicio": 13.027,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.807,
+   "dur": 0.06
+  },
+  {
+   "palabra": "decía",
+   "inicio": 13.827,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.007,
+   "dur": 0.12
+  },
+  {
+   "palabra": "era",
+   "inicio": 14.127,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.247,
+   "dur": 0.12
+  },
+  {
+   "palabra": "reina",
+   "inicio": 14.367,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.647,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Cali.",
+   "inicio": 14.727,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Cuentan",
+   "inicio": 15.618,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.018,
+   "dur": 0.12
+  },
+  {
+   "palabra": "paraba",
+   "inicio": 16.138,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.438,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tráfico",
+   "inicio": 16.518,
+   "dur": 0.46
+  },
+  {
+   "palabra": "para",
+   "inicio": 16.978,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cruzar",
+   "inicio": 17.138,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.478,
+   "dur": 0.12
+  },
+  {
+   "palabra": "calle,",
+   "inicio": 17.598,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.098,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.118,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.218,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gente",
+   "inicio": 18.318,
+   "dur": 0.18
+  },
+  {
+   "palabra": "le",
+   "inicio": 18.498,
+   "dur": 0.18
+  },
+  {
+   "palabra": "regalaba",
+   "inicio": 18.678,
+   "dur": 0.38
+  },
+  {
+   "palabra": "vestidos.",
+   "inicio": 19.058,
+   "dur": 0.44
+  },
+  {
+   "palabra": "En",
+   "inicio": 20.105,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mil",
+   "inicio": 20.265,
+   "dur": 0.18
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 20.445,
+   "dur": 0.58
+  },
+  {
+   "palabra": "sesenta",
+   "inicio": 21.025,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.385,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ocho,",
+   "inicio": 21.485,
+   "dur": 0.44
+  },
+  {
+   "palabra": "los",
+   "inicio": 22.025,
+   "dur": 0.06
+  },
+  {
+   "palabra": "estudiantes",
+   "inicio": 22.085,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.525,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.665,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Universidad",
+   "inicio": 22.745,
+   "dur": 0.48
+  },
+  {
+   "palabra": "del",
+   "inicio": 23.225,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Valle",
+   "inicio": 23.365,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.665,
+   "dur": 0.12
+  },
+  {
+   "palabra": "coronaron",
+   "inicio": 23.785,
+   "dur": 0.46
+  },
+  {
+   "palabra": "reina",
+   "inicio": 24.245,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.705,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.805,
+   "dur": 0.08
+  },
+  {
+   "palabra": "simpatía.",
+   "inicio": 24.885,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 26.15,
+   "dur": 1.11
+  },
+  {
+   "palabra": "murió,",
+   "inicio": 27.383,
+   "dur": 1.11
+  },
+  {
+   "palabra": "en",
+   "inicio": 29.726,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mil",
+   "inicio": 29.726,
+   "dur": 0.06
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 29.729,
+   "dur": 0.06
+  },
+  {
+   "palabra": "setenta,",
+   "inicio": 29.731,
+   "dur": 0.06
+  },
+  {
+   "palabra": "miles",
+   "inicio": 29.733,
+   "dur": 0.06
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.736,
+   "dur": 0.06
+  },
+  {
+   "palabra": "caleños",
+   "inicio": 29.738,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.74,
+   "dur": 0.06
+  },
+  {
+   "palabra": "despidieron.",
+   "inicio": 29.743,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Hoy",
+   "inicio": 30.197,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 30.397,
+   "dur": 0.22
+  },
+  {
+   "palabra": "su",
+   "inicio": 30.617,
+   "dur": 0.14
+  },
+  {
+   "palabra": "estatua",
+   "inicio": 30.757,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 31.097,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 31.157,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Parque",
+   "inicio": 31.277,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 31.577,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 31.657,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Estudiantes,",
+   "inicio": 31.737,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.477,
+   "dur": 0.06
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 32.497,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 32.657,
+   "dur": 0.18
+  },
+  {
+   "palabra": "libro",
+   "inicio": 32.837,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 32.977,
+   "dur": 0.22
+  },
+  {
+   "palabra": "su",
+   "inicio": 33.197,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vida.",
+   "inicio": 33.357,
+   "dur": 0.24
+  },
+  {
+   "palabra": "O",
+   "inicio": 34.143,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sea:",
+   "inicio": 34.283,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 34.783,
+   "dur": 0.34
+  },
+  {
+   "palabra": "eligió",
+   "inicio": 35.123,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 35.463,
+   "dur": 0.08
+  },
+  {
+   "palabra": "su",
+   "inicio": 35.543,
+   "dur": 0.1
+  },
+  {
+   "palabra": "propia",
+   "inicio": 35.643,
+   "dur": 0.18
+  },
+  {
+   "palabra": "reina.",
+   "inicio": 35.823,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 36.816,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 37.276,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.316,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 37.416,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 37.656,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 37.856,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es:",
+   "inicio": 38.156,
+   "dur": 0.16
+  },
+  {
+   "palabra": "¿de",
+   "inicio": 38.316,
+   "dur": 0.52
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 38.836,
+   "dur": 0.14
+  },
+  {
+   "palabra": "salió",
+   "inicio": 38.976,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 39.316,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cholado?",
+   "inicio": 39.396,
+   "dur": 0.4
+  }
+ ]
+}
