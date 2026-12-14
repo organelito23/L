@@ -1,1 +1,1 @@
-qwen-grit2: grit-piloto-05b, grit-piloto-07b, grit-piloto-10b, grit-piloto-13b, grit-piloto-14b, grit-piloto-18b
+qwen-grit2: grit-piloto-21b
