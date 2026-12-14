@@ -1,0 +1,742 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Si desaparecieran todos los zancudos, ¿ganaríamos o perderíamos? Primero, la buena noticia. Por las enfermedades que pasan, como la malaria y el dengue, los zancudos causan más de setecientas mil muertes al año. Y ojo con esto: en el 2023, Cali fue la ciudad de Colombia con más casos de dengue. Sin zancudos, todo eso se acabaría. Pero hay un detalle. Existen unas tres mil quinientas especies, y no todas te buscan a vos. Los machos ni pican: toman néctar de las flores, y algunos hasta ayudan a polinizarlas. Además, son comida de peces, tortugas, libélulas, pájaros y murciélagos. Y aquí viene lo raro: los científicos no saben bien qué pasaría. Unos dicen que otro bicho ocuparía su lugar, y nadie lo notaría. Otros dicen que ese bicho podría ser peor. Seguime, que la próxima pregunta es: ¿qué pasaría si se derritiera todo el hielo del planeta?",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "desaparecieran",
+   "inicio": 0.14,
+   "dur": 0.58
+  },
+  {
+   "palabra": "todos",
+   "inicio": 0.72,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 0.86,
+   "dur": 0.2
+  },
+  {
+   "palabra": "zancudos,",
+   "inicio": 1.06,
+   "dur": 0.46
+  },
+  {
+   "palabra": "¿ganaríamos",
+   "inicio": 1.76,
+   "dur": 0.46
+  },
+  {
+   "palabra": "o",
+   "inicio": 2.22,
+   "dur": 0.12
+  },
+  {
+   "palabra": "perderíamos?",
+   "inicio": 2.34,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Primero,",
+   "inicio": 3.616,
+   "dur": 0.213
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.852,
+   "dur": 0.213
+  },
+  {
+   "palabra": "buena",
+   "inicio": 4.088,
+   "dur": 0.213
+  },
+  {
+   "palabra": "noticia.",
+   "inicio": 4.324,
+   "dur": 0.213
+  },
+  {
+   "palabra": "Por",
+   "inicio": 5.223,
+   "dur": 0.4
+  },
+  {
+   "palabra": "las",
+   "inicio": 5.623,
+   "dur": 0.14
+  },
+  {
+   "palabra": "enfermedades",
+   "inicio": 5.763,
+   "dur": 0.58
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.343,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pasan,",
+   "inicio": 6.443,
+   "dur": 0.42
+  },
+  {
+   "palabra": "como",
+   "inicio": 7.063,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.123,
+   "dur": 0.14
+  },
+  {
+   "palabra": "malaria",
+   "inicio": 7.263,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.543,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.923,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dengue,",
+   "inicio": 8.023,
+   "dur": 0.4
+  },
+  {
+   "palabra": "los",
+   "inicio": 8.763,
+   "dur": 0.08
+  },
+  {
+   "palabra": "zancudos",
+   "inicio": 8.843,
+   "dur": 0.4
+  },
+  {
+   "palabra": "causan",
+   "inicio": 9.243,
+   "dur": 0.46
+  },
+  {
+   "palabra": "más",
+   "inicio": 9.703,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.843,
+   "dur": 0.16
+  },
+  {
+   "palabra": "setecientas",
+   "inicio": 10.003,
+   "dur": 0.62
+  },
+  {
+   "palabra": "mil",
+   "inicio": 10.623,
+   "dur": 0.14
+  },
+  {
+   "palabra": "muertes",
+   "inicio": 10.763,
+   "dur": 0.4
+  },
+  {
+   "palabra": "al",
+   "inicio": 11.163,
+   "dur": 0.12
+  },
+  {
+   "palabra": "año.",
+   "inicio": 11.283,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 12.101,
+   "dur": 0.227
+  },
+  {
+   "palabra": "ojo",
+   "inicio": 12.354,
+   "dur": 0.227
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.606,
+   "dur": 0.227
+  },
+  {
+   "palabra": "esto:",
+   "inicio": 12.859,
+   "dur": 0.227
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.111,
+   "dur": 0.227
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.364,
+   "dur": 0.227
+  },
+  {
+   "palabra": "2023,",
+   "inicio": 13.617,
+   "dur": 0.227
+  },
+  {
+   "palabra": "Cali",
+   "inicio": 13.869,
+   "dur": 0.227
+  },
+  {
+   "palabra": "fue",
+   "inicio": 14.122,
+   "dur": 0.227
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.375,
+   "dur": 0.227
+  },
+  {
+   "palabra": "ciudad",
+   "inicio": 14.627,
+   "dur": 0.227
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.88,
+   "dur": 0.227
+  },
+  {
+   "palabra": "Colombia",
+   "inicio": 15.132,
+   "dur": 0.227
+  },
+  {
+   "palabra": "con",
+   "inicio": 15.385,
+   "dur": 0.227
+  },
+  {
+   "palabra": "más",
+   "inicio": 15.638,
+   "dur": 0.227
+  },
+  {
+   "palabra": "casos",
+   "inicio": 15.89,
+   "dur": 0.227
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.143,
+   "dur": 0.227
+  },
+  {
+   "palabra": "dengue.",
+   "inicio": 16.395,
+   "dur": 0.227
+  },
+  {
+   "palabra": "Sin",
+   "inicio": 17.325,
+   "dur": 0.16
+  },
+  {
+   "palabra": "zancudos,",
+   "inicio": 17.485,
+   "dur": 0.44
+  },
+  {
+   "palabra": "todo",
+   "inicio": 18.005,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eso",
+   "inicio": 18.165,
+   "dur": 0.14
+  },
+  {
+   "palabra": "se",
+   "inicio": 18.305,
+   "dur": 0.14
+  },
+  {
+   "palabra": "acabaría.",
+   "inicio": 18.445,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 19.521,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hay",
+   "inicio": 19.661,
+   "dur": 0.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 19.781,
+   "dur": 0.08
+  },
+  {
+   "palabra": "detalle.",
+   "inicio": 19.861,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Existen",
+   "inicio": 20.857,
+   "dur": 0.24
+  },
+  {
+   "palabra": "unas",
+   "inicio": 21.124,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tres",
+   "inicio": 21.39,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mil",
+   "inicio": 21.656,
+   "dur": 0.24
+  },
+  {
+   "palabra": "quinientas",
+   "inicio": 21.922,
+   "dur": 0.24
+  },
+  {
+   "palabra": "especies,",
+   "inicio": 22.189,
+   "dur": 0.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.455,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 22.721,
+   "dur": 0.24
+  },
+  {
+   "palabra": "todas",
+   "inicio": 22.987,
+   "dur": 0.24
+  },
+  {
+   "palabra": "te",
+   "inicio": 23.253,
+   "dur": 0.24
+  },
+  {
+   "palabra": "buscan",
+   "inicio": 23.52,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.786,
+   "dur": 0.24
+  },
+  {
+   "palabra": "vos.",
+   "inicio": 24.052,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Los",
+   "inicio": 25.008,
+   "dur": 0.16
+  },
+  {
+   "palabra": "machos",
+   "inicio": 25.168,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ni",
+   "inicio": 25.528,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pican:",
+   "inicio": 25.608,
+   "dur": 0.36
+  },
+  {
+   "palabra": "toman",
+   "inicio": 25.968,
+   "dur": 0.46
+  },
+  {
+   "palabra": "néctar",
+   "inicio": 26.428,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.728,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 26.848,
+   "dur": 0.12
+  },
+  {
+   "palabra": "flores,",
+   "inicio": 26.968,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.428,
+   "dur": 0.06
+  },
+  {
+   "palabra": "algunos",
+   "inicio": 27.468,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 27.708,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ayudan",
+   "inicio": 27.968,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.288,
+   "dur": 0.06
+  },
+  {
+   "palabra": "polinizarlas.",
+   "inicio": 28.308,
+   "dur": 0.82
+  },
+  {
+   "palabra": "Además,",
+   "inicio": 29.609,
+   "dur": 0.28
+  },
+  {
+   "palabra": "son",
+   "inicio": 30.229,
+   "dur": 0.16
+  },
+  {
+   "palabra": "comida",
+   "inicio": 30.389,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.669,
+   "dur": 0.16
+  },
+  {
+   "palabra": "peces,",
+   "inicio": 30.829,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tortugas,",
+   "inicio": 31.349,
+   "dur": 0.6
+  },
+  {
+   "palabra": "libélulas,",
+   "inicio": 32.269,
+   "dur": 0.54
+  },
+  {
+   "palabra": "pájaros",
+   "inicio": 33.069,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.549,
+   "dur": 0.16
+  },
+  {
+   "palabra": "murciélagos.",
+   "inicio": 33.709,
+   "dur": 0.64
+  },
+  {
+   "palabra": "Y",
+   "inicio": 34.838,
+   "dur": 0.1
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 34.938,
+   "dur": 0.14
+  },
+  {
+   "palabra": "viene",
+   "inicio": 35.078,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lo",
+   "inicio": 35.298,
+   "dur": 0.12
+  },
+  {
+   "palabra": "raro:",
+   "inicio": 35.418,
+   "dur": 0.3
+  },
+  {
+   "palabra": "los",
+   "inicio": 35.938,
+   "dur": 0.08
+  },
+  {
+   "palabra": "científicos",
+   "inicio": 36.018,
+   "dur": 0.48
+  },
+  {
+   "palabra": "no",
+   "inicio": 36.498,
+   "dur": 0.08
+  },
+  {
+   "palabra": "saben",
+   "inicio": 36.578,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bien",
+   "inicio": 36.758,
+   "dur": 0.18
+  },
+  {
+   "palabra": "qué",
+   "inicio": 36.938,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pasaría.",
+   "inicio": 37.058,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Unos",
+   "inicio": 38.069,
+   "dur": 0.34
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 38.409,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 38.709,
+   "dur": 0.16
+  },
+  {
+   "palabra": "otro",
+   "inicio": 38.869,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bicho",
+   "inicio": 39.049,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ocuparía",
+   "inicio": 39.369,
+   "dur": 0.36
+  },
+  {
+   "palabra": "su",
+   "inicio": 39.729,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lugar,",
+   "inicio": 39.869,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.429,
+   "dur": 0.06
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 40.469,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lo",
+   "inicio": 40.629,
+   "dur": 0.18
+  },
+  {
+   "palabra": "notaría.",
+   "inicio": 40.809,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Otros",
+   "inicio": 41.806,
+   "dur": 0.6
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 42.406,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 42.586,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ese",
+   "inicio": 42.726,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bicho",
+   "inicio": 42.826,
+   "dur": 0.18
+  },
+  {
+   "palabra": "podría",
+   "inicio": 43.006,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ser",
+   "inicio": 43.226,
+   "dur": 0.18
+  },
+  {
+   "palabra": "peor.",
+   "inicio": 43.406,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 44.268,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 44.888,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 44.988,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 45.088,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 45.288,
+   "dur": 0.48
+  },
+  {
+   "palabra": "es:",
+   "inicio": 45.768,
+   "dur": 0.34
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 46.108,
+   "dur": 0.52
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 46.628,
+   "dur": 0.48
+  },
+  {
+   "palabra": "si",
+   "inicio": 47.108,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 47.348,
+   "dur": 0.14
+  },
+  {
+   "palabra": "derritiera",
+   "inicio": 47.488,
+   "dur": 0.5
+  },
+  {
+   "palabra": "todo",
+   "inicio": 47.988,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 48.248,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hielo",
+   "inicio": 48.428,
+   "dur": 0.22
+  },
+  {
+   "palabra": "del",
+   "inicio": 48.648,
+   "dur": 0.08
+  },
+  {
+   "palabra": "planeta?",
+   "inicio": 48.728,
+   "dur": 0.26
+  }
+ ]
+}
