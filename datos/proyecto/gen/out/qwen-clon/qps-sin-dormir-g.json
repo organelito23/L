@@ -1,0 +1,587 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Un pelado de diecisiete años aguantó once días sin dormir... y al cuarto día ya estaba alucinando. Se llamaba Randy Gardner. San Diego, Estados Unidos, 1963, para una feria de ciencias. Al tercer día ya tenía náuseas y se le olvidaban las cosas. Al cuarto día, según el médico que lo vigilaba, empezó a alucinar. Y al día once estaba de mal genio con todo el mundo. Aguantó doscientas sesenta y cuatro horas despierto. ¿Y después? Durmió catorce horas seguidas... y se levantó normal. Pero ojo: Guinness ya no registra ese récord, porque es demasiado peligroso. Así que ni se le ocurra intentarlo. Seguime, que la próxima pregunta es: ¿qué pasaría si dejaras de tomar agua?",
+ "palabras": [
+  {
+   "palabra": "Un",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pelado",
+   "inicio": 0.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.48,
+   "dur": 0.14
+  },
+  {
+   "palabra": "diecisiete",
+   "inicio": 0.62,
+   "dur": 0.5
+  },
+  {
+   "palabra": "años",
+   "inicio": 1.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "aguantó",
+   "inicio": 1.32,
+   "dur": 0.44
+  },
+  {
+   "palabra": "once",
+   "inicio": 1.76,
+   "dur": 0.22
+  },
+  {
+   "palabra": "días",
+   "inicio": 1.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sin",
+   "inicio": 2.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dormir...",
+   "inicio": 2.4,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.86,
+   "dur": 0.22
+  },
+  {
+   "palabra": "al",
+   "inicio": 3.08,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 3.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "día",
+   "inicio": 3.4,
+   "dur": 0.4
+  },
+  {
+   "palabra": "ya",
+   "inicio": 3.8,
+   "dur": 0.14
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 3.94,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alucinando.",
+   "inicio": 4.14,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Se",
+   "inicio": 5.178,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llamaba",
+   "inicio": 5.306,
+   "dur": 0.072
+  },
+  {
+   "palabra": "Randy",
+   "inicio": 5.458,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Gardner.",
+   "inicio": 5.978,
+   "dur": 0.44
+  },
+  {
+   "palabra": "San",
+   "inicio": 6.957,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Diego,",
+   "inicio": 7.177,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Estados",
+   "inicio": 7.597,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Unidos,",
+   "inicio": 7.877,
+   "dur": 0.36
+  },
+  {
+   "palabra": "1963,",
+   "inicio": 8.397,
+   "dur": 1.02
+  },
+  {
+   "palabra": "para",
+   "inicio": 10.037,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.157,
+   "dur": 0.12
+  },
+  {
+   "palabra": "feria",
+   "inicio": 10.277,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.557,
+   "dur": 0.06
+  },
+  {
+   "palabra": "ciencias.",
+   "inicio": 10.617,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Al",
+   "inicio": 11.564,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tercer",
+   "inicio": 11.684,
+   "dur": 0.22
+  },
+  {
+   "palabra": "día",
+   "inicio": 11.904,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ya",
+   "inicio": 12.204,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 12.344,
+   "dur": 0.2
+  },
+  {
+   "palabra": "náuseas",
+   "inicio": 12.544,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.064,
+   "dur": 0.08
+  },
+  {
+   "palabra": "se",
+   "inicio": 13.144,
+   "dur": 0.08
+  },
+  {
+   "palabra": "le",
+   "inicio": 13.224,
+   "dur": 0.1
+  },
+  {
+   "palabra": "olvidaban",
+   "inicio": 13.324,
+   "dur": 0.4
+  },
+  {
+   "palabra": "las",
+   "inicio": 13.724,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cosas.",
+   "inicio": 13.884,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Al",
+   "inicio": 14.877,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 15.017,
+   "dur": 0.26
+  },
+  {
+   "palabra": "día,",
+   "inicio": 15.277,
+   "dur": 0.32
+  },
+  {
+   "palabra": "según",
+   "inicio": 15.737,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.897,
+   "dur": 0.18
+  },
+  {
+   "palabra": "médico",
+   "inicio": 16.077,
+   "dur": 0.32
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.397,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lo",
+   "inicio": 16.597,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vigilaba,",
+   "inicio": 16.697,
+   "dur": 0.44
+  },
+  {
+   "palabra": "empezó",
+   "inicio": 17.317,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.697,
+   "dur": 0.08
+  },
+  {
+   "palabra": "alucinar.",
+   "inicio": 17.777,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.67,
+   "dur": 0.12
+  },
+  {
+   "palabra": "al",
+   "inicio": 18.79,
+   "dur": 0.08
+  },
+  {
+   "palabra": "día",
+   "inicio": 18.87,
+   "dur": 0.16
+  },
+  {
+   "palabra": "once",
+   "inicio": 19.03,
+   "dur": 0.3
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 19.33,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.65,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mal",
+   "inicio": 19.79,
+   "dur": 0.1
+  },
+  {
+   "palabra": "genio",
+   "inicio": 19.89,
+   "dur": 0.34
+  },
+  {
+   "palabra": "con",
+   "inicio": 20.229,
+   "dur": 0.14
+  },
+  {
+   "palabra": "todo",
+   "inicio": 20.37,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.59,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mundo.",
+   "inicio": 20.71,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Aguantó",
+   "inicio": 21.587,
+   "dur": 0.4
+  },
+  {
+   "palabra": "doscientas",
+   "inicio": 21.987,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sesenta",
+   "inicio": 22.327,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.627,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 22.687,
+   "dur": 0.14
+  },
+  {
+   "palabra": "horas",
+   "inicio": 22.827,
+   "dur": 0.3
+  },
+  {
+   "palabra": "despierto.",
+   "inicio": 23.127,
+   "dur": 0.46
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 24.177,
+   "dur": 0.16
+  },
+  {
+   "palabra": "después?",
+   "inicio": 24.337,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Durmió",
+   "inicio": 25.369,
+   "dur": 0.32
+  },
+  {
+   "palabra": "catorce",
+   "inicio": 25.689,
+   "dur": 0.38
+  },
+  {
+   "palabra": "horas",
+   "inicio": 26.069,
+   "dur": 0.14
+  },
+  {
+   "palabra": "seguidas...",
+   "inicio": 26.209,
+   "dur": 0.76
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.969,
+   "dur": 0.22
+  },
+  {
+   "palabra": "se",
+   "inicio": 27.189,
+   "dur": 0.06
+  },
+  {
+   "palabra": "levantó",
+   "inicio": 27.249,
+   "dur": 0.42
+  },
+  {
+   "palabra": "normal.",
+   "inicio": 27.669,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 28.594,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ojo:",
+   "inicio": 28.834,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Guinness",
+   "inicio": 29.134,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ya",
+   "inicio": 29.394,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 29.534,
+   "dur": 0.1
+  },
+  {
+   "palabra": "registra",
+   "inicio": 29.634,
+   "dur": 0.38
+  },
+  {
+   "palabra": "ese",
+   "inicio": 30.014,
+   "dur": 0.08
+  },
+  {
+   "palabra": "récord,",
+   "inicio": 30.094,
+   "dur": 0.4
+  },
+  {
+   "palabra": "porque",
+   "inicio": 30.574,
+   "dur": 0.16
+  },
+  {
+   "palabra": "es",
+   "inicio": 30.734,
+   "dur": 0.12
+  },
+  {
+   "palabra": "demasiado",
+   "inicio": 30.854,
+   "dur": 0.32
+  },
+  {
+   "palabra": "peligroso.",
+   "inicio": 31.174,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Así",
+   "inicio": 32.368,
+   "dur": 0.19
+  },
+  {
+   "palabra": "que",
+   "inicio": 32.579,
+   "dur": 0.19
+  },
+  {
+   "palabra": "ni",
+   "inicio": 32.79,
+   "dur": 0.19
+  },
+  {
+   "palabra": "se",
+   "inicio": 33.001,
+   "dur": 0.19
+  },
+  {
+   "palabra": "le",
+   "inicio": 33.212,
+   "dur": 0.19
+  },
+  {
+   "palabra": "ocurra",
+   "inicio": 33.423,
+   "dur": 0.19
+  },
+  {
+   "palabra": "intentarlo.",
+   "inicio": 33.635,
+   "dur": 0.19
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 34.486,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 35.106,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.206,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 35.306,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 35.526,
+   "dur": 0.48
+  },
+  {
+   "palabra": "es:",
+   "inicio": 36.006,
+   "dur": 0.26
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 36.266,
+   "dur": 0.5
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 36.766,
+   "dur": 0.36
+  },
+  {
+   "palabra": "si",
+   "inicio": 37.126,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dejaras",
+   "inicio": 37.266,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 37.546,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tomar",
+   "inicio": 37.626,
+   "dur": 0.18
+  },
+  {
+   "palabra": "agua?",
+   "inicio": 37.806,
+   "dur": 0.3
+  }
+ ]
+}
