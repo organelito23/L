@@ -1,0 +1,477 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage two. The heat. Coming back from orbit, a shuttle hits the air so fast that the air in front of it gets squeezed until it glows. On the edges of the wings, it gets hotter than fifteen hundred degrees Celsius. That's what the heat shield is for. But during launch, a piece of foam had hit Columbia's left wing and damaged it. Coming home, hot gas got inside that wing. Once the shuttle broke apart, the pieces fell with no shield at all.",
+ "lineas": [
+  {
+   "texto": "Stage two.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.009
+  },
+  {
+   "texto": "The heat.",
+   "parrafo": 0,
+   "t0": 1.459,
+   "dur": 0.58
+  },
+  {
+   "texto": "Coming back from orbit, a shuttle hits the air so fast that the air in front of it gets squeezed until it glows.",
+   "parrafo": 0,
+   "t0": 2.489,
+   "dur": 6.861
+  },
+  {
+   "texto": "On the edges of the wings, it gets hotter than fifteen hundred degrees Celsius.",
+   "parrafo": 0,
+   "t0": 9.8,
+   "dur": 4.178
+  },
+  {
+   "texto": "That's what the heat shield is for.",
+   "parrafo": 0,
+   "t0": 14.427,
+   "dur": 1.997
+  },
+  {
+   "texto": "But during launch, a piece of foam had hit Columbia's left wing and damaged it.",
+   "parrafo": 0,
+   "t0": 16.874,
+   "dur": 5.058
+  },
+  {
+   "texto": "Coming home, hot gas got inside that wing.",
+   "parrafo": 0,
+   "t0": 22.382,
+   "dur": 3.34
+  },
+  {
+   "texto": "Once the shuttle broke apart, the pieces fell with no shield at all.",
+   "parrafo": 0,
+   "t0": 26.172,
+   "dur": 3.987
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "two.",
+   "inicio": 0.34,
+   "dur": 0.44
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.459,
+   "dur": 0.16
+  },
+  {
+   "palabra": "heat.",
+   "inicio": 1.619,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Coming",
+   "inicio": 2.489,
+   "dur": 0.26
+  },
+  {
+   "palabra": "back",
+   "inicio": 2.749,
+   "dur": 0.26
+  },
+  {
+   "palabra": "from",
+   "inicio": 3.009,
+   "dur": 0.2
+  },
+  {
+   "palabra": "orbit,",
+   "inicio": 3.209,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.809,
+   "dur": 0.06
+  },
+  {
+   "palabra": "shuttle",
+   "inicio": 3.869,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hits",
+   "inicio": 4.169,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.409,
+   "dur": 0.22
+  },
+  {
+   "palabra": "air",
+   "inicio": 4.629,
+   "dur": 0.18
+  },
+  {
+   "palabra": "so",
+   "inicio": 4.809,
+   "dur": 0.36
+  },
+  {
+   "palabra": "fast",
+   "inicio": 5.169,
+   "dur": 0.46
+  },
+  {
+   "palabra": "that",
+   "inicio": 5.629,
+   "dur": 0.5
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.129,
+   "dur": 0.18
+  },
+  {
+   "palabra": "air",
+   "inicio": 6.309,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.549,
+   "dur": 0.1
+  },
+  {
+   "palabra": "front",
+   "inicio": 6.649,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.909,
+   "dur": 0.12
+  },
+  {
+   "palabra": "it",
+   "inicio": 7.029,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gets",
+   "inicio": 7.149,
+   "dur": 0.16
+  },
+  {
+   "palabra": "squeezed",
+   "inicio": 7.309,
+   "dur": 0.4
+  },
+  {
+   "palabra": "until",
+   "inicio": 7.709,
+   "dur": 0.42
+  },
+  {
+   "palabra": "it",
+   "inicio": 8.129,
+   "dur": 0.16
+  },
+  {
+   "palabra": "glows.",
+   "inicio": 8.289,
+   "dur": 0.42
+  },
+  {
+   "palabra": "On",
+   "inicio": 9.8,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.96,
+   "dur": 0.14
+  },
+  {
+   "palabra": "edges",
+   "inicio": 10.1,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.36,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.56,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wings,",
+   "inicio": 10.68,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it",
+   "inicio": 11.1,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gets",
+   "inicio": 11.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hotter",
+   "inicio": 11.4,
+   "dur": 0.34
+  },
+  {
+   "palabra": "than",
+   "inicio": 11.74,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fifteen",
+   "inicio": 11.96,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 12.26,
+   "dur": 0.46
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 12.72,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Celsius.",
+   "inicio": 13.08,
+   "dur": 0.34
+  },
+  {
+   "palabra": "That's",
+   "inicio": 14.427,
+   "dur": 0.36
+  },
+  {
+   "palabra": "what",
+   "inicio": 14.787,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.927,
+   "dur": 0.14
+  },
+  {
+   "palabra": "heat",
+   "inicio": 15.067,
+   "dur": 0.22
+  },
+  {
+   "palabra": "shield",
+   "inicio": 15.287,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 15.587,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for.",
+   "inicio": 15.867,
+   "dur": 0.24
+  },
+  {
+   "palabra": "But",
+   "inicio": 16.874,
+   "dur": 0.18
+  },
+  {
+   "palabra": "during",
+   "inicio": 17.054,
+   "dur": 0.34
+  },
+  {
+   "palabra": "launch,",
+   "inicio": 17.394,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.174,
+   "dur": 0.12
+  },
+  {
+   "palabra": "piece",
+   "inicio": 18.294,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 18.614,
+   "dur": 0.26
+  },
+  {
+   "palabra": "foam",
+   "inicio": 18.874,
+   "dur": 0.34
+  },
+  {
+   "palabra": "had",
+   "inicio": 19.214,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hit",
+   "inicio": 19.434,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Columbia's",
+   "inicio": 19.654,
+   "dur": 0.64
+  },
+  {
+   "palabra": "left",
+   "inicio": 20.294,
+   "dur": 0.2
+  },
+  {
+   "palabra": "wing",
+   "inicio": 20.494,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 20.814,
+   "dur": 0.22
+  },
+  {
+   "palabra": "damaged",
+   "inicio": 21.034,
+   "dur": 0.38
+  },
+  {
+   "palabra": "it.",
+   "inicio": 21.414,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Coming",
+   "inicio": 22.382,
+   "dur": 0.22
+  },
+  {
+   "palabra": "home,",
+   "inicio": 22.602,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hot",
+   "inicio": 23.542,
+   "dur": 0.3
+  },
+  {
+   "palabra": "gas",
+   "inicio": 23.842,
+   "dur": 0.38
+  },
+  {
+   "palabra": "got",
+   "inicio": 24.222,
+   "dur": 0.22
+  },
+  {
+   "palabra": "inside",
+   "inicio": 24.442,
+   "dur": 0.38
+  },
+  {
+   "palabra": "that",
+   "inicio": 24.822,
+   "dur": 0.28
+  },
+  {
+   "palabra": "wing.",
+   "inicio": 25.102,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Once",
+   "inicio": 26.172,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 26.452,
+   "dur": 0.24
+  },
+  {
+   "palabra": "shuttle",
+   "inicio": 26.692,
+   "dur": 0.24
+  },
+  {
+   "palabra": "broke",
+   "inicio": 26.932,
+   "dur": 0.28
+  },
+  {
+   "palabra": "apart,",
+   "inicio": 27.212,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 27.872,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pieces",
+   "inicio": 27.912,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fell",
+   "inicio": 28.232,
+   "dur": 0.38
+  },
+  {
+   "palabra": "with",
+   "inicio": 28.612,
+   "dur": 0.28
+  },
+  {
+   "palabra": "no",
+   "inicio": 28.892,
+   "dur": 0.32
+  },
+  {
+   "palabra": "shield",
+   "inicio": 29.212,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 29.512,
+   "dur": 0.22
+  },
+  {
+   "palabra": "all.",
+   "inicio": 29.732,
+   "dur": 0.24
+  }
+ ]
+}
