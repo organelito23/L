@@ -1,0 +1,857 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "¿Sabés por qué en el Llano nadie se queda mirando tres bolas de fuego de noche? Es la Candileja. La cuentan en los Llanos, en los caminos de montaña y hasta en la Costa. Dicen que era una abuela que a sus nietos les alcahueteaba todo... tanto, que hasta los dejaba montársele encima como si fuera una mula. Cuando se murió, San Pedro la castigó: a ella y a los nietos los volvió bolas de fuego. Y ahora persigue a los perezosos, a los irresponsables, a los borrachos... y a los papás que dejan tirados a sus hijos. Cuando aparece, los caballos se desbocan, al jinete se le paralizan las piernas, y hasta el más guapo suda frío. Otros cuentan que era una mujer que se quemó viva con sus dos hijos. Y hay quienes dicen que no le recés, porque los rezos la atraen. Así que si de noche ves tres lucecitas en el Llano... no te les arrimés. Seguime, que la próxima leyenda es el Cura sin Cabeza.",
+ "palabras": [
+  {
+   "palabra": "¿Sabés",
+   "inicio": 0.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "por",
+   "inicio": 0.42,
+   "dur": 0.16
+  },
+  {
+   "palabra": "qué",
+   "inicio": 0.58,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.82,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.98,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Llano",
+   "inicio": 1.1,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 1.38,
+   "dur": 0.32
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.7,
+   "dur": 0.18
+  },
+  {
+   "palabra": "queda",
+   "inicio": 1.88,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mirando",
+   "inicio": 2.06,
+   "dur": 0.4
+  },
+  {
+   "palabra": "tres",
+   "inicio": 2.46,
+   "dur": 0.24
+  },
+  {
+   "palabra": "bolas",
+   "inicio": 2.7,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fuego",
+   "inicio": 3.3,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.54,
+   "dur": 0.18
+  },
+  {
+   "palabra": "noche?",
+   "inicio": 3.72,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Es",
+   "inicio": 4.637,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.797,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Candileja.",
+   "inicio": 4.937,
+   "dur": 0.5
+  },
+  {
+   "palabra": "La",
+   "inicio": 6.032,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 6.152,
+   "dur": 0.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.592,
+   "dur": 0.1
+  },
+  {
+   "palabra": "los",
+   "inicio": 6.692,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Llanos,",
+   "inicio": 6.792,
+   "dur": 0.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.592,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 7.672,
+   "dur": 0.08
+  },
+  {
+   "palabra": "caminos",
+   "inicio": 7.752,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.112,
+   "dur": 0.12
+  },
+  {
+   "palabra": "montaña",
+   "inicio": 8.232,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.752,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 8.872,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.072,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.212,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Costa.",
+   "inicio": 9.292,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 10.22,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.64,
+   "dur": 0.14
+  },
+  {
+   "palabra": "era",
+   "inicio": 10.78,
+   "dur": 0.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.94,
+   "dur": 0.22
+  },
+  {
+   "palabra": "abuela",
+   "inicio": 11.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.48,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.62,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sus",
+   "inicio": 11.7,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nietos",
+   "inicio": 11.82,
+   "dur": 0.42
+  },
+  {
+   "palabra": "les",
+   "inicio": 12.24,
+   "dur": 0.12
+  },
+  {
+   "palabra": "alcahueteaba",
+   "inicio": 12.36,
+   "dur": 0.68
+  },
+  {
+   "palabra": "todo...",
+   "inicio": 13.04,
+   "dur": 0.92
+  },
+  {
+   "palabra": "tanto,",
+   "inicio": 13.96,
+   "dur": 0.32
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.56,
+   "dur": 0.06
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 14.62,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 14.8,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dejaba",
+   "inicio": 14.98,
+   "dur": 0.36
+  },
+  {
+   "palabra": "montársele",
+   "inicio": 15.34,
+   "dur": 0.6
+  },
+  {
+   "palabra": "encima",
+   "inicio": 15.94,
+   "dur": 0.32
+  },
+  {
+   "palabra": "como",
+   "inicio": 16.26,
+   "dur": 0.24
+  },
+  {
+   "palabra": "si",
+   "inicio": 16.5,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fuera",
+   "inicio": 16.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "una",
+   "inicio": 16.84,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mula.",
+   "inicio": 16.98,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 17.925,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 18.105,
+   "dur": 0.2
+  },
+  {
+   "palabra": "murió,",
+   "inicio": 18.305,
+   "dur": 0.34
+  },
+  {
+   "palabra": "San",
+   "inicio": 18.985,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Pedro",
+   "inicio": 19.225,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.565,
+   "dur": 0.16
+  },
+  {
+   "palabra": "castigó:",
+   "inicio": 19.725,
+   "dur": 0.58
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.725,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ella",
+   "inicio": 21.005,
+   "dur": 0.22
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.225,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.385,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 21.425,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nietos",
+   "inicio": 21.565,
+   "dur": 0.4
+  },
+  {
+   "palabra": "los",
+   "inicio": 21.965,
+   "dur": 0.12
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 22.085,
+   "dur": 0.44
+  },
+  {
+   "palabra": "bolas",
+   "inicio": 22.525,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.865,
+   "dur": 0.08
+  },
+  {
+   "palabra": "fuego.",
+   "inicio": 22.945,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Y",
+   "inicio": 23.849,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ahora",
+   "inicio": 24.009,
+   "dur": 0.28
+  },
+  {
+   "palabra": "persigue",
+   "inicio": 24.289,
+   "dur": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.769,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 24.889,
+   "dur": 0.1
+  },
+  {
+   "palabra": "perezosos,",
+   "inicio": 24.989,
+   "dur": 0.78
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.009,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 26.189,
+   "dur": 0.14
+  },
+  {
+   "palabra": "irresponsables,",
+   "inicio": 26.329,
+   "dur": 0.8
+  },
+  {
+   "palabra": "a",
+   "inicio": 27.749,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 27.789,
+   "dur": 0.12
+  },
+  {
+   "palabra": "borrachos...",
+   "inicio": 27.909,
+   "dur": 0.88
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.789,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.169,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 29.229,
+   "dur": 0.12
+  },
+  {
+   "palabra": "papás",
+   "inicio": 29.349,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.789,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dejan",
+   "inicio": 29.889,
+   "dur": 0.28
+  },
+  {
+   "palabra": "tirados",
+   "inicio": 30.169,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.609,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sus",
+   "inicio": 30.709,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hijos.",
+   "inicio": 30.869,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 31.864,
+   "dur": 0.18
+  },
+  {
+   "palabra": "aparece,",
+   "inicio": 32.044,
+   "dur": 0.5
+  },
+  {
+   "palabra": "los",
+   "inicio": 33.044,
+   "dur": 0.18
+  },
+  {
+   "palabra": "caballos",
+   "inicio": 33.224,
+   "dur": 0.46
+  },
+  {
+   "palabra": "se",
+   "inicio": 33.684,
+   "dur": 0.12
+  },
+  {
+   "palabra": "desbocan,",
+   "inicio": 33.804,
+   "dur": 0.6
+  },
+  {
+   "palabra": "al",
+   "inicio": 34.804,
+   "dur": 0.2
+  },
+  {
+   "palabra": "jinete",
+   "inicio": 35.004,
+   "dur": 0.34
+  },
+  {
+   "palabra": "se",
+   "inicio": 35.344,
+   "dur": 0.14
+  },
+  {
+   "palabra": "le",
+   "inicio": 35.484,
+   "dur": 0.1
+  },
+  {
+   "palabra": "paralizan",
+   "inicio": 35.584,
+   "dur": 0.5
+  },
+  {
+   "palabra": "las",
+   "inicio": 36.084,
+   "dur": 0.12
+  },
+  {
+   "palabra": "piernas,",
+   "inicio": 36.204,
+   "dur": 0.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.184,
+   "dur": 0.06
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 37.244,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 37.424,
+   "dur": 0.16
+  },
+  {
+   "palabra": "más",
+   "inicio": 37.584,
+   "dur": 0.18
+  },
+  {
+   "palabra": "guapo",
+   "inicio": 37.764,
+   "dur": 0.4
+  },
+  {
+   "palabra": "suda",
+   "inicio": 38.164,
+   "dur": 0.34
+  },
+  {
+   "palabra": "frío.",
+   "inicio": 38.504,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Otros",
+   "inicio": 39.376,
+   "dur": 0.32
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 39.696,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 40.096,
+   "dur": 0.14
+  },
+  {
+   "palabra": "era",
+   "inicio": 40.236,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 40.376,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 40.496,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 40.756,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 40.936,
+   "dur": 0.12
+  },
+  {
+   "palabra": "quemó",
+   "inicio": 41.056,
+   "dur": 0.28
+  },
+  {
+   "palabra": "viva",
+   "inicio": 41.336,
+   "dur": 0.28
+  },
+  {
+   "palabra": "con",
+   "inicio": 41.616,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sus",
+   "inicio": 41.776,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dos",
+   "inicio": 41.996,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hijos.",
+   "inicio": 42.176,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Y",
+   "inicio": 43.242,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hay",
+   "inicio": 43.402,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quienes",
+   "inicio": 43.542,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 43.762,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 44.222,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 44.402,
+   "dur": 0.14
+  },
+  {
+   "palabra": "le",
+   "inicio": 44.542,
+   "dur": 0.1
+  },
+  {
+   "palabra": "recés,",
+   "inicio": 44.642,
+   "dur": 0.48
+  },
+  {
+   "palabra": "porque",
+   "inicio": 45.322,
+   "dur": 0.32
+  },
+  {
+   "palabra": "los",
+   "inicio": 45.642,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rezos",
+   "inicio": 45.822,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 46.162,
+   "dur": 0.18
+  },
+  {
+   "palabra": "atraen.",
+   "inicio": 46.342,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Así",
+   "inicio": 47.504,
+   "dur": 2.214
+  },
+  {
+   "palabra": "que",
+   "inicio": 52.178,
+   "dur": 0.06
+  },
+  {
+   "palabra": "si",
+   "inicio": 52.179,
+   "dur": 0.06
+  },
+  {
+   "palabra": "de",
+   "inicio": 52.182,
+   "dur": 0.06
+  },
+  {
+   "palabra": "noche",
+   "inicio": 52.184,
+   "dur": 0.06
+  },
+  {
+   "palabra": "ves",
+   "inicio": 52.187,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tres",
+   "inicio": 52.19,
+   "dur": 0.06
+  },
+  {
+   "palabra": "lucecitas",
+   "inicio": 52.193,
+   "dur": 0.06
+  },
+  {
+   "palabra": "en",
+   "inicio": 52.195,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 52.198,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Llano...",
+   "inicio": 52.201,
+   "dur": 0.06
+  },
+  {
+   "palabra": "no",
+   "inicio": 52.204,
+   "dur": 0.06
+  },
+  {
+   "palabra": "te",
+   "inicio": 52.206,
+   "dur": 0.06
+  },
+  {
+   "palabra": "les",
+   "inicio": 52.209,
+   "dur": 0.06
+  },
+  {
+   "palabra": "arrimés.",
+   "inicio": 52.212,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 52.667,
+   "dur": 0.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 53.487,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 53.607,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 53.727,
+   "dur": 0.3
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 54.027,
+   "dur": 0.54
+  },
+  {
+   "palabra": "es",
+   "inicio": 54.567,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 54.747,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cura",
+   "inicio": 54.847,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sin",
+   "inicio": 55.187,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Cabeza.",
+   "inicio": 55.387,
+   "dur": 0.46
+  }
+ ]
+}
