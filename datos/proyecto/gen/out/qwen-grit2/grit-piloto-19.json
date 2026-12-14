@@ -1,0 +1,502 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "You: red, red, red, and red. You're not crash-landing on the Moon. Not today. Me: the impact was probably too much, vacuum is fine, the cold is fine, the heat is risky, and radiation is fine. And now, my cousins. The people who sent them said the tardigrades were sealed in resin and on tape, and could be revived in the future. But the gun experiment suggests the crash was probably too fast for them to survive. And even if some did, there's a catch that nobody talks about.",
+ "lineas": [
+  {
+   "texto": "You: red, red, red, and red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.121
+  },
+  {
+   "texto": "You're not crash-landing on the Moon.",
+   "parrafo": 0,
+   "t0": 2.571,
+   "dur": 2.02
+  },
+  {
+   "texto": "Not today.",
+   "parrafo": 0,
+   "t0": 5.041,
+   "dur": 1.268
+  },
+  {
+   "texto": "Me: the impact was probably too much, vacuum is fine, the cold is fine, the heat is risky, and radiation is fine.",
+   "parrafo": 1,
+   "t0": 6.759,
+   "dur": 8.224
+  },
+  {
+   "texto": "And now, my cousins.",
+   "parrafo": 2,
+   "t0": 15.433,
+   "dur": 1.675
+  },
+  {
+   "texto": "The people who sent them said the tardigrades were sealed in resin and on tape, and could be revived in the future.",
+   "parrafo": 3,
+   "t0": 17.559,
+   "dur": 6.077
+  },
+  {
+   "texto": "But the gun experiment suggests the crash was probably too fast for them to survive.",
+   "parrafo": 4,
+   "t0": 24.086,
+   "dur": 4.711
+  },
+  {
+   "texto": "And even if some did, there's a catch that nobody talks about.",
+   "parrafo": 5,
+   "t0": 29.246,
+   "dur": 3.721
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "You:",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "red,",
+   "inicio": 0.44,
+   "dur": 0.2
+  },
+  {
+   "palabra": "red,",
+   "inicio": 0.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "red,",
+   "inicio": 1.02,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.52,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.62,
+   "dur": 0.3
+  },
+  {
+   "palabra": "You're",
+   "inicio": 2.571,
+   "dur": 0.24
+  },
+  {
+   "palabra": "not",
+   "inicio": 2.811,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crash-landing",
+   "inicio": 2.996,
+   "dur": 0.405
+  },
+  {
+   "palabra": "on",
+   "inicio": 3.851,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.971,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Moon.",
+   "inicio": 4.071,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Not",
+   "inicio": 5.041,
+   "dur": 0.34
+  },
+  {
+   "palabra": "today.",
+   "inicio": 5.381,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Me:",
+   "inicio": 6.759,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.359,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impact",
+   "inicio": 7.519,
+   "dur": 0.44
+  },
+  {
+   "palabra": "was",
+   "inicio": 7.959,
+   "dur": 0.28
+  },
+  {
+   "palabra": "probably",
+   "inicio": 8.239,
+   "dur": 0.4
+  },
+  {
+   "palabra": "too",
+   "inicio": 8.639,
+   "dur": 0.32
+  },
+  {
+   "palabra": "much,",
+   "inicio": 8.959,
+   "dur": 0.42
+  },
+  {
+   "palabra": "vacuum",
+   "inicio": 9.639,
+   "dur": 0.46
+  },
+  {
+   "palabra": "is",
+   "inicio": 10.099,
+   "dur": 0.34
+  },
+  {
+   "palabra": "fine,",
+   "inicio": 10.439,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.259,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cold",
+   "inicio": 11.319,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.639,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fine,",
+   "inicio": 11.819,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.499,
+   "dur": 0.08
+  },
+  {
+   "palabra": "heat",
+   "inicio": 12.579,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.839,
+   "dur": 0.2
+  },
+  {
+   "palabra": "risky,",
+   "inicio": 13.039,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.639,
+   "dur": 0.08
+  },
+  {
+   "palabra": "radiation",
+   "inicio": 13.719,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.119,
+   "dur": 0.44
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 14.559,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 15.433,
+   "dur": 0.18
+  },
+  {
+   "palabra": "now,",
+   "inicio": 15.613,
+   "dur": 0.3
+  },
+  {
+   "palabra": "my",
+   "inicio": 16.074,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cousins.",
+   "inicio": 16.214,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 17.559,
+   "dur": 0.12
+  },
+  {
+   "palabra": "people",
+   "inicio": 17.679,
+   "dur": 0.32
+  },
+  {
+   "palabra": "who",
+   "inicio": 17.999,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sent",
+   "inicio": 18.219,
+   "dur": 0.3
+  },
+  {
+   "palabra": "them",
+   "inicio": 18.519,
+   "dur": 0.28
+  },
+  {
+   "palabra": "said",
+   "inicio": 18.799,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.079,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 19.239,
+   "dur": 0.66
+  },
+  {
+   "palabra": "were",
+   "inicio": 19.899,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sealed",
+   "inicio": 20.059,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 20.399,
+   "dur": 0.2
+  },
+  {
+   "palabra": "resin",
+   "inicio": 20.599,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 20.919,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 21.159,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tape,",
+   "inicio": 21.319,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 21.959,
+   "dur": 0.1
+  },
+  {
+   "palabra": "could",
+   "inicio": 22.059,
+   "dur": 0.14
+  },
+  {
+   "palabra": "be",
+   "inicio": 22.199,
+   "dur": 0.14
+  },
+  {
+   "palabra": "revived",
+   "inicio": 22.339,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 22.679,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.939,
+   "dur": 0.08
+  },
+  {
+   "palabra": "future.",
+   "inicio": 23.019,
+   "dur": 0.28
+  },
+  {
+   "palabra": "But",
+   "inicio": 24.086,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 24.086,
+   "dur": 0.2
+  },
+  {
+   "palabra": "gun",
+   "inicio": 24.286,
+   "dur": 0.3
+  },
+  {
+   "palabra": "experiment",
+   "inicio": 24.586,
+   "dur": 0.58
+  },
+  {
+   "palabra": "suggests",
+   "inicio": 25.166,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 25.626,
+   "dur": 0.3
+  },
+  {
+   "palabra": "crash",
+   "inicio": 25.926,
+   "dur": 0.38
+  },
+  {
+   "palabra": "was",
+   "inicio": 26.306,
+   "dur": 0.22
+  },
+  {
+   "palabra": "probably",
+   "inicio": 26.526,
+   "dur": 0.46
+  },
+  {
+   "palabra": "too",
+   "inicio": 26.986,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fast",
+   "inicio": 27.246,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 27.586,
+   "dur": 0.22
+  },
+  {
+   "palabra": "them",
+   "inicio": 27.806,
+   "dur": 0.12
+  },
+  {
+   "palabra": "to",
+   "inicio": 27.926,
+   "dur": 0.14
+  },
+  {
+   "palabra": "survive.",
+   "inicio": 28.066,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 29.246,
+   "dur": 0.16
+  },
+  {
+   "palabra": "even",
+   "inicio": 29.406,
+   "dur": 0.36
+  },
+  {
+   "palabra": "if",
+   "inicio": 29.766,
+   "dur": 0.18
+  },
+  {
+   "palabra": "some",
+   "inicio": 29.946,
+   "dur": 0.26
+  },
+  {
+   "palabra": "did,",
+   "inicio": 30.206,
+   "dur": 0.32
+  },
+  {
+   "palabra": "there's",
+   "inicio": 30.886,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 31.126,
+   "dur": 0.1
+  },
+  {
+   "palabra": "catch",
+   "inicio": 31.226,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 31.506,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 31.766,
+   "dur": 0.32
+  },
+  {
+   "palabra": "talks",
+   "inicio": 32.086,
+   "dur": 0.36
+  },
+  {
+   "palabra": "about.",
+   "inicio": 32.446,
+   "dur": 0.36
+  }
+ ]
+}
