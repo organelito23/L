@@ -1,0 +1,376 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "On April eleventh, 2019, a small spacecraft was falling toward the Moon. Its main engine had cut out. Its last signal said it was a hundred and forty nine meters up, moving almost a kilometer per second. Seconds later, it hit. And inside that spacecraft, glued to a tiny library on a piece of tape, were thousands of passengers. Those passengers were tardigrades. My cousins.",
+ "lineas": [
+  {
+   "texto": "On April eleventh, 2019, a small spacecraft was falling toward the Moon.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.618
+  },
+  {
+   "texto": "Its main engine had cut out.",
+   "parrafo": 1,
+   "t0": 6.068,
+   "dur": 1.934
+  },
+  {
+   "texto": "Its last signal said it was a hundred and forty nine meters up, moving almost a kilometer per second.",
+   "parrafo": 1,
+   "t0": 8.452,
+   "dur": 5.801
+  },
+  {
+   "texto": "Seconds later, it hit.",
+   "parrafo": 2,
+   "t0": 14.702,
+   "dur": 1.509
+  },
+  {
+   "texto": "And inside that spacecraft, glued to a tiny library on a piece of tape, were thousands of passengers.",
+   "parrafo": 3,
+   "t0": 16.661,
+   "dur": 6.248
+  },
+  {
+   "texto": "Those passengers were tardigrades.",
+   "parrafo": 4,
+   "t0": 23.359,
+   "dur": 2.142
+  },
+  {
+   "texto": "My cousins.",
+   "parrafo": 4,
+   "t0": 25.951,
+   "dur": 0.899
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "On",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "April",
+   "inicio": 0.18,
+   "dur": 0.32
+  },
+  {
+   "palabra": "eleventh,",
+   "inicio": 0.5,
+   "dur": 0.64
+  },
+  {
+   "palabra": "2019,",
+   "inicio": 1.28,
+   "dur": 0.82
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.74,
+   "dur": 0.12
+  },
+  {
+   "palabra": "small",
+   "inicio": 2.86,
+   "dur": 0.34
+  },
+  {
+   "palabra": "spacecraft",
+   "inicio": 3.2,
+   "dur": 0.64
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.84,
+   "dur": 0.34
+  },
+  {
+   "palabra": "falling",
+   "inicio": 4.18,
+   "dur": 0.4
+  },
+  {
+   "palabra": "toward",
+   "inicio": 4.58,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.9,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Moon.",
+   "inicio": 5.12,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Its",
+   "inicio": 6.068,
+   "dur": 0.18
+  },
+  {
+   "palabra": "main",
+   "inicio": 6.248,
+   "dur": 0.34
+  },
+  {
+   "palabra": "engine",
+   "inicio": 6.588,
+   "dur": 0.44
+  },
+  {
+   "palabra": "had",
+   "inicio": 7.028,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cut",
+   "inicio": 7.208,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out.",
+   "inicio": 7.488,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Its",
+   "inicio": 8.452,
+   "dur": 0.18
+  },
+  {
+   "palabra": "last",
+   "inicio": 8.632,
+   "dur": 0.38
+  },
+  {
+   "palabra": "signal",
+   "inicio": 9.012,
+   "dur": 0.42
+  },
+  {
+   "palabra": "said",
+   "inicio": 9.432,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 9.692,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.812,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.952,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 10.092,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.372,
+   "dur": 0.18
+  },
+  {
+   "palabra": "forty",
+   "inicio": 10.552,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nine",
+   "inicio": 10.772,
+   "dur": 0.26
+  },
+  {
+   "palabra": "meters",
+   "inicio": 11.032,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up,",
+   "inicio": 11.272,
+   "dur": 0.38
+  },
+  {
+   "palabra": "moving",
+   "inicio": 12.032,
+   "dur": 0.2
+  },
+  {
+   "palabra": "almost",
+   "inicio": 12.232,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.692,
+   "dur": 0.22
+  },
+  {
+   "palabra": "kilometer",
+   "inicio": 12.912,
+   "dur": 0.38
+  },
+  {
+   "palabra": "per",
+   "inicio": 13.292,
+   "dur": 0.34
+  },
+  {
+   "palabra": "second.",
+   "inicio": 13.632,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Seconds",
+   "inicio": 14.702,
+   "dur": 0.56
+  },
+  {
+   "palabra": "later,",
+   "inicio": 15.262,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 15.662,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hit.",
+   "inicio": 15.782,
+   "dur": 0.2
+  },
+  {
+   "palabra": "And",
+   "inicio": 16.661,
+   "dur": 0.16
+  },
+  {
+   "palabra": "inside",
+   "inicio": 16.821,
+   "dur": 0.38
+  },
+  {
+   "palabra": "that",
+   "inicio": 17.201,
+   "dur": 0.3
+  },
+  {
+   "palabra": "spacecraft,",
+   "inicio": 17.501,
+   "dur": 0.5
+  },
+  {
+   "palabra": "glued",
+   "inicio": 18.381,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.641,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.861,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 19.001,
+   "dur": 0.3
+  },
+  {
+   "palabra": "library",
+   "inicio": 19.301,
+   "dur": 0.5
+  },
+  {
+   "palabra": "on",
+   "inicio": 19.801,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.121,
+   "dur": 0.12
+  },
+  {
+   "palabra": "piece",
+   "inicio": 20.241,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 20.421,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tape,",
+   "inicio": 20.581,
+   "dur": 0.3
+  },
+  {
+   "palabra": "were",
+   "inicio": 21.081,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thousands",
+   "inicio": 21.201,
+   "dur": 0.5
+  },
+  {
+   "palabra": "of",
+   "inicio": 21.701,
+   "dur": 0.24
+  },
+  {
+   "palabra": "passengers.",
+   "inicio": 21.941,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Those",
+   "inicio": 23.359,
+   "dur": 0.2
+  },
+  {
+   "palabra": "passengers",
+   "inicio": 23.559,
+   "dur": 0.52
+  },
+  {
+   "palabra": "were",
+   "inicio": 24.079,
+   "dur": 0.3
+  },
+  {
+   "palabra": "tardigrades.",
+   "inicio": 24.379,
+   "dur": 0.84
+  },
+  {
+   "palabra": "My",
+   "inicio": 25.951,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cousins.",
+   "inicio": 26.171,
+   "dur": 0.3
+  }
+ ]
+}
