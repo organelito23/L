@@ -1,0 +1,45 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm a little proud of them.",
+ "lineas": [
+  {
+   "texto": "I'm a little proud of them.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.352
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.22,
+   "dur": 0.06
+  },
+  {
+   "palabra": "little",
+   "inicio": 0.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "proud",
+   "inicio": 0.44,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 0.72,
+   "dur": 0.2
+  },
+  {
+   "palabra": "them.",
+   "inicio": 0.92,
+   "dur": 0.18
+  }
+ ]
+}
