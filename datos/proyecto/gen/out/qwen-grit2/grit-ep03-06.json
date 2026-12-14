@@ -1,0 +1,492 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The worm has a trick. When its home starts drying out, it dries itself out a little too, and fills its cells with a sugar called trehalose. Instead of growing sharp crystals, the inside of its cells turns into something more like glass. In the lab, scientists tested this. Worms that dried a little before freezing survived much better at minus eighty degrees Celsius. Green. My family does something similar. We mostly use special proteins that turn our insides into a kind of gel, and then glass.",
+ "lineas": [
+  {
+   "texto": "The worm has a trick.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.262
+  },
+  {
+   "texto": "When its home starts drying out, it dries itself out a little too, and fills its cells with a sugar called trehalose.",
+   "parrafo": 0,
+   "t0": 1.712,
+   "dur": 6.125
+  },
+  {
+   "texto": "Instead of growing sharp crystals, the inside of its cells turns into something more like glass.",
+   "parrafo": 0,
+   "t0": 8.287,
+   "dur": 5.017
+  },
+  {
+   "texto": "In the lab, scientists tested this.",
+   "parrafo": 0,
+   "t0": 13.755,
+   "dur": 2.181
+  },
+  {
+   "texto": "Worms that dried a little before freezing survived much better at minus eighty degrees Celsius.",
+   "parrafo": 0,
+   "t0": 16.385,
+   "dur": 5.834
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 22.669,
+   "dur": 0.702
+  },
+  {
+   "texto": "My family does something similar.",
+   "parrafo": 0,
+   "t0": 23.821,
+   "dur": 2.509
+  },
+  {
+   "texto": "We mostly use special proteins that turn our insides into a kind of gel, and then glass.",
+   "parrafo": 0,
+   "t0": 26.78,
+   "dur": 5.414
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "worm",
+   "inicio": 0.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "has",
+   "inicio": 0.4,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.7,
+   "dur": 0.14
+  },
+  {
+   "palabra": "trick.",
+   "inicio": 0.84,
+   "dur": 0.2
+  },
+  {
+   "palabra": "When",
+   "inicio": 1.712,
+   "dur": 0.14
+  },
+  {
+   "palabra": "its",
+   "inicio": 1.852,
+   "dur": 0.18
+  },
+  {
+   "palabra": "home",
+   "inicio": 2.032,
+   "dur": 0.16
+  },
+  {
+   "palabra": "starts",
+   "inicio": 2.192,
+   "dur": 0.3
+  },
+  {
+   "palabra": "drying",
+   "inicio": 2.492,
+   "dur": 0.36
+  },
+  {
+   "palabra": "out,",
+   "inicio": 2.852,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it",
+   "inicio": 3.312,
+   "dur": 0.06
+  },
+  {
+   "palabra": "dries",
+   "inicio": 3.372,
+   "dur": 0.26
+  },
+  {
+   "palabra": "itself",
+   "inicio": 3.632,
+   "dur": 0.34
+  },
+  {
+   "palabra": "out",
+   "inicio": 3.972,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.252,
+   "dur": 0.08
+  },
+  {
+   "palabra": "little",
+   "inicio": 4.332,
+   "dur": 0.16
+  },
+  {
+   "palabra": "too,",
+   "inicio": 4.492,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.212,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fills",
+   "inicio": 5.332,
+   "dur": 0.22
+  },
+  {
+   "palabra": "its",
+   "inicio": 5.552,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cells",
+   "inicio": 5.732,
+   "dur": 0.3
+  },
+  {
+   "palabra": "with",
+   "inicio": 6.032,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.252,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sugar",
+   "inicio": 6.332,
+   "dur": 0.26
+  },
+  {
+   "palabra": "called",
+   "inicio": 6.592,
+   "dur": 0.32
+  },
+  {
+   "palabra": "trehalose.",
+   "inicio": 6.912,
+   "dur": 0.7
+  },
+  {
+   "palabra": "Instead",
+   "inicio": 8.287,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.647,
+   "dur": 0.18
+  },
+  {
+   "palabra": "growing",
+   "inicio": 8.827,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sharp",
+   "inicio": 9.107,
+   "dur": 0.32
+  },
+  {
+   "palabra": "crystals,",
+   "inicio": 9.427,
+   "dur": 0.48
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.067,
+   "dur": 0.08
+  },
+  {
+   "palabra": "inside",
+   "inicio": 10.147,
+   "dur": 0.4
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.547,
+   "dur": 0.2
+  },
+  {
+   "palabra": "its",
+   "inicio": 10.747,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cells",
+   "inicio": 10.887,
+   "dur": 0.28
+  },
+  {
+   "palabra": "turns",
+   "inicio": 11.167,
+   "dur": 0.34
+  },
+  {
+   "palabra": "into",
+   "inicio": 11.507,
+   "dur": 0.26
+  },
+  {
+   "palabra": "something",
+   "inicio": 11.767,
+   "dur": 0.32
+  },
+  {
+   "palabra": "more",
+   "inicio": 12.087,
+   "dur": 0.3
+  },
+  {
+   "palabra": "like",
+   "inicio": 12.387,
+   "dur": 0.2
+  },
+  {
+   "palabra": "glass.",
+   "inicio": 12.587,
+   "dur": 0.4
+  },
+  {
+   "palabra": "In",
+   "inicio": 13.755,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.915,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lab,",
+   "inicio": 14.035,
+   "dur": 0.3
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 14.455,
+   "dur": 0.44
+  },
+  {
+   "palabra": "tested",
+   "inicio": 14.895,
+   "dur": 0.56
+  },
+  {
+   "palabra": "this.",
+   "inicio": 15.455,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Worms",
+   "inicio": 16.385,
+   "dur": 0.46
+  },
+  {
+   "palabra": "that",
+   "inicio": 16.845,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dried",
+   "inicio": 16.985,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.265,
+   "dur": 0.18
+  },
+  {
+   "palabra": "little",
+   "inicio": 17.445,
+   "dur": 0.18
+  },
+  {
+   "palabra": "before",
+   "inicio": 17.625,
+   "dur": 0.3
+  },
+  {
+   "palabra": "freezing",
+   "inicio": 17.925,
+   "dur": 0.5
+  },
+  {
+   "palabra": "survived",
+   "inicio": 18.425,
+   "dur": 0.4
+  },
+  {
+   "palabra": "much",
+   "inicio": 18.825,
+   "dur": 0.6
+  },
+  {
+   "palabra": "better",
+   "inicio": 19.425,
+   "dur": 0.36
+  },
+  {
+   "palabra": "at",
+   "inicio": 19.785,
+   "dur": 0.24
+  },
+  {
+   "palabra": "minus",
+   "inicio": 20.025,
+   "dur": 0.36
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 20.385,
+   "dur": 0.38
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 20.765,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Celsius.",
+   "inicio": 21.145,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 22.669,
+   "dur": 0.3
+  },
+  {
+   "palabra": "My",
+   "inicio": 23.821,
+   "dur": 0.24
+  },
+  {
+   "palabra": "family",
+   "inicio": 24.061,
+   "dur": 0.44
+  },
+  {
+   "palabra": "does",
+   "inicio": 24.501,
+   "dur": 0.48
+  },
+  {
+   "palabra": "something",
+   "inicio": 24.981,
+   "dur": 0.46
+  },
+  {
+   "palabra": "similar.",
+   "inicio": 25.441,
+   "dur": 0.52
+  },
+  {
+   "palabra": "We",
+   "inicio": 26.78,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mostly",
+   "inicio": 26.94,
+   "dur": 0.4
+  },
+  {
+   "palabra": "use",
+   "inicio": 27.34,
+   "dur": 0.3
+  },
+  {
+   "palabra": "special",
+   "inicio": 27.64,
+   "dur": 0.4
+  },
+  {
+   "palabra": "proteins",
+   "inicio": 28.04,
+   "dur": 0.52
+  },
+  {
+   "palabra": "that",
+   "inicio": 28.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "turn",
+   "inicio": 28.82,
+   "dur": 0.22
+  },
+  {
+   "palabra": "our",
+   "inicio": 29.04,
+   "dur": 0.16
+  },
+  {
+   "palabra": "insides",
+   "inicio": 29.2,
+   "dur": 0.54
+  },
+  {
+   "palabra": "into",
+   "inicio": 29.74,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.94,
+   "dur": 0.16
+  },
+  {
+   "palabra": "kind",
+   "inicio": 30.1,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 30.32,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gel,",
+   "inicio": 30.42,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 31.12,
+   "dur": 0.1
+  },
+  {
+   "palabra": "then",
+   "inicio": 31.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "glass.",
+   "inicio": 31.38,
+   "dur": 0.38
+  }
+ ]
+}
