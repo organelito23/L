@@ -1,0 +1,107 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "My metabolism drops so low it's hard to even measure. I'm not dead. I'm just paused.",
+ "lineas": [
+  {
+   "texto": "My metabolism drops so low it's hard to even measure.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.106
+  },
+  {
+   "texto": "I'm not dead.",
+   "parrafo": 0,
+   "t0": 3.556,
+   "dur": 0.951
+  },
+  {
+   "texto": "I'm just paused.",
+   "parrafo": 0,
+   "t0": 4.957,
+   "dur": 1.276
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "My",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "metabolism",
+   "inicio": 0.2,
+   "dur": 0.58
+  },
+  {
+   "palabra": "drops",
+   "inicio": 0.78,
+   "dur": 0.36
+  },
+  {
+   "palabra": "so",
+   "inicio": 1.14,
+   "dur": 0.34
+  },
+  {
+   "palabra": "low",
+   "inicio": 1.48,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it's",
+   "inicio": 1.74,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hard",
+   "inicio": 2.02,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.2,
+   "dur": 0.14
+  },
+  {
+   "palabra": "even",
+   "inicio": 2.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "measure.",
+   "inicio": 2.54,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 3.556,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not",
+   "inicio": 3.776,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dead.",
+   "inicio": 3.976,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 4.957,
+   "dur": 0.2
+  },
+  {
+   "palabra": "just",
+   "inicio": 5.157,
+   "dur": 0.16
+  },
+  {
+   "palabra": "paused.",
+   "inicio": 5.317,
+   "dur": 0.46
+  }
+ ]
+}
