@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "When radiation shatters its DNA into pieces, it stitches the pieces back together. Like a puzzle it has solved many times before. Stage one. The vacuum. Outside the space station, there's no air at all. You'd have maybe fifteen seconds before you pass out. Red. The bacteria?",
+ "lineas": [
+  {
+   "texto": "When radiation shatters its DNA into pieces, it stitches the pieces back together.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.29
+  },
+  {
+   "texto": "Like a puzzle it has solved many times before.",
+   "parrafo": 0,
+   "t0": 4.74,
+   "dur": 2.83
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 8.02,
+   "dur": 0.89
+  },
+  {
+   "texto": "The vacuum.",
+   "parrafo": 1,
+   "t0": 9.36,
+   "dur": 0.911
+  },
+  {
+   "texto": "Outside the space station, there's no air at all.",
+   "parrafo": 1,
+   "t0": 10.721,
+   "dur": 2.687
+  },
+  {
+   "texto": "You'd have maybe fifteen seconds before you pass out.",
+   "parrafo": 1,
+   "t0": 13.858,
+   "dur": 3.324
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 1,
+   "t0": 17.632,
+   "dur": 0.912
+  },
+  {
+   "texto": "The bacteria?",
+   "parrafo": 1,
+   "t0": 18.994,
+   "dur": 1.068
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "When",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "radiation",
+   "inicio": 0.16,
+   "dur": 0.5
+  },
+  {
+   "palabra": "shatters",
+   "inicio": 0.66,
+   "dur": 0.54
+  },
+  {
+   "palabra": "its",
+   "inicio": 1.2,
+   "dur": 0.2
+  },
+  {
+   "palabra": "DNA",
+   "inicio": 1.4,
+   "dur": 0.34
+  },
+  {
+   "palabra": "into",
+   "inicio": 1.74,
+   "dur": 0.32
+  },
+  {
+   "palabra": "pieces,",
+   "inicio": 2.06,
+   "dur": 0.4
+  },
+  {
+   "palabra": "it",
+   "inicio": 2.64,
+   "dur": 0.08
+  },
+  {
+   "palabra": "stitches",
+   "inicio": 2.72,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.04,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pieces",
+   "inicio": 3.22,
+   "dur": 0.26
+  },
+  {
+   "palabra": "back",
+   "inicio": 3.48,
+   "dur": 0.26
+  },
+  {
+   "palabra": "together.",
+   "inicio": 3.74,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Like",
+   "inicio": 4.74,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.9,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puzzle",
+   "inicio": 5.02,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.36,
+   "dur": 0.28
+  },
+  {
+   "palabra": "has",
+   "inicio": 5.64,
+   "dur": 0.12
+  },
+  {
+   "palabra": "solved",
+   "inicio": 5.76,
+   "dur": 0.28
+  },
+  {
+   "palabra": "many",
+   "inicio": 6.04,
+   "dur": 0.46
+  },
+  {
+   "palabra": "times",
+   "inicio": 6.5,
+   "dur": 0.38
+  },
+  {
+   "palabra": "before.",
+   "inicio": 6.88,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 8.02,
+   "dur": 0.34
+  },
+  {
+   "palabra": "one.",
+   "inicio": 8.36,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.36,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vacuum.",
+   "inicio": 9.5,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Outside",
+   "inicio": 10.721,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.101,
+   "dur": 0.28
+  },
+  {
+   "palabra": "space",
+   "inicio": 11.381,
+   "dur": 0.2
+  },
+  {
+   "palabra": "station,",
+   "inicio": 11.581,
+   "dur": 0.4
+  },
+  {
+   "palabra": "there's",
+   "inicio": 12.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 12.321,
+   "dur": 0.24
+  },
+  {
+   "palabra": "air",
+   "inicio": 12.561,
+   "dur": 0.26
+  },
+  {
+   "palabra": "at",
+   "inicio": 12.821,
+   "dur": 0.16
+  },
+  {
+   "palabra": "all.",
+   "inicio": 12.981,
+   "dur": 0.22
+  },
+  {
+   "palabra": "You'd",
+   "inicio": 13.858,
+   "dur": 0.34
+  },
+  {
+   "palabra": "have",
+   "inicio": 14.198,
+   "dur": 0.14
+  },
+  {
+   "palabra": "maybe",
+   "inicio": 14.338,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fifteen",
+   "inicio": 14.618,
+   "dur": 0.52
+  },
+  {
+   "palabra": "seconds",
+   "inicio": 15.138,
+   "dur": 0.64
+  },
+  {
+   "palabra": "before",
+   "inicio": 15.778,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 16.118,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pass",
+   "inicio": 16.358,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out.",
+   "inicio": 16.598,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 17.678,
+   "dur": 0.41
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.994,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bacteria?",
+   "inicio": 19.134,
+   "dur": 0.46
+  }
+ ]
+}
