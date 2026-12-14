@@ -27,6 +27,8 @@ def norm(w):
 lineas = lineas_guion(f"guiones/{guion}.txt")
 SEMILLA = int(os.environ.get("SEMILLA", "11"))
 
+LANG = "English" if motor == "qwen-grit" else "Spanish"
+WL = "en" if LANG == "English" else "es"
 asr = whisper.load_model("small", device="cpu")
 if motor.startswith("qwen"):
     from qwen_tts import Qwen3TTSModel
@@ -43,6 +45,18 @@ elif motor == "qwen-calena":
         w, sr = d.generate_voice_design(text=ref_txt, language="Spanish", instruct=desc, max_new_tokens=600)
         sf.write(ref, np.asarray(w[0], dtype="float32"), sr)
         del d; gc.collect()
+elif motor == "qwen-grit":
+    ref = "ref/grit.wav"
+    ref_txt = "Hi. I'm Grit. I'm half a millimeter long, I've been to space, and honestly? I'm still not impressed."
+    if not os.path.exists(ref):
+        d = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device_map="cpu", dtype=torch.bfloat16)
+        desc = ("Young adult American male narrator, around 30, warm and slightly raspy medium-low voice. "
+                "Dry, deadpan sense of humor, calm and confident, genuinely curious. Clear diction, relaxed storytelling pace "
+                "like a friendly science documentary host, small smile in the voice on the jokes.")
+        torch.manual_seed(int(os.environ.get("SEMILLA_VOZ", "5")))
+        w, sr = d.generate_voice_design(text=ref_txt, language="English", instruct=desc, max_new_tokens=600)
+        sf.write(ref, np.asarray(w[0], dtype="float32"), sr)
+        del d; gc.collect()
 elif motor == "qwen-clon":
     ref = "ref/normal.wav"
     ref_txt = asr.transcribe(ref, language="es", fp16=False)["text"].strip()
@@ -54,14 +68,14 @@ if motor.startswith("qwen"):
 audio, palabras, t0, SR = [], [], 0.0, None
 for li, l in enumerate(lineas):
     torch.manual_seed(SEMILLA)
-    w, sr = m.generate_voice_clone(text=l, language="Spanish", ref_audio=ref, ref_text=ref_txt, max_new_tokens=700)
+    w, sr = m.generate_voice_clone(text=l, language=LANG, ref_audio=ref, ref_text=ref_txt, max_new_tokens=700)
     x = np.asarray(w[0], dtype="float32")
     SR = sr
     # recorta silencio de las puntas
     nz = np.where(np.abs(x) > 0.01)[0]
     if len(nz): x = x[max(0, nz[0] - int(0.05 * sr)): nz[-1] + int(0.08 * sr)]
     sf.write("/tmp/linea.wav", x, sr)
-    r = asr.transcribe("/tmp/linea.wav", language="es", fp16=False, word_timestamps=True, initial_prompt=l)
+    r = asr.transcribe("/tmp/linea.wav", language=WL, fp16=False, word_timestamps=True, initial_prompt=l)
     hw = [(ww["word"].strip(), ww["start"], ww["end"]) for s in r["segments"] for ww in s.get("words", [])]
     toks = l.split()
     a, b = [norm(t) for t in toks], [norm(h[0]) for h in hw]
