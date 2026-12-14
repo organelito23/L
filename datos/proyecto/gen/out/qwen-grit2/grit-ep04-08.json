@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage three. The sunlight. This is the real killer. Down here, the air and the ozone layer block the worst ultraviolet light from the Sun. Up there, nothing does. That light smashes DNA. Your skin would burn far worse, and far faster, than on any beach. Red.",
+ "lineas": [
+  {
+   "texto": "Stage three.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.831
+  },
+  {
+   "texto": "The sunlight.",
+   "parrafo": 0,
+   "t0": 1.281,
+   "dur": 1.104
+  },
+  {
+   "texto": "This is the real killer.",
+   "parrafo": 0,
+   "t0": 2.835,
+   "dur": 1.575
+  },
+  {
+   "texto": "Down here, the air and the ozone layer block the worst ultraviolet light from the Sun.",
+   "parrafo": 0,
+   "t0": 4.86,
+   "dur": 5.407
+  },
+  {
+   "texto": "Up there, nothing does.",
+   "parrafo": 0,
+   "t0": 10.717,
+   "dur": 1.734
+  },
+  {
+   "texto": "That light smashes DNA.",
+   "parrafo": 0,
+   "t0": 12.901,
+   "dur": 2.044
+  },
+  {
+   "texto": "Your skin would burn far worse, and far faster, than on any beach.",
+   "parrafo": 0,
+   "t0": 15.396,
+   "dur": 4.123
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 19.969,
+   "dur": 0.599
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "three.",
+   "inicio": 0.3,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.281,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sunlight.",
+   "inicio": 1.401,
+   "dur": 0.5
+  },
+  {
+   "palabra": "This",
+   "inicio": 2.835,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.035,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.215,
+   "dur": 0.16
+  },
+  {
+   "palabra": "real",
+   "inicio": 3.375,
+   "dur": 0.4
+  },
+  {
+   "palabra": "killer.",
+   "inicio": 3.775,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Down",
+   "inicio": 4.86,
+   "dur": 0.3
+  },
+  {
+   "palabra": "here,",
+   "inicio": 5.16,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.78,
+   "dur": 0.1
+  },
+  {
+   "palabra": "air",
+   "inicio": 5.88,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.24,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.5,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ozone",
+   "inicio": 6.62,
+   "dur": 0.32
+  },
+  {
+   "palabra": "layer",
+   "inicio": 6.94,
+   "dur": 0.44
+  },
+  {
+   "palabra": "block",
+   "inicio": 7.38,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.78,
+   "dur": 0.32
+  },
+  {
+   "palabra": "worst",
+   "inicio": 8.1,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ultraviolet",
+   "inicio": 8.46,
+   "dur": 0.8
+  },
+  {
+   "palabra": "light",
+   "inicio": 9.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "from",
+   "inicio": 9.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.68,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Sun.",
+   "inicio": 9.82,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Up",
+   "inicio": 10.717,
+   "dur": 0.2
+  },
+  {
+   "palabra": "there,",
+   "inicio": 10.917,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nothing",
+   "inicio": 11.517,
+   "dur": 0.16
+  },
+  {
+   "palabra": "does.",
+   "inicio": 11.677,
+   "dur": 0.42
+  },
+  {
+   "palabra": "That",
+   "inicio": 12.901,
+   "dur": 0.18
+  },
+  {
+   "palabra": "light",
+   "inicio": 13.081,
+   "dur": 0.3
+  },
+  {
+   "palabra": "smashes",
+   "inicio": 13.381,
+   "dur": 0.66
+  },
+  {
+   "palabra": "DNA.",
+   "inicio": 14.041,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Your",
+   "inicio": 15.396,
+   "dur": 0.18
+  },
+  {
+   "palabra": "skin",
+   "inicio": 15.576,
+   "dur": 0.36
+  },
+  {
+   "palabra": "would",
+   "inicio": 15.936,
+   "dur": 0.22
+  },
+  {
+   "palabra": "burn",
+   "inicio": 16.156,
+   "dur": 0.24
+  },
+  {
+   "palabra": "far",
+   "inicio": 16.396,
+   "dur": 0.34
+  },
+  {
+   "palabra": "worse,",
+   "inicio": 16.736,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.336,
+   "dur": 0.06
+  },
+  {
+   "palabra": "far",
+   "inicio": 17.396,
+   "dur": 0.26
+  },
+  {
+   "palabra": "faster,",
+   "inicio": 17.656,
+   "dur": 0.48
+  },
+  {
+   "palabra": "than",
+   "inicio": 18.276,
+   "dur": 0.16
+  },
+  {
+   "palabra": "on",
+   "inicio": 18.436,
+   "dur": 0.18
+  },
+  {
+   "palabra": "any",
+   "inicio": 18.616,
+   "dur": 0.32
+  },
+  {
+   "palabra": "beach.",
+   "inicio": 18.936,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 19.999,
+   "dur": 0.269
+  }
+ ]
+}
