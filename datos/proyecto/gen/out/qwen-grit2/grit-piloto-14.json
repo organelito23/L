@@ -1,0 +1,457 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Vacuum score for me: green. Mostly. Stage four. Heat and cold. On the Moon, day and night each last about two weeks. And near the equator, NASA says the ground can heat up past a hundred and twenty one degrees Celsius in the day, and drop to minus one hundred and thirty three at night. Without a suit, you'd be in trouble long before that mattered. But let's talk about me, because this is where the internet gets it wrong.",
+ "lineas": [
+  {
+   "texto": "Vacuum score for me: green.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.354
+  },
+  {
+   "texto": "Mostly.",
+   "parrafo": 0,
+   "t0": 2.804,
+   "dur": 0.876
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 4.13,
+   "dur": 0.855
+  },
+  {
+   "texto": "Heat and cold.",
+   "parrafo": 1,
+   "t0": 5.435,
+   "dur": 1.113
+  },
+  {
+   "texto": "On the Moon, day and night each last about two weeks.",
+   "parrafo": 2,
+   "t0": 6.998,
+   "dur": 3.169
+  },
+  {
+   "texto": "And near the equator, NASA says the ground can heat up past a hundred and twenty one degrees Celsius in the day, and drop to minus one hundred and thirty three at night.",
+   "parrafo": 2,
+   "t0": 10.618,
+   "dur": 8.744
+  },
+  {
+   "texto": "Without a suit, you'd be in trouble long before that mattered.",
+   "parrafo": 3,
+   "t0": 19.811,
+   "dur": 2.929
+  },
+  {
+   "texto": "But let's talk about me, because this is where the internet gets it wrong.",
+   "parrafo": 3,
+   "t0": 23.191,
+   "dur": 3.838
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Vacuum",
+   "inicio": 0.24,
+   "dur": 0.38
+  },
+  {
+   "palabra": "score",
+   "inicio": 0.62,
+   "dur": 0.38
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me:",
+   "inicio": 1.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "green.",
+   "inicio": 1.58,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Mostly.",
+   "inicio": 2.804,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 4.13,
+   "dur": 0.32
+  },
+  {
+   "palabra": "four.",
+   "inicio": 4.45,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Heat",
+   "inicio": 5.435,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.715,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 5.955,
+   "dur": 0.32
+  },
+  {
+   "palabra": "On",
+   "inicio": 6.998,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.178,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Moon,",
+   "inicio": 7.318,
+   "dur": 0.26
+  },
+  {
+   "palabra": "day",
+   "inicio": 7.758,
+   "dur": 0.14
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.898,
+   "dur": 0.14
+  },
+  {
+   "palabra": "night",
+   "inicio": 8.038,
+   "dur": 0.24
+  },
+  {
+   "palabra": "each",
+   "inicio": 8.278,
+   "dur": 0.32
+  },
+  {
+   "palabra": "last",
+   "inicio": 8.598,
+   "dur": 0.42
+  },
+  {
+   "palabra": "about",
+   "inicio": 9.018,
+   "dur": 0.24
+  },
+  {
+   "palabra": "two",
+   "inicio": 9.258,
+   "dur": 0.34
+  },
+  {
+   "palabra": "weeks.",
+   "inicio": 9.598,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 10.618,
+   "dur": 0.16
+  },
+  {
+   "palabra": "near",
+   "inicio": 10.778,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.998,
+   "dur": 0.14
+  },
+  {
+   "palabra": "equator,",
+   "inicio": 11.138,
+   "dur": 0.38
+  },
+  {
+   "palabra": "NASA",
+   "inicio": 11.958,
+   "dur": 0.24
+  },
+  {
+   "palabra": "says",
+   "inicio": 12.198,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.498,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ground",
+   "inicio": 12.698,
+   "dur": 0.28
+  },
+  {
+   "palabra": "can",
+   "inicio": 12.978,
+   "dur": 0.18
+  },
+  {
+   "palabra": "heat",
+   "inicio": 13.158,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up",
+   "inicio": 13.398,
+   "dur": 0.16
+  },
+  {
+   "palabra": "past",
+   "inicio": 13.558,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.838,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 14.078,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.358,
+   "dur": 0.18
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 14.538,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 14.758,
+   "dur": 0.2
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 14.958,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Celsius",
+   "inicio": 15.198,
+   "dur": 0.42
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.618,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.938,
+   "dur": 0.1
+  },
+  {
+   "palabra": "day,",
+   "inicio": 16.038,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.478,
+   "dur": 0.22
+  },
+  {
+   "palabra": "drop",
+   "inicio": 16.698,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.938,
+   "dur": 0.18
+  },
+  {
+   "palabra": "minus",
+   "inicio": 17.118,
+   "dur": 0.34
+  },
+  {
+   "palabra": "one",
+   "inicio": 17.458,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 17.838,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 18.098,
+   "dur": 0.18
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 18.278,
+   "dur": 0.24
+  },
+  {
+   "palabra": "three",
+   "inicio": 18.518,
+   "dur": 0.26
+  },
+  {
+   "palabra": "at",
+   "inicio": 18.778,
+   "dur": 0.16
+  },
+  {
+   "palabra": "night.",
+   "inicio": 18.938,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Without",
+   "inicio": 19.811,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.051,
+   "dur": 0.22
+  },
+  {
+   "palabra": "suit,",
+   "inicio": 20.271,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 20.731,
+   "dur": 0.18
+  },
+  {
+   "palabra": "be",
+   "inicio": 20.911,
+   "dur": 0.12
+  },
+  {
+   "palabra": "in",
+   "inicio": 21.031,
+   "dur": 0.12
+  },
+  {
+   "palabra": "trouble",
+   "inicio": 21.151,
+   "dur": 0.24
+  },
+  {
+   "palabra": "long",
+   "inicio": 21.391,
+   "dur": 0.3
+  },
+  {
+   "palabra": "before",
+   "inicio": 21.691,
+   "dur": 0.26
+  },
+  {
+   "palabra": "that",
+   "inicio": 21.951,
+   "dur": 0.28
+  },
+  {
+   "palabra": "mattered.",
+   "inicio": 22.231,
+   "dur": 0.34
+  },
+  {
+   "palabra": "But",
+   "inicio": 23.19,
+   "dur": 0.16
+  },
+  {
+   "palabra": "let's",
+   "inicio": 23.35,
+   "dur": 0.32
+  },
+  {
+   "palabra": "talk",
+   "inicio": 23.67,
+   "dur": 0.14
+  },
+  {
+   "palabra": "about",
+   "inicio": 23.81,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me,",
+   "inicio": 24.03,
+   "dur": 0.26
+  },
+  {
+   "palabra": "because",
+   "inicio": 24.59,
+   "dur": 0.38
+  },
+  {
+   "palabra": "this",
+   "inicio": 24.97,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 25.31,
+   "dur": 0.14
+  },
+  {
+   "palabra": "where",
+   "inicio": 25.45,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 25.61,
+   "dur": 0.1
+  },
+  {
+   "palabra": "internet",
+   "inicio": 25.71,
+   "dur": 0.32
+  },
+  {
+   "palabra": "gets",
+   "inicio": 26.03,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it",
+   "inicio": 26.33,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wrong.",
+   "inicio": 26.49,
+   "dur": 0.26
+  }
+ ]
+}
