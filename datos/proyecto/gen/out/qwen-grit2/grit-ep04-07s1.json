@@ -1,0 +1,126 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "That's about sixteen sunrises and sixteen sunsets, every day. In sunlight, surfaces outside can get hotter than a hundred degrees Celsius.",
+ "lineas": [
+  {
+   "texto": "That's about sixteen sunrises and sixteen sunsets, every day.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.747
+  },
+  {
+   "texto": "In sunlight, surfaces outside can get hotter than a hundred degrees Celsius.",
+   "parrafo": 0,
+   "t0": 5.197,
+   "dur": 4.276
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "That's",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 0.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sixteen",
+   "inicio": 0.46,
+   "dur": 0.6
+  },
+  {
+   "palabra": "sunrises",
+   "inicio": 1.06,
+   "dur": 0.92
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.98,
+   "dur": 0.36
+  },
+  {
+   "palabra": "sixteen",
+   "inicio": 2.34,
+   "dur": 0.48
+  },
+  {
+   "palabra": "sunsets,",
+   "inicio": 2.82,
+   "dur": 0.9
+  },
+  {
+   "palabra": "every",
+   "inicio": 3.82,
+   "dur": 0.36
+  },
+  {
+   "palabra": "day.",
+   "inicio": 4.18,
+   "dur": 0.3
+  },
+  {
+   "palabra": "In",
+   "inicio": 5.197,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sunlight,",
+   "inicio": 5.377,
+   "dur": 0.44
+  },
+  {
+   "palabra": "surfaces",
+   "inicio": 6.017,
+   "dur": 0.32
+  },
+  {
+   "palabra": "outside",
+   "inicio": 6.337,
+   "dur": 0.52
+  },
+  {
+   "palabra": "can",
+   "inicio": 6.857,
+   "dur": 0.32
+  },
+  {
+   "palabra": "get",
+   "inicio": 7.177,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hotter",
+   "inicio": 7.357,
+   "dur": 0.3
+  },
+  {
+   "palabra": "than",
+   "inicio": 7.657,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.897,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 8.037,
+   "dur": 0.24
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 8.277,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Celsius.",
+   "inicio": 8.617,
+   "dur": 0.3
+  }
+ ]
+}
