@@ -1,0 +1,109 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The breakup. The heat. The fall. The landing. And three long months of waiting.",
+ "lineas": [
+  {
+   "texto": "The breakup.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.777
+  },
+  {
+   "texto": "The heat.",
+   "parrafo": 0,
+   "t0": 1.227,
+   "dur": 0.58
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 0,
+   "t0": 2.257,
+   "dur": 0.885
+  },
+  {
+   "texto": "The landing.",
+   "parrafo": 0,
+   "t0": 3.592,
+   "dur": 0.979
+  },
+  {
+   "texto": "And three long months of waiting.",
+   "parrafo": 0,
+   "t0": 5.022,
+   "dur": 1.959
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "breakup.",
+   "inicio": 0.14,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.227,
+   "dur": 0.16
+  },
+  {
+   "palabra": "heat.",
+   "inicio": 1.387,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.257,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 2.417,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.592,
+   "dur": 0.14
+  },
+  {
+   "palabra": "landing.",
+   "inicio": 3.732,
+   "dur": 0.44
+  },
+  {
+   "palabra": "And",
+   "inicio": 5.022,
+   "dur": 0.16
+  },
+  {
+   "palabra": "three",
+   "inicio": 5.182,
+   "dur": 0.32
+  },
+  {
+   "palabra": "long",
+   "inicio": 5.502,
+   "dur": 0.38
+  },
+  {
+   "palabra": "months",
+   "inicio": 5.882,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.202,
+   "dur": 0.18
+  },
+  {
+   "palabra": "waiting.",
+   "inicio": 6.382,
+   "dur": 0.26
+  }
+ ]
+}
