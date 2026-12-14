@@ -1,0 +1,30 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Red means not.",
+ "lineas": [
+  {
+   "texto": "Red means not.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.76
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Red",
+   "inicio": 0.027,
+   "dur": 0.243
+  },
+  {
+   "palabra": "means",
+   "inicio": 0.54,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not.",
+   "inicio": 0.76,
+   "dur": 0.5
+  }
+ ]
+}
