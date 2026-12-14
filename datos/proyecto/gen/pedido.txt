@@ -1,3 +1,1 @@
-# una línea por motor: motor: guion1, guion2
-qwen-grit3: grit-muestra2
-qwen-grit2: grit-demo
+qwen-grit2: grit-piloto-01, grit-piloto-02, grit-piloto-03, grit-piloto-04, grit-piloto-05, grit-piloto-06, grit-piloto-07, grit-piloto-08, grit-piloto-09, grit-piloto-10, grit-piloto-11, grit-piloto-12, grit-piloto-13, grit-piloto-14, grit-piloto-15, grit-piloto-16, grit-piloto-17, grit-piloto-18, grit-piloto-19, grit-piloto-20, grit-piloto-21

@@ -11,13 +11,16 @@ motor, guion = sys.argv[1], sys.argv[2]
 OUT = f"out/{motor}"; os.makedirs(OUT, exist_ok=True)
 PAUSA = {".": 0.45, "?": 0.5, "!": 0.45, ":": 0.3, ",": 0.2}
 
+PARR = []
 def lineas_guion(path):
     out = []
     for l in open(path, encoding="utf-8"):
         l = l.strip()
         if not l or l.startswith("#") or l.lower().startswith("voz:") or l.lower().startswith("fuentes:"): continue
         l = re.sub(r"\[[^\]]*\]", "", l).strip()
-        if l: out += [x.strip() for x in re.split(r"(?<=[.?!])\s+(?=[¿¡A-ZÁÉÍÓÚÑ0-9])", l) if x.strip()]
+        if l:
+            ss = [x.strip() for x in re.split(r"(?<=[.?!])\s+(?=[¿¡A-ZÁÉÍÓÚÑ0-9])", l) if x.strip()]
+            PARR.extend([len(set(PARR))] * len(ss)); out += ss
     return out
 
 def norm(w):
@@ -89,7 +92,7 @@ else:
 
 if motor.startswith("qwen"):
     m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.bfloat16)
-audio, palabras, t0, SR = [], [], 0.0, None
+audio, palabras, t0, SR, info = [], [], 0.0, None, []
 for li, l in enumerate(lineas):
     torch.manual_seed(SEMILLA)
     w, sr = m.generate_voice_clone(text=l, language=LANG, ref_audio=ref, ref_text=ref_txt, max_new_tokens=700)
@@ -117,6 +120,7 @@ for li, l in enumerate(lineas):
             tiempos[i] = (prev + gap * 0.1, prev + gap)
     for t, (s, e) in zip(toks, tiempos):
         palabras.append({"palabra": t.strip("—"), "inicio": round(t0 + s, 3), "dur": round(max(0.06, e - s), 3)})
+    info.append({"texto": l, "parrafo": PARR[li], "t0": round(t0, 3), "dur": round(dur, 3)})
     pausa = PAUSA.get(l.rstrip()[-1], 0.35) + (0.25 if l.rstrip().endswith("...") else 0)
     audio += [x, np.zeros(int(sr * pausa), dtype="float32")]
     t0 += dur + pausa
@@ -124,5 +128,5 @@ for li, l in enumerate(lineas):
 
 sf.write("/tmp/full.wav", np.concatenate(audio), SR)
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", "/tmp/full.wav", "-af", "loudnorm=I=-16:TP=-1.5", "-b:a", "160k", f"{OUT}/{guion}.mp3"], check=True)
-json.dump({"motor": motor, "semilla": SEMILLA, "texto": " ".join(lineas), "palabras": palabras}, open(f"{OUT}/{guion}.json", "w"), ensure_ascii=False, indent=1)
+json.dump({"motor": motor, "semilla": SEMILLA, "texto": " ".join(lineas), "lineas": info, "palabras": palabras}, open(f"{OUT}/{guion}.json", "w"), ensure_ascii=False, indent=1)
 print("listo", guion, motor, len(palabras), "palabras", round(t0, 2), "s")
