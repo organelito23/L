@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Named after the Kolyma River, in the part of Siberia where it was found. You'd need a microscope to see it properly. And it has a strange family life. There are no males. Every worm is a female that makes copies of herself, a new generation every eight to twelve days. So one worm waking up is enough to start a whole population. Stage one. The freeze.",
+ "lineas": [
+  {
+   "texto": "Named after the Kolyma River, in the part of Siberia where it was found.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.888
+  },
+  {
+   "texto": "You'd need a microscope to see it properly.",
+   "parrafo": 0,
+   "t0": 4.338,
+   "dur": 2.342
+  },
+  {
+   "texto": "And it has a strange family life.",
+   "parrafo": 0,
+   "t0": 7.131,
+   "dur": 1.751
+  },
+  {
+   "texto": "There are no males.",
+   "parrafo": 0,
+   "t0": 9.331,
+   "dur": 1.315
+  },
+  {
+   "texto": "Every worm is a female that makes copies of herself, a new generation every eight to twelve days.",
+   "parrafo": 0,
+   "t0": 11.096,
+   "dur": 6.217
+  },
+  {
+   "texto": "So one worm waking up is enough to start a whole population.",
+   "parrafo": 0,
+   "t0": 17.763,
+   "dur": 3.336
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 21.549,
+   "dur": 0.89
+  },
+  {
+   "texto": "The freeze.",
+   "parrafo": 1,
+   "t0": 22.889,
+   "dur": 0.724
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Named",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "after",
+   "inicio": 0.38,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.6,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Kolyma",
+   "inicio": 0.76,
+   "dur": 0.4
+  },
+  {
+   "palabra": "River,",
+   "inicio": 1.16,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.66,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.76,
+   "dur": 0.08
+  },
+  {
+   "palabra": "part",
+   "inicio": 1.84,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.08,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Siberia",
+   "inicio": 2.16,
+   "dur": 0.66
+  },
+  {
+   "palabra": "where",
+   "inicio": 2.82,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 3.02,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.14,
+   "dur": 0.16
+  },
+  {
+   "palabra": "found.",
+   "inicio": 3.3,
+   "dur": 0.32
+  },
+  {
+   "palabra": "You'd",
+   "inicio": 4.338,
+   "dur": 0.26
+  },
+  {
+   "palabra": "need",
+   "inicio": 4.598,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.758,
+   "dur": 0.1
+  },
+  {
+   "palabra": "microscope",
+   "inicio": 4.858,
+   "dur": 0.54
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.398,
+   "dur": 0.26
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.658,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.838,
+   "dur": 0.1
+  },
+  {
+   "palabra": "properly.",
+   "inicio": 5.938,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 7.131,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 7.291,
+   "dur": 0.12
+  },
+  {
+   "palabra": "has",
+   "inicio": 7.411,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.571,
+   "dur": 0.14
+  },
+  {
+   "palabra": "strange",
+   "inicio": 7.711,
+   "dur": 0.28
+  },
+  {
+   "palabra": "family",
+   "inicio": 7.991,
+   "dur": 0.4
+  },
+  {
+   "palabra": "life.",
+   "inicio": 8.391,
+   "dur": 0.3
+  },
+  {
+   "palabra": "There",
+   "inicio": 9.331,
+   "dur": 0.16
+  },
+  {
+   "palabra": "are",
+   "inicio": 9.491,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 9.631,
+   "dur": 0.24
+  },
+  {
+   "palabra": "males.",
+   "inicio": 9.871,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Every",
+   "inicio": 11.096,
+   "dur": 0.36
+  },
+  {
+   "palabra": "worm",
+   "inicio": 11.456,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.796,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.016,
+   "dur": 0.12
+  },
+  {
+   "palabra": "female",
+   "inicio": 12.136,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 12.416,
+   "dur": 0.28
+  },
+  {
+   "palabra": "makes",
+   "inicio": 12.696,
+   "dur": 0.2
+  },
+  {
+   "palabra": "copies",
+   "inicio": 12.896,
+   "dur": 0.38
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.276,
+   "dur": 0.2
+  },
+  {
+   "palabra": "herself,",
+   "inicio": 13.476,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.276,
+   "dur": 0.16
+  },
+  {
+   "palabra": "new",
+   "inicio": 14.436,
+   "dur": 0.24
+  },
+  {
+   "palabra": "generation",
+   "inicio": 14.676,
+   "dur": 0.58
+  },
+  {
+   "palabra": "every",
+   "inicio": 15.256,
+   "dur": 0.48
+  },
+  {
+   "palabra": "eight",
+   "inicio": 15.736,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.136,
+   "dur": 0.14
+  },
+  {
+   "palabra": "twelve",
+   "inicio": 16.276,
+   "dur": 0.3
+  },
+  {
+   "palabra": "days.",
+   "inicio": 16.576,
+   "dur": 0.4
+  },
+  {
+   "palabra": "So",
+   "inicio": 17.763,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 17.983,
+   "dur": 0.26
+  },
+  {
+   "palabra": "worm",
+   "inicio": 18.243,
+   "dur": 0.26
+  },
+  {
+   "palabra": "waking",
+   "inicio": 18.503,
+   "dur": 0.32
+  },
+  {
+   "palabra": "up",
+   "inicio": 18.823,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 19.123,
+   "dur": 0.14
+  },
+  {
+   "palabra": "enough",
+   "inicio": 19.263,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 19.483,
+   "dur": 0.18
+  },
+  {
+   "palabra": "start",
+   "inicio": 19.663,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.843,
+   "dur": 0.12
+  },
+  {
+   "palabra": "whole",
+   "inicio": 19.963,
+   "dur": 0.18
+  },
+  {
+   "palabra": "population.",
+   "inicio": 20.143,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 21.549,
+   "dur": 0.34
+  },
+  {
+   "palabra": "one.",
+   "inicio": 21.889,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 22.889,
+   "dur": 0.14
+  },
+  {
+   "palabra": "freeze.",
+   "inicio": 23.029,
+   "dur": 0.24
+  }
+ ]
+}
