@@ -1,0 +1,107 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Here's the scoreboard. This time it's the worm against an unprotected human body. Green means fine.",
+ "lineas": [
+  {
+   "texto": "Here's the scoreboard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.304
+  },
+  {
+   "texto": "This time it's the worm against an unprotected human body.",
+   "parrafo": 0,
+   "t0": 1.754,
+   "dur": 3.402
+  },
+  {
+   "texto": "Green means fine.",
+   "parrafo": 0,
+   "t0": 5.606,
+   "dur": 1.55
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Here's",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 0.46,
+   "dur": 0.54
+  },
+  {
+   "palabra": "This",
+   "inicio": 1.754,
+   "dur": 0.22
+  },
+  {
+   "palabra": "time",
+   "inicio": 1.974,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it's",
+   "inicio": 2.254,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.494,
+   "dur": 0.12
+  },
+  {
+   "palabra": "worm",
+   "inicio": 2.614,
+   "dur": 0.28
+  },
+  {
+   "palabra": "against",
+   "inicio": 2.894,
+   "dur": 0.34
+  },
+  {
+   "palabra": "an",
+   "inicio": 3.234,
+   "dur": 0.22
+  },
+  {
+   "palabra": "unprotected",
+   "inicio": 3.454,
+   "dur": 0.68
+  },
+  {
+   "palabra": "human",
+   "inicio": 4.134,
+   "dur": 0.3
+  },
+  {
+   "palabra": "body.",
+   "inicio": 4.434,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Green",
+   "inicio": 5.606,
+   "dur": 0.36
+  },
+  {
+   "palabra": "means",
+   "inicio": 5.966,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 6.266,
+   "dur": 0.5
+  }
+ ]
+}
