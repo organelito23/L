@@ -1,0 +1,306 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Cold, though, is my thing. In 1983, scientists collected moss in Antarctica and kept it frozen at minus twenty degrees. In 2014, after more than thirty years, a team in Tokyo thawed it out. Two tardigrades woke up. One of them went on to lay nineteen eggs. Heat: yellow. Cold: green.",
+ "lineas": [
+  {
+   "texto": "Cold, though, is my thing.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.52
+  },
+  {
+   "texto": "In 1983, scientists collected moss in Antarctica and kept it frozen at minus twenty degrees.",
+   "parrafo": 0,
+   "t0": 1.97,
+   "dur": 7.428
+  },
+  {
+   "texto": "In 2014, after more than thirty years, a team in Tokyo thawed it out.",
+   "parrafo": 1,
+   "t0": 9.849,
+   "dur": 5.496
+  },
+  {
+   "texto": "Two tardigrades woke up.",
+   "parrafo": 1,
+   "t0": 15.795,
+   "dur": 1.579
+  },
+  {
+   "texto": "One of them went on to lay nineteen eggs.",
+   "parrafo": 1,
+   "t0": 17.824,
+   "dur": 2.803
+  },
+  {
+   "texto": "Heat: yellow.",
+   "parrafo": 2,
+   "t0": 21.078,
+   "dur": 1.342
+  },
+  {
+   "texto": "Cold: green.",
+   "parrafo": 2,
+   "t0": 22.869,
+   "dur": 1.038
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Cold,",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "though,",
+   "inicio": 0.46,
+   "dur": 0.06
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.64,
+   "dur": 0.1
+  },
+  {
+   "palabra": "my",
+   "inicio": 0.74,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 0.94,
+   "dur": 0.32
+  },
+  {
+   "palabra": "In",
+   "inicio": 1.97,
+   "dur": 0.16
+  },
+  {
+   "palabra": "1983,",
+   "inicio": 2.13,
+   "dur": 1.02
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 3.51,
+   "dur": 0.58
+  },
+  {
+   "palabra": "collected",
+   "inicio": 4.091,
+   "dur": 0.66
+  },
+  {
+   "palabra": "moss",
+   "inicio": 4.75,
+   "dur": 0.44
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.19,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Antarctica",
+   "inicio": 5.47,
+   "dur": 0.52
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.99,
+   "dur": 0.68
+  },
+  {
+   "palabra": "kept",
+   "inicio": 6.671,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.95,
+   "dur": 0.16
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 7.11,
+   "dur": 0.4
+  },
+  {
+   "palabra": "at",
+   "inicio": 7.51,
+   "dur": 0.36
+  },
+  {
+   "palabra": "minus",
+   "inicio": 7.87,
+   "dur": 0.36
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 8.23,
+   "dur": 0.38
+  },
+  {
+   "palabra": "degrees.",
+   "inicio": 8.61,
+   "dur": 0.44
+  },
+  {
+   "palabra": "In",
+   "inicio": 9.849,
+   "dur": 0.16
+  },
+  {
+   "palabra": "2014,",
+   "inicio": 10.009,
+   "dur": 0.94
+  },
+  {
+   "palabra": "after",
+   "inicio": 11.389,
+   "dur": 0.36
+  },
+  {
+   "palabra": "more",
+   "inicio": 11.749,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 11.989,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 12.189,
+   "dur": 0.34
+  },
+  {
+   "palabra": "years,",
+   "inicio": 12.529,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.309,
+   "dur": 0.16
+  },
+  {
+   "palabra": "team",
+   "inicio": 13.469,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.749,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Tokyo",
+   "inicio": 13.849,
+   "dur": 0.4
+  },
+  {
+   "palabra": "thawed",
+   "inicio": 14.249,
+   "dur": 0.56
+  },
+  {
+   "palabra": "it",
+   "inicio": 14.809,
+   "dur": 0.08
+  },
+  {
+   "palabra": "out.",
+   "inicio": 14.889,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Two",
+   "inicio": 15.795,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 16.015,
+   "dur": 0.62
+  },
+  {
+   "palabra": "woke",
+   "inicio": 16.635,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up.",
+   "inicio": 16.855,
+   "dur": 0.24
+  },
+  {
+   "palabra": "One",
+   "inicio": 17.824,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 18.044,
+   "dur": 0.14
+  },
+  {
+   "palabra": "them",
+   "inicio": 18.184,
+   "dur": 0.16
+  },
+  {
+   "palabra": "went",
+   "inicio": 18.344,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 18.544,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.784,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lay",
+   "inicio": 18.984,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 19.164,
+   "dur": 0.58
+  },
+  {
+   "palabra": "eggs.",
+   "inicio": 19.744,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Heat:",
+   "inicio": 21.078,
+   "dur": 0.34
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 21.678,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Cold:",
+   "inicio": 22.869,
+   "dur": 0.32
+  },
+  {
+   "palabra": "green.",
+   "inicio": 23.189,
+   "dur": 0.38
+  }
+ ]
+}
