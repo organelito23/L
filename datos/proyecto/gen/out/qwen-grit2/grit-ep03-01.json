@@ -1,0 +1,487 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Forty meters under the ground in Siberia, inside an old burrow dug by a squirrel during the last ice age, something was waiting. It had been frozen for about forty six thousand years. Back when mammoths were still walking around, and Neanderthals were still alive. In 2018, scientists carried that frozen dirt into a lab, and thawed it. And something crawled out. Hi. I'm Grit. I'm a tardigrade, and on this channel we put me and you into impossible situations, to see who makes it out.",
+ "lineas": [
+  {
+   "texto": "Forty meters under the ground in Siberia, inside an old burrow dug by a squirrel during the last ice age, something was waiting.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 7.723
+  },
+  {
+   "texto": "It had been frozen for about forty six thousand years.",
+   "parrafo": 0,
+   "t0": 8.173,
+   "dur": 3.242
+  },
+  {
+   "texto": "Back when mammoths were still walking around, and Neanderthals were still alive.",
+   "parrafo": 0,
+   "t0": 11.865,
+   "dur": 4.308
+  },
+  {
+   "texto": "In 2018, scientists carried that frozen dirt into a lab, and thawed it.",
+   "parrafo": 0,
+   "t0": 16.623,
+   "dur": 5.306
+  },
+  {
+   "texto": "And something crawled out.",
+   "parrafo": 0,
+   "t0": 22.379,
+   "dur": 1.493
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 24.322,
+   "dur": 0.576
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 25.348,
+   "dur": 0.54
+  },
+  {
+   "texto": "I'm a tardigrade, and on this channel we put me and you into impossible situations, to see who makes it out.",
+   "parrafo": 1,
+   "t0": 26.338,
+   "dur": 6.528
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Forty",
+   "inicio": 0.0,
+   "dur": 0.56
+  },
+  {
+   "palabra": "meters",
+   "inicio": 0.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "under",
+   "inicio": 0.82,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.18,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ground",
+   "inicio": 1.34,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.6,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Siberia,",
+   "inicio": 1.78,
+   "dur": 0.68
+  },
+  {
+   "palabra": "inside",
+   "inicio": 2.58,
+   "dur": 0.32
+  },
+  {
+   "palabra": "an",
+   "inicio": 2.9,
+   "dur": 0.28
+  },
+  {
+   "palabra": "old",
+   "inicio": 3.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "burrow",
+   "inicio": 3.4,
+   "dur": 0.42
+  },
+  {
+   "palabra": "dug",
+   "inicio": 3.82,
+   "dur": 0.22
+  },
+  {
+   "palabra": "by",
+   "inicio": 4.04,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.3,
+   "dur": 0.12
+  },
+  {
+   "palabra": "squirrel",
+   "inicio": 4.42,
+   "dur": 0.3
+  },
+  {
+   "palabra": "during",
+   "inicio": 4.72,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.06,
+   "dur": 0.2
+  },
+  {
+   "palabra": "last",
+   "inicio": 5.26,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ice",
+   "inicio": 5.48,
+   "dur": 0.32
+  },
+  {
+   "palabra": "age,",
+   "inicio": 5.8,
+   "dur": 0.32
+  },
+  {
+   "palabra": "something",
+   "inicio": 6.44,
+   "dur": 0.22
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.66,
+   "dur": 0.24
+  },
+  {
+   "palabra": "waiting.",
+   "inicio": 6.9,
+   "dur": 0.26
+  },
+  {
+   "palabra": "It",
+   "inicio": 8.173,
+   "dur": 0.14
+  },
+  {
+   "palabra": "had",
+   "inicio": 8.313,
+   "dur": 0.12
+  },
+  {
+   "palabra": "been",
+   "inicio": 8.433,
+   "dur": 0.18
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 8.613,
+   "dur": 0.36
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.973,
+   "dur": 0.32
+  },
+  {
+   "palabra": "about",
+   "inicio": 9.293,
+   "dur": 0.22
+  },
+  {
+   "palabra": "forty",
+   "inicio": 9.513,
+   "dur": 0.38
+  },
+  {
+   "palabra": "six",
+   "inicio": 9.893,
+   "dur": 0.34
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 10.233,
+   "dur": 0.36
+  },
+  {
+   "palabra": "years.",
+   "inicio": 10.593,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Back",
+   "inicio": 11.865,
+   "dur": 0.24
+  },
+  {
+   "palabra": "when",
+   "inicio": 12.105,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mammoths",
+   "inicio": 12.325,
+   "dur": 0.56
+  },
+  {
+   "palabra": "were",
+   "inicio": 12.885,
+   "dur": 0.16
+  },
+  {
+   "palabra": "still",
+   "inicio": 13.045,
+   "dur": 0.28
+  },
+  {
+   "palabra": "walking",
+   "inicio": 13.325,
+   "dur": 0.32
+  },
+  {
+   "palabra": "around,",
+   "inicio": 13.645,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.225,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Neanderthals",
+   "inicio": 14.325,
+   "dur": 0.62
+  },
+  {
+   "palabra": "were",
+   "inicio": 14.945,
+   "dur": 0.18
+  },
+  {
+   "palabra": "still",
+   "inicio": 15.125,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 15.365,
+   "dur": 0.4
+  },
+  {
+   "palabra": "In",
+   "inicio": 16.623,
+   "dur": 0.16
+  },
+  {
+   "palabra": "2018,",
+   "inicio": 16.783,
+   "dur": 1.04
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 18.343,
+   "dur": 0.46
+  },
+  {
+   "palabra": "carried",
+   "inicio": 18.803,
+   "dur": 0.5
+  },
+  {
+   "palabra": "that",
+   "inicio": 19.303,
+   "dur": 0.22
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 19.523,
+   "dur": 0.4
+  },
+  {
+   "palabra": "dirt",
+   "inicio": 19.923,
+   "dur": 0.32
+  },
+  {
+   "palabra": "into",
+   "inicio": 20.243,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.563,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lab,",
+   "inicio": 20.723,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 21.183,
+   "dur": 0.08
+  },
+  {
+   "palabra": "thawed",
+   "inicio": 21.263,
+   "dur": 0.38
+  },
+  {
+   "palabra": "it.",
+   "inicio": 21.643,
+   "dur": 0.1
+  },
+  {
+   "palabra": "And",
+   "inicio": 22.379,
+   "dur": 0.16
+  },
+  {
+   "palabra": "something",
+   "inicio": 22.539,
+   "dur": 0.42
+  },
+  {
+   "palabra": "crawled",
+   "inicio": 22.959,
+   "dur": 0.5
+  },
+  {
+   "palabra": "out.",
+   "inicio": 23.459,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 24.322,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 25.348,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 25.588,
+   "dur": 0.24
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 26.338,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.578,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tardigrade,",
+   "inicio": 26.638,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 27.538,
+   "dur": 0.1
+  },
+  {
+   "palabra": "on",
+   "inicio": 27.638,
+   "dur": 0.14
+  },
+  {
+   "palabra": "this",
+   "inicio": 27.778,
+   "dur": 0.22
+  },
+  {
+   "palabra": "channel",
+   "inicio": 27.998,
+   "dur": 0.34
+  },
+  {
+   "palabra": "we",
+   "inicio": 28.338,
+   "dur": 0.22
+  },
+  {
+   "palabra": "put",
+   "inicio": 28.558,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me",
+   "inicio": 28.798,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 29.038,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 29.298,
+   "dur": 0.24
+  },
+  {
+   "palabra": "into",
+   "inicio": 29.538,
+   "dur": 0.32
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 29.858,
+   "dur": 0.56
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 30.418,
+   "dur": 0.72
+  },
+  {
+   "palabra": "to",
+   "inicio": 31.418,
+   "dur": 0.2
+  },
+  {
+   "palabra": "see",
+   "inicio": 31.618,
+   "dur": 0.22
+  },
+  {
+   "palabra": "who",
+   "inicio": 31.838,
+   "dur": 0.24
+  },
+  {
+   "palabra": "makes",
+   "inicio": 32.078,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it",
+   "inicio": 32.318,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 32.458,
+   "dur": 0.22
+  }
+ ]
+}
