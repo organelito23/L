@@ -1,0 +1,331 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Your saliva and tears would start to bubble. Your body would swell, but you would not explode. That part is a movie myth. According to the European Space Agency, within ten to fifteen seconds you would pass out from lack of oxygen. After a few minutes, without help, that's it. Your score: red. Now, my turn.",
+ "lineas": [
+  {
+   "texto": "Your saliva and tears would start to bubble.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.643
+  },
+  {
+   "texto": "Your body would swell, but you would not explode.",
+   "parrafo": 0,
+   "t0": 3.093,
+   "dur": 2.77
+  },
+  {
+   "texto": "That part is a movie myth.",
+   "parrafo": 0,
+   "t0": 6.313,
+   "dur": 1.481
+  },
+  {
+   "texto": "According to the European Space Agency, within ten to fifteen seconds you would pass out from lack of oxygen.",
+   "parrafo": 1,
+   "t0": 8.244,
+   "dur": 5.913
+  },
+  {
+   "texto": "After a few minutes, without help, that's it.",
+   "parrafo": 1,
+   "t0": 14.607,
+   "dur": 2.457
+  },
+  {
+   "texto": "Your score: red.",
+   "parrafo": 2,
+   "t0": 17.514,
+   "dur": 1.49
+  },
+  {
+   "texto": "Now, my turn.",
+   "parrafo": 3,
+   "t0": 19.455,
+   "dur": 1.401
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Your",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "saliva",
+   "inicio": 0.16,
+   "dur": 0.52
+  },
+  {
+   "palabra": "and",
+   "inicio": 0.68,
+   "dur": 0.42
+  },
+  {
+   "palabra": "tears",
+   "inicio": 1.1,
+   "dur": 0.34
+  },
+  {
+   "palabra": "would",
+   "inicio": 1.44,
+   "dur": 0.28
+  },
+  {
+   "palabra": "start",
+   "inicio": 1.72,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.96,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bubble.",
+   "inicio": 2.12,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Your",
+   "inicio": 3.093,
+   "dur": 0.16
+  },
+  {
+   "palabra": "body",
+   "inicio": 3.253,
+   "dur": 0.34
+  },
+  {
+   "palabra": "would",
+   "inicio": 3.593,
+   "dur": 0.22
+  },
+  {
+   "palabra": "swell,",
+   "inicio": 3.813,
+   "dur": 0.34
+  },
+  {
+   "palabra": "but",
+   "inicio": 4.413,
+   "dur": 0.08
+  },
+  {
+   "palabra": "you",
+   "inicio": 4.493,
+   "dur": 0.18
+  },
+  {
+   "palabra": "would",
+   "inicio": 4.673,
+   "dur": 0.14
+  },
+  {
+   "palabra": "not",
+   "inicio": 4.813,
+   "dur": 0.18
+  },
+  {
+   "palabra": "explode.",
+   "inicio": 4.993,
+   "dur": 0.38
+  },
+  {
+   "palabra": "That",
+   "inicio": 6.313,
+   "dur": 0.18
+  },
+  {
+   "palabra": "part",
+   "inicio": 6.493,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.693,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.933,
+   "dur": 0.12
+  },
+  {
+   "palabra": "movie",
+   "inicio": 7.053,
+   "dur": 0.24
+  },
+  {
+   "palabra": "myth.",
+   "inicio": 7.293,
+   "dur": 0.26
+  },
+  {
+   "palabra": "According",
+   "inicio": 8.244,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.564,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.844,
+   "dur": 0.12
+  },
+  {
+   "palabra": "European",
+   "inicio": 8.964,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Space",
+   "inicio": 9.364,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Agency,",
+   "inicio": 9.784,
+   "dur": 0.54
+  },
+  {
+   "palabra": "within",
+   "inicio": 10.544,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ten",
+   "inicio": 10.724,
+   "dur": 0.38
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.104,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fifteen",
+   "inicio": 11.244,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seconds",
+   "inicio": 11.524,
+   "dur": 0.5
+  },
+  {
+   "palabra": "you",
+   "inicio": 12.024,
+   "dur": 0.24
+  },
+  {
+   "palabra": "would",
+   "inicio": 12.264,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pass",
+   "inicio": 12.404,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out",
+   "inicio": 12.684,
+   "dur": 0.24
+  },
+  {
+   "palabra": "from",
+   "inicio": 12.924,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lack",
+   "inicio": 13.104,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.324,
+   "dur": 0.14
+  },
+  {
+   "palabra": "oxygen.",
+   "inicio": 13.464,
+   "dur": 0.26
+  },
+  {
+   "palabra": "After",
+   "inicio": 14.607,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.907,
+   "dur": 0.18
+  },
+  {
+   "palabra": "few",
+   "inicio": 15.087,
+   "dur": 0.16
+  },
+  {
+   "palabra": "minutes,",
+   "inicio": 15.247,
+   "dur": 0.3
+  },
+  {
+   "palabra": "without",
+   "inicio": 15.687,
+   "dur": 0.18
+  },
+  {
+   "palabra": "help,",
+   "inicio": 15.867,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that's",
+   "inicio": 16.447,
+   "dur": 0.4
+  },
+  {
+   "palabra": "it.",
+   "inicio": 16.847,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Your",
+   "inicio": 17.514,
+   "dur": 0.18
+  },
+  {
+   "palabra": "score:",
+   "inicio": 17.694,
+   "dur": 0.36
+  },
+  {
+   "palabra": "red.",
+   "inicio": 18.494,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Now,",
+   "inicio": 19.455,
+   "dur": 0.38
+  },
+  {
+   "palabra": "my",
+   "inicio": 20.155,
+   "dur": 0.16
+  },
+  {
+   "palabra": "turn.",
+   "inicio": 20.315,
+   "dur": 0.26
+  }
+ ]
+}
