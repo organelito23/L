@@ -1,0 +1,97 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Meet the passenger. Its full name is Caenorhabditis elegans. Let's just say C. elegans.",
+ "lineas": [
+  {
+   "texto": "Meet the passenger.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.259
+  },
+  {
+   "texto": "Its full name is Caenorhabditis elegans.",
+   "parrafo": 0,
+   "t0": 1.709,
+   "dur": 2.855
+  },
+  {
+   "texto": "Let's just say C. elegans.",
+   "parrafo": 0,
+   "t0": 5.014,
+   "dur": 2.008
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Meet",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.22,
+   "dur": 0.2
+  },
+  {
+   "palabra": "passenger.",
+   "inicio": 0.42,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Its",
+   "inicio": 1.709,
+   "dur": 0.18
+  },
+  {
+   "palabra": "full",
+   "inicio": 1.889,
+   "dur": 0.32
+  },
+  {
+   "palabra": "name",
+   "inicio": 2.209,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.469,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Caenorhabditis",
+   "inicio": 2.729,
+   "dur": 1.06
+  },
+  {
+   "palabra": "elegans.",
+   "inicio": 3.789,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 5.014,
+   "dur": 0.34
+  },
+  {
+   "palabra": "just",
+   "inicio": 5.354,
+   "dur": 0.16
+  },
+  {
+   "palabra": "say",
+   "inicio": 5.514,
+   "dur": 0.22
+  },
+  {
+   "palabra": "C.",
+   "inicio": 5.734,
+   "dur": 0.32
+  },
+  {
+   "palabra": "elegans.",
+   "inicio": 6.334,
+   "dur": 0.44
+  }
+ ]
+}
