@@ -1,0 +1,396 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "In 2007, about three thousand tardigrades went to orbit on the FOTON-M3 capsule, in an experiment called TARDIS. Yes, really. They spent days exposed to open space, about two hundred and seventy kilometers up. In vacuum, most of them survived. With the Sun's raw ultraviolet light hitting them too, most died. But a few still came back. They became the first animals known to survive direct exposure to space.",
+ "lineas": [
+  {
+   "texto": "In 2007, about three thousand tardigrades went to orbit on the FOTON-M3 capsule, in an experiment called TARDIS.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 7.505
+  },
+  {
+   "texto": "Yes, really.",
+   "parrafo": 0,
+   "t0": 7.955,
+   "dur": 1.62
+  },
+  {
+   "texto": "They spent days exposed to open space, about two hundred and seventy kilometers up.",
+   "parrafo": 1,
+   "t0": 10.026,
+   "dur": 4.429
+  },
+  {
+   "texto": "In vacuum, most of them survived.",
+   "parrafo": 2,
+   "t0": 14.904,
+   "dur": 2.216
+  },
+  {
+   "texto": "With the Sun's raw ultraviolet light hitting them too, most died.",
+   "parrafo": 2,
+   "t0": 17.571,
+   "dur": 3.814
+  },
+  {
+   "texto": "But a few still came back.",
+   "parrafo": 2,
+   "t0": 21.835,
+   "dur": 1.705
+  },
+  {
+   "texto": "They became the first animals known to survive direct exposure to space.",
+   "parrafo": 3,
+   "t0": 23.989,
+   "dur": 4.221
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "In",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "2007,",
+   "inicio": 0.16,
+   "dur": 0.92
+  },
+  {
+   "palabra": "about",
+   "inicio": 1.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "three",
+   "inicio": 1.46,
+   "dur": 0.36
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 1.82,
+   "dur": 0.4
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 2.22,
+   "dur": 0.7
+  },
+  {
+   "palabra": "went",
+   "inicio": 2.92,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.12,
+   "dur": 0.18
+  },
+  {
+   "palabra": "orbit",
+   "inicio": 3.3,
+   "dur": 0.28
+  },
+  {
+   "palabra": "on",
+   "inicio": 3.58,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.82,
+   "dur": 0.12
+  },
+  {
+   "palabra": "FOTON-M3",
+   "inicio": 3.979,
+   "dur": 0.351
+  },
+  {
+   "palabra": "capsule,",
+   "inicio": 4.72,
+   "dur": 0.44
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.48,
+   "dur": 0.24
+  },
+  {
+   "palabra": "an",
+   "inicio": 5.72,
+   "dur": 0.12
+  },
+  {
+   "palabra": "experiment",
+   "inicio": 5.84,
+   "dur": 0.48
+  },
+  {
+   "palabra": "called",
+   "inicio": 6.32,
+   "dur": 0.42
+  },
+  {
+   "palabra": "TARDIS.",
+   "inicio": 6.74,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Yes,",
+   "inicio": 7.955,
+   "dur": 0.3
+  },
+  {
+   "palabra": "really.",
+   "inicio": 8.615,
+   "dur": 0.34
+  },
+  {
+   "palabra": "They",
+   "inicio": 10.055,
+   "dur": 0.266
+  },
+  {
+   "palabra": "spent",
+   "inicio": 10.351,
+   "dur": 0.266
+  },
+  {
+   "palabra": "days",
+   "inicio": 10.646,
+   "dur": 0.266
+  },
+  {
+   "palabra": "exposed",
+   "inicio": 10.941,
+   "dur": 0.266
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.236,
+   "dur": 0.266
+  },
+  {
+   "palabra": "open",
+   "inicio": 11.532,
+   "dur": 0.266
+  },
+  {
+   "palabra": "space,",
+   "inicio": 11.827,
+   "dur": 0.266
+  },
+  {
+   "palabra": "about",
+   "inicio": 12.122,
+   "dur": 0.266
+  },
+  {
+   "palabra": "two",
+   "inicio": 12.417,
+   "dur": 0.266
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 12.713,
+   "dur": 0.266
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.008,
+   "dur": 0.266
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 13.303,
+   "dur": 0.266
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 13.598,
+   "dur": 0.266
+  },
+  {
+   "palabra": "up.",
+   "inicio": 13.894,
+   "dur": 0.266
+  },
+  {
+   "palabra": "In",
+   "inicio": 14.904,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vacuum,",
+   "inicio": 15.064,
+   "dur": 0.4
+  },
+  {
+   "palabra": "most",
+   "inicio": 15.764,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.024,
+   "dur": 0.18
+  },
+  {
+   "palabra": "them",
+   "inicio": 16.204,
+   "dur": 0.12
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 16.324,
+   "dur": 0.36
+  },
+  {
+   "palabra": "With",
+   "inicio": 17.571,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.711,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Sun's",
+   "inicio": 17.891,
+   "dur": 0.38
+  },
+  {
+   "palabra": "raw",
+   "inicio": 18.271,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ultraviolet",
+   "inicio": 18.531,
+   "dur": 0.78
+  },
+  {
+   "palabra": "light",
+   "inicio": 19.311,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hitting",
+   "inicio": 19.471,
+   "dur": 0.26
+  },
+  {
+   "palabra": "them",
+   "inicio": 19.731,
+   "dur": 0.2
+  },
+  {
+   "palabra": "too,",
+   "inicio": 19.931,
+   "dur": 0.26
+  },
+  {
+   "palabra": "most",
+   "inicio": 20.551,
+   "dur": 0.14
+  },
+  {
+   "palabra": "died.",
+   "inicio": 20.691,
+   "dur": 0.44
+  },
+  {
+   "palabra": "But",
+   "inicio": 21.835,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.015,
+   "dur": 0.22
+  },
+  {
+   "palabra": "few",
+   "inicio": 22.235,
+   "dur": 0.24
+  },
+  {
+   "palabra": "still",
+   "inicio": 22.475,
+   "dur": 0.3
+  },
+  {
+   "palabra": "came",
+   "inicio": 22.775,
+   "dur": 0.3
+  },
+  {
+   "palabra": "back.",
+   "inicio": 23.075,
+   "dur": 0.26
+  },
+  {
+   "palabra": "They",
+   "inicio": 23.989,
+   "dur": 0.16
+  },
+  {
+   "palabra": "became",
+   "inicio": 24.149,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 24.469,
+   "dur": 0.22
+  },
+  {
+   "palabra": "first",
+   "inicio": 24.689,
+   "dur": 0.3
+  },
+  {
+   "palabra": "animals",
+   "inicio": 24.989,
+   "dur": 0.54
+  },
+  {
+   "palabra": "known",
+   "inicio": 25.529,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 25.849,
+   "dur": 0.22
+  },
+  {
+   "palabra": "survive",
+   "inicio": 26.069,
+   "dur": 0.4
+  },
+  {
+   "palabra": "direct",
+   "inicio": 26.469,
+   "dur": 0.36
+  },
+  {
+   "palabra": "exposure",
+   "inicio": 26.829,
+   "dur": 0.52
+  },
+  {
+   "palabra": "to",
+   "inicio": 27.349,
+   "dur": 0.26
+  },
+  {
+   "palabra": "space.",
+   "inicio": 27.609,
+   "dur": 0.3
+  }
+ ]
+}
