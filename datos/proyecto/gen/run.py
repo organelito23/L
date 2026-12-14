@@ -27,7 +27,7 @@ def norm(w):
 lineas = lineas_guion(f"guiones/{guion}.txt")
 SEMILLA = int(os.environ.get("SEMILLA", "11"))
 
-LANG = "English" if motor == "qwen-grit" else "Spanish"
+LANG = "English" if motor.startswith("qwen-grit") else "Spanish"
 WL = "en" if LANG == "English" else "es"
 asr = whisper.load_model("small", device="cpu")
 if motor.startswith("qwen"):
@@ -53,6 +53,18 @@ elif motor == "qwen-grit":
         desc = ("Young adult American male narrator, around 30, warm and slightly raspy medium-low voice. "
                 "Dry, deadpan sense of humor, calm and confident, genuinely curious. Clear diction, relaxed storytelling pace "
                 "like a friendly science documentary host, small smile in the voice on the jokes.")
+        torch.manual_seed(int(os.environ.get("SEMILLA_VOZ", "5")))
+        w, sr = d.generate_voice_design(text=ref_txt, language="English", instruct=desc, max_new_tokens=600)
+        sf.write(ref, np.asarray(w[0], dtype="float32"), sr)
+        del d; gc.collect()
+elif motor == "qwen-grit2":
+    ref = "ref/grit2.wav"
+    ref_txt = "Hi! I'm Grit! I'm half a millimeter long, I've been to SPACE... and honestly? Still not impressed. Ha!"
+    if not os.path.exists(ref):
+        d = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device_map="cpu", dtype=torch.bfloat16)
+        desc = ("Voice of a small, cute animated cartoon character, a cheeky little creature. Young male, bright and slightly "
+                "high-pitched, bouncy and very energetic, big expressive range: excited, playful, sarcastic, mock-dramatic. "
+                "Laughs a little on the jokes, fast comedic timing, like a lovable sidekick in an animated movie. Clear American English.")
         torch.manual_seed(int(os.environ.get("SEMILLA_VOZ", "5")))
         w, sr = d.generate_voice_design(text=ref_txt, language="English", instruct=desc, max_new_tokens=600)
         sf.write(ref, np.asarray(w[0], dtype="float32"), sr)

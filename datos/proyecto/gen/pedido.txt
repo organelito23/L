@@ -1,2 +1,2 @@
 # una línea por motor: motor: guion1, guion2
-qwen-grit: grit-muestra
+qwen-grit2: grit-muestra2
