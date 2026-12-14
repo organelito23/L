@@ -1,0 +1,807 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Este jinete persigue a cuatro tipos de personas... y a lo mejor vos sos uno. Es el Sombrerón, de Antioquia. Un hombre alto, con un sombrero negro tan grande que no se le ve la cara. Anda en un caballo negro como la noche, con dos perros grandotes amarrados con cadenas. Persigue a los borrachos, a los tramposos del juego, a los peleones... y a los papás que ponen a trabajar a sus hijos chiquitos. Y les grita: ¡Si te alcanzo, te lo pongo! Te tira el sombrero... y el sombrero crece, y crece, hasta que te tapa todito. Del susto, te desmayás. Y cuando te despertás, el sombrero ya volvió a su dueño... y él se fue en un viento frío que huele feo. Dicen que hasta en las calles de Medellín lo han visto. Así que si un viernes, borracho, oís un caballo detrás de vos... no mirés atrás. Seguime, que la próxima leyenda es el Pollo Maligno.",
+ "palabras": [
+  {
+   "palabra": "Este",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "jinete",
+   "inicio": 0.22,
+   "dur": 0.38
+  },
+  {
+   "palabra": "persigue",
+   "inicio": 0.6,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.02,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 1.16,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tipos",
+   "inicio": 1.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.68,
+   "dur": 0.14
+  },
+  {
+   "palabra": "personas...",
+   "inicio": 1.82,
+   "dur": 0.74
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.56,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.94,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lo",
+   "inicio": 3.06,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mejor",
+   "inicio": 3.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "vos",
+   "inicio": 3.4,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sos",
+   "inicio": 3.6,
+   "dur": 0.24
+  },
+  {
+   "palabra": "uno.",
+   "inicio": 3.84,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Es",
+   "inicio": 4.749,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.929,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Sombrerón,",
+   "inicio": 5.029,
+   "dur": 0.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.729,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Antioquia.",
+   "inicio": 6.049,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Un",
+   "inicio": 7.161,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hombre",
+   "inicio": 7.361,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alto,",
+   "inicio": 7.561,
+   "dur": 0.34
+  },
+  {
+   "palabra": "con",
+   "inicio": 8.281,
+   "dur": 0.26
+  },
+  {
+   "palabra": "un",
+   "inicio": 8.541,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sombrero",
+   "inicio": 8.661,
+   "dur": 0.4
+  },
+  {
+   "palabra": "negro",
+   "inicio": 9.061,
+   "dur": 0.3
+  },
+  {
+   "palabra": "tan",
+   "inicio": 9.361,
+   "dur": 0.24
+  },
+  {
+   "palabra": "grande",
+   "inicio": 9.601,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.961,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.121,
+   "dur": 0.16
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.281,
+   "dur": 0.16
+  },
+  {
+   "palabra": "le",
+   "inicio": 10.441,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ve",
+   "inicio": 10.541,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.641,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cara.",
+   "inicio": 10.761,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Anda",
+   "inicio": 11.638,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.938,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.098,
+   "dur": 0.1
+  },
+  {
+   "palabra": "caballo",
+   "inicio": 12.198,
+   "dur": 0.36
+  },
+  {
+   "palabra": "negro",
+   "inicio": 12.558,
+   "dur": 0.26
+  },
+  {
+   "palabra": "como",
+   "inicio": 12.818,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.078,
+   "dur": 0.14
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 13.218,
+   "dur": 0.3
+  },
+  {
+   "palabra": "con",
+   "inicio": 14.178,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dos",
+   "inicio": 14.318,
+   "dur": 0.2
+  },
+  {
+   "palabra": "perros",
+   "inicio": 14.518,
+   "dur": 0.36
+  },
+  {
+   "palabra": "grandotes",
+   "inicio": 14.878,
+   "dur": 0.54
+  },
+  {
+   "palabra": "amarrados",
+   "inicio": 15.418,
+   "dur": 0.52
+  },
+  {
+   "palabra": "con",
+   "inicio": 15.938,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cadenas.",
+   "inicio": 16.118,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Persigue",
+   "inicio": 17.198,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.598,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 17.718,
+   "dur": 0.12
+  },
+  {
+   "palabra": "borrachos,",
+   "inicio": 17.838,
+   "dur": 0.7
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.778,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.778,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tramposos",
+   "inicio": 18.938,
+   "dur": 0.48
+  },
+  {
+   "palabra": "del",
+   "inicio": 19.418,
+   "dur": 0.2
+  },
+  {
+   "palabra": "juego,",
+   "inicio": 19.618,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.498,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 20.498,
+   "dur": 0.16
+  },
+  {
+   "palabra": "peleones...",
+   "inicio": 20.658,
+   "dur": 0.92
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.578,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.118,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 22.198,
+   "dur": 0.16
+  },
+  {
+   "palabra": "papás",
+   "inicio": 22.358,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.798,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ponen",
+   "inicio": 22.938,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.318,
+   "dur": 0.06
+  },
+  {
+   "palabra": "trabajar",
+   "inicio": 23.378,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.798,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sus",
+   "inicio": 23.958,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hijos",
+   "inicio": 24.138,
+   "dur": 0.24
+  },
+  {
+   "palabra": "chiquitos.",
+   "inicio": 24.378,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Y",
+   "inicio": 25.634,
+   "dur": 0.16
+  },
+  {
+   "palabra": "les",
+   "inicio": 25.794,
+   "dur": 0.14
+  },
+  {
+   "palabra": "grita:",
+   "inicio": 25.934,
+   "dur": 0.38
+  },
+  {
+   "palabra": "¡Si",
+   "inicio": 26.914,
+   "dur": 0.18
+  },
+  {
+   "palabra": "te",
+   "inicio": 27.094,
+   "dur": 0.12
+  },
+  {
+   "palabra": "alcanzo,",
+   "inicio": 27.214,
+   "dur": 0.5
+  },
+  {
+   "palabra": "te",
+   "inicio": 27.754,
+   "dur": 0.06
+  },
+  {
+   "palabra": "lo",
+   "inicio": 27.794,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pongo!",
+   "inicio": 27.914,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Te",
+   "inicio": 28.833,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tira",
+   "inicio": 28.973,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.213,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sombrero...",
+   "inicio": 29.313,
+   "dur": 1.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.313,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.553,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sombrero",
+   "inicio": 30.673,
+   "dur": 0.42
+  },
+  {
+   "palabra": "crece,",
+   "inicio": 31.093,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.053,
+   "dur": 0.06
+  },
+  {
+   "palabra": "crece,",
+   "inicio": 32.113,
+   "dur": 0.5
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 32.953,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 33.173,
+   "dur": 0.18
+  },
+  {
+   "palabra": "te",
+   "inicio": 33.353,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tapa",
+   "inicio": 33.493,
+   "dur": 0.22
+  },
+  {
+   "palabra": "todito.",
+   "inicio": 33.713,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Del",
+   "inicio": 34.737,
+   "dur": 0.24
+  },
+  {
+   "palabra": "susto,",
+   "inicio": 34.977,
+   "dur": 0.74
+  },
+  {
+   "palabra": "te",
+   "inicio": 35.777,
+   "dur": 0.08
+  },
+  {
+   "palabra": "desmayás.",
+   "inicio": 35.857,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Y",
+   "inicio": 37.146,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 37.326,
+   "dur": 0.24
+  },
+  {
+   "palabra": "te",
+   "inicio": 37.566,
+   "dur": 0.2
+  },
+  {
+   "palabra": "despertás,",
+   "inicio": 37.766,
+   "dur": 0.66
+  },
+  {
+   "palabra": "el",
+   "inicio": 38.746,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sombrero",
+   "inicio": 38.926,
+   "dur": 0.44
+  },
+  {
+   "palabra": "ya",
+   "inicio": 39.366,
+   "dur": 0.14
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 39.506,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 39.886,
+   "dur": 0.06
+  },
+  {
+   "palabra": "su",
+   "inicio": 39.946,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dueño...",
+   "inicio": 40.086,
+   "dur": 1.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.406,
+   "dur": 0.08
+  },
+  {
+   "palabra": "él",
+   "inicio": 41.486,
+   "dur": 0.16
+  },
+  {
+   "palabra": "se",
+   "inicio": 41.646,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fue",
+   "inicio": 41.806,
+   "dur": 0.22
+  },
+  {
+   "palabra": "en",
+   "inicio": 42.026,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 42.246,
+   "dur": 0.1
+  },
+  {
+   "palabra": "viento",
+   "inicio": 42.346,
+   "dur": 0.34
+  },
+  {
+   "palabra": "frío",
+   "inicio": 42.686,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 43.046,
+   "dur": 0.12
+  },
+  {
+   "palabra": "huele",
+   "inicio": 43.166,
+   "dur": 0.28
+  },
+  {
+   "palabra": "feo.",
+   "inicio": 43.446,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 44.288,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 44.688,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 44.828,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 45.028,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 45.168,
+   "dur": 0.12
+  },
+  {
+   "palabra": "calles",
+   "inicio": 45.288,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 45.688,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Medellín",
+   "inicio": 45.768,
+   "dur": 0.5
+  },
+  {
+   "palabra": "lo",
+   "inicio": 46.268,
+   "dur": 0.12
+  },
+  {
+   "palabra": "han",
+   "inicio": 46.388,
+   "dur": 0.14
+  },
+  {
+   "palabra": "visto.",
+   "inicio": 46.528,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Así",
+   "inicio": 47.644,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 47.644,
+   "dur": 0.22
+  },
+  {
+   "palabra": "si",
+   "inicio": 47.864,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 48.084,
+   "dur": 0.16
+  },
+  {
+   "palabra": "viernes,",
+   "inicio": 48.244,
+   "dur": 0.5
+  },
+  {
+   "palabra": "borracho,",
+   "inicio": 48.884,
+   "dur": 0.44
+  },
+  {
+   "palabra": "oís",
+   "inicio": 49.544,
+   "dur": 0.26
+  },
+  {
+   "palabra": "un",
+   "inicio": 49.804,
+   "dur": 0.1
+  },
+  {
+   "palabra": "caballo",
+   "inicio": 49.904,
+   "dur": 0.38
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 50.284,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 50.664,
+   "dur": 0.08
+  },
+  {
+   "palabra": "vos...",
+   "inicio": 50.744,
+   "dur": 0.84
+  },
+  {
+   "palabra": "no",
+   "inicio": 51.584,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mirés",
+   "inicio": 51.844,
+   "dur": 0.34
+  },
+  {
+   "palabra": "atrás.",
+   "inicio": 52.184,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 53.164,
+   "dur": 0.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 53.984,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 54.104,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 54.224,
+   "dur": 0.28
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 54.504,
+   "dur": 0.54
+  },
+  {
+   "palabra": "es",
+   "inicio": 55.044,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 55.344,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Pollo",
+   "inicio": 55.524,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Maligno.",
+   "inicio": 55.824,
+   "dur": 0.54
+  }
+ ]
+}
