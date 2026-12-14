@@ -1,0 +1,111 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And they took a lesson from it for people, too. A breakup doesn't automatically mean nobody could survive.",
+ "lineas": [
+  {
+   "texto": "And they took a lesson from it for people, too.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.941
+  },
+  {
+   "texto": "A breakup doesn't automatically mean nobody could survive.",
+   "parrafo": 0,
+   "t0": 3.391,
+   "dur": 3.012
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "they",
+   "inicio": 0.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "took",
+   "inicio": 0.32,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.52,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lesson",
+   "inicio": 0.66,
+   "dur": 0.26
+  },
+  {
+   "palabra": "from",
+   "inicio": 0.92,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it",
+   "inicio": 1.24,
+   "dur": 0.14
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "people,",
+   "inicio": 1.56,
+   "dur": 0.3
+  },
+  {
+   "palabra": "too.",
+   "inicio": 1.96,
+   "dur": 0.32
+  },
+  {
+   "palabra": "A",
+   "inicio": 3.391,
+   "dur": 0.12
+  },
+  {
+   "palabra": "breakup",
+   "inicio": 3.511,
+   "dur": 0.34
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 3.851,
+   "dur": 0.38
+  },
+  {
+   "palabra": "automatically",
+   "inicio": 4.231,
+   "dur": 0.44
+  },
+  {
+   "palabra": "mean",
+   "inicio": 4.671,
+   "dur": 0.32
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 4.991,
+   "dur": 0.36
+  },
+  {
+   "palabra": "could",
+   "inicio": 5.351,
+   "dur": 0.22
+  },
+  {
+   "palabra": "survive.",
+   "inicio": 5.571,
+   "dur": 0.34
+  }
+ ]
+}
