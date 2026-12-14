@@ -1,0 +1,117 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "In the Earth's shadow, they can drop below minus a hundred. For a person, that's a nightmare. Red.",
+ "lineas": [
+  {
+   "texto": "In the Earth's shadow, they can drop below minus a hundred.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.348
+  },
+  {
+   "texto": "For a person, that's a nightmare.",
+   "parrafo": 0,
+   "t0": 3.798,
+   "dur": 1.994
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 6.242,
+   "dur": 0.599
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "In",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Earth's",
+   "inicio": 0.26,
+   "dur": 0.38
+  },
+  {
+   "palabra": "shadow,",
+   "inicio": 0.64,
+   "dur": 0.28
+  },
+  {
+   "palabra": "they",
+   "inicio": 1.3,
+   "dur": 0.16
+  },
+  {
+   "palabra": "can",
+   "inicio": 1.46,
+   "dur": 0.18
+  },
+  {
+   "palabra": "drop",
+   "inicio": 1.64,
+   "dur": 0.24
+  },
+  {
+   "palabra": "below",
+   "inicio": 1.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "minus",
+   "inicio": 2.22,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.54,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hundred.",
+   "inicio": 2.76,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.798,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.018,
+   "dur": 0.16
+  },
+  {
+   "palabra": "person,",
+   "inicio": 4.178,
+   "dur": 0.38
+  },
+  {
+   "palabra": "that's",
+   "inicio": 4.698,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.938,
+   "dur": 0.06
+  },
+  {
+   "palabra": "nightmare.",
+   "inicio": 4.998,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 6.272,
+   "dur": 0.269
+  }
+ ]
+}
