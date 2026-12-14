@@ -1,0 +1,117 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For a dried clump of bacteria, it's mostly fine. There's no water inside to freeze or boil. Green.",
+ "lineas": [
+  {
+   "texto": "For a dried clump of bacteria, it's mostly fine.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.091
+  },
+  {
+   "texto": "There's no water inside to freeze or boil.",
+   "parrafo": 0,
+   "t0": 3.541,
+   "dur": 2.529
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 6.52,
+   "dur": 0.702
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dried",
+   "inicio": 0.32,
+   "dur": 0.3
+  },
+  {
+   "palabra": "clump",
+   "inicio": 0.62,
+   "dur": 0.38
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bacteria,",
+   "inicio": 1.12,
+   "dur": 0.54
+  },
+  {
+   "palabra": "it's",
+   "inicio": 1.96,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mostly",
+   "inicio": 2.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 2.42,
+   "dur": 0.4
+  },
+  {
+   "palabra": "There's",
+   "inicio": 3.541,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.801,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water",
+   "inicio": 3.961,
+   "dur": 0.32
+  },
+  {
+   "palabra": "inside",
+   "inicio": 4.281,
+   "dur": 0.42
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.701,
+   "dur": 0.28
+  },
+  {
+   "palabra": "freeze",
+   "inicio": 4.981,
+   "dur": 0.24
+  },
+  {
+   "palabra": "or",
+   "inicio": 5.221,
+   "dur": 0.2
+  },
+  {
+   "palabra": "boil.",
+   "inicio": 5.421,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 6.52,
+   "dur": 0.3
+  }
+ ]
+}
