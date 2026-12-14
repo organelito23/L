@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "When water freezes, it grows into sharp crystals. Inside a body, those crystals poke holes in cells, and pull water out of them. That's what frostbite is. Now picture it happening to your whole body. People have tried freezing whole bodies, hoping to wake them up later. It's called cryonics. So far, nobody has ever been brought back. Red.",
+ "lineas": [
+  {
+   "texto": "When water freezes, it grows into sharp crystals.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.12
+  },
+  {
+   "texto": "Inside a body, those crystals poke holes in cells, and pull water out of them.",
+   "parrafo": 0,
+   "t0": 3.57,
+   "dur": 4.776
+  },
+  {
+   "texto": "That's what frostbite is.",
+   "parrafo": 0,
+   "t0": 8.796,
+   "dur": 1.273
+  },
+  {
+   "texto": "Now picture it happening to your whole body.",
+   "parrafo": 0,
+   "t0": 10.519,
+   "dur": 2.492
+  },
+  {
+   "texto": "People have tried freezing whole bodies, hoping to wake them up later.",
+   "parrafo": 0,
+   "t0": 13.461,
+   "dur": 4.064
+  },
+  {
+   "texto": "It's called cryonics.",
+   "parrafo": 0,
+   "t0": 17.975,
+   "dur": 1.703
+  },
+  {
+   "texto": "So far, nobody has ever been brought back.",
+   "parrafo": 0,
+   "t0": 20.128,
+   "dur": 2.357
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 22.935,
+   "dur": 0.912
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "When",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water",
+   "inicio": 0.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "freezes,",
+   "inicio": 0.48,
+   "dur": 0.62
+  },
+  {
+   "palabra": "it",
+   "inicio": 1.22,
+   "dur": 0.1
+  },
+  {
+   "palabra": "grows",
+   "inicio": 1.32,
+   "dur": 0.32
+  },
+  {
+   "palabra": "into",
+   "inicio": 1.64,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sharp",
+   "inicio": 1.9,
+   "dur": 0.36
+  },
+  {
+   "palabra": "crystals.",
+   "inicio": 2.26,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Inside",
+   "inicio": 3.57,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.95,
+   "dur": 0.28
+  },
+  {
+   "palabra": "body,",
+   "inicio": 4.23,
+   "dur": 0.3
+  },
+  {
+   "palabra": "those",
+   "inicio": 4.79,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crystals",
+   "inicio": 4.93,
+   "dur": 0.44
+  },
+  {
+   "palabra": "poke",
+   "inicio": 5.37,
+   "dur": 0.38
+  },
+  {
+   "palabra": "holes",
+   "inicio": 5.75,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.07,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cells,",
+   "inicio": 6.29,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.95,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pull",
+   "inicio": 7.03,
+   "dur": 0.22
+  },
+  {
+   "palabra": "water",
+   "inicio": 7.25,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out",
+   "inicio": 7.57,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.83,
+   "dur": 0.12
+  },
+  {
+   "palabra": "them.",
+   "inicio": 7.95,
+   "dur": 0.18
+  },
+  {
+   "palabra": "That's",
+   "inicio": 8.796,
+   "dur": 0.26
+  },
+  {
+   "palabra": "what",
+   "inicio": 9.056,
+   "dur": 0.08
+  },
+  {
+   "palabra": "frostbite",
+   "inicio": 9.136,
+   "dur": 0.52
+  },
+  {
+   "palabra": "is.",
+   "inicio": 9.656,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Now",
+   "inicio": 10.519,
+   "dur": 0.28
+  },
+  {
+   "palabra": "picture",
+   "inicio": 10.799,
+   "dur": 0.36
+  },
+  {
+   "palabra": "it",
+   "inicio": 11.159,
+   "dur": 0.26
+  },
+  {
+   "palabra": "happening",
+   "inicio": 11.419,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.719,
+   "dur": 0.26
+  },
+  {
+   "palabra": "your",
+   "inicio": 11.979,
+   "dur": 0.14
+  },
+  {
+   "palabra": "whole",
+   "inicio": 12.119,
+   "dur": 0.16
+  },
+  {
+   "palabra": "body.",
+   "inicio": 12.279,
+   "dur": 0.36
+  },
+  {
+   "palabra": "People",
+   "inicio": 13.461,
+   "dur": 0.28
+  },
+  {
+   "palabra": "have",
+   "inicio": 13.741,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tried",
+   "inicio": 13.941,
+   "dur": 0.28
+  },
+  {
+   "palabra": "freezing",
+   "inicio": 14.221,
+   "dur": 0.54
+  },
+  {
+   "palabra": "whole",
+   "inicio": 14.761,
+   "dur": 0.4
+  },
+  {
+   "palabra": "bodies,",
+   "inicio": 15.161,
+   "dur": 0.46
+  },
+  {
+   "palabra": "hoping",
+   "inicio": 15.941,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.181,
+   "dur": 0.22
+  },
+  {
+   "palabra": "wake",
+   "inicio": 16.401,
+   "dur": 0.18
+  },
+  {
+   "palabra": "them",
+   "inicio": 16.581,
+   "dur": 0.18
+  },
+  {
+   "palabra": "up",
+   "inicio": 16.761,
+   "dur": 0.16
+  },
+  {
+   "palabra": "later.",
+   "inicio": 16.921,
+   "dur": 0.26
+  },
+  {
+   "palabra": "It's",
+   "inicio": 17.975,
+   "dur": 0.28
+  },
+  {
+   "palabra": "called",
+   "inicio": 18.255,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cryonics.",
+   "inicio": 18.515,
+   "dur": 0.9
+  },
+  {
+   "palabra": "So",
+   "inicio": 20.128,
+   "dur": 0.3
+  },
+  {
+   "palabra": "far,",
+   "inicio": 20.428,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 20.828,
+   "dur": 0.26
+  },
+  {
+   "palabra": "has",
+   "inicio": 21.088,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ever",
+   "inicio": 21.328,
+   "dur": 0.22
+  },
+  {
+   "palabra": "been",
+   "inicio": 21.548,
+   "dur": 0.24
+  },
+  {
+   "palabra": "brought",
+   "inicio": 21.788,
+   "dur": 0.18
+  },
+  {
+   "palabra": "back.",
+   "inicio": 21.968,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 22.98,
+   "dur": 0.41
+  }
+ ]
+}
