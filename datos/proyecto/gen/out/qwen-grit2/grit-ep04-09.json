@@ -1,0 +1,452 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And it hurt the bacteria too. A single layer of cells didn't stand a chance. So the scientists tested clumps of different thicknesses. Thin clumps, about a tenth of a millimeter, mostly died after three years. But thicker clumps, half a millimeter or one millimeter, survived about as well as the ones that stayed safe on the ground. Here's why. The bacteria on the outside of the clump died. And their bodies became a shield, for the ones inside.",
+ "lineas": [
+  {
+   "texto": "And it hurt the bacteria too.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.728
+  },
+  {
+   "texto": "A single layer of cells didn't stand a chance.",
+   "parrafo": 0,
+   "t0": 2.178,
+   "dur": 2.698
+  },
+  {
+   "texto": "So the scientists tested clumps of different thicknesses.",
+   "parrafo": 0,
+   "t0": 5.326,
+   "dur": 3.173
+  },
+  {
+   "texto": "Thin clumps, about a tenth of a millimeter, mostly died after three years.",
+   "parrafo": 0,
+   "t0": 8.949,
+   "dur": 4.454
+  },
+  {
+   "texto": "But thicker clumps, half a millimeter or one millimeter, survived about as well as the ones that stayed safe on the ground.",
+   "parrafo": 0,
+   "t0": 13.853,
+   "dur": 6.531
+  },
+  {
+   "texto": "Here's why.",
+   "parrafo": 0,
+   "t0": 20.834,
+   "dur": 0.897
+  },
+  {
+   "texto": "The bacteria on the outside of the clump died.",
+   "parrafo": 0,
+   "t0": 22.181,
+   "dur": 2.803
+  },
+  {
+   "texto": "And their bodies became a shield, for the ones inside.",
+   "parrafo": 0,
+   "t0": 25.434,
+   "dur": 3.053
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 0.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hurt",
+   "inicio": 0.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bacteria",
+   "inicio": 0.6,
+   "dur": 0.52
+  },
+  {
+   "palabra": "too.",
+   "inicio": 1.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.178,
+   "dur": 0.14
+  },
+  {
+   "palabra": "single",
+   "inicio": 2.318,
+   "dur": 0.4
+  },
+  {
+   "palabra": "layer",
+   "inicio": 2.718,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.058,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cells",
+   "inicio": 3.258,
+   "dur": 0.32
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 3.578,
+   "dur": 0.46
+  },
+  {
+   "palabra": "stand",
+   "inicio": 4.038,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.218,
+   "dur": 0.14
+  },
+  {
+   "palabra": "chance.",
+   "inicio": 4.358,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So",
+   "inicio": 5.326,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.526,
+   "dur": 0.14
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 5.666,
+   "dur": 0.44
+  },
+  {
+   "palabra": "tested",
+   "inicio": 6.106,
+   "dur": 0.54
+  },
+  {
+   "palabra": "clumps",
+   "inicio": 6.646,
+   "dur": 0.58
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.226,
+   "dur": 0.16
+  },
+  {
+   "palabra": "different",
+   "inicio": 7.386,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thicknesses.",
+   "inicio": 7.626,
+   "dur": 0.68
+  },
+  {
+   "palabra": "Thin",
+   "inicio": 8.949,
+   "dur": 0.32
+  },
+  {
+   "palabra": "clumps,",
+   "inicio": 9.269,
+   "dur": 0.38
+  },
+  {
+   "palabra": "about",
+   "inicio": 9.729,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.849,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tenth",
+   "inicio": 10.029,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.249,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.409,
+   "dur": 0.08
+  },
+  {
+   "palabra": "millimeter,",
+   "inicio": 10.489,
+   "dur": 0.34
+  },
+  {
+   "palabra": "mostly",
+   "inicio": 11.109,
+   "dur": 0.46
+  },
+  {
+   "palabra": "died",
+   "inicio": 11.569,
+   "dur": 0.44
+  },
+  {
+   "palabra": "after",
+   "inicio": 12.009,
+   "dur": 0.36
+  },
+  {
+   "palabra": "three",
+   "inicio": 12.369,
+   "dur": 0.32
+  },
+  {
+   "palabra": "years.",
+   "inicio": 12.689,
+   "dur": 0.36
+  },
+  {
+   "palabra": "But",
+   "inicio": 13.853,
+   "dur": 0.18
+  },
+  {
+   "palabra": "thicker",
+   "inicio": 14.033,
+   "dur": 0.32
+  },
+  {
+   "palabra": "clumps,",
+   "inicio": 14.353,
+   "dur": 0.54
+  },
+  {
+   "palabra": "half",
+   "inicio": 15.133,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.353,
+   "dur": 0.1
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 15.453,
+   "dur": 0.34
+  },
+  {
+   "palabra": "or",
+   "inicio": 15.793,
+   "dur": 0.42
+  },
+  {
+   "palabra": "one",
+   "inicio": 16.213,
+   "dur": 0.3
+  },
+  {
+   "palabra": "millimeter,",
+   "inicio": 16.513,
+   "dur": 0.4
+  },
+  {
+   "palabra": "survived",
+   "inicio": 17.173,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 17.433,
+   "dur": 0.52
+  },
+  {
+   "palabra": "as",
+   "inicio": 17.953,
+   "dur": 0.3
+  },
+  {
+   "palabra": "well",
+   "inicio": 18.253,
+   "dur": 0.18
+  },
+  {
+   "palabra": "as",
+   "inicio": 18.433,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.593,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ones",
+   "inicio": 18.693,
+   "dur": 0.2
+  },
+  {
+   "palabra": "that",
+   "inicio": 18.893,
+   "dur": 0.2
+  },
+  {
+   "palabra": "stayed",
+   "inicio": 19.093,
+   "dur": 0.26
+  },
+  {
+   "palabra": "safe",
+   "inicio": 19.353,
+   "dur": 0.28
+  },
+  {
+   "palabra": "on",
+   "inicio": 19.633,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.793,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ground.",
+   "inicio": 19.893,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Here's",
+   "inicio": 20.834,
+   "dur": 0.42
+  },
+  {
+   "palabra": "why.",
+   "inicio": 21.254,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 22.181,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bacteria",
+   "inicio": 22.301,
+   "dur": 0.5
+  },
+  {
+   "palabra": "on",
+   "inicio": 22.801,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.101,
+   "dur": 0.14
+  },
+  {
+   "palabra": "outside",
+   "inicio": 23.241,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 23.561,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.801,
+   "dur": 0.1
+  },
+  {
+   "palabra": "clump",
+   "inicio": 23.901,
+   "dur": 0.34
+  },
+  {
+   "palabra": "died.",
+   "inicio": 24.241,
+   "dur": 0.38
+  },
+  {
+   "palabra": "And",
+   "inicio": 25.434,
+   "dur": 0.16
+  },
+  {
+   "palabra": "their",
+   "inicio": 25.594,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bodies",
+   "inicio": 25.734,
+   "dur": 0.32
+  },
+  {
+   "palabra": "became",
+   "inicio": 26.054,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.374,
+   "dur": 0.2
+  },
+  {
+   "palabra": "shield,",
+   "inicio": 26.574,
+   "dur": 0.42
+  },
+  {
+   "palabra": "for",
+   "inicio": 27.194,
+   "dur": 0.08
+  },
+  {
+   "palabra": "the",
+   "inicio": 27.274,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ones",
+   "inicio": 27.394,
+   "dur": 0.18
+  },
+  {
+   "palabra": "inside.",
+   "inicio": 27.574,
+   "dur": 0.42
+  }
+ ]
+}
