@@ -1,0 +1,417 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "But it's no longer silly. And now, my favorite part. Moss. In 2022, scientists from Hokkaido University put spores of a moss on the outside of the space station, still wrapped in their natural protective capsules. They stayed out there for two hundred and eighty three days. Back on Earth, about eighty six percent of them sprouted. The lead scientist said they expected almost zero to survive. The result was the opposite.",
+ "lineas": [
+  {
+   "texto": "But it's no longer silly.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.592
+  },
+  {
+   "texto": "And now, my favorite part.",
+   "parrafo": 1,
+   "t0": 2.042,
+   "dur": 1.601
+  },
+  {
+   "texto": "Moss.",
+   "parrafo": 1,
+   "t0": 4.094,
+   "dur": 0.843
+  },
+  {
+   "texto": "In 2022, scientists from Hokkaido University put spores of a moss on the outside of the space station, still wrapped in their natural protective capsules.",
+   "parrafo": 1,
+   "t0": 5.387,
+   "dur": 9.661
+  },
+  {
+   "texto": "They stayed out there for two hundred and eighty three days.",
+   "parrafo": 1,
+   "t0": 15.498,
+   "dur": 2.857
+  },
+  {
+   "texto": "Back on Earth, about eighty six percent of them sprouted.",
+   "parrafo": 1,
+   "t0": 18.805,
+   "dur": 3.666
+  },
+  {
+   "texto": "The lead scientist said they expected almost zero to survive.",
+   "parrafo": 1,
+   "t0": 22.921,
+   "dur": 3.798
+  },
+  {
+   "texto": "The result was the opposite.",
+   "parrafo": 1,
+   "t0": 27.169,
+   "dur": 1.549
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "But",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it's",
+   "inicio": 0.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.42,
+   "dur": 0.16
+  },
+  {
+   "palabra": "longer",
+   "inicio": 0.58,
+   "dur": 0.32
+  },
+  {
+   "palabra": "silly.",
+   "inicio": 0.9,
+   "dur": 0.4
+  },
+  {
+   "palabra": "And",
+   "inicio": 2.042,
+   "dur": 0.16
+  },
+  {
+   "palabra": "now,",
+   "inicio": 2.202,
+   "dur": 0.28
+  },
+  {
+   "palabra": "my",
+   "inicio": 2.622,
+   "dur": 0.12
+  },
+  {
+   "palabra": "favorite",
+   "inicio": 2.742,
+   "dur": 0.38
+  },
+  {
+   "palabra": "part.",
+   "inicio": 3.122,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Moss.",
+   "inicio": 4.136,
+   "dur": 0.38
+  },
+  {
+   "palabra": "In",
+   "inicio": 5.387,
+   "dur": 0.16
+  },
+  {
+   "palabra": "2022,",
+   "inicio": 5.547,
+   "dur": 0.76
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 6.727,
+   "dur": 0.5
+  },
+  {
+   "palabra": "from",
+   "inicio": 7.227,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Hokkaido",
+   "inicio": 7.547,
+   "dur": 0.66
+  },
+  {
+   "palabra": "University",
+   "inicio": 8.207,
+   "dur": 0.6
+  },
+  {
+   "palabra": "put",
+   "inicio": 8.807,
+   "dur": 0.3
+  },
+  {
+   "palabra": "spores",
+   "inicio": 9.107,
+   "dur": 0.52
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.627,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.847,
+   "dur": 0.08
+  },
+  {
+   "palabra": "moss",
+   "inicio": 9.927,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.227,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.487,
+   "dur": 0.12
+  },
+  {
+   "palabra": "outside",
+   "inicio": 10.607,
+   "dur": 0.38
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.987,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.267,
+   "dur": 0.08
+  },
+  {
+   "palabra": "space",
+   "inicio": 11.347,
+   "dur": 0.22
+  },
+  {
+   "palabra": "station,",
+   "inicio": 11.567,
+   "dur": 0.48
+  },
+  {
+   "palabra": "still",
+   "inicio": 12.307,
+   "dur": 0.38
+  },
+  {
+   "palabra": "wrapped",
+   "inicio": 12.687,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.987,
+   "dur": 0.22
+  },
+  {
+   "palabra": "their",
+   "inicio": 13.207,
+   "dur": 0.14
+  },
+  {
+   "palabra": "natural",
+   "inicio": 13.347,
+   "dur": 0.38
+  },
+  {
+   "palabra": "protective",
+   "inicio": 13.727,
+   "dur": 0.44
+  },
+  {
+   "palabra": "capsules.",
+   "inicio": 14.167,
+   "dur": 0.66
+  },
+  {
+   "palabra": "They",
+   "inicio": 15.498,
+   "dur": 0.16
+  },
+  {
+   "palabra": "stayed",
+   "inicio": 15.658,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out",
+   "inicio": 15.938,
+   "dur": 0.26
+  },
+  {
+   "palabra": "there",
+   "inicio": 16.198,
+   "dur": 0.2
+  },
+  {
+   "palabra": "for",
+   "inicio": 16.398,
+   "dur": 0.16
+  },
+  {
+   "palabra": "two",
+   "inicio": 16.558,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 16.778,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.078,
+   "dur": 0.18
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 17.258,
+   "dur": 0.2
+  },
+  {
+   "palabra": "three",
+   "inicio": 17.458,
+   "dur": 0.3
+  },
+  {
+   "palabra": "days.",
+   "inicio": 17.758,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Back",
+   "inicio": 18.805,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 19.025,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Earth,",
+   "inicio": 19.285,
+   "dur": 0.42
+  },
+  {
+   "palabra": "about",
+   "inicio": 19.925,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 20.085,
+   "dur": 0.42
+  },
+  {
+   "palabra": "six",
+   "inicio": 20.505,
+   "dur": 0.34
+  },
+  {
+   "palabra": "percent",
+   "inicio": 20.845,
+   "dur": 0.48
+  },
+  {
+   "palabra": "of",
+   "inicio": 21.325,
+   "dur": 0.16
+  },
+  {
+   "palabra": "them",
+   "inicio": 21.485,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sprouted.",
+   "inicio": 21.645,
+   "dur": 0.68
+  },
+  {
+   "palabra": "The",
+   "inicio": 22.921,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lead",
+   "inicio": 23.041,
+   "dur": 0.24
+  },
+  {
+   "palabra": "scientist",
+   "inicio": 23.281,
+   "dur": 0.38
+  },
+  {
+   "palabra": "said",
+   "inicio": 23.661,
+   "dur": 0.4
+  },
+  {
+   "palabra": "they",
+   "inicio": 24.061,
+   "dur": 0.2
+  },
+  {
+   "palabra": "expected",
+   "inicio": 24.261,
+   "dur": 0.42
+  },
+  {
+   "palabra": "almost",
+   "inicio": 24.681,
+   "dur": 0.38
+  },
+  {
+   "palabra": "zero",
+   "inicio": 25.061,
+   "dur": 0.5
+  },
+  {
+   "palabra": "to",
+   "inicio": 25.561,
+   "dur": 0.3
+  },
+  {
+   "palabra": "survive.",
+   "inicio": 25.861,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 27.169,
+   "dur": 0.12
+  },
+  {
+   "palabra": "result",
+   "inicio": 27.289,
+   "dur": 0.38
+  },
+  {
+   "palabra": "was",
+   "inicio": 27.669,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 27.909,
+   "dur": 0.16
+  },
+  {
+   "palabra": "opposite.",
+   "inicio": 28.069,
+   "dur": 0.28
+  }
+ ]
+}
