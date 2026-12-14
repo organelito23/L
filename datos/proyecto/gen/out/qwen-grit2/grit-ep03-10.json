@@ -1,0 +1,312 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And they crawled. They ate. And they started making copies of themselves. The original worm has since died. Its lifespan is only a month or two. But its great great great grandkids are still living in a lab today, helping scientists study how this works. Stage four. How sure are we?",
+ "lineas": [
+  {
+   "texto": "And they crawled.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.07
+  },
+  {
+   "texto": "They ate.",
+   "parrafo": 0,
+   "t0": 1.52,
+   "dur": 0.789
+  },
+  {
+   "texto": "And they started making copies of themselves.",
+   "parrafo": 0,
+   "t0": 2.759,
+   "dur": 2.301
+  },
+  {
+   "texto": "The original worm has since died.",
+   "parrafo": 0,
+   "t0": 5.51,
+   "dur": 2.014
+  },
+  {
+   "texto": "Its lifespan is only a month or two.",
+   "parrafo": 0,
+   "t0": 7.973,
+   "dur": 2.687
+  },
+  {
+   "texto": "But its great great great grandkids are still living in a lab today, helping scientists study how this works.",
+   "parrafo": 0,
+   "t0": 11.11,
+   "dur": 6.949
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 18.509,
+   "dur": 0.869
+  },
+  {
+   "texto": "How sure are we?",
+   "parrafo": 1,
+   "t0": 19.828,
+   "dur": 1.203
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they",
+   "inicio": 0.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "crawled.",
+   "inicio": 0.28,
+   "dur": 0.6
+  },
+  {
+   "palabra": "They",
+   "inicio": 1.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ate.",
+   "inicio": 1.7,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 2.759,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they",
+   "inicio": 2.919,
+   "dur": 0.12
+  },
+  {
+   "palabra": "started",
+   "inicio": 3.039,
+   "dur": 0.28
+  },
+  {
+   "palabra": "making",
+   "inicio": 3.319,
+   "dur": 0.3
+  },
+  {
+   "palabra": "copies",
+   "inicio": 3.619,
+   "dur": 0.44
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.059,
+   "dur": 0.2
+  },
+  {
+   "palabra": "themselves.",
+   "inicio": 4.259,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.51,
+   "dur": 0.12
+  },
+  {
+   "palabra": "original",
+   "inicio": 5.63,
+   "dur": 0.34
+  },
+  {
+   "palabra": "worm",
+   "inicio": 5.97,
+   "dur": 0.38
+  },
+  {
+   "palabra": "has",
+   "inicio": 6.35,
+   "dur": 0.3
+  },
+  {
+   "palabra": "since",
+   "inicio": 6.65,
+   "dur": 0.24
+  },
+  {
+   "palabra": "died.",
+   "inicio": 6.89,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Its",
+   "inicio": 7.973,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lifespan",
+   "inicio": 8.153,
+   "dur": 0.58
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.733,
+   "dur": 0.36
+  },
+  {
+   "palabra": "only",
+   "inicio": 9.093,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.473,
+   "dur": 0.24
+  },
+  {
+   "palabra": "month",
+   "inicio": 9.713,
+   "dur": 0.26
+  },
+  {
+   "palabra": "or",
+   "inicio": 9.973,
+   "dur": 0.24
+  },
+  {
+   "palabra": "two.",
+   "inicio": 10.213,
+   "dur": 0.22
+  },
+  {
+   "palabra": "But",
+   "inicio": 11.145,
+   "dur": 0.313
+  },
+  {
+   "palabra": "its",
+   "inicio": 11.492,
+   "dur": 0.313
+  },
+  {
+   "palabra": "great",
+   "inicio": 11.84,
+   "dur": 0.313
+  },
+  {
+   "palabra": "great",
+   "inicio": 12.187,
+   "dur": 0.313
+  },
+  {
+   "palabra": "great",
+   "inicio": 12.534,
+   "dur": 0.313
+  },
+  {
+   "palabra": "grandkids",
+   "inicio": 12.882,
+   "dur": 0.313
+  },
+  {
+   "palabra": "are",
+   "inicio": 13.229,
+   "dur": 0.313
+  },
+  {
+   "palabra": "still",
+   "inicio": 13.577,
+   "dur": 0.313
+  },
+  {
+   "palabra": "living",
+   "inicio": 13.924,
+   "dur": 0.313
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.272,
+   "dur": 0.313
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.619,
+   "dur": 0.313
+  },
+  {
+   "palabra": "lab",
+   "inicio": 14.966,
+   "dur": 0.313
+  },
+  {
+   "palabra": "today,",
+   "inicio": 15.314,
+   "dur": 0.313
+  },
+  {
+   "palabra": "helping",
+   "inicio": 15.661,
+   "dur": 0.313
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 16.009,
+   "dur": 0.313
+  },
+  {
+   "palabra": "study",
+   "inicio": 16.356,
+   "dur": 0.313
+  },
+  {
+   "palabra": "how",
+   "inicio": 16.704,
+   "dur": 0.313
+  },
+  {
+   "palabra": "this",
+   "inicio": 17.051,
+   "dur": 0.313
+  },
+  {
+   "palabra": "works.",
+   "inicio": 17.398,
+   "dur": 0.313
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 18.509,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four.",
+   "inicio": 18.809,
+   "dur": 0.34
+  },
+  {
+   "palabra": "How",
+   "inicio": 19.828,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sure",
+   "inicio": 20.068,
+   "dur": 0.28
+  },
+  {
+   "palabra": "are",
+   "inicio": 20.348,
+   "dur": 0.26
+  },
+  {
+   "palabra": "we?",
+   "inicio": 20.608,
+   "dur": 0.18
+  }
+ ]
+}
