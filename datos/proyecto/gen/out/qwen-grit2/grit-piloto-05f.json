@@ -1,0 +1,135 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "When my home dries out, I pull in my legs, curl into a little barrel, and let almost all the water leave my body.",
+ "lineas": [
+  {
+   "texto": "When my home dries out, I pull in my legs, curl into a little barrel, and let almost all the water leave my body.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 6.285
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "When",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "my",
+   "inicio": 0.16,
+   "dur": 0.18
+  },
+  {
+   "palabra": "home",
+   "inicio": 0.34,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dries",
+   "inicio": 0.58,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out,",
+   "inicio": 0.88,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I",
+   "inicio": 1.34,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pull",
+   "inicio": 1.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.68,
+   "dur": 0.14
+  },
+  {
+   "palabra": "my",
+   "inicio": 1.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "legs,",
+   "inicio": 1.96,
+   "dur": 0.3
+  },
+  {
+   "palabra": "curl",
+   "inicio": 2.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "into",
+   "inicio": 2.68,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.96,
+   "dur": 0.18
+  },
+  {
+   "palabra": "little",
+   "inicio": 3.14,
+   "dur": 0.16
+  },
+  {
+   "palabra": "barrel,",
+   "inicio": 3.3,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.9,
+   "dur": 0.1
+  },
+  {
+   "palabra": "let",
+   "inicio": 4.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "almost",
+   "inicio": 4.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "all",
+   "inicio": 4.5,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.92,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water",
+   "inicio": 5.06,
+   "dur": 0.24
+  },
+  {
+   "palabra": "leave",
+   "inicio": 5.3,
+   "dur": 0.24
+  },
+  {
+   "palabra": "my",
+   "inicio": 5.54,
+   "dur": 0.18
+  },
+  {
+   "palabra": "body.",
+   "inicio": 5.72,
+   "dur": 0.32
+  }
+ ]
+}
