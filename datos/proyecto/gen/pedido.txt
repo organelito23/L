@@ -1,1 +1,1 @@
-qwen-grit2: grit-ep02-01s1, grit-ep02-01s2, grit-ep02-09s2, grit-ep02-14s2, grit-ep03-03s1, grit-ep04-07s1, grit-ep04-07s3, grit-ep04-10s1, grit-ep04-10s2
+qwen-grit2: grit-ep02-09s2

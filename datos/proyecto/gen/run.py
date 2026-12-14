@@ -91,7 +91,11 @@ else:
     sys.exit(f"motor desconocido: {motor}")
 
 if motor.startswith("qwen"):
-    m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.bfloat16)
+    # bfloat16 is only fast on CPUs that support it natively; elsewhere it is ~10x slower than float32
+    _flags = open("/proc/cpuinfo").read()
+    _dt = torch.bfloat16 if ("avx512_bf16" in _flags or "amx_bf16" in _flags) else torch.float32
+    print("cpu:", next((l.split(":", 1)[1].strip() for l in _flags.splitlines() if l.startswith("model name")), "?"), "| dtype:", _dt, flush=True)
+    m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=_dt)
 audio, palabras, t0, SR, info = [], [], 0.0, None, []
 for li, l in enumerate(lineas):
     nw = len(l.split())

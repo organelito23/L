@@ -54,7 +54,7 @@ jobs:
           /tmp/q/bin/pip install -q torch torchaudio --extra-index-url https://download.pytorch.org/whl/cpu
           /tmp/q/bin/pip install -q -U qwen-tts openai-whisper soundfile
       - name: Narrar
-        timeout-minutes: 14
+        timeout-minutes: 25
         run: |
           [ -f "out/${{ matrix.motor }}/${{ matrix.guion }}.mp3" ] && [ "${FORZAR:-0}" != "1" ] && { echo "ya existe"; exit 0; }
           /tmp/q/bin/python run.py "${{ matrix.motor }}" "${{ matrix.guion }}"
