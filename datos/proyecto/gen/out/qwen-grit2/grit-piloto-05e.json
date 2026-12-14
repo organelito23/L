@@ -1,0 +1,55 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "My superpower is a trick called the tun.",
+ "lineas": [
+  {
+   "texto": "My superpower is a trick called the tun.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.783
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "My",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "superpower",
+   "inicio": 0.22,
+   "dur": 0.48
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.7,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.22,
+   "dur": 0.12
+  },
+  {
+   "palabra": "trick",
+   "inicio": 1.34,
+   "dur": 0.28
+  },
+  {
+   "palabra": "called",
+   "inicio": 1.62,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.94,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tun.",
+   "inicio": 2.16,
+   "dur": 0.32
+  }
+ ]
+}
