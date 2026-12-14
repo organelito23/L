@@ -1,0 +1,142 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It's about one small thing that came home alive, and what it taught NASA. Because in the wreckage, scientists found worms. Still wiggling.",
+ "lineas": [
+  {
+   "texto": "It's about one small thing that came home alive, and what it taught NASA.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.216
+  },
+  {
+   "texto": "Because in the wreckage, scientists found worms.",
+   "parrafo": 0,
+   "t0": 4.666,
+   "dur": 2.852
+  },
+  {
+   "texto": "Still wiggling.",
+   "parrafo": 0,
+   "t0": 7.968,
+   "dur": 1.307
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It's",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 0.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "one",
+   "inicio": 0.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "small",
+   "inicio": 0.68,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thing",
+   "inicio": 0.98,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 1.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "came",
+   "inicio": 1.44,
+   "dur": 0.2
+  },
+  {
+   "palabra": "home",
+   "inicio": 1.64,
+   "dur": 0.22
+  },
+  {
+   "palabra": "alive,",
+   "inicio": 1.86,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.32,
+   "dur": 0.54
+  },
+  {
+   "palabra": "what",
+   "inicio": 2.86,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 3.08,
+   "dur": 0.14
+  },
+  {
+   "palabra": "taught",
+   "inicio": 3.22,
+   "dur": 0.24
+  },
+  {
+   "palabra": "NASA.",
+   "inicio": 3.46,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Because",
+   "inicio": 4.666,
+   "dur": 0.06
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.666,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.086,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wreckage,",
+   "inicio": 5.246,
+   "dur": 0.46
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 5.746,
+   "dur": 0.42
+  },
+  {
+   "palabra": "found",
+   "inicio": 6.166,
+   "dur": 0.52
+  },
+  {
+   "palabra": "worms.",
+   "inicio": 6.686,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Still",
+   "inicio": 7.968,
+   "dur": 0.44
+  },
+  {
+   "palabra": "wiggling.",
+   "inicio": 8.408,
+   "dur": 0.54
+  }
+ ]
+}
