@@ -1,0 +1,417 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "They were finally opened at Kennedy Space Center on April twenty eighth. Almost three months after the accident. A C. elegans lives two or three weeks. Three months is several lifetimes. Inside, the worms were moving. Some dishes that held between ten and five hundred worms at launch now held thousands. Up to about twenty seven thousand. So most of the survivors were the great great grandkids of the worms that flew.",
+ "lineas": [
+  {
+   "texto": "They were finally opened at Kennedy Space Center on April twenty eighth.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.955
+  },
+  {
+   "texto": "Almost three months after the accident.",
+   "parrafo": 0,
+   "t0": 4.405,
+   "dur": 2.184
+  },
+  {
+   "texto": "A C. elegans lives two or three weeks.",
+   "parrafo": 0,
+   "t0": 7.039,
+   "dur": 2.459
+  },
+  {
+   "texto": "Three months is several lifetimes.",
+   "parrafo": 0,
+   "t0": 9.949,
+   "dur": 2.207
+  },
+  {
+   "texto": "Inside, the worms were moving.",
+   "parrafo": 0,
+   "t0": 12.606,
+   "dur": 1.897
+  },
+  {
+   "texto": "Some dishes that held between ten and five hundred worms at launch now held thousands.",
+   "parrafo": 0,
+   "t0": 14.953,
+   "dur": 4.766
+  },
+  {
+   "texto": "Up to about twenty seven thousand.",
+   "parrafo": 0,
+   "t0": 20.169,
+   "dur": 2.304
+  },
+  {
+   "texto": "So most of the survivors were the great great grandkids of the worms that flew.",
+   "parrafo": 0,
+   "t0": 22.923,
+   "dur": 4.54
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "They",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "were",
+   "inicio": 0.16,
+   "dur": 0.18
+  },
+  {
+   "palabra": "finally",
+   "inicio": 0.34,
+   "dur": 0.44
+  },
+  {
+   "palabra": "opened",
+   "inicio": 0.78,
+   "dur": 0.5
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Kennedy",
+   "inicio": 1.46,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Space",
+   "inicio": 1.74,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Center",
+   "inicio": 2.02,
+   "dur": 0.44
+  },
+  {
+   "palabra": "on",
+   "inicio": 2.46,
+   "dur": 0.24
+  },
+  {
+   "palabra": "April",
+   "inicio": 2.7,
+   "dur": 0.36
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 3.06,
+   "dur": 0.38
+  },
+  {
+   "palabra": "eighth.",
+   "inicio": 3.44,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Almost",
+   "inicio": 4.405,
+   "dur": 0.36
+  },
+  {
+   "palabra": "three",
+   "inicio": 4.765,
+   "dur": 0.4
+  },
+  {
+   "palabra": "months",
+   "inicio": 5.165,
+   "dur": 0.32
+  },
+  {
+   "palabra": "after",
+   "inicio": 5.485,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.805,
+   "dur": 0.16
+  },
+  {
+   "palabra": "accident.",
+   "inicio": 5.965,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 7.039,
+   "dur": 0.14
+  },
+  {
+   "palabra": "C.",
+   "inicio": 7.179,
+   "dur": 0.26
+  },
+  {
+   "palabra": "elegans",
+   "inicio": 7.599,
+   "dur": 0.44
+  },
+  {
+   "palabra": "lives",
+   "inicio": 8.039,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 8.259,
+   "dur": 0.36
+  },
+  {
+   "palabra": "or",
+   "inicio": 8.619,
+   "dur": 0.1
+  },
+  {
+   "palabra": "three",
+   "inicio": 8.719,
+   "dur": 0.22
+  },
+  {
+   "palabra": "weeks.",
+   "inicio": 8.939,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Three",
+   "inicio": 9.949,
+   "dur": 0.34
+  },
+  {
+   "palabra": "months",
+   "inicio": 10.289,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 10.629,
+   "dur": 0.26
+  },
+  {
+   "palabra": "several",
+   "inicio": 10.889,
+   "dur": 0.32
+  },
+  {
+   "palabra": "lifetimes.",
+   "inicio": 11.209,
+   "dur": 0.78
+  },
+  {
+   "palabra": "Inside,",
+   "inicio": 12.606,
+   "dur": 0.5
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.266,
+   "dur": 0.1
+  },
+  {
+   "palabra": "worms",
+   "inicio": 13.366,
+   "dur": 0.3
+  },
+  {
+   "palabra": "were",
+   "inicio": 13.666,
+   "dur": 0.26
+  },
+  {
+   "palabra": "moving.",
+   "inicio": 13.926,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Some",
+   "inicio": 14.953,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dishes",
+   "inicio": 15.193,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that",
+   "inicio": 15.513,
+   "dur": 0.24
+  },
+  {
+   "palabra": "held",
+   "inicio": 15.753,
+   "dur": 0.2
+  },
+  {
+   "palabra": "between",
+   "inicio": 15.953,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ten",
+   "inicio": 16.233,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.593,
+   "dur": 0.16
+  },
+  {
+   "palabra": "five",
+   "inicio": 16.753,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 17.033,
+   "dur": 0.34
+  },
+  {
+   "palabra": "worms",
+   "inicio": 17.373,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 17.693,
+   "dur": 0.2
+  },
+  {
+   "palabra": "launch",
+   "inicio": 17.893,
+   "dur": 0.3
+  },
+  {
+   "palabra": "now",
+   "inicio": 18.193,
+   "dur": 0.22
+  },
+  {
+   "palabra": "held",
+   "inicio": 18.413,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thousands.",
+   "inicio": 18.713,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Up",
+   "inicio": 20.169,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 20.349,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 20.509,
+   "dur": 0.26
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 20.769,
+   "dur": 0.36
+  },
+  {
+   "palabra": "seven",
+   "inicio": 21.129,
+   "dur": 0.38
+  },
+  {
+   "palabra": "thousand.",
+   "inicio": 21.509,
+   "dur": 0.5
+  },
+  {
+   "palabra": "So",
+   "inicio": 22.923,
+   "dur": 0.26
+  },
+  {
+   "palabra": "most",
+   "inicio": 23.183,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 23.483,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.683,
+   "dur": 0.1
+  },
+  {
+   "palabra": "survivors",
+   "inicio": 23.783,
+   "dur": 0.42
+  },
+  {
+   "palabra": "were",
+   "inicio": 24.203,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 24.503,
+   "dur": 0.14
+  },
+  {
+   "palabra": "great",
+   "inicio": 24.643,
+   "dur": 0.44
+  },
+  {
+   "palabra": "great",
+   "inicio": 25.083,
+   "dur": 0.34
+  },
+  {
+   "palabra": "grandkids",
+   "inicio": 25.423,
+   "dur": 0.58
+  },
+  {
+   "palabra": "of",
+   "inicio": 26.003,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 26.163,
+   "dur": 0.1
+  },
+  {
+   "palabra": "worms",
+   "inicio": 26.263,
+   "dur": 0.22
+  },
+  {
+   "palabra": "that",
+   "inicio": 26.483,
+   "dur": 0.24
+  },
+  {
+   "palabra": "flew.",
+   "inicio": 26.723,
+   "dur": 0.26
+  }
+ ]
+}
