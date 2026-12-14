@@ -1,0 +1,487 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage five. Radiation. The Moon has no thick atmosphere and no global magnetic field to block the Sun's particles and cosmic rays. For humans, the numbers are scary. According to the CDC, a whole body dose of about two and a half to five gray can kill half of the people exposed, without the right care. A tardigrade species called Milnesium tardigradum? In a 2006 study, it took about five thousand gray to kill half of them. That's roughly a thousand times what you can take.",
+ "lineas": [
+  {
+   "texto": "Stage five.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.836
+  },
+  {
+   "texto": "Radiation.",
+   "parrafo": 0,
+   "t0": 1.286,
+   "dur": 0.949
+  },
+  {
+   "texto": "The Moon has no thick atmosphere and no global magnetic field to block the Sun's particles and cosmic rays.",
+   "parrafo": 1,
+   "t0": 2.685,
+   "dur": 5.949
+  },
+  {
+   "texto": "For humans, the numbers are scary.",
+   "parrafo": 2,
+   "t0": 9.084,
+   "dur": 2.261
+  },
+  {
+   "texto": "According to the CDC, a whole body dose of about two and a half to five gray can kill half of the people exposed, without the right care.",
+   "parrafo": 2,
+   "t0": 11.795,
+   "dur": 7.85
+  },
+  {
+   "texto": "A tardigrade species called Milnesium tardigradum?",
+   "parrafo": 3,
+   "t0": 20.094,
+   "dur": 3.497
+  },
+  {
+   "texto": "In a 2006 study, it took about five thousand gray to kill half of them.",
+   "parrafo": 3,
+   "t0": 24.092,
+   "dur": 4.297
+  },
+  {
+   "texto": "That's roughly a thousand times what you can take.",
+   "parrafo": 4,
+   "t0": 28.839,
+   "dur": 2.612
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five.",
+   "inicio": 0.32,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Radiation.",
+   "inicio": 1.286,
+   "dur": 0.68
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.685,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Moon",
+   "inicio": 2.805,
+   "dur": 0.22
+  },
+  {
+   "palabra": "has",
+   "inicio": 3.025,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.285,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thick",
+   "inicio": 3.505,
+   "dur": 0.2
+  },
+  {
+   "palabra": "atmosphere",
+   "inicio": 3.705,
+   "dur": 0.54
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.245,
+   "dur": 0.38
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.625,
+   "dur": 0.24
+  },
+  {
+   "palabra": "global",
+   "inicio": 4.865,
+   "dur": 0.28
+  },
+  {
+   "palabra": "magnetic",
+   "inicio": 5.145,
+   "dur": 0.44
+  },
+  {
+   "palabra": "field",
+   "inicio": 5.585,
+   "dur": 0.42
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.005,
+   "dur": 0.18
+  },
+  {
+   "palabra": "block",
+   "inicio": 6.185,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.445,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Sun's",
+   "inicio": 6.625,
+   "dur": 0.3
+  },
+  {
+   "palabra": "particles",
+   "inicio": 6.925,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.365,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cosmic",
+   "inicio": 7.625,
+   "dur": 0.4
+  },
+  {
+   "palabra": "rays.",
+   "inicio": 8.025,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.084,
+   "dur": 0.16
+  },
+  {
+   "palabra": "humans,",
+   "inicio": 9.244,
+   "dur": 0.44
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.024,
+   "dur": 0.14
+  },
+  {
+   "palabra": "numbers",
+   "inicio": 10.164,
+   "dur": 0.3
+  },
+  {
+   "palabra": "are",
+   "inicio": 10.464,
+   "dur": 0.2
+  },
+  {
+   "palabra": "scary.",
+   "inicio": 10.664,
+   "dur": 0.24
+  },
+  {
+   "palabra": "According",
+   "inicio": 11.795,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.095,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.415,
+   "dur": 0.12
+  },
+  {
+   "palabra": "CDC,",
+   "inicio": 12.535,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.295,
+   "dur": 0.12
+  },
+  {
+   "palabra": "whole",
+   "inicio": 13.415,
+   "dur": 0.28
+  },
+  {
+   "palabra": "body",
+   "inicio": 13.695,
+   "dur": 0.34
+  },
+  {
+   "palabra": "dose",
+   "inicio": 14.035,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.335,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 14.555,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 14.775,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.055,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.215,
+   "dur": 0.08
+  },
+  {
+   "palabra": "half",
+   "inicio": 15.295,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.495,
+   "dur": 0.12
+  },
+  {
+   "palabra": "five",
+   "inicio": 15.615,
+   "dur": 0.32
+  },
+  {
+   "palabra": "gray",
+   "inicio": 15.935,
+   "dur": 0.28
+  },
+  {
+   "palabra": "can",
+   "inicio": 16.215,
+   "dur": 0.52
+  },
+  {
+   "palabra": "kill",
+   "inicio": 16.735,
+   "dur": 0.26
+  },
+  {
+   "palabra": "half",
+   "inicio": 16.995,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 17.335,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.515,
+   "dur": 0.1
+  },
+  {
+   "palabra": "people",
+   "inicio": 17.615,
+   "dur": 0.26
+  },
+  {
+   "palabra": "exposed,",
+   "inicio": 17.875,
+   "dur": 0.42
+  },
+  {
+   "palabra": "without",
+   "inicio": 18.615,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.815,
+   "dur": 0.2
+  },
+  {
+   "palabra": "right",
+   "inicio": 19.015,
+   "dur": 0.18
+  },
+  {
+   "palabra": "care.",
+   "inicio": 19.195,
+   "dur": 0.26
+  },
+  {
+   "palabra": "A",
+   "inicio": 20.094,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tardigrade",
+   "inicio": 20.214,
+   "dur": 0.6
+  },
+  {
+   "palabra": "species",
+   "inicio": 20.814,
+   "dur": 0.46
+  },
+  {
+   "palabra": "called",
+   "inicio": 21.274,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Milnesium",
+   "inicio": 21.794,
+   "dur": 0.84
+  },
+  {
+   "palabra": "tardigradum?",
+   "inicio": 22.634,
+   "dur": 0.78
+  },
+  {
+   "palabra": "In",
+   "inicio": 24.092,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.232,
+   "dur": 0.1
+  },
+  {
+   "palabra": "2006",
+   "inicio": 24.332,
+   "dur": 0.88
+  },
+  {
+   "palabra": "study,",
+   "inicio": 25.212,
+   "dur": 0.4
+  },
+  {
+   "palabra": "it",
+   "inicio": 25.832,
+   "dur": 0.12
+  },
+  {
+   "palabra": "took",
+   "inicio": 25.952,
+   "dur": 0.12
+  },
+  {
+   "palabra": "about",
+   "inicio": 26.072,
+   "dur": 0.18
+  },
+  {
+   "palabra": "five",
+   "inicio": 26.252,
+   "dur": 0.36
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 26.612,
+   "dur": 0.4
+  },
+  {
+   "palabra": "gray",
+   "inicio": 27.012,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 27.292,
+   "dur": 0.14
+  },
+  {
+   "palabra": "kill",
+   "inicio": 27.432,
+   "dur": 0.16
+  },
+  {
+   "palabra": "half",
+   "inicio": 27.592,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 27.832,
+   "dur": 0.16
+  },
+  {
+   "palabra": "them.",
+   "inicio": 27.992,
+   "dur": 0.18
+  },
+  {
+   "palabra": "That's",
+   "inicio": 28.839,
+   "dur": 0.3
+  },
+  {
+   "palabra": "roughly",
+   "inicio": 29.139,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.459,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 29.659,
+   "dur": 0.36
+  },
+  {
+   "palabra": "times",
+   "inicio": 30.019,
+   "dur": 0.36
+  },
+  {
+   "palabra": "what",
+   "inicio": 30.379,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 30.639,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can",
+   "inicio": 30.779,
+   "dur": 0.16
+  },
+  {
+   "palabra": "take.",
+   "inicio": 30.939,
+   "dur": 0.26
+  }
+ ]
+}
