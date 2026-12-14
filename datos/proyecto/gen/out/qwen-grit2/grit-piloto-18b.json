@@ -1,0 +1,315 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Part of the secret is a protein that some of us make, called Dsup, short for damage suppressor. It sticks to DNA and helps protect it. When scientists put that protein into human cells in a lab, the cells handled X rays about forty percent better. Radiation score for me: green. So. Final scoreboard.",
+ "lineas": [
+  {
+   "texto": "Part of the secret is a protein that some of us make, called Dsup, short for damage suppressor.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 6.322
+  },
+  {
+   "texto": "It sticks to DNA and helps protect it.",
+   "parrafo": 0,
+   "t0": 6.772,
+   "dur": 2.301
+  },
+  {
+   "texto": "When scientists put that protein into human cells in a lab, the cells handled X rays about forty percent better.",
+   "parrafo": 1,
+   "t0": 9.523,
+   "dur": 7.329
+  },
+  {
+   "texto": "Radiation score for me: green.",
+   "parrafo": 2,
+   "t0": 17.302,
+   "dur": 2.492
+  },
+  {
+   "texto": "So.",
+   "parrafo": 3,
+   "t0": 20.244,
+   "dur": 0.726
+  },
+  {
+   "texto": "Final scoreboard.",
+   "parrafo": 3,
+   "t0": 21.421,
+   "dur": 1.177
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Part",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 0.24,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "secret",
+   "inicio": 0.54,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.86,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.14,
+   "dur": 0.1
+  },
+  {
+   "palabra": "protein",
+   "inicio": 1.24,
+   "dur": 0.36
+  },
+  {
+   "palabra": "that",
+   "inicio": 1.6,
+   "dur": 0.26
+  },
+  {
+   "palabra": "some",
+   "inicio": 1.86,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.1,
+   "dur": 0.14
+  },
+  {
+   "palabra": "us",
+   "inicio": 2.24,
+   "dur": 0.18
+  },
+  {
+   "palabra": "make,",
+   "inicio": 2.42,
+   "dur": 0.32
+  },
+  {
+   "palabra": "called",
+   "inicio": 3.06,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Dsup,",
+   "inicio": 3.236,
+   "dur": 0.684
+  },
+  {
+   "palabra": "short",
+   "inicio": 4.68,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 4.96,
+   "dur": 0.22
+  },
+  {
+   "palabra": "damage",
+   "inicio": 5.18,
+   "dur": 0.32
+  },
+  {
+   "palabra": "suppressor.",
+   "inicio": 5.5,
+   "dur": 0.68
+  },
+  {
+   "palabra": "It",
+   "inicio": 6.772,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sticks",
+   "inicio": 6.932,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.172,
+   "dur": 0.26
+  },
+  {
+   "palabra": "DNA",
+   "inicio": 7.432,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.752,
+   "dur": 0.38
+  },
+  {
+   "palabra": "helps",
+   "inicio": 8.132,
+   "dur": 0.2
+  },
+  {
+   "palabra": "protect",
+   "inicio": 8.332,
+   "dur": 0.42
+  },
+  {
+   "palabra": "it.",
+   "inicio": 8.752,
+   "dur": 0.24
+  },
+  {
+   "palabra": "When",
+   "inicio": 9.523,
+   "dur": 0.16
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 9.683,
+   "dur": 0.54
+  },
+  {
+   "palabra": "put",
+   "inicio": 10.223,
+   "dur": 0.4
+  },
+  {
+   "palabra": "that",
+   "inicio": 10.623,
+   "dur": 0.2
+  },
+  {
+   "palabra": "protein",
+   "inicio": 10.823,
+   "dur": 0.48
+  },
+  {
+   "palabra": "into",
+   "inicio": 11.303,
+   "dur": 0.28
+  },
+  {
+   "palabra": "human",
+   "inicio": 11.583,
+   "dur": 0.38
+  },
+  {
+   "palabra": "cells",
+   "inicio": 11.963,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.363,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.583,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lab,",
+   "inicio": 12.683,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.483,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cells",
+   "inicio": 13.563,
+   "dur": 0.38
+  },
+  {
+   "palabra": "handled",
+   "inicio": 13.943,
+   "dur": 0.46
+  },
+  {
+   "palabra": "X",
+   "inicio": 14.403,
+   "dur": 0.42
+  },
+  {
+   "palabra": "rays",
+   "inicio": 14.823,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 15.043,
+   "dur": 0.28
+  },
+  {
+   "palabra": "forty",
+   "inicio": 15.323,
+   "dur": 0.44
+  },
+  {
+   "palabra": "percent",
+   "inicio": 15.763,
+   "dur": 0.44
+  },
+  {
+   "palabra": "better.",
+   "inicio": 16.203,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Radiation",
+   "inicio": 17.302,
+   "dur": 0.66
+  },
+  {
+   "palabra": "score",
+   "inicio": 17.962,
+   "dur": 0.3
+  },
+  {
+   "palabra": "for",
+   "inicio": 18.262,
+   "dur": 0.28
+  },
+  {
+   "palabra": "me:",
+   "inicio": 18.542,
+   "dur": 0.2
+  },
+  {
+   "palabra": "green.",
+   "inicio": 19.082,
+   "dur": 0.3
+  },
+  {
+   "palabra": "So.",
+   "inicio": 20.244,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Final",
+   "inicio": 21.421,
+   "dur": 0.36
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 21.781,
+   "dur": 0.56
+  }
+ ]
+}
