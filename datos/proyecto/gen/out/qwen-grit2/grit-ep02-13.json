@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Some of them were probably born in space. And there's one more detail I love. A backup group of worms was fed normal bacteria. After the crash, their food ran out. So they paused. Young C. elegans can switch into a tough waiting mode called dauer. They stop growing, stop eating, and just wait for better days. That's basically my tun.",
+ "lineas": [
+  {
+   "texto": "Some of them were probably born in space.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.333
+  },
+  {
+   "texto": "And there's one more detail I love.",
+   "parrafo": 0,
+   "t0": 2.783,
+   "dur": 2.174
+  },
+  {
+   "texto": "A backup group of worms was fed normal bacteria.",
+   "parrafo": 0,
+   "t0": 5.406,
+   "dur": 2.941
+  },
+  {
+   "texto": "After the crash, their food ran out.",
+   "parrafo": 0,
+   "t0": 8.797,
+   "dur": 2.057
+  },
+  {
+   "texto": "So they paused.",
+   "parrafo": 0,
+   "t0": 11.305,
+   "dur": 0.931
+  },
+  {
+   "texto": "Young C. elegans can switch into a tough waiting mode called dauer.",
+   "parrafo": 0,
+   "t0": 12.686,
+   "dur": 3.841
+  },
+  {
+   "texto": "They stop growing, stop eating, and just wait for better days.",
+   "parrafo": 0,
+   "t0": 16.977,
+   "dur": 3.963
+  },
+  {
+   "texto": "That's basically my tun.",
+   "parrafo": 0,
+   "t0": 21.39,
+   "dur": 1.578
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Some",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 0.24,
+   "dur": 0.12
+  },
+  {
+   "palabra": "them",
+   "inicio": 0.36,
+   "dur": 0.18
+  },
+  {
+   "palabra": "were",
+   "inicio": 0.54,
+   "dur": 0.12
+  },
+  {
+   "palabra": "probably",
+   "inicio": 0.66,
+   "dur": 0.42
+  },
+  {
+   "palabra": "born",
+   "inicio": 1.08,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.46,
+   "dur": 0.18
+  },
+  {
+   "palabra": "space.",
+   "inicio": 1.64,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 2.783,
+   "dur": 0.16
+  },
+  {
+   "palabra": "there's",
+   "inicio": 2.943,
+   "dur": 0.26
+  },
+  {
+   "palabra": "one",
+   "inicio": 3.203,
+   "dur": 0.2
+  },
+  {
+   "palabra": "more",
+   "inicio": 3.403,
+   "dur": 0.2
+  },
+  {
+   "palabra": "detail",
+   "inicio": 3.603,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I",
+   "inicio": 3.923,
+   "dur": 0.44
+  },
+  {
+   "palabra": "love.",
+   "inicio": 4.363,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.406,
+   "dur": 0.12
+  },
+  {
+   "palabra": "backup",
+   "inicio": 5.526,
+   "dur": 0.3
+  },
+  {
+   "palabra": "group",
+   "inicio": 5.826,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.126,
+   "dur": 0.18
+  },
+  {
+   "palabra": "worms",
+   "inicio": 6.306,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.586,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fed",
+   "inicio": 6.866,
+   "dur": 0.22
+  },
+  {
+   "palabra": "normal",
+   "inicio": 7.086,
+   "dur": 0.3
+  },
+  {
+   "palabra": "bacteria.",
+   "inicio": 7.386,
+   "dur": 0.52
+  },
+  {
+   "palabra": "After",
+   "inicio": 8.797,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.077,
+   "dur": 0.18
+  },
+  {
+   "palabra": "crash,",
+   "inicio": 9.257,
+   "dur": 0.32
+  },
+  {
+   "palabra": "their",
+   "inicio": 9.797,
+   "dur": 0.1
+  },
+  {
+   "palabra": "food",
+   "inicio": 9.897,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ran",
+   "inicio": 10.217,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out.",
+   "inicio": 10.497,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So",
+   "inicio": 11.305,
+   "dur": 0.2
+  },
+  {
+   "palabra": "they",
+   "inicio": 11.505,
+   "dur": 0.16
+  },
+  {
+   "palabra": "paused.",
+   "inicio": 11.665,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Young",
+   "inicio": 12.686,
+   "dur": 0.26
+  },
+  {
+   "palabra": "C.",
+   "inicio": 12.946,
+   "dur": 0.32
+  },
+  {
+   "palabra": "elegans",
+   "inicio": 13.386,
+   "dur": 0.48
+  },
+  {
+   "palabra": "can",
+   "inicio": 13.866,
+   "dur": 0.16
+  },
+  {
+   "palabra": "switch",
+   "inicio": 14.026,
+   "dur": 0.26
+  },
+  {
+   "palabra": "into",
+   "inicio": 14.286,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.506,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tough",
+   "inicio": 14.706,
+   "dur": 0.22
+  },
+  {
+   "palabra": "waiting",
+   "inicio": 14.926,
+   "dur": 0.32
+  },
+  {
+   "palabra": "mode",
+   "inicio": 15.246,
+   "dur": 0.32
+  },
+  {
+   "palabra": "called",
+   "inicio": 15.566,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dauer.",
+   "inicio": 15.806,
+   "dur": 0.52
+  },
+  {
+   "palabra": "They",
+   "inicio": 16.977,
+   "dur": 0.14
+  },
+  {
+   "palabra": "stop",
+   "inicio": 17.117,
+   "dur": 0.3
+  },
+  {
+   "palabra": "growing,",
+   "inicio": 17.417,
+   "dur": 0.42
+  },
+  {
+   "palabra": "stop",
+   "inicio": 18.177,
+   "dur": 0.22
+  },
+  {
+   "palabra": "eating,",
+   "inicio": 18.397,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.097,
+   "dur": 0.08
+  },
+  {
+   "palabra": "just",
+   "inicio": 19.177,
+   "dur": 0.38
+  },
+  {
+   "palabra": "wait",
+   "inicio": 19.557,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 19.837,
+   "dur": 0.2
+  },
+  {
+   "palabra": "better",
+   "inicio": 20.037,
+   "dur": 0.26
+  },
+  {
+   "palabra": "days.",
+   "inicio": 20.297,
+   "dur": 0.34
+  },
+  {
+   "palabra": "That's",
+   "inicio": 21.39,
+   "dur": 0.32
+  },
+  {
+   "palabra": "basically",
+   "inicio": 21.71,
+   "dur": 0.38
+  },
+  {
+   "palabra": "my",
+   "inicio": 22.09,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tun.",
+   "inicio": 22.35,
+   "dur": 0.3
+  }
+ ]
+}
