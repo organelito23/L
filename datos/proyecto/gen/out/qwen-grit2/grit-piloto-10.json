@@ -1,0 +1,416 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "That's a shock of about one gigapascal. Ten thousand times the air pressure you're feeling right now. Now, remember the spacecraft. About nine hundred and fifty meters per second. On paper, that's too fast for us. But the crash was a glancing one, almost sideways, and nobody has gone up there to check. So let's keep the story going, and see what my cousins would face next, if any of them made it.",
+ "lineas": [
+  {
+   "texto": "That's a shock of about one gigapascal.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.357
+  },
+  {
+   "texto": "Ten thousand times the air pressure you're feeling right now.",
+   "parrafo": 0,
+   "t0": 2.807,
+   "dur": 3.179
+  },
+  {
+   "texto": "Now, remember the spacecraft.",
+   "parrafo": 1,
+   "t0": 6.437,
+   "dur": 2.053
+  },
+  {
+   "texto": "About nine hundred and fifty meters per second.",
+   "parrafo": 1,
+   "t0": 8.94,
+   "dur": 2.758
+  },
+  {
+   "texto": "On paper, that's too fast for us.",
+   "parrafo": 2,
+   "t0": 12.148,
+   "dur": 2.168
+  },
+  {
+   "texto": "But the crash was a glancing one, almost sideways, and nobody has gone up there to check.",
+   "parrafo": 3,
+   "t0": 14.766,
+   "dur": 5.053
+  },
+  {
+   "texto": "So let's keep the story going, and see what my cousins would face next, if any of them made it.",
+   "parrafo": 3,
+   "t0": 20.268,
+   "dur": 4.375
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "That's",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.3,
+   "dur": 0.06
+  },
+  {
+   "palabra": "shock",
+   "inicio": 0.36,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 0.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "about",
+   "inicio": 0.82,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 1.04,
+   "dur": 0.3
+  },
+  {
+   "palabra": "gigapascal.",
+   "inicio": 1.34,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Ten",
+   "inicio": 2.807,
+   "dur": 0.26
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 3.067,
+   "dur": 0.54
+  },
+  {
+   "palabra": "times",
+   "inicio": 3.607,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.027,
+   "dur": 0.24
+  },
+  {
+   "palabra": "air",
+   "inicio": 4.267,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 4.447,
+   "dur": 0.3
+  },
+  {
+   "palabra": "you're",
+   "inicio": 4.747,
+   "dur": 0.24
+  },
+  {
+   "palabra": "feeling",
+   "inicio": 4.987,
+   "dur": 0.24
+  },
+  {
+   "palabra": "right",
+   "inicio": 5.227,
+   "dur": 0.24
+  },
+  {
+   "palabra": "now.",
+   "inicio": 5.467,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Now,",
+   "inicio": 6.437,
+   "dur": 0.34
+  },
+  {
+   "palabra": "remember",
+   "inicio": 7.017,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.277,
+   "dur": 0.28
+  },
+  {
+   "palabra": "spacecraft.",
+   "inicio": 7.557,
+   "dur": 0.38
+  },
+  {
+   "palabra": "About",
+   "inicio": 8.94,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nine",
+   "inicio": 9.22,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 9.58,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.92,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 10.1,
+   "dur": 0.22
+  },
+  {
+   "palabra": "meters",
+   "inicio": 10.32,
+   "dur": 0.4
+  },
+  {
+   "palabra": "per",
+   "inicio": 10.72,
+   "dur": 0.28
+  },
+  {
+   "palabra": "second.",
+   "inicio": 11.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "On",
+   "inicio": 12.148,
+   "dur": 0.22
+  },
+  {
+   "palabra": "paper,",
+   "inicio": 12.368,
+   "dur": 0.38
+  },
+  {
+   "palabra": "that's",
+   "inicio": 12.968,
+   "dur": 0.24
+  },
+  {
+   "palabra": "too",
+   "inicio": 13.208,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fast",
+   "inicio": 13.328,
+   "dur": 0.3
+  },
+  {
+   "palabra": "for",
+   "inicio": 13.628,
+   "dur": 0.26
+  },
+  {
+   "palabra": "us.",
+   "inicio": 13.888,
+   "dur": 0.24
+  },
+  {
+   "palabra": "But",
+   "inicio": 14.766,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.946,
+   "dur": 0.18
+  },
+  {
+   "palabra": "crash",
+   "inicio": 15.126,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 15.426,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.646,
+   "dur": 0.12
+  },
+  {
+   "palabra": "glancing",
+   "inicio": 15.766,
+   "dur": 0.46
+  },
+  {
+   "palabra": "one,",
+   "inicio": 16.226,
+   "dur": 0.3
+  },
+  {
+   "palabra": "almost",
+   "inicio": 16.686,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sideways,",
+   "inicio": 16.906,
+   "dur": 0.52
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.886,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 18.086,
+   "dur": 0.32
+  },
+  {
+   "palabra": "has",
+   "inicio": 18.406,
+   "dur": 0.2
+  },
+  {
+   "palabra": "gone",
+   "inicio": 18.606,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up",
+   "inicio": 18.826,
+   "dur": 0.16
+  },
+  {
+   "palabra": "there",
+   "inicio": 18.986,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 19.166,
+   "dur": 0.1
+  },
+  {
+   "palabra": "check.",
+   "inicio": 19.266,
+   "dur": 0.3
+  },
+  {
+   "palabra": "So",
+   "inicio": 20.268,
+   "dur": 0.2
+  },
+  {
+   "palabra": "let's",
+   "inicio": 20.468,
+   "dur": 0.28
+  },
+  {
+   "palabra": "keep",
+   "inicio": 20.748,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.888,
+   "dur": 0.16
+  },
+  {
+   "palabra": "story",
+   "inicio": 21.048,
+   "dur": 0.24
+  },
+  {
+   "palabra": "going,",
+   "inicio": 21.288,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 21.748,
+   "dur": 0.08
+  },
+  {
+   "palabra": "see",
+   "inicio": 21.828,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 21.988,
+   "dur": 0.14
+  },
+  {
+   "palabra": "my",
+   "inicio": 22.128,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cousins",
+   "inicio": 22.268,
+   "dur": 0.28
+  },
+  {
+   "palabra": "would",
+   "inicio": 22.548,
+   "dur": 0.22
+  },
+  {
+   "palabra": "face",
+   "inicio": 22.768,
+   "dur": 0.22
+  },
+  {
+   "palabra": "next,",
+   "inicio": 22.988,
+   "dur": 0.42
+  },
+  {
+   "palabra": "if",
+   "inicio": 23.488,
+   "dur": 0.12
+  },
+  {
+   "palabra": "any",
+   "inicio": 23.608,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 23.868,
+   "dur": 0.14
+  },
+  {
+   "palabra": "them",
+   "inicio": 24.008,
+   "dur": 0.12
+  },
+  {
+   "palabra": "made",
+   "inicio": 24.128,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it.",
+   "inicio": 24.408,
+   "dur": 0.16
+  }
+ ]
+}
