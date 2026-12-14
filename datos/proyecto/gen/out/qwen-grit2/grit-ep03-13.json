@@ -1,0 +1,227 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm not jealous. Okay, I'm a little jealous. Let's look at the scoreboard. The freeze. The wait. The thaw. For you, it's red all the way down. For the worm, it's green, green, green.",
+ "lineas": [
+  {
+   "texto": "I'm not jealous.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.143
+  },
+  {
+   "texto": "Okay, I'm a little jealous.",
+   "parrafo": 0,
+   "t0": 1.593,
+   "dur": 1.95
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 3.993,
+   "dur": 1.581
+  },
+  {
+   "texto": "The freeze.",
+   "parrafo": 1,
+   "t0": 6.024,
+   "dur": 0.722
+  },
+  {
+   "texto": "The wait.",
+   "parrafo": 1,
+   "t0": 7.196,
+   "dur": 0.567
+  },
+  {
+   "texto": "The thaw.",
+   "parrafo": 1,
+   "t0": 8.213,
+   "dur": 0.696
+  },
+  {
+   "texto": "For you, it's red all the way down.",
+   "parrafo": 1,
+   "t0": 9.358,
+   "dur": 2.392
+  },
+  {
+   "texto": "For the worm, it's green, green, green.",
+   "parrafo": 1,
+   "t0": 12.201,
+   "dur": 2.433
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not",
+   "inicio": 0.22,
+   "dur": 0.14
+  },
+  {
+   "palabra": "jealous.",
+   "inicio": 0.36,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Okay,",
+   "inicio": 1.593,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 2.353,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.573,
+   "dur": 0.06
+  },
+  {
+   "palabra": "little",
+   "inicio": 2.633,
+   "dur": 0.18
+  },
+  {
+   "palabra": "jealous.",
+   "inicio": 2.813,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 3.993,
+   "dur": 0.32
+  },
+  {
+   "palabra": "look",
+   "inicio": 4.313,
+   "dur": 0.16
+  },
+  {
+   "palabra": "at",
+   "inicio": 4.473,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.593,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 4.693,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.024,
+   "dur": 0.14
+  },
+  {
+   "palabra": "freeze.",
+   "inicio": 6.164,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.196,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 7.336,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.213,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thaw.",
+   "inicio": 8.373,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.358,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 9.538,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it's",
+   "inicio": 9.978,
+   "dur": 0.2
+  },
+  {
+   "palabra": "red",
+   "inicio": 10.178,
+   "dur": 0.22
+  },
+  {
+   "palabra": "all",
+   "inicio": 10.398,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.698,
+   "dur": 0.16
+  },
+  {
+   "palabra": "way",
+   "inicio": 10.858,
+   "dur": 0.14
+  },
+  {
+   "palabra": "down.",
+   "inicio": 10.998,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 12.201,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.361,
+   "dur": 0.14
+  },
+  {
+   "palabra": "worm,",
+   "inicio": 12.501,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it's",
+   "inicio": 13.021,
+   "dur": 0.12
+  },
+  {
+   "palabra": "green,",
+   "inicio": 13.141,
+   "dur": 0.32
+  },
+  {
+   "palabra": "green,",
+   "inicio": 13.621,
+   "dur": 0.2
+  },
+  {
+   "palabra": "green.",
+   "inicio": 14.001,
+   "dur": 0.26
+  }
+ ]
+}
