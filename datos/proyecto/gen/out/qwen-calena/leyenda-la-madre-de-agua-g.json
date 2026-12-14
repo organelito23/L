@@ -1,0 +1,937 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Hay una mujer en los ríos de Colombia que tiene los pies al revés... y su canto es una trampa. Es la Madre de Agua. Dicen que es una mujer hermosísima, mona, con unos ojos azules grandotes que hipnotizan. La cuentan en Antioquia, en el Tolima, en el Chocó y por todo el Magdalena Medio. Vive donde el agua es clarita: ríos, quebradas, nacimientos y lagunas. Con la voz y con la mirada se lleva a los niños y a los muchachos... los hace ver cosas, y ellos se meten al río y no salen. Y tiene los pies al revés: vos creés que te estás alejando... y cada vez estás más cerca. Los que se salvaron cuentan que vieron corales, peces dorados y piedras preciosas... y quedaron con fiebre o medio locos. En otras partes dicen que es una viejita cubierta de musgo. Por eso las abuelas les rezan a los niños, y nadie los deja solos en la orilla. Así que si oís cantar en el río... devolvete. Seguime, que la próxima leyenda es el Buziraco, el diablo de las Tres Cruces de Cali.",
+ "palabras": [
+  {
+   "palabra": "Hay",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 0.32,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.58,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 0.76,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ríos",
+   "inicio": 0.86,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.18,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Colombia",
+   "inicio": 1.28,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.66,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 1.86,
+   "dur": 0.24
+  },
+  {
+   "palabra": "los",
+   "inicio": 2.1,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pies",
+   "inicio": 2.26,
+   "dur": 0.26
+  },
+  {
+   "palabra": "al",
+   "inicio": 2.52,
+   "dur": 0.16
+  },
+  {
+   "palabra": "revés...",
+   "inicio": 2.68,
+   "dur": 0.72
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.4,
+   "dur": 0.24
+  },
+  {
+   "palabra": "su",
+   "inicio": 3.64,
+   "dur": 0.1
+  },
+  {
+   "palabra": "canto",
+   "inicio": 3.74,
+   "dur": 0.36
+  },
+  {
+   "palabra": "es",
+   "inicio": 4.1,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.24,
+   "dur": 0.14
+  },
+  {
+   "palabra": "trampa.",
+   "inicio": 4.38,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Es",
+   "inicio": 5.381,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.541,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Madre",
+   "inicio": 5.701,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.121,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Agua.",
+   "inicio": 6.241,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 7.13,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.47,
+   "dur": 0.12
+  },
+  {
+   "palabra": "es",
+   "inicio": 7.59,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.71,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 7.83,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hermosísima,",
+   "inicio": 8.13,
+   "dur": 0.8
+  },
+  {
+   "palabra": "mona,",
+   "inicio": 9.11,
+   "dur": 0.4
+  },
+  {
+   "palabra": "con",
+   "inicio": 10.11,
+   "dur": 0.1
+  },
+  {
+   "palabra": "unos",
+   "inicio": 10.21,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 10.41,
+   "dur": 0.22
+  },
+  {
+   "palabra": "azules",
+   "inicio": 10.63,
+   "dur": 0.36
+  },
+  {
+   "palabra": "grandotes",
+   "inicio": 10.99,
+   "dur": 0.56
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.55,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hipnotizan.",
+   "inicio": 11.73,
+   "dur": 0.62
+  },
+  {
+   "palabra": "La",
+   "inicio": 12.949,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 13.089,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.509,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Antioquia,",
+   "inicio": 13.609,
+   "dur": 0.68
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.509,
+   "dur": 0.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.589,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Tolima,",
+   "inicio": 14.709,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.629,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.749,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Chocó",
+   "inicio": 15.849,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.329,
+   "dur": 0.1
+  },
+  {
+   "palabra": "por",
+   "inicio": 16.429,
+   "dur": 0.18
+  },
+  {
+   "palabra": "todo",
+   "inicio": 16.609,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.869,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Magdalena",
+   "inicio": 17.049,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Medio.",
+   "inicio": 17.549,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Vive",
+   "inicio": 18.498,
+   "dur": 0.28
+  },
+  {
+   "palabra": "donde",
+   "inicio": 18.778,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.038,
+   "dur": 0.2
+  },
+  {
+   "palabra": "agua",
+   "inicio": 19.238,
+   "dur": 0.16
+  },
+  {
+   "palabra": "es",
+   "inicio": 19.398,
+   "dur": 0.14
+  },
+  {
+   "palabra": "clarita:",
+   "inicio": 19.538,
+   "dur": 0.44
+  },
+  {
+   "palabra": "ríos,",
+   "inicio": 20.338,
+   "dur": 0.52
+  },
+  {
+   "palabra": "quebradas,",
+   "inicio": 21.038,
+   "dur": 0.5
+  },
+  {
+   "palabra": "nacimientos",
+   "inicio": 21.758,
+   "dur": 0.58
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.338,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lagunas.",
+   "inicio": 22.518,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Con",
+   "inicio": 23.582,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.742,
+   "dur": 0.14
+  },
+  {
+   "palabra": "voz",
+   "inicio": 23.882,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.162,
+   "dur": 0.1
+  },
+  {
+   "palabra": "con",
+   "inicio": 24.262,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.402,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mirada",
+   "inicio": 24.502,
+   "dur": 0.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 24.862,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 25.042,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.302,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 25.382,
+   "dur": 0.14
+  },
+  {
+   "palabra": "niños",
+   "inicio": 25.522,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.822,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.062,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 26.082,
+   "dur": 0.14
+  },
+  {
+   "palabra": "muchachos...",
+   "inicio": 26.222,
+   "dur": 0.98
+  },
+  {
+   "palabra": "los",
+   "inicio": 27.202,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hace",
+   "inicio": 27.522,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ver",
+   "inicio": 27.762,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cosas,",
+   "inicio": 27.962,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.822,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ellos",
+   "inicio": 28.922,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 29.122,
+   "dur": 0.16
+  },
+  {
+   "palabra": "meten",
+   "inicio": 29.282,
+   "dur": 0.3
+  },
+  {
+   "palabra": "al",
+   "inicio": 29.582,
+   "dur": 0.12
+  },
+  {
+   "palabra": "río",
+   "inicio": 29.702,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.982,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 30.122,
+   "dur": 0.14
+  },
+  {
+   "palabra": "salen.",
+   "inicio": 30.262,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 31.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 31.46,
+   "dur": 0.26
+  },
+  {
+   "palabra": "los",
+   "inicio": 31.72,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pies",
+   "inicio": 31.88,
+   "dur": 0.24
+  },
+  {
+   "palabra": "al",
+   "inicio": 32.12,
+   "dur": 0.16
+  },
+  {
+   "palabra": "revés:",
+   "inicio": 32.28,
+   "dur": 0.4
+  },
+  {
+   "palabra": "vos",
+   "inicio": 33.08,
+   "dur": 0.34
+  },
+  {
+   "palabra": "creés",
+   "inicio": 33.42,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 33.72,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 33.86,
+   "dur": 0.12
+  },
+  {
+   "palabra": "estás",
+   "inicio": 33.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alejando...",
+   "inicio": 34.22,
+   "dur": 1.18
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.4,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cada",
+   "inicio": 35.48,
+   "dur": 0.24
+  },
+  {
+   "palabra": "vez",
+   "inicio": 35.72,
+   "dur": 0.26
+  },
+  {
+   "palabra": "estás",
+   "inicio": 35.98,
+   "dur": 0.26
+  },
+  {
+   "palabra": "más",
+   "inicio": 36.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cerca.",
+   "inicio": 36.48,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Los",
+   "inicio": 37.423,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 37.583,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 37.763,
+   "dur": 0.1
+  },
+  {
+   "palabra": "salvaron",
+   "inicio": 37.863,
+   "dur": 0.44
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 38.303,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 38.723,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vieron",
+   "inicio": 38.843,
+   "dur": 0.28
+  },
+  {
+   "palabra": "corales,",
+   "inicio": 39.123,
+   "dur": 0.48
+  },
+  {
+   "palabra": "peces",
+   "inicio": 39.823,
+   "dur": 0.3
+  },
+  {
+   "palabra": "dorados",
+   "inicio": 40.123,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.643,
+   "dur": 0.16
+  },
+  {
+   "palabra": "piedras",
+   "inicio": 40.803,
+   "dur": 0.36
+  },
+  {
+   "palabra": "preciosas...",
+   "inicio": 41.163,
+   "dur": 0.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.963,
+   "dur": 0.42
+  },
+  {
+   "palabra": "quedaron",
+   "inicio": 42.383,
+   "dur": 0.34
+  },
+  {
+   "palabra": "con",
+   "inicio": 42.723,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fiebre",
+   "inicio": 42.903,
+   "dur": 0.48
+  },
+  {
+   "palabra": "o",
+   "inicio": 43.383,
+   "dur": 0.2
+  },
+  {
+   "palabra": "medio",
+   "inicio": 43.583,
+   "dur": 0.24
+  },
+  {
+   "palabra": "locos.",
+   "inicio": 43.823,
+   "dur": 0.46
+  },
+  {
+   "palabra": "En",
+   "inicio": 44.912,
+   "dur": 0.12
+  },
+  {
+   "palabra": "otras",
+   "inicio": 45.032,
+   "dur": 0.16
+  },
+  {
+   "palabra": "partes",
+   "inicio": 45.192,
+   "dur": 0.42
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 45.612,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 45.992,
+   "dur": 0.24
+  },
+  {
+   "palabra": "es",
+   "inicio": 46.232,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 46.372,
+   "dur": 0.14
+  },
+  {
+   "palabra": "viejita",
+   "inicio": 46.512,
+   "dur": 0.48
+  },
+  {
+   "palabra": "cubierta",
+   "inicio": 46.992,
+   "dur": 0.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 47.512,
+   "dur": 0.1
+  },
+  {
+   "palabra": "musgo.",
+   "inicio": 47.612,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Por",
+   "inicio": 48.544,
+   "dur": 0.14
+  },
+  {
+   "palabra": "eso",
+   "inicio": 48.684,
+   "dur": 0.18
+  },
+  {
+   "palabra": "las",
+   "inicio": 48.864,
+   "dur": 0.16
+  },
+  {
+   "palabra": "abuelas",
+   "inicio": 49.024,
+   "dur": 0.54
+  },
+  {
+   "palabra": "les",
+   "inicio": 49.564,
+   "dur": 0.26
+  },
+  {
+   "palabra": "rezan",
+   "inicio": 49.824,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 50.264,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 50.324,
+   "dur": 0.16
+  },
+  {
+   "palabra": "niños,",
+   "inicio": 50.484,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 51.224,
+   "dur": 0.38
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 51.604,
+   "dur": 0.24
+  },
+  {
+   "palabra": "los",
+   "inicio": 51.844,
+   "dur": 0.18
+  },
+  {
+   "palabra": "deja",
+   "inicio": 52.024,
+   "dur": 0.22
+  },
+  {
+   "palabra": "solos",
+   "inicio": 52.244,
+   "dur": 0.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 52.764,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 52.864,
+   "dur": 0.12
+  },
+  {
+   "palabra": "orilla.",
+   "inicio": 52.984,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Así",
+   "inicio": 53.973,
+   "dur": 0.271
+  },
+  {
+   "palabra": "que",
+   "inicio": 54.274,
+   "dur": 0.271
+  },
+  {
+   "palabra": "si",
+   "inicio": 54.575,
+   "dur": 0.271
+  },
+  {
+   "palabra": "oís",
+   "inicio": 54.876,
+   "dur": 0.271
+  },
+  {
+   "palabra": "cantar",
+   "inicio": 55.177,
+   "dur": 0.271
+  },
+  {
+   "palabra": "en",
+   "inicio": 55.478,
+   "dur": 0.271
+  },
+  {
+   "palabra": "el",
+   "inicio": 55.779,
+   "dur": 0.271
+  },
+  {
+   "palabra": "río...",
+   "inicio": 56.08,
+   "dur": 0.271
+  },
+  {
+   "palabra": "devolvete.",
+   "inicio": 56.381,
+   "dur": 0.271
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 57.403,
+   "dur": 0.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 58.223,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 58.403,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 58.523,
+   "dur": 0.28
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 58.803,
+   "dur": 0.58
+  },
+  {
+   "palabra": "es",
+   "inicio": 59.383,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 59.523,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Buziraco,",
+   "inicio": 59.643,
+   "dur": 0.56
+  },
+  {
+   "palabra": "el",
+   "inicio": 60.623,
+   "dur": 0.1
+  },
+  {
+   "palabra": "diablo",
+   "inicio": 60.723,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 61.103,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 61.243,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Tres",
+   "inicio": 61.403,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Cruces",
+   "inicio": 61.683,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 62.103,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cali.",
+   "inicio": 62.243,
+   "dur": 0.36
+  }
+ ]
+}
