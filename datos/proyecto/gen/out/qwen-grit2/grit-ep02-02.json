@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. I'm a tardigrade, and on this channel we put me and you into impossible situations, to see who makes it out. Today is a little different. Today's question: what would happen if your spacecraft broke apart at the edge of space? And the hero today isn't me. It's a tiny worm called C. elegans. We'll follow its trip stage by stage.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.745
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.195,
+   "dur": 0.619
+  },
+  {
+   "texto": "I'm a tardigrade, and on this channel we put me and you into impossible situations, to see who makes it out.",
+   "parrafo": 0,
+   "t0": 2.264,
+   "dur": 6.292
+  },
+  {
+   "texto": "Today is a little different.",
+   "parrafo": 0,
+   "t0": 9.006,
+   "dur": 1.375
+  },
+  {
+   "texto": "Today's question: what would happen if your spacecraft broke apart at the edge of space?",
+   "parrafo": 0,
+   "t0": 10.831,
+   "dur": 5.068
+  },
+  {
+   "texto": "And the hero today isn't me.",
+   "parrafo": 0,
+   "t0": 16.399,
+   "dur": 1.903
+  },
+  {
+   "texto": "It's a tiny worm called C. elegans.",
+   "parrafo": 0,
+   "t0": 18.752,
+   "dur": 2.776
+  },
+  {
+   "texto": "We'll follow its trip stage by stage.",
+   "parrafo": 0,
+   "t0": 21.978,
+   "dur": 2.356
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.195,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.395,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 2.264,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.504,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tardigrade,",
+   "inicio": 2.564,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.424,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 3.644,
+   "dur": 0.14
+  },
+  {
+   "palabra": "this",
+   "inicio": 3.784,
+   "dur": 0.28
+  },
+  {
+   "palabra": "channel",
+   "inicio": 4.064,
+   "dur": 0.38
+  },
+  {
+   "palabra": "we",
+   "inicio": 4.444,
+   "dur": 0.16
+  },
+  {
+   "palabra": "put",
+   "inicio": 4.604,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me",
+   "inicio": 4.824,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.104,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 5.324,
+   "dur": 0.2
+  },
+  {
+   "palabra": "into",
+   "inicio": 5.524,
+   "dur": 0.26
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 5.784,
+   "dur": 0.54
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 6.324,
+   "dur": 0.68
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.304,
+   "dur": 0.1
+  },
+  {
+   "palabra": "see",
+   "inicio": 7.404,
+   "dur": 0.24
+  },
+  {
+   "palabra": "who",
+   "inicio": 7.644,
+   "dur": 0.22
+  },
+  {
+   "palabra": "makes",
+   "inicio": 7.864,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 8.124,
+   "dur": 0.16
+  },
+  {
+   "palabra": "out.",
+   "inicio": 8.284,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Today",
+   "inicio": 9.006,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.226,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.506,
+   "dur": 0.08
+  },
+  {
+   "palabra": "little",
+   "inicio": 9.586,
+   "dur": 0.16
+  },
+  {
+   "palabra": "different.",
+   "inicio": 9.746,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 10.831,
+   "dur": 0.46
+  },
+  {
+   "palabra": "question:",
+   "inicio": 11.291,
+   "dur": 0.38
+  },
+  {
+   "palabra": "what",
+   "inicio": 12.111,
+   "dur": 0.26
+  },
+  {
+   "palabra": "would",
+   "inicio": 12.371,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happen",
+   "inicio": 12.551,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 12.871,
+   "dur": 0.2
+  },
+  {
+   "palabra": "your",
+   "inicio": 13.071,
+   "dur": 0.12
+  },
+  {
+   "palabra": "spacecraft",
+   "inicio": 13.191,
+   "dur": 0.54
+  },
+  {
+   "palabra": "broke",
+   "inicio": 13.731,
+   "dur": 0.38
+  },
+  {
+   "palabra": "apart",
+   "inicio": 14.111,
+   "dur": 0.36
+  },
+  {
+   "palabra": "at",
+   "inicio": 14.471,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.711,
+   "dur": 0.12
+  },
+  {
+   "palabra": "edge",
+   "inicio": 14.831,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.091,
+   "dur": 0.16
+  },
+  {
+   "palabra": "space?",
+   "inicio": 15.251,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 16.399,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.579,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hero",
+   "inicio": 16.719,
+   "dur": 0.28
+  },
+  {
+   "palabra": "today",
+   "inicio": 16.999,
+   "dur": 0.36
+  },
+  {
+   "palabra": "isn't",
+   "inicio": 17.359,
+   "dur": 0.48
+  },
+  {
+   "palabra": "me.",
+   "inicio": 17.839,
+   "dur": 0.18
+  },
+  {
+   "palabra": "It's",
+   "inicio": 18.752,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.972,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 19.072,
+   "dur": 0.32
+  },
+  {
+   "palabra": "worm",
+   "inicio": 19.392,
+   "dur": 0.38
+  },
+  {
+   "palabra": "called",
+   "inicio": 19.772,
+   "dur": 0.42
+  },
+  {
+   "palabra": "C.",
+   "inicio": 20.192,
+   "dur": 0.38
+  },
+  {
+   "palabra": "elegans.",
+   "inicio": 20.732,
+   "dur": 0.54
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 21.978,
+   "dur": 0.2
+  },
+  {
+   "palabra": "follow",
+   "inicio": 22.178,
+   "dur": 0.32
+  },
+  {
+   "palabra": "its",
+   "inicio": 22.498,
+   "dur": 0.24
+  },
+  {
+   "palabra": "trip",
+   "inicio": 22.738,
+   "dur": 0.24
+  },
+  {
+   "palabra": "stage",
+   "inicio": 22.978,
+   "dur": 0.34
+  },
+  {
+   "palabra": "by",
+   "inicio": 23.318,
+   "dur": 0.24
+  },
+  {
+   "palabra": "stage.",
+   "inicio": 23.558,
+   "dur": 0.42
+  }
+ ]
+}
