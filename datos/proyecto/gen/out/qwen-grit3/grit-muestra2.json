@@ -1,0 +1,162 @@
+{
+ "motor": "qwen-grit3",
+ "semilla": 11,
+ "texto": "Hi! I'm Grit. I'm a tardigrade, also called a water bear. Yes. They shot my relatives out of a gun. For science! Can you survive that? Hmm. No. No, you can't.",
+ "palabras": [
+  {
+   "palabra": "Hi!",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.075,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.295,
+   "dur": 0.36
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 2.244,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.424,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tardigrade,",
+   "inicio": 2.464,
+   "dur": 0.48
+  },
+  {
+   "palabra": "also",
+   "inicio": 3.204,
+   "dur": 0.26
+  },
+  {
+   "palabra": "called",
+   "inicio": 3.464,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.784,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water",
+   "inicio": 3.924,
+   "dur": 0.32
+  },
+  {
+   "palabra": "bear.",
+   "inicio": 4.244,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Yes.",
+   "inicio": 5.207,
+   "dur": 0.3
+  },
+  {
+   "palabra": "They",
+   "inicio": 6.259,
+   "dur": 0.12
+  },
+  {
+   "palabra": "shot",
+   "inicio": 6.379,
+   "dur": 0.32
+  },
+  {
+   "palabra": "my",
+   "inicio": 6.699,
+   "dur": 0.2
+  },
+  {
+   "palabra": "relatives",
+   "inicio": 6.899,
+   "dur": 0.42
+  },
+  {
+   "palabra": "out",
+   "inicio": 7.319,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.559,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.659,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gun.",
+   "inicio": 7.759,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.775,
+   "dur": 0.29
+  },
+  {
+   "palabra": "science!",
+   "inicio": 9.097,
+   "dur": 0.29
+  },
+  {
+   "palabra": "Can",
+   "inicio": 10.159,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you",
+   "inicio": 10.319,
+   "dur": 0.14
+  },
+  {
+   "palabra": "survive",
+   "inicio": 10.459,
+   "dur": 0.3
+  },
+  {
+   "palabra": "that?",
+   "inicio": 10.759,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Hmm.",
+   "inicio": 11.803,
+   "dur": 0.22
+  },
+  {
+   "palabra": "No.",
+   "inicio": 12.639,
+   "dur": 0.34
+  },
+  {
+   "palabra": "No,",
+   "inicio": 13.628,
+   "dur": 0.3
+  },
+  {
+   "palabra": "you",
+   "inicio": 14.248,
+   "dur": 0.18
+  },
+  {
+   "palabra": "can't.",
+   "inicio": 14.428,
+   "dur": 0.52
+  }
+ ]
+}
