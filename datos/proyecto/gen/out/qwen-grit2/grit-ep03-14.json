@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "With an asterisk, until more teams check the age. The big idea is this. Life can pause for much longer than anyone thought. And that matters, as the permafrost thaws and ancient things start waking up. Most of them are harmless worms. But it's a good reason to keep watching. Next time: what would happen if you were left outside the space station for three years? Some bacteria were.",
+ "lineas": [
+  {
+   "texto": "With an asterisk, until more teams check the age.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.161
+  },
+  {
+   "texto": "The big idea is this.",
+   "parrafo": 0,
+   "t0": 3.611,
+   "dur": 1.385
+  },
+  {
+   "texto": "Life can pause for much longer than anyone thought.",
+   "parrafo": 0,
+   "t0": 5.446,
+   "dur": 2.93
+  },
+  {
+   "texto": "And that matters, as the permafrost thaws and ancient things start waking up.",
+   "parrafo": 0,
+   "t0": 8.825,
+   "dur": 4.06
+  },
+  {
+   "texto": "Most of them are harmless worms.",
+   "parrafo": 0,
+   "t0": 13.336,
+   "dur": 2.142
+  },
+  {
+   "texto": "But it's a good reason to keep watching.",
+   "parrafo": 0,
+   "t0": 15.927,
+   "dur": 2.216
+  },
+  {
+   "texto": "Next time: what would happen if you were left outside the space station for three years?",
+   "parrafo": 1,
+   "t0": 18.594,
+   "dur": 4.928
+  },
+  {
+   "texto": "Some bacteria were.",
+   "parrafo": 1,
+   "t0": 24.021,
+   "dur": 1.368
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "With",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "an",
+   "inicio": 0.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "asterisk,",
+   "inicio": 0.28,
+   "dur": 0.76
+  },
+  {
+   "palabra": "until",
+   "inicio": 1.08,
+   "dur": 0.22
+  },
+  {
+   "palabra": "more",
+   "inicio": 1.3,
+   "dur": 0.44
+  },
+  {
+   "palabra": "teams",
+   "inicio": 1.74,
+   "dur": 0.36
+  },
+  {
+   "palabra": "check",
+   "inicio": 2.1,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.44,
+   "dur": 0.2
+  },
+  {
+   "palabra": "age.",
+   "inicio": 2.64,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.611,
+   "dur": 0.12
+  },
+  {
+   "palabra": "big",
+   "inicio": 3.731,
+   "dur": 0.16
+  },
+  {
+   "palabra": "idea",
+   "inicio": 3.891,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.251,
+   "dur": 0.26
+  },
+  {
+   "palabra": "this.",
+   "inicio": 4.511,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Life",
+   "inicio": 5.446,
+   "dur": 0.24
+  },
+  {
+   "palabra": "can",
+   "inicio": 5.686,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pause",
+   "inicio": 5.946,
+   "dur": 0.32
+  },
+  {
+   "palabra": "for",
+   "inicio": 6.266,
+   "dur": 0.22
+  },
+  {
+   "palabra": "much",
+   "inicio": 6.486,
+   "dur": 0.22
+  },
+  {
+   "palabra": "longer",
+   "inicio": 6.706,
+   "dur": 0.34
+  },
+  {
+   "palabra": "than",
+   "inicio": 7.046,
+   "dur": 0.22
+  },
+  {
+   "palabra": "anyone",
+   "inicio": 7.266,
+   "dur": 0.42
+  },
+  {
+   "palabra": "thought.",
+   "inicio": 7.686,
+   "dur": 0.42
+  },
+  {
+   "palabra": "And",
+   "inicio": 8.825,
+   "dur": 0.16
+  },
+  {
+   "palabra": "that",
+   "inicio": 8.985,
+   "dur": 0.2
+  },
+  {
+   "palabra": "matters,",
+   "inicio": 9.185,
+   "dur": 0.38
+  },
+  {
+   "palabra": "as",
+   "inicio": 9.705,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.865,
+   "dur": 0.16
+  },
+  {
+   "palabra": "permafrost",
+   "inicio": 10.025,
+   "dur": 0.66
+  },
+  {
+   "palabra": "thaws",
+   "inicio": 10.685,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.085,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ancient",
+   "inicio": 11.225,
+   "dur": 0.32
+  },
+  {
+   "palabra": "things",
+   "inicio": 11.545,
+   "dur": 0.34
+  },
+  {
+   "palabra": "start",
+   "inicio": 11.885,
+   "dur": 0.32
+  },
+  {
+   "palabra": "waking",
+   "inicio": 12.205,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up.",
+   "inicio": 12.505,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Most",
+   "inicio": 13.336,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.596,
+   "dur": 0.24
+  },
+  {
+   "palabra": "them",
+   "inicio": 13.836,
+   "dur": 0.18
+  },
+  {
+   "palabra": "are",
+   "inicio": 14.016,
+   "dur": 0.16
+  },
+  {
+   "palabra": "harmless",
+   "inicio": 14.176,
+   "dur": 0.44
+  },
+  {
+   "palabra": "worms.",
+   "inicio": 14.616,
+   "dur": 0.44
+  },
+  {
+   "palabra": "But",
+   "inicio": 15.952,
+   "dur": 0.222
+  },
+  {
+   "palabra": "it's",
+   "inicio": 16.198,
+   "dur": 0.222
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.445,
+   "dur": 0.222
+  },
+  {
+   "palabra": "good",
+   "inicio": 16.691,
+   "dur": 0.222
+  },
+  {
+   "palabra": "reason",
+   "inicio": 16.937,
+   "dur": 0.222
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.183,
+   "dur": 0.222
+  },
+  {
+   "palabra": "keep",
+   "inicio": 17.429,
+   "dur": 0.222
+  },
+  {
+   "palabra": "watching.",
+   "inicio": 17.676,
+   "dur": 0.222
+  },
+  {
+   "palabra": "Next",
+   "inicio": 18.594,
+   "dur": 0.32
+  },
+  {
+   "palabra": "time:",
+   "inicio": 18.914,
+   "dur": 0.36
+  },
+  {
+   "palabra": "what",
+   "inicio": 19.674,
+   "dur": 0.14
+  },
+  {
+   "palabra": "would",
+   "inicio": 19.814,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happen",
+   "inicio": 19.994,
+   "dur": 0.34
+  },
+  {
+   "palabra": "if",
+   "inicio": 20.334,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you",
+   "inicio": 20.614,
+   "dur": 0.14
+  },
+  {
+   "palabra": "were",
+   "inicio": 20.754,
+   "dur": 0.1
+  },
+  {
+   "palabra": "left",
+   "inicio": 20.854,
+   "dur": 0.2
+  },
+  {
+   "palabra": "outside",
+   "inicio": 21.054,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.514,
+   "dur": 0.18
+  },
+  {
+   "palabra": "space",
+   "inicio": 21.694,
+   "dur": 0.22
+  },
+  {
+   "palabra": "station",
+   "inicio": 21.914,
+   "dur": 0.36
+  },
+  {
+   "palabra": "for",
+   "inicio": 22.274,
+   "dur": 0.22
+  },
+  {
+   "palabra": "three",
+   "inicio": 22.494,
+   "dur": 0.36
+  },
+  {
+   "palabra": "years?",
+   "inicio": 22.854,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Some",
+   "inicio": 24.021,
+   "dur": 0.28
+  },
+  {
+   "palabra": "bacteria",
+   "inicio": 24.301,
+   "dur": 0.46
+  },
+  {
+   "palabra": "were.",
+   "inicio": 24.761,
+   "dur": 0.4
+  }
+ ]
+}
