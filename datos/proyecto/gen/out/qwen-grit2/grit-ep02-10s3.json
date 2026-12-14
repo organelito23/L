@@ -1,0 +1,112 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Nobody knows exactly how hard the worm canisters hit the ground. But the worms didn't care. Green.",
+ "lineas": [
+  {
+   "texto": "Nobody knows exactly how hard the worm canisters hit the ground.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.758
+  },
+  {
+   "texto": "But the worms didn't care.",
+   "parrafo": 0,
+   "t0": 4.208,
+   "dur": 2.003
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 6.662,
+   "dur": 0.798
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Nobody",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "knows",
+   "inicio": 0.38,
+   "dur": 0.38
+  },
+  {
+   "palabra": "exactly",
+   "inicio": 0.76,
+   "dur": 0.42
+  },
+  {
+   "palabra": "how",
+   "inicio": 1.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hard",
+   "inicio": 1.54,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.76,
+   "dur": 0.16
+  },
+  {
+   "palabra": "worm",
+   "inicio": 1.92,
+   "dur": 0.22
+  },
+  {
+   "palabra": "canisters",
+   "inicio": 2.14,
+   "dur": 0.56
+  },
+  {
+   "palabra": "hit",
+   "inicio": 2.7,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.96,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ground.",
+   "inicio": 3.1,
+   "dur": 0.3
+  },
+  {
+   "palabra": "But",
+   "inicio": 4.208,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.368,
+   "dur": 0.22
+  },
+  {
+   "palabra": "worms",
+   "inicio": 4.588,
+   "dur": 0.36
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 4.948,
+   "dur": 0.64
+  },
+  {
+   "palabra": "care.",
+   "inicio": 5.588,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 6.662,
+   "dur": 0.32
+  }
+ ]
+}
