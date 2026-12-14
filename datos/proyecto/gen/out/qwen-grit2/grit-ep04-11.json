@@ -1,0 +1,317 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Over three years, a person would get enough to raise their cancer risk a lot, even before everything else. Red. For Conan the Bacterium, that's the easy part. It's the thing it's famous for. Green. Stage five. Time. Using their results, the scientists estimated how long a one millimeter clump could last.",
+ "lineas": [
+  {
+   "texto": "Over three years, a person would get enough to raise their cancer risk a lot, even before everything else.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.188
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 5.638,
+   "dur": 0.912
+  },
+  {
+   "texto": "For Conan the Bacterium, that's the easy part.",
+   "parrafo": 0,
+   "t0": 7.0,
+   "dur": 3.122
+  },
+  {
+   "texto": "It's the thing it's famous for.",
+   "parrafo": 0,
+   "t0": 10.572,
+   "dur": 1.67
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 12.692,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 13.843,
+   "dur": 0.905
+  },
+  {
+   "texto": "Time.",
+   "parrafo": 1,
+   "t0": 15.198,
+   "dur": 0.46
+  },
+  {
+   "texto": "Using their results, the scientists estimated how long a one millimeter clump could last.",
+   "parrafo": 1,
+   "t0": 16.108,
+   "dur": 5.423
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Over",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "three",
+   "inicio": 0.22,
+   "dur": 0.38
+  },
+  {
+   "palabra": "years,",
+   "inicio": 0.6,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.08,
+   "dur": 0.06
+  },
+  {
+   "palabra": "person",
+   "inicio": 1.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "would",
+   "inicio": 1.44,
+   "dur": 0.18
+  },
+  {
+   "palabra": "get",
+   "inicio": 1.62,
+   "dur": 0.14
+  },
+  {
+   "palabra": "enough",
+   "inicio": 1.76,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.02,
+   "dur": 0.2
+  },
+  {
+   "palabra": "raise",
+   "inicio": 2.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "their",
+   "inicio": 2.4,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cancer",
+   "inicio": 2.6,
+   "dur": 0.32
+  },
+  {
+   "palabra": "risk",
+   "inicio": 2.92,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.24,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lot,",
+   "inicio": 3.4,
+   "dur": 0.24
+  },
+  {
+   "palabra": "even",
+   "inicio": 3.78,
+   "dur": 0.16
+  },
+  {
+   "palabra": "before",
+   "inicio": 3.94,
+   "dur": 0.32
+  },
+  {
+   "palabra": "everything",
+   "inicio": 4.26,
+   "dur": 0.36
+  },
+  {
+   "palabra": "else.",
+   "inicio": 4.62,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 5.683,
+   "dur": 0.41
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Conan",
+   "inicio": 7.18,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.56,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Bacterium,",
+   "inicio": 7.76,
+   "dur": 0.74
+  },
+  {
+   "palabra": "that's",
+   "inicio": 8.86,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "easy",
+   "inicio": 9.3,
+   "dur": 0.26
+  },
+  {
+   "palabra": "part.",
+   "inicio": 9.56,
+   "dur": 0.34
+  },
+  {
+   "palabra": "It's",
+   "inicio": 10.572,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.792,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thing",
+   "inicio": 10.912,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it's",
+   "inicio": 11.112,
+   "dur": 0.22
+  },
+  {
+   "palabra": "famous",
+   "inicio": 11.332,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for.",
+   "inicio": 11.572,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 12.692,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 13.843,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five.",
+   "inicio": 14.163,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Time.",
+   "inicio": 15.198,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Using",
+   "inicio": 16.108,
+   "dur": 0.34
+  },
+  {
+   "palabra": "their",
+   "inicio": 16.448,
+   "dur": 0.3
+  },
+  {
+   "palabra": "results,",
+   "inicio": 16.748,
+   "dur": 0.48
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.468,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 17.548,
+   "dur": 0.48
+  },
+  {
+   "palabra": "estimated",
+   "inicio": 18.028,
+   "dur": 0.54
+  },
+  {
+   "palabra": "how",
+   "inicio": 18.568,
+   "dur": 0.46
+  },
+  {
+   "palabra": "long",
+   "inicio": 19.028,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.268,
+   "dur": 0.18
+  },
+  {
+   "palabra": "one",
+   "inicio": 19.448,
+   "dur": 0.3
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 19.748,
+   "dur": 0.34
+  },
+  {
+   "palabra": "clump",
+   "inicio": 20.088,
+   "dur": 0.62
+  },
+  {
+   "palabra": "could",
+   "inicio": 20.708,
+   "dur": 0.2
+  },
+  {
+   "palabra": "last.",
+   "inicio": 20.908,
+   "dur": 0.34
+  }
+ ]
+}
