@@ -1,0 +1,41 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage four. The landing.",
+ "lineas": [
+  {
+   "texto": "Stage four.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.869
+  },
+  {
+   "texto": "The landing.",
+   "parrafo": 0,
+   "t0": 1.319,
+   "dur": 0.979
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four.",
+   "inicio": 0.3,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.319,
+   "dur": 0.14
+  },
+  {
+   "palabra": "landing.",
+   "inicio": 1.459,
+   "dur": 0.44
+  }
+ ]
+}
