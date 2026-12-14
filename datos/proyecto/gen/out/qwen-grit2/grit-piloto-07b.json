@@ -1,0 +1,447 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The spacecraft, called Beresheet, was built by a team in Israel. During its landing, a sensor glitch led to its main engine shutting down. By the time it restarted, it was too late. The last numbers it sent: a hundred and thirty four meters per second downward, and about nine hundred and fifty meters per second sideways. That's about as fast as a rifle bullet. For you, the fall itself is fine. Falling doesn't hurt. It's the stopping.",
+ "lineas": [
+  {
+   "texto": "The spacecraft, called Beresheet, was built by a team in Israel.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.056
+  },
+  {
+   "texto": "During its landing, a sensor glitch led to its main engine shutting down.",
+   "parrafo": 0,
+   "t0": 4.506,
+   "dur": 4.582
+  },
+  {
+   "texto": "By the time it restarted, it was too late.",
+   "parrafo": 1,
+   "t0": 9.538,
+   "dur": 2.522
+  },
+  {
+   "texto": "The last numbers it sent: a hundred and thirty four meters per second downward, and about nine hundred and fifty meters per second sideways.",
+   "parrafo": 2,
+   "t0": 12.511,
+   "dur": 7.981
+  },
+  {
+   "texto": "That's about as fast as a rifle bullet.",
+   "parrafo": 3,
+   "t0": 20.942,
+   "dur": 1.977
+  },
+  {
+   "texto": "For you, the fall itself is fine.",
+   "parrafo": 4,
+   "t0": 23.369,
+   "dur": 2.451
+  },
+  {
+   "texto": "Falling doesn't hurt.",
+   "parrafo": 4,
+   "t0": 26.27,
+   "dur": 1.589
+  },
+  {
+   "texto": "It's the stopping.",
+   "parrafo": 4,
+   "t0": 28.309,
+   "dur": 1.213
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "spacecraft,",
+   "inicio": 0.14,
+   "dur": 0.62
+  },
+  {
+   "palabra": "called",
+   "inicio": 1.06,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Beresheet,",
+   "inicio": 1.28,
+   "dur": 0.72
+  },
+  {
+   "palabra": "was",
+   "inicio": 2.12,
+   "dur": 0.12
+  },
+  {
+   "palabra": "built",
+   "inicio": 2.24,
+   "dur": 0.26
+  },
+  {
+   "palabra": "by",
+   "inicio": 2.5,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.76,
+   "dur": 0.14
+  },
+  {
+   "palabra": "team",
+   "inicio": 2.9,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.1,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Israel.",
+   "inicio": 3.28,
+   "dur": 0.34
+  },
+  {
+   "palabra": "During",
+   "inicio": 4.506,
+   "dur": 0.22
+  },
+  {
+   "palabra": "its",
+   "inicio": 4.726,
+   "dur": 0.26
+  },
+  {
+   "palabra": "landing,",
+   "inicio": 4.986,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.586,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sensor",
+   "inicio": 5.666,
+   "dur": 0.32
+  },
+  {
+   "palabra": "glitch",
+   "inicio": 5.986,
+   "dur": 0.4
+  },
+  {
+   "palabra": "led",
+   "inicio": 6.386,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.746,
+   "dur": 0.2
+  },
+  {
+   "palabra": "its",
+   "inicio": 6.946,
+   "dur": 0.2
+  },
+  {
+   "palabra": "main",
+   "inicio": 7.146,
+   "dur": 0.38
+  },
+  {
+   "palabra": "engine",
+   "inicio": 7.526,
+   "dur": 0.5
+  },
+  {
+   "palabra": "shutting",
+   "inicio": 8.026,
+   "dur": 0.38
+  },
+  {
+   "palabra": "down.",
+   "inicio": 8.406,
+   "dur": 0.4
+  },
+  {
+   "palabra": "By",
+   "inicio": 9.538,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.678,
+   "dur": 0.12
+  },
+  {
+   "palabra": "time",
+   "inicio": 9.798,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it",
+   "inicio": 10.078,
+   "dur": 0.12
+  },
+  {
+   "palabra": "restarted,",
+   "inicio": 10.198,
+   "dur": 0.68
+  },
+  {
+   "palabra": "it",
+   "inicio": 10.958,
+   "dur": 0.06
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.018,
+   "dur": 0.2
+  },
+  {
+   "palabra": "too",
+   "inicio": 11.218,
+   "dur": 0.28
+  },
+  {
+   "palabra": "late.",
+   "inicio": 11.498,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.51,
+   "dur": 0.14
+  },
+  {
+   "palabra": "last",
+   "inicio": 12.651,
+   "dur": 0.32
+  },
+  {
+   "palabra": "numbers",
+   "inicio": 12.971,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it",
+   "inicio": 13.29,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sent:",
+   "inicio": 13.51,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.09,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 14.25,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.57,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 14.811,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 15.03,
+   "dur": 0.34
+  },
+  {
+   "palabra": "meters",
+   "inicio": 15.37,
+   "dur": 0.24
+  },
+  {
+   "palabra": "per",
+   "inicio": 15.61,
+   "dur": 0.3
+  },
+  {
+   "palabra": "second",
+   "inicio": 15.91,
+   "dur": 0.32
+  },
+  {
+   "palabra": "downward,",
+   "inicio": 16.23,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.07,
+   "dur": 0.08
+  },
+  {
+   "palabra": "about",
+   "inicio": 17.15,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nine",
+   "inicio": 17.37,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 17.73,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 18.09,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 18.29,
+   "dur": 0.24
+  },
+  {
+   "palabra": "meters",
+   "inicio": 18.53,
+   "dur": 0.44
+  },
+  {
+   "palabra": "per",
+   "inicio": 18.97,
+   "dur": 0.24
+  },
+  {
+   "palabra": "second",
+   "inicio": 19.21,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sideways.",
+   "inicio": 19.59,
+   "dur": 0.42
+  },
+  {
+   "palabra": "That's",
+   "inicio": 20.942,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 21.222,
+   "dur": 0.12
+  },
+  {
+   "palabra": "as",
+   "inicio": 21.342,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fast",
+   "inicio": 21.522,
+   "dur": 0.22
+  },
+  {
+   "palabra": "as",
+   "inicio": 21.742,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.982,
+   "dur": 0.08
+  },
+  {
+   "palabra": "rifle",
+   "inicio": 22.062,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bullet.",
+   "inicio": 22.322,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 23.369,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 23.549,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 24.169,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fall",
+   "inicio": 24.309,
+   "dur": 0.3
+  },
+  {
+   "palabra": "itself",
+   "inicio": 24.609,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 24.929,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 25.229,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Falling",
+   "inicio": 26.27,
+   "dur": 0.64
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 26.91,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hurt.",
+   "inicio": 27.31,
+   "dur": 0.24
+  },
+  {
+   "palabra": "It's",
+   "inicio": 28.309,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 28.569,
+   "dur": 0.16
+  },
+  {
+   "palabra": "stopping.",
+   "inicio": 28.729,
+   "dur": 0.5
+  }
+ ]
+}
