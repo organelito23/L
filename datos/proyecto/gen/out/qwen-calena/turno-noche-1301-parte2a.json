@@ -1,0 +1,522 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Contesté. Al otro lado... silencio. Solo lluvia. Y después una voz de señora, bajito: joven, ¿ya llegó el ascensor? Le dije: señora, aquí no hay piso trece. Y ella: claro que hay, mijo. Yo vivo aquí desde mil novecientos ochenta y cinco. Y colgó. Abrí el libro viejo de la portería. En la última página había un apartamento tachado: trece cero uno. Señora Inés. Como el edificio. Y en ese momento... el ascensor se abrió solito. Con el botón del trece prendido. ¿Me subo... o me quedo? Comentá A o B, y seguime: la que gane es la parte tres.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.36,
+   "dur": 0.16
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.52,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Contesté.",
+   "inicio": 1.231,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Al",
+   "inicio": 2.436,
+   "dur": 0.16
+  },
+  {
+   "palabra": "otro",
+   "inicio": 2.596,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lado...",
+   "inicio": 2.776,
+   "dur": 1.12
+  },
+  {
+   "palabra": "silencio.",
+   "inicio": 3.896,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 5.218,
+   "dur": 0.32
+  },
+  {
+   "palabra": "lluvia.",
+   "inicio": 5.538,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Y",
+   "inicio": 6.569,
+   "dur": 0.18
+  },
+  {
+   "palabra": "después",
+   "inicio": 6.749,
+   "dur": 0.32
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.069,
+   "dur": 0.32
+  },
+  {
+   "palabra": "voz",
+   "inicio": 7.389,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.609,
+   "dur": 0.12
+  },
+  {
+   "palabra": "señora,",
+   "inicio": 7.729,
+   "dur": 0.32
+  },
+  {
+   "palabra": "bajito:",
+   "inicio": 8.369,
+   "dur": 0.46
+  },
+  {
+   "palabra": "joven,",
+   "inicio": 9.589,
+   "dur": 0.36
+  },
+  {
+   "palabra": "¿ya",
+   "inicio": 10.549,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 10.669,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.889,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ascensor?",
+   "inicio": 11.029,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Le",
+   "inicio": 12.065,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dije:",
+   "inicio": 12.225,
+   "dur": 0.26
+  },
+  {
+   "palabra": "señora,",
+   "inicio": 12.925,
+   "dur": 0.38
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 13.985,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 14.185,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hay",
+   "inicio": 14.405,
+   "dur": 0.16
+  },
+  {
+   "palabra": "piso",
+   "inicio": 14.565,
+   "dur": 0.34
+  },
+  {
+   "palabra": "trece.",
+   "inicio": 14.905,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Y",
+   "inicio": 15.921,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ella:",
+   "inicio": 16.161,
+   "dur": 0.32
+  },
+  {
+   "palabra": "claro",
+   "inicio": 16.661,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.86,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hay,",
+   "inicio": 17.08,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mijo.",
+   "inicio": 17.4,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Yo",
+   "inicio": 18.255,
+   "dur": 0.26
+  },
+  {
+   "palabra": "vivo",
+   "inicio": 18.515,
+   "dur": 0.2
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 18.715,
+   "dur": 0.28
+  },
+  {
+   "palabra": "desde",
+   "inicio": 18.995,
+   "dur": 0.3
+  },
+  {
+   "palabra": "mil",
+   "inicio": 19.295,
+   "dur": 0.38
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 19.675,
+   "dur": 0.64
+  },
+  {
+   "palabra": "ochenta",
+   "inicio": 20.315,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.635,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cinco.",
+   "inicio": 20.715,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 22.175,
+   "dur": 0.46
+  },
+  {
+   "palabra": "colgó.",
+   "inicio": 22.635,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Abrí",
+   "inicio": 23.59,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.93,
+   "dur": 0.08
+  },
+  {
+   "palabra": "libro",
+   "inicio": 24.01,
+   "dur": 0.16
+  },
+  {
+   "palabra": "viejo",
+   "inicio": 24.17,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.57,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.67,
+   "dur": 0.08
+  },
+  {
+   "palabra": "portería.",
+   "inicio": 24.75,
+   "dur": 0.5
+  },
+  {
+   "palabra": "En",
+   "inicio": 25.778,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.138,
+   "dur": 0.08
+  },
+  {
+   "palabra": "última",
+   "inicio": 26.218,
+   "dur": 0.22
+  },
+  {
+   "palabra": "página",
+   "inicio": 26.438,
+   "dur": 0.44
+  },
+  {
+   "palabra": "había",
+   "inicio": 26.878,
+   "dur": 0.38
+  },
+  {
+   "palabra": "un",
+   "inicio": 27.258,
+   "dur": 0.2
+  },
+  {
+   "palabra": "apartamento",
+   "inicio": 27.458,
+   "dur": 0.52
+  },
+  {
+   "palabra": "tachado:",
+   "inicio": 27.978,
+   "dur": 0.5
+  },
+  {
+   "palabra": "trece",
+   "inicio": 28.918,
+   "dur": 0.44
+  },
+  {
+   "palabra": "cero",
+   "inicio": 29.358,
+   "dur": 0.3
+  },
+  {
+   "palabra": "uno.",
+   "inicio": 29.658,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Señora",
+   "inicio": 30.504,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Inés.",
+   "inicio": 30.944,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Como",
+   "inicio": 31.728,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 31.948,
+   "dur": 0.18
+  },
+  {
+   "palabra": "edificio.",
+   "inicio": 32.128,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Y",
+   "inicio": 33.298,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 33.458,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ese",
+   "inicio": 33.578,
+   "dur": 0.16
+  },
+  {
+   "palabra": "momento...",
+   "inicio": 33.738,
+   "dur": 0.68
+  },
+  {
+   "palabra": "el",
+   "inicio": 34.418,
+   "dur": 0.42
+  },
+  {
+   "palabra": "ascensor",
+   "inicio": 34.838,
+   "dur": 0.46
+  },
+  {
+   "palabra": "se",
+   "inicio": 35.298,
+   "dur": 0.14
+  },
+  {
+   "palabra": "abrió",
+   "inicio": 35.438,
+   "dur": 0.26
+  },
+  {
+   "palabra": "solito.",
+   "inicio": 35.698,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Con",
+   "inicio": 36.686,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 36.846,
+   "dur": 0.12
+  },
+  {
+   "palabra": "botón",
+   "inicio": 36.966,
+   "dur": 0.38
+  },
+  {
+   "palabra": "del",
+   "inicio": 37.346,
+   "dur": 0.14
+  },
+  {
+   "palabra": "trece",
+   "inicio": 37.486,
+   "dur": 0.32
+  },
+  {
+   "palabra": "prendido.",
+   "inicio": 37.806,
+   "dur": 0.54
+  },
+  {
+   "palabra": "¿Me",
+   "inicio": 38.965,
+   "dur": 0.2
+  },
+  {
+   "palabra": "subo...",
+   "inicio": 39.165,
+   "dur": 0.84
+  },
+  {
+   "palabra": "o",
+   "inicio": 40.005,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me",
+   "inicio": 40.165,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quedo?",
+   "inicio": 40.305,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 41.26,
+   "dur": 0.42
+  },
+  {
+   "palabra": "A",
+   "inicio": 41.68,
+   "dur": 0.38
+  },
+  {
+   "palabra": "o",
+   "inicio": 42.06,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B,",
+   "inicio": 42.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 42.88,
+   "dur": 0.06
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 42.94,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 43.9,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 44.08,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gane",
+   "inicio": 44.2,
+   "dur": 0.28
+  },
+  {
+   "palabra": "es",
+   "inicio": 44.48,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 44.66,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 44.78,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tres.",
+   "inicio": 45.02,
+   "dur": 0.34
+  }
+ ]
+}
