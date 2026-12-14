@@ -1,0 +1,262 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "We'll go step by step. The fall. The impact. The vacuum. The heat and the cold. The radiation. And at the end, I'll tell you what scientists think happened to my cousins. The answer is not the one the internet likes.",
+ "lineas": [
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.162
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 0,
+   "t0": 1.612,
+   "dur": 0.885
+  },
+  {
+   "texto": "The impact.",
+   "parrafo": 0,
+   "t0": 2.947,
+   "dur": 1.177
+  },
+  {
+   "texto": "The vacuum.",
+   "parrafo": 0,
+   "t0": 4.575,
+   "dur": 0.911
+  },
+  {
+   "texto": "The heat and the cold.",
+   "parrafo": 0,
+   "t0": 5.936,
+   "dur": 1.388
+  },
+  {
+   "texto": "The radiation.",
+   "parrafo": 0,
+   "t0": 7.773,
+   "dur": 1.123
+  },
+  {
+   "texto": "And at the end, I'll tell you what scientists think happened to my cousins.",
+   "parrafo": 1,
+   "t0": 9.346,
+   "dur": 3.829
+  },
+  {
+   "texto": "The answer is not the one the internet likes.",
+   "parrafo": 1,
+   "t0": 13.625,
+   "dur": 2.541
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "We'll",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 0.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "step",
+   "inicio": 0.3,
+   "dur": 0.22
+  },
+  {
+   "palabra": "by",
+   "inicio": 0.52,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 0.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.612,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 1.772,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.947,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impact.",
+   "inicio": 3.107,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.575,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vacuum.",
+   "inicio": 4.715,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.936,
+   "dur": 0.1
+  },
+  {
+   "palabra": "heat",
+   "inicio": 6.036,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.336,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.636,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 6.756,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.773,
+   "dur": 0.12
+  },
+  {
+   "palabra": "radiation.",
+   "inicio": 7.893,
+   "dur": 0.42
+  },
+  {
+   "palabra": "And",
+   "inicio": 9.346,
+   "dur": 0.16
+  },
+  {
+   "palabra": "at",
+   "inicio": 9.506,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.666,
+   "dur": 0.14
+  },
+  {
+   "palabra": "end,",
+   "inicio": 9.806,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I'll",
+   "inicio": 10.286,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tell",
+   "inicio": 10.406,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you",
+   "inicio": 10.566,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 10.726,
+   "dur": 0.14
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 10.866,
+   "dur": 0.44
+  },
+  {
+   "palabra": "think",
+   "inicio": 11.306,
+   "dur": 0.36
+  },
+  {
+   "palabra": "happened",
+   "inicio": 11.666,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.026,
+   "dur": 0.24
+  },
+  {
+   "palabra": "my",
+   "inicio": 12.266,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cousins.",
+   "inicio": 12.406,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.625,
+   "dur": 0.14
+  },
+  {
+   "palabra": "answer",
+   "inicio": 13.765,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.145,
+   "dur": 0.26
+  },
+  {
+   "palabra": "not",
+   "inicio": 14.405,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.565,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 14.785,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.945,
+   "dur": 0.16
+  },
+  {
+   "palabra": "internet",
+   "inicio": 15.105,
+   "dur": 0.26
+  },
+  {
+   "palabra": "likes.",
+   "inicio": 15.365,
+   "dur": 0.38
+  }
+ ]
+}
