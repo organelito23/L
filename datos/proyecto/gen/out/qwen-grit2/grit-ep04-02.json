@@ -1,0 +1,327 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm Grit. I'm a tardigrade, and on this channel we put me and you into impossible situations, to see who makes it out. Today's question: what would happen if you were left outside the space station for three years? We'll go step by step. The vacuum. The hot and cold. The sunlight. The radiation.",
+ "lineas": [
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.852
+  },
+  {
+   "texto": "I'm a tardigrade, and on this channel we put me and you into impossible situations, to see who makes it out.",
+   "parrafo": 0,
+   "t0": 1.302,
+   "dur": 6.528
+  },
+  {
+   "texto": "Today's question: what would happen if you were left outside the space station for three years?",
+   "parrafo": 0,
+   "t0": 8.28,
+   "dur": 4.942
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 13.722,
+   "dur": 1.569
+  },
+  {
+   "texto": "The vacuum.",
+   "parrafo": 0,
+   "t0": 15.742,
+   "dur": 0.871
+  },
+  {
+   "texto": "The hot and cold.",
+   "parrafo": 0,
+   "t0": 17.063,
+   "dur": 1.287
+  },
+  {
+   "texto": "The sunlight.",
+   "parrafo": 0,
+   "t0": 18.8,
+   "dur": 0.931
+  },
+  {
+   "texto": "The radiation.",
+   "parrafo": 0,
+   "t0": 20.182,
+   "dur": 1.204
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 0.26,
+   "dur": 0.42
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.302,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.542,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tardigrade,",
+   "inicio": 1.602,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.502,
+   "dur": 0.1
+  },
+  {
+   "palabra": "on",
+   "inicio": 2.602,
+   "dur": 0.14
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.742,
+   "dur": 0.22
+  },
+  {
+   "palabra": "channel",
+   "inicio": 2.962,
+   "dur": 0.34
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.302,
+   "dur": 0.22
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.522,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me",
+   "inicio": 3.762,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.002,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 4.262,
+   "dur": 0.24
+  },
+  {
+   "palabra": "into",
+   "inicio": 4.502,
+   "dur": 0.32
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 4.822,
+   "dur": 0.56
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 5.382,
+   "dur": 0.72
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.382,
+   "dur": 0.2
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.582,
+   "dur": 0.22
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.802,
+   "dur": 0.24
+  },
+  {
+   "palabra": "makes",
+   "inicio": 7.042,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it",
+   "inicio": 7.282,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 7.422,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 8.28,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 8.68,
+   "dur": 0.32
+  },
+  {
+   "palabra": "what",
+   "inicio": 9.3,
+   "dur": 0.2
+  },
+  {
+   "palabra": "would",
+   "inicio": 9.5,
+   "dur": 0.16
+  },
+  {
+   "palabra": "happen",
+   "inicio": 9.66,
+   "dur": 0.34
+  },
+  {
+   "palabra": "if",
+   "inicio": 10.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 10.22,
+   "dur": 0.12
+  },
+  {
+   "palabra": "were",
+   "inicio": 10.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "left",
+   "inicio": 10.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "outside",
+   "inicio": 10.68,
+   "dur": 0.44
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "space",
+   "inicio": 11.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "station",
+   "inicio": 11.56,
+   "dur": 0.38
+  },
+  {
+   "palabra": "for",
+   "inicio": 11.94,
+   "dur": 0.24
+  },
+  {
+   "palabra": "three",
+   "inicio": 12.18,
+   "dur": 0.32
+  },
+  {
+   "palabra": "years?",
+   "inicio": 12.5,
+   "dur": 0.44
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 13.722,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 13.902,
+   "dur": 0.14
+  },
+  {
+   "palabra": "step",
+   "inicio": 14.042,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 14.362,
+   "dur": 0.24
+  },
+  {
+   "palabra": "step.",
+   "inicio": 14.602,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.742,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vacuum.",
+   "inicio": 15.882,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 17.063,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hot",
+   "inicio": 17.183,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.523,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 17.743,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.8,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sunlight.",
+   "inicio": 18.92,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 20.182,
+   "dur": 0.14
+  },
+  {
+   "palabra": "radiation.",
+   "inicio": 20.322,
+   "dur": 0.46
+  }
+ ]
+}
