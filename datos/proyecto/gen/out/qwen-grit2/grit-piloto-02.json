@@ -1,0 +1,233 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. I'm a tardigrade, also called a water bear, and on this channel we put me and you into impossible situations, to see who makes it out. Today's question: what would happen if you crash-landed on the Moon?",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.745
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.195,
+   "dur": 0.619
+  },
+  {
+   "texto": "I'm a tardigrade, also called a water bear, and on this channel we put me and you into impossible situations, to see who makes it out.",
+   "parrafo": 0,
+   "t0": 2.264,
+   "dur": 8.142
+  },
+  {
+   "texto": "Today's question: what would happen if you crash-landed on the Moon?",
+   "parrafo": 1,
+   "t0": 10.856,
+   "dur": 4.085
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.195,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.395,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 2.264,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.504,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tardigrade,",
+   "inicio": 2.584,
+   "dur": 0.58
+  },
+  {
+   "palabra": "also",
+   "inicio": 3.424,
+   "dur": 0.34
+  },
+  {
+   "palabra": "called",
+   "inicio": 3.764,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.064,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water",
+   "inicio": 4.164,
+   "dur": 0.34
+  },
+  {
+   "palabra": "bear,",
+   "inicio": 4.504,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.124,
+   "dur": 0.18
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.304,
+   "dur": 0.26
+  },
+  {
+   "palabra": "this",
+   "inicio": 5.564,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel",
+   "inicio": 5.804,
+   "dur": 0.32
+  },
+  {
+   "palabra": "we",
+   "inicio": 6.124,
+   "dur": 0.2
+  },
+  {
+   "palabra": "put",
+   "inicio": 6.324,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me",
+   "inicio": 6.544,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.764,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 6.944,
+   "dur": 0.18
+  },
+  {
+   "palabra": "into",
+   "inicio": 7.124,
+   "dur": 0.22
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 7.344,
+   "dur": 0.58
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 7.924,
+   "dur": 0.76
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.084,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 9.264,
+   "dur": 0.2
+  },
+  {
+   "palabra": "who",
+   "inicio": 9.464,
+   "dur": 0.18
+  },
+  {
+   "palabra": "makes",
+   "inicio": 9.644,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 9.864,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 10.004,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 10.856,
+   "dur": 0.44
+  },
+  {
+   "palabra": "question:",
+   "inicio": 11.296,
+   "dur": 0.34
+  },
+  {
+   "palabra": "what",
+   "inicio": 12.056,
+   "dur": 0.22
+  },
+  {
+   "palabra": "would",
+   "inicio": 12.276,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happen",
+   "inicio": 12.456,
+   "dur": 0.34
+  },
+  {
+   "palabra": "if",
+   "inicio": 12.796,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you",
+   "inicio": 13.076,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crash-landed",
+   "inicio": 13.261,
+   "dur": 0.405
+  },
+  {
+   "palabra": "on",
+   "inicio": 14.116,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.296,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Moon?",
+   "inicio": 14.416,
+   "dur": 0.26
+  }
+ ]
+}
