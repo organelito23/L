@@ -1,0 +1,692 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "¿Cuántos días aguantarías sin tomar agua? Antes de la respuesta, mirá lo que le pasa a tu cuerpo. Primero llega la sed, la boca seca y el cansancio. Después, mareo, confusión, y el corazón acelerado. Por dentro, tu cuerpo manda el agua que le queda a los órganos más importantes, y tus células se empiezan a encoger. Hasta el cerebro pierde agua... y se encoge. Y casi siempre, los primeros en fallar son los riñones. ¿Y cuánto se aguanta? Los expertos dicen que es difícil saberlo: más o menos de dos días a una semana, depende del calor y de lo que hagás. Con mucho calor, un adulto puede sudar hasta litro y medio por hora. Así que hoy, tomate un vaso de agua. Seguime, que la próxima pregunta es: ¿qué pasaría si te cayera un rayo?",
+ "palabras": [
+  {
+   "palabra": "¿Cuántos",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "días",
+   "inicio": 0.36,
+   "dur": 0.14
+  },
+  {
+   "palabra": "aguantarías",
+   "inicio": 0.5,
+   "dur": 0.6
+  },
+  {
+   "palabra": "sin",
+   "inicio": 1.1,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tomar",
+   "inicio": 1.26,
+   "dur": 0.24
+  },
+  {
+   "palabra": "agua?",
+   "inicio": 1.5,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Antes",
+   "inicio": 2.382,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.602,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.722,
+   "dur": 0.12
+  },
+  {
+   "palabra": "respuesta,",
+   "inicio": 2.842,
+   "dur": 0.38
+  },
+  {
+   "palabra": "mirá",
+   "inicio": 3.602,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lo",
+   "inicio": 3.802,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.922,
+   "dur": 0.12
+  },
+  {
+   "palabra": "le",
+   "inicio": 4.042,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 4.162,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.322,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tu",
+   "inicio": 4.442,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cuerpo.",
+   "inicio": 4.482,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Primero",
+   "inicio": 5.375,
+   "dur": 0.34
+  },
+  {
+   "palabra": "llega",
+   "inicio": 5.715,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.895,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sed,",
+   "inicio": 6.055,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.515,
+   "dur": 0.06
+  },
+  {
+   "palabra": "boca",
+   "inicio": 6.555,
+   "dur": 0.2
+  },
+  {
+   "palabra": "seca",
+   "inicio": 6.755,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.195,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.495,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cansancio.",
+   "inicio": 7.615,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Después,",
+   "inicio": 8.713,
+   "dur": 0.3
+  },
+  {
+   "palabra": "mareo,",
+   "inicio": 9.253,
+   "dur": 0.3
+  },
+  {
+   "palabra": "confusión,",
+   "inicio": 9.613,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.313,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.333,
+   "dur": 0.08
+  },
+  {
+   "palabra": "corazón",
+   "inicio": 10.413,
+   "dur": 0.28
+  },
+  {
+   "palabra": "acelerado.",
+   "inicio": 10.693,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Por",
+   "inicio": 11.9,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dentro,",
+   "inicio": 12.04,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tu",
+   "inicio": 12.52,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 12.6,
+   "dur": 0.3
+  },
+  {
+   "palabra": "manda",
+   "inicio": 12.9,
+   "dur": 0.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.3,
+   "dur": 0.1
+  },
+  {
+   "palabra": "agua",
+   "inicio": 13.4,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.66,
+   "dur": 0.14
+  },
+  {
+   "palabra": "le",
+   "inicio": 13.8,
+   "dur": 0.12
+  },
+  {
+   "palabra": "queda",
+   "inicio": 13.92,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.1,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 14.24,
+   "dur": 0.1
+  },
+  {
+   "palabra": "órganos",
+   "inicio": 14.34,
+   "dur": 0.36
+  },
+  {
+   "palabra": "más",
+   "inicio": 14.7,
+   "dur": 0.1
+  },
+  {
+   "palabra": "importantes,",
+   "inicio": 14.8,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.8,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tus",
+   "inicio": 15.84,
+   "dur": 0.14
+  },
+  {
+   "palabra": "células",
+   "inicio": 15.98,
+   "dur": 0.3
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "empiezan",
+   "inicio": 16.52,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.9,
+   "dur": 0.06
+  },
+  {
+   "palabra": "encoger.",
+   "inicio": 16.96,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Hasta",
+   "inicio": 17.934,
+   "dur": 0.219
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.177,
+   "dur": 0.219
+  },
+  {
+   "palabra": "cerebro",
+   "inicio": 18.42,
+   "dur": 0.219
+  },
+  {
+   "palabra": "pierde",
+   "inicio": 18.662,
+   "dur": 0.219
+  },
+  {
+   "palabra": "agua...",
+   "inicio": 18.905,
+   "dur": 0.219
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.148,
+   "dur": 0.219
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.61,
+   "dur": 0.06
+  },
+  {
+   "palabra": "encoge.",
+   "inicio": 19.658,
+   "dur": 0.259
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20.655,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casi",
+   "inicio": 20.755,
+   "dur": 0.18
+  },
+  {
+   "palabra": "siempre,",
+   "inicio": 20.935,
+   "dur": 0.38
+  },
+  {
+   "palabra": "los",
+   "inicio": 21.515,
+   "dur": 0.08
+  },
+  {
+   "palabra": "primeros",
+   "inicio": 21.595,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.955,
+   "dur": 0.08
+  },
+  {
+   "palabra": "fallar",
+   "inicio": 22.035,
+   "dur": 0.32
+  },
+  {
+   "palabra": "son",
+   "inicio": 22.355,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 22.475,
+   "dur": 0.1
+  },
+  {
+   "palabra": "riñones.",
+   "inicio": 22.575,
+   "dur": 0.36
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 23.526,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 23.646,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 23.926,
+   "dur": 0.08
+  },
+  {
+   "palabra": "aguanta?",
+   "inicio": 24.006,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Los",
+   "inicio": 24.897,
+   "dur": 0.28
+  },
+  {
+   "palabra": "expertos",
+   "inicio": 25.177,
+   "dur": 0.48
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 25.657,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.877,
+   "dur": 0.18
+  },
+  {
+   "palabra": "es",
+   "inicio": 26.057,
+   "dur": 0.12
+  },
+  {
+   "palabra": "difícil",
+   "inicio": 26.177,
+   "dur": 0.16
+  },
+  {
+   "palabra": "saberlo:",
+   "inicio": 26.337,
+   "dur": 0.6
+  },
+  {
+   "palabra": "más",
+   "inicio": 27.317,
+   "dur": 0.14
+  },
+  {
+   "palabra": "o",
+   "inicio": 27.457,
+   "dur": 0.1
+  },
+  {
+   "palabra": "menos",
+   "inicio": 27.557,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.697,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dos",
+   "inicio": 27.877,
+   "dur": 0.2
+  },
+  {
+   "palabra": "días",
+   "inicio": 28.077,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.357,
+   "dur": 0.28
+  },
+  {
+   "palabra": "una",
+   "inicio": 28.637,
+   "dur": 0.1
+  },
+  {
+   "palabra": "semana,",
+   "inicio": 28.737,
+   "dur": 0.38
+  },
+  {
+   "palabra": "depende",
+   "inicio": 29.257,
+   "dur": 0.32
+  },
+  {
+   "palabra": "del",
+   "inicio": 29.577,
+   "dur": 0.3
+  },
+  {
+   "palabra": "calor",
+   "inicio": 29.877,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.177,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.317,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lo",
+   "inicio": 30.397,
+   "dur": 0.08
+  },
+  {
+   "palabra": "que",
+   "inicio": 30.477,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hagás.",
+   "inicio": 30.577,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Con",
+   "inicio": 31.413,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mucho",
+   "inicio": 31.573,
+   "dur": 0.16
+  },
+  {
+   "palabra": "calor,",
+   "inicio": 31.733,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 32.213,
+   "dur": 0.08
+  },
+  {
+   "palabra": "adulto",
+   "inicio": 32.293,
+   "dur": 0.38
+  },
+  {
+   "palabra": "puede",
+   "inicio": 32.673,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sudar",
+   "inicio": 32.832,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 33.152,
+   "dur": 0.16
+  },
+  {
+   "palabra": "litro",
+   "inicio": 33.313,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.692,
+   "dur": 0.06
+  },
+  {
+   "palabra": "medio",
+   "inicio": 33.753,
+   "dur": 0.2
+  },
+  {
+   "palabra": "por",
+   "inicio": 33.953,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hora.",
+   "inicio": 34.133,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Así",
+   "inicio": 34.866,
+   "dur": 0.182
+  },
+  {
+   "palabra": "que",
+   "inicio": 35.069,
+   "dur": 0.182
+  },
+  {
+   "palabra": "hoy,",
+   "inicio": 35.271,
+   "dur": 0.182
+  },
+  {
+   "palabra": "tomate",
+   "inicio": 35.474,
+   "dur": 0.182
+  },
+  {
+   "palabra": "un",
+   "inicio": 35.676,
+   "dur": 0.182
+  },
+  {
+   "palabra": "vaso",
+   "inicio": 35.879,
+   "dur": 0.182
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.081,
+   "dur": 0.182
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 36.284,
+   "dur": 0.182
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 37.118,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 37.738,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.838,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 37.958,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 38.138,
+   "dur": 0.38
+  },
+  {
+   "palabra": "es:",
+   "inicio": 38.518,
+   "dur": 0.26
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 38.778,
+   "dur": 0.52
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 39.298,
+   "dur": 0.36
+  },
+  {
+   "palabra": "si",
+   "inicio": 39.658,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.798,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cayera",
+   "inicio": 39.938,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 40.218,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rayo?",
+   "inicio": 40.338,
+   "dur": 0.34
+  }
+ ]
+}
