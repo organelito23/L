@@ -1,0 +1,527 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So space suits, survival kits and rescue plans should be ready for it. There's a second, stranger lesson. If a tiny animal can ride a burning spacecraft down to Earth, maybe tiny life could ride a meteorite from one planet to another. Scientists are still arguing about that one. The worms' descendants didn't retire. In 2011, they flew back to space, to the International Space Station, on the shuttle Endeavour. This episode is dedicated to the seven astronauts of Columbia. Next time: what would happen if you were frozen for forty six thousand years?",
+ "lineas": [
+  {
+   "texto": "So space suits, survival kits and rescue plans should be ready for it.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.12
+  },
+  {
+   "texto": "There's a second, stranger lesson.",
+   "parrafo": 0,
+   "t0": 4.57,
+   "dur": 2.196
+  },
+  {
+   "texto": "If a tiny animal can ride a burning spacecraft down to Earth, maybe tiny life could ride a meteorite from one planet to another.",
+   "parrafo": 0,
+   "t0": 7.216,
+   "dur": 7.001
+  },
+  {
+   "texto": "Scientists are still arguing about that one.",
+   "parrafo": 0,
+   "t0": 14.667,
+   "dur": 2.747
+  },
+  {
+   "texto": "The worms' descendants didn't retire.",
+   "parrafo": 1,
+   "t0": 17.863,
+   "dur": 2.434
+  },
+  {
+   "texto": "In 2011, they flew back to space, to the International Space Station, on the shuttle Endeavour.",
+   "parrafo": 1,
+   "t0": 20.747,
+   "dur": 5.337
+  },
+  {
+   "texto": "This episode is dedicated to the seven astronauts of Columbia.",
+   "parrafo": 1,
+   "t0": 26.534,
+   "dur": 3.656
+  },
+  {
+   "texto": "Next time: what would happen if you were frozen for forty six thousand years?",
+   "parrafo": 1,
+   "t0": 30.64,
+   "dur": 4.509
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "space",
+   "inicio": 0.24,
+   "dur": 0.28
+  },
+  {
+   "palabra": "suits,",
+   "inicio": 0.52,
+   "dur": 0.44
+  },
+  {
+   "palabra": "survival",
+   "inicio": 1.22,
+   "dur": 0.38
+  },
+  {
+   "palabra": "kits",
+   "inicio": 1.6,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.94,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 2.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "plans",
+   "inicio": 2.44,
+   "dur": 0.42
+  },
+  {
+   "palabra": "should",
+   "inicio": 2.86,
+   "dur": 0.22
+  },
+  {
+   "palabra": "be",
+   "inicio": 3.08,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ready",
+   "inicio": 3.26,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 3.52,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it.",
+   "inicio": 3.84,
+   "dur": 0.18
+  },
+  {
+   "palabra": "There's",
+   "inicio": 4.57,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.85,
+   "dur": 0.12
+  },
+  {
+   "palabra": "second,",
+   "inicio": 4.97,
+   "dur": 0.44
+  },
+  {
+   "palabra": "stranger",
+   "inicio": 5.59,
+   "dur": 0.4
+  },
+  {
+   "palabra": "lesson.",
+   "inicio": 5.99,
+   "dur": 0.38
+  },
+  {
+   "palabra": "If",
+   "inicio": 7.216,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.376,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 7.476,
+   "dur": 0.28
+  },
+  {
+   "palabra": "animal",
+   "inicio": 7.756,
+   "dur": 0.46
+  },
+  {
+   "palabra": "can",
+   "inicio": 8.216,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ride",
+   "inicio": 8.416,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.616,
+   "dur": 0.14
+  },
+  {
+   "palabra": "burning",
+   "inicio": 8.756,
+   "dur": 0.24
+  },
+  {
+   "palabra": "spacecraft",
+   "inicio": 8.996,
+   "dur": 0.62
+  },
+  {
+   "palabra": "down",
+   "inicio": 9.616,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.976,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Earth,",
+   "inicio": 10.156,
+   "dur": 0.26
+  },
+  {
+   "palabra": "maybe",
+   "inicio": 10.776,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 10.916,
+   "dur": 0.36
+  },
+  {
+   "palabra": "life",
+   "inicio": 11.276,
+   "dur": 0.34
+  },
+  {
+   "palabra": "could",
+   "inicio": 11.616,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ride",
+   "inicio": 11.856,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.056,
+   "dur": 0.1
+  },
+  {
+   "palabra": "meteorite",
+   "inicio": 12.156,
+   "dur": 0.56
+  },
+  {
+   "palabra": "from",
+   "inicio": 12.716,
+   "dur": 0.18
+  },
+  {
+   "palabra": "one",
+   "inicio": 12.896,
+   "dur": 0.22
+  },
+  {
+   "palabra": "planet",
+   "inicio": 13.116,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.436,
+   "dur": 0.22
+  },
+  {
+   "palabra": "another.",
+   "inicio": 13.656,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 14.667,
+   "dur": 0.54
+  },
+  {
+   "palabra": "are",
+   "inicio": 15.207,
+   "dur": 0.34
+  },
+  {
+   "palabra": "still",
+   "inicio": 15.547,
+   "dur": 0.38
+  },
+  {
+   "palabra": "arguing",
+   "inicio": 15.927,
+   "dur": 0.46
+  },
+  {
+   "palabra": "about",
+   "inicio": 16.387,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that",
+   "inicio": 16.727,
+   "dur": 0.26
+  },
+  {
+   "palabra": "one.",
+   "inicio": 16.987,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 17.863,
+   "dur": 0.12
+  },
+  {
+   "palabra": "worms'",
+   "inicio": 17.983,
+   "dur": 0.28
+  },
+  {
+   "palabra": "descendants",
+   "inicio": 18.483,
+   "dur": 0.48
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 18.963,
+   "dur": 0.5
+  },
+  {
+   "palabra": "retire.",
+   "inicio": 19.463,
+   "dur": 0.44
+  },
+  {
+   "palabra": "In",
+   "inicio": 20.747,
+   "dur": 0.14
+  },
+  {
+   "palabra": "2011,",
+   "inicio": 20.887,
+   "dur": 0.8
+  },
+  {
+   "palabra": "they",
+   "inicio": 21.987,
+   "dur": 0.1
+  },
+  {
+   "palabra": "flew",
+   "inicio": 22.087,
+   "dur": 0.28
+  },
+  {
+   "palabra": "back",
+   "inicio": 22.367,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 22.647,
+   "dur": 0.16
+  },
+  {
+   "palabra": "space,",
+   "inicio": 22.807,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 23.347,
+   "dur": 0.08
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.427,
+   "dur": 0.12
+  },
+  {
+   "palabra": "International",
+   "inicio": 23.547,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Space",
+   "inicio": 23.987,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Station,",
+   "inicio": 24.367,
+   "dur": 0.46
+  },
+  {
+   "palabra": "on",
+   "inicio": 24.987,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 25.087,
+   "dur": 0.12
+  },
+  {
+   "palabra": "shuttle",
+   "inicio": 25.207,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Endeavour.",
+   "inicio": 25.427,
+   "dur": 0.52
+  },
+  {
+   "palabra": "This",
+   "inicio": 26.534,
+   "dur": 0.22
+  },
+  {
+   "palabra": "episode",
+   "inicio": 26.754,
+   "dur": 0.46
+  },
+  {
+   "palabra": "is",
+   "inicio": 27.214,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dedicated",
+   "inicio": 27.414,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 27.774,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 28.154,
+   "dur": 0.14
+  },
+  {
+   "palabra": "seven",
+   "inicio": 28.294,
+   "dur": 0.34
+  },
+  {
+   "palabra": "astronauts",
+   "inicio": 28.634,
+   "dur": 0.58
+  },
+  {
+   "palabra": "of",
+   "inicio": 29.214,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Columbia.",
+   "inicio": 29.434,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Next",
+   "inicio": 30.64,
+   "dur": 0.32
+  },
+  {
+   "palabra": "time:",
+   "inicio": 30.96,
+   "dur": 0.36
+  },
+  {
+   "palabra": "what",
+   "inicio": 31.7,
+   "dur": 0.14
+  },
+  {
+   "palabra": "would",
+   "inicio": 31.84,
+   "dur": 0.16
+  },
+  {
+   "palabra": "happen",
+   "inicio": 32.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "if",
+   "inicio": 32.36,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 32.54,
+   "dur": 0.12
+  },
+  {
+   "palabra": "were",
+   "inicio": 32.66,
+   "dur": 0.1
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 32.76,
+   "dur": 0.38
+  },
+  {
+   "palabra": "for",
+   "inicio": 33.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "forty",
+   "inicio": 33.4,
+   "dur": 0.34
+  },
+  {
+   "palabra": "six",
+   "inicio": 33.74,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 34.06,
+   "dur": 0.38
+  },
+  {
+   "palabra": "years?",
+   "inicio": 34.44,
+   "dur": 0.42
+  }
+ ]
+}
