@@ -1,0 +1,457 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "On Columbia, the worms had a job. NASA scientists wanted to see if they could grow on a new synthetic food, so astronauts wouldn't have to feed them every single week. Six metal canisters of worms went up, each about the size of a thermos. Each one held seven or eight little dishes. Stage one. The breakup. Sixty two kilometers up, the air is so thin it's almost nothing. Less than one thousandth of the air you're breathing right now.",
+ "lineas": [
+  {
+   "texto": "On Columbia, the worms had a job.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.663
+  },
+  {
+   "texto": "NASA scientists wanted to see if they could grow on a new synthetic food, so astronauts wouldn't have to feed them every single week.",
+   "parrafo": 0,
+   "t0": 3.113,
+   "dur": 7.527
+  },
+  {
+   "texto": "Six metal canisters of worms went up, each about the size of a thermos.",
+   "parrafo": 0,
+   "t0": 11.09,
+   "dur": 4.121
+  },
+  {
+   "texto": "Each one held seven or eight little dishes.",
+   "parrafo": 0,
+   "t0": 15.662,
+   "dur": 2.697
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 18.809,
+   "dur": 0.968
+  },
+  {
+   "texto": "The breakup.",
+   "parrafo": 1,
+   "t0": 20.227,
+   "dur": 0.812
+  },
+  {
+   "texto": "Sixty two kilometers up, the air is so thin it's almost nothing.",
+   "parrafo": 1,
+   "t0": 21.489,
+   "dur": 4.184
+  },
+  {
+   "texto": "Less than one thousandth of the air you're breathing right now.",
+   "parrafo": 1,
+   "t0": 26.122,
+   "dur": 3.347
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "On",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Columbia,",
+   "inicio": 0.22,
+   "dur": 0.58
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.28,
+   "dur": 0.12
+  },
+  {
+   "palabra": "worms",
+   "inicio": 1.4,
+   "dur": 0.28
+  },
+  {
+   "palabra": "had",
+   "inicio": 1.68,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.96,
+   "dur": 0.1
+  },
+  {
+   "palabra": "job.",
+   "inicio": 2.06,
+   "dur": 0.34
+  },
+  {
+   "palabra": "NASA",
+   "inicio": 3.113,
+   "dur": 0.38
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 3.493,
+   "dur": 0.7
+  },
+  {
+   "palabra": "wanted",
+   "inicio": 4.193,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.553,
+   "dur": 0.2
+  },
+  {
+   "palabra": "see",
+   "inicio": 4.753,
+   "dur": 0.2
+  },
+  {
+   "palabra": "if",
+   "inicio": 4.953,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they",
+   "inicio": 5.113,
+   "dur": 0.14
+  },
+  {
+   "palabra": "could",
+   "inicio": 5.253,
+   "dur": 0.18
+  },
+  {
+   "palabra": "grow",
+   "inicio": 5.433,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.673,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.893,
+   "dur": 0.12
+  },
+  {
+   "palabra": "new",
+   "inicio": 6.013,
+   "dur": 0.2
+  },
+  {
+   "palabra": "synthetic",
+   "inicio": 6.213,
+   "dur": 0.34
+  },
+  {
+   "palabra": "food,",
+   "inicio": 6.553,
+   "dur": 0.58
+  },
+  {
+   "palabra": "so",
+   "inicio": 7.433,
+   "dur": 0.2
+  },
+  {
+   "palabra": "astronauts",
+   "inicio": 7.633,
+   "dur": 0.58
+  },
+  {
+   "palabra": "wouldn't",
+   "inicio": 8.213,
+   "dur": 0.5
+  },
+  {
+   "palabra": "have",
+   "inicio": 8.713,
+   "dur": 0.12
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.833,
+   "dur": 0.16
+  },
+  {
+   "palabra": "feed",
+   "inicio": 8.993,
+   "dur": 0.22
+  },
+  {
+   "palabra": "them",
+   "inicio": 9.213,
+   "dur": 0.26
+  },
+  {
+   "palabra": "every",
+   "inicio": 9.473,
+   "dur": 0.28
+  },
+  {
+   "palabra": "single",
+   "inicio": 9.753,
+   "dur": 0.3
+  },
+  {
+   "palabra": "week.",
+   "inicio": 10.053,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Six",
+   "inicio": 11.09,
+   "dur": 0.3
+  },
+  {
+   "palabra": "metal",
+   "inicio": 11.39,
+   "dur": 0.44
+  },
+  {
+   "palabra": "canisters",
+   "inicio": 11.83,
+   "dur": 0.48
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.31,
+   "dur": 0.26
+  },
+  {
+   "palabra": "worms",
+   "inicio": 12.57,
+   "dur": 0.26
+  },
+  {
+   "palabra": "went",
+   "inicio": 12.83,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up,",
+   "inicio": 13.09,
+   "dur": 0.2
+  },
+  {
+   "palabra": "each",
+   "inicio": 13.57,
+   "dur": 0.18
+  },
+  {
+   "palabra": "about",
+   "inicio": 13.75,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.97,
+   "dur": 0.16
+  },
+  {
+   "palabra": "size",
+   "inicio": 14.13,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.37,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.51,
+   "dur": 0.08
+  },
+  {
+   "palabra": "thermos.",
+   "inicio": 14.59,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Each",
+   "inicio": 15.662,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 15.882,
+   "dur": 0.32
+  },
+  {
+   "palabra": "held",
+   "inicio": 16.202,
+   "dur": 0.26
+  },
+  {
+   "palabra": "seven",
+   "inicio": 16.462,
+   "dur": 0.42
+  },
+  {
+   "palabra": "or",
+   "inicio": 16.882,
+   "dur": 0.26
+  },
+  {
+   "palabra": "eight",
+   "inicio": 17.142,
+   "dur": 0.24
+  },
+  {
+   "palabra": "little",
+   "inicio": 17.382,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dishes.",
+   "inicio": 17.622,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 18.809,
+   "dur": 0.36
+  },
+  {
+   "palabra": "one.",
+   "inicio": 19.169,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 20.227,
+   "dur": 0.14
+  },
+  {
+   "palabra": "breakup.",
+   "inicio": 20.367,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Sixty",
+   "inicio": 21.489,
+   "dur": 0.52
+  },
+  {
+   "palabra": "two",
+   "inicio": 22.009,
+   "dur": 0.16
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 22.169,
+   "dur": 0.4
+  },
+  {
+   "palabra": "up,",
+   "inicio": 22.569,
+   "dur": 0.44
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.209,
+   "dur": 0.08
+  },
+  {
+   "palabra": "air",
+   "inicio": 23.289,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 23.609,
+   "dur": 0.16
+  },
+  {
+   "palabra": "so",
+   "inicio": 23.769,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thin",
+   "inicio": 24.009,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it's",
+   "inicio": 24.289,
+   "dur": 0.34
+  },
+  {
+   "palabra": "almost",
+   "inicio": 24.629,
+   "dur": 0.32
+  },
+  {
+   "palabra": "nothing.",
+   "inicio": 24.949,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Less",
+   "inicio": 26.122,
+   "dur": 0.26
+  },
+  {
+   "palabra": "than",
+   "inicio": 26.382,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one",
+   "inicio": 26.682,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thousandth",
+   "inicio": 26.982,
+   "dur": 0.74
+  },
+  {
+   "palabra": "of",
+   "inicio": 27.722,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 27.822,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air",
+   "inicio": 27.942,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you're",
+   "inicio": 28.222,
+   "dur": 0.22
+  },
+  {
+   "palabra": "breathing",
+   "inicio": 28.442,
+   "dur": 0.3
+  },
+  {
+   "palabra": "right",
+   "inicio": 28.742,
+   "dur": 0.3
+  },
+  {
+   "palabra": "now.",
+   "inicio": 29.042,
+   "dur": 0.24
+  }
+ ]
+}
