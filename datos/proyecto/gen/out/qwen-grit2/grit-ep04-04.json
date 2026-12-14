@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Its name is Deinococcus radiodurans. Some scientists call it Conan the Bacterium. It was discovered in 1956, in Oregon, in a can of meat. Scientists had blasted the meat with radiation to kill every germ in it. The meat spoiled anyway. Something had survived. That something can take thousands of grays of radiation. Remember, for you, about five grays is enough to be deadly.",
+ "lineas": [
+  {
+   "texto": "Its name is Deinococcus radiodurans.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.013
+  },
+  {
+   "texto": "Some scientists call it Conan the Bacterium.",
+   "parrafo": 0,
+   "t0": 3.463,
+   "dur": 3.255
+  },
+  {
+   "texto": "It was discovered in 1956, in Oregon, in a can of meat.",
+   "parrafo": 0,
+   "t0": 7.167,
+   "dur": 4.661
+  },
+  {
+   "texto": "Scientists had blasted the meat with radiation to kill every germ in it.",
+   "parrafo": 0,
+   "t0": 12.278,
+   "dur": 4.162
+  },
+  {
+   "texto": "The meat spoiled anyway.",
+   "parrafo": 0,
+   "t0": 16.889,
+   "dur": 1.688
+  },
+  {
+   "texto": "Something had survived.",
+   "parrafo": 0,
+   "t0": 19.027,
+   "dur": 1.323
+  },
+  {
+   "texto": "That something can take thousands of grays of radiation.",
+   "parrafo": 0,
+   "t0": 20.8,
+   "dur": 3.292
+  },
+  {
+   "texto": "Remember, for you, about five grays is enough to be deadly.",
+   "parrafo": 0,
+   "t0": 24.542,
+   "dur": 3.439
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Its",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "name",
+   "inicio": 0.18,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.5,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Deinococcus",
+   "inicio": 0.76,
+   "dur": 0.92
+  },
+  {
+   "palabra": "radiodurans.",
+   "inicio": 1.68,
+   "dur": 1.08
+  },
+  {
+   "palabra": "Some",
+   "inicio": 3.463,
+   "dur": 0.3
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 3.763,
+   "dur": 0.6
+  },
+  {
+   "palabra": "call",
+   "inicio": 4.363,
+   "dur": 0.44
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.803,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Conan",
+   "inicio": 4.943,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.363,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Bacterium.",
+   "inicio": 5.663,
+   "dur": 0.84
+  },
+  {
+   "palabra": "It",
+   "inicio": 7.167,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 7.307,
+   "dur": 0.14
+  },
+  {
+   "palabra": "discovered",
+   "inicio": 7.447,
+   "dur": 0.48
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.927,
+   "dur": 0.32
+  },
+  {
+   "palabra": "1956,",
+   "inicio": 8.247,
+   "dur": 1.0
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.567,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Oregon,",
+   "inicio": 9.887,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.687,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.847,
+   "dur": 0.12
+  },
+  {
+   "palabra": "can",
+   "inicio": 10.967,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.167,
+   "dur": 0.18
+  },
+  {
+   "palabra": "meat.",
+   "inicio": 11.347,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 12.278,
+   "dur": 0.5
+  },
+  {
+   "palabra": "had",
+   "inicio": 12.778,
+   "dur": 0.36
+  },
+  {
+   "palabra": "blasted",
+   "inicio": 13.138,
+   "dur": 0.66
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.798,
+   "dur": 0.08
+  },
+  {
+   "palabra": "meat",
+   "inicio": 13.878,
+   "dur": 0.22
+  },
+  {
+   "palabra": "with",
+   "inicio": 14.098,
+   "dur": 0.16
+  },
+  {
+   "palabra": "radiation",
+   "inicio": 14.258,
+   "dur": 0.54
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.798,
+   "dur": 0.26
+  },
+  {
+   "palabra": "kill",
+   "inicio": 15.058,
+   "dur": 0.26
+  },
+  {
+   "palabra": "every",
+   "inicio": 15.318,
+   "dur": 0.42
+  },
+  {
+   "palabra": "germ",
+   "inicio": 15.738,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 16.038,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it.",
+   "inicio": 16.238,
+   "dur": 0.12
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.889,
+   "dur": 0.12
+  },
+  {
+   "palabra": "meat",
+   "inicio": 17.009,
+   "dur": 0.24
+  },
+  {
+   "palabra": "spoiled",
+   "inicio": 17.249,
+   "dur": 0.44
+  },
+  {
+   "palabra": "anyway.",
+   "inicio": 17.689,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Something",
+   "inicio": 19.027,
+   "dur": 0.32
+  },
+  {
+   "palabra": "had",
+   "inicio": 19.347,
+   "dur": 0.22
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 19.567,
+   "dur": 0.3
+  },
+  {
+   "palabra": "That",
+   "inicio": 20.8,
+   "dur": 0.16
+  },
+  {
+   "palabra": "something",
+   "inicio": 20.96,
+   "dur": 0.36
+  },
+  {
+   "palabra": "can",
+   "inicio": 21.32,
+   "dur": 0.34
+  },
+  {
+   "palabra": "take",
+   "inicio": 21.66,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thousands",
+   "inicio": 21.88,
+   "dur": 0.62
+  },
+  {
+   "palabra": "of",
+   "inicio": 22.5,
+   "dur": 0.28
+  },
+  {
+   "palabra": "grays",
+   "inicio": 22.78,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 23.12,
+   "dur": 0.1
+  },
+  {
+   "palabra": "radiation.",
+   "inicio": 23.22,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Remember,",
+   "inicio": 24.542,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 25.122,
+   "dur": 0.06
+  },
+  {
+   "palabra": "you,",
+   "inicio": 25.162,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 25.542,
+   "dur": 0.12
+  },
+  {
+   "palabra": "five",
+   "inicio": 25.662,
+   "dur": 0.36
+  },
+  {
+   "palabra": "grays",
+   "inicio": 26.022,
+   "dur": 0.48
+  },
+  {
+   "palabra": "is",
+   "inicio": 26.502,
+   "dur": 0.1
+  },
+  {
+   "palabra": "enough",
+   "inicio": 26.602,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 26.882,
+   "dur": 0.22
+  },
+  {
+   "palabra": "be",
+   "inicio": 27.102,
+   "dur": 0.12
+  },
+  {
+   "palabra": "deadly.",
+   "inicio": 27.222,
+   "dur": 0.4
+  }
+ ]
+}
