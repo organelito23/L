@@ -1,0 +1,312 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For an unprotected human body, that alone is deadly within seconds, and a breakup adds forces no body is built for. We'll leave it there. Red. The worms had something you didn't. They were sealed inside a metal canister, inside a sturdy locker. The spacecraft came apart. The canister didn't. Green.",
+ "lineas": [
+  {
+   "texto": "For an unprotected human body, that alone is deadly within seconds, and a breakup adds forces no body is built for.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 7.628
+  },
+  {
+   "texto": "We'll leave it there.",
+   "parrafo": 0,
+   "t0": 8.078,
+   "dur": 1.086
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 9.614,
+   "dur": 0.912
+  },
+  {
+   "texto": "The worms had something you didn't.",
+   "parrafo": 0,
+   "t0": 10.976,
+   "dur": 1.834
+  },
+  {
+   "texto": "They were sealed inside a metal canister, inside a sturdy locker.",
+   "parrafo": 0,
+   "t0": 13.261,
+   "dur": 3.63
+  },
+  {
+   "texto": "The spacecraft came apart.",
+   "parrafo": 0,
+   "t0": 17.341,
+   "dur": 1.822
+  },
+  {
+   "texto": "The canister didn't.",
+   "parrafo": 0,
+   "t0": 19.612,
+   "dur": 1.298
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 21.36,
+   "dur": 0.702
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "an",
+   "inicio": 0.3,
+   "dur": 0.2
+  },
+  {
+   "palabra": "unprotected",
+   "inicio": 0.5,
+   "dur": 0.64
+  },
+  {
+   "palabra": "human",
+   "inicio": 1.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "body,",
+   "inicio": 1.44,
+   "dur": 0.4
+  },
+  {
+   "palabra": "that",
+   "inicio": 2.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "alone",
+   "inicio": 2.38,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.7,
+   "dur": 0.26
+  },
+  {
+   "palabra": "deadly",
+   "inicio": 2.96,
+   "dur": 0.32
+  },
+  {
+   "palabra": "within",
+   "inicio": 3.28,
+   "dur": 0.32
+  },
+  {
+   "palabra": "seconds,",
+   "inicio": 3.6,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.58,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.8,
+   "dur": 0.1
+  },
+  {
+   "palabra": "breakup",
+   "inicio": 4.9,
+   "dur": 0.28
+  },
+  {
+   "palabra": "adds",
+   "inicio": 5.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "forces",
+   "inicio": 5.54,
+   "dur": 0.44
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.98,
+   "dur": 0.38
+  },
+  {
+   "palabra": "body",
+   "inicio": 6.36,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.7,
+   "dur": 0.18
+  },
+  {
+   "palabra": "built",
+   "inicio": 6.88,
+   "dur": 0.2
+  },
+  {
+   "palabra": "for.",
+   "inicio": 7.08,
+   "dur": 0.32
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 8.078,
+   "dur": 0.24
+  },
+  {
+   "palabra": "leave",
+   "inicio": 8.318,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 8.478,
+   "dur": 0.12
+  },
+  {
+   "palabra": "there.",
+   "inicio": 8.598,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 9.66,
+   "dur": 0.41
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.976,
+   "dur": 0.12
+  },
+  {
+   "palabra": "worms",
+   "inicio": 11.096,
+   "dur": 0.26
+  },
+  {
+   "palabra": "had",
+   "inicio": 11.356,
+   "dur": 0.24
+  },
+  {
+   "palabra": "something",
+   "inicio": 11.596,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 11.916,
+   "dur": 0.24
+  },
+  {
+   "palabra": "didn't.",
+   "inicio": 12.156,
+   "dur": 0.5
+  },
+  {
+   "palabra": "They",
+   "inicio": 13.261,
+   "dur": 0.14
+  },
+  {
+   "palabra": "were",
+   "inicio": 13.401,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sealed",
+   "inicio": 13.541,
+   "dur": 0.3
+  },
+  {
+   "palabra": "inside",
+   "inicio": 13.841,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.221,
+   "dur": 0.12
+  },
+  {
+   "palabra": "metal",
+   "inicio": 14.341,
+   "dur": 0.18
+  },
+  {
+   "palabra": "canister,",
+   "inicio": 14.521,
+   "dur": 0.6
+  },
+  {
+   "palabra": "inside",
+   "inicio": 15.421,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.701,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sturdy",
+   "inicio": 15.901,
+   "dur": 0.26
+  },
+  {
+   "palabra": "locker.",
+   "inicio": 16.161,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 17.341,
+   "dur": 0.12
+  },
+  {
+   "palabra": "spacecraft",
+   "inicio": 17.461,
+   "dur": 0.56
+  },
+  {
+   "palabra": "came",
+   "inicio": 18.021,
+   "dur": 0.42
+  },
+  {
+   "palabra": "apart.",
+   "inicio": 18.441,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 19.612,
+   "dur": 0.1
+  },
+  {
+   "palabra": "canister",
+   "inicio": 19.712,
+   "dur": 0.5
+  },
+  {
+   "palabra": "didn't.",
+   "inicio": 20.212,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 21.36,
+   "dur": 0.3
+  }
+ ]
+}
