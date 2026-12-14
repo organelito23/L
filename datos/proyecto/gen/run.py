@@ -69,6 +69,18 @@ elif motor == "qwen-grit2":
         w, sr = d.generate_voice_design(text=ref_txt, language="English", instruct=desc, max_new_tokens=600)
         sf.write(ref, np.asarray(w[0], dtype="float32"), sr)
         del d; gc.collect()
+elif motor == "qwen-grit3":
+    ref = "ref/grit3.wav"
+    ref_txt = "Hi! I'm Grit! I'm half a millimeter long, I've been to SPACE... and honestly? Still not impressed. Ha!"
+    if not os.path.exists(ref):
+        d = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device_map="cpu", dtype=torch.bfloat16)
+        desc = ("Young adult man in his twenties voicing a funny animated cartoon hero. Medium pitch, a little nasal and raspy, "
+                "upbeat and cheeky, very expressive: excited, sarcastic, mock-scared, laughs on the jokes. Quick comedic timing, "
+                "like a sidekick in an animated movie or a popular YouTube animator. Clear American English.")
+        torch.manual_seed(int(os.environ.get("SEMILLA_VOZ", "5")))
+        w, sr = d.generate_voice_design(text=ref_txt, language="English", instruct=desc, max_new_tokens=600)
+        sf.write(ref, np.asarray(w[0], dtype="float32"), sr)
+        del d; gc.collect()
 elif motor == "qwen-clon":
     ref = "ref/normal.wav"
     ref_txt = asr.transcribe(ref, language="es", fp16=False)["text"].strip()

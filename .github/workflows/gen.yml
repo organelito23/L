@@ -29,7 +29,7 @@ jobs:
               l = l.strip()
               if not l or l.startswith("#") or ":" not in l: continue
               m, gs = l.split(":", 1)
-              if m.strip() not in ("qwen-calena", "qwen-clon", "qwen-grit", "qwen-grit2"): continue
+              if m.strip() not in ("qwen-calena", "qwen-clon", "qwen-grit", "qwen-grit2", "qwen-grit3"): continue
               inc += [{"motor": m.strip(), "guion": g.strip()} for g in gs.split(",") if g.strip()]
           print("matriz=" + json.dumps({"include": inc}))
           PY
