@@ -1,0 +1,88 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Another worm did it. I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "Another worm did it.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.205
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.655,
+   "dur": 0.779
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 0,
+   "t0": 2.884,
+   "dur": 1.643
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 0,
+   "t0": 4.977,
+   "dur": 0.912
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Another",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "worm",
+   "inicio": 0.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "did",
+   "inicio": 0.68,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it.",
+   "inicio": 0.94,
+   "dur": 0.14
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.655,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.875,
+   "dur": 0.4
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 2.884,
+   "dur": 0.34
+  },
+  {
+   "palabra": "not",
+   "inicio": 3.224,
+   "dur": 0.2
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 3.424,
+   "dur": 0.82
+  },
+  {
+   "palabra": "Just",
+   "inicio": 4.977,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 5.217,
+   "dur": 0.3
+  }
+ ]
+}
