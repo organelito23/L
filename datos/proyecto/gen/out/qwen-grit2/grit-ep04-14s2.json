@@ -1,0 +1,87 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Moss is my home. So, my house is also nearly indestructible. Nice.",
+ "lineas": [
+  {
+   "texto": "Moss is my home.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.863
+  },
+  {
+   "texto": "So, my house is also nearly indestructible.",
+   "parrafo": 0,
+   "t0": 2.313,
+   "dur": 2.932
+  },
+  {
+   "texto": "Nice.",
+   "parrafo": 0,
+   "t0": 5.695,
+   "dur": 0.764
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Moss",
+   "inicio": 0.0,
+   "dur": 0.72
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.72,
+   "dur": 0.28
+  },
+  {
+   "palabra": "my",
+   "inicio": 1.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "home.",
+   "inicio": 1.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "So,",
+   "inicio": 2.313,
+   "dur": 0.32
+  },
+  {
+   "palabra": "my",
+   "inicio": 2.853,
+   "dur": 0.2
+  },
+  {
+   "palabra": "house",
+   "inicio": 3.053,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.333,
+   "dur": 0.16
+  },
+  {
+   "palabra": "also",
+   "inicio": 3.493,
+   "dur": 0.3
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 3.793,
+   "dur": 0.34
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 4.133,
+   "dur": 0.9
+  },
+  {
+   "palabra": "Nice.",
+   "inicio": 5.695,
+   "dur": 0.36
+  }
+ ]
+}
