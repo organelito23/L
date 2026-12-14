@@ -1,0 +1,162 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And here's where being tiny pays off. Small, light things slow down a lot. And a tiny body barely notices forces that would crush a big one.",
+ "lineas": [
+  {
+   "texto": "And here's where being tiny pays off.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.371
+  },
+  {
+   "texto": "Small, light things slow down a lot.",
+   "parrafo": 0,
+   "t0": 2.821,
+   "dur": 2.004
+  },
+  {
+   "texto": "And a tiny body barely notices forces that would crush a big one.",
+   "parrafo": 0,
+   "t0": 5.274,
+   "dur": 4.059
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "here's",
+   "inicio": 0.14,
+   "dur": 0.44
+  },
+  {
+   "palabra": "where",
+   "inicio": 0.58,
+   "dur": 0.14
+  },
+  {
+   "palabra": "being",
+   "inicio": 0.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 0.94,
+   "dur": 0.38
+  },
+  {
+   "palabra": "pays",
+   "inicio": 1.32,
+   "dur": 0.34
+  },
+  {
+   "palabra": "off.",
+   "inicio": 1.66,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Small,",
+   "inicio": 2.821,
+   "dur": 0.36
+  },
+  {
+   "palabra": "light",
+   "inicio": 3.321,
+   "dur": 0.18
+  },
+  {
+   "palabra": "things",
+   "inicio": 3.501,
+   "dur": 0.26
+  },
+  {
+   "palabra": "slow",
+   "inicio": 3.761,
+   "dur": 0.32
+  },
+  {
+   "palabra": "down",
+   "inicio": 4.081,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.341,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lot.",
+   "inicio": 4.521,
+   "dur": 0.16
+  },
+  {
+   "palabra": "And",
+   "inicio": 5.274,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.434,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 5.554,
+   "dur": 0.3
+  },
+  {
+   "palabra": "body",
+   "inicio": 5.854,
+   "dur": 0.38
+  },
+  {
+   "palabra": "barely",
+   "inicio": 6.234,
+   "dur": 0.4
+  },
+  {
+   "palabra": "notices",
+   "inicio": 6.634,
+   "dur": 0.52
+  },
+  {
+   "palabra": "forces",
+   "inicio": 7.154,
+   "dur": 0.52
+  },
+  {
+   "palabra": "that",
+   "inicio": 7.674,
+   "dur": 0.38
+  },
+  {
+   "palabra": "would",
+   "inicio": 8.054,
+   "dur": 0.12
+  },
+  {
+   "palabra": "crush",
+   "inicio": 8.174,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.494,
+   "dur": 0.18
+  },
+  {
+   "palabra": "big",
+   "inicio": 8.674,
+   "dur": 0.16
+  },
+  {
+   "palabra": "one.",
+   "inicio": 8.834,
+   "dur": 0.26
+  }
+ ]
+}
