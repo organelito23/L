@@ -1,0 +1,787 @@
+{
+ "motor": "qwen-clon",
+ "semilla": 11,
+ "texto": "Si cayeras en un hueco negro, podrías terminar estirado como un espagueti. Primero, depende del tamaño. Si es uno pequeño, de los que nacen cuando muere una estrella gigante, la gravedad te jala los pies muchísimo más duro que la cabeza. Te estira como un espagueti. Así se llama, en serio: espaguetización. Y eso pasa antes de que alcancés a entrar. Pero si es uno gigante, como el del centro de nuestra galaxia, que pesa como cuatro millones de soles, pasás la orilla entero. La NASA lo simuló: cruzás el punto de no retorno... y casi trece segundos después, igual quedás hecho fideo. Y lo más loco: alguien que te mire desde lejos nunca te ve entrar. Te ve cada vez más lento, hasta que quedás congelado en la orilla. Tranquilo, el más cercano que conocemos está a mil quinientos años luz. Seguime, que la próxima pregunta es: ¿qué pasaría si salieras al espacio sin traje?",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cayeras",
+   "inicio": 0.12,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.48,
+   "dur": 0.1
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.58,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hueco",
+   "inicio": 0.66,
+   "dur": 0.24
+  },
+  {
+   "palabra": "negro,",
+   "inicio": 0.9,
+   "dur": 0.26
+  },
+  {
+   "palabra": "podrías",
+   "inicio": 1.38,
+   "dur": 0.32
+  },
+  {
+   "palabra": "terminar",
+   "inicio": 1.7,
+   "dur": 0.26
+  },
+  {
+   "palabra": "estirado",
+   "inicio": 1.96,
+   "dur": 0.58
+  },
+  {
+   "palabra": "como",
+   "inicio": 2.54,
+   "dur": 0.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.74,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espagueti.",
+   "inicio": 2.84,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Primero,",
+   "inicio": 3.956,
+   "dur": 0.38
+  },
+  {
+   "palabra": "depende",
+   "inicio": 4.396,
+   "dur": 0.22
+  },
+  {
+   "palabra": "del",
+   "inicio": 4.616,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tamaño.",
+   "inicio": 4.856,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Si",
+   "inicio": 5.822,
+   "dur": 0.14
+  },
+  {
+   "palabra": "es",
+   "inicio": 5.962,
+   "dur": 0.1
+  },
+  {
+   "palabra": "uno",
+   "inicio": 6.062,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pequeño,",
+   "inicio": 6.162,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.762,
+   "dur": 0.22
+  },
+  {
+   "palabra": "los",
+   "inicio": 6.982,
+   "dur": 0.08
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.062,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nacen",
+   "inicio": 7.182,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 7.442,
+   "dur": 0.1
+  },
+  {
+   "palabra": "muere",
+   "inicio": 7.542,
+   "dur": 0.3
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.842,
+   "dur": 0.1
+  },
+  {
+   "palabra": "estrella",
+   "inicio": 7.942,
+   "dur": 0.3
+  },
+  {
+   "palabra": "gigante,",
+   "inicio": 8.242,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.162,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gravedad",
+   "inicio": 9.242,
+   "dur": 0.62
+  },
+  {
+   "palabra": "te",
+   "inicio": 9.862,
+   "dur": 0.14
+  },
+  {
+   "palabra": "jala",
+   "inicio": 10.002,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 10.182,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pies",
+   "inicio": 10.362,
+   "dur": 0.18
+  },
+  {
+   "palabra": "muchísimo",
+   "inicio": 10.542,
+   "dur": 0.48
+  },
+  {
+   "palabra": "más",
+   "inicio": 11.022,
+   "dur": 0.24
+  },
+  {
+   "palabra": "duro",
+   "inicio": 11.262,
+   "dur": 0.32
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.582,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.662,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cabeza.",
+   "inicio": 11.782,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Te",
+   "inicio": 12.753,
+   "dur": 0.28
+  },
+  {
+   "palabra": "estira",
+   "inicio": 13.033,
+   "dur": 0.28
+  },
+  {
+   "palabra": "como",
+   "inicio": 13.313,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 13.493,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espagueti.",
+   "inicio": 13.593,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Así",
+   "inicio": 14.661,
+   "dur": 0.352
+  },
+  {
+   "palabra": "se",
+   "inicio": 15.052,
+   "dur": 0.352
+  },
+  {
+   "palabra": "llama,",
+   "inicio": 15.443,
+   "dur": 0.352
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.834,
+   "dur": 0.352
+  },
+  {
+   "palabra": "serio:",
+   "inicio": 16.225,
+   "dur": 0.352
+  },
+  {
+   "palabra": "espaguetización.",
+   "inicio": 16.616,
+   "dur": 0.352
+  },
+  {
+   "palabra": "Y",
+   "inicio": 17.809,
+   "dur": 0.14
+  },
+  {
+   "palabra": "eso",
+   "inicio": 17.949,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 18.129,
+   "dur": 0.28
+  },
+  {
+   "palabra": "antes",
+   "inicio": 18.409,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.849,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.069,
+   "dur": 0.14
+  },
+  {
+   "palabra": "alcancés",
+   "inicio": 19.209,
+   "dur": 1.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.509,
+   "dur": 0.1
+  },
+  {
+   "palabra": "entrar.",
+   "inicio": 20.609,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 21.484,
+   "dur": 0.16
+  },
+  {
+   "palabra": "si",
+   "inicio": 21.644,
+   "dur": 0.08
+  },
+  {
+   "palabra": "es",
+   "inicio": 21.724,
+   "dur": 0.14
+  },
+  {
+   "palabra": "uno",
+   "inicio": 21.864,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gigante,",
+   "inicio": 21.984,
+   "dur": 0.76
+  },
+  {
+   "palabra": "como",
+   "inicio": 22.744,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.024,
+   "dur": 0.1
+  },
+  {
+   "palabra": "del",
+   "inicio": 23.124,
+   "dur": 0.1
+  },
+  {
+   "palabra": "centro",
+   "inicio": 23.224,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.604,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nuestra",
+   "inicio": 23.724,
+   "dur": 0.08
+  },
+  {
+   "palabra": "galaxia,",
+   "inicio": 23.804,
+   "dur": 0.98
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.784,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pesa",
+   "inicio": 24.924,
+   "dur": 0.32
+  },
+  {
+   "palabra": "como",
+   "inicio": 25.244,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 25.424,
+   "dur": 0.42
+  },
+  {
+   "palabra": "millones",
+   "inicio": 25.844,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.104,
+   "dur": 0.24
+  },
+  {
+   "palabra": "soles,",
+   "inicio": 26.344,
+   "dur": 0.38
+  },
+  {
+   "palabra": "pasás",
+   "inicio": 27.044,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.444,
+   "dur": 0.1
+  },
+  {
+   "palabra": "orilla",
+   "inicio": 27.544,
+   "dur": 0.22
+  },
+  {
+   "palabra": "entero.",
+   "inicio": 27.764,
+   "dur": 0.32
+  },
+  {
+   "palabra": "La",
+   "inicio": 28.634,
+   "dur": 0.4
+  },
+  {
+   "palabra": "NASA",
+   "inicio": 29.034,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lo",
+   "inicio": 29.294,
+   "dur": 0.16
+  },
+  {
+   "palabra": "simuló:",
+   "inicio": 29.454,
+   "dur": 0.48
+  },
+  {
+   "palabra": "cruzás",
+   "inicio": 30.074,
+   "dur": 0.44
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.514,
+   "dur": 0.26
+  },
+  {
+   "palabra": "punto",
+   "inicio": 30.774,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.994,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 31.154,
+   "dur": 0.12
+  },
+  {
+   "palabra": "retorno...",
+   "inicio": 31.274,
+   "dur": 0.7
+  },
+  {
+   "palabra": "y",
+   "inicio": 31.974,
+   "dur": 0.32
+  },
+  {
+   "palabra": "casi",
+   "inicio": 32.294,
+   "dur": 0.2
+  },
+  {
+   "palabra": "trece",
+   "inicio": 32.494,
+   "dur": 0.36
+  },
+  {
+   "palabra": "segundos",
+   "inicio": 32.854,
+   "dur": 0.3
+  },
+  {
+   "palabra": "después,",
+   "inicio": 33.154,
+   "dur": 0.44
+  },
+  {
+   "palabra": "igual",
+   "inicio": 33.934,
+   "dur": 0.3
+  },
+  {
+   "palabra": "quedás",
+   "inicio": 34.234,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hecho",
+   "inicio": 34.574,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fideo.",
+   "inicio": 34.734,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Y",
+   "inicio": 35.714,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lo",
+   "inicio": 35.834,
+   "dur": 0.08
+  },
+  {
+   "palabra": "más",
+   "inicio": 35.914,
+   "dur": 0.14
+  },
+  {
+   "palabra": "loco:",
+   "inicio": 36.054,
+   "dur": 0.3
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 36.614,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 36.814,
+   "dur": 0.16
+  },
+  {
+   "palabra": "te",
+   "inicio": 36.974,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mire",
+   "inicio": 37.074,
+   "dur": 0.24
+  },
+  {
+   "palabra": "desde",
+   "inicio": 37.314,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lejos",
+   "inicio": 37.494,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 37.854,
+   "dur": 0.18
+  },
+  {
+   "palabra": "te",
+   "inicio": 38.034,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ve",
+   "inicio": 38.234,
+   "dur": 0.06
+  },
+  {
+   "palabra": "entrar.",
+   "inicio": 38.294,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Te",
+   "inicio": 39.237,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ve",
+   "inicio": 39.357,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cada",
+   "inicio": 39.437,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vez",
+   "inicio": 39.597,
+   "dur": 0.22
+  },
+  {
+   "palabra": "más",
+   "inicio": 39.817,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lento,",
+   "inicio": 39.957,
+   "dur": 0.44
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 40.557,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 40.717,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quedás",
+   "inicio": 40.857,
+   "dur": 0.24
+  },
+  {
+   "palabra": "congelado",
+   "inicio": 41.097,
+   "dur": 0.56
+  },
+  {
+   "palabra": "en",
+   "inicio": 41.657,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 41.897,
+   "dur": 0.08
+  },
+  {
+   "palabra": "orilla.",
+   "inicio": 41.977,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Tranquilo,",
+   "inicio": 42.911,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 42.911,
+   "dur": 0.94
+  },
+  {
+   "palabra": "más",
+   "inicio": 43.851,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cercano",
+   "inicio": 44.031,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 44.391,
+   "dur": 0.06
+  },
+  {
+   "palabra": "conocemos",
+   "inicio": 44.451,
+   "dur": 0.52
+  },
+  {
+   "palabra": "está",
+   "inicio": 44.971,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 45.331,
+   "dur": 0.28
+  },
+  {
+   "palabra": "mil",
+   "inicio": 45.611,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quinientos",
+   "inicio": 45.751,
+   "dur": 0.38
+  },
+  {
+   "palabra": "años",
+   "inicio": 46.131,
+   "dur": 0.16
+  },
+  {
+   "palabra": "luz.",
+   "inicio": 46.291,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 47.102,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 47.502,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 47.582,
+   "dur": 0.08
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 47.662,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 47.862,
+   "dur": 0.38
+  },
+  {
+   "palabra": "es:",
+   "inicio": 48.242,
+   "dur": 0.32
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 48.562,
+   "dur": 0.42
+  },
+  {
+   "palabra": "pasaría",
+   "inicio": 48.982,
+   "dur": 0.36
+  },
+  {
+   "palabra": "si",
+   "inicio": 49.342,
+   "dur": 0.16
+  },
+  {
+   "palabra": "salieras",
+   "inicio": 49.502,
+   "dur": 0.36
+  },
+  {
+   "palabra": "al",
+   "inicio": 49.862,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espacio",
+   "inicio": 49.962,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sin",
+   "inicio": 50.242,
+   "dur": 0.24
+  },
+  {
+   "palabra": "traje?",
+   "inicio": 50.482,
+   "dur": 0.34
+  }
+ ]
+}
