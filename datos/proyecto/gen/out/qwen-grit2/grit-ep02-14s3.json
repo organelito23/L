@@ -1,0 +1,156 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For the worm, almost every stage is green. NASA scientists wrote it up as the first known case of an animal surviving the breakup of its spacecraft.",
+ "lineas": [
+  {
+   "texto": "For the worm, almost every stage is green.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.348
+  },
+  {
+   "texto": "NASA scientists wrote it up as the first known case of an animal surviving the breakup of its spacecraft.",
+   "parrafo": 0,
+   "t0": 3.798,
+   "dur": 6.228
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "worm,",
+   "inicio": 0.46,
+   "dur": 0.34
+  },
+  {
+   "palabra": "almost",
+   "inicio": 1.04,
+   "dur": 0.24
+  },
+  {
+   "palabra": "every",
+   "inicio": 1.28,
+   "dur": 0.74
+  },
+  {
+   "palabra": "stage",
+   "inicio": 2.02,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.38,
+   "dur": 0.26
+  },
+  {
+   "palabra": "green.",
+   "inicio": 2.64,
+   "dur": 0.34
+  },
+  {
+   "palabra": "NASA",
+   "inicio": 3.798,
+   "dur": 0.38
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 4.178,
+   "dur": 0.7
+  },
+  {
+   "palabra": "wrote",
+   "inicio": 4.878,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.198,
+   "dur": 0.16
+  },
+  {
+   "palabra": "up",
+   "inicio": 5.358,
+   "dur": 0.14
+  },
+  {
+   "palabra": "as",
+   "inicio": 5.498,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.678,
+   "dur": 0.18
+  },
+  {
+   "palabra": "first",
+   "inicio": 5.858,
+   "dur": 0.28
+  },
+  {
+   "palabra": "known",
+   "inicio": 6.138,
+   "dur": 0.26
+  },
+  {
+   "palabra": "case",
+   "inicio": 6.398,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.698,
+   "dur": 0.26
+  },
+  {
+   "palabra": "an",
+   "inicio": 6.958,
+   "dur": 0.12
+  },
+  {
+   "palabra": "animal",
+   "inicio": 7.078,
+   "dur": 0.4
+  },
+  {
+   "palabra": "surviving",
+   "inicio": 7.478,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.858,
+   "dur": 0.38
+  },
+  {
+   "palabra": "breakup",
+   "inicio": 8.238,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.558,
+   "dur": 0.24
+  },
+  {
+   "palabra": "its",
+   "inicio": 8.798,
+   "dur": 0.14
+  },
+  {
+   "palabra": "spacecraft.",
+   "inicio": 8.938,
+   "dur": 0.5
+  }
+ ]
+}
