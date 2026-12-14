@@ -1,0 +1,141 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It only lives two or three weeks. Scientists love it, because it's simple, it's cheap, and a lot of its biology works like yours.",
+ "lineas": [
+  {
+   "texto": "It only lives two or three weeks.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.822
+  },
+  {
+   "texto": "Scientists love it, because it's simple, it's cheap, and a lot of its biology works like yours.",
+   "parrafo": 0,
+   "t0": 2.272,
+   "dur": 5.875
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "only",
+   "inicio": 0.14,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lives",
+   "inicio": 0.36,
+   "dur": 0.3
+  },
+  {
+   "palabra": "two",
+   "inicio": 0.66,
+   "dur": 0.32
+  },
+  {
+   "palabra": "or",
+   "inicio": 0.98,
+   "dur": 0.1
+  },
+  {
+   "palabra": "three",
+   "inicio": 1.08,
+   "dur": 0.22
+  },
+  {
+   "palabra": "weeks.",
+   "inicio": 1.3,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 2.272,
+   "dur": 0.48
+  },
+  {
+   "palabra": "love",
+   "inicio": 2.752,
+   "dur": 0.52
+  },
+  {
+   "palabra": "it,",
+   "inicio": 3.272,
+   "dur": 0.22
+  },
+  {
+   "palabra": "because",
+   "inicio": 3.592,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it's",
+   "inicio": 3.812,
+   "dur": 0.3
+  },
+  {
+   "palabra": "simple,",
+   "inicio": 4.112,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it's",
+   "inicio": 4.892,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cheap,",
+   "inicio": 5.052,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.732,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.852,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lot",
+   "inicio": 5.952,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.112,
+   "dur": 0.12
+  },
+  {
+   "palabra": "its",
+   "inicio": 6.232,
+   "dur": 0.12
+  },
+  {
+   "palabra": "biology",
+   "inicio": 6.352,
+   "dur": 0.44
+  },
+  {
+   "palabra": "works",
+   "inicio": 6.792,
+   "dur": 0.38
+  },
+  {
+   "palabra": "like",
+   "inicio": 7.172,
+   "dur": 0.3
+  },
+  {
+   "palabra": "yours.",
+   "inicio": 7.472,
+   "dur": 0.26
+  }
+ ]
+}
