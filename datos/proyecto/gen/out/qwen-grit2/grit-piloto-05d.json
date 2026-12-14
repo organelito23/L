@@ -1,0 +1,157 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm about half a millimeter long. I have eight stubby legs with little claws, and I live in wet moss. Probably in a park near you.",
+ "lineas": [
+  {
+   "texto": "I'm about half a millimeter long.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.965
+  },
+  {
+   "texto": "I have eight stubby legs with little claws, and I live in wet moss.",
+   "parrafo": 0,
+   "t0": 2.415,
+   "dur": 3.96
+  },
+  {
+   "texto": "Probably in a park near you.",
+   "parrafo": 0,
+   "t0": 6.825,
+   "dur": 1.78
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 0.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "half",
+   "inicio": 0.4,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.76,
+   "dur": 0.14
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 0.9,
+   "dur": 0.28
+  },
+  {
+   "palabra": "long.",
+   "inicio": 1.18,
+   "dur": 0.5
+  },
+  {
+   "palabra": "I",
+   "inicio": 2.415,
+   "dur": 0.16
+  },
+  {
+   "palabra": "have",
+   "inicio": 2.575,
+   "dur": 0.24
+  },
+  {
+   "palabra": "eight",
+   "inicio": 2.815,
+   "dur": 0.34
+  },
+  {
+   "palabra": "stubby",
+   "inicio": 3.155,
+   "dur": 0.52
+  },
+  {
+   "palabra": "legs",
+   "inicio": 3.675,
+   "dur": 0.24
+  },
+  {
+   "palabra": "with",
+   "inicio": 3.915,
+   "dur": 0.22
+  },
+  {
+   "palabra": "little",
+   "inicio": 4.135,
+   "dur": 0.26
+  },
+  {
+   "palabra": "claws,",
+   "inicio": 4.395,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.955,
+   "dur": 0.12
+  },
+  {
+   "palabra": "I",
+   "inicio": 5.075,
+   "dur": 0.14
+  },
+  {
+   "palabra": "live",
+   "inicio": 5.215,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.415,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wet",
+   "inicio": 5.515,
+   "dur": 0.2
+  },
+  {
+   "palabra": "moss.",
+   "inicio": 5.715,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Probably",
+   "inicio": 6.825,
+   "dur": 0.44
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.265,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.485,
+   "dur": 0.08
+  },
+  {
+   "palabra": "park",
+   "inicio": 7.565,
+   "dur": 0.24
+  },
+  {
+   "palabra": "near",
+   "inicio": 7.805,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you.",
+   "inicio": 8.065,
+   "dur": 0.26
+  }
+ ]
+}
