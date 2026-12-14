@@ -1,0 +1,297 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage two. The impact. If you hit the ground at that speed, there is no version of this where you walk away. Your score for this stage is zero. Sorry. But me? I'm tiny, and tiny things handle crashes better than big things. So scientists actually tested it.",
+ "lineas": [
+  {
+   "texto": "Stage two.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.009
+  },
+  {
+   "texto": "The impact.",
+   "parrafo": 0,
+   "t0": 1.459,
+   "dur": 1.177
+  },
+  {
+   "texto": "If you hit the ground at that speed, there is no version of this where you walk away.",
+   "parrafo": 1,
+   "t0": 3.087,
+   "dur": 4.067
+  },
+  {
+   "texto": "Your score for this stage is zero.",
+   "parrafo": 1,
+   "t0": 7.603,
+   "dur": 1.99
+  },
+  {
+   "texto": "Sorry.",
+   "parrafo": 1,
+   "t0": 10.043,
+   "dur": 0.672
+  },
+  {
+   "texto": "But me?",
+   "parrafo": 2,
+   "t0": 11.165,
+   "dur": 0.563
+  },
+  {
+   "texto": "I'm tiny, and tiny things handle crashes better than big things.",
+   "parrafo": 2,
+   "t0": 12.228,
+   "dur": 4.22
+  },
+  {
+   "texto": "So scientists actually tested it.",
+   "parrafo": 2,
+   "t0": 16.899,
+   "dur": 2.366
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "two.",
+   "inicio": 0.34,
+   "dur": 0.44
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.459,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impact.",
+   "inicio": 1.619,
+   "dur": 0.48
+  },
+  {
+   "palabra": "If",
+   "inicio": 3.086,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.246,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hit",
+   "inicio": 3.367,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.546,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ground",
+   "inicio": 3.666,
+   "dur": 0.24
+  },
+  {
+   "palabra": "at",
+   "inicio": 3.906,
+   "dur": 0.16
+  },
+  {
+   "palabra": "that",
+   "inicio": 4.066,
+   "dur": 0.14
+  },
+  {
+   "palabra": "speed,",
+   "inicio": 4.206,
+   "dur": 0.36
+  },
+  {
+   "palabra": "there",
+   "inicio": 4.906,
+   "dur": 0.14
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.046,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.206,
+   "dur": 0.22
+  },
+  {
+   "palabra": "version",
+   "inicio": 5.426,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.767,
+   "dur": 0.18
+  },
+  {
+   "palabra": "this",
+   "inicio": 5.946,
+   "dur": 0.16
+  },
+  {
+   "palabra": "where",
+   "inicio": 6.107,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 6.286,
+   "dur": 0.14
+  },
+  {
+   "palabra": "walk",
+   "inicio": 6.426,
+   "dur": 0.22
+  },
+  {
+   "palabra": "away.",
+   "inicio": 6.646,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Your",
+   "inicio": 7.603,
+   "dur": 0.16
+  },
+  {
+   "palabra": "score",
+   "inicio": 7.763,
+   "dur": 0.32
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.083,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 8.303,
+   "dur": 0.2
+  },
+  {
+   "palabra": "stage",
+   "inicio": 8.503,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.783,
+   "dur": 0.18
+  },
+  {
+   "palabra": "zero.",
+   "inicio": 8.963,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Sorry.",
+   "inicio": 10.043,
+   "dur": 0.42
+  },
+  {
+   "palabra": "But",
+   "inicio": 11.165,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 11.345,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 12.228,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tiny,",
+   "inicio": 12.448,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.148,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 13.388,
+   "dur": 0.4
+  },
+  {
+   "palabra": "things",
+   "inicio": 13.788,
+   "dur": 0.32
+  },
+  {
+   "palabra": "handle",
+   "inicio": 14.108,
+   "dur": 0.42
+  },
+  {
+   "palabra": "crashes",
+   "inicio": 14.528,
+   "dur": 0.44
+  },
+  {
+   "palabra": "better",
+   "inicio": 14.968,
+   "dur": 0.34
+  },
+  {
+   "palabra": "than",
+   "inicio": 15.308,
+   "dur": 0.24
+  },
+  {
+   "palabra": "big",
+   "inicio": 15.548,
+   "dur": 0.24
+  },
+  {
+   "palabra": "things.",
+   "inicio": 15.788,
+   "dur": 0.36
+  },
+  {
+   "palabra": "So",
+   "inicio": 16.899,
+   "dur": 0.24
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 17.139,
+   "dur": 0.56
+  },
+  {
+   "palabra": "actually",
+   "inicio": 17.699,
+   "dur": 0.76
+  },
+  {
+   "palabra": "tested",
+   "inicio": 18.459,
+   "dur": 0.48
+  },
+  {
+   "palabra": "it.",
+   "inicio": 18.939,
+   "dur": 0.22
+  }
+ ]
+}
