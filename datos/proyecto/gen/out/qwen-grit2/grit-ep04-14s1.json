@@ -1,0 +1,106 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Their rough estimate? Inside those capsules, the spores might last up to about fifteen years in space.",
+ "lineas": [
+  {
+   "texto": "Their rough estimate?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.373
+  },
+  {
+   "texto": "Inside those capsules, the spores might last up to about fifteen years in space.",
+   "parrafo": 0,
+   "t0": 1.873,
+   "dur": 4.765
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Their",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rough",
+   "inicio": 0.2,
+   "dur": 0.4
+  },
+  {
+   "palabra": "estimate?",
+   "inicio": 0.6,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Inside",
+   "inicio": 1.873,
+   "dur": 0.36
+  },
+  {
+   "palabra": "those",
+   "inicio": 2.233,
+   "dur": 0.36
+  },
+  {
+   "palabra": "capsules,",
+   "inicio": 2.593,
+   "dur": 0.58
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.293,
+   "dur": 0.08
+  },
+  {
+   "palabra": "spores",
+   "inicio": 3.373,
+   "dur": 0.38
+  },
+  {
+   "palabra": "might",
+   "inicio": 3.753,
+   "dur": 0.26
+  },
+  {
+   "palabra": "last",
+   "inicio": 4.013,
+   "dur": 0.36
+  },
+  {
+   "palabra": "up",
+   "inicio": 4.373,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.553,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 4.713,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fifteen",
+   "inicio": 4.973,
+   "dur": 0.5
+  },
+  {
+   "palabra": "years",
+   "inicio": 5.473,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.833,
+   "dur": 0.2
+  },
+  {
+   "palabra": "space.",
+   "inicio": 6.033,
+   "dur": 0.28
+  }
+ ]
+}
