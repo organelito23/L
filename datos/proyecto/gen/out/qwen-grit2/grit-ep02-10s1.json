@@ -1,0 +1,105 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Most people black out at around five times Earth's gravity, if it lasts more than a few seconds.",
+ "lineas": [
+  {
+   "texto": "Most people black out at around five times Earth's gravity, if it lasts more than a few seconds.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.185
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Most",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "people",
+   "inicio": 0.28,
+   "dur": 0.3
+  },
+  {
+   "palabra": "black",
+   "inicio": 0.58,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out",
+   "inicio": 0.9,
+   "dur": 0.24
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "around",
+   "inicio": 1.26,
+   "dur": 0.22
+  },
+  {
+   "palabra": "five",
+   "inicio": 1.48,
+   "dur": 0.4
+  },
+  {
+   "palabra": "times",
+   "inicio": 1.88,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Earth's",
+   "inicio": 2.24,
+   "dur": 0.44
+  },
+  {
+   "palabra": "gravity,",
+   "inicio": 2.68,
+   "dur": 0.36
+  },
+  {
+   "palabra": "if",
+   "inicio": 3.26,
+   "dur": 0.12
+  },
+  {
+   "palabra": "it",
+   "inicio": 3.38,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lasts",
+   "inicio": 3.48,
+   "dur": 0.28
+  },
+  {
+   "palabra": "more",
+   "inicio": 3.76,
+   "dur": 0.34
+  },
+  {
+   "palabra": "than",
+   "inicio": 4.1,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.28,
+   "dur": 0.08
+  },
+  {
+   "palabra": "few",
+   "inicio": 4.36,
+   "dur": 0.16
+  },
+  {
+   "palabra": "seconds.",
+   "inicio": 4.52,
+   "dur": 0.32
+  }
+ ]
+}
