@@ -1,0 +1,117 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Then it broke apart. Seven astronauts were lost that morning. This video is not about how they died.",
+ "lineas": [
+  {
+   "texto": "Then it broke apart.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.185
+  },
+  {
+   "texto": "Seven astronauts were lost that morning.",
+   "parrafo": 0,
+   "t0": 1.635,
+   "dur": 2.396
+  },
+  {
+   "texto": "This video is not about how they died.",
+   "parrafo": 0,
+   "t0": 4.481,
+   "dur": 2.359
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Then",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 0.18,
+   "dur": 0.1
+  },
+  {
+   "palabra": "broke",
+   "inicio": 0.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "apart.",
+   "inicio": 0.52,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Seven",
+   "inicio": 1.636,
+   "dur": 0.36
+  },
+  {
+   "palabra": "astronauts",
+   "inicio": 1.995,
+   "dur": 0.6
+  },
+  {
+   "palabra": "were",
+   "inicio": 2.596,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lost",
+   "inicio": 2.856,
+   "dur": 0.3
+  },
+  {
+   "palabra": "that",
+   "inicio": 3.156,
+   "dur": 0.22
+  },
+  {
+   "palabra": "morning.",
+   "inicio": 3.375,
+   "dur": 0.32
+  },
+  {
+   "palabra": "This",
+   "inicio": 4.481,
+   "dur": 0.24
+  },
+  {
+   "palabra": "video",
+   "inicio": 4.721,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.061,
+   "dur": 0.2
+  },
+  {
+   "palabra": "not",
+   "inicio": 5.261,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 5.541,
+   "dur": 0.26
+  },
+  {
+   "palabra": "how",
+   "inicio": 5.801,
+   "dur": 0.26
+  },
+  {
+   "palabra": "they",
+   "inicio": 6.061,
+   "dur": 0.18
+  },
+  {
+   "palabra": "died.",
+   "inicio": 6.241,
+   "dur": 0.26
+  }
+ ]
+}
