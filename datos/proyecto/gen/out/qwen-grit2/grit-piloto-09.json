@@ -1,0 +1,447 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "In 2021, two researchers in the UK, Alejandra Traspas and Mark Burchell, froze tardigrades into their paused state, loaded them into a special gas gun, and fired them into sand. Yes. They shot my relatives out of a gun. For science. Up to about eight hundred and twenty five meters per second, the tardigrades survived. They needed up to a day and a half to wake up, but they woke up. Faster than that? They didn't make it.",
+ "lineas": [
+  {
+   "texto": "In 2021, two researchers in the UK, Alejandra Traspas and Mark Burchell, froze tardigrades into their paused state, loaded them into a special gas gun, and fired them into sand.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 11.94
+  },
+  {
+   "texto": "Yes.",
+   "parrafo": 1,
+   "t0": 12.39,
+   "dur": 0.603
+  },
+  {
+   "texto": "They shot my relatives out of a gun.",
+   "parrafo": 1,
+   "t0": 13.442,
+   "dur": 2.199
+  },
+  {
+   "texto": "For science.",
+   "parrafo": 1,
+   "t0": 16.091,
+   "dur": 1.181
+  },
+  {
+   "texto": "Up to about eight hundred and twenty five meters per second, the tardigrades survived.",
+   "parrafo": 2,
+   "t0": 17.722,
+   "dur": 4.715
+  },
+  {
+   "texto": "They needed up to a day and a half to wake up, but they woke up.",
+   "parrafo": 2,
+   "t0": 22.887,
+   "dur": 3.604
+  },
+  {
+   "texto": "Faster than that?",
+   "parrafo": 3,
+   "t0": 26.94,
+   "dur": 1.236
+  },
+  {
+   "texto": "They didn't make it.",
+   "parrafo": 3,
+   "t0": 28.676,
+   "dur": 1.072
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "In",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "2021,",
+   "inicio": 0.14,
+   "dur": 0.56
+  },
+  {
+   "palabra": "two",
+   "inicio": 1.2,
+   "dur": 0.16
+  },
+  {
+   "palabra": "researchers",
+   "inicio": 1.36,
+   "dur": 0.5
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.86,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.2,
+   "dur": 0.1
+  },
+  {
+   "palabra": "UK,",
+   "inicio": 2.3,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Alejandra",
+   "inicio": 3.06,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Traspas",
+   "inicio": 3.64,
+   "dur": 0.64
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Mark",
+   "inicio": 4.46,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Burchell,",
+   "inicio": 4.72,
+   "dur": 0.58
+  },
+  {
+   "palabra": "froze",
+   "inicio": 5.64,
+   "dur": 0.34
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 5.98,
+   "dur": 0.8
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.78,
+   "dur": 0.22
+  },
+  {
+   "palabra": "their",
+   "inicio": 7.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "paused",
+   "inicio": 7.18,
+   "dur": 0.38
+  },
+  {
+   "palabra": "state,",
+   "inicio": 7.56,
+   "dur": 0.44
+  },
+  {
+   "palabra": "loaded",
+   "inicio": 8.54,
+   "dur": 0.32
+  },
+  {
+   "palabra": "them",
+   "inicio": 8.86,
+   "dur": 0.3
+  },
+  {
+   "palabra": "into",
+   "inicio": 9.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.36,
+   "dur": 0.16
+  },
+  {
+   "palabra": "special",
+   "inicio": 9.52,
+   "dur": 0.3
+  },
+  {
+   "palabra": "gas",
+   "inicio": 9.82,
+   "dur": 0.3
+  },
+  {
+   "palabra": "gun,",
+   "inicio": 10.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.58,
+   "dur": 0.06
+  },
+  {
+   "palabra": "fired",
+   "inicio": 10.64,
+   "dur": 0.32
+  },
+  {
+   "palabra": "them",
+   "inicio": 10.96,
+   "dur": 0.26
+  },
+  {
+   "palabra": "into",
+   "inicio": 11.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 11.38,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Yes.",
+   "inicio": 12.39,
+   "dur": 0.32
+  },
+  {
+   "palabra": "They",
+   "inicio": 13.442,
+   "dur": 0.16
+  },
+  {
+   "palabra": "shot",
+   "inicio": 13.602,
+   "dur": 0.32
+  },
+  {
+   "palabra": "my",
+   "inicio": 13.922,
+   "dur": 0.24
+  },
+  {
+   "palabra": "relatives",
+   "inicio": 14.162,
+   "dur": 0.48
+  },
+  {
+   "palabra": "out",
+   "inicio": 14.642,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.962,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.082,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gun.",
+   "inicio": 15.162,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 16.091,
+   "dur": 0.2
+  },
+  {
+   "palabra": "science.",
+   "inicio": 16.291,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Up",
+   "inicio": 17.722,
+   "dur": 0.16
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.882,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 18.102,
+   "dur": 0.22
+  },
+  {
+   "palabra": "eight",
+   "inicio": 18.322,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 18.582,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 18.882,
+   "dur": 0.18
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 19.062,
+   "dur": 0.22
+  },
+  {
+   "palabra": "five",
+   "inicio": 19.282,
+   "dur": 0.4
+  },
+  {
+   "palabra": "meters",
+   "inicio": 19.682,
+   "dur": 0.32
+  },
+  {
+   "palabra": "per",
+   "inicio": 20.002,
+   "dur": 0.34
+  },
+  {
+   "palabra": "second,",
+   "inicio": 20.342,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.902,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 20.982,
+   "dur": 0.62
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 21.602,
+   "dur": 0.38
+  },
+  {
+   "palabra": "They",
+   "inicio": 22.887,
+   "dur": 0.16
+  },
+  {
+   "palabra": "needed",
+   "inicio": 23.047,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up",
+   "inicio": 23.347,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 23.587,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.767,
+   "dur": 0.14
+  },
+  {
+   "palabra": "day",
+   "inicio": 23.907,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 24.127,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.327,
+   "dur": 0.12
+  },
+  {
+   "palabra": "half",
+   "inicio": 24.447,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 24.667,
+   "dur": 0.2
+  },
+  {
+   "palabra": "wake",
+   "inicio": 24.867,
+   "dur": 0.18
+  },
+  {
+   "palabra": "up,",
+   "inicio": 25.047,
+   "dur": 0.2
+  },
+  {
+   "palabra": "but",
+   "inicio": 25.507,
+   "dur": 0.1
+  },
+  {
+   "palabra": "they",
+   "inicio": 25.607,
+   "dur": 0.2
+  },
+  {
+   "palabra": "woke",
+   "inicio": 25.807,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up.",
+   "inicio": 26.067,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Faster",
+   "inicio": 26.94,
+   "dur": 0.4
+  },
+  {
+   "palabra": "than",
+   "inicio": 27.34,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that?",
+   "inicio": 27.66,
+   "dur": 0.22
+  },
+  {
+   "palabra": "They",
+   "inicio": 28.676,
+   "dur": 0.14
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 28.816,
+   "dur": 0.34
+  },
+  {
+   "palabra": "make",
+   "inicio": 29.156,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it.",
+   "inicio": 29.376,
+   "dur": 0.24
+  }
+ ]
+}
