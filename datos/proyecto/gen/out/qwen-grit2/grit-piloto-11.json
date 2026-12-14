@@ -1,0 +1,245 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage three. The vacuum. Let's say you somehow survived the landing. Now you're on the Moon, with no spacesuit. The first rule of vacuum: do not hold your breath. The air in your lungs would expand and could tear them.",
+ "lineas": [
+  {
+   "texto": "Stage three.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.932
+  },
+  {
+   "texto": "The vacuum.",
+   "parrafo": 0,
+   "t0": 1.382,
+   "dur": 0.911
+  },
+  {
+   "texto": "Let's say you somehow survived the landing.",
+   "parrafo": 1,
+   "t0": 2.743,
+   "dur": 2.462
+  },
+  {
+   "texto": "Now you're on the Moon, with no spacesuit.",
+   "parrafo": 1,
+   "t0": 5.655,
+   "dur": 2.885
+  },
+  {
+   "texto": "The first rule of vacuum: do not hold your breath.",
+   "parrafo": 2,
+   "t0": 8.99,
+   "dur": 2.75
+  },
+  {
+   "texto": "The air in your lungs would expand and could tear them.",
+   "parrafo": 2,
+   "t0": 12.19,
+   "dur": 3.173
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 0.34,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.382,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vacuum.",
+   "inicio": 1.522,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 2.743,
+   "dur": 0.4
+  },
+  {
+   "palabra": "say",
+   "inicio": 3.143,
+   "dur": 0.14
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.283,
+   "dur": 0.18
+  },
+  {
+   "palabra": "somehow",
+   "inicio": 3.463,
+   "dur": 0.38
+  },
+  {
+   "palabra": "survived",
+   "inicio": 3.843,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.243,
+   "dur": 0.32
+  },
+  {
+   "palabra": "landing.",
+   "inicio": 4.563,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Now",
+   "inicio": 5.655,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you're",
+   "inicio": 5.975,
+   "dur": 0.28
+  },
+  {
+   "palabra": "on",
+   "inicio": 6.255,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.355,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Moon,",
+   "inicio": 6.475,
+   "dur": 0.36
+  },
+  {
+   "palabra": "with",
+   "inicio": 7.175,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 7.355,
+   "dur": 0.32
+  },
+  {
+   "palabra": "spacesuit.",
+   "inicio": 7.675,
+   "dur": 0.7
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.99,
+   "dur": 0.12
+  },
+  {
+   "palabra": "first",
+   "inicio": 9.11,
+   "dur": 0.22
+  },
+  {
+   "palabra": "rule",
+   "inicio": 9.33,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.63,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vacuum:",
+   "inicio": 9.75,
+   "dur": 0.38
+  },
+  {
+   "palabra": "do",
+   "inicio": 10.47,
+   "dur": 0.16
+  },
+  {
+   "palabra": "not",
+   "inicio": 10.63,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hold",
+   "inicio": 10.87,
+   "dur": 0.32
+  },
+  {
+   "palabra": "your",
+   "inicio": 11.19,
+   "dur": 0.16
+  },
+  {
+   "palabra": "breath.",
+   "inicio": 11.35,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.19,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air",
+   "inicio": 12.31,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.67,
+   "dur": 0.16
+  },
+  {
+   "palabra": "your",
+   "inicio": 12.83,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lungs",
+   "inicio": 12.95,
+   "dur": 0.3
+  },
+  {
+   "palabra": "would",
+   "inicio": 13.25,
+   "dur": 0.18
+  },
+  {
+   "palabra": "expand",
+   "inicio": 13.43,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.89,
+   "dur": 0.54
+  },
+  {
+   "palabra": "could",
+   "inicio": 14.43,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tear",
+   "inicio": 14.57,
+   "dur": 0.32
+  },
+  {
+   "palabra": "them.",
+   "inicio": 14.89,
+   "dur": 0.26
+  }
+ ]
+}
