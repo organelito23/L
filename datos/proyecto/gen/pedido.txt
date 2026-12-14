@@ -1,3 +1,2 @@
 # una línea por motor: motor: guion1, guion2
-qwen-calena: leyenda-el-cura-sin-cabeza-g, leyenda-el-duende-g, leyenda-el-hombre-caiman-g, leyenda-el-pollo-maligno-g, leyenda-el-sombreron-g, leyenda-juan-machete-g, leyenda-la-candileja-g, leyenda-la-madre-de-agua-g, leyenda-la-muelona-g
-qwen-clon: qps-cafe-g, qps-chicle-g, qps-hielo-g, qps-hueco-negro-g, qps-hueco-tierra-g, qps-humanos-g, qps-meteorito-g, qps-rayo-g, qps-rio-cauca-g, qps-sin-agua-g, qps-sin-dormir-g, qps-sin-luna-g, qps-sin-traje-g, qps-sol-g, qps-tierra-quieta-g, qps-zancudos-g
+qwen-calena: turno-noche-1301-parte2a
