@@ -1,0 +1,186 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "On February first, 2003, the space shuttle Columbia was coming home. It was about sixteen minutes from landing in Florida, flying sixty two kilometers above Texas, at eighteen times the speed of sound.",
+ "lineas": [
+  {
+   "texto": "On February first, 2003, the space shuttle Columbia was coming home.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.477
+  },
+  {
+   "texto": "It was about sixteen minutes from landing in Florida, flying sixty two kilometers above Texas, at eighteen times the speed of sound.",
+   "parrafo": 0,
+   "t0": 5.927,
+   "dur": 7.72
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "On",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "February",
+   "inicio": 0.18,
+   "dur": 0.38
+  },
+  {
+   "palabra": "first,",
+   "inicio": 0.56,
+   "dur": 0.56
+  },
+  {
+   "palabra": "2003,",
+   "inicio": 1.5,
+   "dur": 0.96
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.92,
+   "dur": 0.1
+  },
+  {
+   "palabra": "space",
+   "inicio": 3.02,
+   "dur": 0.26
+  },
+  {
+   "palabra": "shuttle",
+   "inicio": 3.28,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Columbia",
+   "inicio": 3.62,
+   "dur": 0.56
+  },
+  {
+   "palabra": "was",
+   "inicio": 4.18,
+   "dur": 0.38
+  },
+  {
+   "palabra": "coming",
+   "inicio": 4.56,
+   "dur": 0.28
+  },
+  {
+   "palabra": "home.",
+   "inicio": 4.84,
+   "dur": 0.38
+  },
+  {
+   "palabra": "It",
+   "inicio": 5.927,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.067,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 6.227,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sixteen",
+   "inicio": 6.447,
+   "dur": 0.48
+  },
+  {
+   "palabra": "minutes",
+   "inicio": 6.927,
+   "dur": 0.46
+  },
+  {
+   "palabra": "from",
+   "inicio": 7.387,
+   "dur": 0.24
+  },
+  {
+   "palabra": "landing",
+   "inicio": 7.627,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.927,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Florida,",
+   "inicio": 8.107,
+   "dur": 0.38
+  },
+  {
+   "palabra": "flying",
+   "inicio": 8.927,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 9.227,
+   "dur": 0.38
+  },
+  {
+   "palabra": "two",
+   "inicio": 9.607,
+   "dur": 0.34
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 9.947,
+   "dur": 0.44
+  },
+  {
+   "palabra": "above",
+   "inicio": 10.387,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Texas,",
+   "inicio": 10.767,
+   "dur": 0.42
+  },
+  {
+   "palabra": "at",
+   "inicio": 11.567,
+   "dur": 0.18
+  },
+  {
+   "palabra": "eighteen",
+   "inicio": 11.747,
+   "dur": 0.36
+  },
+  {
+   "palabra": "times",
+   "inicio": 12.107,
+   "dur": 0.48
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.587,
+   "dur": 0.2
+  },
+  {
+   "palabra": "speed",
+   "inicio": 12.787,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.007,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sound.",
+   "inicio": 13.147,
+   "dur": 0.3
+  }
+ ]
+}
