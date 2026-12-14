@@ -1,0 +1,143 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "First, meet today's champion. A tiny roundworm, so new to science that it didn't have a name. Now it does. Panagrolaimus kolymaensis.",
+ "lineas": [
+  {
+   "texto": "First, meet today's champion.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.644
+  },
+  {
+   "texto": "A tiny roundworm, so new to science that it didn't have a name.",
+   "parrafo": 0,
+   "t0": 2.094,
+   "dur": 3.906
+  },
+  {
+   "texto": "Now it does.",
+   "parrafo": 0,
+   "t0": 6.45,
+   "dur": 1.198
+  },
+  {
+   "texto": "Panagrolaimus kolymaensis.",
+   "parrafo": 0,
+   "t0": 8.098,
+   "dur": 2.313
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "First,",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "meet",
+   "inicio": 0.48,
+   "dur": 0.12
+  },
+  {
+   "palabra": "today's",
+   "inicio": 0.6,
+   "dur": 0.42
+  },
+  {
+   "palabra": "champion.",
+   "inicio": 1.02,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.094,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 2.234,
+   "dur": 0.36
+  },
+  {
+   "palabra": "roundworm,",
+   "inicio": 2.594,
+   "dur": 0.72
+  },
+  {
+   "palabra": "so",
+   "inicio": 3.614,
+   "dur": 0.32
+  },
+  {
+   "palabra": "new",
+   "inicio": 3.934,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.134,
+   "dur": 0.14
+  },
+  {
+   "palabra": "science",
+   "inicio": 4.274,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that",
+   "inicio": 4.614,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.894,
+   "dur": 0.1
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 4.994,
+   "dur": 0.28
+  },
+  {
+   "palabra": "have",
+   "inicio": 5.274,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.394,
+   "dur": 0.1
+  },
+  {
+   "palabra": "name.",
+   "inicio": 5.494,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Now",
+   "inicio": 6.45,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.77,
+   "dur": 0.2
+  },
+  {
+   "palabra": "does.",
+   "inicio": 6.97,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Panagrolaimus",
+   "inicio": 8.098,
+   "dur": 1.06
+  },
+  {
+   "palabra": "kolymaensis.",
+   "inicio": 9.158,
+   "dur": 1.06
+  }
+ ]
+}
