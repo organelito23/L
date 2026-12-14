@@ -1,0 +1,210 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Next time: could germs have lived on the Moon for two and a half years? A famous NASA story says yes. The truth is more interesting. I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "Next time: could germs have lived on the Moon for two and a half years?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.111
+  },
+  {
+   "texto": "A famous NASA story says yes.",
+   "parrafo": 0,
+   "t0": 4.611,
+   "dur": 2.752
+  },
+  {
+   "texto": "The truth is more interesting.",
+   "parrafo": 0,
+   "t0": 7.813,
+   "dur": 1.72
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 9.983,
+   "dur": 0.779
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 0,
+   "t0": 11.213,
+   "dur": 1.643
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 0,
+   "t0": 13.305,
+   "dur": 0.912
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Next",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "time:",
+   "inicio": 0.32,
+   "dur": 0.42
+  },
+  {
+   "palabra": "could",
+   "inicio": 1.08,
+   "dur": 0.1
+  },
+  {
+   "palabra": "germs",
+   "inicio": 1.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "have",
+   "inicio": 1.54,
+   "dur": 0.28
+  },
+  {
+   "palabra": "lived",
+   "inicio": 1.82,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 2.04,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.24,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Moon",
+   "inicio": 2.34,
+   "dur": 0.22
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.56,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 2.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.04,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.18,
+   "dur": 0.08
+  },
+  {
+   "palabra": "half",
+   "inicio": 3.26,
+   "dur": 0.24
+  },
+  {
+   "palabra": "years?",
+   "inicio": 3.5,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.611,
+   "dur": 0.14
+  },
+  {
+   "palabra": "famous",
+   "inicio": 4.751,
+   "dur": 0.4
+  },
+  {
+   "palabra": "NASA",
+   "inicio": 5.151,
+   "dur": 0.42
+  },
+  {
+   "palabra": "story",
+   "inicio": 5.571,
+   "dur": 0.54
+  },
+  {
+   "palabra": "says",
+   "inicio": 6.111,
+   "dur": 0.4
+  },
+  {
+   "palabra": "yes.",
+   "inicio": 6.511,
+   "dur": 0.46
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.813,
+   "dur": 0.12
+  },
+  {
+   "palabra": "truth",
+   "inicio": 7.933,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.213,
+   "dur": 0.28
+  },
+  {
+   "palabra": "more",
+   "inicio": 8.493,
+   "dur": 0.2
+  },
+  {
+   "palabra": "interesting.",
+   "inicio": 8.693,
+   "dur": 0.4
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 9.983,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 10.203,
+   "dur": 0.4
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 11.213,
+   "dur": 0.34
+  },
+  {
+   "palabra": "not",
+   "inicio": 11.553,
+   "dur": 0.2
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 11.753,
+   "dur": 0.82
+  },
+  {
+   "palabra": "Just",
+   "inicio": 13.305,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 13.545,
+   "dur": 0.3
+  }
+ ]
+}
