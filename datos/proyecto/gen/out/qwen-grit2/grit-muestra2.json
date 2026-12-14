@@ -1,0 +1,162 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi! I'm Grit. I'm a tardigrade, also called a water bear. Yes. They shot my relatives out of a gun. For science! Can you survive that? Hmm. No. No, you can't.",
+ "palabras": [
+  {
+   "palabra": "Hi!",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.03,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.27,
+   "dur": 0.24
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 2.02,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.26,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tardigrade,",
+   "inicio": 2.32,
+   "dur": 0.58
+  },
+  {
+   "palabra": "also",
+   "inicio": 3.3,
+   "dur": 0.32
+  },
+  {
+   "palabra": "called",
+   "inicio": 3.62,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.94,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water",
+   "inicio": 4.08,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bear.",
+   "inicio": 4.34,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Yes.",
+   "inicio": 5.324,
+   "dur": 0.28
+  },
+  {
+   "palabra": "They",
+   "inicio": 6.405,
+   "dur": 0.14
+  },
+  {
+   "palabra": "shot",
+   "inicio": 6.545,
+   "dur": 0.26
+  },
+  {
+   "palabra": "my",
+   "inicio": 6.805,
+   "dur": 0.18
+  },
+  {
+   "palabra": "relatives",
+   "inicio": 6.985,
+   "dur": 0.38
+  },
+  {
+   "palabra": "out",
+   "inicio": 7.365,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.605,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.705,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gun.",
+   "inicio": 7.785,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.715,
+   "dur": 0.18
+  },
+  {
+   "palabra": "science!",
+   "inicio": 8.895,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Can",
+   "inicio": 10.401,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 10.601,
+   "dur": 0.18
+  },
+  {
+   "palabra": "survive",
+   "inicio": 10.781,
+   "dur": 0.44
+  },
+  {
+   "palabra": "that?",
+   "inicio": 11.221,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Hmm.",
+   "inicio": 12.615,
+   "dur": 0.24
+  },
+  {
+   "palabra": "No.",
+   "inicio": 13.453,
+   "dur": 0.36
+  },
+  {
+   "palabra": "No,",
+   "inicio": 14.434,
+   "dur": 0.36
+  },
+  {
+   "palabra": "you",
+   "inicio": 15.074,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can't.",
+   "inicio": 15.214,
+   "dur": 0.48
+  }
+ ]
+}
