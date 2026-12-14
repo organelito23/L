@@ -94,9 +94,14 @@ if motor.startswith("qwen"):
     m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.bfloat16)
 audio, palabras, t0, SR, info = [], [], 0.0, None, []
 for li, l in enumerate(lineas):
-    torch.manual_seed(SEMILLA)
-    w, sr = m.generate_voice_clone(text=l, language=LANG, ref_audio=ref, ref_text=ref_txt, max_new_tokens=700)
-    x = np.asarray(w[0], dtype="float32")
+    nw = len(l.split())
+    lim = int(min(700, 12 * (0.75 * nw + 2.5)))  # tope de tokens segun palabras, evita que se desboque
+    for intento in range(3):
+        torch.manual_seed(SEMILLA + intento)
+        w, sr = m.generate_voice_clone(text=l, language=LANG, ref_audio=ref, ref_text=ref_txt, max_new_tokens=lim)
+        x = np.asarray(w[0], dtype="float32")
+        if len(x) / sr < 0.62 * nw + 2.0: break
+        print(f"{guion} {li + 1}: muy largo ({len(x) / sr:.1f} s), reintento", flush=True)
     SR = sr
     # recorta silencio de las puntas
     nz = np.where(np.abs(x) > 0.01)[0]
