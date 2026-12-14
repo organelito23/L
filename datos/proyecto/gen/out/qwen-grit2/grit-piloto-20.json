@@ -1,0 +1,396 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "To wake up from the tun, we need liquid water. The Moon doesn't have puddles. Without water, a paused tardigrade stays paused. So the best case is not a colony of water bears walking on the Moon. The best case is a few tiny sleeping barrels, waiting for someone to bring them a drop of water. That's the real story. Less dramatic than the headlines, but way more interesting.",
+ "lineas": [
+  {
+   "texto": "To wake up from the tun, we need liquid water.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.793
+  },
+  {
+   "texto": "The Moon doesn't have puddles.",
+   "parrafo": 0,
+   "t0": 3.243,
+   "dur": 1.635
+  },
+  {
+   "texto": "Without water, a paused tardigrade stays paused.",
+   "parrafo": 0,
+   "t0": 5.328,
+   "dur": 3.504
+  },
+  {
+   "texto": "So the best case is not a colony of water bears walking on the Moon.",
+   "parrafo": 1,
+   "t0": 9.281,
+   "dur": 3.674
+  },
+  {
+   "texto": "The best case is a few tiny sleeping barrels, waiting for someone to bring them a drop of water.",
+   "parrafo": 1,
+   "t0": 13.405,
+   "dur": 4.409
+  },
+  {
+   "texto": "That's the real story.",
+   "parrafo": 2,
+   "t0": 18.263,
+   "dur": 1.243
+  },
+  {
+   "texto": "Less dramatic than the headlines, but way more interesting.",
+   "parrafo": 2,
+   "t0": 19.957,
+   "dur": 3.462
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "To",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wake",
+   "inicio": 0.14,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up",
+   "inicio": 0.36,
+   "dur": 0.18
+  },
+  {
+   "palabra": "from",
+   "inicio": 0.54,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.7,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tun,",
+   "inicio": 0.84,
+   "dur": 0.28
+  },
+  {
+   "palabra": "we",
+   "inicio": 1.36,
+   "dur": 0.16
+  },
+  {
+   "palabra": "need",
+   "inicio": 1.52,
+   "dur": 0.22
+  },
+  {
+   "palabra": "liquid",
+   "inicio": 1.74,
+   "dur": 0.32
+  },
+  {
+   "palabra": "water.",
+   "inicio": 2.06,
+   "dur": 0.44
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.243,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Moon",
+   "inicio": 3.343,
+   "dur": 0.22
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 3.563,
+   "dur": 0.4
+  },
+  {
+   "palabra": "have",
+   "inicio": 3.963,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puddles.",
+   "inicio": 4.083,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Without",
+   "inicio": 5.328,
+   "dur": 0.3
+  },
+  {
+   "palabra": "water,",
+   "inicio": 5.628,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.368,
+   "dur": 0.1
+  },
+  {
+   "palabra": "paused",
+   "inicio": 6.468,
+   "dur": 0.44
+  },
+  {
+   "palabra": "tardigrade",
+   "inicio": 6.908,
+   "dur": 0.74
+  },
+  {
+   "palabra": "stays",
+   "inicio": 7.648,
+   "dur": 0.38
+  },
+  {
+   "palabra": "paused.",
+   "inicio": 8.028,
+   "dur": 0.48
+  },
+  {
+   "palabra": "So",
+   "inicio": 9.281,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.481,
+   "dur": 0.18
+  },
+  {
+   "palabra": "best",
+   "inicio": 9.661,
+   "dur": 0.2
+  },
+  {
+   "palabra": "case",
+   "inicio": 9.861,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 10.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "not",
+   "inicio": 10.321,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.501,
+   "dur": 0.12
+  },
+  {
+   "palabra": "colony",
+   "inicio": 10.621,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.961,
+   "dur": 0.2
+  },
+  {
+   "palabra": "water",
+   "inicio": 11.161,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bears",
+   "inicio": 11.421,
+   "dur": 0.32
+  },
+  {
+   "palabra": "walking",
+   "inicio": 11.741,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on",
+   "inicio": 12.101,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.321,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Moon.",
+   "inicio": 12.421,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.405,
+   "dur": 0.12
+  },
+  {
+   "palabra": "best",
+   "inicio": 13.525,
+   "dur": 0.28
+  },
+  {
+   "palabra": "case",
+   "inicio": 13.805,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.045,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.285,
+   "dur": 0.12
+  },
+  {
+   "palabra": "few",
+   "inicio": 14.405,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 14.585,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sleeping",
+   "inicio": 14.965,
+   "dur": 0.36
+  },
+  {
+   "palabra": "barrels,",
+   "inicio": 15.325,
+   "dur": 0.4
+  },
+  {
+   "palabra": "waiting",
+   "inicio": 15.865,
+   "dur": 0.16
+  },
+  {
+   "palabra": "for",
+   "inicio": 16.025,
+   "dur": 0.18
+  },
+  {
+   "palabra": "someone",
+   "inicio": 16.205,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.465,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bring",
+   "inicio": 16.605,
+   "dur": 0.16
+  },
+  {
+   "palabra": "them",
+   "inicio": 16.765,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.905,
+   "dur": 0.08
+  },
+  {
+   "palabra": "drop",
+   "inicio": 16.985,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 17.185,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water.",
+   "inicio": 17.345,
+   "dur": 0.22
+  },
+  {
+   "palabra": "That's",
+   "inicio": 18.263,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.583,
+   "dur": 0.1
+  },
+  {
+   "palabra": "real",
+   "inicio": 18.683,
+   "dur": 0.22
+  },
+  {
+   "palabra": "story.",
+   "inicio": 18.903,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Less",
+   "inicio": 19.957,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dramatic",
+   "inicio": 20.217,
+   "dur": 0.46
+  },
+  {
+   "palabra": "than",
+   "inicio": 20.677,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.057,
+   "dur": 0.12
+  },
+  {
+   "palabra": "headlines,",
+   "inicio": 21.177,
+   "dur": 0.4
+  },
+  {
+   "palabra": "but",
+   "inicio": 21.917,
+   "dur": 0.12
+  },
+  {
+   "palabra": "way",
+   "inicio": 22.037,
+   "dur": 0.32
+  },
+  {
+   "palabra": "more",
+   "inicio": 22.357,
+   "dur": 0.24
+  },
+  {
+   "palabra": "interesting.",
+   "inicio": 22.597,
+   "dur": 0.5
+  }
+ ]
+}
