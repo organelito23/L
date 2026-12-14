@@ -1,0 +1,113 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage four. Radiation. Up there, there's also radiation from space. Fast particles that tear through cells.",
+ "lineas": [
+  {
+   "texto": "Stage four.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.869
+  },
+  {
+   "texto": "Radiation.",
+   "parrafo": 0,
+   "t0": 1.319,
+   "dur": 1.178
+  },
+  {
+   "texto": "Up there, there's also radiation from space.",
+   "parrafo": 0,
+   "t0": 2.947,
+   "dur": 3.015
+  },
+  {
+   "texto": "Fast particles that tear through cells.",
+   "parrafo": 0,
+   "t0": 6.412,
+   "dur": 2.322
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four.",
+   "inicio": 0.3,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Radiation.",
+   "inicio": 1.319,
+   "dur": 0.8
+  },
+  {
+   "palabra": "Up",
+   "inicio": 2.947,
+   "dur": 0.16
+  },
+  {
+   "palabra": "there,",
+   "inicio": 3.107,
+   "dur": 0.34
+  },
+  {
+   "palabra": "there's",
+   "inicio": 3.867,
+   "dur": 0.28
+  },
+  {
+   "palabra": "also",
+   "inicio": 4.147,
+   "dur": 0.24
+  },
+  {
+   "palabra": "radiation",
+   "inicio": 4.387,
+   "dur": 0.52
+  },
+  {
+   "palabra": "from",
+   "inicio": 4.907,
+   "dur": 0.36
+  },
+  {
+   "palabra": "space.",
+   "inicio": 5.267,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Fast",
+   "inicio": 6.412,
+   "dur": 0.34
+  },
+  {
+   "palabra": "particles",
+   "inicio": 6.752,
+   "dur": 0.48
+  },
+  {
+   "palabra": "that",
+   "inicio": 7.232,
+   "dur": 0.36
+  },
+  {
+   "palabra": "tear",
+   "inicio": 7.592,
+   "dur": 0.26
+  },
+  {
+   "palabra": "through",
+   "inicio": 7.852,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cells.",
+   "inicio": 8.052,
+   "dur": 0.36
+  }
+ ]
+}
