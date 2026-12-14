@@ -1,0 +1,267 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "On April eleventh, 2019, a little spacecraft was falling toward the Moon. Its engine had cut out. Seconds later... it hit. Inside it were thousands of tiny passengers. My cousins! Hi! I'm Grit. I'm a tardigrade, also called a water bear. Today's question: what would happen if YOU crash-landed on the Moon?",
+ "palabras": [
+  {
+   "palabra": "On",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "April",
+   "inicio": 0.18,
+   "dur": 0.32
+  },
+  {
+   "palabra": "eleventh,",
+   "inicio": 0.5,
+   "dur": 0.54
+  },
+  {
+   "palabra": "2019,",
+   "inicio": 1.18,
+   "dur": 0.84
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.52,
+   "dur": 0.14
+  },
+  {
+   "palabra": "little",
+   "inicio": 2.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "spacecraft",
+   "inicio": 2.84,
+   "dur": 0.52
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.36,
+   "dur": 0.32
+  },
+  {
+   "palabra": "falling",
+   "inicio": 3.68,
+   "dur": 0.3
+  },
+  {
+   "palabra": "toward",
+   "inicio": 3.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Moon.",
+   "inicio": 4.4,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Its",
+   "inicio": 5.316,
+   "dur": 0.16
+  },
+  {
+   "palabra": "engine",
+   "inicio": 5.476,
+   "dur": 0.42
+  },
+  {
+   "palabra": "had",
+   "inicio": 5.896,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cut",
+   "inicio": 6.096,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.316,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Seconds",
+   "inicio": 7.137,
+   "dur": 0.58
+  },
+  {
+   "palabra": "later...",
+   "inicio": 7.717,
+   "dur": 0.7
+  },
+  {
+   "palabra": "it",
+   "inicio": 8.417,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hit.",
+   "inicio": 8.537,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Inside",
+   "inicio": 9.429,
+   "dur": 0.5
+  },
+  {
+   "palabra": "it",
+   "inicio": 9.929,
+   "dur": 0.3
+  },
+  {
+   "palabra": "were",
+   "inicio": 10.229,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thousands",
+   "inicio": 10.449,
+   "dur": 0.52
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.969,
+   "dur": 0.28
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 11.249,
+   "dur": 0.3
+  },
+  {
+   "palabra": "passengers.",
+   "inicio": 11.549,
+   "dur": 0.54
+  },
+  {
+   "palabra": "My",
+   "inicio": 12.985,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cousins!",
+   "inicio": 13.185,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Hi!",
+   "inicio": 14.382,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 15.396,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 15.636,
+   "dur": 0.24
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 16.386,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.626,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tardigrade,",
+   "inicio": 16.686,
+   "dur": 0.58
+  },
+  {
+   "palabra": "also",
+   "inicio": 17.666,
+   "dur": 0.32
+  },
+  {
+   "palabra": "called",
+   "inicio": 17.986,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.306,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water",
+   "inicio": 18.446,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bear.",
+   "inicio": 18.706,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 19.69,
+   "dur": 0.42
+  },
+  {
+   "palabra": "question:",
+   "inicio": 20.11,
+   "dur": 0.28
+  },
+  {
+   "palabra": "what",
+   "inicio": 20.87,
+   "dur": 0.22
+  },
+  {
+   "palabra": "would",
+   "inicio": 21.09,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happen",
+   "inicio": 21.23,
+   "dur": 0.36
+  },
+  {
+   "palabra": "if",
+   "inicio": 21.59,
+   "dur": 0.22
+  },
+  {
+   "palabra": "YOU",
+   "inicio": 21.81,
+   "dur": 0.12
+  },
+  {
+   "palabra": "crash-landed",
+   "inicio": 21.975,
+   "dur": 0.405
+  },
+  {
+   "palabra": "on",
+   "inicio": 22.83,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.95,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Moon?",
+   "inicio": 23.05,
+   "dur": 0.24
+  }
+ ]
+}
