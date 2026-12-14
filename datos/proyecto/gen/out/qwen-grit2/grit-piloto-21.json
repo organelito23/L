@@ -1,0 +1,174 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm Grit. I'm not indestructible. Just nearly. Next time: what would happen if you fell into a black hole. I'll be watching from a very safe distance.",
+ "lineas": [
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.714
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 0,
+   "t0": 1.164,
+   "dur": 1.643
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 0,
+   "t0": 3.257,
+   "dur": 0.912
+  },
+  {
+   "texto": "Next time: what would happen if you fell into a black hole.",
+   "parrafo": 1,
+   "t0": 4.619,
+   "dur": 3.258
+  },
+  {
+   "texto": "I'll be watching from a very safe distance.",
+   "parrafo": 1,
+   "t0": 8.327,
+   "dur": 2.579
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 0.2,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.164,
+   "dur": 0.34
+  },
+  {
+   "palabra": "not",
+   "inicio": 1.504,
+   "dur": 0.2
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 1.704,
+   "dur": 0.82
+  },
+  {
+   "palabra": "Just",
+   "inicio": 3.257,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 3.497,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Next",
+   "inicio": 4.619,
+   "dur": 0.34
+  },
+  {
+   "palabra": "time:",
+   "inicio": 4.959,
+   "dur": 0.4
+  },
+  {
+   "palabra": "what",
+   "inicio": 5.659,
+   "dur": 0.14
+  },
+  {
+   "palabra": "would",
+   "inicio": 5.799,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happen",
+   "inicio": 5.939,
+   "dur": 0.26
+  },
+  {
+   "palabra": "if",
+   "inicio": 6.199,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 6.399,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fell",
+   "inicio": 6.539,
+   "dur": 0.2
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.739,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.939,
+   "dur": 0.16
+  },
+  {
+   "palabra": "black",
+   "inicio": 7.099,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hole.",
+   "inicio": 7.279,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'll",
+   "inicio": 8.327,
+   "dur": 0.18
+  },
+  {
+   "palabra": "be",
+   "inicio": 8.507,
+   "dur": 0.12
+  },
+  {
+   "palabra": "watching",
+   "inicio": 8.627,
+   "dur": 0.3
+  },
+  {
+   "palabra": "from",
+   "inicio": 8.927,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.167,
+   "dur": 0.16
+  },
+  {
+   "palabra": "very",
+   "inicio": 9.327,
+   "dur": 0.36
+  },
+  {
+   "palabra": "safe",
+   "inicio": 9.687,
+   "dur": 0.32
+  },
+  {
+   "palabra": "distance.",
+   "inicio": 10.007,
+   "dur": 0.46
+  }
+ ]
+}
