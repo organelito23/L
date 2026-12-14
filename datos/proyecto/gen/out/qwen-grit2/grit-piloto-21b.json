@@ -1,0 +1,210 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm Grit. I'm not indestructible. Just nearly. Next time: a space shuttle broke apart at the edge of space, and something on board came home alive. It wasn't me. It was a worm.",
+ "lineas": [
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.852
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 0,
+   "t0": 1.302,
+   "dur": 1.522
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 0,
+   "t0": 3.274,
+   "dur": 1.137
+  },
+  {
+   "texto": "Next time: a space shuttle broke apart at the edge of space, and something on board came home alive.",
+   "parrafo": 1,
+   "t0": 4.861,
+   "dur": 5.801
+  },
+  {
+   "texto": "It wasn't me.",
+   "parrafo": 1,
+   "t0": 11.111,
+   "dur": 0.825
+  },
+  {
+   "texto": "It was a worm.",
+   "parrafo": 1,
+   "t0": 12.386,
+   "dur": 0.917
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 0.26,
+   "dur": 0.42
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.302,
+   "dur": 0.24
+  },
+  {
+   "palabra": "not",
+   "inicio": 1.542,
+   "dur": 0.18
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 1.722,
+   "dur": 0.86
+  },
+  {
+   "palabra": "Just",
+   "inicio": 3.274,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 3.494,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Next",
+   "inicio": 4.861,
+   "dur": 0.28
+  },
+  {
+   "palabra": "time:",
+   "inicio": 5.141,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.841,
+   "dur": 0.1
+  },
+  {
+   "palabra": "space",
+   "inicio": 5.941,
+   "dur": 0.26
+  },
+  {
+   "palabra": "shuttle",
+   "inicio": 6.201,
+   "dur": 0.36
+  },
+  {
+   "palabra": "broke",
+   "inicio": 6.561,
+   "dur": 0.3
+  },
+  {
+   "palabra": "apart",
+   "inicio": 6.861,
+   "dur": 0.36
+  },
+  {
+   "palabra": "at",
+   "inicio": 7.221,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.421,
+   "dur": 0.14
+  },
+  {
+   "palabra": "edge",
+   "inicio": 7.561,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.801,
+   "dur": 0.1
+  },
+  {
+   "palabra": "space,",
+   "inicio": 7.901,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.401,
+   "dur": 0.3
+  },
+  {
+   "palabra": "something",
+   "inicio": 8.701,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 9.021,
+   "dur": 0.26
+  },
+  {
+   "palabra": "board",
+   "inicio": 9.281,
+   "dur": 0.2
+  },
+  {
+   "palabra": "came",
+   "inicio": 9.481,
+   "dur": 0.28
+  },
+  {
+   "palabra": "home",
+   "inicio": 9.761,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 10.001,
+   "dur": 0.36
+  },
+  {
+   "palabra": "It",
+   "inicio": 11.111,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wasn't",
+   "inicio": 11.251,
+   "dur": 0.34
+  },
+  {
+   "palabra": "me.",
+   "inicio": 11.591,
+   "dur": 0.14
+  },
+  {
+   "palabra": "It",
+   "inicio": 12.386,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 12.546,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.666,
+   "dur": 0.12
+  },
+  {
+   "palabra": "worm.",
+   "inicio": 12.786,
+   "dur": 0.24
+  }
+ ]
+}
