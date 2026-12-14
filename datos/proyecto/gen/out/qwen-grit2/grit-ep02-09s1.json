@@ -1,0 +1,142 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The fall. At first, the pieces were still moving thousands of meters per second. Then the air got thicker, and slowed them down.",
+ "lineas": [
+  {
+   "texto": "The fall.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.885
+  },
+  {
+   "texto": "At first, the pieces were still moving thousands of meters per second.",
+   "parrafo": 0,
+   "t0": 1.335,
+   "dur": 4.222
+  },
+  {
+   "texto": "Then the air got thicker, and slowed them down.",
+   "parrafo": 0,
+   "t0": 6.007,
+   "dur": 2.568
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 0.16,
+   "dur": 0.34
+  },
+  {
+   "palabra": "At",
+   "inicio": 1.335,
+   "dur": 0.2
+  },
+  {
+   "palabra": "first,",
+   "inicio": 1.535,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.175,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pieces",
+   "inicio": 2.255,
+   "dur": 0.32
+  },
+  {
+   "palabra": "were",
+   "inicio": 2.575,
+   "dur": 0.22
+  },
+  {
+   "palabra": "still",
+   "inicio": 2.795,
+   "dur": 0.24
+  },
+  {
+   "palabra": "moving",
+   "inicio": 3.035,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thousands",
+   "inicio": 3.335,
+   "dur": 0.58
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.915,
+   "dur": 0.28
+  },
+  {
+   "palabra": "meters",
+   "inicio": 4.195,
+   "dur": 0.24
+  },
+  {
+   "palabra": "per",
+   "inicio": 4.435,
+   "dur": 0.38
+  },
+  {
+   "palabra": "second.",
+   "inicio": 4.815,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Then",
+   "inicio": 6.007,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.187,
+   "dur": 0.16
+  },
+  {
+   "palabra": "air",
+   "inicio": 6.347,
+   "dur": 0.22
+  },
+  {
+   "palabra": "got",
+   "inicio": 6.567,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thicker,",
+   "inicio": 6.767,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.447,
+   "dur": 0.06
+  },
+  {
+   "palabra": "slowed",
+   "inicio": 7.487,
+   "dur": 0.28
+  },
+  {
+   "palabra": "them",
+   "inicio": 7.767,
+   "dur": 0.24
+  },
+  {
+   "palabra": "down.",
+   "inicio": 8.007,
+   "dur": 0.28
+  }
+ ]
+}
