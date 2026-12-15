@@ -1,0 +1,372 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Her two friends that day were also doctors. That turned out to matter a lot. Stage one. The fall. Near a waterfall, she lost control and went head first onto the ice of a frozen stream. She landed on her back, and the ice broke under her. The ice was about twenty centimeters thick. She went through it, into the freezing water below.",
+ "lineas": [
+  {
+   "texto": "Her two friends that day were also doctors.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.691
+  },
+  {
+   "texto": "That turned out to matter a lot.",
+   "parrafo": 0,
+   "t0": 3.141,
+   "dur": 1.563
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 5.154,
+   "dur": 0.829
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 1,
+   "t0": 6.433,
+   "dur": 0.884
+  },
+  {
+   "texto": "Near a waterfall, she lost control and went head first onto the ice of a frozen stream.",
+   "parrafo": 1,
+   "t0": 7.767,
+   "dur": 4.875
+  },
+  {
+   "texto": "She landed on her back, and the ice broke under her.",
+   "parrafo": 1,
+   "t0": 13.092,
+   "dur": 2.749
+  },
+  {
+   "texto": "The ice was about twenty centimeters thick.",
+   "parrafo": 1,
+   "t0": 16.291,
+   "dur": 2.214
+  },
+  {
+   "texto": "She went through it, into the freezing water below.",
+   "parrafo": 1,
+   "t0": 18.955,
+   "dur": 2.91
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Her",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "two",
+   "inicio": 0.14,
+   "dur": 0.24
+  },
+  {
+   "palabra": "friends",
+   "inicio": 0.38,
+   "dur": 0.36
+  },
+  {
+   "palabra": "that",
+   "inicio": 0.74,
+   "dur": 0.24
+  },
+  {
+   "palabra": "day",
+   "inicio": 0.98,
+   "dur": 0.26
+  },
+  {
+   "palabra": "were",
+   "inicio": 1.24,
+   "dur": 0.18
+  },
+  {
+   "palabra": "also",
+   "inicio": 1.42,
+   "dur": 0.4
+  },
+  {
+   "palabra": "doctors.",
+   "inicio": 1.82,
+   "dur": 0.42
+  },
+  {
+   "palabra": "That",
+   "inicio": 3.141,
+   "dur": 0.16
+  },
+  {
+   "palabra": "turned",
+   "inicio": 3.301,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out",
+   "inicio": 3.561,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.761,
+   "dur": 0.14
+  },
+  {
+   "palabra": "matter",
+   "inicio": 3.901,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.081,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lot.",
+   "inicio": 4.261,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 5.154,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 5.454,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.433,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 6.593,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Near",
+   "inicio": 7.794,
+   "dur": 0.244
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.065,
+   "dur": 0.244
+  },
+  {
+   "palabra": "waterfall,",
+   "inicio": 8.336,
+   "dur": 0.244
+  },
+  {
+   "palabra": "she",
+   "inicio": 8.607,
+   "dur": 0.244
+  },
+  {
+   "palabra": "lost",
+   "inicio": 8.878,
+   "dur": 0.244
+  },
+  {
+   "palabra": "control",
+   "inicio": 9.149,
+   "dur": 0.244
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.419,
+   "dur": 0.244
+  },
+  {
+   "palabra": "went",
+   "inicio": 9.69,
+   "dur": 0.244
+  },
+  {
+   "palabra": "head",
+   "inicio": 9.961,
+   "dur": 0.244
+  },
+  {
+   "palabra": "first",
+   "inicio": 10.232,
+   "dur": 0.244
+  },
+  {
+   "palabra": "onto",
+   "inicio": 10.503,
+   "dur": 0.244
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.774,
+   "dur": 0.244
+  },
+  {
+   "palabra": "ice",
+   "inicio": 11.044,
+   "dur": 0.244
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.315,
+   "dur": 0.244
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.586,
+   "dur": 0.244
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 11.857,
+   "dur": 0.244
+  },
+  {
+   "palabra": "stream.",
+   "inicio": 12.128,
+   "dur": 0.244
+  },
+  {
+   "palabra": "She",
+   "inicio": 13.092,
+   "dur": 0.2
+  },
+  {
+   "palabra": "landed",
+   "inicio": 13.292,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on",
+   "inicio": 13.652,
+   "dur": 0.22
+  },
+  {
+   "palabra": "her",
+   "inicio": 13.872,
+   "dur": 0.12
+  },
+  {
+   "palabra": "back,",
+   "inicio": 13.992,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.472,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.532,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ice",
+   "inicio": 14.652,
+   "dur": 0.26
+  },
+  {
+   "palabra": "broke",
+   "inicio": 14.912,
+   "dur": 0.28
+  },
+  {
+   "palabra": "under",
+   "inicio": 15.192,
+   "dur": 0.26
+  },
+  {
+   "palabra": "her.",
+   "inicio": 15.452,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.291,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ice",
+   "inicio": 16.411,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 16.691,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 16.951,
+   "dur": 0.18
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 17.131,
+   "dur": 0.36
+  },
+  {
+   "palabra": "centimeters",
+   "inicio": 17.491,
+   "dur": 0.42
+  },
+  {
+   "palabra": "thick.",
+   "inicio": 17.911,
+   "dur": 0.38
+  },
+  {
+   "palabra": "She",
+   "inicio": 18.955,
+   "dur": 0.22
+  },
+  {
+   "palabra": "went",
+   "inicio": 19.175,
+   "dur": 0.22
+  },
+  {
+   "palabra": "through",
+   "inicio": 19.395,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it,",
+   "inicio": 19.675,
+   "dur": 0.24
+  },
+  {
+   "palabra": "into",
+   "inicio": 20.135,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.315,
+   "dur": 0.14
+  },
+  {
+   "palabra": "freezing",
+   "inicio": 20.455,
+   "dur": 0.4
+  },
+  {
+   "palabra": "water",
+   "inicio": 20.855,
+   "dur": 0.36
+  },
+  {
+   "palabra": "below.",
+   "inicio": 21.215,
+   "dur": 0.34
+  }
+ ]
+}
