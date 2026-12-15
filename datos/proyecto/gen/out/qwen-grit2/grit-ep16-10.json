@@ -1,0 +1,322 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage three. The step. After about an hour and a half, the balloon reached thirty one kilometers. He waited, while the balloon drifted into the right spot. Below him, the desert looked tiny. Above him, the sky was dark, like midnight. He said, Lord, take care of me now. And he stepped off.",
+ "lineas": [
+  {
+   "texto": "Stage three.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.875
+  },
+  {
+   "texto": "The step.",
+   "parrafo": 0,
+   "t0": 1.325,
+   "dur": 0.544
+  },
+  {
+   "texto": "After about an hour and a half, the balloon reached thirty one kilometers.",
+   "parrafo": 0,
+   "t0": 2.318,
+   "dur": 4.701
+  },
+  {
+   "texto": "He waited, while the balloon drifted into the right spot.",
+   "parrafo": 0,
+   "t0": 7.469,
+   "dur": 3.196
+  },
+  {
+   "texto": "Below him, the desert looked tiny.",
+   "parrafo": 0,
+   "t0": 11.116,
+   "dur": 3.015
+  },
+  {
+   "texto": "Above him, the sky was dark, like midnight.",
+   "parrafo": 0,
+   "t0": 14.581,
+   "dur": 2.813
+  },
+  {
+   "texto": "He said, Lord, take care of me now.",
+   "parrafo": 0,
+   "t0": 17.844,
+   "dur": 2.952
+  },
+  {
+   "texto": "And he stepped off.",
+   "parrafo": 0,
+   "t0": 21.246,
+   "dur": 1.048
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 0.34,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.325,
+   "dur": 0.14
+  },
+  {
+   "palabra": "step.",
+   "inicio": 1.465,
+   "dur": 0.24
+  },
+  {
+   "palabra": "After",
+   "inicio": 2.318,
+   "dur": 0.32
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.638,
+   "dur": 0.28
+  },
+  {
+   "palabra": "an",
+   "inicio": 2.918,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hour",
+   "inicio": 3.138,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.438,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.658,
+   "dur": 0.08
+  },
+  {
+   "palabra": "half,",
+   "inicio": 3.738,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.378,
+   "dur": 0.22
+  },
+  {
+   "palabra": "balloon",
+   "inicio": 4.598,
+   "dur": 0.32
+  },
+  {
+   "palabra": "reached",
+   "inicio": 4.918,
+   "dur": 0.38
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 5.298,
+   "dur": 0.38
+  },
+  {
+   "palabra": "one",
+   "inicio": 5.678,
+   "dur": 0.34
+  },
+  {
+   "palabra": "kilometers.",
+   "inicio": 6.018,
+   "dur": 0.54
+  },
+  {
+   "palabra": "He",
+   "inicio": 7.469,
+   "dur": 0.16
+  },
+  {
+   "palabra": "waited,",
+   "inicio": 7.629,
+   "dur": 0.36
+  },
+  {
+   "palabra": "while",
+   "inicio": 8.229,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.369,
+   "dur": 0.12
+  },
+  {
+   "palabra": "balloon",
+   "inicio": 8.489,
+   "dur": 0.32
+  },
+  {
+   "palabra": "drifted",
+   "inicio": 8.809,
+   "dur": 0.66
+  },
+  {
+   "palabra": "into",
+   "inicio": 9.469,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.669,
+   "dur": 0.16
+  },
+  {
+   "palabra": "right",
+   "inicio": 9.829,
+   "dur": 0.2
+  },
+  {
+   "palabra": "spot.",
+   "inicio": 10.029,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Below",
+   "inicio": 11.116,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him,",
+   "inicio": 11.396,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.036,
+   "dur": 0.08
+  },
+  {
+   "palabra": "desert",
+   "inicio": 12.116,
+   "dur": 0.44
+  },
+  {
+   "palabra": "looked",
+   "inicio": 12.556,
+   "dur": 0.44
+  },
+  {
+   "palabra": "tiny.",
+   "inicio": 12.996,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Above",
+   "inicio": 14.581,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him,",
+   "inicio": 14.841,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.321,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sky",
+   "inicio": 15.421,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 15.661,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dark,",
+   "inicio": 15.901,
+   "dur": 0.32
+  },
+  {
+   "palabra": "like",
+   "inicio": 16.481,
+   "dur": 0.2
+  },
+  {
+   "palabra": "midnight.",
+   "inicio": 16.681,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 17.844,
+   "dur": 0.14
+  },
+  {
+   "palabra": "said,",
+   "inicio": 17.984,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Lord,",
+   "inicio": 18.584,
+   "dur": 0.46
+  },
+  {
+   "palabra": "take",
+   "inicio": 19.344,
+   "dur": 0.18
+  },
+  {
+   "palabra": "care",
+   "inicio": 19.524,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 19.784,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me",
+   "inicio": 19.944,
+   "dur": 0.16
+  },
+  {
+   "palabra": "now.",
+   "inicio": 20.104,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 21.246,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he",
+   "inicio": 21.386,
+   "dur": 0.12
+  },
+  {
+   "palabra": "stepped",
+   "inicio": 21.506,
+   "dur": 0.28
+  },
+  {
+   "palabra": "off.",
+   "inicio": 21.786,
+   "dur": 0.36
+  }
+ ]
+}
