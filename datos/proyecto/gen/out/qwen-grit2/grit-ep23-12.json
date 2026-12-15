@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Green. Stage four. The thin air. Five kilometers up, there's only about half as much air in every breath. Your brain is the first thing that notices. At that height, without extra oxygen, a person sitting still has maybe twenty to thirty minutes before they can't think clearly. The captain wasn't sitting still. He was outside the plane, in a storm of wind, pinned against the metal.",
+ "lineas": [
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 1.151,
+   "dur": 0.869
+  },
+  {
+   "texto": "The thin air.",
+   "parrafo": 1,
+   "t0": 2.471,
+   "dur": 1.093
+  },
+  {
+   "texto": "Five kilometers up, there's only about half as much air in every breath.",
+   "parrafo": 1,
+   "t0": 4.014,
+   "dur": 4.77
+  },
+  {
+   "texto": "Your brain is the first thing that notices.",
+   "parrafo": 1,
+   "t0": 9.233,
+   "dur": 2.633
+  },
+  {
+   "texto": "At that height, without extra oxygen, a person sitting still has maybe twenty to thirty minutes before they can't think clearly.",
+   "parrafo": 1,
+   "t0": 12.316,
+   "dur": 7.373
+  },
+  {
+   "texto": "The captain wasn't sitting still.",
+   "parrafo": 1,
+   "t0": 20.139,
+   "dur": 1.826
+  },
+  {
+   "texto": "He was outside the plane, in a storm of wind, pinned against the metal.",
+   "parrafo": 1,
+   "t0": 22.415,
+   "dur": 3.625
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Green.",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 1.152,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four.",
+   "inicio": 1.452,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.471,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thin",
+   "inicio": 2.611,
+   "dur": 0.3
+  },
+  {
+   "palabra": "air.",
+   "inicio": 2.911,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Five",
+   "inicio": 4.014,
+   "dur": 0.38
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 4.394,
+   "dur": 0.5
+  },
+  {
+   "palabra": "up,",
+   "inicio": 4.894,
+   "dur": 0.48
+  },
+  {
+   "palabra": "there's",
+   "inicio": 5.634,
+   "dur": 0.24
+  },
+  {
+   "palabra": "only",
+   "inicio": 5.874,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 6.134,
+   "dur": 0.26
+  },
+  {
+   "palabra": "half",
+   "inicio": 6.394,
+   "dur": 0.42
+  },
+  {
+   "palabra": "as",
+   "inicio": 6.814,
+   "dur": 0.18
+  },
+  {
+   "palabra": "much",
+   "inicio": 6.994,
+   "dur": 0.2
+  },
+  {
+   "palabra": "air",
+   "inicio": 7.194,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.574,
+   "dur": 0.28
+  },
+  {
+   "palabra": "every",
+   "inicio": 7.854,
+   "dur": 0.34
+  },
+  {
+   "palabra": "breath.",
+   "inicio": 8.194,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Your",
+   "inicio": 9.233,
+   "dur": 0.18
+  },
+  {
+   "palabra": "brain",
+   "inicio": 9.413,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.813,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.093,
+   "dur": 0.14
+  },
+  {
+   "palabra": "first",
+   "inicio": 10.233,
+   "dur": 0.34
+  },
+  {
+   "palabra": "thing",
+   "inicio": 10.573,
+   "dur": 0.3
+  },
+  {
+   "palabra": "that",
+   "inicio": 10.873,
+   "dur": 0.18
+  },
+  {
+   "palabra": "notices.",
+   "inicio": 11.053,
+   "dur": 0.46
+  },
+  {
+   "palabra": "At",
+   "inicio": 12.316,
+   "dur": 0.2
+  },
+  {
+   "palabra": "that",
+   "inicio": 12.516,
+   "dur": 0.22
+  },
+  {
+   "palabra": "height,",
+   "inicio": 12.736,
+   "dur": 0.3
+  },
+  {
+   "palabra": "without",
+   "inicio": 13.416,
+   "dur": 0.22
+  },
+  {
+   "palabra": "extra",
+   "inicio": 13.636,
+   "dur": 0.46
+  },
+  {
+   "palabra": "oxygen,",
+   "inicio": 14.096,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.896,
+   "dur": 0.08
+  },
+  {
+   "palabra": "person",
+   "inicio": 14.976,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sitting",
+   "inicio": 15.316,
+   "dur": 0.3
+  },
+  {
+   "palabra": "still",
+   "inicio": 15.616,
+   "dur": 0.36
+  },
+  {
+   "palabra": "has",
+   "inicio": 15.976,
+   "dur": 0.3
+  },
+  {
+   "palabra": "maybe",
+   "inicio": 16.276,
+   "dur": 0.26
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 16.536,
+   "dur": 0.44
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.976,
+   "dur": 0.26
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 17.236,
+   "dur": 0.22
+  },
+  {
+   "palabra": "minutes",
+   "inicio": 17.456,
+   "dur": 0.36
+  },
+  {
+   "palabra": "before",
+   "inicio": 17.816,
+   "dur": 0.34
+  },
+  {
+   "palabra": "they",
+   "inicio": 18.156,
+   "dur": 0.2
+  },
+  {
+   "palabra": "can't",
+   "inicio": 18.356,
+   "dur": 0.36
+  },
+  {
+   "palabra": "think",
+   "inicio": 18.716,
+   "dur": 0.16
+  },
+  {
+   "palabra": "clearly.",
+   "inicio": 18.876,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 20.139,
+   "dur": 0.12
+  },
+  {
+   "palabra": "captain",
+   "inicio": 20.259,
+   "dur": 0.36
+  },
+  {
+   "palabra": "wasn't",
+   "inicio": 20.619,
+   "dur": 0.42
+  },
+  {
+   "palabra": "sitting",
+   "inicio": 21.039,
+   "dur": 0.2
+  },
+  {
+   "palabra": "still.",
+   "inicio": 21.239,
+   "dur": 0.4
+  },
+  {
+   "palabra": "He",
+   "inicio": 22.415,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 22.555,
+   "dur": 0.12
+  },
+  {
+   "palabra": "outside",
+   "inicio": 22.675,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.015,
+   "dur": 0.2
+  },
+  {
+   "palabra": "plane,",
+   "inicio": 23.215,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 23.655,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.755,
+   "dur": 0.1
+  },
+  {
+   "palabra": "storm",
+   "inicio": 23.855,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 24.135,
+   "dur": 0.2
+  },
+  {
+   "palabra": "wind,",
+   "inicio": 24.335,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pinned",
+   "inicio": 24.775,
+   "dur": 0.3
+  },
+  {
+   "palabra": "against",
+   "inicio": 25.075,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 25.375,
+   "dur": 0.22
+  },
+  {
+   "palabra": "metal.",
+   "inicio": 25.595,
+   "dur": 0.2
+  }
+ ]
+}
