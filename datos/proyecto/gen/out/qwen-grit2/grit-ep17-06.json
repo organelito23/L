@@ -1,0 +1,412 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A thick cloud of dust left them almost blind for hours. The men ran to the refuge, a small emergency room deep in the mine. About fifty square meters. They tried to climb out through a ventilation shaft, but the ladders that should have been there were missing. They were sealed in. For you, the collapse is yellow. Being in the right place saved them. One wrong tunnel, and it's over.",
+ "lineas": [
+  {
+   "texto": "A thick cloud of dust left them almost blind for hours.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.217
+  },
+  {
+   "texto": "The men ran to the refuge, a small emergency room deep in the mine.",
+   "parrafo": 0,
+   "t0": 4.667,
+   "dur": 4.577
+  },
+  {
+   "texto": "About fifty square meters.",
+   "parrafo": 0,
+   "t0": 9.694,
+   "dur": 2.024
+  },
+  {
+   "texto": "They tried to climb out through a ventilation shaft, but the ladders that should have been there were missing.",
+   "parrafo": 0,
+   "t0": 12.168,
+   "dur": 5.198
+  },
+  {
+   "texto": "They were sealed in.",
+   "parrafo": 0,
+   "t0": 17.816,
+   "dur": 1.581
+  },
+  {
+   "texto": "For you, the collapse is yellow.",
+   "parrafo": 0,
+   "t0": 19.847,
+   "dur": 1.811
+  },
+  {
+   "texto": "Being in the right place saved them.",
+   "parrafo": 0,
+   "t0": 22.108,
+   "dur": 2.06
+  },
+  {
+   "texto": "One wrong tunnel, and it's over.",
+   "parrafo": 0,
+   "t0": 24.618,
+   "dur": 2.478
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thick",
+   "inicio": 0.12,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cloud",
+   "inicio": 0.36,
+   "dur": 0.4
+  },
+  {
+   "palabra": "of",
+   "inicio": 0.76,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dust",
+   "inicio": 0.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "left",
+   "inicio": 1.22,
+   "dur": 0.28
+  },
+  {
+   "palabra": "them",
+   "inicio": 1.5,
+   "dur": 0.3
+  },
+  {
+   "palabra": "almost",
+   "inicio": 1.8,
+   "dur": 0.38
+  },
+  {
+   "palabra": "blind",
+   "inicio": 2.18,
+   "dur": 0.62
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.8,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 3.06,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.667,
+   "dur": 0.14
+  },
+  {
+   "palabra": "men",
+   "inicio": 4.807,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ran",
+   "inicio": 5.107,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.427,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.647,
+   "dur": 0.12
+  },
+  {
+   "palabra": "refuge,",
+   "inicio": 5.767,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.587,
+   "dur": 0.16
+  },
+  {
+   "palabra": "small",
+   "inicio": 6.747,
+   "dur": 0.32
+  },
+  {
+   "palabra": "emergency",
+   "inicio": 7.067,
+   "dur": 0.5
+  },
+  {
+   "palabra": "room",
+   "inicio": 7.567,
+   "dur": 0.48
+  },
+  {
+   "palabra": "deep",
+   "inicio": 8.047,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.387,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.607,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mine.",
+   "inicio": 8.687,
+   "dur": 0.32
+  },
+  {
+   "palabra": "About",
+   "inicio": 9.694,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 9.994,
+   "dur": 0.52
+  },
+  {
+   "palabra": "square",
+   "inicio": 10.514,
+   "dur": 0.3
+  },
+  {
+   "palabra": "meters.",
+   "inicio": 10.814,
+   "dur": 0.46
+  },
+  {
+   "palabra": "They",
+   "inicio": 12.168,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tried",
+   "inicio": 12.308,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.608,
+   "dur": 0.16
+  },
+  {
+   "palabra": "climb",
+   "inicio": 12.768,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out",
+   "inicio": 13.028,
+   "dur": 0.26
+  },
+  {
+   "palabra": "through",
+   "inicio": 13.288,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.488,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ventilation",
+   "inicio": 13.588,
+   "dur": 0.46
+  },
+  {
+   "palabra": "shaft,",
+   "inicio": 14.048,
+   "dur": 0.54
+  },
+  {
+   "palabra": "but",
+   "inicio": 14.808,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.028,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ladders",
+   "inicio": 15.168,
+   "dur": 0.44
+  },
+  {
+   "palabra": "that",
+   "inicio": 15.608,
+   "dur": 0.16
+  },
+  {
+   "palabra": "should",
+   "inicio": 15.768,
+   "dur": 0.26
+  },
+  {
+   "palabra": "have",
+   "inicio": 16.028,
+   "dur": 0.14
+  },
+  {
+   "palabra": "been",
+   "inicio": 16.168,
+   "dur": 0.18
+  },
+  {
+   "palabra": "there",
+   "inicio": 16.348,
+   "dur": 0.18
+  },
+  {
+   "palabra": "were",
+   "inicio": 16.528,
+   "dur": 0.16
+  },
+  {
+   "palabra": "missing.",
+   "inicio": 16.688,
+   "dur": 0.32
+  },
+  {
+   "palabra": "They",
+   "inicio": 17.816,
+   "dur": 0.14
+  },
+  {
+   "palabra": "were",
+   "inicio": 17.956,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sealed",
+   "inicio": 18.176,
+   "dur": 0.42
+  },
+  {
+   "palabra": "in.",
+   "inicio": 18.596,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 19.847,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 20.027,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.447,
+   "dur": 0.06
+  },
+  {
+   "palabra": "collapse",
+   "inicio": 20.507,
+   "dur": 0.44
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.947,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 21.147,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Being",
+   "inicio": 22.108,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 22.328,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.508,
+   "dur": 0.1
+  },
+  {
+   "palabra": "right",
+   "inicio": 22.608,
+   "dur": 0.24
+  },
+  {
+   "palabra": "place",
+   "inicio": 22.848,
+   "dur": 0.34
+  },
+  {
+   "palabra": "saved",
+   "inicio": 23.188,
+   "dur": 0.44
+  },
+  {
+   "palabra": "them.",
+   "inicio": 23.628,
+   "dur": 0.3
+  },
+  {
+   "palabra": "One",
+   "inicio": 24.618,
+   "dur": 0.3
+  },
+  {
+   "palabra": "wrong",
+   "inicio": 24.918,
+   "dur": 0.38
+  },
+  {
+   "palabra": "tunnel,",
+   "inicio": 25.298,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 25.998,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it's",
+   "inicio": 26.198,
+   "dur": 0.38
+  },
+  {
+   "palabra": "over.",
+   "inicio": 26.578,
+   "dur": 0.24
+  }
+ ]
+}
