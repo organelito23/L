@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Their ship had no anchor. It held its place with computers and thrusters. That night, that system failed, and the ship started drifting in rough seas. The divers were dragged along with it. Chris's cable got caught on the steel structure. It stretched tight. Then it snapped. Dave tried to swim back to him, but his own cable ran out before he got there.",
+ "lineas": [
+  {
+   "texto": "Their ship had no anchor.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.554
+  },
+  {
+   "texto": "It held its place with computers and thrusters.",
+   "parrafo": 0,
+   "t0": 2.004,
+   "dur": 2.855
+  },
+  {
+   "texto": "That night, that system failed, and the ship started drifting in rough seas.",
+   "parrafo": 0,
+   "t0": 5.309,
+   "dur": 3.941
+  },
+  {
+   "texto": "The divers were dragged along with it.",
+   "parrafo": 0,
+   "t0": 9.7,
+   "dur": 2.05
+  },
+  {
+   "texto": "Chris's cable got caught on the steel structure.",
+   "parrafo": 0,
+   "t0": 12.2,
+   "dur": 2.555
+  },
+  {
+   "texto": "It stretched tight.",
+   "parrafo": 0,
+   "t0": 15.205,
+   "dur": 1.252
+  },
+  {
+   "texto": "Then it snapped.",
+   "parrafo": 0,
+   "t0": 16.907,
+   "dur": 0.769
+  },
+  {
+   "texto": "Dave tried to swim back to him, but his own cable ran out before he got there.",
+   "parrafo": 0,
+   "t0": 18.126,
+   "dur": 3.8
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Their",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ship",
+   "inicio": 0.18,
+   "dur": 0.28
+  },
+  {
+   "palabra": "had",
+   "inicio": 0.46,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.7,
+   "dur": 0.2
+  },
+  {
+   "palabra": "anchor.",
+   "inicio": 0.9,
+   "dur": 0.34
+  },
+  {
+   "palabra": "It",
+   "inicio": 2.004,
+   "dur": 0.16
+  },
+  {
+   "palabra": "held",
+   "inicio": 2.164,
+   "dur": 0.28
+  },
+  {
+   "palabra": "its",
+   "inicio": 2.444,
+   "dur": 0.2
+  },
+  {
+   "palabra": "place",
+   "inicio": 2.644,
+   "dur": 0.28
+  },
+  {
+   "palabra": "with",
+   "inicio": 2.924,
+   "dur": 0.24
+  },
+  {
+   "palabra": "computers",
+   "inicio": 3.164,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.724,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thrusters.",
+   "inicio": 4.044,
+   "dur": 0.44
+  },
+  {
+   "palabra": "That",
+   "inicio": 5.309,
+   "dur": 0.22
+  },
+  {
+   "palabra": "night,",
+   "inicio": 5.529,
+   "dur": 0.22
+  },
+  {
+   "palabra": "that",
+   "inicio": 6.029,
+   "dur": 0.16
+  },
+  {
+   "palabra": "system",
+   "inicio": 6.189,
+   "dur": 0.3
+  },
+  {
+   "palabra": "failed,",
+   "inicio": 6.489,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.069,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.249,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 7.349,
+   "dur": 0.18
+  },
+  {
+   "palabra": "started",
+   "inicio": 7.529,
+   "dur": 0.32
+  },
+  {
+   "palabra": "drifting",
+   "inicio": 7.849,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.189,
+   "dur": 0.24
+  },
+  {
+   "palabra": "rough",
+   "inicio": 8.429,
+   "dur": 0.2
+  },
+  {
+   "palabra": "seas.",
+   "inicio": 8.629,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.7,
+   "dur": 0.14
+  },
+  {
+   "palabra": "divers",
+   "inicio": 9.84,
+   "dur": 0.4
+  },
+  {
+   "palabra": "were",
+   "inicio": 10.24,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dragged",
+   "inicio": 10.52,
+   "dur": 0.32
+  },
+  {
+   "palabra": "along",
+   "inicio": 10.84,
+   "dur": 0.28
+  },
+  {
+   "palabra": "with",
+   "inicio": 11.12,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it.",
+   "inicio": 11.46,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Chris's",
+   "inicio": 12.2,
+   "dur": 0.4
+  },
+  {
+   "palabra": "cable",
+   "inicio": 12.6,
+   "dur": 0.32
+  },
+  {
+   "palabra": "got",
+   "inicio": 12.92,
+   "dur": 0.28
+  },
+  {
+   "palabra": "caught",
+   "inicio": 13.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 13.46,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.66,
+   "dur": 0.12
+  },
+  {
+   "palabra": "steel",
+   "inicio": 13.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "structure.",
+   "inicio": 14.04,
+   "dur": 0.42
+  },
+  {
+   "palabra": "It",
+   "inicio": 15.205,
+   "dur": 0.16
+  },
+  {
+   "palabra": "stretched",
+   "inicio": 15.365,
+   "dur": 0.34
+  },
+  {
+   "palabra": "tight.",
+   "inicio": 15.705,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Then",
+   "inicio": 16.907,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.067,
+   "dur": 0.08
+  },
+  {
+   "palabra": "snapped.",
+   "inicio": 17.147,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Dave",
+   "inicio": 18.126,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tried",
+   "inicio": 18.346,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.666,
+   "dur": 0.18
+  },
+  {
+   "palabra": "swim",
+   "inicio": 18.846,
+   "dur": 0.18
+  },
+  {
+   "palabra": "back",
+   "inicio": 19.026,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 19.286,
+   "dur": 0.2
+  },
+  {
+   "palabra": "him,",
+   "inicio": 19.486,
+   "dur": 0.18
+  },
+  {
+   "palabra": "but",
+   "inicio": 19.746,
+   "dur": 0.08
+  },
+  {
+   "palabra": "his",
+   "inicio": 19.826,
+   "dur": 0.12
+  },
+  {
+   "palabra": "own",
+   "inicio": 19.946,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cable",
+   "inicio": 20.126,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ran",
+   "inicio": 20.446,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out",
+   "inicio": 20.726,
+   "dur": 0.18
+  },
+  {
+   "palabra": "before",
+   "inicio": 20.906,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 21.126,
+   "dur": 0.2
+  },
+  {
+   "palabra": "got",
+   "inicio": 21.326,
+   "dur": 0.18
+  },
+  {
+   "palabra": "there.",
+   "inicio": 21.506,
+   "dur": 0.26
+  }
+ ]
+}
