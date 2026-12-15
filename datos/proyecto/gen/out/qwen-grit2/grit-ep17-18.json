@@ -1,0 +1,262 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The ride up. For you, it's one green, three yellows, and one red. For me, four greens, and one red. But here's the thing. Food helped. The drill helped. The capsule helped. But for seventeen days, nobody knew they were alive.",
+ "lineas": [
+  {
+   "texto": "The ride up.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.717
+  },
+  {
+   "texto": "For you, it's one green, three yellows, and one red.",
+   "parrafo": 0,
+   "t0": 1.167,
+   "dur": 4.128
+  },
+  {
+   "texto": "For me, four greens, and one red.",
+   "parrafo": 0,
+   "t0": 5.745,
+   "dur": 2.436
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 8.631,
+   "dur": 1.018
+  },
+  {
+   "texto": "Food helped.",
+   "parrafo": 0,
+   "t0": 10.099,
+   "dur": 0.923
+  },
+  {
+   "texto": "The drill helped.",
+   "parrafo": 0,
+   "t0": 11.472,
+   "dur": 1.073
+  },
+  {
+   "texto": "The capsule helped.",
+   "parrafo": 0,
+   "t0": 12.994,
+   "dur": 1.133
+  },
+  {
+   "texto": "But for seventeen days, nobody knew they were alive.",
+   "parrafo": 0,
+   "t0": 14.577,
+   "dur": 2.99
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ride",
+   "inicio": 0.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up.",
+   "inicio": 0.4,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 1.167,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 1.387,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it's",
+   "inicio": 2.107,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one",
+   "inicio": 2.407,
+   "dur": 0.28
+  },
+  {
+   "palabra": "green,",
+   "inicio": 2.687,
+   "dur": 0.38
+  },
+  {
+   "palabra": "three",
+   "inicio": 3.427,
+   "dur": 0.34
+  },
+  {
+   "palabra": "yellows,",
+   "inicio": 3.767,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.427,
+   "dur": 0.1
+  },
+  {
+   "palabra": "one",
+   "inicio": 4.527,
+   "dur": 0.24
+  },
+  {
+   "palabra": "red.",
+   "inicio": 4.767,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.745,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 5.925,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 6.505,
+   "dur": 0.24
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 6.745,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.265,
+   "dur": 0.24
+  },
+  {
+   "palabra": "one",
+   "inicio": 7.505,
+   "dur": 0.24
+  },
+  {
+   "palabra": "red.",
+   "inicio": 7.745,
+   "dur": 0.24
+  },
+  {
+   "palabra": "But",
+   "inicio": 8.631,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 8.811,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.131,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 9.271,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Food",
+   "inicio": 10.099,
+   "dur": 0.36
+  },
+  {
+   "palabra": "helped.",
+   "inicio": 10.459,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.472,
+   "dur": 0.12
+  },
+  {
+   "palabra": "drill",
+   "inicio": 11.592,
+   "dur": 0.28
+  },
+  {
+   "palabra": "helped.",
+   "inicio": 11.872,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.994,
+   "dur": 0.1
+  },
+  {
+   "palabra": "capsule",
+   "inicio": 13.094,
+   "dur": 0.42
+  },
+  {
+   "palabra": "helped.",
+   "inicio": 13.514,
+   "dur": 0.34
+  },
+  {
+   "palabra": "But",
+   "inicio": 14.577,
+   "dur": 0.16
+  },
+  {
+   "palabra": "for",
+   "inicio": 14.737,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seventeen",
+   "inicio": 14.917,
+   "dur": 0.46
+  },
+  {
+   "palabra": "days,",
+   "inicio": 15.377,
+   "dur": 0.48
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 16.037,
+   "dur": 0.24
+  },
+  {
+   "palabra": "knew",
+   "inicio": 16.277,
+   "dur": 0.3
+  },
+  {
+   "palabra": "they",
+   "inicio": 16.577,
+   "dur": 0.16
+  },
+  {
+   "palabra": "were",
+   "inicio": 16.737,
+   "dur": 0.16
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 16.897,
+   "dur": 0.34
+  }
+ ]
+}
