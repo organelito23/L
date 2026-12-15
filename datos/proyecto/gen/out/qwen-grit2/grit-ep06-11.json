@@ -1,0 +1,257 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "His helmet stayed on. He woke up hearing the wind roaring, and the straps flapping around him. For you, yellow. Only the suit made it survivable. For me? I weigh almost nothing. The air slows me down almost instantly. Green.",
+ "lineas": [
+  {
+   "texto": "His helmet stayed on.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.39
+  },
+  {
+   "texto": "He woke up hearing the wind roaring, and the straps flapping around him.",
+   "parrafo": 0,
+   "t0": 1.84,
+   "dur": 3.907
+  },
+  {
+   "texto": "For you, yellow.",
+   "parrafo": 0,
+   "t0": 6.197,
+   "dur": 1.158
+  },
+  {
+   "texto": "Only the suit made it survivable.",
+   "parrafo": 0,
+   "t0": 7.805,
+   "dur": 2.006
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 10.261,
+   "dur": 0.562
+  },
+  {
+   "texto": "I weigh almost nothing.",
+   "parrafo": 0,
+   "t0": 11.323,
+   "dur": 1.726
+  },
+  {
+   "texto": "The air slows me down almost instantly.",
+   "parrafo": 0,
+   "t0": 13.499,
+   "dur": 2.701
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 16.65,
+   "dur": 0.729
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "His",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "helmet",
+   "inicio": 0.14,
+   "dur": 0.36
+  },
+  {
+   "palabra": "stayed",
+   "inicio": 0.5,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on.",
+   "inicio": 0.86,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He",
+   "inicio": 1.84,
+   "dur": 0.16
+  },
+  {
+   "palabra": "woke",
+   "inicio": 2.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 2.26,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hearing",
+   "inicio": 2.48,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "wind",
+   "inicio": 2.94,
+   "dur": 0.24
+  },
+  {
+   "palabra": "roaring,",
+   "inicio": 3.18,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.86,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.92,
+   "dur": 0.14
+  },
+  {
+   "palabra": "straps",
+   "inicio": 4.06,
+   "dur": 0.32
+  },
+  {
+   "palabra": "flapping",
+   "inicio": 4.38,
+   "dur": 0.52
+  },
+  {
+   "palabra": "around",
+   "inicio": 4.9,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him.",
+   "inicio": 5.18,
+   "dur": 0.38
+  },
+  {
+   "palabra": "For",
+   "inicio": 6.197,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 6.377,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 6.737,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Only",
+   "inicio": 7.805,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.045,
+   "dur": 0.18
+  },
+  {
+   "palabra": "suit",
+   "inicio": 8.225,
+   "dur": 0.26
+  },
+  {
+   "palabra": "made",
+   "inicio": 8.485,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 8.745,
+   "dur": 0.08
+  },
+  {
+   "palabra": "survivable.",
+   "inicio": 8.825,
+   "dur": 0.72
+  },
+  {
+   "palabra": "For",
+   "inicio": 10.261,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 10.421,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 11.323,
+   "dur": 0.18
+  },
+  {
+   "palabra": "weigh",
+   "inicio": 11.503,
+   "dur": 0.16
+  },
+  {
+   "palabra": "almost",
+   "inicio": 11.663,
+   "dur": 0.38
+  },
+  {
+   "palabra": "nothing.",
+   "inicio": 12.043,
+   "dur": 0.5
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.499,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air",
+   "inicio": 13.619,
+   "dur": 0.32
+  },
+  {
+   "palabra": "slows",
+   "inicio": 13.939,
+   "dur": 0.32
+  },
+  {
+   "palabra": "me",
+   "inicio": 14.259,
+   "dur": 0.28
+  },
+  {
+   "palabra": "down",
+   "inicio": 14.539,
+   "dur": 0.24
+  },
+  {
+   "palabra": "almost",
+   "inicio": 14.779,
+   "dur": 0.48
+  },
+  {
+   "palabra": "instantly.",
+   "inicio": 15.259,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 16.65,
+   "dur": 0.34
+  }
+ ]
+}
