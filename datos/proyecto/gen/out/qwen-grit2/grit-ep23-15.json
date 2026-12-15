@@ -1,0 +1,367 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The captain had been hanging outside the plane for about twenty minutes. And then, the man everyone thought was dead was alive. He had frostbite, bruises, and broken bones in his right arm, his right wrist and his left thumb. For you, the landing is green. Once you're on the ground, broken bones heal. For me? Landing is never my problem. Green.",
+ "lineas": [
+  {
+   "texto": "The captain had been hanging outside the plane for about twenty minutes.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.494
+  },
+  {
+   "texto": "And then, the man everyone thought was dead was alive.",
+   "parrafo": 0,
+   "t0": 3.944,
+   "dur": 3.052
+  },
+  {
+   "texto": "He had frostbite, bruises, and broken bones in his right arm, his right wrist and his left thumb.",
+   "parrafo": 0,
+   "t0": 7.446,
+   "dur": 5.176
+  },
+  {
+   "texto": "For you, the landing is green.",
+   "parrafo": 0,
+   "t0": 13.072,
+   "dur": 2.196
+  },
+  {
+   "texto": "Once you're on the ground, broken bones heal.",
+   "parrafo": 0,
+   "t0": 15.718,
+   "dur": 2.299
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 18.468,
+   "dur": 0.562
+  },
+  {
+   "texto": "Landing is never my problem.",
+   "parrafo": 0,
+   "t0": 19.53,
+   "dur": 1.732
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 21.712,
+   "dur": 0.729
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "captain",
+   "inicio": 0.1,
+   "dur": 0.38
+  },
+  {
+   "palabra": "had",
+   "inicio": 0.48,
+   "dur": 0.24
+  },
+  {
+   "palabra": "been",
+   "inicio": 0.72,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hanging",
+   "inicio": 0.88,
+   "dur": 0.28
+  },
+  {
+   "palabra": "outside",
+   "inicio": 1.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.52,
+   "dur": 0.24
+  },
+  {
+   "palabra": "plane",
+   "inicio": 1.76,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.04,
+   "dur": 0.24
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.28,
+   "dur": 0.22
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 2.5,
+   "dur": 0.36
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 2.86,
+   "dur": 0.36
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.944,
+   "dur": 0.22
+  },
+  {
+   "palabra": "then,",
+   "inicio": 4.164,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.484,
+   "dur": 0.08
+  },
+  {
+   "palabra": "man",
+   "inicio": 4.564,
+   "dur": 0.2
+  },
+  {
+   "palabra": "everyone",
+   "inicio": 4.764,
+   "dur": 0.44
+  },
+  {
+   "palabra": "thought",
+   "inicio": 5.204,
+   "dur": 0.36
+  },
+  {
+   "palabra": "was",
+   "inicio": 5.564,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dead",
+   "inicio": 5.804,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.044,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 6.244,
+   "dur": 0.36
+  },
+  {
+   "palabra": "He",
+   "inicio": 7.446,
+   "dur": 0.16
+  },
+  {
+   "palabra": "had",
+   "inicio": 7.606,
+   "dur": 0.18
+  },
+  {
+   "palabra": "frostbite,",
+   "inicio": 7.786,
+   "dur": 0.68
+  },
+  {
+   "palabra": "bruises,",
+   "inicio": 8.486,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.086,
+   "dur": 0.06
+  },
+  {
+   "palabra": "broken",
+   "inicio": 9.126,
+   "dur": 0.28
+  },
+  {
+   "palabra": "bones",
+   "inicio": 9.406,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.786,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 9.986,
+   "dur": 0.14
+  },
+  {
+   "palabra": "right",
+   "inicio": 10.126,
+   "dur": 0.22
+  },
+  {
+   "palabra": "arm,",
+   "inicio": 10.346,
+   "dur": 0.3
+  },
+  {
+   "palabra": "his",
+   "inicio": 10.746,
+   "dur": 0.1
+  },
+  {
+   "palabra": "right",
+   "inicio": 10.846,
+   "dur": 0.26
+  },
+  {
+   "palabra": "wrist",
+   "inicio": 11.106,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.386,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 11.626,
+   "dur": 0.14
+  },
+  {
+   "palabra": "left",
+   "inicio": 11.766,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thumb.",
+   "inicio": 12.006,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 13.072,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 13.252,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.792,
+   "dur": 0.2
+  },
+  {
+   "palabra": "landing",
+   "inicio": 13.992,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.332,
+   "dur": 0.28
+  },
+  {
+   "palabra": "green.",
+   "inicio": 14.612,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Once",
+   "inicio": 15.718,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you're",
+   "inicio": 15.898,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 16.118,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.178,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ground,",
+   "inicio": 16.278,
+   "dur": 0.28
+  },
+  {
+   "palabra": "broken",
+   "inicio": 16.818,
+   "dur": 0.2
+  },
+  {
+   "palabra": "bones",
+   "inicio": 17.018,
+   "dur": 0.34
+  },
+  {
+   "palabra": "heal.",
+   "inicio": 17.358,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 18.468,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 18.628,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Landing",
+   "inicio": 19.53,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 19.83,
+   "dur": 0.26
+  },
+  {
+   "palabra": "never",
+   "inicio": 20.09,
+   "dur": 0.24
+  },
+  {
+   "palabra": "my",
+   "inicio": 20.33,
+   "dur": 0.22
+  },
+  {
+   "palabra": "problem.",
+   "inicio": 20.55,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 21.712,
+   "dur": 0.34
+  }
+ ]
+}
