@@ -1,0 +1,412 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A tardigrade. Half a millimeter long. Let's see who does better. First, the flight attendant. Vesna Vulović was in her early twenties, and she worked for JAT, the national airline of Yugoslavia. She wasn't even supposed to be on that flight. She says the airline mixed her up with another flight attendant, who was also called Vesna. The plane was going from Stockholm to Belgrade, with stops in Copenhagen and Zagreb.",
+ "lineas": [
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.115
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 1.565,
+   "dur": 1.337
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 3.352,
+   "dur": 1.314
+  },
+  {
+   "texto": "First, the flight attendant.",
+   "parrafo": 1,
+   "t0": 5.116,
+   "dur": 1.483
+  },
+  {
+   "texto": "Vesna Vulović was in her early twenties, and she worked for JAT, the national airline of Yugoslavia.",
+   "parrafo": 1,
+   "t0": 7.049,
+   "dur": 5.55
+  },
+  {
+   "texto": "She wasn't even supposed to be on that flight.",
+   "parrafo": 1,
+   "t0": 13.049,
+   "dur": 2.308
+  },
+  {
+   "texto": "She says the airline mixed her up with another flight attendant, who was also called Vesna.",
+   "parrafo": 1,
+   "t0": 15.806,
+   "dur": 4.624
+  },
+  {
+   "texto": "The plane was going from Stockholm to Belgrade, with stops in Copenhagen and Zagreb.",
+   "parrafo": 1,
+   "t0": 20.881,
+   "dur": 4.773
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 0.16,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Half",
+   "inicio": 1.565,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.825,
+   "dur": 0.16
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 1.985,
+   "dur": 0.26
+  },
+  {
+   "palabra": "long.",
+   "inicio": 2.245,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 3.352,
+   "dur": 0.34
+  },
+  {
+   "palabra": "see",
+   "inicio": 3.692,
+   "dur": 0.14
+  },
+  {
+   "palabra": "who",
+   "inicio": 3.832,
+   "dur": 0.14
+  },
+  {
+   "palabra": "does",
+   "inicio": 3.972,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 4.192,
+   "dur": 0.24
+  },
+  {
+   "palabra": "First,",
+   "inicio": 5.116,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.676,
+   "dur": 0.06
+  },
+  {
+   "palabra": "flight",
+   "inicio": 5.696,
+   "dur": 0.26
+  },
+  {
+   "palabra": "attendant.",
+   "inicio": 5.956,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Vesna",
+   "inicio": 7.049,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Vulović",
+   "inicio": 7.429,
+   "dur": 0.62
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.049,
+   "dur": 0.14
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.189,
+   "dur": 0.16
+  },
+  {
+   "palabra": "her",
+   "inicio": 8.349,
+   "dur": 0.14
+  },
+  {
+   "palabra": "early",
+   "inicio": 8.489,
+   "dur": 0.26
+  },
+  {
+   "palabra": "twenties,",
+   "inicio": 8.749,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.409,
+   "dur": 0.06
+  },
+  {
+   "palabra": "she",
+   "inicio": 9.469,
+   "dur": 0.14
+  },
+  {
+   "palabra": "worked",
+   "inicio": 9.609,
+   "dur": 0.22
+  },
+  {
+   "palabra": "for",
+   "inicio": 9.829,
+   "dur": 0.18
+  },
+  {
+   "palabra": "JAT,",
+   "inicio": 10.009,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.549,
+   "dur": 0.1
+  },
+  {
+   "palabra": "national",
+   "inicio": 10.649,
+   "dur": 0.36
+  },
+  {
+   "palabra": "airline",
+   "inicio": 11.009,
+   "dur": 0.54
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.549,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Yugoslavia.",
+   "inicio": 11.729,
+   "dur": 0.66
+  },
+  {
+   "palabra": "She",
+   "inicio": 13.048,
+   "dur": 0.24
+  },
+  {
+   "palabra": "wasn't",
+   "inicio": 13.288,
+   "dur": 0.38
+  },
+  {
+   "palabra": "even",
+   "inicio": 13.668,
+   "dur": 0.1
+  },
+  {
+   "palabra": "supposed",
+   "inicio": 13.769,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.048,
+   "dur": 0.28
+  },
+  {
+   "palabra": "be",
+   "inicio": 14.328,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 14.548,
+   "dur": 0.2
+  },
+  {
+   "palabra": "that",
+   "inicio": 14.748,
+   "dur": 0.14
+  },
+  {
+   "palabra": "flight.",
+   "inicio": 14.888,
+   "dur": 0.26
+  },
+  {
+   "palabra": "She",
+   "inicio": 15.831,
+   "dur": 0.225
+  },
+  {
+   "palabra": "says",
+   "inicio": 16.306,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.306,
+   "dur": 0.14
+  },
+  {
+   "palabra": "airline",
+   "inicio": 16.465,
+   "dur": 0.173
+  },
+  {
+   "palabra": "mixed",
+   "inicio": 16.657,
+   "dur": 0.173
+  },
+  {
+   "palabra": "her",
+   "inicio": 16.849,
+   "dur": 0.173
+  },
+  {
+   "palabra": "up",
+   "inicio": 17.041,
+   "dur": 0.173
+  },
+  {
+   "palabra": "with",
+   "inicio": 17.406,
+   "dur": 0.24
+  },
+  {
+   "palabra": "another",
+   "inicio": 17.646,
+   "dur": 0.28
+  },
+  {
+   "palabra": "flight",
+   "inicio": 17.926,
+   "dur": 0.32
+  },
+  {
+   "palabra": "attendant,",
+   "inicio": 18.246,
+   "dur": 0.44
+  },
+  {
+   "palabra": "who",
+   "inicio": 18.686,
+   "dur": 0.26
+  },
+  {
+   "palabra": "was",
+   "inicio": 18.952,
+   "dur": 0.06
+  },
+  {
+   "palabra": "also",
+   "inicio": 19.066,
+   "dur": 0.34
+  },
+  {
+   "palabra": "called",
+   "inicio": 19.406,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Vesna.",
+   "inicio": 19.742,
+   "dur": 0.326
+  },
+  {
+   "palabra": "The",
+   "inicio": 20.881,
+   "dur": 0.12
+  },
+  {
+   "palabra": "plane",
+   "inicio": 21.001,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 21.281,
+   "dur": 0.22
+  },
+  {
+   "palabra": "going",
+   "inicio": 21.501,
+   "dur": 0.24
+  },
+  {
+   "palabra": "from",
+   "inicio": 21.741,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Stockholm",
+   "inicio": 21.981,
+   "dur": 0.44
+  },
+  {
+   "palabra": "to",
+   "inicio": 22.421,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Belgrade,",
+   "inicio": 22.741,
+   "dur": 0.52
+  },
+  {
+   "palabra": "with",
+   "inicio": 23.561,
+   "dur": 0.12
+  },
+  {
+   "palabra": "stops",
+   "inicio": 23.681,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 24.021,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Copenhagen",
+   "inicio": 24.261,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 24.881,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Zagreb.",
+   "inicio": 25.001,
+   "dur": 0.48
+  }
+ ]
+}
