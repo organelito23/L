@@ -1,0 +1,247 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The damage wasn't permanent. For you, the eyes are yellow. Painful and scary, but you'd see again. For me? Many of us just have two tiny eye spots that tell light from dark. Green. Stage five. The bones.",
+ "lineas": [
+  {
+   "texto": "The damage wasn't permanent.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.657
+  },
+  {
+   "texto": "For you, the eyes are yellow.",
+   "parrafo": 0,
+   "t0": 2.107,
+   "dur": 1.808
+  },
+  {
+   "texto": "Painful and scary, but you'd see again.",
+   "parrafo": 0,
+   "t0": 4.365,
+   "dur": 2.48
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 7.295,
+   "dur": 0.562
+  },
+  {
+   "texto": "Many of us just have two tiny eye spots that tell light from dark.",
+   "parrafo": 0,
+   "t0": 8.357,
+   "dur": 4.087
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 12.894,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 14.073,
+   "dur": 0.866
+  },
+  {
+   "texto": "The bones.",
+   "parrafo": 1,
+   "t0": 15.388,
+   "dur": 0.938
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "damage",
+   "inicio": 0.12,
+   "dur": 0.4
+  },
+  {
+   "palabra": "wasn't",
+   "inicio": 0.52,
+   "dur": 0.54
+  },
+  {
+   "palabra": "permanent.",
+   "inicio": 1.06,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.107,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 2.287,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.707,
+   "dur": 0.1
+  },
+  {
+   "palabra": "eyes",
+   "inicio": 2.807,
+   "dur": 0.3
+  },
+  {
+   "palabra": "are",
+   "inicio": 3.107,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 3.287,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Painful",
+   "inicio": 4.392,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.658,
+   "dur": 0.24
+  },
+  {
+   "palabra": "scary,",
+   "inicio": 4.925,
+   "dur": 0.24
+  },
+  {
+   "palabra": "but",
+   "inicio": 5.192,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 5.458,
+   "dur": 0.24
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.965,
+   "dur": 0.06
+  },
+  {
+   "palabra": "again.",
+   "inicio": 6.009,
+   "dur": 0.396
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.295,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 7.455,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Many",
+   "inicio": 8.357,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.597,
+   "dur": 0.18
+  },
+  {
+   "palabra": "us",
+   "inicio": 8.777,
+   "dur": 0.18
+  },
+  {
+   "palabra": "just",
+   "inicio": 8.957,
+   "dur": 0.24
+  },
+  {
+   "palabra": "have",
+   "inicio": 9.197,
+   "dur": 0.3
+  },
+  {
+   "palabra": "two",
+   "inicio": 9.497,
+   "dur": 0.28
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 9.777,
+   "dur": 0.36
+  },
+  {
+   "palabra": "eye",
+   "inicio": 10.137,
+   "dur": 0.3
+  },
+  {
+   "palabra": "spots",
+   "inicio": 10.437,
+   "dur": 0.26
+  },
+  {
+   "palabra": "that",
+   "inicio": 10.697,
+   "dur": 0.34
+  },
+  {
+   "palabra": "tell",
+   "inicio": 11.037,
+   "dur": 0.24
+  },
+  {
+   "palabra": "light",
+   "inicio": 11.277,
+   "dur": 0.3
+  },
+  {
+   "palabra": "from",
+   "inicio": 11.577,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dark.",
+   "inicio": 11.837,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 12.894,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 14.073,
+   "dur": 0.3
+  },
+  {
+   "palabra": "five.",
+   "inicio": 14.373,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.388,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bones.",
+   "inicio": 15.528,
+   "dur": 0.38
+  }
+ ]
+}
