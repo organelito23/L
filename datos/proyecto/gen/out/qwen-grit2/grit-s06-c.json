@@ -1,0 +1,133 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Then he realizes he's still falling. And still breathing. So what kept him alive? It's all in the full video.",
+ "lineas": [
+  {
+   "texto": "Then he realizes he's still falling.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.284
+  },
+  {
+   "texto": "And still breathing.",
+   "parrafo": 0,
+   "t0": 2.734,
+   "dur": 1.177
+  },
+  {
+   "texto": "So what kept him alive?",
+   "parrafo": 1,
+   "t0": 4.361,
+   "dur": 1.866
+  },
+  {
+   "texto": "It's all in the full video.",
+   "parrafo": 1,
+   "t0": 6.727,
+   "dur": 1.662
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Then",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "realizes",
+   "inicio": 0.32,
+   "dur": 0.52
+  },
+  {
+   "palabra": "he's",
+   "inicio": 0.84,
+   "dur": 0.4
+  },
+  {
+   "palabra": "still",
+   "inicio": 1.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "falling.",
+   "inicio": 1.48,
+   "dur": 0.46
+  },
+  {
+   "palabra": "And",
+   "inicio": 2.734,
+   "dur": 0.14
+  },
+  {
+   "palabra": "still",
+   "inicio": 2.874,
+   "dur": 0.3
+  },
+  {
+   "palabra": "breathing.",
+   "inicio": 3.174,
+   "dur": 0.4
+  },
+  {
+   "palabra": "So",
+   "inicio": 4.361,
+   "dur": 0.26
+  },
+  {
+   "palabra": "what",
+   "inicio": 4.621,
+   "dur": 0.3
+  },
+  {
+   "palabra": "kept",
+   "inicio": 4.921,
+   "dur": 0.3
+  },
+  {
+   "palabra": "him",
+   "inicio": 5.221,
+   "dur": 0.22
+  },
+  {
+   "palabra": "alive?",
+   "inicio": 5.441,
+   "dur": 0.28
+  },
+  {
+   "palabra": "It's",
+   "inicio": 6.727,
+   "dur": 0.28
+  },
+  {
+   "palabra": "all",
+   "inicio": 7.007,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.287,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.507,
+   "dur": 0.1
+  },
+  {
+   "palabra": "full",
+   "inicio": 7.607,
+   "dur": 0.22
+  },
+  {
+   "palabra": "video.",
+   "inicio": 7.827,
+   "dur": 0.36
+  }
+ ]
+}
