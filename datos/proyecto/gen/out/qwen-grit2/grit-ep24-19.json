@@ -1,0 +1,222 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The current. The fire. The boom. The seventh strike. For you, two reds and three yellows. For me, four greens and a yellow. But here's the thing. Roy wasn't made of anything special.",
+ "lineas": [
+  {
+   "texto": "The current.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.686
+  },
+  {
+   "texto": "The fire.",
+   "parrafo": 0,
+   "t0": 1.136,
+   "dur": 0.708
+  },
+  {
+   "texto": "The boom.",
+   "parrafo": 0,
+   "t0": 2.294,
+   "dur": 0.916
+  },
+  {
+   "texto": "The seventh strike.",
+   "parrafo": 0,
+   "t0": 3.66,
+   "dur": 1.397
+  },
+  {
+   "texto": "For you, two reds and three yellows.",
+   "parrafo": 0,
+   "t0": 5.507,
+   "dur": 2.771
+  },
+  {
+   "texto": "For me, four greens and a yellow.",
+   "parrafo": 0,
+   "t0": 8.727,
+   "dur": 2.597
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 11.774,
+   "dur": 0.917
+  },
+  {
+   "texto": "Roy wasn't made of anything special.",
+   "parrafo": 0,
+   "t0": 13.141,
+   "dur": 2.453
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "current.",
+   "inicio": 0.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.136,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fire.",
+   "inicio": 1.276,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.294,
+   "dur": 0.14
+  },
+  {
+   "palabra": "boom.",
+   "inicio": 2.434,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.66,
+   "dur": 0.14
+  },
+  {
+   "palabra": "seventh",
+   "inicio": 3.8,
+   "dur": 0.46
+  },
+  {
+   "palabra": "strike.",
+   "inicio": 4.26,
+   "dur": 0.5
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.507,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 5.707,
+   "dur": 0.3
+  },
+  {
+   "palabra": "two",
+   "inicio": 6.367,
+   "dur": 0.34
+  },
+  {
+   "palabra": "reds",
+   "inicio": 6.707,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.127,
+   "dur": 0.08
+  },
+  {
+   "palabra": "three",
+   "inicio": 7.207,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellows.",
+   "inicio": 7.487,
+   "dur": 0.76
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.728,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me,",
+   "inicio": 8.927,
+   "dur": 0.26
+  },
+  {
+   "palabra": "four",
+   "inicio": 9.528,
+   "dur": 0.32
+  },
+  {
+   "palabra": "greens",
+   "inicio": 9.848,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.228,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.548,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 10.708,
+   "dur": 0.28
+  },
+  {
+   "palabra": "But",
+   "inicio": 11.774,
+   "dur": 0.16
+  },
+  {
+   "palabra": "here's",
+   "inicio": 11.934,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.214,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 12.334,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Roy",
+   "inicio": 13.141,
+   "dur": 0.34
+  },
+  {
+   "palabra": "wasn't",
+   "inicio": 13.481,
+   "dur": 0.44
+  },
+  {
+   "palabra": "made",
+   "inicio": 13.921,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.161,
+   "dur": 0.16
+  },
+  {
+   "palabra": "anything",
+   "inicio": 14.321,
+   "dur": 0.28
+  },
+  {
+   "palabra": "special.",
+   "inicio": 14.601,
+   "dur": 0.46
+  }
+ ]
+}
