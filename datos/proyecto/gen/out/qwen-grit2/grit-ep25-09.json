@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Nobody can reach him. He goes over the edge of Horseshoe Falls. At the edge, the water is moving faster than ever. Every second, more than two thousand tonnes of water pour over it. For you, the edge is yellow. If somebody is close enough to grab you, you might still get out. Deanne did. For me?",
+ "lineas": [
+  {
+   "texto": "Nobody can reach him.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.269
+  },
+  {
+   "texto": "He goes over the edge of Horseshoe Falls.",
+   "parrafo": 0,
+   "t0": 1.719,
+   "dur": 2.277
+  },
+  {
+   "texto": "At the edge, the water is moving faster than ever.",
+   "parrafo": 0,
+   "t0": 4.446,
+   "dur": 2.996
+  },
+  {
+   "texto": "Every second, more than two thousand tonnes of water pour over it.",
+   "parrafo": 0,
+   "t0": 7.892,
+   "dur": 4.328
+  },
+  {
+   "texto": "For you, the edge is yellow.",
+   "parrafo": 0,
+   "t0": 12.67,
+   "dur": 1.985
+  },
+  {
+   "texto": "If somebody is close enough to grab you, you might still get out.",
+   "parrafo": 0,
+   "t0": 15.104,
+   "dur": 3.343
+  },
+  {
+   "texto": "Deanne did.",
+   "parrafo": 0,
+   "t0": 18.898,
+   "dur": 0.804
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 20.151,
+   "dur": 0.562
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Nobody",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "can",
+   "inicio": 0.38,
+   "dur": 0.26
+  },
+  {
+   "palabra": "reach",
+   "inicio": 0.64,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him.",
+   "inicio": 0.92,
+   "dur": 0.18
+  },
+  {
+   "palabra": "He",
+   "inicio": 1.719,
+   "dur": 0.14
+  },
+  {
+   "palabra": "goes",
+   "inicio": 1.859,
+   "dur": 0.18
+  },
+  {
+   "palabra": "over",
+   "inicio": 2.039,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.279,
+   "dur": 0.16
+  },
+  {
+   "palabra": "edge",
+   "inicio": 2.439,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.679,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Horseshoe",
+   "inicio": 2.819,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Falls.",
+   "inicio": 3.219,
+   "dur": 0.26
+  },
+  {
+   "palabra": "At",
+   "inicio": 4.446,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.626,
+   "dur": 0.18
+  },
+  {
+   "palabra": "edge,",
+   "inicio": 4.806,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.366,
+   "dur": 0.08
+  },
+  {
+   "palabra": "water",
+   "inicio": 5.446,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.726,
+   "dur": 0.26
+  },
+  {
+   "palabra": "moving",
+   "inicio": 5.986,
+   "dur": 0.26
+  },
+  {
+   "palabra": "faster",
+   "inicio": 6.246,
+   "dur": 0.4
+  },
+  {
+   "palabra": "than",
+   "inicio": 6.646,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ever.",
+   "inicio": 6.906,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Every",
+   "inicio": 7.892,
+   "dur": 0.4
+  },
+  {
+   "palabra": "second,",
+   "inicio": 8.292,
+   "dur": 0.46
+  },
+  {
+   "palabra": "more",
+   "inicio": 8.992,
+   "dur": 0.1
+  },
+  {
+   "palabra": "than",
+   "inicio": 9.092,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 9.312,
+   "dur": 0.42
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 9.732,
+   "dur": 0.54
+  },
+  {
+   "palabra": "tonnes",
+   "inicio": 10.272,
+   "dur": 0.38
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.652,
+   "dur": 0.28
+  },
+  {
+   "palabra": "water",
+   "inicio": 10.932,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pour",
+   "inicio": 11.232,
+   "dur": 0.28
+  },
+  {
+   "palabra": "over",
+   "inicio": 11.512,
+   "dur": 0.4
+  },
+  {
+   "palabra": "it.",
+   "inicio": 11.912,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 12.67,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 12.85,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.25,
+   "dur": 0.1
+  },
+  {
+   "palabra": "edge",
+   "inicio": 13.35,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 13.71,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 13.93,
+   "dur": 0.34
+  },
+  {
+   "palabra": "If",
+   "inicio": 15.104,
+   "dur": 0.14
+  },
+  {
+   "palabra": "somebody",
+   "inicio": 15.244,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 15.604,
+   "dur": 0.2
+  },
+  {
+   "palabra": "close",
+   "inicio": 15.804,
+   "dur": 0.26
+  },
+  {
+   "palabra": "enough",
+   "inicio": 16.064,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.304,
+   "dur": 0.18
+  },
+  {
+   "palabra": "grab",
+   "inicio": 16.484,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you,",
+   "inicio": 16.744,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 17.084,
+   "dur": 0.1
+  },
+  {
+   "palabra": "might",
+   "inicio": 17.184,
+   "dur": 0.24
+  },
+  {
+   "palabra": "still",
+   "inicio": 17.424,
+   "dur": 0.38
+  },
+  {
+   "palabra": "get",
+   "inicio": 17.804,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out.",
+   "inicio": 18.024,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Deanne",
+   "inicio": 18.898,
+   "dur": 0.36
+  },
+  {
+   "palabra": "did.",
+   "inicio": 19.258,
+   "dur": 0.2
+  },
+  {
+   "palabra": "For",
+   "inicio": 20.151,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 20.311,
+   "dur": 0.16
+  }
+ ]
+}
