@@ -1,0 +1,272 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He thought, no problem. I'll just keep running. I'll find the trail. But every step took him further away. For you, the sandstorm is yellow. You can't see, you can barely breathe, but you're still alive. For me? Wind is how tardigrades travel.",
+ "lineas": [
+  {
+   "texto": "He thought, no problem.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.613
+  },
+  {
+   "texto": "I'll just keep running.",
+   "parrafo": 0,
+   "t0": 2.063,
+   "dur": 1.125
+  },
+  {
+   "texto": "I'll find the trail.",
+   "parrafo": 0,
+   "t0": 3.638,
+   "dur": 1.118
+  },
+  {
+   "texto": "But every step took him further away.",
+   "parrafo": 0,
+   "t0": 5.207,
+   "dur": 2.438
+  },
+  {
+   "texto": "For you, the sandstorm is yellow.",
+   "parrafo": 0,
+   "t0": 8.095,
+   "dur": 2.614
+  },
+  {
+   "texto": "You can't see, you can barely breathe, but you're still alive.",
+   "parrafo": 0,
+   "t0": 11.159,
+   "dur": 3.94
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 15.549,
+   "dur": 0.677
+  },
+  {
+   "texto": "Wind is how tardigrades travel.",
+   "parrafo": 0,
+   "t0": 16.725,
+   "dur": 1.939
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thought,",
+   "inicio": 0.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.86,
+   "dur": 0.14
+  },
+  {
+   "palabra": "problem.",
+   "inicio": 1.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'll",
+   "inicio": 2.063,
+   "dur": 0.22
+  },
+  {
+   "palabra": "just",
+   "inicio": 2.283,
+   "dur": 0.18
+  },
+  {
+   "palabra": "keep",
+   "inicio": 2.463,
+   "dur": 0.18
+  },
+  {
+   "palabra": "running.",
+   "inicio": 2.643,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'll",
+   "inicio": 3.638,
+   "dur": 0.2
+  },
+  {
+   "palabra": "find",
+   "inicio": 3.838,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.078,
+   "dur": 0.16
+  },
+  {
+   "palabra": "trail.",
+   "inicio": 4.238,
+   "dur": 0.22
+  },
+  {
+   "palabra": "But",
+   "inicio": 5.207,
+   "dur": 0.16
+  },
+  {
+   "palabra": "every",
+   "inicio": 5.367,
+   "dur": 0.38
+  },
+  {
+   "palabra": "step",
+   "inicio": 5.747,
+   "dur": 0.36
+  },
+  {
+   "palabra": "took",
+   "inicio": 6.107,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him",
+   "inicio": 6.387,
+   "dur": 0.16
+  },
+  {
+   "palabra": "further",
+   "inicio": 6.547,
+   "dur": 0.34
+  },
+  {
+   "palabra": "away.",
+   "inicio": 6.887,
+   "dur": 0.46
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.095,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.275,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.975,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sandstorm",
+   "inicio": 9.095,
+   "dur": 0.62
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.715,
+   "dur": 0.3
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 10.015,
+   "dur": 0.34
+  },
+  {
+   "palabra": "You",
+   "inicio": 11.159,
+   "dur": 0.18
+  },
+  {
+   "palabra": "can't",
+   "inicio": 11.339,
+   "dur": 0.3
+  },
+  {
+   "palabra": "see,",
+   "inicio": 11.639,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you",
+   "inicio": 12.319,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can",
+   "inicio": 12.459,
+   "dur": 0.18
+  },
+  {
+   "palabra": "barely",
+   "inicio": 12.639,
+   "dur": 0.26
+  },
+  {
+   "palabra": "breathe,",
+   "inicio": 12.899,
+   "dur": 0.46
+  },
+  {
+   "palabra": "but",
+   "inicio": 13.719,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you're",
+   "inicio": 13.899,
+   "dur": 0.2
+  },
+  {
+   "palabra": "still",
+   "inicio": 14.099,
+   "dur": 0.22
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 14.319,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.549,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 15.749,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Wind",
+   "inicio": 16.725,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.985,
+   "dur": 0.24
+  },
+  {
+   "palabra": "how",
+   "inicio": 17.225,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 17.385,
+   "dur": 0.64
+  },
+  {
+   "palabra": "travel.",
+   "inicio": 18.025,
+   "dur": 0.4
+  }
+ ]
+}
