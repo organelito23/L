@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Lightning hits him again. His hair catches fire again. His legs are burned. One of his shoes is knocked right off his foot. Lightning does strange things like that. It can even turn the sweat on your skin into steam in an instant. For you, the fire is yellow. It hurts, and it can scar, but you can put it out.",
+ "lineas": [
+  {
+   "texto": "Lightning hits him again.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.767
+  },
+  {
+   "texto": "His hair catches fire again.",
+   "parrafo": 0,
+   "t0": 2.217,
+   "dur": 1.876
+  },
+  {
+   "texto": "His legs are burned.",
+   "parrafo": 0,
+   "t0": 4.543,
+   "dur": 1.685
+  },
+  {
+   "texto": "One of his shoes is knocked right off his foot.",
+   "parrafo": 0,
+   "t0": 6.678,
+   "dur": 2.295
+  },
+  {
+   "texto": "Lightning does strange things like that.",
+   "parrafo": 0,
+   "t0": 9.424,
+   "dur": 2.212
+  },
+  {
+   "texto": "It can even turn the sweat on your skin into steam in an instant.",
+   "parrafo": 0,
+   "t0": 12.086,
+   "dur": 3.337
+  },
+  {
+   "texto": "For you, the fire is yellow.",
+   "parrafo": 0,
+   "t0": 15.873,
+   "dur": 1.894
+  },
+  {
+   "texto": "It hurts, and it can scar, but you can put it out.",
+   "parrafo": 0,
+   "t0": 18.218,
+   "dur": 3.142
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Lightning",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hits",
+   "inicio": 0.38,
+   "dur": 0.4
+  },
+  {
+   "palabra": "him",
+   "inicio": 0.78,
+   "dur": 0.18
+  },
+  {
+   "palabra": "again.",
+   "inicio": 0.96,
+   "dur": 0.26
+  },
+  {
+   "palabra": "His",
+   "inicio": 2.217,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hair",
+   "inicio": 2.397,
+   "dur": 0.26
+  },
+  {
+   "palabra": "catches",
+   "inicio": 2.657,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fire",
+   "inicio": 2.937,
+   "dur": 0.38
+  },
+  {
+   "palabra": "again.",
+   "inicio": 3.317,
+   "dur": 0.36
+  },
+  {
+   "palabra": "His",
+   "inicio": 4.543,
+   "dur": 0.18
+  },
+  {
+   "palabra": "legs",
+   "inicio": 4.723,
+   "dur": 0.36
+  },
+  {
+   "palabra": "are",
+   "inicio": 5.083,
+   "dur": 0.24
+  },
+  {
+   "palabra": "burned.",
+   "inicio": 5.323,
+   "dur": 0.48
+  },
+  {
+   "palabra": "One",
+   "inicio": 6.678,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.858,
+   "dur": 0.12
+  },
+  {
+   "palabra": "his",
+   "inicio": 6.978,
+   "dur": 0.14
+  },
+  {
+   "palabra": "shoes",
+   "inicio": 7.118,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 7.398,
+   "dur": 0.24
+  },
+  {
+   "palabra": "knocked",
+   "inicio": 7.638,
+   "dur": 0.28
+  },
+  {
+   "palabra": "right",
+   "inicio": 7.918,
+   "dur": 0.32
+  },
+  {
+   "palabra": "off",
+   "inicio": 8.238,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 8.478,
+   "dur": 0.16
+  },
+  {
+   "palabra": "foot.",
+   "inicio": 8.638,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Lightning",
+   "inicio": 9.424,
+   "dur": 0.36
+  },
+  {
+   "palabra": "does",
+   "inicio": 9.784,
+   "dur": 0.34
+  },
+  {
+   "palabra": "strange",
+   "inicio": 10.124,
+   "dur": 0.38
+  },
+  {
+   "palabra": "things",
+   "inicio": 10.504,
+   "dur": 0.34
+  },
+  {
+   "palabra": "like",
+   "inicio": 10.844,
+   "dur": 0.26
+  },
+  {
+   "palabra": "that.",
+   "inicio": 11.104,
+   "dur": 0.26
+  },
+  {
+   "palabra": "It",
+   "inicio": 12.086,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can",
+   "inicio": 12.226,
+   "dur": 0.14
+  },
+  {
+   "palabra": "even",
+   "inicio": 12.366,
+   "dur": 0.26
+  },
+  {
+   "palabra": "turn",
+   "inicio": 12.626,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.906,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sweat",
+   "inicio": 13.066,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 13.266,
+   "dur": 0.18
+  },
+  {
+   "palabra": "your",
+   "inicio": 13.446,
+   "dur": 0.14
+  },
+  {
+   "palabra": "skin",
+   "inicio": 13.586,
+   "dur": 0.3
+  },
+  {
+   "palabra": "into",
+   "inicio": 13.886,
+   "dur": 0.24
+  },
+  {
+   "palabra": "steam",
+   "inicio": 14.126,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.486,
+   "dur": 0.16
+  },
+  {
+   "palabra": "an",
+   "inicio": 14.646,
+   "dur": 0.1
+  },
+  {
+   "palabra": "instant.",
+   "inicio": 14.746,
+   "dur": 0.38
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.873,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 16.073,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.473,
+   "dur": 0.08
+  },
+  {
+   "palabra": "fire",
+   "inicio": 16.553,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.833,
+   "dur": 0.24
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 17.073,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It",
+   "inicio": 18.218,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hurts,",
+   "inicio": 18.398,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.118,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it",
+   "inicio": 19.358,
+   "dur": 0.1
+  },
+  {
+   "palabra": "can",
+   "inicio": 19.458,
+   "dur": 0.14
+  },
+  {
+   "palabra": "scar,",
+   "inicio": 19.598,
+   "dur": 0.4
+  },
+  {
+   "palabra": "but",
+   "inicio": 20.198,
+   "dur": 0.08
+  },
+  {
+   "palabra": "you",
+   "inicio": 20.278,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can",
+   "inicio": 20.418,
+   "dur": 0.14
+  },
+  {
+   "palabra": "put",
+   "inicio": 20.558,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 20.718,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 20.858,
+   "dur": 0.22
+  }
+ ]
+}
