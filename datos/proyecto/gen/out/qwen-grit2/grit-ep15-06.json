@@ -1,0 +1,387 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The death zone. Above eight thousand meters, climbers call it the death zone. Up there, every breath gives you only about a third of the oxygen you get at sea level. Your muscles get weak. Your thinking gets slow. Every step feels like ten. Most climbers carry bottles of oxygen, and breathe it through a mask. But even with oxygen, your body is slowly breaking down.",
+ "lineas": [
+  {
+   "texto": "The death zone.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.201
+  },
+  {
+   "texto": "Above eight thousand meters, climbers call it the death zone.",
+   "parrafo": 0,
+   "t0": 1.651,
+   "dur": 3.583
+  },
+  {
+   "texto": "Up there, every breath gives you only about a third of the oxygen you get at sea level.",
+   "parrafo": 0,
+   "t0": 5.684,
+   "dur": 5.25
+  },
+  {
+   "texto": "Your muscles get weak.",
+   "parrafo": 0,
+   "t0": 11.384,
+   "dur": 1.477
+  },
+  {
+   "texto": "Your thinking gets slow.",
+   "parrafo": 0,
+   "t0": 13.312,
+   "dur": 1.375
+  },
+  {
+   "texto": "Every step feels like ten.",
+   "parrafo": 0,
+   "t0": 15.137,
+   "dur": 1.872
+  },
+  {
+   "texto": "Most climbers carry bottles of oxygen, and breathe it through a mask.",
+   "parrafo": 0,
+   "t0": 17.459,
+   "dur": 3.909
+  },
+  {
+   "texto": "But even with oxygen, your body is slowly breaking down.",
+   "parrafo": 0,
+   "t0": 21.818,
+   "dur": 3.841
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "death",
+   "inicio": 0.1,
+   "dur": 0.26
+  },
+  {
+   "palabra": "zone.",
+   "inicio": 0.36,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Above",
+   "inicio": 1.651,
+   "dur": 0.3
+  },
+  {
+   "palabra": "eight",
+   "inicio": 1.951,
+   "dur": 0.44
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 2.391,
+   "dur": 0.46
+  },
+  {
+   "palabra": "meters,",
+   "inicio": 2.851,
+   "dur": 0.42
+  },
+  {
+   "palabra": "climbers",
+   "inicio": 3.511,
+   "dur": 0.42
+  },
+  {
+   "palabra": "call",
+   "inicio": 3.931,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.151,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.311,
+   "dur": 0.14
+  },
+  {
+   "palabra": "death",
+   "inicio": 4.451,
+   "dur": 0.24
+  },
+  {
+   "palabra": "zone.",
+   "inicio": 4.691,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Up",
+   "inicio": 5.684,
+   "dur": 0.2
+  },
+  {
+   "palabra": "there,",
+   "inicio": 5.884,
+   "dur": 0.34
+  },
+  {
+   "palabra": "every",
+   "inicio": 6.424,
+   "dur": 0.24
+  },
+  {
+   "palabra": "breath",
+   "inicio": 6.664,
+   "dur": 0.34
+  },
+  {
+   "palabra": "gives",
+   "inicio": 7.004,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 7.344,
+   "dur": 0.2
+  },
+  {
+   "palabra": "only",
+   "inicio": 7.544,
+   "dur": 0.38
+  },
+  {
+   "palabra": "about",
+   "inicio": 7.924,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.184,
+   "dur": 0.18
+  },
+  {
+   "palabra": "third",
+   "inicio": 8.364,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.624,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.804,
+   "dur": 0.12
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 8.924,
+   "dur": 0.5
+  },
+  {
+   "palabra": "you",
+   "inicio": 9.424,
+   "dur": 0.28
+  },
+  {
+   "palabra": "get",
+   "inicio": 9.704,
+   "dur": 0.22
+  },
+  {
+   "palabra": "at",
+   "inicio": 9.924,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sea",
+   "inicio": 10.064,
+   "dur": 0.3
+  },
+  {
+   "palabra": "level.",
+   "inicio": 10.364,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Your",
+   "inicio": 11.384,
+   "dur": 0.16
+  },
+  {
+   "palabra": "muscles",
+   "inicio": 11.544,
+   "dur": 0.42
+  },
+  {
+   "palabra": "get",
+   "inicio": 11.964,
+   "dur": 0.3
+  },
+  {
+   "palabra": "weak.",
+   "inicio": 12.264,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Your",
+   "inicio": 13.312,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thinking",
+   "inicio": 13.472,
+   "dur": 0.34
+  },
+  {
+   "palabra": "gets",
+   "inicio": 13.812,
+   "dur": 0.3
+  },
+  {
+   "palabra": "slow.",
+   "inicio": 14.112,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Every",
+   "inicio": 15.137,
+   "dur": 0.36
+  },
+  {
+   "palabra": "step",
+   "inicio": 15.497,
+   "dur": 0.28
+  },
+  {
+   "palabra": "feels",
+   "inicio": 15.777,
+   "dur": 0.32
+  },
+  {
+   "palabra": "like",
+   "inicio": 16.097,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ten.",
+   "inicio": 16.357,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Most",
+   "inicio": 17.459,
+   "dur": 0.3
+  },
+  {
+   "palabra": "climbers",
+   "inicio": 17.759,
+   "dur": 0.5
+  },
+  {
+   "palabra": "carry",
+   "inicio": 18.259,
+   "dur": 0.28
+  },
+  {
+   "palabra": "bottles",
+   "inicio": 18.539,
+   "dur": 0.38
+  },
+  {
+   "palabra": "of",
+   "inicio": 18.919,
+   "dur": 0.18
+  },
+  {
+   "palabra": "oxygen,",
+   "inicio": 19.099,
+   "dur": 0.54
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.959,
+   "dur": 0.06
+  },
+  {
+   "palabra": "breathe",
+   "inicio": 19.999,
+   "dur": 0.36
+  },
+  {
+   "palabra": "it",
+   "inicio": 20.359,
+   "dur": 0.18
+  },
+  {
+   "palabra": "through",
+   "inicio": 20.539,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.739,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mask.",
+   "inicio": 20.859,
+   "dur": 0.28
+  },
+  {
+   "palabra": "But",
+   "inicio": 21.818,
+   "dur": 0.18
+  },
+  {
+   "palabra": "even",
+   "inicio": 21.998,
+   "dur": 0.34
+  },
+  {
+   "palabra": "with",
+   "inicio": 22.338,
+   "dur": 0.24
+  },
+  {
+   "palabra": "oxygen,",
+   "inicio": 22.578,
+   "dur": 0.54
+  },
+  {
+   "palabra": "your",
+   "inicio": 23.378,
+   "dur": 0.08
+  },
+  {
+   "palabra": "body",
+   "inicio": 23.458,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 23.858,
+   "dur": 0.28
+  },
+  {
+   "palabra": "slowly",
+   "inicio": 24.138,
+   "dur": 0.44
+  },
+  {
+   "palabra": "breaking",
+   "inicio": 24.578,
+   "dur": 0.42
+  },
+  {
+   "palabra": "down.",
+   "inicio": 24.998,
+   "dur": 0.38
+  }
+ ]
+}
