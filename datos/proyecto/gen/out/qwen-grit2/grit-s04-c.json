@@ -1,0 +1,202 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Three years later, the thick clumps had survived about as well as the ones that stayed safe on the ground. So could life ride a rock from one planet to another? Watch the full video.",
+ "lineas": [
+  {
+   "texto": "Three years later, the thick clumps had survived about as well as the ones that stayed safe on the ground.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.337
+  },
+  {
+   "texto": "So could life ride a rock from one planet to another?",
+   "parrafo": 1,
+   "t0": 5.787,
+   "dur": 3.044
+  },
+  {
+   "texto": "Watch the full video.",
+   "parrafo": 1,
+   "t0": 9.331,
+   "dur": 1.5
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Three",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "years",
+   "inicio": 0.3,
+   "dur": 0.32
+  },
+  {
+   "palabra": "later,",
+   "inicio": 0.62,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.18,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thick",
+   "inicio": 1.28,
+   "dur": 0.26
+  },
+  {
+   "palabra": "clumps",
+   "inicio": 1.54,
+   "dur": 0.5
+  },
+  {
+   "palabra": "had",
+   "inicio": 2.04,
+   "dur": 0.14
+  },
+  {
+   "palabra": "survived",
+   "inicio": 2.18,
+   "dur": 0.4
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.58,
+   "dur": 0.34
+  },
+  {
+   "palabra": "as",
+   "inicio": 2.92,
+   "dur": 0.2
+  },
+  {
+   "palabra": "well",
+   "inicio": 3.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "as",
+   "inicio": 3.32,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.46,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ones",
+   "inicio": 3.56,
+   "dur": 0.2
+  },
+  {
+   "palabra": "that",
+   "inicio": 3.76,
+   "dur": 0.18
+  },
+  {
+   "palabra": "stayed",
+   "inicio": 3.94,
+   "dur": 0.28
+  },
+  {
+   "palabra": "safe",
+   "inicio": 4.22,
+   "dur": 0.34
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.56,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.72,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ground.",
+   "inicio": 4.82,
+   "dur": 0.24
+  },
+  {
+   "palabra": "So",
+   "inicio": 5.787,
+   "dur": 0.3
+  },
+  {
+   "palabra": "could",
+   "inicio": 6.087,
+   "dur": 0.22
+  },
+  {
+   "palabra": "life",
+   "inicio": 6.307,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ride",
+   "inicio": 6.547,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.807,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rock",
+   "inicio": 6.947,
+   "dur": 0.26
+  },
+  {
+   "palabra": "from",
+   "inicio": 7.207,
+   "dur": 0.24
+  },
+  {
+   "palabra": "one",
+   "inicio": 7.447,
+   "dur": 0.18
+  },
+  {
+   "palabra": "planet",
+   "inicio": 7.627,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.947,
+   "dur": 0.22
+  },
+  {
+   "palabra": "another?",
+   "inicio": 8.167,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Watch",
+   "inicio": 9.331,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.571,
+   "dur": 0.24
+  },
+  {
+   "palabra": "full",
+   "inicio": 9.811,
+   "dur": 0.2
+  },
+  {
+   "palabra": "video.",
+   "inicio": 10.011,
+   "dur": 0.34
+  }
+ ]
+}
