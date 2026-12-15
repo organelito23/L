@@ -1,0 +1,272 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "But at that distance, you can get up. For me? Tardigrades have survived shock pressures of about a gigapascal. That's ten thousand times the air pressure around you. Green. Stage three. The journey. The next morning, he decided to go home to Nagasaki.",
+ "lineas": [
+  {
+   "texto": "But at that distance, you can get up.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.021
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 2.471,
+   "dur": 0.677
+  },
+  {
+   "texto": "Tardigrades have survived shock pressures of about a gigapascal.",
+   "parrafo": 0,
+   "t0": 3.648,
+   "dur": 3.787
+  },
+  {
+   "texto": "That's ten thousand times the air pressure around you.",
+   "parrafo": 0,
+   "t0": 7.885,
+   "dur": 3.023
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 11.357,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 12.509,
+   "dur": 0.932
+  },
+  {
+   "texto": "The journey.",
+   "parrafo": 1,
+   "t0": 13.891,
+   "dur": 1.0
+  },
+  {
+   "texto": "The next morning, he decided to go home to Nagasaki.",
+   "parrafo": 1,
+   "t0": 15.341,
+   "dur": 3.021
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "But",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.14,
+   "dur": 0.14
+  },
+  {
+   "palabra": "that",
+   "inicio": 0.28,
+   "dur": 0.16
+  },
+  {
+   "palabra": "distance,",
+   "inicio": 0.44,
+   "dur": 0.48
+  },
+  {
+   "palabra": "you",
+   "inicio": 1.1,
+   "dur": 0.08
+  },
+  {
+   "palabra": "can",
+   "inicio": 1.18,
+   "dur": 0.34
+  },
+  {
+   "palabra": "get",
+   "inicio": 1.52,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up.",
+   "inicio": 1.8,
+   "dur": 0.14
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.471,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 2.671,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Tardigrades",
+   "inicio": 3.648,
+   "dur": 0.64
+  },
+  {
+   "palabra": "have",
+   "inicio": 4.288,
+   "dur": 0.18
+  },
+  {
+   "palabra": "survived",
+   "inicio": 4.468,
+   "dur": 0.44
+  },
+  {
+   "palabra": "shock",
+   "inicio": 4.908,
+   "dur": 0.5
+  },
+  {
+   "palabra": "pressures",
+   "inicio": 5.408,
+   "dur": 0.46
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.868,
+   "dur": 0.24
+  },
+  {
+   "palabra": "about",
+   "inicio": 6.108,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.308,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gigapascal.",
+   "inicio": 6.448,
+   "dur": 0.64
+  },
+  {
+   "palabra": "That's",
+   "inicio": 7.885,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ten",
+   "inicio": 8.225,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 8.465,
+   "dur": 0.46
+  },
+  {
+   "palabra": "times",
+   "inicio": 8.925,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.345,
+   "dur": 0.22
+  },
+  {
+   "palabra": "air",
+   "inicio": 9.565,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 9.745,
+   "dur": 0.34
+  },
+  {
+   "palabra": "around",
+   "inicio": 10.085,
+   "dur": 0.36
+  },
+  {
+   "palabra": "you.",
+   "inicio": 10.445,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 11.357,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 12.509,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 12.849,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.891,
+   "dur": 0.16
+  },
+  {
+   "palabra": "journey.",
+   "inicio": 14.051,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.341,
+   "dur": 0.12
+  },
+  {
+   "palabra": "next",
+   "inicio": 15.461,
+   "dur": 0.24
+  },
+  {
+   "palabra": "morning,",
+   "inicio": 15.701,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he",
+   "inicio": 16.061,
+   "dur": 0.22
+  },
+  {
+   "palabra": "decided",
+   "inicio": 16.281,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.581,
+   "dur": 0.22
+  },
+  {
+   "palabra": "go",
+   "inicio": 16.801,
+   "dur": 0.12
+  },
+  {
+   "palabra": "home",
+   "inicio": 16.921,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.121,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Nagasaki.",
+   "inicio": 17.261,
+   "dur": 0.4
+  }
+ ]
+}
