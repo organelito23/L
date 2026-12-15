@@ -1,0 +1,347 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Again, and again. The rain was so thick he said he had to hold his breath, so he wouldn't drown. In the sky. For you, being trapped in a storm elevator is yellow. Terrifying, but it didn't kill either of them. For me? Wind carries tiny creatures like me around all the time. That's one way we travel.",
+ "lineas": [
+  {
+   "texto": "Again, and again.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.585
+  },
+  {
+   "texto": "The rain was so thick he said he had to hold his breath, so he wouldn't drown.",
+   "parrafo": 0,
+   "t0": 2.035,
+   "dur": 4.519
+  },
+  {
+   "texto": "In the sky.",
+   "parrafo": 0,
+   "t0": 7.003,
+   "dur": 0.931
+  },
+  {
+   "texto": "For you, being trapped in a storm elevator is yellow.",
+   "parrafo": 0,
+   "t0": 8.385,
+   "dur": 3.288
+  },
+  {
+   "texto": "Terrifying, but it didn't kill either of them.",
+   "parrafo": 0,
+   "t0": 12.123,
+   "dur": 2.859
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 15.431,
+   "dur": 0.562
+  },
+  {
+   "texto": "Wind carries tiny creatures like me around all the time.",
+   "parrafo": 0,
+   "t0": 16.493,
+   "dur": 3.352
+  },
+  {
+   "texto": "That's one way we travel.",
+   "parrafo": 0,
+   "t0": 20.295,
+   "dur": 1.591
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Again,",
+   "inicio": 0.0,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 0.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "again.",
+   "inicio": 0.96,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.035,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rain",
+   "inicio": 2.155,
+   "dur": 0.32
+  },
+  {
+   "palabra": "was",
+   "inicio": 2.475,
+   "dur": 0.22
+  },
+  {
+   "palabra": "so",
+   "inicio": 2.695,
+   "dur": 0.28
+  },
+  {
+   "palabra": "thick",
+   "inicio": 2.975,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 3.315,
+   "dur": 0.24
+  },
+  {
+   "palabra": "said",
+   "inicio": 3.555,
+   "dur": 0.26
+  },
+  {
+   "palabra": "he",
+   "inicio": 3.815,
+   "dur": 0.18
+  },
+  {
+   "palabra": "had",
+   "inicio": 3.995,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.215,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hold",
+   "inicio": 4.355,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 4.555,
+   "dur": 0.18
+  },
+  {
+   "palabra": "breath,",
+   "inicio": 4.735,
+   "dur": 0.28
+  },
+  {
+   "palabra": "so",
+   "inicio": 5.255,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 5.415,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wouldn't",
+   "inicio": 5.555,
+   "dur": 0.34
+  },
+  {
+   "palabra": "drown.",
+   "inicio": 5.895,
+   "dur": 0.32
+  },
+  {
+   "palabra": "In",
+   "inicio": 7.004,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.204,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sky.",
+   "inicio": 7.344,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.385,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.565,
+   "dur": 0.26
+  },
+  {
+   "palabra": "being",
+   "inicio": 9.005,
+   "dur": 0.14
+  },
+  {
+   "palabra": "trapped",
+   "inicio": 9.145,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.505,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.725,
+   "dur": 0.1
+  },
+  {
+   "palabra": "storm",
+   "inicio": 9.825,
+   "dur": 0.28
+  },
+  {
+   "palabra": "elevator",
+   "inicio": 10.105,
+   "dur": 0.48
+  },
+  {
+   "palabra": "is",
+   "inicio": 10.585,
+   "dur": 0.36
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 10.945,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Terrifying,",
+   "inicio": 12.155,
+   "dur": 0.286
+  },
+  {
+   "palabra": "but",
+   "inicio": 12.472,
+   "dur": 0.286
+  },
+  {
+   "palabra": "it",
+   "inicio": 12.79,
+   "dur": 0.286
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 13.107,
+   "dur": 0.286
+  },
+  {
+   "palabra": "kill",
+   "inicio": 13.425,
+   "dur": 0.286
+  },
+  {
+   "palabra": "either",
+   "inicio": 13.743,
+   "dur": 0.286
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.06,
+   "dur": 0.286
+  },
+  {
+   "palabra": "them.",
+   "inicio": 14.378,
+   "dur": 0.286
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.431,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 15.591,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Wind",
+   "inicio": 16.493,
+   "dur": 0.22
+  },
+  {
+   "palabra": "carries",
+   "inicio": 16.713,
+   "dur": 0.34
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 17.053,
+   "dur": 0.34
+  },
+  {
+   "palabra": "creatures",
+   "inicio": 17.393,
+   "dur": 0.44
+  },
+  {
+   "palabra": "like",
+   "inicio": 17.833,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me",
+   "inicio": 18.073,
+   "dur": 0.22
+  },
+  {
+   "palabra": "around",
+   "inicio": 18.293,
+   "dur": 0.28
+  },
+  {
+   "palabra": "all",
+   "inicio": 18.573,
+   "dur": 0.54
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.113,
+   "dur": 0.16
+  },
+  {
+   "palabra": "time.",
+   "inicio": 19.273,
+   "dur": 0.32
+  },
+  {
+   "palabra": "That's",
+   "inicio": 20.295,
+   "dur": 0.32
+  },
+  {
+   "palabra": "one",
+   "inicio": 20.615,
+   "dur": 0.28
+  },
+  {
+   "palabra": "way",
+   "inicio": 20.895,
+   "dur": 0.26
+  },
+  {
+   "palabra": "we",
+   "inicio": 21.155,
+   "dur": 0.16
+  },
+  {
+   "palabra": "travel.",
+   "inicio": 21.315,
+   "dur": 0.28
+  }
+ ]
+}
