@@ -1,0 +1,237 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Let's look at the scoreboard. The death zone. The confusion. The night. The morning. The way down. For you, it's one green, two yellows, and two reds. For me, three greens, one yellow, and one red.",
+ "lineas": [
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.385
+  },
+  {
+   "texto": "The death zone.",
+   "parrafo": 0,
+   "t0": 1.835,
+   "dur": 0.962
+  },
+  {
+   "texto": "The confusion.",
+   "parrafo": 0,
+   "t0": 3.248,
+   "dur": 0.941
+  },
+  {
+   "texto": "The night.",
+   "parrafo": 0,
+   "t0": 4.639,
+   "dur": 0.616
+  },
+  {
+   "texto": "The morning.",
+   "parrafo": 0,
+   "t0": 5.705,
+   "dur": 0.793
+  },
+  {
+   "texto": "The way down.",
+   "parrafo": 0,
+   "t0": 6.948,
+   "dur": 1.017
+  },
+  {
+   "texto": "For you, it's one green, two yellows, and two reds.",
+   "parrafo": 0,
+   "t0": 8.416,
+   "dur": 3.25
+  },
+  {
+   "texto": "For me, three greens, one yellow, and one red.",
+   "parrafo": 0,
+   "t0": 12.116,
+   "dur": 3.281
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Let's",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 0.28,
+   "dur": 0.14
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 0.64,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.835,
+   "dur": 0.1
+  },
+  {
+   "palabra": "death",
+   "inicio": 1.935,
+   "dur": 0.3
+  },
+  {
+   "palabra": "zone.",
+   "inicio": 2.235,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.248,
+   "dur": 0.12
+  },
+  {
+   "palabra": "confusion.",
+   "inicio": 3.368,
+   "dur": 0.42
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.639,
+   "dur": 0.12
+  },
+  {
+   "palabra": "night.",
+   "inicio": 4.759,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.705,
+   "dur": 0.14
+  },
+  {
+   "palabra": "morning.",
+   "inicio": 5.845,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.948,
+   "dur": 0.12
+  },
+  {
+   "palabra": "way",
+   "inicio": 7.068,
+   "dur": 0.2
+  },
+  {
+   "palabra": "down.",
+   "inicio": 7.268,
+   "dur": 0.38
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.416,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.596,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it's",
+   "inicio": 9.196,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 9.416,
+   "dur": 0.2
+  },
+  {
+   "palabra": "green,",
+   "inicio": 9.616,
+   "dur": 0.26
+  },
+  {
+   "palabra": "two",
+   "inicio": 10.036,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellows,",
+   "inicio": 10.236,
+   "dur": 0.5
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.796,
+   "dur": 0.06
+  },
+  {
+   "palabra": "two",
+   "inicio": 10.816,
+   "dur": 0.2
+  },
+  {
+   "palabra": "reds.",
+   "inicio": 11.016,
+   "dur": 0.52
+  },
+  {
+   "palabra": "For",
+   "inicio": 12.116,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 12.296,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three",
+   "inicio": 12.736,
+   "dur": 0.22
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 12.956,
+   "dur": 0.5
+  },
+  {
+   "palabra": "one",
+   "inicio": 13.636,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yellow,",
+   "inicio": 13.796,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.356,
+   "dur": 0.14
+  },
+  {
+   "palabra": "one",
+   "inicio": 14.496,
+   "dur": 0.28
+  },
+  {
+   "palabra": "red.",
+   "inicio": 14.776,
+   "dur": 0.36
+  }
+ ]
+}
