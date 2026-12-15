@@ -1,0 +1,193 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "More than a hundred doctors and nurses work on her, for about nine hours. Then her heart starts beating again. So how can the cold save your life? Watch the full video.",
+ "lineas": [
+  {
+   "texto": "More than a hundred doctors and nurses work on her, for about nine hours.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.068
+  },
+  {
+   "texto": "Then her heart starts beating again.",
+   "parrafo": 0,
+   "t0": 4.518,
+   "dur": 2.053
+  },
+  {
+   "texto": "So how can the cold save your life?",
+   "parrafo": 1,
+   "t0": 7.021,
+   "dur": 2.214
+  },
+  {
+   "texto": "Watch the full video.",
+   "parrafo": 1,
+   "t0": 9.735,
+   "dur": 1.5
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "More",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "than",
+   "inicio": 0.26,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 0.6,
+   "dur": 0.24
+  },
+  {
+   "palabra": "doctors",
+   "inicio": 0.84,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.26,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nurses",
+   "inicio": 1.46,
+   "dur": 0.34
+  },
+  {
+   "palabra": "work",
+   "inicio": 1.8,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 2.1,
+   "dur": 0.22
+  },
+  {
+   "palabra": "her,",
+   "inicio": 2.32,
+   "dur": 0.16
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.54,
+   "dur": 0.12
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.66,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nine",
+   "inicio": 2.88,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 3.2,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Then",
+   "inicio": 4.518,
+   "dur": 0.18
+  },
+  {
+   "palabra": "her",
+   "inicio": 4.698,
+   "dur": 0.18
+  },
+  {
+   "palabra": "heart",
+   "inicio": 4.878,
+   "dur": 0.26
+  },
+  {
+   "palabra": "starts",
+   "inicio": 5.138,
+   "dur": 0.34
+  },
+  {
+   "palabra": "beating",
+   "inicio": 5.478,
+   "dur": 0.4
+  },
+  {
+   "palabra": "again.",
+   "inicio": 5.878,
+   "dur": 0.44
+  },
+  {
+   "palabra": "So",
+   "inicio": 7.021,
+   "dur": 0.22
+  },
+  {
+   "palabra": "how",
+   "inicio": 7.241,
+   "dur": 0.22
+  },
+  {
+   "palabra": "can",
+   "inicio": 7.461,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.661,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cold",
+   "inicio": 7.781,
+   "dur": 0.24
+  },
+  {
+   "palabra": "save",
+   "inicio": 8.021,
+   "dur": 0.3
+  },
+  {
+   "palabra": "your",
+   "inicio": 8.321,
+   "dur": 0.2
+  },
+  {
+   "palabra": "life?",
+   "inicio": 8.521,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Watch",
+   "inicio": 9.735,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.975,
+   "dur": 0.24
+  },
+  {
+   "palabra": "full",
+   "inicio": 10.215,
+   "dur": 0.2
+  },
+  {
+   "palabra": "video.",
+   "inicio": 10.415,
+   "dur": 0.34
+  }
+ ]
+}
