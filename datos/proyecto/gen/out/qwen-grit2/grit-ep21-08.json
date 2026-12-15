@@ -1,0 +1,302 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Tardigrades have been sent into space, with no air at all, and some came back alive. Green. Stage three. The fall. Here's something strange. Falling, by itself, doesn't hurt you. The air pushes back on you. A falling person stops speeding up at around two hundred kilometers an hour.",
+ "lineas": [
+  {
+   "texto": "Tardigrades have been sent into space, with no air at all, and some came back alive.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.967
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 5.417,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 6.569,
+   "dur": 0.932
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 1,
+   "t0": 7.951,
+   "dur": 0.885
+  },
+  {
+   "texto": "Here's something strange.",
+   "parrafo": 1,
+   "t0": 9.286,
+   "dur": 1.548
+  },
+  {
+   "texto": "Falling, by itself, doesn't hurt you.",
+   "parrafo": 1,
+   "t0": 11.284,
+   "dur": 2.405
+  },
+  {
+   "texto": "The air pushes back on you.",
+   "parrafo": 1,
+   "t0": 14.139,
+   "dur": 1.906
+  },
+  {
+   "texto": "A falling person stops speeding up at around two hundred kilometers an hour.",
+   "parrafo": 1,
+   "t0": 16.495,
+   "dur": 4.104
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Tardigrades",
+   "inicio": 0.0,
+   "dur": 0.74
+  },
+  {
+   "palabra": "have",
+   "inicio": 0.74,
+   "dur": 0.16
+  },
+  {
+   "palabra": "been",
+   "inicio": 0.9,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sent",
+   "inicio": 1.04,
+   "dur": 0.28
+  },
+  {
+   "palabra": "into",
+   "inicio": 1.32,
+   "dur": 0.22
+  },
+  {
+   "palabra": "space,",
+   "inicio": 1.54,
+   "dur": 0.36
+  },
+  {
+   "palabra": "with",
+   "inicio": 2.08,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 2.22,
+   "dur": 0.26
+  },
+  {
+   "palabra": "air",
+   "inicio": 2.48,
+   "dur": 0.24
+  },
+  {
+   "palabra": "at",
+   "inicio": 2.72,
+   "dur": 0.14
+  },
+  {
+   "palabra": "all,",
+   "inicio": 2.86,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.32,
+   "dur": 0.08
+  },
+  {
+   "palabra": "some",
+   "inicio": 3.4,
+   "dur": 0.3
+  },
+  {
+   "palabra": "came",
+   "inicio": 3.7,
+   "dur": 0.3
+  },
+  {
+   "palabra": "back",
+   "inicio": 4.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 4.2,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 5.417,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 6.569,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 6.909,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.951,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 8.111,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Here's",
+   "inicio": 9.286,
+   "dur": 0.38
+  },
+  {
+   "palabra": "something",
+   "inicio": 9.666,
+   "dur": 0.26
+  },
+  {
+   "palabra": "strange.",
+   "inicio": 9.926,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Falling,",
+   "inicio": 11.284,
+   "dur": 0.56
+  },
+  {
+   "palabra": "by",
+   "inicio": 11.964,
+   "dur": 0.08
+  },
+  {
+   "palabra": "itself,",
+   "inicio": 12.044,
+   "dur": 0.44
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 12.744,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hurt",
+   "inicio": 13.064,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you.",
+   "inicio": 13.224,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.139,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air",
+   "inicio": 14.259,
+   "dur": 0.32
+  },
+  {
+   "palabra": "pushes",
+   "inicio": 14.579,
+   "dur": 0.4
+  },
+  {
+   "palabra": "back",
+   "inicio": 14.979,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 15.279,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you.",
+   "inicio": 15.559,
+   "dur": 0.2
+  },
+  {
+   "palabra": "A",
+   "inicio": 16.495,
+   "dur": 0.12
+  },
+  {
+   "palabra": "falling",
+   "inicio": 16.615,
+   "dur": 0.32
+  },
+  {
+   "palabra": "person",
+   "inicio": 16.935,
+   "dur": 0.4
+  },
+  {
+   "palabra": "stops",
+   "inicio": 17.335,
+   "dur": 0.34
+  },
+  {
+   "palabra": "speeding",
+   "inicio": 17.675,
+   "dur": 0.4
+  },
+  {
+   "palabra": "up",
+   "inicio": 18.075,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 18.375,
+   "dur": 0.2
+  },
+  {
+   "palabra": "around",
+   "inicio": 18.575,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 18.795,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 19.075,
+   "dur": 0.32
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 19.395,
+   "dur": 0.48
+  },
+  {
+   "palabra": "an",
+   "inicio": 19.875,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 20.175,
+   "dur": 0.22
+  }
+ ]
+}
