@@ -1,0 +1,219 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A volcano wiped out his whole city. He survived inside a jail cell. May, nineteen oh two. Saint-Pierre, on the island of Martinique. Almost thirty thousand people live below a volcano that's been rumbling for weeks.",
+ "lineas": [
+  {
+   "texto": "A volcano wiped out his whole city.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.242
+  },
+  {
+   "texto": "He survived inside a jail cell.",
+   "parrafo": 0,
+   "t0": 2.692,
+   "dur": 2.189
+  },
+  {
+   "texto": "May, nineteen oh two.",
+   "parrafo": 1,
+   "t0": 5.332,
+   "dur": 1.861
+  },
+  {
+   "texto": "Saint-Pierre, on the island of Martinique.",
+   "parrafo": 1,
+   "t0": 7.643,
+   "dur": 2.55
+  },
+  {
+   "texto": "Almost thirty thousand people live below a volcano that's been rumbling for weeks.",
+   "parrafo": 1,
+   "t0": 10.643,
+   "dur": 4.756
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "volcano",
+   "inicio": 0.12,
+   "dur": 0.42
+  },
+  {
+   "palabra": "wiped",
+   "inicio": 0.54,
+   "dur": 0.4
+  },
+  {
+   "palabra": "out",
+   "inicio": 0.94,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 1.14,
+   "dur": 0.16
+  },
+  {
+   "palabra": "whole",
+   "inicio": 1.3,
+   "dur": 0.2
+  },
+  {
+   "palabra": "city.",
+   "inicio": 1.5,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 2.692,
+   "dur": 0.12
+  },
+  {
+   "palabra": "survived",
+   "inicio": 2.812,
+   "dur": 0.48
+  },
+  {
+   "palabra": "inside",
+   "inicio": 3.292,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.832,
+   "dur": 0.22
+  },
+  {
+   "palabra": "jail",
+   "inicio": 4.052,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cell.",
+   "inicio": 4.352,
+   "dur": 0.3
+  },
+  {
+   "palabra": "May,",
+   "inicio": 5.332,
+   "dur": 0.38
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 6.012,
+   "dur": 0.44
+  },
+  {
+   "palabra": "oh",
+   "inicio": 6.452,
+   "dur": 0.24
+  },
+  {
+   "palabra": "two.",
+   "inicio": 6.692,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Saint-Pierre,",
+   "inicio": 7.692,
+   "dur": 0.441
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.623,
+   "dur": 0.08
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.703,
+   "dur": 0.14
+  },
+  {
+   "palabra": "island",
+   "inicio": 8.843,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.183,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Martinique.",
+   "inicio": 9.503,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Almost",
+   "inicio": 10.643,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 10.963,
+   "dur": 0.42
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 11.383,
+   "dur": 0.4
+  },
+  {
+   "palabra": "people",
+   "inicio": 11.783,
+   "dur": 0.38
+  },
+  {
+   "palabra": "live",
+   "inicio": 12.163,
+   "dur": 0.28
+  },
+  {
+   "palabra": "below",
+   "inicio": 12.443,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.803,
+   "dur": 0.14
+  },
+  {
+   "palabra": "volcano",
+   "inicio": 12.943,
+   "dur": 0.4
+  },
+  {
+   "palabra": "that's",
+   "inicio": 13.343,
+   "dur": 0.4
+  },
+  {
+   "palabra": "been",
+   "inicio": 13.743,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rumbling",
+   "inicio": 13.883,
+   "dur": 0.38
+  },
+  {
+   "palabra": "for",
+   "inicio": 14.263,
+   "dur": 0.32
+  },
+  {
+   "palabra": "weeks.",
+   "inicio": 14.583,
+   "dur": 0.36
+  }
+ ]
+}
