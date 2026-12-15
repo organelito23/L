@@ -1,0 +1,457 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He spun at about one hundred and twenty turns per minute, and blacked out. At that speed, blood is pushed out to your hands, feet and head. You can't think, and you can't save yourself. An automatic parachute opened by itself, low down, and saved his life. This time, a small parachute opened early and kept him steady. No spin. He fell for about four and a half minutes, before his main parachute opened. For you, the fall is red.",
+ "lineas": [
+  {
+   "texto": "He spun at about one hundred and twenty turns per minute, and blacked out.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.692
+  },
+  {
+   "texto": "At that speed, blood is pushed out to your hands, feet and head.",
+   "parrafo": 0,
+   "t0": 4.142,
+   "dur": 3.741
+  },
+  {
+   "texto": "You can't think, and you can't save yourself.",
+   "parrafo": 0,
+   "t0": 8.334,
+   "dur": 2.51
+  },
+  {
+   "texto": "An automatic parachute opened by itself, low down, and saved his life.",
+   "parrafo": 0,
+   "t0": 11.294,
+   "dur": 4.619
+  },
+  {
+   "texto": "This time, a small parachute opened early and kept him steady.",
+   "parrafo": 0,
+   "t0": 16.363,
+   "dur": 3.786
+  },
+  {
+   "texto": "No spin.",
+   "parrafo": 0,
+   "t0": 20.599,
+   "dur": 0.914
+  },
+  {
+   "texto": "He fell for about four and a half minutes, before his main parachute opened.",
+   "parrafo": 0,
+   "t0": 21.963,
+   "dur": 3.781
+  },
+  {
+   "texto": "For you, the fall is red.",
+   "parrafo": 0,
+   "t0": 26.194,
+   "dur": 1.485
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "spun",
+   "inicio": 0.14,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.46,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 0.66,
+   "dur": 0.16
+  },
+  {
+   "palabra": "one",
+   "inicio": 0.82,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 1.08,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 1.56,
+   "dur": 0.22
+  },
+  {
+   "palabra": "turns",
+   "inicio": 1.78,
+   "dur": 0.4
+  },
+  {
+   "palabra": "per",
+   "inicio": 2.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "minute,",
+   "inicio": 2.42,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.84,
+   "dur": 0.06
+  },
+  {
+   "palabra": "blacked",
+   "inicio": 2.9,
+   "dur": 0.44
+  },
+  {
+   "palabra": "out.",
+   "inicio": 3.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "At",
+   "inicio": 4.142,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 4.322,
+   "dur": 0.22
+  },
+  {
+   "palabra": "speed,",
+   "inicio": 4.542,
+   "dur": 0.38
+  },
+  {
+   "palabra": "blood",
+   "inicio": 5.162,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.362,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pushed",
+   "inicio": 5.562,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out",
+   "inicio": 5.842,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.042,
+   "dur": 0.16
+  },
+  {
+   "palabra": "your",
+   "inicio": 6.202,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hands,",
+   "inicio": 6.322,
+   "dur": 0.38
+  },
+  {
+   "palabra": "feet",
+   "inicio": 6.862,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.102,
+   "dur": 0.24
+  },
+  {
+   "palabra": "head.",
+   "inicio": 7.342,
+   "dur": 0.22
+  },
+  {
+   "palabra": "You",
+   "inicio": 8.334,
+   "dur": 0.16
+  },
+  {
+   "palabra": "can't",
+   "inicio": 8.494,
+   "dur": 0.42
+  },
+  {
+   "palabra": "think,",
+   "inicio": 8.914,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.294,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 9.494,
+   "dur": 0.1
+  },
+  {
+   "palabra": "can't",
+   "inicio": 9.594,
+   "dur": 0.34
+  },
+  {
+   "palabra": "save",
+   "inicio": 9.934,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yourself.",
+   "inicio": 10.114,
+   "dur": 0.26
+  },
+  {
+   "palabra": "An",
+   "inicio": 11.294,
+   "dur": 0.16
+  },
+  {
+   "palabra": "automatic",
+   "inicio": 11.454,
+   "dur": 0.42
+  },
+  {
+   "palabra": "parachute",
+   "inicio": 11.874,
+   "dur": 0.62
+  },
+  {
+   "palabra": "opened",
+   "inicio": 12.494,
+   "dur": 0.46
+  },
+  {
+   "palabra": "by",
+   "inicio": 12.954,
+   "dur": 0.34
+  },
+  {
+   "palabra": "itself,",
+   "inicio": 13.294,
+   "dur": 0.44
+  },
+  {
+   "palabra": "low",
+   "inicio": 14.054,
+   "dur": 0.3
+  },
+  {
+   "palabra": "down,",
+   "inicio": 14.354,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.874,
+   "dur": 0.06
+  },
+  {
+   "palabra": "saved",
+   "inicio": 14.934,
+   "dur": 0.32
+  },
+  {
+   "palabra": "his",
+   "inicio": 15.254,
+   "dur": 0.2
+  },
+  {
+   "palabra": "life.",
+   "inicio": 15.454,
+   "dur": 0.28
+  },
+  {
+   "palabra": "This",
+   "inicio": 16.363,
+   "dur": 0.22
+  },
+  {
+   "palabra": "time,",
+   "inicio": 16.583,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.123,
+   "dur": 0.18
+  },
+  {
+   "palabra": "small",
+   "inicio": 17.303,
+   "dur": 0.28
+  },
+  {
+   "palabra": "parachute",
+   "inicio": 17.583,
+   "dur": 0.48
+  },
+  {
+   "palabra": "opened",
+   "inicio": 18.063,
+   "dur": 0.42
+  },
+  {
+   "palabra": "early",
+   "inicio": 18.483,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 18.923,
+   "dur": 0.32
+  },
+  {
+   "palabra": "kept",
+   "inicio": 19.243,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 19.503,
+   "dur": 0.14
+  },
+  {
+   "palabra": "steady.",
+   "inicio": 19.643,
+   "dur": 0.26
+  },
+  {
+   "palabra": "No",
+   "inicio": 20.599,
+   "dur": 0.32
+  },
+  {
+   "palabra": "spin.",
+   "inicio": 20.919,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He",
+   "inicio": 21.963,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fell",
+   "inicio": 22.103,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 22.343,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 22.543,
+   "dur": 0.2
+  },
+  {
+   "palabra": "four",
+   "inicio": 22.743,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 23.083,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.243,
+   "dur": 0.08
+  },
+  {
+   "palabra": "half",
+   "inicio": 23.323,
+   "dur": 0.2
+  },
+  {
+   "palabra": "minutes,",
+   "inicio": 23.523,
+   "dur": 0.26
+  },
+  {
+   "palabra": "before",
+   "inicio": 23.903,
+   "dur": 0.22
+  },
+  {
+   "palabra": "his",
+   "inicio": 24.123,
+   "dur": 0.24
+  },
+  {
+   "palabra": "main",
+   "inicio": 24.363,
+   "dur": 0.22
+  },
+  {
+   "palabra": "parachute",
+   "inicio": 24.583,
+   "dur": 0.42
+  },
+  {
+   "palabra": "opened.",
+   "inicio": 25.003,
+   "dur": 0.42
+  },
+  {
+   "palabra": "For",
+   "inicio": 26.194,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 26.374,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 26.754,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fall",
+   "inicio": 26.854,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 27.094,
+   "dur": 0.14
+  },
+  {
+   "palabra": "red.",
+   "inicio": 27.234,
+   "dur": 0.24
+  }
+ ]
+}
