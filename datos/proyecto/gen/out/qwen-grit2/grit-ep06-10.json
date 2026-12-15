@@ -1,0 +1,387 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Tardigrades have been flown to space and left outside, in the vacuum. Many of them came back to life. Green. Stage three. The wind blast. When Weaver came out of the plane, he hit the air at more than three times the speed of sound. Normally a wind blast like that can break arms and legs, and tear off a helmet. His suit held him together.",
+ "lineas": [
+  {
+   "texto": "Tardigrades have been flown to space and left outside, in the vacuum.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.867
+  },
+  {
+   "texto": "Many of them came back to life.",
+   "parrafo": 0,
+   "t0": 4.317,
+   "dur": 1.751
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 6.518,
+   "dur": 0.798
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 7.766,
+   "dur": 0.97
+  },
+  {
+   "texto": "The wind blast.",
+   "parrafo": 1,
+   "t0": 9.186,
+   "dur": 1.337
+  },
+  {
+   "texto": "When Weaver came out of the plane, he hit the air at more than three times the speed of sound.",
+   "parrafo": 1,
+   "t0": 10.973,
+   "dur": 4.721
+  },
+  {
+   "texto": "Normally a wind blast like that can break arms and legs, and tear off a helmet.",
+   "parrafo": 1,
+   "t0": 16.145,
+   "dur": 4.512
+  },
+  {
+   "texto": "His suit held him together.",
+   "parrafo": 1,
+   "t0": 21.106,
+   "dur": 1.625
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Tardigrades",
+   "inicio": 0.0,
+   "dur": 0.68
+  },
+  {
+   "palabra": "have",
+   "inicio": 0.68,
+   "dur": 0.14
+  },
+  {
+   "palabra": "been",
+   "inicio": 0.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "flown",
+   "inicio": 0.96,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.28,
+   "dur": 0.22
+  },
+  {
+   "palabra": "space",
+   "inicio": 1.5,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "left",
+   "inicio": 2.04,
+   "dur": 0.22
+  },
+  {
+   "palabra": "outside,",
+   "inicio": 2.26,
+   "dur": 0.5
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.92,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.98,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vacuum.",
+   "inicio": 3.08,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Many",
+   "inicio": 4.317,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.597,
+   "dur": 0.16
+  },
+  {
+   "palabra": "them",
+   "inicio": 4.757,
+   "dur": 0.1
+  },
+  {
+   "palabra": "came",
+   "inicio": 4.857,
+   "dur": 0.2
+  },
+  {
+   "palabra": "back",
+   "inicio": 5.057,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.257,
+   "dur": 0.2
+  },
+  {
+   "palabra": "life.",
+   "inicio": 5.457,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 6.518,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 7.766,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 8.106,
+   "dur": 0.42
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.186,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wind",
+   "inicio": 9.306,
+   "dur": 0.28
+  },
+  {
+   "palabra": "blast.",
+   "inicio": 9.586,
+   "dur": 0.44
+  },
+  {
+   "palabra": "When",
+   "inicio": 10.973,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Weaver",
+   "inicio": 11.133,
+   "dur": 0.36
+  },
+  {
+   "palabra": "came",
+   "inicio": 11.493,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out",
+   "inicio": 11.733,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.913,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.033,
+   "dur": 0.08
+  },
+  {
+   "palabra": "plane,",
+   "inicio": 12.113,
+   "dur": 0.3
+  },
+  {
+   "palabra": "he",
+   "inicio": 12.733,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hit",
+   "inicio": 12.833,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.033,
+   "dur": 0.16
+  },
+  {
+   "palabra": "air",
+   "inicio": 13.193,
+   "dur": 0.22
+  },
+  {
+   "palabra": "at",
+   "inicio": 13.413,
+   "dur": 0.1
+  },
+  {
+   "palabra": "more",
+   "inicio": 13.513,
+   "dur": 0.16
+  },
+  {
+   "palabra": "than",
+   "inicio": 13.673,
+   "dur": 0.22
+  },
+  {
+   "palabra": "three",
+   "inicio": 13.893,
+   "dur": 0.34
+  },
+  {
+   "palabra": "times",
+   "inicio": 14.233,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.653,
+   "dur": 0.2
+  },
+  {
+   "palabra": "speed",
+   "inicio": 14.853,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.053,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sound.",
+   "inicio": 15.173,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Normally",
+   "inicio": 16.145,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.645,
+   "dur": 0.36
+  },
+  {
+   "palabra": "wind",
+   "inicio": 17.005,
+   "dur": 0.2
+  },
+  {
+   "palabra": "blast",
+   "inicio": 17.205,
+   "dur": 0.22
+  },
+  {
+   "palabra": "like",
+   "inicio": 17.425,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 17.705,
+   "dur": 0.22
+  },
+  {
+   "palabra": "can",
+   "inicio": 17.925,
+   "dur": 0.18
+  },
+  {
+   "palabra": "break",
+   "inicio": 18.105,
+   "dur": 0.22
+  },
+  {
+   "palabra": "arms",
+   "inicio": 18.325,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 18.725,
+   "dur": 0.2
+  },
+  {
+   "palabra": "legs,",
+   "inicio": 18.925,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.425,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tear",
+   "inicio": 19.505,
+   "dur": 0.28
+  },
+  {
+   "palabra": "off",
+   "inicio": 19.785,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.025,
+   "dur": 0.12
+  },
+  {
+   "palabra": "helmet.",
+   "inicio": 20.145,
+   "dur": 0.28
+  },
+  {
+   "palabra": "His",
+   "inicio": 21.106,
+   "dur": 0.16
+  },
+  {
+   "palabra": "suit",
+   "inicio": 21.266,
+   "dur": 0.34
+  },
+  {
+   "palabra": "held",
+   "inicio": 21.606,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him",
+   "inicio": 21.886,
+   "dur": 0.2
+  },
+  {
+   "palabra": "together.",
+   "inicio": 22.086,
+   "dur": 0.28
+  }
+ ]
+}
