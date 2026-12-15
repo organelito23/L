@@ -1,0 +1,312 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For me? I'm so small, I'd just drift down. Green. So how did he get out? A rancher named Albert Mitchell saw the parachutes come down. He had his own helicopter. He helped Weaver out of his parachute, and flew him to the hospital in Tucumcari. Weaver had only minor injuries.",
+ "lineas": [
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.677
+  },
+  {
+   "texto": "I'm so small, I'd just drift down.",
+   "parrafo": 0,
+   "t0": 1.177,
+   "dur": 2.451
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 4.078,
+   "dur": 0.702
+  },
+  {
+   "texto": "So how did he get out?",
+   "parrafo": 1,
+   "t0": 5.229,
+   "dur": 1.369
+  },
+  {
+   "texto": "A rancher named Albert Mitchell saw the parachutes come down.",
+   "parrafo": 1,
+   "t0": 7.099,
+   "dur": 3.492
+  },
+  {
+   "texto": "He had his own helicopter.",
+   "parrafo": 1,
+   "t0": 11.041,
+   "dur": 1.531
+  },
+  {
+   "texto": "He helped Weaver out of his parachute, and flew him to the hospital in Tucumcari.",
+   "parrafo": 1,
+   "t0": 13.022,
+   "dur": 4.767
+  },
+  {
+   "texto": "Weaver had only minor injuries.",
+   "parrafo": 1,
+   "t0": 18.238,
+   "dur": 2.136
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 0.2,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.177,
+   "dur": 0.2
+  },
+  {
+   "palabra": "so",
+   "inicio": 1.377,
+   "dur": 0.28
+  },
+  {
+   "palabra": "small,",
+   "inicio": 1.657,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 2.177,
+   "dur": 0.16
+  },
+  {
+   "palabra": "just",
+   "inicio": 2.337,
+   "dur": 0.16
+  },
+  {
+   "palabra": "drift",
+   "inicio": 2.497,
+   "dur": 0.38
+  },
+  {
+   "palabra": "down.",
+   "inicio": 2.877,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 4.078,
+   "dur": 0.3
+  },
+  {
+   "palabra": "So",
+   "inicio": 5.229,
+   "dur": 0.22
+  },
+  {
+   "palabra": "how",
+   "inicio": 5.449,
+   "dur": 0.22
+  },
+  {
+   "palabra": "did",
+   "inicio": 5.669,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 5.829,
+   "dur": 0.08
+  },
+  {
+   "palabra": "get",
+   "inicio": 5.909,
+   "dur": 0.16
+  },
+  {
+   "palabra": "out?",
+   "inicio": 6.069,
+   "dur": 0.26
+  },
+  {
+   "palabra": "A",
+   "inicio": 7.099,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rancher",
+   "inicio": 7.238,
+   "dur": 0.46
+  },
+  {
+   "palabra": "named",
+   "inicio": 7.698,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Albert",
+   "inicio": 7.858,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Mitchell",
+   "inicio": 8.279,
+   "dur": 0.38
+  },
+  {
+   "palabra": "saw",
+   "inicio": 8.658,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.978,
+   "dur": 0.14
+  },
+  {
+   "palabra": "parachutes",
+   "inicio": 9.119,
+   "dur": 0.6
+  },
+  {
+   "palabra": "come",
+   "inicio": 9.718,
+   "dur": 0.26
+  },
+  {
+   "palabra": "down.",
+   "inicio": 9.978,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.041,
+   "dur": 0.14
+  },
+  {
+   "palabra": "had",
+   "inicio": 11.181,
+   "dur": 0.22
+  },
+  {
+   "palabra": "his",
+   "inicio": 11.401,
+   "dur": 0.16
+  },
+  {
+   "palabra": "own",
+   "inicio": 11.561,
+   "dur": 0.16
+  },
+  {
+   "palabra": "helicopter.",
+   "inicio": 11.721,
+   "dur": 0.4
+  },
+  {
+   "palabra": "He",
+   "inicio": 13.022,
+   "dur": 0.16
+  },
+  {
+   "palabra": "helped",
+   "inicio": 13.182,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Weaver",
+   "inicio": 13.462,
+   "dur": 0.38
+  },
+  {
+   "palabra": "out",
+   "inicio": 13.842,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.122,
+   "dur": 0.14
+  },
+  {
+   "palabra": "his",
+   "inicio": 14.262,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parachute,",
+   "inicio": 14.382,
+   "dur": 0.5
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.202,
+   "dur": 0.06
+  },
+  {
+   "palabra": "flew",
+   "inicio": 15.262,
+   "dur": 0.42
+  },
+  {
+   "palabra": "him",
+   "inicio": 15.682,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.942,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.102,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hospital",
+   "inicio": 16.222,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 16.622,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Tucumcari.",
+   "inicio": 16.862,
+   "dur": 0.7
+  },
+  {
+   "palabra": "Weaver",
+   "inicio": 18.238,
+   "dur": 0.38
+  },
+  {
+   "palabra": "had",
+   "inicio": 18.618,
+   "dur": 0.22
+  },
+  {
+   "palabra": "only",
+   "inicio": 18.838,
+   "dur": 0.32
+  },
+  {
+   "palabra": "minor",
+   "inicio": 19.158,
+   "dur": 0.36
+  },
+  {
+   "palabra": "injuries.",
+   "inicio": 19.518,
+   "dur": 0.4
+  }
+ ]
+}
