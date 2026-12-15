@@ -1,0 +1,322 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A small stone building. It was an old shrine, empty, in the middle of nowhere. Inside, it was cool and dark. And up in the roof, there were bats. He caught them, and ate them raw. It was the only food he had. Then he heard an engine. A search helicopter, flying low.",
+ "lineas": [
+  {
+   "texto": "A small stone building.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.494
+  },
+  {
+   "texto": "It was an old shrine, empty, in the middle of nowhere.",
+   "parrafo": 0,
+   "t0": 1.944,
+   "dur": 3.121
+  },
+  {
+   "texto": "Inside, it was cool and dark.",
+   "parrafo": 0,
+   "t0": 5.514,
+   "dur": 1.994
+  },
+  {
+   "texto": "And up in the roof, there were bats.",
+   "parrafo": 0,
+   "t0": 7.959,
+   "dur": 2.264
+  },
+  {
+   "texto": "He caught them, and ate them raw.",
+   "parrafo": 0,
+   "t0": 10.673,
+   "dur": 2.246
+  },
+  {
+   "texto": "It was the only food he had.",
+   "parrafo": 0,
+   "t0": 13.369,
+   "dur": 1.891
+  },
+  {
+   "texto": "Then he heard an engine.",
+   "parrafo": 0,
+   "t0": 15.71,
+   "dur": 1.24
+  },
+  {
+   "texto": "A search helicopter, flying low.",
+   "parrafo": 0,
+   "t0": 17.4,
+   "dur": 1.954
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "small",
+   "inicio": 0.16,
+   "dur": 0.34
+  },
+  {
+   "palabra": "stone",
+   "inicio": 0.5,
+   "dur": 0.32
+  },
+  {
+   "palabra": "building.",
+   "inicio": 0.82,
+   "dur": 0.34
+  },
+  {
+   "palabra": "It",
+   "inicio": 1.944,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 2.064,
+   "dur": 0.14
+  },
+  {
+   "palabra": "an",
+   "inicio": 2.204,
+   "dur": 0.14
+  },
+  {
+   "palabra": "old",
+   "inicio": 2.344,
+   "dur": 0.14
+  },
+  {
+   "palabra": "shrine,",
+   "inicio": 2.484,
+   "dur": 0.4
+  },
+  {
+   "palabra": "empty,",
+   "inicio": 3.264,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.864,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.004,
+   "dur": 0.08
+  },
+  {
+   "palabra": "middle",
+   "inicio": 4.084,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.284,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nowhere.",
+   "inicio": 4.444,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Inside,",
+   "inicio": 5.514,
+   "dur": 0.48
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.134,
+   "dur": 0.06
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.194,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cool",
+   "inicio": 6.334,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.654,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dark.",
+   "inicio": 6.814,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 7.959,
+   "dur": 0.14
+  },
+  {
+   "palabra": "up",
+   "inicio": 8.099,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.379,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.519,
+   "dur": 0.1
+  },
+  {
+   "palabra": "roof,",
+   "inicio": 8.619,
+   "dur": 0.3
+  },
+  {
+   "palabra": "there",
+   "inicio": 9.139,
+   "dur": 0.08
+  },
+  {
+   "palabra": "were",
+   "inicio": 9.219,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bats.",
+   "inicio": 9.379,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He",
+   "inicio": 10.673,
+   "dur": 0.14
+  },
+  {
+   "palabra": "caught",
+   "inicio": 10.813,
+   "dur": 0.3
+  },
+  {
+   "palabra": "them,",
+   "inicio": 11.113,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.593,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ate",
+   "inicio": 11.813,
+   "dur": 0.28
+  },
+  {
+   "palabra": "them",
+   "inicio": 12.093,
+   "dur": 0.22
+  },
+  {
+   "palabra": "raw.",
+   "inicio": 12.313,
+   "dur": 0.28
+  },
+  {
+   "palabra": "It",
+   "inicio": 13.369,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 13.529,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.689,
+   "dur": 0.16
+  },
+  {
+   "palabra": "only",
+   "inicio": 13.849,
+   "dur": 0.4
+  },
+  {
+   "palabra": "food",
+   "inicio": 14.249,
+   "dur": 0.32
+  },
+  {
+   "palabra": "he",
+   "inicio": 14.569,
+   "dur": 0.16
+  },
+  {
+   "palabra": "had.",
+   "inicio": 14.729,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Then",
+   "inicio": 15.71,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 15.93,
+   "dur": 0.12
+  },
+  {
+   "palabra": "heard",
+   "inicio": 16.05,
+   "dur": 0.18
+  },
+  {
+   "palabra": "an",
+   "inicio": 16.23,
+   "dur": 0.14
+  },
+  {
+   "palabra": "engine.",
+   "inicio": 16.37,
+   "dur": 0.26
+  },
+  {
+   "palabra": "A",
+   "inicio": 17.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "search",
+   "inicio": 17.54,
+   "dur": 0.16
+  },
+  {
+   "palabra": "helicopter,",
+   "inicio": 17.7,
+   "dur": 0.52
+  },
+  {
+   "palabra": "flying",
+   "inicio": 18.44,
+   "dur": 0.32
+  },
+  {
+   "palabra": "low.",
+   "inicio": 18.76,
+   "dur": 0.32
+  }
+ ]
+}
