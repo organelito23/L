@@ -1,0 +1,172 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He's trying to close a window when a heavy lamp hits his head. Everything goes black. The walls come apart, and the tornado pulls him up, into the air.",
+ "lineas": [
+  {
+   "texto": "He's trying to close a window when a heavy lamp hits his head.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.053
+  },
+  {
+   "texto": "Everything goes black.",
+   "parrafo": 0,
+   "t0": 3.503,
+   "dur": 1.577
+  },
+  {
+   "texto": "The walls come apart, and the tornado pulls him up, into the air.",
+   "parrafo": 1,
+   "t0": 5.53,
+   "dur": 3.653
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He's",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "trying",
+   "inicio": 0.26,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.48,
+   "dur": 0.12
+  },
+  {
+   "palabra": "close",
+   "inicio": 0.6,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "window",
+   "inicio": 0.96,
+   "dur": 0.24
+  },
+  {
+   "palabra": "when",
+   "inicio": 1.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.46,
+   "dur": 0.1
+  },
+  {
+   "palabra": "heavy",
+   "inicio": 1.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lamp",
+   "inicio": 1.82,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hits",
+   "inicio": 2.2,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 2.4,
+   "dur": 0.18
+  },
+  {
+   "palabra": "head.",
+   "inicio": 2.58,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Everything",
+   "inicio": 3.503,
+   "dur": 0.46
+  },
+  {
+   "palabra": "goes",
+   "inicio": 3.963,
+   "dur": 0.38
+  },
+  {
+   "palabra": "black.",
+   "inicio": 4.343,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.53,
+   "dur": 0.06
+  },
+  {
+   "palabra": "walls",
+   "inicio": 5.53,
+   "dur": 0.06
+  },
+  {
+   "palabra": "come",
+   "inicio": 5.53,
+   "dur": 0.06
+  },
+  {
+   "palabra": "apart,",
+   "inicio": 5.53,
+   "dur": 0.06
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.53,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.53,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tornado",
+   "inicio": 5.63,
+   "dur": 1.42
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 7.05,
+   "dur": 0.66
+  },
+  {
+   "palabra": "him",
+   "inicio": 7.71,
+   "dur": 0.2
+  },
+  {
+   "palabra": "up,",
+   "inicio": 7.91,
+   "dur": 0.16
+  },
+  {
+   "palabra": "into",
+   "inicio": 8.31,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.33,
+   "dur": 0.16
+  },
+  {
+   "palabra": "air.",
+   "inicio": 8.49,
+   "dur": 0.28
+  }
+ ]
+}
