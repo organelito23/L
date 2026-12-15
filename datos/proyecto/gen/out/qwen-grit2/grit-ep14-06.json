@@ -1,0 +1,367 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Out of nowhere, a wall of sand came at him. The wind was so strong it stung his skin. He couldn't see his own hands. He wrapped a cloth around his face, and crouched behind a bush. The storm lasted about eight hours. When it finally stopped, the dunes had moved. The markers were buried. He had no idea where he was.",
+ "lineas": [
+  {
+   "texto": "Out of nowhere, a wall of sand came at him.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.266
+  },
+  {
+   "texto": "The wind was so strong it stung his skin.",
+   "parrafo": 0,
+   "t0": 3.716,
+   "dur": 2.754
+  },
+  {
+   "texto": "He couldn't see his own hands.",
+   "parrafo": 0,
+   "t0": 6.92,
+   "dur": 1.734
+  },
+  {
+   "texto": "He wrapped a cloth around his face, and crouched behind a bush.",
+   "parrafo": 0,
+   "t0": 9.103,
+   "dur": 3.333
+  },
+  {
+   "texto": "The storm lasted about eight hours.",
+   "parrafo": 0,
+   "t0": 12.887,
+   "dur": 2.301
+  },
+  {
+   "texto": "When it finally stopped, the dunes had moved.",
+   "parrafo": 0,
+   "t0": 15.638,
+   "dur": 2.772
+  },
+  {
+   "texto": "The markers were buried.",
+   "parrafo": 0,
+   "t0": 18.86,
+   "dur": 1.372
+  },
+  {
+   "texto": "He had no idea where he was.",
+   "parrafo": 0,
+   "t0": 20.682,
+   "dur": 1.762
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Out",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 0.16,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nowhere,",
+   "inicio": 0.32,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.12,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wall",
+   "inicio": 1.26,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.62,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sand",
+   "inicio": 1.8,
+   "dur": 0.38
+  },
+  {
+   "palabra": "came",
+   "inicio": 2.18,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 2.5,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him.",
+   "inicio": 2.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.716,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wind",
+   "inicio": 3.836,
+   "dur": 0.34
+  },
+  {
+   "palabra": "was",
+   "inicio": 4.176,
+   "dur": 0.2
+  },
+  {
+   "palabra": "so",
+   "inicio": 4.376,
+   "dur": 0.32
+  },
+  {
+   "palabra": "strong",
+   "inicio": 4.696,
+   "dur": 0.5
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.196,
+   "dur": 0.2
+  },
+  {
+   "palabra": "stung",
+   "inicio": 5.396,
+   "dur": 0.38
+  },
+  {
+   "palabra": "his",
+   "inicio": 5.776,
+   "dur": 0.16
+  },
+  {
+   "palabra": "skin.",
+   "inicio": 5.936,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 6.92,
+   "dur": 0.14
+  },
+  {
+   "palabra": "couldn't",
+   "inicio": 7.06,
+   "dur": 0.44
+  },
+  {
+   "palabra": "see",
+   "inicio": 7.5,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.66,
+   "dur": 0.16
+  },
+  {
+   "palabra": "own",
+   "inicio": 7.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hands.",
+   "inicio": 7.96,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.103,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wrapped",
+   "inicio": 9.243,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.543,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cloth",
+   "inicio": 9.683,
+   "dur": 0.24
+  },
+  {
+   "palabra": "around",
+   "inicio": 9.923,
+   "dur": 0.3
+  },
+  {
+   "palabra": "his",
+   "inicio": 10.223,
+   "dur": 0.24
+  },
+  {
+   "palabra": "face,",
+   "inicio": 10.463,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.963,
+   "dur": 0.06
+  },
+  {
+   "palabra": "crouched",
+   "inicio": 10.983,
+   "dur": 0.46
+  },
+  {
+   "palabra": "behind",
+   "inicio": 11.443,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.723,
+   "dur": 0.24
+  },
+  {
+   "palabra": "bush.",
+   "inicio": 11.963,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.887,
+   "dur": 0.12
+  },
+  {
+   "palabra": "storm",
+   "inicio": 13.007,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lasted",
+   "inicio": 13.387,
+   "dur": 0.5
+  },
+  {
+   "palabra": "about",
+   "inicio": 13.887,
+   "dur": 0.22
+  },
+  {
+   "palabra": "eight",
+   "inicio": 14.107,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 14.447,
+   "dur": 0.4
+  },
+  {
+   "palabra": "When",
+   "inicio": 15.638,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 15.818,
+   "dur": 0.12
+  },
+  {
+   "palabra": "finally",
+   "inicio": 15.938,
+   "dur": 0.44
+  },
+  {
+   "palabra": "stopped,",
+   "inicio": 16.378,
+   "dur": 0.62
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.278,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dunes",
+   "inicio": 17.358,
+   "dur": 0.46
+  },
+  {
+   "palabra": "had",
+   "inicio": 17.818,
+   "dur": 0.1
+  },
+  {
+   "palabra": "moved.",
+   "inicio": 17.918,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.86,
+   "dur": 0.12
+  },
+  {
+   "palabra": "markers",
+   "inicio": 18.98,
+   "dur": 0.32
+  },
+  {
+   "palabra": "were",
+   "inicio": 19.3,
+   "dur": 0.24
+  },
+  {
+   "palabra": "buried.",
+   "inicio": 19.54,
+   "dur": 0.36
+  },
+  {
+   "palabra": "He",
+   "inicio": 20.682,
+   "dur": 0.16
+  },
+  {
+   "palabra": "had",
+   "inicio": 20.842,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 21.042,
+   "dur": 0.28
+  },
+  {
+   "palabra": "idea",
+   "inicio": 21.322,
+   "dur": 0.28
+  },
+  {
+   "palabra": "where",
+   "inicio": 21.602,
+   "dur": 0.24
+  },
+  {
+   "palabra": "he",
+   "inicio": 21.842,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was.",
+   "inicio": 21.982,
+   "dur": 0.22
+  }
+ ]
+}
