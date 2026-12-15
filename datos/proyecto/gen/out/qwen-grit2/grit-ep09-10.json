@@ -1,0 +1,337 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I don't need a bubble. I take oxygen straight from the water, through my skin. Green. Stage four. The pressure. At thirty meters down, the water presses on you about four times harder than air does at the surface. That squeezed his air into a quarter of the space. It's why that bubble lasted at all.",
+ "lineas": [
+  {
+   "texto": "I don't need a bubble.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.314
+  },
+  {
+   "texto": "I take oxygen straight from the water, through my skin.",
+   "parrafo": 0,
+   "t0": 1.764,
+   "dur": 3.059
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 5.272,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 6.451,
+   "dur": 0.869
+  },
+  {
+   "texto": "The pressure.",
+   "parrafo": 1,
+   "t0": 7.77,
+   "dur": 0.749
+  },
+  {
+   "texto": "At thirty meters down, the water presses on you about four times harder than air does at the surface.",
+   "parrafo": 1,
+   "t0": 8.969,
+   "dur": 5.265
+  },
+  {
+   "texto": "That squeezed his air into a quarter of the space.",
+   "parrafo": 1,
+   "t0": 14.685,
+   "dur": 2.958
+  },
+  {
+   "texto": "It's why that bubble lasted at all.",
+   "parrafo": 1,
+   "t0": 18.092,
+   "dur": 1.974
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "don't",
+   "inicio": 0.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "need",
+   "inicio": 0.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.54,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bubble.",
+   "inicio": 0.68,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I",
+   "inicio": 1.764,
+   "dur": 0.14
+  },
+  {
+   "palabra": "take",
+   "inicio": 1.904,
+   "dur": 0.22
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 2.124,
+   "dur": 0.52
+  },
+  {
+   "palabra": "straight",
+   "inicio": 2.644,
+   "dur": 0.48
+  },
+  {
+   "palabra": "from",
+   "inicio": 3.124,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.404,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water,",
+   "inicio": 3.544,
+   "dur": 0.26
+  },
+  {
+   "palabra": "through",
+   "inicio": 3.924,
+   "dur": 0.16
+  },
+  {
+   "palabra": "my",
+   "inicio": 4.084,
+   "dur": 0.14
+  },
+  {
+   "palabra": "skin.",
+   "inicio": 4.224,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 5.272,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 6.451,
+   "dur": 0.34
+  },
+  {
+   "palabra": "four.",
+   "inicio": 6.791,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.77,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pressure.",
+   "inicio": 7.91,
+   "dur": 0.3
+  },
+  {
+   "palabra": "At",
+   "inicio": 8.969,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 9.129,
+   "dur": 0.32
+  },
+  {
+   "palabra": "meters",
+   "inicio": 9.449,
+   "dur": 0.3
+  },
+  {
+   "palabra": "down,",
+   "inicio": 9.749,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.289,
+   "dur": 0.06
+  },
+  {
+   "palabra": "water",
+   "inicio": 10.349,
+   "dur": 0.26
+  },
+  {
+   "palabra": "presses",
+   "inicio": 10.609,
+   "dur": 0.42
+  },
+  {
+   "palabra": "on",
+   "inicio": 11.029,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 11.289,
+   "dur": 0.14
+  },
+  {
+   "palabra": "about",
+   "inicio": 11.429,
+   "dur": 0.2
+  },
+  {
+   "palabra": "four",
+   "inicio": 11.629,
+   "dur": 0.36
+  },
+  {
+   "palabra": "times",
+   "inicio": 11.989,
+   "dur": 0.32
+  },
+  {
+   "palabra": "harder",
+   "inicio": 12.309,
+   "dur": 0.34
+  },
+  {
+   "palabra": "than",
+   "inicio": 12.649,
+   "dur": 0.22
+  },
+  {
+   "palabra": "air",
+   "inicio": 12.869,
+   "dur": 0.24
+  },
+  {
+   "palabra": "does",
+   "inicio": 13.109,
+   "dur": 0.2
+  },
+  {
+   "palabra": "at",
+   "inicio": 13.309,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.469,
+   "dur": 0.1
+  },
+  {
+   "palabra": "surface.",
+   "inicio": 13.569,
+   "dur": 0.28
+  },
+  {
+   "palabra": "That",
+   "inicio": 14.685,
+   "dur": 0.18
+  },
+  {
+   "palabra": "squeezed",
+   "inicio": 14.865,
+   "dur": 0.4
+  },
+  {
+   "palabra": "his",
+   "inicio": 15.265,
+   "dur": 0.34
+  },
+  {
+   "palabra": "air",
+   "inicio": 15.605,
+   "dur": 0.3
+  },
+  {
+   "palabra": "into",
+   "inicio": 15.905,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.105,
+   "dur": 0.2
+  },
+  {
+   "palabra": "quarter",
+   "inicio": 16.305,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.605,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.865,
+   "dur": 0.12
+  },
+  {
+   "palabra": "space.",
+   "inicio": 16.985,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It's",
+   "inicio": 18.092,
+   "dur": 0.2
+  },
+  {
+   "palabra": "why",
+   "inicio": 18.292,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 18.472,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bubble",
+   "inicio": 18.652,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lasted",
+   "inicio": 18.912,
+   "dur": 0.44
+  },
+  {
+   "palabra": "at",
+   "inicio": 19.352,
+   "dur": 0.2
+  },
+  {
+   "palabra": "all.",
+   "inicio": 19.552,
+   "dur": 0.24
+  }
+ ]
+}
