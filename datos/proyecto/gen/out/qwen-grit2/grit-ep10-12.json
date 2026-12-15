@@ -1,0 +1,347 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The flight took about an hour. When she arrived, her body temperature was thirteen point seven degrees Celsius. Normal is thirty seven. It's one of the lowest body temperatures anyone has ever survived. For you, the wait is red. Normally, a heart that stops for this long doesn't start again. For me? Waiting is what I'm best at.",
+ "lineas": [
+  {
+   "texto": "The flight took about an hour.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.6
+  },
+  {
+   "texto": "When she arrived, her body temperature was thirteen point seven degrees Celsius.",
+   "parrafo": 0,
+   "t0": 2.05,
+   "dur": 4.82
+  },
+  {
+   "texto": "Normal is thirty seven.",
+   "parrafo": 0,
+   "t0": 7.32,
+   "dur": 1.807
+  },
+  {
+   "texto": "It's one of the lowest body temperatures anyone has ever survived.",
+   "parrafo": 0,
+   "t0": 9.576,
+   "dur": 3.782
+  },
+  {
+   "texto": "For you, the wait is red.",
+   "parrafo": 0,
+   "t0": 13.809,
+   "dur": 1.811
+  },
+  {
+   "texto": "Normally, a heart that stops for this long doesn't start again.",
+   "parrafo": 0,
+   "t0": 16.069,
+   "dur": 3.747
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 20.266,
+   "dur": 0.677
+  },
+  {
+   "texto": "Waiting is what I'm best at.",
+   "parrafo": 0,
+   "t0": 21.443,
+   "dur": 1.73
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "flight",
+   "inicio": 0.1,
+   "dur": 0.28
+  },
+  {
+   "palabra": "took",
+   "inicio": 0.38,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 0.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "an",
+   "inicio": 0.84,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 1.02,
+   "dur": 0.3
+  },
+  {
+   "palabra": "When",
+   "inicio": 2.05,
+   "dur": 0.16
+  },
+  {
+   "palabra": "she",
+   "inicio": 2.21,
+   "dur": 0.18
+  },
+  {
+   "palabra": "arrived,",
+   "inicio": 2.39,
+   "dur": 0.46
+  },
+  {
+   "palabra": "her",
+   "inicio": 3.05,
+   "dur": 0.1
+  },
+  {
+   "palabra": "body",
+   "inicio": 3.15,
+   "dur": 0.32
+  },
+  {
+   "palabra": "temperature",
+   "inicio": 3.47,
+   "dur": 0.44
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.91,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thirteen",
+   "inicio": 4.21,
+   "dur": 0.48
+  },
+  {
+   "palabra": "point",
+   "inicio": 4.69,
+   "dur": 0.42
+  },
+  {
+   "palabra": "seven",
+   "inicio": 5.11,
+   "dur": 0.48
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 5.59,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Celsius.",
+   "inicio": 5.99,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Normal",
+   "inicio": 7.32,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 7.68,
+   "dur": 0.38
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 8.06,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seven.",
+   "inicio": 8.34,
+   "dur": 0.5
+  },
+  {
+   "palabra": "It's",
+   "inicio": 9.576,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 9.796,
+   "dur": 0.12
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.916,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.016,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lowest",
+   "inicio": 10.136,
+   "dur": 0.28
+  },
+  {
+   "palabra": "body",
+   "inicio": 10.416,
+   "dur": 0.34
+  },
+  {
+   "palabra": "temperatures",
+   "inicio": 10.756,
+   "dur": 0.52
+  },
+  {
+   "palabra": "anyone",
+   "inicio": 11.276,
+   "dur": 0.54
+  },
+  {
+   "palabra": "has",
+   "inicio": 11.816,
+   "dur": 0.38
+  },
+  {
+   "palabra": "ever",
+   "inicio": 12.196,
+   "dur": 0.28
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 12.476,
+   "dur": 0.5
+  },
+  {
+   "palabra": "For",
+   "inicio": 13.809,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 13.989,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.389,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wait",
+   "inicio": 14.489,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.769,
+   "dur": 0.3
+  },
+  {
+   "palabra": "red.",
+   "inicio": 15.069,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Normally,",
+   "inicio": 16.069,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.809,
+   "dur": 0.12
+  },
+  {
+   "palabra": "heart",
+   "inicio": 16.929,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 17.209,
+   "dur": 0.2
+  },
+  {
+   "palabra": "stops",
+   "inicio": 17.409,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 17.749,
+   "dur": 0.24
+  },
+  {
+   "palabra": "this",
+   "inicio": 17.989,
+   "dur": 0.14
+  },
+  {
+   "palabra": "long",
+   "inicio": 18.129,
+   "dur": 0.3
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 18.429,
+   "dur": 0.54
+  },
+  {
+   "palabra": "start",
+   "inicio": 18.969,
+   "dur": 0.22
+  },
+  {
+   "palabra": "again.",
+   "inicio": 19.189,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 20.266,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 20.466,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Waiting",
+   "inicio": 21.443,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 21.703,
+   "dur": 0.26
+  },
+  {
+   "palabra": "what",
+   "inicio": 21.963,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 22.123,
+   "dur": 0.16
+  },
+  {
+   "palabra": "best",
+   "inicio": 22.283,
+   "dur": 0.18
+  },
+  {
+   "palabra": "at.",
+   "inicio": 22.463,
+   "dur": 0.32
+  }
+ ]
+}
