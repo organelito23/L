@@ -1,0 +1,372 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Getting picked up by the wind is just how I travel. Green. Stage four. The flight. Matt was carried about three hundred and ninety eight meters. Roughly four football fields. The National Weather Service later measured the distance with GPS. The record before him was about three hundred meters, set in nineteen fifty five by a nine year old girl and her pony.",
+ "lineas": [
+  {
+   "texto": "Getting picked up by the wind is just how I travel.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.7
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 3.151,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 4.33,
+   "dur": 0.869
+  },
+  {
+   "texto": "The flight.",
+   "parrafo": 1,
+   "t0": 5.649,
+   "dur": 0.592
+  },
+  {
+   "texto": "Matt was carried about three hundred and ninety eight meters.",
+   "parrafo": 1,
+   "t0": 6.69,
+   "dur": 3.243
+  },
+  {
+   "texto": "Roughly four football fields.",
+   "parrafo": 1,
+   "t0": 10.383,
+   "dur": 1.897
+  },
+  {
+   "texto": "The National Weather Service later measured the distance with GPS.",
+   "parrafo": 1,
+   "t0": 12.73,
+   "dur": 3.808
+  },
+  {
+   "texto": "The record before him was about three hundred meters, set in nineteen fifty five by a nine year old girl and her pony.",
+   "parrafo": 1,
+   "t0": 16.988,
+   "dur": 7.138
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Getting",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "picked",
+   "inicio": 0.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 0.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "by",
+   "inicio": 0.68,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.84,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wind",
+   "inicio": 0.96,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.24,
+   "dur": 0.34
+  },
+  {
+   "palabra": "just",
+   "inicio": 1.58,
+   "dur": 0.24
+  },
+  {
+   "palabra": "how",
+   "inicio": 1.82,
+   "dur": 0.24
+  },
+  {
+   "palabra": "I",
+   "inicio": 2.06,
+   "dur": 0.12
+  },
+  {
+   "palabra": "travel.",
+   "inicio": 2.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 3.15,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 4.33,
+   "dur": 0.34
+  },
+  {
+   "palabra": "four.",
+   "inicio": 4.67,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.649,
+   "dur": 0.12
+  },
+  {
+   "palabra": "flight.",
+   "inicio": 5.769,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Matt",
+   "inicio": 6.69,
+   "dur": 0.22
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.91,
+   "dur": 0.2
+  },
+  {
+   "palabra": "carried",
+   "inicio": 7.11,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 7.39,
+   "dur": 0.24
+  },
+  {
+   "palabra": "three",
+   "inicio": 7.63,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 7.91,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.29,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ninety",
+   "inicio": 8.51,
+   "dur": 0.36
+  },
+  {
+   "palabra": "eight",
+   "inicio": 8.87,
+   "dur": 0.34
+  },
+  {
+   "palabra": "meters.",
+   "inicio": 9.21,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Roughly",
+   "inicio": 10.383,
+   "dur": 0.54
+  },
+  {
+   "palabra": "four",
+   "inicio": 10.923,
+   "dur": 0.26
+  },
+  {
+   "palabra": "football",
+   "inicio": 11.183,
+   "dur": 0.36
+  },
+  {
+   "palabra": "fields.",
+   "inicio": 11.543,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.73,
+   "dur": 0.12
+  },
+  {
+   "palabra": "National",
+   "inicio": 12.85,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Weather",
+   "inicio": 13.25,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Service",
+   "inicio": 13.59,
+   "dur": 0.48
+  },
+  {
+   "palabra": "later",
+   "inicio": 14.07,
+   "dur": 0.4
+  },
+  {
+   "palabra": "measured",
+   "inicio": 14.47,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.89,
+   "dur": 0.2
+  },
+  {
+   "palabra": "distance",
+   "inicio": 15.09,
+   "dur": 0.36
+  },
+  {
+   "palabra": "with",
+   "inicio": 15.45,
+   "dur": 0.24
+  },
+  {
+   "palabra": "GPS.",
+   "inicio": 15.69,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.988,
+   "dur": 0.12
+  },
+  {
+   "palabra": "record",
+   "inicio": 17.108,
+   "dur": 0.32
+  },
+  {
+   "palabra": "before",
+   "inicio": 17.428,
+   "dur": 0.32
+  },
+  {
+   "palabra": "him",
+   "inicio": 17.748,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 18.048,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 18.268,
+   "dur": 0.2
+  },
+  {
+   "palabra": "three",
+   "inicio": 18.468,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 18.788,
+   "dur": 0.38
+  },
+  {
+   "palabra": "meters,",
+   "inicio": 19.168,
+   "dur": 0.44
+  },
+  {
+   "palabra": "set",
+   "inicio": 20.008,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 20.308,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 20.508,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 20.708,
+   "dur": 0.52
+  },
+  {
+   "palabra": "five",
+   "inicio": 21.228,
+   "dur": 0.4
+  },
+  {
+   "palabra": "by",
+   "inicio": 21.628,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.968,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nine",
+   "inicio": 22.088,
+   "dur": 0.28
+  },
+  {
+   "palabra": "year",
+   "inicio": 22.368,
+   "dur": 0.18
+  },
+  {
+   "palabra": "old",
+   "inicio": 22.548,
+   "dur": 0.16
+  },
+  {
+   "palabra": "girl",
+   "inicio": 22.708,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 23.068,
+   "dur": 0.38
+  },
+  {
+   "palabra": "her",
+   "inicio": 23.448,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pony.",
+   "inicio": 23.588,
+   "dur": 0.28
+  }
+ ]
+}
