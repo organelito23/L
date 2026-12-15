@@ -1,0 +1,337 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you were lost at sea, alone, for months? Poon Lim lived through it. So we know what it does to a human body. We'll go step by step. The sinking. The thirst.",
+ "lineas": [
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.631
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 1.081,
+   "dur": 5.073
+  },
+  {
+   "texto": "Today's question: what would happen if you were lost at sea, alone, for months?",
+   "parrafo": 0,
+   "t0": 6.604,
+   "dur": 4.615
+  },
+  {
+   "texto": "Poon Lim lived through it.",
+   "parrafo": 0,
+   "t0": 11.718,
+   "dur": 1.498
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 13.667,
+   "dur": 2.459
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 16.576,
+   "dur": 1.237
+  },
+  {
+   "texto": "The sinking.",
+   "parrafo": 0,
+   "t0": 18.263,
+   "dur": 1.014
+  },
+  {
+   "texto": "The thirst.",
+   "parrafo": 0,
+   "t0": 19.727,
+   "dur": 0.768
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 0.24,
+   "dur": 0.28
+  },
+  {
+   "palabra": "On",
+   "inicio": 1.081,
+   "dur": 0.18
+  },
+  {
+   "palabra": "this",
+   "inicio": 1.261,
+   "dur": 0.22
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 1.481,
+   "dur": 0.5
+  },
+  {
+   "palabra": "we",
+   "inicio": 2.281,
+   "dur": 0.24
+  },
+  {
+   "palabra": "put",
+   "inicio": 2.521,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 2.761,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 2.881,
+   "dur": 0.18
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 3.061,
+   "dur": 0.54
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 3.601,
+   "dur": 0.8
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.641,
+   "dur": 0.28
+  },
+  {
+   "palabra": "see",
+   "inicio": 4.921,
+   "dur": 0.24
+  },
+  {
+   "palabra": "if",
+   "inicio": 5.161,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 5.281,
+   "dur": 0.14
+  },
+  {
+   "palabra": "make",
+   "inicio": 5.421,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.601,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 5.721,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 6.604,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 7.004,
+   "dur": 0.32
+  },
+  {
+   "palabra": "what",
+   "inicio": 7.724,
+   "dur": 0.26
+  },
+  {
+   "palabra": "would",
+   "inicio": 7.984,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happen",
+   "inicio": 8.124,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 8.444,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 8.764,
+   "dur": 0.14
+  },
+  {
+   "palabra": "were",
+   "inicio": 8.904,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lost",
+   "inicio": 9.024,
+   "dur": 0.34
+  },
+  {
+   "palabra": "at",
+   "inicio": 9.364,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sea,",
+   "inicio": 9.504,
+   "dur": 0.26
+  },
+  {
+   "palabra": "alone,",
+   "inicio": 9.904,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 10.464,
+   "dur": 0.08
+  },
+  {
+   "palabra": "months?",
+   "inicio": 10.544,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Poon",
+   "inicio": 11.718,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Lim",
+   "inicio": 12.058,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lived",
+   "inicio": 12.258,
+   "dur": 0.34
+  },
+  {
+   "palabra": "through",
+   "inicio": 12.598,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it.",
+   "inicio": 12.918,
+   "dur": 0.22
+  },
+  {
+   "palabra": "So",
+   "inicio": 13.667,
+   "dur": 0.34
+  },
+  {
+   "palabra": "we",
+   "inicio": 14.007,
+   "dur": 0.2
+  },
+  {
+   "palabra": "know",
+   "inicio": 14.207,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 14.407,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 14.587,
+   "dur": 0.1
+  },
+  {
+   "palabra": "does",
+   "inicio": 14.687,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.947,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.147,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 15.267,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body.",
+   "inicio": 15.487,
+   "dur": 0.4
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 16.576,
+   "dur": 0.2
+  },
+  {
+   "palabra": "go",
+   "inicio": 16.776,
+   "dur": 0.1
+  },
+  {
+   "palabra": "step",
+   "inicio": 16.876,
+   "dur": 0.24
+  },
+  {
+   "palabra": "by",
+   "inicio": 17.116,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 17.316,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.263,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sinking.",
+   "inicio": 18.423,
+   "dur": 0.42
+  },
+  {
+   "palabra": "The",
+   "inicio": 19.727,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thirst.",
+   "inicio": 19.867,
+   "dur": 0.32
+  }
+ ]
+}
