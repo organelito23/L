@@ -1,0 +1,278 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Inside it, glued to a tiny library on a strip of tape, were thousands of tardigrades, dried out and paused. So two scientists in the UK asked a question. Could a tardigrade survive a crash like that? They loaded tardigrades into a gas gun, and fired them into sand.",
+ "lineas": [
+  {
+   "texto": "Inside it, glued to a tiny library on a strip of tape, were thousands of tardigrades, dried out and paused.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 6.776
+  },
+  {
+   "texto": "So two scientists in the UK asked a question.",
+   "parrafo": 1,
+   "t0": 7.226,
+   "dur": 2.84
+  },
+  {
+   "texto": "Could a tardigrade survive a crash like that?",
+   "parrafo": 1,
+   "t0": 10.515,
+   "dur": 2.56
+  },
+  {
+   "texto": "They loaded tardigrades into a gas gun, and fired them into sand.",
+   "parrafo": 1,
+   "t0": 13.576,
+   "dur": 4.142
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Inside",
+   "inicio": 0.0,
+   "dur": 0.46
+  },
+  {
+   "palabra": "it,",
+   "inicio": 0.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "glued",
+   "inicio": 0.72,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.92,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 1.26,
+   "dur": 0.28
+  },
+  {
+   "palabra": "library",
+   "inicio": 1.54,
+   "dur": 0.54
+  },
+  {
+   "palabra": "on",
+   "inicio": 2.08,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.36,
+   "dur": 0.1
+  },
+  {
+   "palabra": "strip",
+   "inicio": 2.46,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tape,",
+   "inicio": 2.84,
+   "dur": 0.3
+  },
+  {
+   "palabra": "were",
+   "inicio": 3.36,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thousands",
+   "inicio": 3.52,
+   "dur": 0.5
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.02,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tardigrades,",
+   "inicio": 4.24,
+   "dur": 0.66
+  },
+  {
+   "palabra": "dried",
+   "inicio": 5.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out",
+   "inicio": 5.44,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.74,
+   "dur": 0.36
+  },
+  {
+   "palabra": "paused.",
+   "inicio": 6.1,
+   "dur": 0.34
+  },
+  {
+   "palabra": "So",
+   "inicio": 7.226,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 7.446,
+   "dur": 0.3
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 7.746,
+   "dur": 0.48
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.226,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.526,
+   "dur": 0.1
+  },
+  {
+   "palabra": "UK",
+   "inicio": 8.626,
+   "dur": 0.24
+  },
+  {
+   "palabra": "asked",
+   "inicio": 8.866,
+   "dur": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.346,
+   "dur": 0.12
+  },
+  {
+   "palabra": "question.",
+   "inicio": 9.466,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Could",
+   "inicio": 10.515,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.695,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tardigrade",
+   "inicio": 10.835,
+   "dur": 0.48
+  },
+  {
+   "palabra": "survive",
+   "inicio": 11.315,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.755,
+   "dur": 0.28
+  },
+  {
+   "palabra": "crash",
+   "inicio": 12.035,
+   "dur": 0.36
+  },
+  {
+   "palabra": "like",
+   "inicio": 12.395,
+   "dur": 0.24
+  },
+  {
+   "palabra": "that?",
+   "inicio": 12.635,
+   "dur": 0.26
+  },
+  {
+   "palabra": "They",
+   "inicio": 13.576,
+   "dur": 0.14
+  },
+  {
+   "palabra": "loaded",
+   "inicio": 13.716,
+   "dur": 0.34
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 14.056,
+   "dur": 0.72
+  },
+  {
+   "palabra": "into",
+   "inicio": 14.776,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.996,
+   "dur": 0.18
+  },
+  {
+   "palabra": "gas",
+   "inicio": 15.176,
+   "dur": 0.28
+  },
+  {
+   "palabra": "gun,",
+   "inicio": 15.456,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.056,
+   "dur": 0.06
+  },
+  {
+   "palabra": "fired",
+   "inicio": 16.116,
+   "dur": 0.36
+  },
+  {
+   "palabra": "them",
+   "inicio": 16.476,
+   "dur": 0.3
+  },
+  {
+   "palabra": "into",
+   "inicio": 16.776,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 16.956,
+   "dur": 0.38
+  }
+ ]
+}
