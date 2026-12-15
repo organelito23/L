@@ -1,0 +1,387 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A snow shovel didn't work. In the end, they cut through the ice with a pointed shovel. She had been in the water for eighty minutes. She wasn't breathing. She had no pulse, and her pupils were wide open. By every normal sign, she was dead. Her friends started pushing on her chest anyway, and didn't stop. A helicopter flew her to the hospital in Tromsø.",
+ "lineas": [
+  {
+   "texto": "A snow shovel didn't work.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.711
+  },
+  {
+   "texto": "In the end, they cut through the ice with a pointed shovel.",
+   "parrafo": 0,
+   "t0": 2.161,
+   "dur": 3.04
+  },
+  {
+   "texto": "She had been in the water for eighty minutes.",
+   "parrafo": 0,
+   "t0": 5.651,
+   "dur": 2.296
+  },
+  {
+   "texto": "She wasn't breathing.",
+   "parrafo": 0,
+   "t0": 8.397,
+   "dur": 1.08
+  },
+  {
+   "texto": "She had no pulse, and her pupils were wide open.",
+   "parrafo": 0,
+   "t0": 9.927,
+   "dur": 3.412
+  },
+  {
+   "texto": "By every normal sign, she was dead.",
+   "parrafo": 0,
+   "t0": 13.788,
+   "dur": 2.07
+  },
+  {
+   "texto": "Her friends started pushing on her chest anyway, and didn't stop.",
+   "parrafo": 0,
+   "t0": 16.308,
+   "dur": 3.83
+  },
+  {
+   "texto": "A helicopter flew her to the hospital in Tromsø.",
+   "parrafo": 0,
+   "t0": 20.588,
+   "dur": 3.031
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "snow",
+   "inicio": 0.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "shovel",
+   "inicio": 0.42,
+   "dur": 0.32
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 0.74,
+   "dur": 0.4
+  },
+  {
+   "palabra": "work.",
+   "inicio": 1.14,
+   "dur": 0.2
+  },
+  {
+   "palabra": "In",
+   "inicio": 2.161,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.341,
+   "dur": 0.1
+  },
+  {
+   "palabra": "end,",
+   "inicio": 2.441,
+   "dur": 0.3
+  },
+  {
+   "palabra": "they",
+   "inicio": 2.881,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cut",
+   "inicio": 2.981,
+   "dur": 0.22
+  },
+  {
+   "palabra": "through",
+   "inicio": 3.201,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.401,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ice",
+   "inicio": 3.561,
+   "dur": 0.2
+  },
+  {
+   "palabra": "with",
+   "inicio": 3.761,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.921,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pointed",
+   "inicio": 4.041,
+   "dur": 0.28
+  },
+  {
+   "palabra": "shovel.",
+   "inicio": 4.321,
+   "dur": 0.42
+  },
+  {
+   "palabra": "She",
+   "inicio": 5.651,
+   "dur": 0.22
+  },
+  {
+   "palabra": "had",
+   "inicio": 5.871,
+   "dur": 0.22
+  },
+  {
+   "palabra": "been",
+   "inicio": 6.091,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.271,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.391,
+   "dur": 0.08
+  },
+  {
+   "palabra": "water",
+   "inicio": 6.471,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 6.711,
+   "dur": 0.24
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 6.951,
+   "dur": 0.28
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 7.231,
+   "dur": 0.38
+  },
+  {
+   "palabra": "She",
+   "inicio": 8.397,
+   "dur": 0.2
+  },
+  {
+   "palabra": "wasn't",
+   "inicio": 8.597,
+   "dur": 0.34
+  },
+  {
+   "palabra": "breathing.",
+   "inicio": 8.937,
+   "dur": 0.22
+  },
+  {
+   "palabra": "She",
+   "inicio": 9.927,
+   "dur": 0.2
+  },
+  {
+   "palabra": "had",
+   "inicio": 10.127,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.387,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pulse,",
+   "inicio": 10.647,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.327,
+   "dur": 0.18
+  },
+  {
+   "palabra": "her",
+   "inicio": 11.507,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pupils",
+   "inicio": 11.627,
+   "dur": 0.34
+  },
+  {
+   "palabra": "were",
+   "inicio": 11.967,
+   "dur": 0.3
+  },
+  {
+   "palabra": "wide",
+   "inicio": 12.267,
+   "dur": 0.4
+  },
+  {
+   "palabra": "open.",
+   "inicio": 12.667,
+   "dur": 0.36
+  },
+  {
+   "palabra": "By",
+   "inicio": 13.788,
+   "dur": 0.16
+  },
+  {
+   "palabra": "every",
+   "inicio": 13.948,
+   "dur": 0.38
+  },
+  {
+   "palabra": "normal",
+   "inicio": 14.328,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sign,",
+   "inicio": 14.568,
+   "dur": 0.38
+  },
+  {
+   "palabra": "she",
+   "inicio": 15.168,
+   "dur": 0.08
+  },
+  {
+   "palabra": "was",
+   "inicio": 15.248,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dead.",
+   "inicio": 15.428,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Her",
+   "inicio": 16.308,
+   "dur": 0.14
+  },
+  {
+   "palabra": "friends",
+   "inicio": 16.448,
+   "dur": 0.3
+  },
+  {
+   "palabra": "started",
+   "inicio": 16.748,
+   "dur": 0.34
+  },
+  {
+   "palabra": "pushing",
+   "inicio": 17.088,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on",
+   "inicio": 17.448,
+   "dur": 0.28
+  },
+  {
+   "palabra": "her",
+   "inicio": 17.728,
+   "dur": 0.1
+  },
+  {
+   "palabra": "chest",
+   "inicio": 17.828,
+   "dur": 0.3
+  },
+  {
+   "palabra": "anyway,",
+   "inicio": 18.128,
+   "dur": 0.52
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.008,
+   "dur": 0.2
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 19.208,
+   "dur": 0.38
+  },
+  {
+   "palabra": "stop.",
+   "inicio": 19.588,
+   "dur": 0.24
+  },
+  {
+   "palabra": "A",
+   "inicio": 20.588,
+   "dur": 0.12
+  },
+  {
+   "palabra": "helicopter",
+   "inicio": 20.708,
+   "dur": 0.44
+  },
+  {
+   "palabra": "flew",
+   "inicio": 21.148,
+   "dur": 0.48
+  },
+  {
+   "palabra": "her",
+   "inicio": 21.628,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 21.828,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.988,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hospital",
+   "inicio": 22.108,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 22.468,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Tromsø.",
+   "inicio": 22.768,
+   "dur": 0.68
+  }
+ ]
+}
