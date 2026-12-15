@@ -1,0 +1,154 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He didn't survive on his own. He survived because of the people holding on to him. I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "He didn't survive on his own.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.948
+  },
+  {
+   "texto": "He survived because of the people holding on to him.",
+   "parrafo": 0,
+   "t0": 2.398,
+   "dur": 2.585
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 5.433,
+   "dur": 0.619
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 1,
+   "t0": 6.502,
+   "dur": 1.58
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 1,
+   "t0": 8.532,
+   "dur": 1.081
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 0.16,
+   "dur": 0.5
+  },
+  {
+   "palabra": "survive",
+   "inicio": 0.66,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 0.92,
+   "dur": 0.38
+  },
+  {
+   "palabra": "his",
+   "inicio": 1.3,
+   "dur": 0.14
+  },
+  {
+   "palabra": "own.",
+   "inicio": 1.44,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 2.398,
+   "dur": 0.18
+  },
+  {
+   "palabra": "survived",
+   "inicio": 2.578,
+   "dur": 0.38
+  },
+  {
+   "palabra": "because",
+   "inicio": 2.958,
+   "dur": 0.4
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.358,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.538,
+   "dur": 0.1
+  },
+  {
+   "palabra": "people",
+   "inicio": 3.638,
+   "dur": 0.24
+  },
+  {
+   "palabra": "holding",
+   "inicio": 3.878,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.198,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.438,
+   "dur": 0.16
+  },
+  {
+   "palabra": "him.",
+   "inicio": 4.598,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 5.433,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 5.633,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 6.502,
+   "dur": 0.24
+  },
+  {
+   "palabra": "not",
+   "inicio": 6.742,
+   "dur": 0.16
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 6.902,
+   "dur": 0.78
+  },
+  {
+   "palabra": "Just",
+   "inicio": 8.532,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 8.772,
+   "dur": 0.4
+  }
+ ]
+}
