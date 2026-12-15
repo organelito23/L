@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For me? Nobody climbs Everest to look for a tardigrade. Yellow. Stage five. The way down. A team of Sherpas climbed up to help carry him down. But for a lot of the way, Lincoln had to walk on his own feet. Frozen, weak, and still confused.",
+ "lineas": [
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.677
+  },
+  {
+   "texto": "Nobody climbs Everest to look for a tardigrade.",
+   "parrafo": 0,
+   "t0": 1.177,
+   "dur": 2.761
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 4.388,
+   "dur": 0.807
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 5.646,
+   "dur": 0.905
+  },
+  {
+   "texto": "The way down.",
+   "parrafo": 1,
+   "t0": 7.0,
+   "dur": 1.017
+  },
+  {
+   "texto": "A team of Sherpas climbed up to help carry him down.",
+   "parrafo": 1,
+   "t0": 8.468,
+   "dur": 3.184
+  },
+  {
+   "texto": "But for a lot of the way, Lincoln had to walk on his own feet.",
+   "parrafo": 1,
+   "t0": 12.101,
+   "dur": 3.422
+  },
+  {
+   "texto": "Frozen, weak, and still confused.",
+   "parrafo": 1,
+   "t0": 15.974,
+   "dur": 2.363
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 0.2,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 1.177,
+   "dur": 0.42
+  },
+  {
+   "palabra": "climbs",
+   "inicio": 1.597,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Everest",
+   "inicio": 1.937,
+   "dur": 0.44
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.377,
+   "dur": 0.26
+  },
+  {
+   "palabra": "look",
+   "inicio": 2.637,
+   "dur": 0.16
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.797,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.977,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 3.077,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 4.388,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 5.646,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five.",
+   "inicio": 5.966,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "way",
+   "inicio": 7.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "down.",
+   "inicio": 7.32,
+   "dur": 0.38
+  },
+  {
+   "palabra": "A",
+   "inicio": 8.468,
+   "dur": 0.14
+  },
+  {
+   "palabra": "team",
+   "inicio": 8.608,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.908,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Sherpas",
+   "inicio": 9.068,
+   "dur": 0.44
+  },
+  {
+   "palabra": "climbed",
+   "inicio": 9.508,
+   "dur": 0.4
+  },
+  {
+   "palabra": "up",
+   "inicio": 9.908,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.148,
+   "dur": 0.14
+  },
+  {
+   "palabra": "help",
+   "inicio": 10.288,
+   "dur": 0.14
+  },
+  {
+   "palabra": "carry",
+   "inicio": 10.428,
+   "dur": 0.34
+  },
+  {
+   "palabra": "him",
+   "inicio": 10.768,
+   "dur": 0.22
+  },
+  {
+   "palabra": "down.",
+   "inicio": 10.988,
+   "dur": 0.32
+  },
+  {
+   "palabra": "But",
+   "inicio": 12.101,
+   "dur": 0.18
+  },
+  {
+   "palabra": "for",
+   "inicio": 12.281,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.461,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lot",
+   "inicio": 12.621,
+   "dur": 0.14
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.761,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.921,
+   "dur": 0.1
+  },
+  {
+   "palabra": "way,",
+   "inicio": 13.021,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Lincoln",
+   "inicio": 13.561,
+   "dur": 0.3
+  },
+  {
+   "palabra": "had",
+   "inicio": 13.861,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.121,
+   "dur": 0.16
+  },
+  {
+   "palabra": "walk",
+   "inicio": 14.281,
+   "dur": 0.16
+  },
+  {
+   "palabra": "on",
+   "inicio": 14.441,
+   "dur": 0.18
+  },
+  {
+   "palabra": "his",
+   "inicio": 14.621,
+   "dur": 0.14
+  },
+  {
+   "palabra": "own",
+   "inicio": 14.761,
+   "dur": 0.16
+  },
+  {
+   "palabra": "feet.",
+   "inicio": 14.921,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Frozen,",
+   "inicio": 15.974,
+   "dur": 0.52
+  },
+  {
+   "palabra": "weak,",
+   "inicio": 16.634,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.154,
+   "dur": 0.06
+  },
+  {
+   "palabra": "still",
+   "inicio": 17.214,
+   "dur": 0.26
+  },
+  {
+   "palabra": "confused.",
+   "inicio": 17.474,
+   "dur": 0.46
+  }
+ ]
+}
