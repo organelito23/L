@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A tardigrade. Half a millimeter long. Let's see who does better. First, the engineer. Tsutomu Yamaguchi was twenty nine years old. He was born in Nagasaki, and he designed oil tankers for the Mitsubishi company. His wife, Hisako, was waiting for him back home. That summer, his company sent him to Hiroshima for three months, for work.",
+ "lineas": [
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.035
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 1.485,
+   "dur": 1.514
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 3.449,
+   "dur": 1.524
+  },
+  {
+   "texto": "First, the engineer.",
+   "parrafo": 1,
+   "t0": 5.423,
+   "dur": 1.527
+  },
+  {
+   "texto": "Tsutomu Yamaguchi was twenty nine years old.",
+   "parrafo": 1,
+   "t0": 7.401,
+   "dur": 2.816
+  },
+  {
+   "texto": "He was born in Nagasaki, and he designed oil tankers for the Mitsubishi company.",
+   "parrafo": 1,
+   "t0": 10.667,
+   "dur": 5.004
+  },
+  {
+   "texto": "His wife, Hisako, was waiting for him back home.",
+   "parrafo": 1,
+   "t0": 16.121,
+   "dur": 2.55
+  },
+  {
+   "texto": "That summer, his company sent him to Hiroshima for three months, for work.",
+   "parrafo": 1,
+   "t0": 19.121,
+   "dur": 4.503
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 0.16,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Half",
+   "inicio": 1.485,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.765,
+   "dur": 0.2
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 1.965,
+   "dur": 0.34
+  },
+  {
+   "palabra": "long.",
+   "inicio": 2.305,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 3.449,
+   "dur": 0.38
+  },
+  {
+   "palabra": "see",
+   "inicio": 3.829,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 3.989,
+   "dur": 0.16
+  },
+  {
+   "palabra": "does",
+   "inicio": 4.149,
+   "dur": 0.24
+  },
+  {
+   "palabra": "better.",
+   "inicio": 4.389,
+   "dur": 0.3
+  },
+  {
+   "palabra": "First,",
+   "inicio": 5.423,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.083,
+   "dur": 0.1
+  },
+  {
+   "palabra": "engineer.",
+   "inicio": 6.183,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Tsutomu",
+   "inicio": 7.401,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Yamaguchi",
+   "inicio": 8.021,
+   "dur": 0.52
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.541,
+   "dur": 0.22
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 8.761,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nine",
+   "inicio": 9.121,
+   "dur": 0.32
+  },
+  {
+   "palabra": "years",
+   "inicio": 9.441,
+   "dur": 0.26
+  },
+  {
+   "palabra": "old.",
+   "inicio": 9.701,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 10.667,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 10.847,
+   "dur": 0.2
+  },
+  {
+   "palabra": "born",
+   "inicio": 11.047,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.367,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Nagasaki,",
+   "inicio": 11.547,
+   "dur": 0.5
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.427,
+   "dur": 0.06
+  },
+  {
+   "palabra": "he",
+   "inicio": 12.467,
+   "dur": 0.14
+  },
+  {
+   "palabra": "designed",
+   "inicio": 12.607,
+   "dur": 0.4
+  },
+  {
+   "palabra": "oil",
+   "inicio": 13.007,
+   "dur": 0.38
+  },
+  {
+   "palabra": "tankers",
+   "inicio": 13.387,
+   "dur": 0.6
+  },
+  {
+   "palabra": "for",
+   "inicio": 13.987,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.147,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Mitsubishi",
+   "inicio": 14.247,
+   "dur": 0.6
+  },
+  {
+   "palabra": "company.",
+   "inicio": 14.847,
+   "dur": 0.44
+  },
+  {
+   "palabra": "His",
+   "inicio": 16.121,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wife,",
+   "inicio": 16.281,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Hisako,",
+   "inicio": 16.701,
+   "dur": 0.36
+  },
+  {
+   "palabra": "was",
+   "inicio": 17.201,
+   "dur": 0.12
+  },
+  {
+   "palabra": "waiting",
+   "inicio": 17.321,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 17.561,
+   "dur": 0.22
+  },
+  {
+   "palabra": "him",
+   "inicio": 17.781,
+   "dur": 0.14
+  },
+  {
+   "palabra": "back",
+   "inicio": 17.921,
+   "dur": 0.16
+  },
+  {
+   "palabra": "home.",
+   "inicio": 18.081,
+   "dur": 0.34
+  },
+  {
+   "palabra": "That",
+   "inicio": 19.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "summer,",
+   "inicio": 19.321,
+   "dur": 0.36
+  },
+  {
+   "palabra": "his",
+   "inicio": 19.881,
+   "dur": 0.1
+  },
+  {
+   "palabra": "company",
+   "inicio": 19.981,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sent",
+   "inicio": 20.361,
+   "dur": 0.4
+  },
+  {
+   "palabra": "him",
+   "inicio": 20.761,
+   "dur": 0.14
+  },
+  {
+   "palabra": "to",
+   "inicio": 20.901,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Hiroshima",
+   "inicio": 21.061,
+   "dur": 0.62
+  },
+  {
+   "palabra": "for",
+   "inicio": 21.681,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three",
+   "inicio": 21.941,
+   "dur": 0.36
+  },
+  {
+   "palabra": "months,",
+   "inicio": 22.301,
+   "dur": 0.38
+  },
+  {
+   "palabra": "for",
+   "inicio": 23.001,
+   "dur": 0.08
+  },
+  {
+   "palabra": "work.",
+   "inicio": 23.081,
+   "dur": 0.26
+  }
+ ]
+}
