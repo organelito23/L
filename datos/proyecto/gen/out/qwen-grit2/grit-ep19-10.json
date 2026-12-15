@@ -1,0 +1,252 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "You're simply too big. For me? I'm small enough to swallow. Scientists fed tardigrades to snails, and about one in three came out the other end alive. Yellow. Stage four. The air. Inside the mouth, it was completely black.",
+ "lineas": [
+  {
+   "texto": "You're simply too big.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.627
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 2.077,
+   "dur": 0.677
+  },
+  {
+   "texto": "I'm small enough to swallow.",
+   "parrafo": 0,
+   "t0": 3.253,
+   "dur": 1.9
+  },
+  {
+   "texto": "Scientists fed tardigrades to snails, and about one in three came out the other end alive.",
+   "parrafo": 0,
+   "t0": 5.603,
+   "dur": 5.337
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 11.39,
+   "dur": 0.807
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 12.648,
+   "dur": 0.869
+  },
+  {
+   "texto": "The air.",
+   "parrafo": 1,
+   "t0": 13.967,
+   "dur": 0.886
+  },
+  {
+   "texto": "Inside the mouth, it was completely black.",
+   "parrafo": 1,
+   "t0": 15.302,
+   "dur": 2.91
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "You're",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "simply",
+   "inicio": 0.2,
+   "dur": 0.48
+  },
+  {
+   "palabra": "too",
+   "inicio": 0.68,
+   "dur": 0.34
+  },
+  {
+   "palabra": "big.",
+   "inicio": 1.02,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.077,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 2.277,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 3.253,
+   "dur": 0.22
+  },
+  {
+   "palabra": "small",
+   "inicio": 3.473,
+   "dur": 0.32
+  },
+  {
+   "palabra": "enough",
+   "inicio": 3.793,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.033,
+   "dur": 0.24
+  },
+  {
+   "palabra": "swallow.",
+   "inicio": 4.273,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 5.603,
+   "dur": 0.5
+  },
+  {
+   "palabra": "fed",
+   "inicio": 6.103,
+   "dur": 0.5
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 6.603,
+   "dur": 0.68
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.283,
+   "dur": 0.2
+  },
+  {
+   "palabra": "snails,",
+   "inicio": 7.483,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.103,
+   "dur": 0.06
+  },
+  {
+   "palabra": "about",
+   "inicio": 8.163,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one",
+   "inicio": 8.363,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.683,
+   "dur": 0.14
+  },
+  {
+   "palabra": "three",
+   "inicio": 8.823,
+   "dur": 0.24
+  },
+  {
+   "palabra": "came",
+   "inicio": 9.063,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out",
+   "inicio": 9.303,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.483,
+   "dur": 0.2
+  },
+  {
+   "palabra": "other",
+   "inicio": 9.683,
+   "dur": 0.26
+  },
+  {
+   "palabra": "end",
+   "inicio": 9.943,
+   "dur": 0.38
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 10.323,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 11.39,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 12.648,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four.",
+   "inicio": 12.948,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.967,
+   "dur": 0.16
+  },
+  {
+   "palabra": "air.",
+   "inicio": 14.127,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Inside",
+   "inicio": 15.302,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.682,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mouth,",
+   "inicio": 15.942,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 16.402,
+   "dur": 0.1
+  },
+  {
+   "palabra": "was",
+   "inicio": 16.502,
+   "dur": 0.18
+  },
+  {
+   "palabra": "completely",
+   "inicio": 16.682,
+   "dur": 0.7
+  },
+  {
+   "palabra": "black.",
+   "inicio": 17.382,
+   "dur": 0.5
+  }
+ ]
+}
