@@ -1,0 +1,229 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "This worm was frozen for forty six thousand years. Then it woke up. Siberia. Forty meters underground, in an old squirrel burrow from the last ice age, a tiny worm was waiting. Back when mammoths still walked around.",
+ "lineas": [
+  {
+   "texto": "This worm was frozen for forty six thousand years.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.933
+  },
+  {
+   "texto": "Then it woke up.",
+   "parrafo": 0,
+   "t0": 3.383,
+   "dur": 0.721
+  },
+  {
+   "texto": "Siberia.",
+   "parrafo": 1,
+   "t0": 4.554,
+   "dur": 1.072
+  },
+  {
+   "texto": "Forty meters underground, in an old squirrel burrow from the last ice age, a tiny worm was waiting.",
+   "parrafo": 1,
+   "t0": 6.077,
+   "dur": 5.458
+  },
+  {
+   "texto": "Back when mammoths still walked around.",
+   "parrafo": 1,
+   "t0": 11.984,
+   "dur": 2.291
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "This",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "worm",
+   "inicio": 0.2,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 0.68,
+   "dur": 0.38
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.06,
+   "dur": 0.28
+  },
+  {
+   "palabra": "forty",
+   "inicio": 1.34,
+   "dur": 0.34
+  },
+  {
+   "palabra": "six",
+   "inicio": 1.68,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 1.92,
+   "dur": 0.34
+  },
+  {
+   "palabra": "years.",
+   "inicio": 2.26,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Then",
+   "inicio": 3.383,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 3.543,
+   "dur": 0.06
+  },
+  {
+   "palabra": "woke",
+   "inicio": 3.603,
+   "dur": 0.18
+  },
+  {
+   "palabra": "up.",
+   "inicio": 3.783,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Siberia.",
+   "inicio": 4.554,
+   "dur": 0.78
+  },
+  {
+   "palabra": "Forty",
+   "inicio": 6.077,
+   "dur": 0.48
+  },
+  {
+   "palabra": "meters",
+   "inicio": 6.557,
+   "dur": 0.2
+  },
+  {
+   "palabra": "underground,",
+   "inicio": 6.757,
+   "dur": 0.64
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.597,
+   "dur": 0.1
+  },
+  {
+   "palabra": "an",
+   "inicio": 7.697,
+   "dur": 0.14
+  },
+  {
+   "palabra": "old",
+   "inicio": 7.837,
+   "dur": 0.2
+  },
+  {
+   "palabra": "squirrel",
+   "inicio": 8.037,
+   "dur": 0.26
+  },
+  {
+   "palabra": "burrow",
+   "inicio": 8.297,
+   "dur": 0.44
+  },
+  {
+   "palabra": "from",
+   "inicio": 8.737,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.917,
+   "dur": 0.14
+  },
+  {
+   "palabra": "last",
+   "inicio": 9.057,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ice",
+   "inicio": 9.297,
+   "dur": 0.28
+  },
+  {
+   "palabra": "age,",
+   "inicio": 9.577,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.057,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 10.137,
+   "dur": 0.3
+  },
+  {
+   "palabra": "worm",
+   "inicio": 10.437,
+   "dur": 0.32
+  },
+  {
+   "palabra": "was",
+   "inicio": 10.757,
+   "dur": 0.26
+  },
+  {
+   "palabra": "waiting.",
+   "inicio": 11.017,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Back",
+   "inicio": 11.984,
+   "dur": 0.24
+  },
+  {
+   "palabra": "when",
+   "inicio": 12.224,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mammoths",
+   "inicio": 12.444,
+   "dur": 0.54
+  },
+  {
+   "palabra": "still",
+   "inicio": 12.984,
+   "dur": 0.32
+  },
+  {
+   "palabra": "walked",
+   "inicio": 13.304,
+   "dur": 0.3
+  },
+  {
+   "palabra": "around.",
+   "inicio": 13.604,
+   "dur": 0.32
+  }
+ ]
+}
