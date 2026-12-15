@@ -1,0 +1,267 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For me? Cold, thin air, no problem. I just curl up and wait. Green. Stage two. The glove. On the way up, the seal on his right glove failed. His hand was now open to air so thin, it's almost a vacuum.",
+ "lineas": [
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.562
+  },
+  {
+   "texto": "Cold, thin air, no problem.",
+   "parrafo": 0,
+   "t0": 1.062,
+   "dur": 1.825
+  },
+  {
+   "texto": "I just curl up and wait.",
+   "parrafo": 0,
+   "t0": 3.337,
+   "dur": 1.584
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 5.371,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 6.55,
+   "dur": 0.795
+  },
+  {
+   "texto": "The glove.",
+   "parrafo": 1,
+   "t0": 7.796,
+   "dur": 0.835
+  },
+  {
+   "texto": "On the way up, the seal on his right glove failed.",
+   "parrafo": 1,
+   "t0": 9.081,
+   "dur": 2.956
+  },
+  {
+   "texto": "His hand was now open to air so thin, it's almost a vacuum.",
+   "parrafo": 1,
+   "t0": 12.487,
+   "dur": 3.744
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 0.16,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Cold,",
+   "inicio": 1.062,
+   "dur": 0.34
+  },
+  {
+   "palabra": "thin",
+   "inicio": 1.602,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air,",
+   "inicio": 1.722,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 2.122,
+   "dur": 0.1
+  },
+  {
+   "palabra": "problem.",
+   "inicio": 2.222,
+   "dur": 0.42
+  },
+  {
+   "palabra": "I",
+   "inicio": 3.337,
+   "dur": 0.14
+  },
+  {
+   "palabra": "just",
+   "inicio": 3.477,
+   "dur": 0.2
+  },
+  {
+   "palabra": "curl",
+   "inicio": 3.677,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up",
+   "inicio": 3.957,
+   "dur": 0.2
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.157,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 4.277,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 5.371,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 6.55,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 6.87,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.796,
+   "dur": 0.12
+  },
+  {
+   "palabra": "glove.",
+   "inicio": 7.916,
+   "dur": 0.3
+  },
+  {
+   "palabra": "On",
+   "inicio": 9.081,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.281,
+   "dur": 0.14
+  },
+  {
+   "palabra": "way",
+   "inicio": 9.421,
+   "dur": 0.16
+  },
+  {
+   "palabra": "up,",
+   "inicio": 9.581,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.021,
+   "dur": 0.08
+  },
+  {
+   "palabra": "seal",
+   "inicio": 10.101,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.401,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 10.601,
+   "dur": 0.16
+  },
+  {
+   "palabra": "right",
+   "inicio": 10.761,
+   "dur": 0.22
+  },
+  {
+   "palabra": "glove",
+   "inicio": 10.981,
+   "dur": 0.3
+  },
+  {
+   "palabra": "failed.",
+   "inicio": 11.281,
+   "dur": 0.38
+  },
+  {
+   "palabra": "His",
+   "inicio": 12.487,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hand",
+   "inicio": 12.647,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 12.947,
+   "dur": 0.16
+  },
+  {
+   "palabra": "now",
+   "inicio": 13.107,
+   "dur": 0.16
+  },
+  {
+   "palabra": "open",
+   "inicio": 13.267,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.607,
+   "dur": 0.22
+  },
+  {
+   "palabra": "air",
+   "inicio": 13.827,
+   "dur": 0.18
+  },
+  {
+   "palabra": "so",
+   "inicio": 14.007,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thin,",
+   "inicio": 14.327,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it's",
+   "inicio": 14.987,
+   "dur": 0.16
+  },
+  {
+   "palabra": "almost",
+   "inicio": 15.147,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.367,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vacuum.",
+   "inicio": 15.527,
+   "dur": 0.34
+  }
+ ]
+}
