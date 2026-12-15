@@ -1,0 +1,346 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Joseph Kittinger didn't jump for a record. He jumped to test a parachute, so pilots in trouble could get home. He put his own body on the line, so that other people wouldn't have to. And from the highest step in the world, he still had to take that first step alone. I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "Joseph Kittinger didn't jump for a record.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.316
+  },
+  {
+   "texto": "He jumped to test a parachute, so pilots in trouble could get home.",
+   "parrafo": 0,
+   "t0": 2.766,
+   "dur": 3.571
+  },
+  {
+   "texto": "He put his own body on the line, so that other people wouldn't have to.",
+   "parrafo": 0,
+   "t0": 6.787,
+   "dur": 3.724
+  },
+  {
+   "texto": "And from the highest step in the world, he still had to take that first step alone.",
+   "parrafo": 0,
+   "t0": 10.962,
+   "dur": 4.137
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 15.548,
+   "dur": 0.619
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 1,
+   "t0": 16.617,
+   "dur": 1.58
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 1,
+   "t0": 18.647,
+   "dur": 1.081
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Joseph",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Kittinger",
+   "inicio": 0.32,
+   "dur": 0.52
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 0.84,
+   "dur": 0.34
+  },
+  {
+   "palabra": "jump",
+   "inicio": 1.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.4,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.62,
+   "dur": 0.12
+  },
+  {
+   "palabra": "record.",
+   "inicio": 1.74,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 2.766,
+   "dur": 0.14
+  },
+  {
+   "palabra": "jumped",
+   "inicio": 2.906,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.146,
+   "dur": 0.2
+  },
+  {
+   "palabra": "test",
+   "inicio": 3.346,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.546,
+   "dur": 0.14
+  },
+  {
+   "palabra": "parachute,",
+   "inicio": 3.686,
+   "dur": 0.4
+  },
+  {
+   "palabra": "so",
+   "inicio": 4.486,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pilots",
+   "inicio": 4.586,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.946,
+   "dur": 0.22
+  },
+  {
+   "palabra": "trouble",
+   "inicio": 5.166,
+   "dur": 0.26
+  },
+  {
+   "palabra": "could",
+   "inicio": 5.426,
+   "dur": 0.22
+  },
+  {
+   "palabra": "get",
+   "inicio": 5.646,
+   "dur": 0.14
+  },
+  {
+   "palabra": "home.",
+   "inicio": 5.786,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He",
+   "inicio": 6.787,
+   "dur": 0.14
+  },
+  {
+   "palabra": "put",
+   "inicio": 6.927,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.127,
+   "dur": 0.16
+  },
+  {
+   "palabra": "own",
+   "inicio": 7.287,
+   "dur": 0.14
+  },
+  {
+   "palabra": "body",
+   "inicio": 7.427,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 7.747,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.947,
+   "dur": 0.12
+  },
+  {
+   "palabra": "line,",
+   "inicio": 8.067,
+   "dur": 0.36
+  },
+  {
+   "palabra": "so",
+   "inicio": 8.627,
+   "dur": 0.26
+  },
+  {
+   "palabra": "that",
+   "inicio": 8.887,
+   "dur": 0.16
+  },
+  {
+   "palabra": "other",
+   "inicio": 9.047,
+   "dur": 0.2
+  },
+  {
+   "palabra": "people",
+   "inicio": 9.247,
+   "dur": 0.3
+  },
+  {
+   "palabra": "wouldn't",
+   "inicio": 9.547,
+   "dur": 0.38
+  },
+  {
+   "palabra": "have",
+   "inicio": 9.927,
+   "dur": 0.16
+  },
+  {
+   "palabra": "to.",
+   "inicio": 10.087,
+   "dur": 0.22
+  },
+  {
+   "palabra": "And",
+   "inicio": 10.962,
+   "dur": 0.12
+  },
+  {
+   "palabra": "from",
+   "inicio": 11.082,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.242,
+   "dur": 0.16
+  },
+  {
+   "palabra": "highest",
+   "inicio": 11.402,
+   "dur": 0.3
+  },
+  {
+   "palabra": "step",
+   "inicio": 11.702,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.982,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.142,
+   "dur": 0.1
+  },
+  {
+   "palabra": "world,",
+   "inicio": 12.242,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 12.842,
+   "dur": 0.16
+  },
+  {
+   "palabra": "still",
+   "inicio": 13.002,
+   "dur": 0.28
+  },
+  {
+   "palabra": "had",
+   "inicio": 13.282,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.462,
+   "dur": 0.12
+  },
+  {
+   "palabra": "take",
+   "inicio": 13.582,
+   "dur": 0.2
+  },
+  {
+   "palabra": "that",
+   "inicio": 13.782,
+   "dur": 0.18
+  },
+  {
+   "palabra": "first",
+   "inicio": 13.962,
+   "dur": 0.24
+  },
+  {
+   "palabra": "step",
+   "inicio": 14.202,
+   "dur": 0.32
+  },
+  {
+   "palabra": "alone.",
+   "inicio": 14.522,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 15.548,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 15.748,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 16.617,
+   "dur": 0.24
+  },
+  {
+   "palabra": "not",
+   "inicio": 16.857,
+   "dur": 0.16
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 17.017,
+   "dur": 0.78
+  },
+  {
+   "palabra": "Just",
+   "inicio": 18.647,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 18.887,
+   "dur": 0.4
+  }
+ ]
+}
