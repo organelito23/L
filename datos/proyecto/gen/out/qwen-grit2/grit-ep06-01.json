@@ -1,0 +1,357 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "January 1966. Two men are flying the fastest jet ever built, twenty four kilometers above New Mexico. They're going more than three times the speed of sound. In two or three seconds, the plane comes apart around them. The pilot never pulls the ejection handle. He wakes up falling through the sky. He's alive. And he has no idea how.",
+ "lineas": [
+  {
+   "texto": "January 1966.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.124
+  },
+  {
+   "texto": "Two men are flying the fastest jet ever built, twenty four kilometers above New Mexico.",
+   "parrafo": 0,
+   "t0": 2.574,
+   "dur": 5.34
+  },
+  {
+   "texto": "They're going more than three times the speed of sound.",
+   "parrafo": 0,
+   "t0": 8.364,
+   "dur": 2.699
+  },
+  {
+   "texto": "In two or three seconds, the plane comes apart around them.",
+   "parrafo": 0,
+   "t0": 11.513,
+   "dur": 3.085
+  },
+  {
+   "texto": "The pilot never pulls the ejection handle.",
+   "parrafo": 0,
+   "t0": 15.047,
+   "dur": 2.791
+  },
+  {
+   "texto": "He wakes up falling through the sky.",
+   "parrafo": 0,
+   "t0": 18.288,
+   "dur": 1.868
+  },
+  {
+   "texto": "He's alive.",
+   "parrafo": 0,
+   "t0": 20.606,
+   "dur": 0.788
+  },
+  {
+   "texto": "And he has no idea how.",
+   "parrafo": 0,
+   "t0": 21.844,
+   "dur": 1.506
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "January",
+   "inicio": 0.0,
+   "dur": 0.46
+  },
+  {
+   "palabra": "1966.",
+   "inicio": 0.46,
+   "dur": 0.74
+  },
+  {
+   "palabra": "Two",
+   "inicio": 2.574,
+   "dur": 0.2
+  },
+  {
+   "palabra": "men",
+   "inicio": 2.774,
+   "dur": 0.26
+  },
+  {
+   "palabra": "are",
+   "inicio": 3.034,
+   "dur": 0.12
+  },
+  {
+   "palabra": "flying",
+   "inicio": 3.154,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.434,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fastest",
+   "inicio": 3.634,
+   "dur": 0.4
+  },
+  {
+   "palabra": "jet",
+   "inicio": 4.034,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ever",
+   "inicio": 4.334,
+   "dur": 0.3
+  },
+  {
+   "palabra": "built,",
+   "inicio": 4.634,
+   "dur": 0.36
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 5.294,
+   "dur": 0.26
+  },
+  {
+   "palabra": "four",
+   "inicio": 5.554,
+   "dur": 0.28
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 5.834,
+   "dur": 0.44
+  },
+  {
+   "palabra": "above",
+   "inicio": 6.274,
+   "dur": 0.34
+  },
+  {
+   "palabra": "New",
+   "inicio": 6.614,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Mexico.",
+   "inicio": 6.834,
+   "dur": 0.42
+  },
+  {
+   "palabra": "They're",
+   "inicio": 8.364,
+   "dur": 0.2
+  },
+  {
+   "palabra": "going",
+   "inicio": 8.564,
+   "dur": 0.2
+  },
+  {
+   "palabra": "more",
+   "inicio": 8.764,
+   "dur": 0.28
+  },
+  {
+   "palabra": "than",
+   "inicio": 9.044,
+   "dur": 0.2
+  },
+  {
+   "palabra": "three",
+   "inicio": 9.244,
+   "dur": 0.32
+  },
+  {
+   "palabra": "times",
+   "inicio": 9.564,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.984,
+   "dur": 0.18
+  },
+  {
+   "palabra": "speed",
+   "inicio": 10.164,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.364,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sound.",
+   "inicio": 10.484,
+   "dur": 0.32
+  },
+  {
+   "palabra": "In",
+   "inicio": 11.513,
+   "dur": 0.16
+  },
+  {
+   "palabra": "two",
+   "inicio": 11.673,
+   "dur": 0.22
+  },
+  {
+   "palabra": "or",
+   "inicio": 11.893,
+   "dur": 0.1
+  },
+  {
+   "palabra": "three",
+   "inicio": 11.993,
+   "dur": 0.24
+  },
+  {
+   "palabra": "seconds,",
+   "inicio": 12.233,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.013,
+   "dur": 0.1
+  },
+  {
+   "palabra": "plane",
+   "inicio": 13.113,
+   "dur": 0.22
+  },
+  {
+   "palabra": "comes",
+   "inicio": 13.333,
+   "dur": 0.32
+  },
+  {
+   "palabra": "apart",
+   "inicio": 13.653,
+   "dur": 0.26
+  },
+  {
+   "palabra": "around",
+   "inicio": 13.913,
+   "dur": 0.3
+  },
+  {
+   "palabra": "them.",
+   "inicio": 14.213,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.047,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pilot",
+   "inicio": 15.187,
+   "dur": 0.44
+  },
+  {
+   "palabra": "never",
+   "inicio": 15.627,
+   "dur": 0.48
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 16.107,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.487,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ejection",
+   "inicio": 16.707,
+   "dur": 0.5
+  },
+  {
+   "palabra": "handle.",
+   "inicio": 17.207,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He",
+   "inicio": 18.288,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wakes",
+   "inicio": 18.428,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up",
+   "inicio": 18.708,
+   "dur": 0.2
+  },
+  {
+   "palabra": "falling",
+   "inicio": 18.908,
+   "dur": 0.34
+  },
+  {
+   "palabra": "through",
+   "inicio": 19.248,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.488,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sky.",
+   "inicio": 19.608,
+   "dur": 0.22
+  },
+  {
+   "palabra": "He's",
+   "inicio": 20.606,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 20.846,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 21.844,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 22.024,
+   "dur": 0.1
+  },
+  {
+   "palabra": "has",
+   "inicio": 22.124,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 22.304,
+   "dur": 0.18
+  },
+  {
+   "palabra": "idea",
+   "inicio": 22.484,
+   "dur": 0.22
+  },
+  {
+   "palabra": "how.",
+   "inicio": 22.704,
+   "dur": 0.36
+  }
+ ]
+}
