@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "They gave her food, and took her down the river by canoe to a village. From there, she was flown to a hospital. Eleven days after the crash, she was safe. Of the ninety two people on that plane, she was the only one who survived. For you, the rescue is green. You made it out. For me? Nobody is coming to rescue me.",
+ "lineas": [
+  {
+   "texto": "They gave her food, and took her down the river by canoe to a village.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.809
+  },
+  {
+   "texto": "From there, she was flown to a hospital.",
+   "parrafo": 0,
+   "t0": 4.259,
+   "dur": 2.41
+  },
+  {
+   "texto": "Eleven days after the crash, she was safe.",
+   "parrafo": 0,
+   "t0": 7.12,
+   "dur": 2.482
+  },
+  {
+   "texto": "Of the ninety two people on that plane, she was the only one who survived.",
+   "parrafo": 0,
+   "t0": 10.051,
+   "dur": 4.532
+  },
+  {
+   "texto": "For you, the rescue is green.",
+   "parrafo": 0,
+   "t0": 15.033,
+   "dur": 2.004
+  },
+  {
+   "texto": "You made it out.",
+   "parrafo": 0,
+   "t0": 17.487,
+   "dur": 0.834
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 18.771,
+   "dur": 0.677
+  },
+  {
+   "texto": "Nobody is coming to rescue me.",
+   "parrafo": 0,
+   "t0": 19.948,
+   "dur": 1.971
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "They",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gave",
+   "inicio": 0.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "her",
+   "inicio": 0.4,
+   "dur": 0.22
+  },
+  {
+   "palabra": "food,",
+   "inicio": 0.62,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.14,
+   "dur": 0.08
+  },
+  {
+   "palabra": "took",
+   "inicio": 1.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "her",
+   "inicio": 1.44,
+   "dur": 0.14
+  },
+  {
+   "palabra": "down",
+   "inicio": 1.58,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.8,
+   "dur": 0.16
+  },
+  {
+   "palabra": "river",
+   "inicio": 1.96,
+   "dur": 0.22
+  },
+  {
+   "palabra": "by",
+   "inicio": 2.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "canoe",
+   "inicio": 2.42,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.74,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "village.",
+   "inicio": 3.12,
+   "dur": 0.26
+  },
+  {
+   "palabra": "From",
+   "inicio": 4.259,
+   "dur": 0.22
+  },
+  {
+   "palabra": "there,",
+   "inicio": 4.479,
+   "dur": 0.36
+  },
+  {
+   "palabra": "she",
+   "inicio": 5.059,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 5.239,
+   "dur": 0.16
+  },
+  {
+   "palabra": "flown",
+   "inicio": 5.399,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.659,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.859,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hospital.",
+   "inicio": 5.979,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Eleven",
+   "inicio": 7.137,
+   "dur": 0.153
+  },
+  {
+   "palabra": "days",
+   "inicio": 7.46,
+   "dur": 0.3
+  },
+  {
+   "palabra": "after",
+   "inicio": 7.76,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.1,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crash,",
+   "inicio": 8.24,
+   "dur": 0.34
+  },
+  {
+   "palabra": "she",
+   "inicio": 8.82,
+   "dur": 0.1
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.92,
+   "dur": 0.18
+  },
+  {
+   "palabra": "safe.",
+   "inicio": 9.1,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Of",
+   "inicio": 10.051,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.251,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ninety",
+   "inicio": 10.391,
+   "dur": 0.34
+  },
+  {
+   "palabra": "two",
+   "inicio": 10.731,
+   "dur": 0.32
+  },
+  {
+   "palabra": "people",
+   "inicio": 11.051,
+   "dur": 0.34
+  },
+  {
+   "palabra": "on",
+   "inicio": 11.391,
+   "dur": 0.24
+  },
+  {
+   "palabra": "that",
+   "inicio": 11.631,
+   "dur": 0.18
+  },
+  {
+   "palabra": "plane,",
+   "inicio": 11.811,
+   "dur": 0.32
+  },
+  {
+   "palabra": "she",
+   "inicio": 12.391,
+   "dur": 0.26
+  },
+  {
+   "palabra": "was",
+   "inicio": 12.651,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.811,
+   "dur": 0.16
+  },
+  {
+   "palabra": "only",
+   "inicio": 12.971,
+   "dur": 0.36
+  },
+  {
+   "palabra": "one",
+   "inicio": 13.331,
+   "dur": 0.3
+  },
+  {
+   "palabra": "who",
+   "inicio": 13.631,
+   "dur": 0.14
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 13.771,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.033,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 15.213,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.593,
+   "dur": 0.08
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 15.673,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 15.993,
+   "dur": 0.3
+  },
+  {
+   "palabra": "green.",
+   "inicio": 16.293,
+   "dur": 0.32
+  },
+  {
+   "palabra": "You",
+   "inicio": 17.487,
+   "dur": 0.18
+  },
+  {
+   "palabra": "made",
+   "inicio": 17.667,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.847,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 17.987,
+   "dur": 0.2
+  },
+  {
+   "palabra": "For",
+   "inicio": 18.771,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 18.971,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 19.948,
+   "dur": 0.44
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.388,
+   "dur": 0.28
+  },
+  {
+   "palabra": "coming",
+   "inicio": 20.668,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 20.888,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 21.088,
+   "dur": 0.3
+  },
+  {
+   "palabra": "me.",
+   "inicio": 21.388,
+   "dur": 0.3
+  }
+ ]
+}
