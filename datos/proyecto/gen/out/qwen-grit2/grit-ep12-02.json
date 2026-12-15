@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "His partner is asleep. The boat is on autopilot. In seconds, its lights are gone. He is alone, in the dark, in the middle of the sea. Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you fell off a boat, at night, in the middle of the ocean?",
+ "lineas": [
+  {
+   "texto": "His partner is asleep.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.223
+  },
+  {
+   "texto": "The boat is on autopilot.",
+   "parrafo": 0,
+   "t0": 1.673,
+   "dur": 1.637
+  },
+  {
+   "texto": "In seconds, its lights are gone.",
+   "parrafo": 0,
+   "t0": 3.761,
+   "dur": 2.216
+  },
+  {
+   "texto": "He is alone, in the dark, in the middle of the sea.",
+   "parrafo": 0,
+   "t0": 6.427,
+   "dur": 3.682
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 10.559,
+   "dur": 0.608
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 11.617,
+   "dur": 0.631
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 1,
+   "t0": 12.698,
+   "dur": 5.073
+  },
+  {
+   "texto": "Today's question: what would happen if you fell off a boat, at night, in the middle of the ocean?",
+   "parrafo": 1,
+   "t0": 18.221,
+   "dur": 4.865
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "His",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "partner",
+   "inicio": 0.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.48,
+   "dur": 0.3
+  },
+  {
+   "palabra": "asleep.",
+   "inicio": 0.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.673,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boat",
+   "inicio": 1.793,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.033,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 2.293,
+   "dur": 0.16
+  },
+  {
+   "palabra": "autopilot.",
+   "inicio": 2.453,
+   "dur": 0.7
+  },
+  {
+   "palabra": "In",
+   "inicio": 3.761,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seconds,",
+   "inicio": 3.941,
+   "dur": 0.44
+  },
+  {
+   "palabra": "its",
+   "inicio": 4.641,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lights",
+   "inicio": 4.741,
+   "dur": 0.28
+  },
+  {
+   "palabra": "are",
+   "inicio": 5.021,
+   "dur": 0.22
+  },
+  {
+   "palabra": "gone.",
+   "inicio": 5.241,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 6.427,
+   "dur": 0.16
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.587,
+   "dur": 0.14
+  },
+  {
+   "palabra": "alone,",
+   "inicio": 6.727,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.507,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.727,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dark,",
+   "inicio": 7.827,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.587,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.727,
+   "dur": 0.1
+  },
+  {
+   "palabra": "middle",
+   "inicio": 8.827,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.147,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.347,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sea.",
+   "inicio": 9.467,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 10.559,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 11.617,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 11.857,
+   "dur": 0.28
+  },
+  {
+   "palabra": "On",
+   "inicio": 12.698,
+   "dur": 0.18
+  },
+  {
+   "palabra": "this",
+   "inicio": 12.878,
+   "dur": 0.22
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 13.098,
+   "dur": 0.5
+  },
+  {
+   "palabra": "we",
+   "inicio": 13.898,
+   "dur": 0.24
+  },
+  {
+   "palabra": "put",
+   "inicio": 14.138,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 14.378,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 14.498,
+   "dur": 0.18
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 14.678,
+   "dur": 0.54
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 15.218,
+   "dur": 0.8
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.258,
+   "dur": 0.28
+  },
+  {
+   "palabra": "see",
+   "inicio": 16.538,
+   "dur": 0.24
+  },
+  {
+   "palabra": "if",
+   "inicio": 16.778,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 16.898,
+   "dur": 0.14
+  },
+  {
+   "palabra": "make",
+   "inicio": 17.038,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.218,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 17.338,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 18.221,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 18.621,
+   "dur": 0.32
+  },
+  {
+   "palabra": "what",
+   "inicio": 19.321,
+   "dur": 0.26
+  },
+  {
+   "palabra": "would",
+   "inicio": 19.581,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happen",
+   "inicio": 19.761,
+   "dur": 0.28
+  },
+  {
+   "palabra": "if",
+   "inicio": 20.041,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 20.241,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fell",
+   "inicio": 20.341,
+   "dur": 0.2
+  },
+  {
+   "palabra": "off",
+   "inicio": 20.541,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.741,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boat,",
+   "inicio": 20.861,
+   "dur": 0.28
+  },
+  {
+   "palabra": "at",
+   "inicio": 21.221,
+   "dur": 0.16
+  },
+  {
+   "palabra": "night,",
+   "inicio": 21.381,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 21.841,
+   "dur": 0.08
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.921,
+   "dur": 0.1
+  },
+  {
+   "palabra": "middle",
+   "inicio": 22.021,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 22.181,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.361,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ocean?",
+   "inicio": 22.461,
+   "dur": 0.28
+  }
+ ]
+}
