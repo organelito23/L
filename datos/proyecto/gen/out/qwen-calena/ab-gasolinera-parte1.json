@@ -1,0 +1,617 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Trabajo de noche en una gasolinera en medio de la carretera. Ahí casi nunca pasa nadie. A las tres de la mañana llegó un carro negro. Una señora sola. Me pidió que le llenara el tanque. Mientras le echaba gasolina, miré el asiento de atrás. Había un hombre agachado detrás de ella. Quieto. Con algo brillante en la mano. Ella no tenía ni idea. El hombre levantó la cabeza... y me miró. Se llevó un dedo a la boca: shhh. La señora me dijo: ¿todo bien, joven? Ya me voy. Tengo pocos segundos. ¿Le digo la verdad delante de él... o la engaño para que se baje del carro? Comentá A o B, y seguime: la que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Trabajo",
+   "inicio": 0.0,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "noche",
+   "inicio": 0.6,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.84,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 1.02,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gasolinera",
+   "inicio": 1.16,
+   "dur": 0.72
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.88,
+   "dur": 0.16
+  },
+  {
+   "palabra": "medio",
+   "inicio": 2.04,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.28,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.42,
+   "dur": 0.1
+  },
+  {
+   "palabra": "carretera.",
+   "inicio": 2.52,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Ahí",
+   "inicio": 3.659,
+   "dur": 0.26
+  },
+  {
+   "palabra": "casi",
+   "inicio": 3.919,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 4.119,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 4.379,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 4.719,
+   "dur": 0.22
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.625,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 5.745,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tres",
+   "inicio": 5.865,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.085,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.205,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mañana",
+   "inicio": 6.305,
+   "dur": 0.28
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 6.585,
+   "dur": 0.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.905,
+   "dur": 0.18
+  },
+  {
+   "palabra": "carro",
+   "inicio": 7.085,
+   "dur": 0.24
+  },
+  {
+   "palabra": "negro.",
+   "inicio": 7.325,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Una",
+   "inicio": 8.166,
+   "dur": 0.22
+  },
+  {
+   "palabra": "señora",
+   "inicio": 8.386,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sola.",
+   "inicio": 8.726,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Me",
+   "inicio": 9.697,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pidió",
+   "inicio": 9.817,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.117,
+   "dur": 0.12
+  },
+  {
+   "palabra": "le",
+   "inicio": 10.237,
+   "dur": 0.1
+  },
+  {
+   "palabra": "llenara",
+   "inicio": 10.337,
+   "dur": 0.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.697,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tanque.",
+   "inicio": 10.817,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Mientras",
+   "inicio": 11.737,
+   "dur": 0.38
+  },
+  {
+   "palabra": "le",
+   "inicio": 12.117,
+   "dur": 0.22
+  },
+  {
+   "palabra": "echaba",
+   "inicio": 12.337,
+   "dur": 0.26
+  },
+  {
+   "palabra": "gasolina,",
+   "inicio": 12.597,
+   "dur": 0.5
+  },
+  {
+   "palabra": "miré",
+   "inicio": 13.377,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.637,
+   "dur": 0.1
+  },
+  {
+   "palabra": "asiento",
+   "inicio": 13.737,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.057,
+   "dur": 0.16
+  },
+  {
+   "palabra": "atrás.",
+   "inicio": 14.217,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Había",
+   "inicio": 15.147,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 15.427,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hombre",
+   "inicio": 15.567,
+   "dur": 0.2
+  },
+  {
+   "palabra": "agachado",
+   "inicio": 15.767,
+   "dur": 0.52
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 16.287,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.707,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ella.",
+   "inicio": 16.787,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Quieto.",
+   "inicio": 17.571,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Con",
+   "inicio": 18.561,
+   "dur": 0.16
+  },
+  {
+   "palabra": "algo",
+   "inicio": 18.721,
+   "dur": 0.2
+  },
+  {
+   "palabra": "brillante",
+   "inicio": 18.921,
+   "dur": 0.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.441,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.541,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mano.",
+   "inicio": 19.641,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Ella",
+   "inicio": 20.548,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 20.748,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 20.888,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ni",
+   "inicio": 21.168,
+   "dur": 0.22
+  },
+  {
+   "palabra": "idea.",
+   "inicio": 21.388,
+   "dur": 0.22
+  },
+  {
+   "palabra": "El",
+   "inicio": 22.333,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hombre",
+   "inicio": 22.513,
+   "dur": 0.24
+  },
+  {
+   "palabra": "levantó",
+   "inicio": 22.753,
+   "dur": 0.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.233,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cabeza...",
+   "inicio": 23.333,
+   "dur": 0.86
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.193,
+   "dur": 0.44
+  },
+  {
+   "palabra": "me",
+   "inicio": 24.633,
+   "dur": 0.1
+  },
+  {
+   "palabra": "miró.",
+   "inicio": 24.733,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Se",
+   "inicio": 25.659,
+   "dur": 0.18
+  },
+  {
+   "palabra": "llevó",
+   "inicio": 25.839,
+   "dur": 0.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 26.159,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dedo",
+   "inicio": 26.259,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.559,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.579,
+   "dur": 0.08
+  },
+  {
+   "palabra": "boca:",
+   "inicio": 26.659,
+   "dur": 0.24
+  },
+  {
+   "palabra": "shhh.",
+   "inicio": 26.937,
+   "dur": 0.339
+  },
+  {
+   "palabra": "La",
+   "inicio": 28.103,
+   "dur": 0.14
+  },
+  {
+   "palabra": "señora",
+   "inicio": 28.243,
+   "dur": 0.26
+  },
+  {
+   "palabra": "me",
+   "inicio": 28.503,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 28.763,
+   "dur": 1.04
+  },
+  {
+   "palabra": "¿todo",
+   "inicio": 29.803,
+   "dur": 0.2
+  },
+  {
+   "palabra": "bien,",
+   "inicio": 30.003,
+   "dur": 0.28
+  },
+  {
+   "palabra": "joven?",
+   "inicio": 30.483,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Ya",
+   "inicio": 31.347,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me",
+   "inicio": 31.587,
+   "dur": 0.12
+  },
+  {
+   "palabra": "voy.",
+   "inicio": 31.707,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Tengo",
+   "inicio": 32.482,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pocos",
+   "inicio": 32.742,
+   "dur": 0.42
+  },
+  {
+   "palabra": "segundos.",
+   "inicio": 33.162,
+   "dur": 0.22
+  },
+  {
+   "palabra": "¿Le",
+   "inicio": 34.19,
+   "dur": 0.18
+  },
+  {
+   "palabra": "digo",
+   "inicio": 34.37,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.57,
+   "dur": 0.14
+  },
+  {
+   "palabra": "verdad",
+   "inicio": 34.71,
+   "dur": 0.28
+  },
+  {
+   "palabra": "delante",
+   "inicio": 34.99,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 35.45,
+   "dur": 0.16
+  },
+  {
+   "palabra": "él...",
+   "inicio": 35.61,
+   "dur": 0.62
+  },
+  {
+   "palabra": "o",
+   "inicio": 36.23,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.61,
+   "dur": 0.14
+  },
+  {
+   "palabra": "engaño",
+   "inicio": 36.75,
+   "dur": 0.4
+  },
+  {
+   "palabra": "para",
+   "inicio": 37.15,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 37.33,
+   "dur": 0.14
+  },
+  {
+   "palabra": "se",
+   "inicio": 37.47,
+   "dur": 0.12
+  },
+  {
+   "palabra": "baje",
+   "inicio": 37.59,
+   "dur": 0.28
+  },
+  {
+   "palabra": "del",
+   "inicio": 37.87,
+   "dur": 0.12
+  },
+  {
+   "palabra": "carro?",
+   "inicio": 37.99,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 39.011,
+   "dur": 0.46
+  },
+  {
+   "palabra": "A",
+   "inicio": 39.471,
+   "dur": 0.42
+  },
+  {
+   "palabra": "o",
+   "inicio": 39.891,
+   "dur": 0.16
+  },
+  {
+   "palabra": "B,",
+   "inicio": 40.051,
+   "dur": 0.22
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.651,
+   "dur": 0.26
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 40.911,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 41.831,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 42.071,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gane",
+   "inicio": 42.211,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 42.511,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 42.731,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 42.851,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 43.071,
+   "dur": 0.26
+  }
+ ]
+}
