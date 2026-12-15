@@ -1,0 +1,272 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A big hailstone can fall at more than a hundred kilometers per hour. Even small ones bruise. Both of them came out covered in bruises. Yellow. For me, I'm tinier than most hailstones are wide. I'd probably just ride along. Green. Stage five.",
+ "lineas": [
+  {
+   "texto": "A big hailstone can fall at more than a hundred kilometers per hour.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.654
+  },
+  {
+   "texto": "Even small ones bruise.",
+   "parrafo": 0,
+   "t0": 4.104,
+   "dur": 1.842
+  },
+  {
+   "texto": "Both of them came out covered in bruises.",
+   "parrafo": 0,
+   "t0": 6.395,
+   "dur": 2.214
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 9.06,
+   "dur": 0.807
+  },
+  {
+   "texto": "For me, I'm tinier than most hailstones are wide.",
+   "parrafo": 0,
+   "t0": 10.317,
+   "dur": 3.283
+  },
+  {
+   "texto": "I'd probably just ride along.",
+   "parrafo": 0,
+   "t0": 14.05,
+   "dur": 1.919
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 16.418,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 17.57,
+   "dur": 0.905
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "big",
+   "inicio": 0.14,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hailstone",
+   "inicio": 0.34,
+   "dur": 0.56
+  },
+  {
+   "palabra": "can",
+   "inicio": 0.9,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fall",
+   "inicio": 1.08,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "more",
+   "inicio": 1.5,
+   "dur": 0.2
+  },
+  {
+   "palabra": "than",
+   "inicio": 1.7,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.9,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 2.06,
+   "dur": 0.28
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 2.34,
+   "dur": 0.48
+  },
+  {
+   "palabra": "per",
+   "inicio": 2.82,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 3.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Even",
+   "inicio": 4.104,
+   "dur": 0.26
+  },
+  {
+   "palabra": "small",
+   "inicio": 4.364,
+   "dur": 0.5
+  },
+  {
+   "palabra": "ones",
+   "inicio": 4.864,
+   "dur": 0.3
+  },
+  {
+   "palabra": "bruise.",
+   "inicio": 5.164,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Both",
+   "inicio": 6.395,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.595,
+   "dur": 0.18
+  },
+  {
+   "palabra": "them",
+   "inicio": 6.775,
+   "dur": 0.16
+  },
+  {
+   "palabra": "came",
+   "inicio": 6.935,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out",
+   "inicio": 7.155,
+   "dur": 0.2
+  },
+  {
+   "palabra": "covered",
+   "inicio": 7.355,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.715,
+   "dur": 0.2
+  },
+  {
+   "palabra": "bruises.",
+   "inicio": 7.915,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 9.06,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 10.317,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me,",
+   "inicio": 10.517,
+   "dur": 0.24
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 10.997,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tinier",
+   "inicio": 11.197,
+   "dur": 0.56
+  },
+  {
+   "palabra": "than",
+   "inicio": 11.757,
+   "dur": 0.16
+  },
+  {
+   "palabra": "most",
+   "inicio": 11.917,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hailstones",
+   "inicio": 12.117,
+   "dur": 0.58
+  },
+  {
+   "palabra": "are",
+   "inicio": 12.697,
+   "dur": 0.18
+  },
+  {
+   "palabra": "wide.",
+   "inicio": 12.877,
+   "dur": 0.38
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 14.05,
+   "dur": 0.24
+  },
+  {
+   "palabra": "probably",
+   "inicio": 14.29,
+   "dur": 0.34
+  },
+  {
+   "palabra": "just",
+   "inicio": 14.63,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ride",
+   "inicio": 14.95,
+   "dur": 0.28
+  },
+  {
+   "palabra": "along.",
+   "inicio": 15.23,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 16.418,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 17.57,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five.",
+   "inicio": 17.89,
+   "dur": 0.36
+  }
+ ]
+}
