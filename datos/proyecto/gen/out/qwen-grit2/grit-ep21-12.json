@@ -1,0 +1,312 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Some survived hitting at about three thousand kilometers an hour. Green. Stage five. The recovery. Vesna was in a coma for days. When she woke up, she couldn't move her legs. She was paralyzed from the waist down. She found out about the crash about two weeks later, from her parents.",
+ "lineas": [
+  {
+   "texto": "Some survived hitting at about three thousand kilometers an hour.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.744
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 4.194,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 5.345,
+   "dur": 0.905
+  },
+  {
+   "texto": "The recovery.",
+   "parrafo": 1,
+   "t0": 6.7,
+   "dur": 0.812
+  },
+  {
+   "texto": "Vesna was in a coma for days.",
+   "parrafo": 1,
+   "t0": 7.962,
+   "dur": 2.01
+  },
+  {
+   "texto": "When she woke up, she couldn't move her legs.",
+   "parrafo": 1,
+   "t0": 10.422,
+   "dur": 2.213
+  },
+  {
+   "texto": "She was paralyzed from the waist down.",
+   "parrafo": 1,
+   "t0": 13.085,
+   "dur": 2.234
+  },
+  {
+   "texto": "She found out about the crash about two weeks later, from her parents.",
+   "parrafo": 1,
+   "t0": 15.769,
+   "dur": 3.655
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Some",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "survived",
+   "inicio": 0.28,
+   "dur": 0.42
+  },
+  {
+   "palabra": "hitting",
+   "inicio": 0.7,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.02,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 1.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "three",
+   "inicio": 1.44,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 1.76,
+   "dur": 0.58
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 2.34,
+   "dur": 0.54
+  },
+  {
+   "palabra": "an",
+   "inicio": 2.88,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 3.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 4.194,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 5.345,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five.",
+   "inicio": 5.665,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.7,
+   "dur": 0.1
+  },
+  {
+   "palabra": "recovery.",
+   "inicio": 6.8,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Vesna",
+   "inicio": 7.962,
+   "dur": 0.4
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.362,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.542,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.662,
+   "dur": 0.08
+  },
+  {
+   "palabra": "coma",
+   "inicio": 8.742,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 9.022,
+   "dur": 0.24
+  },
+  {
+   "palabra": "days.",
+   "inicio": 9.262,
+   "dur": 0.32
+  },
+  {
+   "palabra": "When",
+   "inicio": 10.422,
+   "dur": 0.16
+  },
+  {
+   "palabra": "she",
+   "inicio": 10.582,
+   "dur": 0.18
+  },
+  {
+   "palabra": "woke",
+   "inicio": 10.762,
+   "dur": 0.2
+  },
+  {
+   "palabra": "up,",
+   "inicio": 10.962,
+   "dur": 0.26
+  },
+  {
+   "palabra": "she",
+   "inicio": 11.322,
+   "dur": 0.1
+  },
+  {
+   "palabra": "couldn't",
+   "inicio": 11.422,
+   "dur": 0.3
+  },
+  {
+   "palabra": "move",
+   "inicio": 11.722,
+   "dur": 0.16
+  },
+  {
+   "palabra": "her",
+   "inicio": 11.882,
+   "dur": 0.16
+  },
+  {
+   "palabra": "legs.",
+   "inicio": 12.042,
+   "dur": 0.32
+  },
+  {
+   "palabra": "She",
+   "inicio": 13.085,
+   "dur": 0.2
+  },
+  {
+   "palabra": "was",
+   "inicio": 13.285,
+   "dur": 0.14
+  },
+  {
+   "palabra": "paralyzed",
+   "inicio": 13.425,
+   "dur": 0.52
+  },
+  {
+   "palabra": "from",
+   "inicio": 13.945,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.305,
+   "dur": 0.14
+  },
+  {
+   "palabra": "waist",
+   "inicio": 14.445,
+   "dur": 0.22
+  },
+  {
+   "palabra": "down.",
+   "inicio": 14.665,
+   "dur": 0.38
+  },
+  {
+   "palabra": "She",
+   "inicio": 15.769,
+   "dur": 0.2
+  },
+  {
+   "palabra": "found",
+   "inicio": 15.969,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out",
+   "inicio": 16.289,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 16.509,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.709,
+   "dur": 0.16
+  },
+  {
+   "palabra": "crash",
+   "inicio": 16.869,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 17.149,
+   "dur": 0.26
+  },
+  {
+   "palabra": "two",
+   "inicio": 17.409,
+   "dur": 0.32
+  },
+  {
+   "palabra": "weeks",
+   "inicio": 17.729,
+   "dur": 0.2
+  },
+  {
+   "palabra": "later,",
+   "inicio": 17.929,
+   "dur": 0.36
+  },
+  {
+   "palabra": "from",
+   "inicio": 18.489,
+   "dur": 0.12
+  },
+  {
+   "palabra": "her",
+   "inicio": 18.609,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parents.",
+   "inicio": 18.729,
+   "dur": 0.34
+  }
+ ]
+}
