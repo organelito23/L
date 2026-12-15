@@ -1,0 +1,247 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Let's look at the scoreboard. The wind. The debris. The lift. The flight. The landing. For you, it's three yellows, and two reds. And both reds come from being hit, either by flying things, or by becoming one.",
+ "lineas": [
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.385
+  },
+  {
+   "texto": "The wind.",
+   "parrafo": 0,
+   "t0": 1.835,
+   "dur": 0.631
+  },
+  {
+   "texto": "The debris.",
+   "parrafo": 0,
+   "t0": 2.916,
+   "dur": 0.732
+  },
+  {
+   "texto": "The lift.",
+   "parrafo": 0,
+   "t0": 4.098,
+   "dur": 0.672
+  },
+  {
+   "texto": "The flight.",
+   "parrafo": 0,
+   "t0": 5.22,
+   "dur": 0.777
+  },
+  {
+   "texto": "The landing.",
+   "parrafo": 0,
+   "t0": 6.447,
+   "dur": 0.979
+  },
+  {
+   "texto": "For you, it's three yellows, and two reds.",
+   "parrafo": 0,
+   "t0": 7.877,
+   "dur": 3.352
+  },
+  {
+   "texto": "And both reds come from being hit, either by flying things, or by becoming one.",
+   "parrafo": 0,
+   "t0": 11.679,
+   "dur": 4.436
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Let's",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 0.28,
+   "dur": 0.14
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 0.64,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.835,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wind.",
+   "inicio": 1.975,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.916,
+   "dur": 0.12
+  },
+  {
+   "palabra": "debris.",
+   "inicio": 3.036,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.098,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lift.",
+   "inicio": 4.238,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.22,
+   "dur": 0.14
+  },
+  {
+   "palabra": "flight.",
+   "inicio": 5.36,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.447,
+   "dur": 0.14
+  },
+  {
+   "palabra": "landing.",
+   "inicio": 6.587,
+   "dur": 0.44
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.877,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.057,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it's",
+   "inicio": 8.857,
+   "dur": 0.28
+  },
+  {
+   "palabra": "three",
+   "inicio": 9.137,
+   "dur": 0.24
+  },
+  {
+   "palabra": "yellows,",
+   "inicio": 9.377,
+   "dur": 0.7
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.137,
+   "dur": 0.06
+  },
+  {
+   "palabra": "two",
+   "inicio": 10.197,
+   "dur": 0.3
+  },
+  {
+   "palabra": "reds.",
+   "inicio": 10.497,
+   "dur": 0.62
+  },
+  {
+   "palabra": "And",
+   "inicio": 11.679,
+   "dur": 0.16
+  },
+  {
+   "palabra": "both",
+   "inicio": 11.839,
+   "dur": 0.3
+  },
+  {
+   "palabra": "reds",
+   "inicio": 12.139,
+   "dur": 0.42
+  },
+  {
+   "palabra": "come",
+   "inicio": 12.559,
+   "dur": 0.14
+  },
+  {
+   "palabra": "from",
+   "inicio": 12.699,
+   "dur": 0.18
+  },
+  {
+   "palabra": "being",
+   "inicio": 12.879,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hit,",
+   "inicio": 13.059,
+   "dur": 0.34
+  },
+  {
+   "palabra": "either",
+   "inicio": 13.759,
+   "dur": 0.16
+  },
+  {
+   "palabra": "by",
+   "inicio": 13.919,
+   "dur": 0.18
+  },
+  {
+   "palabra": "flying",
+   "inicio": 14.099,
+   "dur": 0.34
+  },
+  {
+   "palabra": "things,",
+   "inicio": 14.439,
+   "dur": 0.34
+  },
+  {
+   "palabra": "or",
+   "inicio": 14.939,
+   "dur": 0.16
+  },
+  {
+   "palabra": "by",
+   "inicio": 15.099,
+   "dur": 0.16
+  },
+  {
+   "palabra": "becoming",
+   "inicio": 15.259,
+   "dur": 0.34
+  },
+  {
+   "palabra": "one.",
+   "inicio": 15.599,
+   "dur": 0.3
+  }
+ ]
+}
