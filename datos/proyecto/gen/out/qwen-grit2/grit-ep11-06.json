@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Small earthquakes shook the city. Ash fell on the streets. The air smelled of sulfur. Snakes and insects came down the mountain, into town. Snake bites killed about fifty people. On May fifth, a river of hot mud rushed down the mountain and buried a sugar factory. Twenty three workers died. But an election was coming up in a few days.",
+ "lineas": [
+  {
+   "texto": "Small earthquakes shook the city.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.885
+  },
+  {
+   "texto": "Ash fell on the streets.",
+   "parrafo": 0,
+   "t0": 2.335,
+   "dur": 1.381
+  },
+  {
+   "texto": "The air smelled of sulfur.",
+   "parrafo": 0,
+   "t0": 4.166,
+   "dur": 1.804
+  },
+  {
+   "texto": "Snakes and insects came down the mountain, into town.",
+   "parrafo": 0,
+   "t0": 6.42,
+   "dur": 3.049
+  },
+  {
+   "texto": "Snake bites killed about fifty people.",
+   "parrafo": 0,
+   "t0": 9.918,
+   "dur": 2.383
+  },
+  {
+   "texto": "On May fifth, a river of hot mud rushed down the mountain and buried a sugar factory.",
+   "parrafo": 0,
+   "t0": 12.751,
+   "dur": 4.99
+  },
+  {
+   "texto": "Twenty three workers died.",
+   "parrafo": 0,
+   "t0": 18.192,
+   "dur": 1.644
+  },
+  {
+   "texto": "But an election was coming up in a few days.",
+   "parrafo": 0,
+   "t0": 20.286,
+   "dur": 2.453
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Small",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "earthquakes",
+   "inicio": 0.34,
+   "dur": 0.5
+  },
+  {
+   "palabra": "shook",
+   "inicio": 0.84,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.22,
+   "dur": 0.2
+  },
+  {
+   "palabra": "city.",
+   "inicio": 1.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Ash",
+   "inicio": 2.335,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fell",
+   "inicio": 2.615,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 2.855,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.015,
+   "dur": 0.1
+  },
+  {
+   "palabra": "streets.",
+   "inicio": 3.115,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.166,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air",
+   "inicio": 4.286,
+   "dur": 0.34
+  },
+  {
+   "palabra": "smelled",
+   "inicio": 4.626,
+   "dur": 0.38
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.006,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sulfur.",
+   "inicio": 5.226,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Snakes",
+   "inicio": 6.42,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.86,
+   "dur": 0.14
+  },
+  {
+   "palabra": "insects",
+   "inicio": 7.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "came",
+   "inicio": 7.38,
+   "dur": 0.34
+  },
+  {
+   "palabra": "down",
+   "inicio": 7.72,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.92,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mountain,",
+   "inicio": 8.08,
+   "dur": 0.32
+  },
+  {
+   "palabra": "into",
+   "inicio": 8.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "town.",
+   "inicio": 8.82,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Snake",
+   "inicio": 9.918,
+   "dur": 0.32
+  },
+  {
+   "palabra": "bites",
+   "inicio": 10.238,
+   "dur": 0.32
+  },
+  {
+   "palabra": "killed",
+   "inicio": 10.558,
+   "dur": 0.46
+  },
+  {
+   "palabra": "about",
+   "inicio": 11.018,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 11.298,
+   "dur": 0.38
+  },
+  {
+   "palabra": "people.",
+   "inicio": 11.678,
+   "dur": 0.4
+  },
+  {
+   "palabra": "On",
+   "inicio": 12.751,
+   "dur": 0.18
+  },
+  {
+   "palabra": "May",
+   "inicio": 12.931,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fifth,",
+   "inicio": 13.191,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.851,
+   "dur": 0.08
+  },
+  {
+   "palabra": "river",
+   "inicio": 13.931,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.171,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hot",
+   "inicio": 14.371,
+   "dur": 0.3
+  },
+  {
+   "palabra": "mud",
+   "inicio": 14.671,
+   "dur": 0.3
+  },
+  {
+   "palabra": "rushed",
+   "inicio": 14.971,
+   "dur": 0.36
+  },
+  {
+   "palabra": "down",
+   "inicio": 15.331,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.631,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mountain",
+   "inicio": 15.771,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.071,
+   "dur": 0.3
+  },
+  {
+   "palabra": "buried",
+   "inicio": 16.371,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.651,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sugar",
+   "inicio": 16.811,
+   "dur": 0.22
+  },
+  {
+   "palabra": "factory.",
+   "inicio": 17.031,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Twenty",
+   "inicio": 18.192,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three",
+   "inicio": 18.452,
+   "dur": 0.32
+  },
+  {
+   "palabra": "workers",
+   "inicio": 18.772,
+   "dur": 0.34
+  },
+  {
+   "palabra": "died.",
+   "inicio": 19.112,
+   "dur": 0.44
+  },
+  {
+   "palabra": "But",
+   "inicio": 20.286,
+   "dur": 0.16
+  },
+  {
+   "palabra": "an",
+   "inicio": 20.446,
+   "dur": 0.14
+  },
+  {
+   "palabra": "election",
+   "inicio": 20.586,
+   "dur": 0.38
+  },
+  {
+   "palabra": "was",
+   "inicio": 20.966,
+   "dur": 0.28
+  },
+  {
+   "palabra": "coming",
+   "inicio": 21.246,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up",
+   "inicio": 21.486,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 21.726,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.846,
+   "dur": 0.1
+  },
+  {
+   "palabra": "few",
+   "inicio": 21.946,
+   "dur": 0.14
+  },
+  {
+   "palabra": "days.",
+   "inicio": 22.086,
+   "dur": 0.32
+  }
+ ]
+}
