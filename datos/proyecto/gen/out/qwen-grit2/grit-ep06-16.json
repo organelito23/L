@@ -1,0 +1,397 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Jim Zwayer had come down not far away. The rancher found him. He had been killed in the breakup. After the accident, the tests that put the plane in that risky setup were stopped, and the engine air inlets were improved so it wouldn't happen again. And Bill Weaver? Two weeks later, he was flying the S R seventy one again. Let's look at the scoreboard. The breakup.",
+ "lineas": [
+  {
+   "texto": "Jim Zwayer had come down not far away.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.36
+  },
+  {
+   "texto": "The rancher found him.",
+   "parrafo": 0,
+   "t0": 2.81,
+   "dur": 1.417
+  },
+  {
+   "texto": "He had been killed in the breakup.",
+   "parrafo": 0,
+   "t0": 4.677,
+   "dur": 1.796
+  },
+  {
+   "texto": "After the accident, the tests that put the plane in that risky setup were stopped, and the engine air inlets were improved so it wouldn't happen again.",
+   "parrafo": 0,
+   "t0": 6.923,
+   "dur": 8.64
+  },
+  {
+   "texto": "And Bill Weaver?",
+   "parrafo": 0,
+   "t0": 16.013,
+   "dur": 1.018
+  },
+  {
+   "texto": "Two weeks later, he was flying the S R seventy one again.",
+   "parrafo": 0,
+   "t0": 17.531,
+   "dur": 3.714
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 21.695,
+   "dur": 1.45
+  },
+  {
+   "texto": "The breakup.",
+   "parrafo": 1,
+   "t0": 23.595,
+   "dur": 0.875
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Jim",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Zwayer",
+   "inicio": 0.2,
+   "dur": 0.5
+  },
+  {
+   "palabra": "had",
+   "inicio": 0.7,
+   "dur": 0.14
+  },
+  {
+   "palabra": "come",
+   "inicio": 0.84,
+   "dur": 0.2
+  },
+  {
+   "palabra": "down",
+   "inicio": 1.04,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not",
+   "inicio": 1.26,
+   "dur": 0.26
+  },
+  {
+   "palabra": "far",
+   "inicio": 1.52,
+   "dur": 0.28
+  },
+  {
+   "palabra": "away.",
+   "inicio": 1.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.81,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rancher",
+   "inicio": 2.93,
+   "dur": 0.46
+  },
+  {
+   "palabra": "found",
+   "inicio": 3.39,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him.",
+   "inicio": 3.65,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 4.677,
+   "dur": 0.2
+  },
+  {
+   "palabra": "had",
+   "inicio": 4.877,
+   "dur": 0.2
+  },
+  {
+   "palabra": "been",
+   "inicio": 5.077,
+   "dur": 0.18
+  },
+  {
+   "palabra": "killed",
+   "inicio": 5.257,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.617,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.837,
+   "dur": 0.08
+  },
+  {
+   "palabra": "breakup.",
+   "inicio": 5.917,
+   "dur": 0.3
+  },
+  {
+   "palabra": "After",
+   "inicio": 6.923,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.203,
+   "dur": 0.18
+  },
+  {
+   "palabra": "accident,",
+   "inicio": 7.383,
+   "dur": 0.5
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.183,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tests",
+   "inicio": 8.243,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that",
+   "inicio": 8.583,
+   "dur": 0.24
+  },
+  {
+   "palabra": "put",
+   "inicio": 8.823,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.023,
+   "dur": 0.2
+  },
+  {
+   "palabra": "plane",
+   "inicio": 9.223,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.543,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 9.723,
+   "dur": 0.16
+  },
+  {
+   "palabra": "risky",
+   "inicio": 9.883,
+   "dur": 0.38
+  },
+  {
+   "palabra": "setup",
+   "inicio": 10.263,
+   "dur": 0.44
+  },
+  {
+   "palabra": "were",
+   "inicio": 10.703,
+   "dur": 0.26
+  },
+  {
+   "palabra": "stopped,",
+   "inicio": 10.963,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.683,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.043,
+   "dur": 0.14
+  },
+  {
+   "palabra": "engine",
+   "inicio": 12.183,
+   "dur": 0.34
+  },
+  {
+   "palabra": "air",
+   "inicio": 12.523,
+   "dur": 0.36
+  },
+  {
+   "palabra": "inlets",
+   "inicio": 12.883,
+   "dur": 0.48
+  },
+  {
+   "palabra": "were",
+   "inicio": 13.363,
+   "dur": 0.22
+  },
+  {
+   "palabra": "improved",
+   "inicio": 13.583,
+   "dur": 0.42
+  },
+  {
+   "palabra": "so",
+   "inicio": 14.003,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it",
+   "inicio": 14.343,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wouldn't",
+   "inicio": 14.483,
+   "dur": 0.3
+  },
+  {
+   "palabra": "happen",
+   "inicio": 14.783,
+   "dur": 0.24
+  },
+  {
+   "palabra": "again.",
+   "inicio": 15.023,
+   "dur": 0.3
+  },
+  {
+   "palabra": "And",
+   "inicio": 16.013,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Bill",
+   "inicio": 16.173,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Weaver?",
+   "inicio": 16.413,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Two",
+   "inicio": 17.531,
+   "dur": 0.2
+  },
+  {
+   "palabra": "weeks",
+   "inicio": 17.731,
+   "dur": 0.24
+  },
+  {
+   "palabra": "later,",
+   "inicio": 17.971,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 18.391,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 18.551,
+   "dur": 0.18
+  },
+  {
+   "palabra": "flying",
+   "inicio": 18.731,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.071,
+   "dur": 0.22
+  },
+  {
+   "palabra": "S",
+   "inicio": 19.291,
+   "dur": 0.36
+  },
+  {
+   "palabra": "R",
+   "inicio": 19.651,
+   "dur": 0.3
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 19.951,
+   "dur": 0.4
+  },
+  {
+   "palabra": "one",
+   "inicio": 20.351,
+   "dur": 0.34
+  },
+  {
+   "palabra": "again.",
+   "inicio": 20.691,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 21.695,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 21.975,
+   "dur": 0.12
+  },
+  {
+   "palabra": "at",
+   "inicio": 22.095,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.215,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 22.295,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 23.595,
+   "dur": 0.14
+  },
+  {
+   "palabra": "breakup.",
+   "inicio": 23.735,
+   "dur": 0.42
+  }
+ ]
+}
