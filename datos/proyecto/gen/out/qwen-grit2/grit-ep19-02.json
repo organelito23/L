@@ -1,0 +1,317 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if a whale swallowed you? Michael Packard lived through it. So we know what it does to a human body. We'll go step by step. The dive. The gulp.",
+ "lineas": [
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.852
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 1.302,
+   "dur": 4.896
+  },
+  {
+   "texto": "Today's question: what would happen if a whale swallowed you?",
+   "parrafo": 0,
+   "t0": 6.648,
+   "dur": 3.221
+  },
+  {
+   "texto": "Michael Packard lived through it.",
+   "parrafo": 0,
+   "t0": 10.369,
+   "dur": 1.803
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 12.621,
+   "dur": 2.197
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 15.268,
+   "dur": 1.569
+  },
+  {
+   "texto": "The dive.",
+   "parrafo": 0,
+   "t0": 17.288,
+   "dur": 0.777
+  },
+  {
+   "texto": "The gulp.",
+   "parrafo": 0,
+   "t0": 18.515,
+   "dur": 0.488
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 0.26,
+   "dur": 0.42
+  },
+  {
+   "palabra": "On",
+   "inicio": 1.302,
+   "dur": 0.2
+  },
+  {
+   "palabra": "this",
+   "inicio": 1.502,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 1.742,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 2.422,
+   "dur": 0.12
+  },
+  {
+   "palabra": "put",
+   "inicio": 2.542,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 2.722,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 2.842,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 3.002,
+   "dur": 0.64
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 3.642,
+   "dur": 0.78
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.722,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 4.902,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 5.202,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 5.362,
+   "dur": 0.16
+  },
+  {
+   "palabra": "make",
+   "inicio": 5.522,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.682,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 5.822,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 6.648,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 7.048,
+   "dur": 0.32
+  },
+  {
+   "palabra": "what",
+   "inicio": 7.708,
+   "dur": 0.16
+  },
+  {
+   "palabra": "would",
+   "inicio": 7.868,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happen",
+   "inicio": 8.008,
+   "dur": 0.36
+  },
+  {
+   "palabra": "if",
+   "inicio": 8.368,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.588,
+   "dur": 0.12
+  },
+  {
+   "palabra": "whale",
+   "inicio": 8.708,
+   "dur": 0.2
+  },
+  {
+   "palabra": "swallowed",
+   "inicio": 8.908,
+   "dur": 0.46
+  },
+  {
+   "palabra": "you?",
+   "inicio": 9.368,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Michael",
+   "inicio": 10.369,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Packard",
+   "inicio": 10.689,
+   "dur": 0.56
+  },
+  {
+   "palabra": "lived",
+   "inicio": 11.249,
+   "dur": 0.22
+  },
+  {
+   "palabra": "through",
+   "inicio": 11.469,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it.",
+   "inicio": 11.789,
+   "dur": 0.22
+  },
+  {
+   "palabra": "So",
+   "inicio": 12.621,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 12.841,
+   "dur": 0.16
+  },
+  {
+   "palabra": "know",
+   "inicio": 13.001,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 13.161,
+   "dur": 0.14
+  },
+  {
+   "palabra": "it",
+   "inicio": 13.301,
+   "dur": 0.08
+  },
+  {
+   "palabra": "does",
+   "inicio": 13.381,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.601,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.781,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 13.901,
+   "dur": 0.2
+  },
+  {
+   "palabra": "body.",
+   "inicio": 14.101,
+   "dur": 0.38
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 15.268,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 15.448,
+   "dur": 0.14
+  },
+  {
+   "palabra": "step",
+   "inicio": 15.588,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 15.908,
+   "dur": 0.24
+  },
+  {
+   "palabra": "step.",
+   "inicio": 16.148,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 17.288,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dive.",
+   "inicio": 17.428,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.515,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gulp.",
+   "inicio": 18.655,
+   "dur": 0.26
+  }
+ ]
+}
