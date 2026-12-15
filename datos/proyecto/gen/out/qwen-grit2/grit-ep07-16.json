@@ -1,0 +1,337 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The sudden end is what hurts you, not the speed. For me, it's all green. But here's the thing. John Stapp didn't survive because he was tough. He survived because he was strapped in right. So, next time you get into a car, put on your seat belt. That's his idea, keeping you alive. I'm Grit.",
+ "lineas": [
+  {
+   "texto": "The sudden end is what hurts you, not the speed.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.101
+  },
+  {
+   "texto": "For me, it's all green.",
+   "parrafo": 0,
+   "t0": 3.551,
+   "dur": 1.869
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 5.871,
+   "dur": 0.917
+  },
+  {
+   "texto": "John Stapp didn't survive because he was tough.",
+   "parrafo": 0,
+   "t0": 7.237,
+   "dur": 2.491
+  },
+  {
+   "texto": "He survived because he was strapped in right.",
+   "parrafo": 0,
+   "t0": 10.178,
+   "dur": 2.568
+  },
+  {
+   "texto": "So, next time you get into a car, put on your seat belt.",
+   "parrafo": 0,
+   "t0": 13.196,
+   "dur": 3.494
+  },
+  {
+   "texto": "That's his idea, keeping you alive.",
+   "parrafo": 0,
+   "t0": 17.141,
+   "dur": 2.167
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 19.757,
+   "dur": 0.619
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sudden",
+   "inicio": 0.14,
+   "dur": 0.38
+  },
+  {
+   "palabra": "end",
+   "inicio": 0.52,
+   "dur": 0.42
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.94,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 1.1,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hurts",
+   "inicio": 1.26,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you,",
+   "inicio": 1.54,
+   "dur": 0.3
+  },
+  {
+   "palabra": "not",
+   "inicio": 2.12,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.3,
+   "dur": 0.24
+  },
+  {
+   "palabra": "speed.",
+   "inicio": 2.54,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.551,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.731,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it's",
+   "inicio": 4.211,
+   "dur": 0.2
+  },
+  {
+   "palabra": "all",
+   "inicio": 4.411,
+   "dur": 0.26
+  },
+  {
+   "palabra": "green.",
+   "inicio": 4.671,
+   "dur": 0.34
+  },
+  {
+   "palabra": "But",
+   "inicio": 5.871,
+   "dur": 0.16
+  },
+  {
+   "palabra": "here's",
+   "inicio": 6.031,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.311,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 6.431,
+   "dur": 0.18
+  },
+  {
+   "palabra": "John",
+   "inicio": 7.237,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Stapp",
+   "inicio": 7.497,
+   "dur": 0.38
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 7.877,
+   "dur": 0.34
+  },
+  {
+   "palabra": "survive",
+   "inicio": 8.217,
+   "dur": 0.3
+  },
+  {
+   "palabra": "because",
+   "inicio": 8.517,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 8.897,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.077,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tough.",
+   "inicio": 9.217,
+   "dur": 0.24
+  },
+  {
+   "palabra": "He",
+   "inicio": 10.178,
+   "dur": 0.14
+  },
+  {
+   "palabra": "survived",
+   "inicio": 10.318,
+   "dur": 0.42
+  },
+  {
+   "palabra": "because",
+   "inicio": 10.738,
+   "dur": 0.46
+  },
+  {
+   "palabra": "he",
+   "inicio": 11.198,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.378,
+   "dur": 0.12
+  },
+  {
+   "palabra": "strapped",
+   "inicio": 11.498,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.898,
+   "dur": 0.2
+  },
+  {
+   "palabra": "right.",
+   "inicio": 12.098,
+   "dur": 0.32
+  },
+  {
+   "palabra": "So,",
+   "inicio": 13.196,
+   "dur": 0.34
+  },
+  {
+   "palabra": "next",
+   "inicio": 13.756,
+   "dur": 0.2
+  },
+  {
+   "palabra": "time",
+   "inicio": 13.956,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 14.196,
+   "dur": 0.1
+  },
+  {
+   "palabra": "get",
+   "inicio": 14.296,
+   "dur": 0.14
+  },
+  {
+   "palabra": "into",
+   "inicio": 14.436,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.636,
+   "dur": 0.16
+  },
+  {
+   "palabra": "car,",
+   "inicio": 14.796,
+   "dur": 0.32
+  },
+  {
+   "palabra": "put",
+   "inicio": 15.376,
+   "dur": 0.18
+  },
+  {
+   "palabra": "on",
+   "inicio": 15.556,
+   "dur": 0.2
+  },
+  {
+   "palabra": "your",
+   "inicio": 15.756,
+   "dur": 0.12
+  },
+  {
+   "palabra": "seat",
+   "inicio": 15.876,
+   "dur": 0.24
+  },
+  {
+   "palabra": "belt.",
+   "inicio": 16.116,
+   "dur": 0.32
+  },
+  {
+   "palabra": "That's",
+   "inicio": 17.141,
+   "dur": 0.36
+  },
+  {
+   "palabra": "his",
+   "inicio": 17.501,
+   "dur": 0.1
+  },
+  {
+   "palabra": "idea,",
+   "inicio": 17.601,
+   "dur": 0.4
+  },
+  {
+   "palabra": "keeping",
+   "inicio": 18.241,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 18.441,
+   "dur": 0.22
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 18.661,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 19.757,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 19.957,
+   "dur": 0.3
+  }
+ ]
+}
