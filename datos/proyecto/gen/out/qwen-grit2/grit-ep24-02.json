@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if lightning hit you, not once, but seven times? A man named Roy Sullivan really went through it. So we know what it does to a human body. We'll go step by step. The flash.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.745
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.195,
+   "dur": 0.619
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 2.264,
+   "dur": 5.021
+  },
+  {
+   "texto": "Today's question: what would happen if lightning hit you, not once, but seven times?",
+   "parrafo": 0,
+   "t0": 7.735,
+   "dur": 5.067
+  },
+  {
+   "texto": "A man named Roy Sullivan really went through it.",
+   "parrafo": 0,
+   "t0": 13.303,
+   "dur": 2.788
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 16.541,
+   "dur": 2.335
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 19.326,
+   "dur": 1.162
+  },
+  {
+   "texto": "The flash.",
+   "parrafo": 0,
+   "t0": 20.939,
+   "dur": 0.725
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.195,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.395,
+   "dur": 0.3
+  },
+  {
+   "palabra": "On",
+   "inicio": 2.264,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.484,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 2.724,
+   "dur": 0.44
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.444,
+   "dur": 0.22
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.664,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.924,
+   "dur": 0.14
+  },
+  {
+   "palabra": "into",
+   "inicio": 4.064,
+   "dur": 0.22
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 4.284,
+   "dur": 0.6
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 4.884,
+   "dur": 0.82
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.904,
+   "dur": 0.16
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.064,
+   "dur": 0.2
+  },
+  {
+   "palabra": "if",
+   "inicio": 6.264,
+   "dur": 0.14
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.404,
+   "dur": 0.14
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.544,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.724,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.844,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 7.735,
+   "dur": 0.44
+  },
+  {
+   "palabra": "question:",
+   "inicio": 8.175,
+   "dur": 0.32
+  },
+  {
+   "palabra": "what",
+   "inicio": 8.955,
+   "dur": 0.18
+  },
+  {
+   "palabra": "would",
+   "inicio": 9.135,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happen",
+   "inicio": 9.275,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.575,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lightning",
+   "inicio": 9.775,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hit",
+   "inicio": 10.055,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you,",
+   "inicio": 10.335,
+   "dur": 0.18
+  },
+  {
+   "palabra": "not",
+   "inicio": 10.535,
+   "dur": 0.24
+  },
+  {
+   "palabra": "once,",
+   "inicio": 10.775,
+   "dur": 0.4
+  },
+  {
+   "palabra": "but",
+   "inicio": 11.535,
+   "dur": 0.14
+  },
+  {
+   "palabra": "seven",
+   "inicio": 11.675,
+   "dur": 0.36
+  },
+  {
+   "palabra": "times?",
+   "inicio": 12.035,
+   "dur": 0.4
+  },
+  {
+   "palabra": "A",
+   "inicio": 13.303,
+   "dur": 0.12
+  },
+  {
+   "palabra": "man",
+   "inicio": 13.423,
+   "dur": 0.26
+  },
+  {
+   "palabra": "named",
+   "inicio": 13.683,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Roy",
+   "inicio": 13.923,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Sullivan",
+   "inicio": 14.243,
+   "dur": 0.46
+  },
+  {
+   "palabra": "really",
+   "inicio": 14.703,
+   "dur": 0.48
+  },
+  {
+   "palabra": "went",
+   "inicio": 15.183,
+   "dur": 0.24
+  },
+  {
+   "palabra": "through",
+   "inicio": 15.423,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it.",
+   "inicio": 15.643,
+   "dur": 0.24
+  },
+  {
+   "palabra": "So",
+   "inicio": 16.541,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 16.761,
+   "dur": 0.16
+  },
+  {
+   "palabra": "know",
+   "inicio": 16.921,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 17.081,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.261,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 17.381,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.621,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.801,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 17.921,
+   "dur": 0.26
+  },
+  {
+   "palabra": "body.",
+   "inicio": 18.181,
+   "dur": 0.4
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 19.326,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 19.506,
+   "dur": 0.12
+  },
+  {
+   "palabra": "step",
+   "inicio": 19.626,
+   "dur": 0.22
+  },
+  {
+   "palabra": "by",
+   "inicio": 19.846,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 20.046,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 20.938,
+   "dur": 0.12
+  },
+  {
+   "palabra": "flash.",
+   "inicio": 21.059,
+   "dur": 0.22
+  }
+ ]
+}
