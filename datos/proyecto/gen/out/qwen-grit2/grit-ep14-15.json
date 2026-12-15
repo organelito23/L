@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the long walk is yellow. Every step is a fight, but you're moving. For me? A long walk, for me, is the length of a pencil. To cross this much desert, I'd need more time than I have. Way more. Red. Stage five.",
+ "lineas": [
+  {
+   "texto": "For you, the long walk is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.168
+  },
+  {
+   "texto": "Every step is a fight, but you're moving.",
+   "parrafo": 0,
+   "t0": 2.618,
+   "dur": 2.304
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 5.372,
+   "dur": 0.562
+  },
+  {
+   "texto": "A long walk, for me, is the length of a pencil.",
+   "parrafo": 0,
+   "t0": 6.434,
+   "dur": 2.963
+  },
+  {
+   "texto": "To cross this much desert, I'd need more time than I have.",
+   "parrafo": 0,
+   "t0": 9.848,
+   "dur": 3.167
+  },
+  {
+   "texto": "Way more.",
+   "parrafo": 0,
+   "t0": 13.464,
+   "dur": 0.75
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 14.664,
+   "dur": 0.521
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 15.635,
+   "dur": 0.866
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.5,
+   "dur": 0.1
+  },
+  {
+   "palabra": "long",
+   "inicio": 0.6,
+   "dur": 0.26
+  },
+  {
+   "palabra": "walk",
+   "inicio": 0.86,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.42,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Every",
+   "inicio": 2.618,
+   "dur": 0.34
+  },
+  {
+   "palabra": "step",
+   "inicio": 2.958,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.278,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.498,
+   "dur": 0.08
+  },
+  {
+   "palabra": "fight,",
+   "inicio": 3.578,
+   "dur": 0.24
+  },
+  {
+   "palabra": "but",
+   "inicio": 3.938,
+   "dur": 0.08
+  },
+  {
+   "palabra": "you're",
+   "inicio": 4.018,
+   "dur": 0.24
+  },
+  {
+   "palabra": "moving.",
+   "inicio": 4.258,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.372,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 5.532,
+   "dur": 0.16
+  },
+  {
+   "palabra": "A",
+   "inicio": 6.434,
+   "dur": 0.14
+  },
+  {
+   "palabra": "long",
+   "inicio": 6.574,
+   "dur": 0.32
+  },
+  {
+   "palabra": "walk,",
+   "inicio": 6.894,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 7.414,
+   "dur": 0.1
+  },
+  {
+   "palabra": "me,",
+   "inicio": 7.514,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 7.994,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.114,
+   "dur": 0.16
+  },
+  {
+   "palabra": "length",
+   "inicio": 8.274,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.494,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.674,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pencil.",
+   "inicio": 8.754,
+   "dur": 0.32
+  },
+  {
+   "palabra": "To",
+   "inicio": 9.848,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cross",
+   "inicio": 9.968,
+   "dur": 0.3
+  },
+  {
+   "palabra": "this",
+   "inicio": 10.268,
+   "dur": 0.26
+  },
+  {
+   "palabra": "much",
+   "inicio": 10.528,
+   "dur": 0.24
+  },
+  {
+   "palabra": "desert,",
+   "inicio": 10.768,
+   "dur": 0.42
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 11.488,
+   "dur": 0.24
+  },
+  {
+   "palabra": "need",
+   "inicio": 11.728,
+   "dur": 0.12
+  },
+  {
+   "palabra": "more",
+   "inicio": 11.848,
+   "dur": 0.22
+  },
+  {
+   "palabra": "time",
+   "inicio": 12.068,
+   "dur": 0.28
+  },
+  {
+   "palabra": "than",
+   "inicio": 12.348,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 12.508,
+   "dur": 0.16
+  },
+  {
+   "palabra": "have.",
+   "inicio": 12.668,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Way",
+   "inicio": 13.464,
+   "dur": 0.2
+  },
+  {
+   "palabra": "more.",
+   "inicio": 13.664,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 14.664,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 15.635,
+   "dur": 0.3
+  },
+  {
+   "palabra": "five.",
+   "inicio": 15.935,
+   "dur": 0.34
+  }
+ ]
+}
