@@ -1,0 +1,212 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'd have to wait for a current, or a passing fish. Yellow. Stage five. The time. Days turned into weeks. Weeks turned into months. He kept fishing. He kept catching rain.",
+ "lineas": [
+  {
+   "texto": "I'd have to wait for a current, or a passing fish.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.894
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 3.344,
+   "dur": 0.642
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 4.436,
+   "dur": 0.866
+  },
+  {
+   "texto": "The time.",
+   "parrafo": 1,
+   "t0": 5.751,
+   "dur": 0.684
+  },
+  {
+   "texto": "Days turned into weeks.",
+   "parrafo": 1,
+   "t0": 6.885,
+   "dur": 1.441
+  },
+  {
+   "texto": "Weeks turned into months.",
+   "parrafo": 1,
+   "t0": 8.776,
+   "dur": 1.445
+  },
+  {
+   "texto": "He kept fishing.",
+   "parrafo": 1,
+   "t0": 10.672,
+   "dur": 1.108
+  },
+  {
+   "texto": "He kept catching rain.",
+   "parrafo": 1,
+   "t0": 12.23,
+   "dur": 1.528
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'd",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "have",
+   "inicio": 0.24,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.42,
+   "dur": 0.18
+  },
+  {
+   "palabra": "wait",
+   "inicio": 0.6,
+   "dur": 0.2
+  },
+  {
+   "palabra": "for",
+   "inicio": 0.8,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.98,
+   "dur": 0.14
+  },
+  {
+   "palabra": "current,",
+   "inicio": 1.12,
+   "dur": 0.36
+  },
+  {
+   "palabra": "or",
+   "inicio": 1.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.8,
+   "dur": 0.1
+  },
+  {
+   "palabra": "passing",
+   "inicio": 1.9,
+   "dur": 0.34
+  },
+  {
+   "palabra": "fish.",
+   "inicio": 2.24,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 3.344,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 4.436,
+   "dur": 0.3
+  },
+  {
+   "palabra": "five.",
+   "inicio": 4.736,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.751,
+   "dur": 0.14
+  },
+  {
+   "palabra": "time.",
+   "inicio": 5.891,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Days",
+   "inicio": 6.885,
+   "dur": 0.24
+  },
+  {
+   "palabra": "turned",
+   "inicio": 7.125,
+   "dur": 0.28
+  },
+  {
+   "palabra": "into",
+   "inicio": 7.405,
+   "dur": 0.24
+  },
+  {
+   "palabra": "weeks.",
+   "inicio": 7.645,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Weeks",
+   "inicio": 8.805,
+   "dur": 0.26
+  },
+  {
+   "palabra": "turned",
+   "inicio": 9.094,
+   "dur": 0.26
+  },
+  {
+   "palabra": "into",
+   "inicio": 9.383,
+   "dur": 0.26
+  },
+  {
+   "palabra": "months.",
+   "inicio": 9.673,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 10.672,
+   "dur": 0.14
+  },
+  {
+   "palabra": "kept",
+   "inicio": 10.812,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fishing.",
+   "inicio": 11.052,
+   "dur": 0.38
+  },
+  {
+   "palabra": "He",
+   "inicio": 12.23,
+   "dur": 0.14
+  },
+  {
+   "palabra": "kept",
+   "inicio": 12.37,
+   "dur": 0.34
+  },
+  {
+   "palabra": "catching",
+   "inicio": 12.71,
+   "dur": 0.38
+  },
+  {
+   "palabra": "rain.",
+   "inicio": 13.09,
+   "dur": 0.36
+  }
+ ]
+}
