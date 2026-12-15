@@ -1,0 +1,222 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the glove is red. A bare body up there doesn't last. For me? Tardigrades have been sent to space, into the open vacuum. Many came back alive. Vacuum? Done that. Green.",
+ "lineas": [
+  {
+   "texto": "For you, the glove is red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.732
+  },
+  {
+   "texto": "A bare body up there doesn't last.",
+   "parrafo": 0,
+   "t0": 2.182,
+   "dur": 2.199
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 4.83,
+   "dur": 0.677
+  },
+  {
+   "texto": "Tardigrades have been sent to space, into the open vacuum.",
+   "parrafo": 0,
+   "t0": 6.007,
+   "dur": 3.377
+  },
+  {
+   "texto": "Many came back alive.",
+   "parrafo": 0,
+   "t0": 9.834,
+   "dur": 1.493
+  },
+  {
+   "texto": "Vacuum?",
+   "parrafo": 0,
+   "t0": 11.778,
+   "dur": 1.094
+  },
+  {
+   "texto": "Done that.",
+   "parrafo": 0,
+   "t0": 13.372,
+   "dur": 0.868
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 14.69,
+   "dur": 0.702
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.6,
+   "dur": 0.08
+  },
+  {
+   "palabra": "glove",
+   "inicio": 0.68,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.92,
+   "dur": 0.26
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.18,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.182,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bare",
+   "inicio": 2.302,
+   "dur": 0.3
+  },
+  {
+   "palabra": "body",
+   "inicio": 2.602,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up",
+   "inicio": 2.902,
+   "dur": 0.22
+  },
+  {
+   "palabra": "there",
+   "inicio": 3.122,
+   "dur": 0.24
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 3.362,
+   "dur": 0.54
+  },
+  {
+   "palabra": "last.",
+   "inicio": 3.902,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 4.83,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 5.03,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Tardigrades",
+   "inicio": 6.007,
+   "dur": 0.66
+  },
+  {
+   "palabra": "have",
+   "inicio": 6.667,
+   "dur": 0.12
+  },
+  {
+   "palabra": "been",
+   "inicio": 6.787,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sent",
+   "inicio": 6.967,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.207,
+   "dur": 0.2
+  },
+  {
+   "palabra": "space,",
+   "inicio": 7.407,
+   "dur": 0.42
+  },
+  {
+   "palabra": "into",
+   "inicio": 8.027,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.187,
+   "dur": 0.16
+  },
+  {
+   "palabra": "open",
+   "inicio": 8.347,
+   "dur": 0.3
+  },
+  {
+   "palabra": "vacuum.",
+   "inicio": 8.647,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Many",
+   "inicio": 9.834,
+   "dur": 0.32
+  },
+  {
+   "palabra": "came",
+   "inicio": 10.154,
+   "dur": 0.28
+  },
+  {
+   "palabra": "back",
+   "inicio": 10.434,
+   "dur": 0.22
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 10.654,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Vacuum?",
+   "inicio": 12.278,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Done",
+   "inicio": 13.372,
+   "dur": 0.22
+  },
+  {
+   "palabra": "that.",
+   "inicio": 13.592,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 14.69,
+   "dur": 0.3
+  }
+ ]
+}
