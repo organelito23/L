@@ -1,0 +1,432 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The ground was about three kilometers below her. That's about nine Eiffel Towers stacked up. A person falling through the air speeds up to about two hundred kilometers per hour. Then the air stops you from going any faster. She could see the jungle spinning below her. Then she blacked out. Nobody knows exactly how she survived. The row of seats was spinning as it fell, and that may have slowed her down a little.",
+ "lineas": [
+  {
+   "texto": "The ground was about three kilometers below her.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.45
+  },
+  {
+   "texto": "That's about nine Eiffel Towers stacked up.",
+   "parrafo": 0,
+   "t0": 2.9,
+   "dur": 2.137
+  },
+  {
+   "texto": "A person falling through the air speeds up to about two hundred kilometers per hour.",
+   "parrafo": 0,
+   "t0": 5.487,
+   "dur": 4.828
+  },
+  {
+   "texto": "Then the air stops you from going any faster.",
+   "parrafo": 0,
+   "t0": 10.766,
+   "dur": 2.548
+  },
+  {
+   "texto": "She could see the jungle spinning below her.",
+   "parrafo": 0,
+   "t0": 13.763,
+   "dur": 2.35
+  },
+  {
+   "texto": "Then she blacked out.",
+   "parrafo": 0,
+   "t0": 16.563,
+   "dur": 1.205
+  },
+  {
+   "texto": "Nobody knows exactly how she survived.",
+   "parrafo": 0,
+   "t0": 18.218,
+   "dur": 2.464
+  },
+  {
+   "texto": "The row of seats was spinning as it fell, and that may have slowed her down a little.",
+   "parrafo": 0,
+   "t0": 21.132,
+   "dur": 4.972
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ground",
+   "inicio": 0.12,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 0.58,
+   "dur": 0.2
+  },
+  {
+   "palabra": "three",
+   "inicio": 0.78,
+   "dur": 0.32
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 1.1,
+   "dur": 0.42
+  },
+  {
+   "palabra": "below",
+   "inicio": 1.52,
+   "dur": 0.4
+  },
+  {
+   "palabra": "her.",
+   "inicio": 1.92,
+   "dur": 0.3
+  },
+  {
+   "palabra": "That's",
+   "inicio": 2.9,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 3.18,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nine",
+   "inicio": 3.34,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Eiffel",
+   "inicio": 3.6,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Towers",
+   "inicio": 4.02,
+   "dur": 0.32
+  },
+  {
+   "palabra": "stacked",
+   "inicio": 4.34,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up.",
+   "inicio": 4.6,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.487,
+   "dur": 0.12
+  },
+  {
+   "palabra": "person",
+   "inicio": 5.607,
+   "dur": 0.38
+  },
+  {
+   "palabra": "falling",
+   "inicio": 5.987,
+   "dur": 0.4
+  },
+  {
+   "palabra": "through",
+   "inicio": 6.387,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.667,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air",
+   "inicio": 6.807,
+   "dur": 0.24
+  },
+  {
+   "palabra": "speeds",
+   "inicio": 7.047,
+   "dur": 0.4
+  },
+  {
+   "palabra": "up",
+   "inicio": 7.447,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.787,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 7.987,
+   "dur": 0.24
+  },
+  {
+   "palabra": "two",
+   "inicio": 8.227,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 8.527,
+   "dur": 0.36
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 8.887,
+   "dur": 0.52
+  },
+  {
+   "palabra": "per",
+   "inicio": 9.407,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 9.787,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Then",
+   "inicio": 10.766,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.926,
+   "dur": 0.16
+  },
+  {
+   "palabra": "air",
+   "inicio": 11.086,
+   "dur": 0.24
+  },
+  {
+   "palabra": "stops",
+   "inicio": 11.326,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 11.666,
+   "dur": 0.24
+  },
+  {
+   "palabra": "from",
+   "inicio": 11.906,
+   "dur": 0.18
+  },
+  {
+   "palabra": "going",
+   "inicio": 12.086,
+   "dur": 0.2
+  },
+  {
+   "palabra": "any",
+   "inicio": 12.286,
+   "dur": 0.32
+  },
+  {
+   "palabra": "faster.",
+   "inicio": 12.606,
+   "dur": 0.4
+  },
+  {
+   "palabra": "She",
+   "inicio": 13.763,
+   "dur": 0.22
+  },
+  {
+   "palabra": "could",
+   "inicio": 13.983,
+   "dur": 0.2
+  },
+  {
+   "palabra": "see",
+   "inicio": 14.183,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.383,
+   "dur": 0.16
+  },
+  {
+   "palabra": "jungle",
+   "inicio": 14.543,
+   "dur": 0.34
+  },
+  {
+   "palabra": "spinning",
+   "inicio": 14.883,
+   "dur": 0.38
+  },
+  {
+   "palabra": "below",
+   "inicio": 15.263,
+   "dur": 0.36
+  },
+  {
+   "palabra": "her.",
+   "inicio": 15.623,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Then",
+   "inicio": 16.563,
+   "dur": 0.16
+  },
+  {
+   "palabra": "she",
+   "inicio": 16.723,
+   "dur": 0.18
+  },
+  {
+   "palabra": "blacked",
+   "inicio": 16.903,
+   "dur": 0.48
+  },
+  {
+   "palabra": "out.",
+   "inicio": 17.383,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 18.218,
+   "dur": 0.36
+  },
+  {
+   "palabra": "knows",
+   "inicio": 18.578,
+   "dur": 0.32
+  },
+  {
+   "palabra": "exactly",
+   "inicio": 18.898,
+   "dur": 0.42
+  },
+  {
+   "palabra": "how",
+   "inicio": 19.318,
+   "dur": 0.4
+  },
+  {
+   "palabra": "she",
+   "inicio": 19.718,
+   "dur": 0.16
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 19.878,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 21.132,
+   "dur": 0.12
+  },
+  {
+   "palabra": "row",
+   "inicio": 21.252,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 21.552,
+   "dur": 0.14
+  },
+  {
+   "palabra": "seats",
+   "inicio": 21.692,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 21.992,
+   "dur": 0.28
+  },
+  {
+   "palabra": "spinning",
+   "inicio": 22.272,
+   "dur": 0.42
+  },
+  {
+   "palabra": "as",
+   "inicio": 22.692,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it",
+   "inicio": 22.972,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fell,",
+   "inicio": 23.092,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 23.732,
+   "dur": 0.26
+  },
+  {
+   "palabra": "that",
+   "inicio": 23.992,
+   "dur": 0.2
+  },
+  {
+   "palabra": "may",
+   "inicio": 24.192,
+   "dur": 0.32
+  },
+  {
+   "palabra": "have",
+   "inicio": 24.512,
+   "dur": 0.16
+  },
+  {
+   "palabra": "slowed",
+   "inicio": 24.672,
+   "dur": 0.28
+  },
+  {
+   "palabra": "her",
+   "inicio": 24.952,
+   "dur": 0.22
+  },
+  {
+   "palabra": "down",
+   "inicio": 25.172,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.472,
+   "dur": 0.18
+  },
+  {
+   "palabra": "little.",
+   "inicio": 25.652,
+   "dur": 0.16
+  }
+ ]
+}
