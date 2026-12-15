@@ -1,0 +1,332 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "They were lucky. For me? Honestly, nobody has ever tested a tardigrade with lightning. So, yellow. And I'd rather not volunteer. So how did they get out? After about forty minutes, the storm finally let Rankin go. The air got warmer, the rain got softer, and he came down into a forest in North Carolina.",
+ "lineas": [
+  {
+   "texto": "They were lucky.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.114
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 1.564,
+   "dur": 0.677
+  },
+  {
+   "texto": "Honestly, nobody has ever tested a tardigrade with lightning.",
+   "parrafo": 0,
+   "t0": 2.741,
+   "dur": 3.308
+  },
+  {
+   "texto": "So, yellow.",
+   "parrafo": 0,
+   "t0": 6.5,
+   "dur": 1.4
+  },
+  {
+   "texto": "And I'd rather not volunteer.",
+   "parrafo": 0,
+   "t0": 8.349,
+   "dur": 1.813
+  },
+  {
+   "texto": "So how did they get out?",
+   "parrafo": 1,
+   "t0": 10.612,
+   "dur": 1.487
+  },
+  {
+   "texto": "After about forty minutes, the storm finally let Rankin go.",
+   "parrafo": 1,
+   "t0": 12.598,
+   "dur": 3.493
+  },
+  {
+   "texto": "The air got warmer, the rain got softer, and he came down into a forest in North Carolina.",
+   "parrafo": 1,
+   "t0": 16.541,
+   "dur": 5.346
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "They",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "were",
+   "inicio": 0.12,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lucky.",
+   "inicio": 0.3,
+   "dur": 0.46
+  },
+  {
+   "palabra": "For",
+   "inicio": 1.564,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 1.764,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Honestly,",
+   "inicio": 2.741,
+   "dur": 0.42
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 3.341,
+   "dur": 0.26
+  },
+  {
+   "palabra": "has",
+   "inicio": 3.601,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ever",
+   "inicio": 3.841,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tested",
+   "inicio": 4.101,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.481,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tardigrade",
+   "inicio": 4.681,
+   "dur": 0.46
+  },
+  {
+   "palabra": "with",
+   "inicio": 5.141,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lightning.",
+   "inicio": 5.361,
+   "dur": 0.32
+  },
+  {
+   "palabra": "So,",
+   "inicio": 6.5,
+   "dur": 0.52
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 7.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "And",
+   "inicio": 8.349,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 8.509,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rather",
+   "inicio": 8.709,
+   "dur": 0.28
+  },
+  {
+   "palabra": "not",
+   "inicio": 8.989,
+   "dur": 0.3
+  },
+  {
+   "palabra": "volunteer.",
+   "inicio": 9.289,
+   "dur": 0.56
+  },
+  {
+   "palabra": "So",
+   "inicio": 10.612,
+   "dur": 0.22
+  },
+  {
+   "palabra": "how",
+   "inicio": 10.832,
+   "dur": 0.22
+  },
+  {
+   "palabra": "did",
+   "inicio": 11.052,
+   "dur": 0.18
+  },
+  {
+   "palabra": "they",
+   "inicio": 11.232,
+   "dur": 0.16
+  },
+  {
+   "palabra": "get",
+   "inicio": 11.392,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out?",
+   "inicio": 11.532,
+   "dur": 0.24
+  },
+  {
+   "palabra": "After",
+   "inicio": 12.598,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 12.878,
+   "dur": 0.28
+  },
+  {
+   "palabra": "forty",
+   "inicio": 13.158,
+   "dur": 0.42
+  },
+  {
+   "palabra": "minutes,",
+   "inicio": 13.578,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.278,
+   "dur": 0.08
+  },
+  {
+   "palabra": "storm",
+   "inicio": 14.358,
+   "dur": 0.3
+  },
+  {
+   "palabra": "finally",
+   "inicio": 14.658,
+   "dur": 0.48
+  },
+  {
+   "palabra": "let",
+   "inicio": 15.138,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Rankin",
+   "inicio": 15.358,
+   "dur": 0.36
+  },
+  {
+   "palabra": "go.",
+   "inicio": 15.718,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.541,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air",
+   "inicio": 16.661,
+   "dur": 0.32
+  },
+  {
+   "palabra": "got",
+   "inicio": 16.981,
+   "dur": 0.26
+  },
+  {
+   "palabra": "warmer,",
+   "inicio": 17.241,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.101,
+   "dur": 0.1
+  },
+  {
+   "palabra": "rain",
+   "inicio": 18.201,
+   "dur": 0.26
+  },
+  {
+   "palabra": "got",
+   "inicio": 18.461,
+   "dur": 0.24
+  },
+  {
+   "palabra": "softer,",
+   "inicio": 18.701,
+   "dur": 0.5
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.421,
+   "dur": 0.06
+  },
+  {
+   "palabra": "he",
+   "inicio": 19.481,
+   "dur": 0.1
+  },
+  {
+   "palabra": "came",
+   "inicio": 19.581,
+   "dur": 0.2
+  },
+  {
+   "palabra": "down",
+   "inicio": 19.781,
+   "dur": 0.22
+  },
+  {
+   "palabra": "into",
+   "inicio": 20.001,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.221,
+   "dur": 0.18
+  },
+  {
+   "palabra": "forest",
+   "inicio": 20.401,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 20.741,
+   "dur": 0.18
+  },
+  {
+   "palabra": "North",
+   "inicio": 20.921,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Carolina.",
+   "inicio": 21.101,
+   "dur": 0.26
+  }
+ ]
+}
