@@ -1,0 +1,387 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Inside his cell, Sylbaris couldn't see the cloud coming. Then hot air and ash pushed in through the grate. He tried to block it with his clothes, soaked in his own urine. The heat burned his hands, his arms, his legs, and his back. Deep burns. But it only lasted a moment. And he didn't breathe in the hot air. For you, the cloud is red.",
+ "lineas": [
+  {
+   "texto": "Inside his cell, Sylbaris couldn't see the cloud coming.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.21
+  },
+  {
+   "texto": "Then hot air and ash pushed in through the grate.",
+   "parrafo": 0,
+   "t0": 3.66,
+   "dur": 3.122
+  },
+  {
+   "texto": "He tried to block it with his clothes, soaked in his own urine.",
+   "parrafo": 0,
+   "t0": 7.233,
+   "dur": 3.298
+  },
+  {
+   "texto": "The heat burned his hands, his arms, his legs, and his back.",
+   "parrafo": 0,
+   "t0": 10.981,
+   "dur": 3.894
+  },
+  {
+   "texto": "Deep burns.",
+   "parrafo": 0,
+   "t0": 15.324,
+   "dur": 1.18
+  },
+  {
+   "texto": "But it only lasted a moment.",
+   "parrafo": 0,
+   "t0": 16.954,
+   "dur": 2.054
+  },
+  {
+   "texto": "And he didn't breathe in the hot air.",
+   "parrafo": 0,
+   "t0": 19.458,
+   "dur": 1.892
+  },
+  {
+   "texto": "For you, the cloud is red.",
+   "parrafo": 0,
+   "t0": 21.801,
+   "dur": 2.004
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Inside",
+   "inicio": 0.0,
+   "dur": 0.44
+  },
+  {
+   "palabra": "his",
+   "inicio": 0.44,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cell,",
+   "inicio": 0.7,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Sylbaris",
+   "inicio": 1.28,
+   "dur": 0.5
+  },
+  {
+   "palabra": "couldn't",
+   "inicio": 1.78,
+   "dur": 0.34
+  },
+  {
+   "palabra": "see",
+   "inicio": 2.12,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.26,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cloud",
+   "inicio": 2.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "coming.",
+   "inicio": 2.68,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Then",
+   "inicio": 3.66,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hot",
+   "inicio": 3.86,
+   "dur": 0.38
+  },
+  {
+   "palabra": "air",
+   "inicio": 4.24,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ash",
+   "inicio": 4.8,
+   "dur": 0.36
+  },
+  {
+   "palabra": "pushed",
+   "inicio": 5.16,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.56,
+   "dur": 0.32
+  },
+  {
+   "palabra": "through",
+   "inicio": 5.88,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.12,
+   "dur": 0.16
+  },
+  {
+   "palabra": "grate.",
+   "inicio": 6.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "He",
+   "inicio": 7.233,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tried",
+   "inicio": 7.353,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.613,
+   "dur": 0.16
+  },
+  {
+   "palabra": "block",
+   "inicio": 7.773,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 7.993,
+   "dur": 0.14
+  },
+  {
+   "palabra": "with",
+   "inicio": 8.133,
+   "dur": 0.12
+  },
+  {
+   "palabra": "his",
+   "inicio": 8.253,
+   "dur": 0.14
+  },
+  {
+   "palabra": "clothes,",
+   "inicio": 8.393,
+   "dur": 0.34
+  },
+  {
+   "palabra": "soaked",
+   "inicio": 9.073,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.373,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 9.613,
+   "dur": 0.12
+  },
+  {
+   "palabra": "own",
+   "inicio": 9.733,
+   "dur": 0.12
+  },
+  {
+   "palabra": "urine.",
+   "inicio": 9.853,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.981,
+   "dur": 0.1
+  },
+  {
+   "palabra": "heat",
+   "inicio": 11.081,
+   "dur": 0.26
+  },
+  {
+   "palabra": "burned",
+   "inicio": 11.341,
+   "dur": 0.28
+  },
+  {
+   "palabra": "his",
+   "inicio": 11.621,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hands,",
+   "inicio": 11.781,
+   "dur": 0.36
+  },
+  {
+   "palabra": "his",
+   "inicio": 12.521,
+   "dur": 0.08
+  },
+  {
+   "palabra": "arms,",
+   "inicio": 12.601,
+   "dur": 0.42
+  },
+  {
+   "palabra": "his",
+   "inicio": 13.401,
+   "dur": 0.06
+  },
+  {
+   "palabra": "legs,",
+   "inicio": 13.461,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.161,
+   "dur": 0.1
+  },
+  {
+   "palabra": "his",
+   "inicio": 14.261,
+   "dur": 0.14
+  },
+  {
+   "palabra": "back.",
+   "inicio": 14.401,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Deep",
+   "inicio": 15.324,
+   "dur": 0.28
+  },
+  {
+   "palabra": "burns.",
+   "inicio": 15.604,
+   "dur": 0.54
+  },
+  {
+   "palabra": "But",
+   "inicio": 16.954,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.134,
+   "dur": 0.14
+  },
+  {
+   "palabra": "only",
+   "inicio": 17.274,
+   "dur": 0.44
+  },
+  {
+   "palabra": "lasted",
+   "inicio": 17.714,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.214,
+   "dur": 0.18
+  },
+  {
+   "palabra": "moment.",
+   "inicio": 18.394,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 19.458,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he",
+   "inicio": 19.598,
+   "dur": 0.12
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 19.718,
+   "dur": 0.44
+  },
+  {
+   "palabra": "breathe",
+   "inicio": 20.158,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 20.378,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.598,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hot",
+   "inicio": 20.718,
+   "dur": 0.22
+  },
+  {
+   "palabra": "air.",
+   "inicio": 20.938,
+   "dur": 0.2
+  },
+  {
+   "palabra": "For",
+   "inicio": 21.801,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you,",
+   "inicio": 22.081,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.661,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cloud",
+   "inicio": 22.761,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 23.061,
+   "dur": 0.2
+  },
+  {
+   "palabra": "red.",
+   "inicio": 23.261,
+   "dur": 0.3
+  }
+ ]
+}
