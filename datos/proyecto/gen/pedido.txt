@@ -1,1 +1,2 @@
 qwen-grit2: grit-ep15-14, grit-ep15-17
+# rehacer 14 y 17
