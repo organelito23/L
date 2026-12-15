@@ -1,0 +1,407 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Below twenty eight, you pass out, and your heart can stop beating properly. But here's the strange part. The cold was also protecting her. For every degree your brain cools down, it needs about six percent less oxygen. Her body cooled down before her heart stopped. So her brain needed almost nothing. For you, the freeze is yellow. The same cold that was killing her was keeping her brain alive.",
+ "lineas": [
+  {
+   "texto": "Below twenty eight, you pass out, and your heart can stop beating properly.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.509
+  },
+  {
+   "texto": "But here's the strange part.",
+   "parrafo": 0,
+   "t0": 4.959,
+   "dur": 1.379
+  },
+  {
+   "texto": "The cold was also protecting her.",
+   "parrafo": 0,
+   "t0": 6.788,
+   "dur": 1.903
+  },
+  {
+   "texto": "For every degree your brain cools down, it needs about six percent less oxygen.",
+   "parrafo": 0,
+   "t0": 9.142,
+   "dur": 4.927
+  },
+  {
+   "texto": "Her body cooled down before her heart stopped.",
+   "parrafo": 0,
+   "t0": 14.519,
+   "dur": 2.384
+  },
+  {
+   "texto": "So her brain needed almost nothing.",
+   "parrafo": 0,
+   "t0": 17.352,
+   "dur": 1.989
+  },
+  {
+   "texto": "For you, the freeze is yellow.",
+   "parrafo": 0,
+   "t0": 19.792,
+   "dur": 1.89
+  },
+  {
+   "texto": "The same cold that was killing her was keeping her brain alive.",
+   "parrafo": 0,
+   "t0": 22.132,
+   "dur": 3.295
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Below",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 0.24,
+   "dur": 0.44
+  },
+  {
+   "palabra": "eight,",
+   "inicio": 0.68,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 1.28,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pass",
+   "inicio": 1.36,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out,",
+   "inicio": 1.68,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.34,
+   "dur": 0.08
+  },
+  {
+   "palabra": "your",
+   "inicio": 2.42,
+   "dur": 0.14
+  },
+  {
+   "palabra": "heart",
+   "inicio": 2.56,
+   "dur": 0.3
+  },
+  {
+   "palabra": "can",
+   "inicio": 2.86,
+   "dur": 0.24
+  },
+  {
+   "palabra": "stop",
+   "inicio": 3.1,
+   "dur": 0.3
+  },
+  {
+   "palabra": "beating",
+   "inicio": 3.4,
+   "dur": 0.34
+  },
+  {
+   "palabra": "properly.",
+   "inicio": 3.74,
+   "dur": 0.38
+  },
+  {
+   "palabra": "But",
+   "inicio": 4.959,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 5.139,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.459,
+   "dur": 0.14
+  },
+  {
+   "palabra": "strange",
+   "inicio": 5.599,
+   "dur": 0.28
+  },
+  {
+   "palabra": "part.",
+   "inicio": 5.879,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.788,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cold",
+   "inicio": 6.908,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 7.188,
+   "dur": 0.22
+  },
+  {
+   "palabra": "also",
+   "inicio": 7.408,
+   "dur": 0.34
+  },
+  {
+   "palabra": "protecting",
+   "inicio": 7.748,
+   "dur": 0.48
+  },
+  {
+   "palabra": "her.",
+   "inicio": 8.228,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.142,
+   "dur": 0.16
+  },
+  {
+   "palabra": "every",
+   "inicio": 9.302,
+   "dur": 0.38
+  },
+  {
+   "palabra": "degree",
+   "inicio": 9.682,
+   "dur": 0.36
+  },
+  {
+   "palabra": "your",
+   "inicio": 10.042,
+   "dur": 0.26
+  },
+  {
+   "palabra": "brain",
+   "inicio": 10.302,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cools",
+   "inicio": 10.642,
+   "dur": 0.46
+  },
+  {
+   "palabra": "down,",
+   "inicio": 11.102,
+   "dur": 0.4
+  },
+  {
+   "palabra": "it",
+   "inicio": 11.722,
+   "dur": 0.1
+  },
+  {
+   "palabra": "needs",
+   "inicio": 11.822,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 12.102,
+   "dur": 0.18
+  },
+  {
+   "palabra": "six",
+   "inicio": 12.282,
+   "dur": 0.32
+  },
+  {
+   "palabra": "percent",
+   "inicio": 12.602,
+   "dur": 0.42
+  },
+  {
+   "palabra": "less",
+   "inicio": 13.022,
+   "dur": 0.24
+  },
+  {
+   "palabra": "oxygen.",
+   "inicio": 13.262,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Her",
+   "inicio": 14.519,
+   "dur": 0.14
+  },
+  {
+   "palabra": "body",
+   "inicio": 14.659,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cooled",
+   "inicio": 14.959,
+   "dur": 0.32
+  },
+  {
+   "palabra": "down",
+   "inicio": 15.279,
+   "dur": 0.28
+  },
+  {
+   "palabra": "before",
+   "inicio": 15.559,
+   "dur": 0.28
+  },
+  {
+   "palabra": "her",
+   "inicio": 15.839,
+   "dur": 0.24
+  },
+  {
+   "palabra": "heart",
+   "inicio": 16.079,
+   "dur": 0.24
+  },
+  {
+   "palabra": "stopped.",
+   "inicio": 16.319,
+   "dur": 0.34
+  },
+  {
+   "palabra": "So",
+   "inicio": 17.352,
+   "dur": 0.24
+  },
+  {
+   "palabra": "her",
+   "inicio": 17.592,
+   "dur": 0.16
+  },
+  {
+   "palabra": "brain",
+   "inicio": 17.752,
+   "dur": 0.28
+  },
+  {
+   "palabra": "needed",
+   "inicio": 18.032,
+   "dur": 0.32
+  },
+  {
+   "palabra": "almost",
+   "inicio": 18.352,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nothing.",
+   "inicio": 18.592,
+   "dur": 0.42
+  },
+  {
+   "palabra": "For",
+   "inicio": 19.792,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 19.972,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.392,
+   "dur": 0.08
+  },
+  {
+   "palabra": "freeze",
+   "inicio": 20.472,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.752,
+   "dur": 0.24
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 20.992,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 22.132,
+   "dur": 0.14
+  },
+  {
+   "palabra": "same",
+   "inicio": 22.272,
+   "dur": 0.36
+  },
+  {
+   "palabra": "cold",
+   "inicio": 22.632,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that",
+   "inicio": 22.972,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 23.152,
+   "dur": 0.16
+  },
+  {
+   "palabra": "killing",
+   "inicio": 23.312,
+   "dur": 0.28
+  },
+  {
+   "palabra": "her",
+   "inicio": 23.592,
+   "dur": 0.26
+  },
+  {
+   "palabra": "was",
+   "inicio": 23.852,
+   "dur": 0.16
+  },
+  {
+   "palabra": "keeping",
+   "inicio": 24.012,
+   "dur": 0.3
+  },
+  {
+   "palabra": "her",
+   "inicio": 24.312,
+   "dur": 0.22
+  },
+  {
+   "palabra": "brain",
+   "inicio": 24.532,
+   "dur": 0.28
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 24.812,
+   "dur": 0.3
+  }
+ ]
+}
