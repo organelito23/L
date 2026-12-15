@@ -1,0 +1,222 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Green means you're fine. Yellow means you barely make it. Red means you don't. And next to you, me. A tardigrade. Half a millimeter long. Let's see who does better. First, the boy.",
+ "lineas": [
+  {
+   "texto": "Green means you're fine.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.478
+  },
+  {
+   "texto": "Yellow means you barely make it.",
+   "parrafo": 0,
+   "t0": 1.928,
+   "dur": 2.044
+  },
+  {
+   "texto": "Red means you don't.",
+   "parrafo": 0,
+   "t0": 4.422,
+   "dur": 1.582
+  },
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 6.453,
+   "dur": 1.786
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 8.689,
+   "dur": 1.194
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 10.333,
+   "dur": 1.828
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 12.611,
+   "dur": 1.381
+  },
+  {
+   "texto": "First, the boy.",
+   "parrafo": 1,
+   "t0": 14.441,
+   "dur": 1.611
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Green",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "means",
+   "inicio": 0.22,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you're",
+   "inicio": 0.54,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 0.82,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Yellow",
+   "inicio": 1.928,
+   "dur": 0.26
+  },
+  {
+   "palabra": "means",
+   "inicio": 2.188,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 2.508,
+   "dur": 0.16
+  },
+  {
+   "palabra": "barely",
+   "inicio": 2.668,
+   "dur": 0.52
+  },
+  {
+   "palabra": "make",
+   "inicio": 3.188,
+   "dur": 0.42
+  },
+  {
+   "palabra": "it.",
+   "inicio": 3.608,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Red",
+   "inicio": 4.422,
+   "dur": 0.24
+  },
+  {
+   "palabra": "means",
+   "inicio": 4.662,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 4.982,
+   "dur": 0.2
+  },
+  {
+   "palabra": "don't.",
+   "inicio": 5.182,
+   "dur": 0.6
+  },
+  {
+   "palabra": "And",
+   "inicio": 6.453,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 6.633,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.873,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 7.093,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me.",
+   "inicio": 7.573,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 8.689,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 8.849,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Half",
+   "inicio": 10.333,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.673,
+   "dur": 0.22
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 10.893,
+   "dur": 0.38
+  },
+  {
+   "palabra": "long.",
+   "inicio": 11.273,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 12.611,
+   "dur": 0.32
+  },
+  {
+   "palabra": "see",
+   "inicio": 12.931,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 13.091,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 13.211,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 13.431,
+   "dur": 0.28
+  },
+  {
+   "palabra": "First,",
+   "inicio": 14.441,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.301,
+   "dur": 0.16
+  },
+  {
+   "palabra": "boy.",
+   "inicio": 15.461,
+   "dur": 0.26
+  }
+ ]
+}
