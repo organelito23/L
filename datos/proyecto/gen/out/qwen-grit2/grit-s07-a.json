@@ -1,0 +1,208 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "One thousand kilometers per hour to zero, in one point four seconds. On purpose. December, nineteen fifty four. Air Force doctor John Paul Stapp straps himself into a rocket sled, in the New Mexico desert.",
+ "lineas": [
+  {
+   "texto": "One thousand kilometers per hour to zero, in one point four seconds.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.521
+  },
+  {
+   "texto": "On purpose.",
+   "parrafo": 0,
+   "t0": 4.971,
+   "dur": 1.136
+  },
+  {
+   "texto": "December, nineteen fifty four.",
+   "parrafo": 1,
+   "t0": 6.557,
+   "dur": 2.302
+  },
+  {
+   "texto": "Air Force doctor John Paul Stapp straps himself into a rocket sled, in the New Mexico desert.",
+   "parrafo": 1,
+   "t0": 9.309,
+   "dur": 4.987
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "One",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 0.3,
+   "dur": 0.5
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 0.8,
+   "dur": 0.58
+  },
+  {
+   "palabra": "per",
+   "inicio": 1.38,
+   "dur": 0.42
+  },
+  {
+   "palabra": "hour",
+   "inicio": 1.8,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "zero,",
+   "inicio": 2.42,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.96,
+   "dur": 0.1
+  },
+  {
+   "palabra": "one",
+   "inicio": 3.06,
+   "dur": 0.26
+  },
+  {
+   "palabra": "point",
+   "inicio": 3.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 3.56,
+   "dur": 0.3
+  },
+  {
+   "palabra": "seconds.",
+   "inicio": 3.86,
+   "dur": 0.32
+  },
+  {
+   "palabra": "On",
+   "inicio": 4.971,
+   "dur": 0.2
+  },
+  {
+   "palabra": "purpose.",
+   "inicio": 5.171,
+   "dur": 0.38
+  },
+  {
+   "palabra": "December,",
+   "inicio": 6.557,
+   "dur": 0.54
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 7.337,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 7.537,
+   "dur": 0.6
+  },
+  {
+   "palabra": "four.",
+   "inicio": 8.137,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Air",
+   "inicio": 9.309,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Force",
+   "inicio": 9.489,
+   "dur": 0.24
+  },
+  {
+   "palabra": "doctor",
+   "inicio": 9.729,
+   "dur": 0.3
+  },
+  {
+   "palabra": "John",
+   "inicio": 10.029,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Paul",
+   "inicio": 10.389,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Stapp",
+   "inicio": 10.669,
+   "dur": 0.36
+  },
+  {
+   "palabra": "straps",
+   "inicio": 11.029,
+   "dur": 0.22
+  },
+  {
+   "palabra": "himself",
+   "inicio": 11.249,
+   "dur": 0.32
+  },
+  {
+   "palabra": "into",
+   "inicio": 11.569,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.949,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rocket",
+   "inicio": 12.109,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sled,",
+   "inicio": 12.349,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.889,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.989,
+   "dur": 0.08
+  },
+  {
+   "palabra": "New",
+   "inicio": 13.069,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Mexico",
+   "inicio": 13.229,
+   "dur": 0.38
+  },
+  {
+   "palabra": "desert.",
+   "inicio": 13.609,
+   "dur": 0.36
+  }
+ ]
+}
