@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The summit was right there. They were only about two hours from the top. They gave it all up, and stayed with him. They put his hat and gloves back on. He kept taking them off. They gave him water, a candy bar, and oxygen, and they called down for help. For you, the morning is green. Someone found you, and they chose you over the summit.",
+ "lineas": [
+  {
+   "texto": "The summit was right there.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.008
+  },
+  {
+   "texto": "They were only about two hours from the top.",
+   "parrafo": 0,
+   "t0": 2.458,
+   "dur": 2.728
+  },
+  {
+   "texto": "They gave it all up, and stayed with him.",
+   "parrafo": 0,
+   "t0": 5.637,
+   "dur": 2.07
+  },
+  {
+   "texto": "They put his hat and gloves back on.",
+   "parrafo": 0,
+   "t0": 8.157,
+   "dur": 2.013
+  },
+  {
+   "texto": "He kept taking them off.",
+   "parrafo": 0,
+   "t0": 10.62,
+   "dur": 1.288
+  },
+  {
+   "texto": "They gave him water, a candy bar, and oxygen, and they called down for help.",
+   "parrafo": 0,
+   "t0": 12.358,
+   "dur": 4.237
+  },
+  {
+   "texto": "For you, the morning is green.",
+   "parrafo": 0,
+   "t0": 17.045,
+   "dur": 2.02
+  },
+  {
+   "texto": "Someone found you, and they chose you over the summit.",
+   "parrafo": 0,
+   "t0": 19.516,
+   "dur": 2.695
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "summit",
+   "inicio": 0.12,
+   "dur": 0.44
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.56,
+   "dur": 0.36
+  },
+  {
+   "palabra": "right",
+   "inicio": 0.92,
+   "dur": 0.34
+  },
+  {
+   "palabra": "there.",
+   "inicio": 1.26,
+   "dur": 0.44
+  },
+  {
+   "palabra": "They",
+   "inicio": 2.458,
+   "dur": 0.16
+  },
+  {
+   "palabra": "were",
+   "inicio": 2.618,
+   "dur": 0.2
+  },
+  {
+   "palabra": "only",
+   "inicio": 2.818,
+   "dur": 0.38
+  },
+  {
+   "palabra": "about",
+   "inicio": 3.198,
+   "dur": 0.26
+  },
+  {
+   "palabra": "two",
+   "inicio": 3.458,
+   "dur": 0.44
+  },
+  {
+   "palabra": "hours",
+   "inicio": 3.898,
+   "dur": 0.46
+  },
+  {
+   "palabra": "from",
+   "inicio": 4.358,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.638,
+   "dur": 0.12
+  },
+  {
+   "palabra": "top.",
+   "inicio": 4.758,
+   "dur": 0.28
+  },
+  {
+   "palabra": "They",
+   "inicio": 5.637,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gave",
+   "inicio": 5.777,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.977,
+   "dur": 0.14
+  },
+  {
+   "palabra": "all",
+   "inicio": 6.117,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up,",
+   "inicio": 6.377,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.757,
+   "dur": 0.06
+  },
+  {
+   "palabra": "stayed",
+   "inicio": 6.817,
+   "dur": 0.26
+  },
+  {
+   "palabra": "with",
+   "inicio": 7.077,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him.",
+   "inicio": 7.357,
+   "dur": 0.14
+  },
+  {
+   "palabra": "They",
+   "inicio": 8.157,
+   "dur": 0.12
+  },
+  {
+   "palabra": "put",
+   "inicio": 8.277,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 8.517,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hat",
+   "inicio": 8.697,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.917,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gloves",
+   "inicio": 9.037,
+   "dur": 0.3
+  },
+  {
+   "palabra": "back",
+   "inicio": 9.337,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on.",
+   "inicio": 9.657,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 10.62,
+   "dur": 0.12
+  },
+  {
+   "palabra": "kept",
+   "inicio": 10.74,
+   "dur": 0.26
+  },
+  {
+   "palabra": "taking",
+   "inicio": 11.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "them",
+   "inicio": 11.34,
+   "dur": 0.18
+  },
+  {
+   "palabra": "off.",
+   "inicio": 11.52,
+   "dur": 0.28
+  },
+  {
+   "palabra": "They",
+   "inicio": 12.358,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gave",
+   "inicio": 12.518,
+   "dur": 0.24
+  },
+  {
+   "palabra": "him",
+   "inicio": 12.758,
+   "dur": 0.2
+  },
+  {
+   "palabra": "water,",
+   "inicio": 12.958,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.598,
+   "dur": 0.06
+  },
+  {
+   "palabra": "candy",
+   "inicio": 13.658,
+   "dur": 0.36
+  },
+  {
+   "palabra": "bar,",
+   "inicio": 14.018,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.478,
+   "dur": 0.06
+  },
+  {
+   "palabra": "oxygen,",
+   "inicio": 14.538,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.338,
+   "dur": 0.06
+  },
+  {
+   "palabra": "they",
+   "inicio": 15.378,
+   "dur": 0.12
+  },
+  {
+   "palabra": "called",
+   "inicio": 15.498,
+   "dur": 0.32
+  },
+  {
+   "palabra": "down",
+   "inicio": 15.818,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 16.058,
+   "dur": 0.2
+  },
+  {
+   "palabra": "help.",
+   "inicio": 16.258,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 17.045,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 17.245,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.725,
+   "dur": 0.08
+  },
+  {
+   "palabra": "morning",
+   "inicio": 17.805,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 18.105,
+   "dur": 0.22
+  },
+  {
+   "palabra": "green.",
+   "inicio": 18.325,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Someone",
+   "inicio": 19.516,
+   "dur": 0.32
+  },
+  {
+   "palabra": "found",
+   "inicio": 19.836,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you,",
+   "inicio": 20.176,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 20.556,
+   "dur": 0.06
+  },
+  {
+   "palabra": "they",
+   "inicio": 20.616,
+   "dur": 0.12
+  },
+  {
+   "palabra": "chose",
+   "inicio": 20.736,
+   "dur": 0.3
+  },
+  {
+   "palabra": "you",
+   "inicio": 21.036,
+   "dur": 0.24
+  },
+  {
+   "palabra": "over",
+   "inicio": 21.276,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.436,
+   "dur": 0.18
+  },
+  {
+   "palabra": "summit.",
+   "inicio": 21.616,
+   "dur": 0.3
+  }
+ ]
+}
