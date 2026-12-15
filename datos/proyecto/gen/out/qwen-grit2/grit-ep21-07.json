@@ -1,0 +1,457 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Ten kilometers up, the air is about fifty degrees below zero. And it's so thin, that without oxygen, most people pass out in less than a minute. Vesna was trapped inside the middle part of the plane, as it fell. Her doctors think she had low blood pressure, so she passed out very fast. They believe that may have helped her heart survive what came next. For you, the air is red. Freezing, and almost nothing to breathe. For me?",
+ "lineas": [
+  {
+   "texto": "Ten kilometers up, the air is about fifty degrees below zero.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.259
+  },
+  {
+   "texto": "And it's so thin, that without oxygen, most people pass out in less than a minute.",
+   "parrafo": 0,
+   "t0": 4.709,
+   "dur": 4.76
+  },
+  {
+   "texto": "Vesna was trapped inside the middle part of the plane, as it fell.",
+   "parrafo": 0,
+   "t0": 9.918,
+   "dur": 3.654
+  },
+  {
+   "texto": "Her doctors think she had low blood pressure, so she passed out very fast.",
+   "parrafo": 0,
+   "t0": 14.023,
+   "dur": 4.045
+  },
+  {
+   "texto": "They believe that may have helped her heart survive what came next.",
+   "parrafo": 0,
+   "t0": 18.517,
+   "dur": 3.166
+  },
+  {
+   "texto": "For you, the air is red.",
+   "parrafo": 0,
+   "t0": 22.133,
+   "dur": 1.82
+  },
+  {
+   "texto": "Freezing, and almost nothing to breathe.",
+   "parrafo": 0,
+   "t0": 24.403,
+   "dur": 2.444
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 27.297,
+   "dur": 0.562
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Ten",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 0.22,
+   "dur": 0.48
+  },
+  {
+   "palabra": "up,",
+   "inicio": 0.7,
+   "dur": 0.5
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.54,
+   "dur": 0.08
+  },
+  {
+   "palabra": "air",
+   "inicio": 1.62,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.92,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.08,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 2.28,
+   "dur": 0.38
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 2.66,
+   "dur": 0.5
+  },
+  {
+   "palabra": "below",
+   "inicio": 3.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "zero.",
+   "inicio": 3.48,
+   "dur": 0.44
+  },
+  {
+   "palabra": "And",
+   "inicio": 4.709,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it's",
+   "inicio": 4.889,
+   "dur": 0.3
+  },
+  {
+   "palabra": "so",
+   "inicio": 5.189,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thin,",
+   "inicio": 5.389,
+   "dur": 0.38
+  },
+  {
+   "palabra": "that",
+   "inicio": 5.949,
+   "dur": 0.1
+  },
+  {
+   "palabra": "without",
+   "inicio": 6.049,
+   "dur": 0.26
+  },
+  {
+   "palabra": "oxygen,",
+   "inicio": 6.309,
+   "dur": 0.66
+  },
+  {
+   "palabra": "most",
+   "inicio": 7.309,
+   "dur": 0.22
+  },
+  {
+   "palabra": "people",
+   "inicio": 7.529,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pass",
+   "inicio": 7.809,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out",
+   "inicio": 8.109,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.349,
+   "dur": 0.16
+  },
+  {
+   "palabra": "less",
+   "inicio": 8.509,
+   "dur": 0.18
+  },
+  {
+   "palabra": "than",
+   "inicio": 8.689,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.909,
+   "dur": 0.1
+  },
+  {
+   "palabra": "minute.",
+   "inicio": 9.009,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Vesna",
+   "inicio": 9.918,
+   "dur": 0.4
+  },
+  {
+   "palabra": "was",
+   "inicio": 10.318,
+   "dur": 0.18
+  },
+  {
+   "palabra": "trapped",
+   "inicio": 10.498,
+   "dur": 0.26
+  },
+  {
+   "palabra": "inside",
+   "inicio": 10.758,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.118,
+   "dur": 0.24
+  },
+  {
+   "palabra": "middle",
+   "inicio": 11.358,
+   "dur": 0.28
+  },
+  {
+   "palabra": "part",
+   "inicio": 11.638,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.918,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.058,
+   "dur": 0.1
+  },
+  {
+   "palabra": "plane,",
+   "inicio": 12.158,
+   "dur": 0.32
+  },
+  {
+   "palabra": "as",
+   "inicio": 12.738,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it",
+   "inicio": 12.978,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fell.",
+   "inicio": 13.098,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Her",
+   "inicio": 14.041,
+   "dur": 0.162
+  },
+  {
+   "palabra": "doctors",
+   "inicio": 14.221,
+   "dur": 0.162
+  },
+  {
+   "palabra": "think",
+   "inicio": 14.401,
+   "dur": 0.162
+  },
+  {
+   "palabra": "she",
+   "inicio": 14.743,
+   "dur": 0.24
+  },
+  {
+   "palabra": "had",
+   "inicio": 14.983,
+   "dur": 0.2
+  },
+  {
+   "palabra": "low",
+   "inicio": 15.183,
+   "dur": 0.2
+  },
+  {
+   "palabra": "blood",
+   "inicio": 15.383,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pressure,",
+   "inicio": 15.683,
+   "dur": 0.4
+  },
+  {
+   "palabra": "so",
+   "inicio": 16.243,
+   "dur": 0.12
+  },
+  {
+   "palabra": "she",
+   "inicio": 16.363,
+   "dur": 0.16
+  },
+  {
+   "palabra": "passed",
+   "inicio": 16.523,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out",
+   "inicio": 16.843,
+   "dur": 0.22
+  },
+  {
+   "palabra": "very",
+   "inicio": 17.063,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fast.",
+   "inicio": 17.383,
+   "dur": 0.34
+  },
+  {
+   "palabra": "They",
+   "inicio": 18.517,
+   "dur": 0.14
+  },
+  {
+   "palabra": "believe",
+   "inicio": 18.657,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that",
+   "inicio": 18.977,
+   "dur": 0.24
+  },
+  {
+   "palabra": "may",
+   "inicio": 19.217,
+   "dur": 0.18
+  },
+  {
+   "palabra": "have",
+   "inicio": 19.397,
+   "dur": 0.12
+  },
+  {
+   "palabra": "helped",
+   "inicio": 19.517,
+   "dur": 0.2
+  },
+  {
+   "palabra": "her",
+   "inicio": 19.717,
+   "dur": 0.16
+  },
+  {
+   "palabra": "heart",
+   "inicio": 19.877,
+   "dur": 0.22
+  },
+  {
+   "palabra": "survive",
+   "inicio": 20.097,
+   "dur": 0.28
+  },
+  {
+   "palabra": "what",
+   "inicio": 20.377,
+   "dur": 0.32
+  },
+  {
+   "palabra": "came",
+   "inicio": 20.697,
+   "dur": 0.26
+  },
+  {
+   "palabra": "next.",
+   "inicio": 20.957,
+   "dur": 0.5
+  },
+  {
+   "palabra": "For",
+   "inicio": 22.133,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 22.313,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.713,
+   "dur": 0.1
+  },
+  {
+   "palabra": "air",
+   "inicio": 22.813,
+   "dur": 0.42
+  },
+  {
+   "palabra": "is",
+   "inicio": 23.233,
+   "dur": 0.22
+  },
+  {
+   "palabra": "red.",
+   "inicio": 23.453,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Freezing,",
+   "inicio": 24.403,
+   "dur": 0.66
+  },
+  {
+   "palabra": "and",
+   "inicio": 25.203,
+   "dur": 0.06
+  },
+  {
+   "palabra": "almost",
+   "inicio": 25.263,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nothing",
+   "inicio": 25.543,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 25.863,
+   "dur": 0.22
+  },
+  {
+   "palabra": "breathe.",
+   "inicio": 26.083,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 27.298,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 27.458,
+   "dur": 0.16
+  }
+ ]
+}
