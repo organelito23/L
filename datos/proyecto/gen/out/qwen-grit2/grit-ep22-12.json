@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "At about eleven in the morning, he was telling his boss what had happened in Hiroshima. His boss didn't believe him. One bomb, destroying a whole city? He called it crazy. Then the room filled with a white light. A second atomic bomb had exploded over Nagasaki. And once again, Tsutomu was about three kilometers away. This time, the blast tore off his bandages.",
+ "lineas": [
+  {
+   "texto": "At about eleven in the morning, he was telling his boss what had happened in Hiroshima.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.389
+  },
+  {
+   "texto": "His boss didn't believe him.",
+   "parrafo": 0,
+   "t0": 4.839,
+   "dur": 1.581
+  },
+  {
+   "texto": "One bomb, destroying a whole city?",
+   "parrafo": 0,
+   "t0": 6.87,
+   "dur": 1.978
+  },
+  {
+   "texto": "He called it crazy.",
+   "parrafo": 0,
+   "t0": 9.348,
+   "dur": 1.273
+  },
+  {
+   "texto": "Then the room filled with a white light.",
+   "parrafo": 0,
+   "t0": 11.071,
+   "dur": 2.049
+  },
+  {
+   "texto": "A second atomic bomb had exploded over Nagasaki.",
+   "parrafo": 0,
+   "t0": 13.57,
+   "dur": 3.512
+  },
+  {
+   "texto": "And once again, Tsutomu was about three kilometers away.",
+   "parrafo": 0,
+   "t0": 17.532,
+   "dur": 3.729
+  },
+  {
+   "texto": "This time, the blast tore off his bandages.",
+   "parrafo": 0,
+   "t0": 21.711,
+   "dur": 2.674
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "At",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "about",
+   "inicio": 0.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "eleven",
+   "inicio": 0.4,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 0.72,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.92,
+   "dur": 0.08
+  },
+  {
+   "palabra": "morning,",
+   "inicio": 1.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 1.64,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 1.78,
+   "dur": 0.14
+  },
+  {
+   "palabra": "telling",
+   "inicio": 1.92,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 2.16,
+   "dur": 0.24
+  },
+  {
+   "palabra": "boss",
+   "inicio": 2.4,
+   "dur": 0.28
+  },
+  {
+   "palabra": "what",
+   "inicio": 2.68,
+   "dur": 0.26
+  },
+  {
+   "palabra": "had",
+   "inicio": 2.94,
+   "dur": 0.12
+  },
+  {
+   "palabra": "happened",
+   "inicio": 3.06,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Hiroshima.",
+   "inicio": 3.56,
+   "dur": 0.44
+  },
+  {
+   "palabra": "His",
+   "inicio": 4.839,
+   "dur": 0.18
+  },
+  {
+   "palabra": "boss",
+   "inicio": 5.019,
+   "dur": 0.3
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 5.319,
+   "dur": 0.4
+  },
+  {
+   "palabra": "believe",
+   "inicio": 5.719,
+   "dur": 0.2
+  },
+  {
+   "palabra": "him.",
+   "inicio": 5.919,
+   "dur": 0.32
+  },
+  {
+   "palabra": "One",
+   "inicio": 6.87,
+   "dur": 0.2
+  },
+  {
+   "palabra": "bomb,",
+   "inicio": 7.07,
+   "dur": 0.38
+  },
+  {
+   "palabra": "destroying",
+   "inicio": 7.65,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.99,
+   "dur": 0.22
+  },
+  {
+   "palabra": "whole",
+   "inicio": 8.21,
+   "dur": 0.14
+  },
+  {
+   "palabra": "city?",
+   "inicio": 8.35,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.348,
+   "dur": 0.14
+  },
+  {
+   "palabra": "called",
+   "inicio": 9.488,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 9.748,
+   "dur": 0.16
+  },
+  {
+   "palabra": "crazy.",
+   "inicio": 9.908,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Then",
+   "inicio": 11.071,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.211,
+   "dur": 0.14
+  },
+  {
+   "palabra": "room",
+   "inicio": 11.351,
+   "dur": 0.24
+  },
+  {
+   "palabra": "filled",
+   "inicio": 11.591,
+   "dur": 0.34
+  },
+  {
+   "palabra": "with",
+   "inicio": 11.931,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.191,
+   "dur": 0.1
+  },
+  {
+   "palabra": "white",
+   "inicio": 12.291,
+   "dur": 0.26
+  },
+  {
+   "palabra": "light.",
+   "inicio": 12.551,
+   "dur": 0.32
+  },
+  {
+   "palabra": "A",
+   "inicio": 13.57,
+   "dur": 0.42
+  },
+  {
+   "palabra": "second",
+   "inicio": 13.99,
+   "dur": 0.32
+  },
+  {
+   "palabra": "atomic",
+   "inicio": 14.31,
+   "dur": 0.34
+  },
+  {
+   "palabra": "bomb",
+   "inicio": 14.65,
+   "dur": 0.42
+  },
+  {
+   "palabra": "had",
+   "inicio": 15.07,
+   "dur": 0.22
+  },
+  {
+   "palabra": "exploded",
+   "inicio": 15.29,
+   "dur": 0.56
+  },
+  {
+   "palabra": "over",
+   "inicio": 15.85,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Nagasaki.",
+   "inicio": 16.13,
+   "dur": 0.48
+  },
+  {
+   "palabra": "And",
+   "inicio": 17.532,
+   "dur": 0.18
+  },
+  {
+   "palabra": "once",
+   "inicio": 17.712,
+   "dur": 0.24
+  },
+  {
+   "palabra": "again,",
+   "inicio": 17.952,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Tsutomu",
+   "inicio": 18.712,
+   "dur": 0.58
+  },
+  {
+   "palabra": "was",
+   "inicio": 19.292,
+   "dur": 0.18
+  },
+  {
+   "palabra": "about",
+   "inicio": 19.472,
+   "dur": 0.22
+  },
+  {
+   "palabra": "three",
+   "inicio": 19.692,
+   "dur": 0.34
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 20.032,
+   "dur": 0.52
+  },
+  {
+   "palabra": "away.",
+   "inicio": 20.552,
+   "dur": 0.42
+  },
+  {
+   "palabra": "This",
+   "inicio": 21.711,
+   "dur": 0.22
+  },
+  {
+   "palabra": "time,",
+   "inicio": 21.931,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.331,
+   "dur": 0.08
+  },
+  {
+   "palabra": "blast",
+   "inicio": 22.411,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tore",
+   "inicio": 22.731,
+   "dur": 0.32
+  },
+  {
+   "palabra": "off",
+   "inicio": 23.051,
+   "dur": 0.26
+  },
+  {
+   "palabra": "his",
+   "inicio": 23.311,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bandages.",
+   "inicio": 23.431,
+   "dur": 0.52
+  }
+ ]
+}
