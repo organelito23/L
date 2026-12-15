@@ -1,0 +1,407 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So why isn't a person turned to ash? Because it's over incredibly fast. A strike lasts a tiny fraction of a second. Most of the power runs over the outside of your skin, not through you. That's why many burns from lightning are on the surface, like Roy's stripe. For you, the flash is yellow. It can burn you badly, but it's usually too quick to cook you. For me?",
+ "lineas": [
+  {
+   "texto": "So why isn't a person turned to ash?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.629
+  },
+  {
+   "texto": "Because it's over incredibly fast.",
+   "parrafo": 0,
+   "t0": 3.129,
+   "dur": 2.377
+  },
+  {
+   "texto": "A strike lasts a tiny fraction of a second.",
+   "parrafo": 0,
+   "t0": 5.956,
+   "dur": 3.022
+  },
+  {
+   "texto": "Most of the power runs over the outside of your skin, not through you.",
+   "parrafo": 0,
+   "t0": 9.428,
+   "dur": 4.405
+  },
+  {
+   "texto": "That's why many burns from lightning are on the surface, like Roy's stripe.",
+   "parrafo": 0,
+   "t0": 14.283,
+   "dur": 3.551
+  },
+  {
+   "texto": "For you, the flash is yellow.",
+   "parrafo": 0,
+   "t0": 18.284,
+   "dur": 1.852
+  },
+  {
+   "texto": "It can burn you badly, but it's usually too quick to cook you.",
+   "parrafo": 0,
+   "t0": 20.586,
+   "dur": 3.238
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 24.274,
+   "dur": 0.562
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "why",
+   "inicio": 0.3,
+   "dur": 0.36
+  },
+  {
+   "palabra": "isn't",
+   "inicio": 0.66,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.06,
+   "dur": 0.08
+  },
+  {
+   "palabra": "person",
+   "inicio": 1.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "turned",
+   "inicio": 1.4,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ash?",
+   "inicio": 1.94,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Because",
+   "inicio": 3.169,
+   "dur": 0.356
+  },
+  {
+   "palabra": "it's",
+   "inicio": 3.565,
+   "dur": 0.356
+  },
+  {
+   "palabra": "over",
+   "inicio": 3.961,
+   "dur": 0.356
+  },
+  {
+   "palabra": "incredibly",
+   "inicio": 4.357,
+   "dur": 0.357
+  },
+  {
+   "palabra": "fast.",
+   "inicio": 4.753,
+   "dur": 0.357
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.956,
+   "dur": 0.16
+  },
+  {
+   "palabra": "strike",
+   "inicio": 6.116,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lasts",
+   "inicio": 6.456,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.836,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 7.096,
+   "dur": 0.38
+  },
+  {
+   "palabra": "fraction",
+   "inicio": 7.476,
+   "dur": 0.52
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.996,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.256,
+   "dur": 0.14
+  },
+  {
+   "palabra": "second.",
+   "inicio": 8.396,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Most",
+   "inicio": 9.428,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.728,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.948,
+   "dur": 0.1
+  },
+  {
+   "palabra": "power",
+   "inicio": 10.048,
+   "dur": 0.3
+  },
+  {
+   "palabra": "runs",
+   "inicio": 10.348,
+   "dur": 0.38
+  },
+  {
+   "palabra": "over",
+   "inicio": 10.728,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.008,
+   "dur": 0.18
+  },
+  {
+   "palabra": "outside",
+   "inicio": 11.188,
+   "dur": 0.38
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.568,
+   "dur": 0.26
+  },
+  {
+   "palabra": "your",
+   "inicio": 11.828,
+   "dur": 0.14
+  },
+  {
+   "palabra": "skin,",
+   "inicio": 11.968,
+   "dur": 0.4
+  },
+  {
+   "palabra": "not",
+   "inicio": 12.608,
+   "dur": 0.32
+  },
+  {
+   "palabra": "through",
+   "inicio": 12.928,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you.",
+   "inicio": 13.268,
+   "dur": 0.3
+  },
+  {
+   "palabra": "That's",
+   "inicio": 14.283,
+   "dur": 0.28
+  },
+  {
+   "palabra": "why",
+   "inicio": 14.563,
+   "dur": 0.12
+  },
+  {
+   "palabra": "many",
+   "inicio": 14.683,
+   "dur": 0.24
+  },
+  {
+   "palabra": "burns",
+   "inicio": 14.923,
+   "dur": 0.28
+  },
+  {
+   "palabra": "from",
+   "inicio": 15.203,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lightning",
+   "inicio": 15.443,
+   "dur": 0.28
+  },
+  {
+   "palabra": "are",
+   "inicio": 15.723,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 15.963,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.083,
+   "dur": 0.12
+  },
+  {
+   "palabra": "surface,",
+   "inicio": 16.203,
+   "dur": 0.34
+  },
+  {
+   "palabra": "like",
+   "inicio": 16.843,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Roy's",
+   "inicio": 16.943,
+   "dur": 0.42
+  },
+  {
+   "palabra": "stripe.",
+   "inicio": 17.363,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 18.284,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 18.464,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.064,
+   "dur": 0.1
+  },
+  {
+   "palabra": "flash",
+   "inicio": 19.164,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 19.464,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 19.644,
+   "dur": 0.24
+  },
+  {
+   "palabra": "It",
+   "inicio": 20.586,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can",
+   "inicio": 20.726,
+   "dur": 0.14
+  },
+  {
+   "palabra": "burn",
+   "inicio": 20.866,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 21.106,
+   "dur": 0.16
+  },
+  {
+   "palabra": "badly,",
+   "inicio": 21.266,
+   "dur": 0.34
+  },
+  {
+   "palabra": "but",
+   "inicio": 21.866,
+   "dur": 0.12
+  },
+  {
+   "palabra": "it's",
+   "inicio": 21.986,
+   "dur": 0.2
+  },
+  {
+   "palabra": "usually",
+   "inicio": 22.186,
+   "dur": 0.32
+  },
+  {
+   "palabra": "too",
+   "inicio": 22.506,
+   "dur": 0.24
+  },
+  {
+   "palabra": "quick",
+   "inicio": 22.746,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 22.986,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cook",
+   "inicio": 23.146,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you.",
+   "inicio": 23.366,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 24.274,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 24.434,
+   "dur": 0.16
+  }
+ ]
+}
