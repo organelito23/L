@@ -1,0 +1,222 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The climb. The glove. The step. The fall. The landing. For you, it's one green, two yellows, and two reds. For me, three greens, one yellow, and one red. But here's the thing.",
+ "lineas": [
+  {
+   "texto": "The climb.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.8
+  },
+  {
+   "texto": "The glove.",
+   "parrafo": 0,
+   "t0": 1.25,
+   "dur": 0.835
+  },
+  {
+   "texto": "The step.",
+   "parrafo": 0,
+   "t0": 2.536,
+   "dur": 0.601
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 0,
+   "t0": 3.586,
+   "dur": 0.884
+  },
+  {
+   "texto": "The landing.",
+   "parrafo": 0,
+   "t0": 4.92,
+   "dur": 0.838
+  },
+  {
+   "texto": "For you, it's one green, two yellows, and two reds.",
+   "parrafo": 0,
+   "t0": 6.208,
+   "dur": 4.288
+  },
+  {
+   "texto": "For me, three greens, one yellow, and one red.",
+   "parrafo": 0,
+   "t0": 10.946,
+   "dur": 3.159
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 14.555,
+   "dur": 1.018
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "climb.",
+   "inicio": 0.14,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.25,
+   "dur": 0.12
+  },
+  {
+   "palabra": "glove.",
+   "inicio": 1.37,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.536,
+   "dur": 0.14
+  },
+  {
+   "palabra": "step.",
+   "inicio": 2.676,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.586,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 3.746,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.92,
+   "dur": 0.14
+  },
+  {
+   "palabra": "landing.",
+   "inicio": 5.06,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 6.208,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 6.388,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it's",
+   "inicio": 7.108,
+   "dur": 0.32
+  },
+  {
+   "palabra": "one",
+   "inicio": 7.428,
+   "dur": 0.24
+  },
+  {
+   "palabra": "green,",
+   "inicio": 7.668,
+   "dur": 0.38
+  },
+  {
+   "palabra": "two",
+   "inicio": 8.428,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellows,",
+   "inicio": 8.688,
+   "dur": 0.78
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.548,
+   "dur": 0.08
+  },
+  {
+   "palabra": "two",
+   "inicio": 9.628,
+   "dur": 0.24
+  },
+  {
+   "palabra": "reds.",
+   "inicio": 9.868,
+   "dur": 0.54
+  },
+  {
+   "palabra": "For",
+   "inicio": 10.946,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 11.126,
+   "dur": 0.24
+  },
+  {
+   "palabra": "three",
+   "inicio": 11.746,
+   "dur": 0.24
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 11.986,
+   "dur": 0.4
+  },
+  {
+   "palabra": "one",
+   "inicio": 12.586,
+   "dur": 0.14
+  },
+  {
+   "palabra": "yellow,",
+   "inicio": 12.726,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.186,
+   "dur": 0.06
+  },
+  {
+   "palabra": "one",
+   "inicio": 13.246,
+   "dur": 0.18
+  },
+  {
+   "palabra": "red.",
+   "inicio": 13.426,
+   "dur": 0.34
+  },
+  {
+   "palabra": "But",
+   "inicio": 14.555,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 14.735,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.075,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 15.175,
+   "dur": 0.22
+  }
+ ]
+}
