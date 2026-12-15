@@ -1,0 +1,307 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And next to you, me. A tardigrade. Smaller than a grain of sand. Let's see who does better. First, the man. His name is Matt Suter. In March two thousand six, he was nineteen, living with his grandmother and his uncle near Fordland, Missouri. Their home was a mobile home.",
+ "lineas": [
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.786
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 2.236,
+   "dur": 1.194
+  },
+  {
+   "texto": "Smaller than a grain of sand.",
+   "parrafo": 0,
+   "t0": 3.88,
+   "dur": 2.078
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 6.407,
+   "dur": 1.381
+  },
+  {
+   "texto": "First, the man.",
+   "parrafo": 1,
+   "t0": 8.238,
+   "dur": 1.712
+  },
+  {
+   "texto": "His name is Matt Suter.",
+   "parrafo": 1,
+   "t0": 10.399,
+   "dur": 1.623
+  },
+  {
+   "texto": "In March two thousand six, he was nineteen, living with his grandmother and his uncle near Fordland, Missouri.",
+   "parrafo": 1,
+   "t0": 12.473,
+   "dur": 6.058
+  },
+  {
+   "texto": "Their home was a mobile home.",
+   "parrafo": 1,
+   "t0": 18.98,
+   "dur": 1.813
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me.",
+   "inicio": 1.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.236,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.396,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Smaller",
+   "inicio": 3.88,
+   "dur": 0.58
+  },
+  {
+   "palabra": "than",
+   "inicio": 4.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.6,
+   "dur": 0.12
+  },
+  {
+   "palabra": "grain",
+   "inicio": 4.72,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.02,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 5.2,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 6.407,
+   "dur": 0.32
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.727,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.887,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 7.007,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 7.227,
+   "dur": 0.28
+  },
+  {
+   "palabra": "First,",
+   "inicio": 8.238,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.038,
+   "dur": 0.22
+  },
+  {
+   "palabra": "man.",
+   "inicio": 9.258,
+   "dur": 0.36
+  },
+  {
+   "palabra": "His",
+   "inicio": 10.399,
+   "dur": 0.16
+  },
+  {
+   "palabra": "name",
+   "inicio": 10.559,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 10.839,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Matt",
+   "inicio": 11.059,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Suter.",
+   "inicio": 11.359,
+   "dur": 0.42
+  },
+  {
+   "palabra": "In",
+   "inicio": 12.473,
+   "dur": 0.16
+  },
+  {
+   "palabra": "March",
+   "inicio": 12.633,
+   "dur": 0.2
+  },
+  {
+   "palabra": "two",
+   "inicio": 12.833,
+   "dur": 0.28
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 13.113,
+   "dur": 0.32
+  },
+  {
+   "palabra": "six,",
+   "inicio": 13.433,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 14.093,
+   "dur": 0.08
+  },
+  {
+   "palabra": "was",
+   "inicio": 14.173,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nineteen,",
+   "inicio": 14.333,
+   "dur": 0.46
+  },
+  {
+   "palabra": "living",
+   "inicio": 15.353,
+   "dur": 0.18
+  },
+  {
+   "palabra": "with",
+   "inicio": 15.533,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 15.773,
+   "dur": 0.12
+  },
+  {
+   "palabra": "grandmother",
+   "inicio": 15.893,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.253,
+   "dur": 0.42
+  },
+  {
+   "palabra": "his",
+   "inicio": 16.673,
+   "dur": 0.12
+  },
+  {
+   "palabra": "uncle",
+   "inicio": 16.793,
+   "dur": 0.28
+  },
+  {
+   "palabra": "near",
+   "inicio": 17.073,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Fordland,",
+   "inicio": 17.333,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Missouri.",
+   "inicio": 17.933,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Their",
+   "inicio": 18.98,
+   "dur": 0.16
+  },
+  {
+   "palabra": "home",
+   "inicio": 19.14,
+   "dur": 0.34
+  },
+  {
+   "palabra": "was",
+   "inicio": 19.48,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.68,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mobile",
+   "inicio": 19.8,
+   "dur": 0.34
+  },
+  {
+   "palabra": "home.",
+   "inicio": 20.14,
+   "dur": 0.4
+  }
+ ]
+}
