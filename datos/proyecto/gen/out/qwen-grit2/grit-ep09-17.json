@@ -1,0 +1,103 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Someone might be closer than you think. I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "Someone might be closer than you think.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.466
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 2.916,
+   "dur": 0.631
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 1,
+   "t0": 3.996,
+   "dur": 1.383
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 1,
+   "t0": 5.83,
+   "dur": 0.875
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Someone",
+   "inicio": 0.0,
+   "dur": 0.52
+  },
+  {
+   "palabra": "might",
+   "inicio": 0.52,
+   "dur": 0.4
+  },
+  {
+   "palabra": "be",
+   "inicio": 0.92,
+   "dur": 0.2
+  },
+  {
+   "palabra": "closer",
+   "inicio": 1.12,
+   "dur": 0.44
+  },
+  {
+   "palabra": "than",
+   "inicio": 1.56,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 1.9,
+   "dur": 0.18
+  },
+  {
+   "palabra": "think.",
+   "inicio": 2.08,
+   "dur": 0.22
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 2.916,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 3.156,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 3.996,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not",
+   "inicio": 4.216,
+   "dur": 0.2
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 4.416,
+   "dur": 0.8
+  },
+  {
+   "palabra": "Just",
+   "inicio": 5.83,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 6.07,
+   "dur": 0.3
+  }
+ ]
+}
