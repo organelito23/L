@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "But here's the thing. Lincoln Hall didn't survive because he was tough. The mountain is full of tough people who didn't come back. He survived because of a lot of luck, and because four strangers decided that a life was worth more than a summit. So if you ever see someone in trouble, stop. It might be the most important thing you ever do. I'm Grit. I'm not indestructible.",
+ "lineas": [
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.018
+  },
+  {
+   "texto": "Lincoln Hall didn't survive because he was tough.",
+   "parrafo": 0,
+   "t0": 1.468,
+   "dur": 2.513
+  },
+  {
+   "texto": "The mountain is full of tough people who didn't come back.",
+   "parrafo": 0,
+   "t0": 4.43,
+   "dur": 3.116
+  },
+  {
+   "texto": "He survived because of a lot of luck, and because four strangers decided that a life was worth more than a summit.",
+   "parrafo": 0,
+   "t0": 7.996,
+   "dur": 5.725
+  },
+  {
+   "texto": "So if you ever see someone in trouble, stop.",
+   "parrafo": 0,
+   "t0": 14.171,
+   "dur": 3.195
+  },
+  {
+   "texto": "It might be the most important thing you ever do.",
+   "parrafo": 0,
+   "t0": 17.816,
+   "dur": 2.493
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 20.759,
+   "dur": 0.631
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 1,
+   "t0": 21.84,
+   "dur": 1.383
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "But",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 0.18,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.52,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 0.62,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Lincoln",
+   "inicio": 1.468,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Hall",
+   "inicio": 1.728,
+   "dur": 0.32
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 2.048,
+   "dur": 0.38
+  },
+  {
+   "palabra": "survive",
+   "inicio": 2.428,
+   "dur": 0.3
+  },
+  {
+   "palabra": "because",
+   "inicio": 2.728,
+   "dur": 0.44
+  },
+  {
+   "palabra": "he",
+   "inicio": 3.168,
+   "dur": 0.22
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.388,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tough.",
+   "inicio": 3.568,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.43,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mountain",
+   "inicio": 4.55,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.89,
+   "dur": 0.28
+  },
+  {
+   "palabra": "full",
+   "inicio": 5.17,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.37,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tough",
+   "inicio": 5.49,
+   "dur": 0.3
+  },
+  {
+   "palabra": "people",
+   "inicio": 5.79,
+   "dur": 0.4
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.19,
+   "dur": 0.22
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 6.41,
+   "dur": 0.4
+  },
+  {
+   "palabra": "come",
+   "inicio": 6.81,
+   "dur": 0.16
+  },
+  {
+   "palabra": "back.",
+   "inicio": 6.97,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 7.996,
+   "dur": 0.16
+  },
+  {
+   "palabra": "survived",
+   "inicio": 8.156,
+   "dur": 0.42
+  },
+  {
+   "palabra": "because",
+   "inicio": 8.576,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.936,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.096,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lot",
+   "inicio": 9.196,
+   "dur": 0.14
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.336,
+   "dur": 0.12
+  },
+  {
+   "palabra": "luck,",
+   "inicio": 9.456,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.956,
+   "dur": 0.16
+  },
+  {
+   "palabra": "because",
+   "inicio": 10.116,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 10.356,
+   "dur": 0.34
+  },
+  {
+   "palabra": "strangers",
+   "inicio": 10.696,
+   "dur": 0.44
+  },
+  {
+   "palabra": "decided",
+   "inicio": 11.136,
+   "dur": 0.52
+  },
+  {
+   "palabra": "that",
+   "inicio": 11.656,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.896,
+   "dur": 0.08
+  },
+  {
+   "palabra": "life",
+   "inicio": 11.976,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 12.216,
+   "dur": 0.18
+  },
+  {
+   "palabra": "worth",
+   "inicio": 12.396,
+   "dur": 0.22
+  },
+  {
+   "palabra": "more",
+   "inicio": 12.616,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 12.856,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.036,
+   "dur": 0.1
+  },
+  {
+   "palabra": "summit.",
+   "inicio": 13.136,
+   "dur": 0.3
+  },
+  {
+   "palabra": "So",
+   "inicio": 14.171,
+   "dur": 0.44
+  },
+  {
+   "palabra": "if",
+   "inicio": 14.611,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 14.851,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ever",
+   "inicio": 14.991,
+   "dur": 0.3
+  },
+  {
+   "palabra": "see",
+   "inicio": 15.291,
+   "dur": 0.32
+  },
+  {
+   "palabra": "someone",
+   "inicio": 15.611,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.931,
+   "dur": 0.18
+  },
+  {
+   "palabra": "trouble,",
+   "inicio": 16.111,
+   "dur": 0.4
+  },
+  {
+   "palabra": "stop.",
+   "inicio": 16.851,
+   "dur": 0.26
+  },
+  {
+   "palabra": "It",
+   "inicio": 17.816,
+   "dur": 0.16
+  },
+  {
+   "palabra": "might",
+   "inicio": 17.976,
+   "dur": 0.22
+  },
+  {
+   "palabra": "be",
+   "inicio": 18.196,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.416,
+   "dur": 0.1
+  },
+  {
+   "palabra": "most",
+   "inicio": 18.516,
+   "dur": 0.18
+  },
+  {
+   "palabra": "important",
+   "inicio": 18.696,
+   "dur": 0.4
+  },
+  {
+   "palabra": "thing",
+   "inicio": 19.096,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you",
+   "inicio": 19.376,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ever",
+   "inicio": 19.556,
+   "dur": 0.18
+  },
+  {
+   "palabra": "do.",
+   "inicio": 19.736,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 20.759,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 20.999,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 21.84,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not",
+   "inicio": 22.06,
+   "dur": 0.2
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 22.26,
+   "dur": 0.8
+  }
+ ]
+}
