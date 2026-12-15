@@ -1,1 +1,1 @@
-qwen-grit2: grit-ep02-fix2
+qwen-grit2: grit-ep05-01,grit-ep05-02,grit-ep05-03,grit-ep05-04,grit-ep05-05,grit-ep05-06,grit-ep05-07,grit-ep05-08,grit-ep05-09,grit-ep05-10,grit-ep05-11,grit-ep05-12,grit-ep05-13,grit-ep05-14,grit-ep05-15,grit-ep05-16,grit-ep05-17,grit-ep05-18,grit-ep05-19,grit-ep05-20,grit-ep05-21
