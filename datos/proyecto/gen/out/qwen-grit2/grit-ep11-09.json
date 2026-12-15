@@ -1,0 +1,257 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He thought it was a punishment. It was the best place in the whole city to be. For you, the cell is green. Being locked in stone doesn't hurt you. For me? I'd fit through the grate. Green. Stage three.",
+ "lineas": [
+  {
+   "texto": "He thought it was a punishment.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.594
+  },
+  {
+   "texto": "It was the best place in the whole city to be.",
+   "parrafo": 0,
+   "t0": 2.044,
+   "dur": 2.927
+  },
+  {
+   "texto": "For you, the cell is green.",
+   "parrafo": 0,
+   "t0": 5.421,
+   "dur": 1.993
+  },
+  {
+   "texto": "Being locked in stone doesn't hurt you.",
+   "parrafo": 0,
+   "t0": 7.864,
+   "dur": 2.068
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 10.382,
+   "dur": 0.708
+  },
+  {
+   "texto": "I'd fit through the grate.",
+   "parrafo": 0,
+   "t0": 11.59,
+   "dur": 1.104
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 13.144,
+   "dur": 0.798
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 14.392,
+   "dur": 0.97
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thought",
+   "inicio": 0.12,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.46,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.62,
+   "dur": 0.1
+  },
+  {
+   "palabra": "punishment.",
+   "inicio": 0.72,
+   "dur": 0.42
+  },
+  {
+   "palabra": "It",
+   "inicio": 2.044,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 2.164,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.304,
+   "dur": 0.16
+  },
+  {
+   "palabra": "best",
+   "inicio": 2.464,
+   "dur": 0.46
+  },
+  {
+   "palabra": "place",
+   "inicio": 2.924,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.264,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.544,
+   "dur": 0.1
+  },
+  {
+   "palabra": "whole",
+   "inicio": 3.644,
+   "dur": 0.22
+  },
+  {
+   "palabra": "city",
+   "inicio": 3.864,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.164,
+   "dur": 0.18
+  },
+  {
+   "palabra": "be.",
+   "inicio": 4.344,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.421,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 5.621,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.101,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cell",
+   "inicio": 6.181,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.481,
+   "dur": 0.2
+  },
+  {
+   "palabra": "green.",
+   "inicio": 6.681,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Being",
+   "inicio": 7.864,
+   "dur": 0.24
+  },
+  {
+   "palabra": "locked",
+   "inicio": 8.104,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.404,
+   "dur": 0.22
+  },
+  {
+   "palabra": "stone",
+   "inicio": 8.624,
+   "dur": 0.26
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 8.884,
+   "dur": 0.42
+  },
+  {
+   "palabra": "hurt",
+   "inicio": 9.304,
+   "dur": 0.14
+  },
+  {
+   "palabra": "you.",
+   "inicio": 9.444,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 10.382,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 10.562,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 11.59,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fit",
+   "inicio": 11.83,
+   "dur": 0.14
+  },
+  {
+   "palabra": "through",
+   "inicio": 11.97,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.17,
+   "dur": 0.12
+  },
+  {
+   "palabra": "grate.",
+   "inicio": 12.29,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 13.144,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 14.392,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 14.732,
+   "dur": 0.42
+  }
+ ]
+}
