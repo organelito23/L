@@ -1,0 +1,442 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For a normal adult, that's like having more than three tons pressing on you. It was the highest force any person had ever chosen to take. His harness was the only reason he wasn't thrown out. He had helped design it himself. So, for you, the stop is red. He had built up to it over years of rides, and even he was at the edge. For me? A wall of water is like a soft pillow.",
+ "lineas": [
+  {
+   "texto": "For a normal adult, that's like having more than three tons pressing on you.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.028
+  },
+  {
+   "texto": "It was the highest force any person had ever chosen to take.",
+   "parrafo": 0,
+   "t0": 4.478,
+   "dur": 3.742
+  },
+  {
+   "texto": "His harness was the only reason he wasn't thrown out.",
+   "parrafo": 0,
+   "t0": 8.669,
+   "dur": 2.994
+  },
+  {
+   "texto": "He had helped design it himself.",
+   "parrafo": 0,
+   "t0": 12.113,
+   "dur": 1.976
+  },
+  {
+   "texto": "So, for you, the stop is red.",
+   "parrafo": 0,
+   "t0": 14.539,
+   "dur": 2.147
+  },
+  {
+   "texto": "He had built up to it over years of rides, and even he was at the edge.",
+   "parrafo": 0,
+   "t0": 17.136,
+   "dur": 4.366
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 21.953,
+   "dur": 0.562
+  },
+  {
+   "texto": "A wall of water is like a soft pillow.",
+   "parrafo": 0,
+   "t0": 23.014,
+   "dur": 2.763
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.16,
+   "dur": 0.14
+  },
+  {
+   "palabra": "normal",
+   "inicio": 0.3,
+   "dur": 0.26
+  },
+  {
+   "palabra": "adult,",
+   "inicio": 0.56,
+   "dur": 0.42
+  },
+  {
+   "palabra": "that's",
+   "inicio": 1.1,
+   "dur": 0.26
+  },
+  {
+   "palabra": "like",
+   "inicio": 1.36,
+   "dur": 0.12
+  },
+  {
+   "palabra": "having",
+   "inicio": 1.48,
+   "dur": 0.22
+  },
+  {
+   "palabra": "more",
+   "inicio": 1.7,
+   "dur": 0.22
+  },
+  {
+   "palabra": "than",
+   "inicio": 1.92,
+   "dur": 0.18
+  },
+  {
+   "palabra": "three",
+   "inicio": 2.1,
+   "dur": 0.28
+  },
+  {
+   "palabra": "tons",
+   "inicio": 2.38,
+   "dur": 0.32
+  },
+  {
+   "palabra": "pressing",
+   "inicio": 2.7,
+   "dur": 0.46
+  },
+  {
+   "palabra": "on",
+   "inicio": 3.16,
+   "dur": 0.4
+  },
+  {
+   "palabra": "you.",
+   "inicio": 3.56,
+   "dur": 0.2
+  },
+  {
+   "palabra": "It",
+   "inicio": 4.478,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 4.618,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.778,
+   "dur": 0.16
+  },
+  {
+   "palabra": "highest",
+   "inicio": 4.938,
+   "dur": 0.36
+  },
+  {
+   "palabra": "force",
+   "inicio": 5.298,
+   "dur": 0.38
+  },
+  {
+   "palabra": "any",
+   "inicio": 5.678,
+   "dur": 0.38
+  },
+  {
+   "palabra": "person",
+   "inicio": 6.058,
+   "dur": 0.4
+  },
+  {
+   "palabra": "had",
+   "inicio": 6.458,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ever",
+   "inicio": 6.698,
+   "dur": 0.26
+  },
+  {
+   "palabra": "chosen",
+   "inicio": 6.958,
+   "dur": 0.38
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.338,
+   "dur": 0.24
+  },
+  {
+   "palabra": "take.",
+   "inicio": 7.578,
+   "dur": 0.26
+  },
+  {
+   "palabra": "His",
+   "inicio": 8.669,
+   "dur": 0.18
+  },
+  {
+   "palabra": "harness",
+   "inicio": 8.849,
+   "dur": 0.42
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.269,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.569,
+   "dur": 0.18
+  },
+  {
+   "palabra": "only",
+   "inicio": 9.749,
+   "dur": 0.3
+  },
+  {
+   "palabra": "reason",
+   "inicio": 10.049,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 10.429,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wasn't",
+   "inicio": 10.589,
+   "dur": 0.34
+  },
+  {
+   "palabra": "thrown",
+   "inicio": 10.929,
+   "dur": 0.18
+  },
+  {
+   "palabra": "out.",
+   "inicio": 11.109,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He",
+   "inicio": 12.113,
+   "dur": 0.2
+  },
+  {
+   "palabra": "had",
+   "inicio": 12.313,
+   "dur": 0.24
+  },
+  {
+   "palabra": "helped",
+   "inicio": 12.553,
+   "dur": 0.22
+  },
+  {
+   "palabra": "design",
+   "inicio": 12.773,
+   "dur": 0.46
+  },
+  {
+   "palabra": "it",
+   "inicio": 13.233,
+   "dur": 0.16
+  },
+  {
+   "palabra": "himself.",
+   "inicio": 13.393,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So,",
+   "inicio": 14.539,
+   "dur": 0.36
+  },
+  {
+   "palabra": "for",
+   "inicio": 15.039,
+   "dur": 0.1
+  },
+  {
+   "palabra": "you,",
+   "inicio": 15.139,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.539,
+   "dur": 0.1
+  },
+  {
+   "palabra": "stop",
+   "inicio": 15.639,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 15.899,
+   "dur": 0.22
+  },
+  {
+   "palabra": "red.",
+   "inicio": 16.119,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 17.136,
+   "dur": 0.16
+  },
+  {
+   "palabra": "had",
+   "inicio": 17.296,
+   "dur": 0.14
+  },
+  {
+   "palabra": "built",
+   "inicio": 17.436,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up",
+   "inicio": 17.656,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.876,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 18.056,
+   "dur": 0.14
+  },
+  {
+   "palabra": "over",
+   "inicio": 18.196,
+   "dur": 0.22
+  },
+  {
+   "palabra": "years",
+   "inicio": 18.416,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 18.776,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rides,",
+   "inicio": 18.976,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.716,
+   "dur": 0.18
+  },
+  {
+   "palabra": "even",
+   "inicio": 19.896,
+   "dur": 0.24
+  },
+  {
+   "palabra": "he",
+   "inicio": 20.136,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 20.416,
+   "dur": 0.22
+  },
+  {
+   "palabra": "at",
+   "inicio": 20.636,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.776,
+   "dur": 0.18
+  },
+  {
+   "palabra": "edge.",
+   "inicio": 20.956,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 21.952,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 22.112,
+   "dur": 0.16
+  },
+  {
+   "palabra": "A",
+   "inicio": 23.014,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wall",
+   "inicio": 23.154,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 23.434,
+   "dur": 0.2
+  },
+  {
+   "palabra": "water",
+   "inicio": 23.634,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 23.954,
+   "dur": 0.22
+  },
+  {
+   "palabra": "like",
+   "inicio": 24.174,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.334,
+   "dur": 0.12
+  },
+  {
+   "palabra": "soft",
+   "inicio": 24.454,
+   "dur": 0.34
+  },
+  {
+   "palabra": "pillow.",
+   "inicio": 24.794,
+   "dur": 0.4
+  }
+ ]
+}
