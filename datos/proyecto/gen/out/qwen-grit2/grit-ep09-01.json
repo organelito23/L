@@ -1,0 +1,427 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "May twenty sixth, two thousand thirteen. Four fifty in the morning, off the coast of Nigeria. A tugboat rolls over in rough seas, and sinks to the bottom. Thirty meters down, in total darkness, one man is still alive inside it. He has a small pocket of air, cold sea water up to his chest, and no idea if anyone is coming. He would stay down there for almost three days. Hi. I'm Grit.",
+ "lineas": [
+  {
+   "texto": "May twenty sixth, two thousand thirteen.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.895
+  },
+  {
+   "texto": "Four fifty in the morning, off the coast of Nigeria.",
+   "parrafo": 0,
+   "t0": 3.345,
+   "dur": 2.811
+  },
+  {
+   "texto": "A tugboat rolls over in rough seas, and sinks to the bottom.",
+   "parrafo": 0,
+   "t0": 6.607,
+   "dur": 3.793
+  },
+  {
+   "texto": "Thirty meters down, in total darkness, one man is still alive inside it.",
+   "parrafo": 0,
+   "t0": 10.849,
+   "dur": 4.354
+  },
+  {
+   "texto": "He has a small pocket of air, cold sea water up to his chest, and no idea if anyone is coming.",
+   "parrafo": 0,
+   "t0": 15.653,
+   "dur": 5.722
+  },
+  {
+   "texto": "He would stay down there for almost three days.",
+   "parrafo": 0,
+   "t0": 21.825,
+   "dur": 2.536
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 24.811,
+   "dur": 0.608
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 25.869,
+   "dur": 0.631
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "May",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 0.22,
+   "dur": 0.36
+  },
+  {
+   "palabra": "sixth,",
+   "inicio": 0.58,
+   "dur": 0.46
+  },
+  {
+   "palabra": "two",
+   "inicio": 1.5,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 1.66,
+   "dur": 0.4
+  },
+  {
+   "palabra": "thirteen.",
+   "inicio": 2.06,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Four",
+   "inicio": 3.345,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 3.585,
+   "dur": 0.42
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.005,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.245,
+   "dur": 0.06
+  },
+  {
+   "palabra": "morning,",
+   "inicio": 4.305,
+   "dur": 0.28
+  },
+  {
+   "palabra": "off",
+   "inicio": 4.745,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.865,
+   "dur": 0.16
+  },
+  {
+   "palabra": "coast",
+   "inicio": 5.025,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.225,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Nigeria.",
+   "inicio": 5.405,
+   "dur": 0.26
+  },
+  {
+   "palabra": "A",
+   "inicio": 6.607,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tugboat",
+   "inicio": 6.767,
+   "dur": 0.42
+  },
+  {
+   "palabra": "rolls",
+   "inicio": 7.187,
+   "dur": 0.3
+  },
+  {
+   "palabra": "over",
+   "inicio": 7.487,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.827,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rough",
+   "inicio": 8.027,
+   "dur": 0.22
+  },
+  {
+   "palabra": "seas,",
+   "inicio": 8.247,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.107,
+   "dur": 0.06
+  },
+  {
+   "palabra": "sinks",
+   "inicio": 9.127,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.447,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.687,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bottom.",
+   "inicio": 9.787,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Thirty",
+   "inicio": 10.863,
+   "dur": 0.126
+  },
+  {
+   "palabra": "meters",
+   "inicio": 11.129,
+   "dur": 0.36
+  },
+  {
+   "palabra": "down,",
+   "inicio": 11.489,
+   "dur": 0.46
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.129,
+   "dur": 0.06
+  },
+  {
+   "palabra": "total",
+   "inicio": 12.189,
+   "dur": 0.28
+  },
+  {
+   "palabra": "darkness,",
+   "inicio": 12.469,
+   "dur": 0.48
+  },
+  {
+   "palabra": "one",
+   "inicio": 13.229,
+   "dur": 0.18
+  },
+  {
+   "palabra": "man",
+   "inicio": 13.409,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 13.729,
+   "dur": 0.3
+  },
+  {
+   "palabra": "still",
+   "inicio": 14.029,
+   "dur": 0.22
+  },
+  {
+   "palabra": "alive",
+   "inicio": 14.249,
+   "dur": 0.3
+  },
+  {
+   "palabra": "inside",
+   "inicio": 14.549,
+   "dur": 0.36
+  },
+  {
+   "palabra": "it.",
+   "inicio": 14.909,
+   "dur": 0.22
+  },
+  {
+   "palabra": "He",
+   "inicio": 15.653,
+   "dur": 0.14
+  },
+  {
+   "palabra": "has",
+   "inicio": 15.793,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.993,
+   "dur": 0.1
+  },
+  {
+   "palabra": "small",
+   "inicio": 16.093,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pocket",
+   "inicio": 16.353,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.713,
+   "dur": 0.18
+  },
+  {
+   "palabra": "air,",
+   "inicio": 16.893,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cold",
+   "inicio": 17.513,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sea",
+   "inicio": 17.773,
+   "dur": 0.24
+  },
+  {
+   "palabra": "water",
+   "inicio": 18.013,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up",
+   "inicio": 18.293,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.493,
+   "dur": 0.14
+  },
+  {
+   "palabra": "his",
+   "inicio": 18.633,
+   "dur": 0.14
+  },
+  {
+   "palabra": "chest,",
+   "inicio": 18.773,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.453,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.633,
+   "dur": 0.22
+  },
+  {
+   "palabra": "idea",
+   "inicio": 19.853,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 20.173,
+   "dur": 0.18
+  },
+  {
+   "palabra": "anyone",
+   "inicio": 20.353,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.633,
+   "dur": 0.22
+  },
+  {
+   "palabra": "coming.",
+   "inicio": 20.853,
+   "dur": 0.24
+  },
+  {
+   "palabra": "He",
+   "inicio": 21.825,
+   "dur": 0.14
+  },
+  {
+   "palabra": "would",
+   "inicio": 21.966,
+   "dur": 0.14
+  },
+  {
+   "palabra": "stay",
+   "inicio": 22.106,
+   "dur": 0.24
+  },
+  {
+   "palabra": "down",
+   "inicio": 22.345,
+   "dur": 0.24
+  },
+  {
+   "palabra": "there",
+   "inicio": 22.586,
+   "dur": 0.14
+  },
+  {
+   "palabra": "for",
+   "inicio": 22.725,
+   "dur": 0.14
+  },
+  {
+   "palabra": "almost",
+   "inicio": 22.865,
+   "dur": 0.28
+  },
+  {
+   "palabra": "three",
+   "inicio": 23.146,
+   "dur": 0.32
+  },
+  {
+   "palabra": "days.",
+   "inicio": 23.466,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 24.811,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 25.869,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 26.109,
+   "dur": 0.28
+  }
+ ]
+}
