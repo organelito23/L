@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The other runners are gone. He has half a bottle of water, and the biggest desert on Earth all around him. He won't see another human being for nine days. Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you got lost in the Sahara? One man lived through exactly that.",
+ "lineas": [
+  {
+   "texto": "The other runners are gone.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.146
+  },
+  {
+   "texto": "He has half a bottle of water, and the biggest desert on Earth all around him.",
+   "parrafo": 0,
+   "t0": 2.596,
+   "dur": 4.034
+  },
+  {
+   "texto": "He won't see another human being for nine days.",
+   "parrafo": 0,
+   "t0": 7.08,
+   "dur": 2.776
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 10.306,
+   "dur": 0.745
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 11.501,
+   "dur": 0.619
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 1,
+   "t0": 12.57,
+   "dur": 5.021
+  },
+  {
+   "texto": "Today's question: what would happen if you got lost in the Sahara?",
+   "parrafo": 1,
+   "t0": 18.041,
+   "dur": 3.581
+  },
+  {
+   "texto": "One man lived through exactly that.",
+   "parrafo": 1,
+   "t0": 22.122,
+   "dur": 2.095
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "other",
+   "inicio": 0.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "runners",
+   "inicio": 0.44,
+   "dur": 0.4
+  },
+  {
+   "palabra": "are",
+   "inicio": 0.84,
+   "dur": 0.38
+  },
+  {
+   "palabra": "gone.",
+   "inicio": 1.22,
+   "dur": 0.42
+  },
+  {
+   "palabra": "He",
+   "inicio": 2.596,
+   "dur": 0.2
+  },
+  {
+   "palabra": "has",
+   "inicio": 2.796,
+   "dur": 0.28
+  },
+  {
+   "palabra": "half",
+   "inicio": 3.076,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.336,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bottle",
+   "inicio": 3.476,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.656,
+   "dur": 0.22
+  },
+  {
+   "palabra": "water,",
+   "inicio": 3.876,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.296,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.396,
+   "dur": 0.12
+  },
+  {
+   "palabra": "biggest",
+   "inicio": 4.516,
+   "dur": 0.32
+  },
+  {
+   "palabra": "desert",
+   "inicio": 4.836,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.196,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Earth",
+   "inicio": 5.436,
+   "dur": 0.2
+  },
+  {
+   "palabra": "all",
+   "inicio": 5.636,
+   "dur": 0.32
+  },
+  {
+   "palabra": "around",
+   "inicio": 5.956,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him.",
+   "inicio": 6.236,
+   "dur": 0.24
+  },
+  {
+   "palabra": "He",
+   "inicio": 7.08,
+   "dur": 0.2
+  },
+  {
+   "palabra": "won't",
+   "inicio": 7.28,
+   "dur": 0.3
+  },
+  {
+   "palabra": "see",
+   "inicio": 7.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "another",
+   "inicio": 7.74,
+   "dur": 0.3
+  },
+  {
+   "palabra": "human",
+   "inicio": 8.04,
+   "dur": 0.38
+  },
+  {
+   "palabra": "being",
+   "inicio": 8.42,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.7,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nine",
+   "inicio": 8.94,
+   "dur": 0.22
+  },
+  {
+   "palabra": "days.",
+   "inicio": 9.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 10.306,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 11.501,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 11.701,
+   "dur": 0.3
+  },
+  {
+   "palabra": "On",
+   "inicio": 12.57,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 12.79,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 13.03,
+   "dur": 0.44
+  },
+  {
+   "palabra": "we",
+   "inicio": 13.75,
+   "dur": 0.22
+  },
+  {
+   "palabra": "put",
+   "inicio": 13.97,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 14.23,
+   "dur": 0.14
+  },
+  {
+   "palabra": "into",
+   "inicio": 14.37,
+   "dur": 0.22
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 14.59,
+   "dur": 0.6
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 15.19,
+   "dur": 0.82
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.21,
+   "dur": 0.16
+  },
+  {
+   "palabra": "see",
+   "inicio": 16.37,
+   "dur": 0.2
+  },
+  {
+   "palabra": "if",
+   "inicio": 16.57,
+   "dur": 0.14
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 16.71,
+   "dur": 0.14
+  },
+  {
+   "palabra": "make",
+   "inicio": 16.85,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.03,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 17.15,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 18.041,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 18.441,
+   "dur": 0.36
+  },
+  {
+   "palabra": "what",
+   "inicio": 19.221,
+   "dur": 0.26
+  },
+  {
+   "palabra": "would",
+   "inicio": 19.481,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happen",
+   "inicio": 19.661,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 19.961,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 20.181,
+   "dur": 0.08
+  },
+  {
+   "palabra": "got",
+   "inicio": 20.261,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lost",
+   "inicio": 20.481,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 20.741,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.941,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Sahara?",
+   "inicio": 21.041,
+   "dur": 0.44
+  },
+  {
+   "palabra": "One",
+   "inicio": 22.122,
+   "dur": 0.26
+  },
+  {
+   "palabra": "man",
+   "inicio": 22.382,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lived",
+   "inicio": 22.602,
+   "dur": 0.26
+  },
+  {
+   "palabra": "through",
+   "inicio": 22.862,
+   "dur": 0.26
+  },
+  {
+   "palabra": "exactly",
+   "inicio": 23.122,
+   "dur": 0.44
+  },
+  {
+   "palabra": "that.",
+   "inicio": 23.562,
+   "dur": 0.42
+  }
+ ]
+}
