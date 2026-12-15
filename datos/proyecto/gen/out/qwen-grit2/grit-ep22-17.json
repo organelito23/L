@@ -1,0 +1,567 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He was wrapped in bandages for years, and he lost the hearing in his left ear. He went back to designing ships for Mitsubishi, and he had two daughters. For a long time, he didn't talk about what happened to him. In two thousand nine, at the age of ninety three, the Japanese government officially recognized him as a survivor of both bombs. He's the only person who ever got that recognition. In his last years, he spoke out, asking the world to get rid of nuclear weapons. He died in Nagasaki in January two thousand ten. Let's look at the scoreboard.",
+ "lineas": [
+  {
+   "texto": "He was wrapped in bandages for years, and he lost the hearing in his left ear.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.092
+  },
+  {
+   "texto": "He went back to designing ships for Mitsubishi, and he had two daughters.",
+   "parrafo": 0,
+   "t0": 4.542,
+   "dur": 4.165
+  },
+  {
+   "texto": "For a long time, he didn't talk about what happened to him.",
+   "parrafo": 0,
+   "t0": 9.157,
+   "dur": 3.128
+  },
+  {
+   "texto": "In two thousand nine, at the age of ninety three, the Japanese government officially recognized him as a survivor of both bombs.",
+   "parrafo": 0,
+   "t0": 12.736,
+   "dur": 6.216
+  },
+  {
+   "texto": "He's the only person who ever got that recognition.",
+   "parrafo": 0,
+   "t0": 19.402,
+   "dur": 2.903
+  },
+  {
+   "texto": "In his last years, he spoke out, asking the world to get rid of nuclear weapons.",
+   "parrafo": 0,
+   "t0": 22.755,
+   "dur": 4.454
+  },
+  {
+   "texto": "He died in Nagasaki in January two thousand ten.",
+   "parrafo": 0,
+   "t0": 27.659,
+   "dur": 3.811
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 31.919,
+   "dur": 1.45
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.14,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wrapped",
+   "inicio": 0.28,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 0.56,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bandages",
+   "inicio": 0.74,
+   "dur": 0.46
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "years,",
+   "inicio": 1.46,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "he",
+   "inicio": 2.32,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lost",
+   "inicio": 2.42,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.68,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hearing",
+   "inicio": 2.88,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.14,
+   "dur": 0.18
+  },
+  {
+   "palabra": "his",
+   "inicio": 3.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "left",
+   "inicio": 3.44,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ear.",
+   "inicio": 3.7,
+   "dur": 0.22
+  },
+  {
+   "palabra": "He",
+   "inicio": 4.542,
+   "dur": 0.16
+  },
+  {
+   "palabra": "went",
+   "inicio": 4.702,
+   "dur": 0.22
+  },
+  {
+   "palabra": "back",
+   "inicio": 4.922,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.202,
+   "dur": 0.18
+  },
+  {
+   "palabra": "designing",
+   "inicio": 5.382,
+   "dur": 0.38
+  },
+  {
+   "palabra": "ships",
+   "inicio": 5.762,
+   "dur": 0.38
+  },
+  {
+   "palabra": "for",
+   "inicio": 6.142,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Mitsubishi,",
+   "inicio": 6.362,
+   "dur": 0.64
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.282,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 7.502,
+   "dur": 0.1
+  },
+  {
+   "palabra": "had",
+   "inicio": 7.602,
+   "dur": 0.18
+  },
+  {
+   "palabra": "two",
+   "inicio": 7.782,
+   "dur": 0.22
+  },
+  {
+   "palabra": "daughters.",
+   "inicio": 8.002,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.157,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.317,
+   "dur": 0.16
+  },
+  {
+   "palabra": "long",
+   "inicio": 9.477,
+   "dur": 0.22
+  },
+  {
+   "palabra": "time,",
+   "inicio": 9.697,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he",
+   "inicio": 10.257,
+   "dur": 0.18
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 10.437,
+   "dur": 0.26
+  },
+  {
+   "palabra": "talk",
+   "inicio": 10.697,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 10.917,
+   "dur": 0.24
+  },
+  {
+   "palabra": "what",
+   "inicio": 11.157,
+   "dur": 0.22
+  },
+  {
+   "palabra": "happened",
+   "inicio": 11.377,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.677,
+   "dur": 0.3
+  },
+  {
+   "palabra": "him.",
+   "inicio": 11.977,
+   "dur": 0.16
+  },
+  {
+   "palabra": "In",
+   "inicio": 12.736,
+   "dur": 0.16
+  },
+  {
+   "palabra": "two",
+   "inicio": 12.896,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 13.096,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nine,",
+   "inicio": 13.356,
+   "dur": 0.28
+  },
+  {
+   "palabra": "at",
+   "inicio": 13.796,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.796,
+   "dur": 0.12
+  },
+  {
+   "palabra": "age",
+   "inicio": 13.916,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.156,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ninety",
+   "inicio": 14.276,
+   "dur": 0.2
+  },
+  {
+   "palabra": "three,",
+   "inicio": 14.476,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.956,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Japanese",
+   "inicio": 15.016,
+   "dur": 0.4
+  },
+  {
+   "palabra": "government",
+   "inicio": 15.416,
+   "dur": 0.42
+  },
+  {
+   "palabra": "officially",
+   "inicio": 15.836,
+   "dur": 0.52
+  },
+  {
+   "palabra": "recognized",
+   "inicio": 16.356,
+   "dur": 0.54
+  },
+  {
+   "palabra": "him",
+   "inicio": 16.896,
+   "dur": 0.24
+  },
+  {
+   "palabra": "as",
+   "inicio": 17.136,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.276,
+   "dur": 0.08
+  },
+  {
+   "palabra": "survivor",
+   "inicio": 17.356,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 17.716,
+   "dur": 0.26
+  },
+  {
+   "palabra": "both",
+   "inicio": 17.976,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bombs.",
+   "inicio": 18.156,
+   "dur": 0.36
+  },
+  {
+   "palabra": "He's",
+   "inicio": 19.402,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.702,
+   "dur": 0.12
+  },
+  {
+   "palabra": "only",
+   "inicio": 19.822,
+   "dur": 0.36
+  },
+  {
+   "palabra": "person",
+   "inicio": 20.182,
+   "dur": 0.4
+  },
+  {
+   "palabra": "who",
+   "inicio": 20.582,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ever",
+   "inicio": 20.782,
+   "dur": 0.28
+  },
+  {
+   "palabra": "got",
+   "inicio": 21.062,
+   "dur": 0.24
+  },
+  {
+   "palabra": "that",
+   "inicio": 21.302,
+   "dur": 0.18
+  },
+  {
+   "palabra": "recognition.",
+   "inicio": 21.482,
+   "dur": 0.42
+  },
+  {
+   "palabra": "In",
+   "inicio": 22.755,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 22.915,
+   "dur": 0.16
+  },
+  {
+   "palabra": "last",
+   "inicio": 23.075,
+   "dur": 0.28
+  },
+  {
+   "palabra": "years,",
+   "inicio": 23.355,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he",
+   "inicio": 23.875,
+   "dur": 0.06
+  },
+  {
+   "palabra": "spoke",
+   "inicio": 23.935,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out,",
+   "inicio": 24.215,
+   "dur": 0.32
+  },
+  {
+   "palabra": "asking",
+   "inicio": 24.735,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 24.995,
+   "dur": 0.24
+  },
+  {
+   "palabra": "world",
+   "inicio": 25.235,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 25.455,
+   "dur": 0.16
+  },
+  {
+   "palabra": "get",
+   "inicio": 25.615,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rid",
+   "inicio": 25.775,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 25.955,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nuclear",
+   "inicio": 26.075,
+   "dur": 0.3
+  },
+  {
+   "palabra": "weapons.",
+   "inicio": 26.375,
+   "dur": 0.5
+  },
+  {
+   "palabra": "He",
+   "inicio": 27.659,
+   "dur": 0.18
+  },
+  {
+   "palabra": "died",
+   "inicio": 27.839,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 28.139,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Nagasaki",
+   "inicio": 28.359,
+   "dur": 0.46
+  },
+  {
+   "palabra": "in",
+   "inicio": 28.819,
+   "dur": 0.44
+  },
+  {
+   "palabra": "January",
+   "inicio": 29.259,
+   "dur": 0.5
+  },
+  {
+   "palabra": "two",
+   "inicio": 29.759,
+   "dur": 0.38
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 30.139,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ten.",
+   "inicio": 30.499,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 31.92,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 32.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "at",
+   "inicio": 32.319,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 32.44,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 32.52,
+   "dur": 0.54
+  }
+ ]
+}
