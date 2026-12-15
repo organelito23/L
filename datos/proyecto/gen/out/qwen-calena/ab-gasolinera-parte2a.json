@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Le grité: ¡señora, bájese, hay un hombre atrás! Ella se bajó de un salto. Yo cerré las puertas con el control. Llamé a la policía y nos quedamos mirando el carro, sin parpadear. Cuando llegaron, abrieron la puerta de atrás. No había nadie. Pero en el asiento había una nota, escrita a mano: Gracias. Ella no era la que yo buscaba. Te buscaba a vos. FIN. Seguime para la próxima historia.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.5,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Le",
+   "inicio": 1.323,
+   "dur": 0.16
+  },
+  {
+   "palabra": "grité:",
+   "inicio": 1.483,
+   "dur": 0.34
+  },
+  {
+   "palabra": "¡señora,",
+   "inicio": 2.383,
+   "dur": 0.48
+  },
+  {
+   "palabra": "bájese,",
+   "inicio": 3.183,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hay",
+   "inicio": 4.083,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.363,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hombre",
+   "inicio": 4.483,
+   "dur": 0.2
+  },
+  {
+   "palabra": "atrás!",
+   "inicio": 4.683,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Ella",
+   "inicio": 5.684,
+   "dur": 0.56
+  },
+  {
+   "palabra": "se",
+   "inicio": 6.244,
+   "dur": 0.2
+  },
+  {
+   "palabra": "bajó",
+   "inicio": 6.444,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.824,
+   "dur": 0.08
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.904,
+   "dur": 0.12
+  },
+  {
+   "palabra": "salto.",
+   "inicio": 7.024,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Yo",
+   "inicio": 8.046,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cerré",
+   "inicio": 8.246,
+   "dur": 0.36
+  },
+  {
+   "palabra": "las",
+   "inicio": 8.606,
+   "dur": 0.14
+  },
+  {
+   "palabra": "puertas",
+   "inicio": 8.746,
+   "dur": 0.36
+  },
+  {
+   "palabra": "con",
+   "inicio": 9.106,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.306,
+   "dur": 0.12
+  },
+  {
+   "palabra": "control.",
+   "inicio": 9.426,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Llamé",
+   "inicio": 10.383,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.723,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.783,
+   "dur": 0.1
+  },
+  {
+   "palabra": "policía",
+   "inicio": 10.883,
+   "dur": 0.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.443,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nos",
+   "inicio": 11.623,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quedamos",
+   "inicio": 11.763,
+   "dur": 0.36
+  },
+  {
+   "palabra": "mirando",
+   "inicio": 12.123,
+   "dur": 0.42
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.543,
+   "dur": 0.12
+  },
+  {
+   "palabra": "carro,",
+   "inicio": 12.663,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sin",
+   "inicio": 13.383,
+   "dur": 0.24
+  },
+  {
+   "palabra": "parpadear.",
+   "inicio": 13.623,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 14.737,
+   "dur": 0.18
+  },
+  {
+   "palabra": "llegaron,",
+   "inicio": 14.917,
+   "dur": 0.54
+  },
+  {
+   "palabra": "abrieron",
+   "inicio": 15.817,
+   "dur": 0.56
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.377,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 16.497,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.757,
+   "dur": 0.18
+  },
+  {
+   "palabra": "atrás.",
+   "inicio": 16.937,
+   "dur": 0.22
+  },
+  {
+   "palabra": "No",
+   "inicio": 17.949,
+   "dur": 0.14
+  },
+  {
+   "palabra": "había",
+   "inicio": 18.089,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 18.269,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 19.27,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.45,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.57,
+   "dur": 0.12
+  },
+  {
+   "palabra": "asiento",
+   "inicio": 19.69,
+   "dur": 0.38
+  },
+  {
+   "palabra": "había",
+   "inicio": 20.07,
+   "dur": 0.26
+  },
+  {
+   "palabra": "una",
+   "inicio": 20.33,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nota,",
+   "inicio": 20.53,
+   "dur": 0.3
+  },
+  {
+   "palabra": "escrita",
+   "inicio": 21.25,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.71,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mano:",
+   "inicio": 21.81,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Gracias.",
+   "inicio": 22.551,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Ella",
+   "inicio": 23.718,
+   "dur": 0.52
+  },
+  {
+   "palabra": "no",
+   "inicio": 24.238,
+   "dur": 0.26
+  },
+  {
+   "palabra": "era",
+   "inicio": 24.498,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.658,
+   "dur": 0.14
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.798,
+   "dur": 0.14
+  },
+  {
+   "palabra": "yo",
+   "inicio": 24.938,
+   "dur": 0.14
+  },
+  {
+   "palabra": "buscaba.",
+   "inicio": 25.078,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Te",
+   "inicio": 26.185,
+   "dur": 0.1
+  },
+  {
+   "palabra": "buscaba",
+   "inicio": 26.285,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.705,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vos.",
+   "inicio": 26.845,
+   "dur": 0.1
+  },
+  {
+   "palabra": "FIN.",
+   "inicio": 27.709,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Seguime",
+   "inicio": 28.693,
+   "dur": 0.42
+  },
+  {
+   "palabra": "para",
+   "inicio": 29.113,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.293,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 29.413,
+   "dur": 0.26
+  },
+  {
+   "palabra": "historia.",
+   "inicio": 29.673,
+   "dur": 0.34
+  }
+ ]
+}
