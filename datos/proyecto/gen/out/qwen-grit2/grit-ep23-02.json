@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you got pulled out of a plane window, five kilometers up? Captain Tim Lancaster spent twenty minutes like that. So we know what it does to a human body. We'll go step by step. The bang.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.608
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.058,
+   "dur": 0.631
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 2.138,
+   "dur": 5.073
+  },
+  {
+   "texto": "Today's question: what would happen if you got pulled out of a plane window, five kilometers up?",
+   "parrafo": 0,
+   "t0": 7.661,
+   "dur": 5.504
+  },
+  {
+   "texto": "Captain Tim Lancaster spent twenty minutes like that.",
+   "parrafo": 0,
+   "t0": 13.665,
+   "dur": 3.021
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 17.136,
+   "dur": 2.459
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 20.045,
+   "dur": 1.237
+  },
+  {
+   "texto": "The bang.",
+   "parrafo": 0,
+   "t0": 21.732,
+   "dur": 0.675
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.058,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.298,
+   "dur": 0.28
+  },
+  {
+   "palabra": "On",
+   "inicio": 2.138,
+   "dur": 0.18
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.318,
+   "dur": 0.22
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 2.538,
+   "dur": 0.5
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.338,
+   "dur": 0.24
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.578,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.818,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.938,
+   "dur": 0.18
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 4.118,
+   "dur": 0.54
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 4.658,
+   "dur": 0.8
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.698,
+   "dur": 0.28
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.978,
+   "dur": 0.24
+  },
+  {
+   "palabra": "if",
+   "inicio": 6.218,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.338,
+   "dur": 0.14
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.478,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.658,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.778,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 7.661,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 8.061,
+   "dur": 0.32
+  },
+  {
+   "palabra": "what",
+   "inicio": 8.781,
+   "dur": 0.28
+  },
+  {
+   "palabra": "would",
+   "inicio": 9.061,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happen",
+   "inicio": 9.201,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.501,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 9.761,
+   "dur": 0.12
+  },
+  {
+   "palabra": "got",
+   "inicio": 9.881,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 10.061,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out",
+   "inicio": 10.301,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.501,
+   "dur": 0.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.581,
+   "dur": 0.08
+  },
+  {
+   "palabra": "plane",
+   "inicio": 10.661,
+   "dur": 0.24
+  },
+  {
+   "palabra": "window,",
+   "inicio": 10.901,
+   "dur": 0.44
+  },
+  {
+   "palabra": "five",
+   "inicio": 11.681,
+   "dur": 0.38
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 12.061,
+   "dur": 0.48
+  },
+  {
+   "palabra": "up?",
+   "inicio": 12.541,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Captain",
+   "inicio": 13.665,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Tim",
+   "inicio": 14.005,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Lancaster",
+   "inicio": 14.325,
+   "dur": 0.6
+  },
+  {
+   "palabra": "spent",
+   "inicio": 14.925,
+   "dur": 0.24
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 15.165,
+   "dur": 0.42
+  },
+  {
+   "palabra": "minutes",
+   "inicio": 15.585,
+   "dur": 0.4
+  },
+  {
+   "palabra": "like",
+   "inicio": 15.985,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that.",
+   "inicio": 16.325,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So",
+   "inicio": 17.136,
+   "dur": 0.34
+  },
+  {
+   "palabra": "we",
+   "inicio": 17.476,
+   "dur": 0.2
+  },
+  {
+   "palabra": "know",
+   "inicio": 17.676,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 17.876,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 18.056,
+   "dur": 0.1
+  },
+  {
+   "palabra": "does",
+   "inicio": 18.156,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.416,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.616,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 18.736,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body.",
+   "inicio": 18.956,
+   "dur": 0.4
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 20.045,
+   "dur": 0.2
+  },
+  {
+   "palabra": "go",
+   "inicio": 20.245,
+   "dur": 0.1
+  },
+  {
+   "palabra": "step",
+   "inicio": 20.345,
+   "dur": 0.24
+  },
+  {
+   "palabra": "by",
+   "inicio": 20.585,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 20.785,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 21.732,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bang.",
+   "inicio": 21.872,
+   "dur": 0.24
+  }
+ ]
+}
