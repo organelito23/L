@@ -1,0 +1,502 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The rescuers sent down a narrow capsule, called the Fénix. It was only fifty four centimeters wide. About as wide as your shoulders. Each man stood inside it, alone, and was pulled up through more than six hundred meters of rock. Each ride took less than twenty minutes. The first man out was Florencio Ávalos, just after midnight. The men wore dark glasses, to protect their eyes from the light after so long in the dark. One by one, all thirty three came up, in less than a day.",
+ "lineas": [
+  {
+   "texto": "The rescuers sent down a narrow capsule, called the Fénix.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.848
+  },
+  {
+   "texto": "It was only fifty four centimeters wide.",
+   "parrafo": 0,
+   "t0": 4.298,
+   "dur": 2.494
+  },
+  {
+   "texto": "About as wide as your shoulders.",
+   "parrafo": 0,
+   "t0": 7.242,
+   "dur": 1.858
+  },
+  {
+   "texto": "Each man stood inside it, alone, and was pulled up through more than six hundred meters of rock.",
+   "parrafo": 0,
+   "t0": 9.55,
+   "dur": 5.864
+  },
+  {
+   "texto": "Each ride took less than twenty minutes.",
+   "parrafo": 0,
+   "t0": 15.863,
+   "dur": 2.589
+  },
+  {
+   "texto": "The first man out was Florencio Ávalos, just after midnight.",
+   "parrafo": 0,
+   "t0": 18.903,
+   "dur": 3.688
+  },
+  {
+   "texto": "The men wore dark glasses, to protect their eyes from the light after so long in the dark.",
+   "parrafo": 0,
+   "t0": 23.04,
+   "dur": 5.646
+  },
+  {
+   "texto": "One by one, all thirty three came up, in less than a day.",
+   "parrafo": 0,
+   "t0": 29.136,
+   "dur": 3.845
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rescuers",
+   "inicio": 0.12,
+   "dur": 0.66
+  },
+  {
+   "palabra": "sent",
+   "inicio": 0.78,
+   "dur": 0.3
+  },
+  {
+   "palabra": "down",
+   "inicio": 1.08,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.36,
+   "dur": 0.18
+  },
+  {
+   "palabra": "narrow",
+   "inicio": 1.54,
+   "dur": 0.3
+  },
+  {
+   "palabra": "capsule,",
+   "inicio": 1.84,
+   "dur": 0.54
+  },
+  {
+   "palabra": "called",
+   "inicio": 2.58,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.82,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Fénix.",
+   "inicio": 3.0,
+   "dur": 0.5
+  },
+  {
+   "palabra": "It",
+   "inicio": 4.298,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 4.458,
+   "dur": 0.16
+  },
+  {
+   "palabra": "only",
+   "inicio": 4.618,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 4.858,
+   "dur": 0.34
+  },
+  {
+   "palabra": "four",
+   "inicio": 5.198,
+   "dur": 0.3
+  },
+  {
+   "palabra": "centimeters",
+   "inicio": 5.498,
+   "dur": 0.36
+  },
+  {
+   "palabra": "wide.",
+   "inicio": 5.858,
+   "dur": 0.6
+  },
+  {
+   "palabra": "About",
+   "inicio": 7.242,
+   "dur": 0.22
+  },
+  {
+   "palabra": "as",
+   "inicio": 7.462,
+   "dur": 0.3
+  },
+  {
+   "palabra": "wide",
+   "inicio": 7.762,
+   "dur": 0.22
+  },
+  {
+   "palabra": "as",
+   "inicio": 7.982,
+   "dur": 0.2
+  },
+  {
+   "palabra": "your",
+   "inicio": 8.182,
+   "dur": 0.12
+  },
+  {
+   "palabra": "shoulders.",
+   "inicio": 8.302,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Each",
+   "inicio": 9.55,
+   "dur": 0.3
+  },
+  {
+   "palabra": "man",
+   "inicio": 9.85,
+   "dur": 0.4
+  },
+  {
+   "palabra": "stood",
+   "inicio": 10.25,
+   "dur": 0.32
+  },
+  {
+   "palabra": "inside",
+   "inicio": 10.57,
+   "dur": 0.42
+  },
+  {
+   "palabra": "it,",
+   "inicio": 10.99,
+   "dur": 0.26
+  },
+  {
+   "palabra": "alone,",
+   "inicio": 11.35,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.15,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 12.31,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 12.47,
+   "dur": 0.32
+  },
+  {
+   "palabra": "up",
+   "inicio": 12.79,
+   "dur": 0.22
+  },
+  {
+   "palabra": "through",
+   "inicio": 13.01,
+   "dur": 0.22
+  },
+  {
+   "palabra": "more",
+   "inicio": 13.23,
+   "dur": 0.2
+  },
+  {
+   "palabra": "than",
+   "inicio": 13.43,
+   "dur": 0.2
+  },
+  {
+   "palabra": "six",
+   "inicio": 13.63,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 13.97,
+   "dur": 0.36
+  },
+  {
+   "palabra": "meters",
+   "inicio": 14.33,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.61,
+   "dur": 0.28
+  },
+  {
+   "palabra": "rock.",
+   "inicio": 14.89,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Each",
+   "inicio": 15.863,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ride",
+   "inicio": 16.143,
+   "dur": 0.4
+  },
+  {
+   "palabra": "took",
+   "inicio": 16.543,
+   "dur": 0.24
+  },
+  {
+   "palabra": "less",
+   "inicio": 16.783,
+   "dur": 0.26
+  },
+  {
+   "palabra": "than",
+   "inicio": 17.043,
+   "dur": 0.28
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 17.323,
+   "dur": 0.4
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 17.723,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.903,
+   "dur": 0.12
+  },
+  {
+   "palabra": "first",
+   "inicio": 19.023,
+   "dur": 0.24
+  },
+  {
+   "palabra": "man",
+   "inicio": 19.263,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out",
+   "inicio": 19.543,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 19.723,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Florencio",
+   "inicio": 19.923,
+   "dur": 0.64
+  },
+  {
+   "palabra": "Ávalos,",
+   "inicio": 20.563,
+   "dur": 0.6
+  },
+  {
+   "palabra": "just",
+   "inicio": 21.323,
+   "dur": 0.28
+  },
+  {
+   "palabra": "after",
+   "inicio": 21.603,
+   "dur": 0.4
+  },
+  {
+   "palabra": "midnight.",
+   "inicio": 22.003,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 23.04,
+   "dur": 0.14
+  },
+  {
+   "palabra": "men",
+   "inicio": 23.18,
+   "dur": 0.28
+  },
+  {
+   "palabra": "wore",
+   "inicio": 23.46,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dark",
+   "inicio": 23.72,
+   "dur": 0.34
+  },
+  {
+   "palabra": "glasses,",
+   "inicio": 24.06,
+   "dur": 0.58
+  },
+  {
+   "palabra": "to",
+   "inicio": 24.98,
+   "dur": 0.16
+  },
+  {
+   "palabra": "protect",
+   "inicio": 25.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "their",
+   "inicio": 25.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "eyes",
+   "inicio": 25.68,
+   "dur": 0.28
+  },
+  {
+   "palabra": "from",
+   "inicio": 25.96,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 26.18,
+   "dur": 0.16
+  },
+  {
+   "palabra": "light",
+   "inicio": 26.34,
+   "dur": 0.3
+  },
+  {
+   "palabra": "after",
+   "inicio": 26.64,
+   "dur": 0.56
+  },
+  {
+   "palabra": "so",
+   "inicio": 27.2,
+   "dur": 0.34
+  },
+  {
+   "palabra": "long",
+   "inicio": 27.54,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 27.86,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 28.04,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dark.",
+   "inicio": 28.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "One",
+   "inicio": 29.136,
+   "dur": 0.22
+  },
+  {
+   "palabra": "by",
+   "inicio": 29.356,
+   "dur": 0.28
+  },
+  {
+   "palabra": "one,",
+   "inicio": 29.636,
+   "dur": 0.36
+  },
+  {
+   "palabra": "all",
+   "inicio": 30.256,
+   "dur": 0.18
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 30.436,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three",
+   "inicio": 30.776,
+   "dur": 0.3
+  },
+  {
+   "palabra": "came",
+   "inicio": 31.076,
+   "dur": 0.32
+  },
+  {
+   "palabra": "up,",
+   "inicio": 31.396,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 31.856,
+   "dur": 0.12
+  },
+  {
+   "palabra": "less",
+   "inicio": 31.976,
+   "dur": 0.2
+  },
+  {
+   "palabra": "than",
+   "inicio": 32.176,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 32.436,
+   "dur": 0.1
+  },
+  {
+   "palabra": "day.",
+   "inicio": 32.536,
+   "dur": 0.24
+  }
+ ]
+}
