@@ -1,0 +1,447 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The cloud. At seven fifty two in the morning, the mountain exploded. A cloud of hot gas, ash and rocks raced down the slope, faster than a hundred and sixty kilometers an hour. It hit the city in less than a minute. It was hundreds of degrees Celsius. It knocked down walls and threw stone statues across the streets. It set the ships in the harbor on fire. Most people died in seconds, from breathing the burning air.",
+ "lineas": [
+  {
+   "texto": "The cloud.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.777
+  },
+  {
+   "texto": "At seven fifty two in the morning, the mountain exploded.",
+   "parrafo": 0,
+   "t0": 1.227,
+   "dur": 4.232
+  },
+  {
+   "texto": "A cloud of hot gas, ash and rocks raced down the slope, faster than a hundred and sixty kilometers an hour.",
+   "parrafo": 0,
+   "t0": 5.909,
+   "dur": 6.49
+  },
+  {
+   "texto": "It hit the city in less than a minute.",
+   "parrafo": 0,
+   "t0": 12.849,
+   "dur": 1.683
+  },
+  {
+   "texto": "It was hundreds of degrees Celsius.",
+   "parrafo": 0,
+   "t0": 14.982,
+   "dur": 2.297
+  },
+  {
+   "texto": "It knocked down walls and threw stone statues across the streets.",
+   "parrafo": 0,
+   "t0": 17.729,
+   "dur": 3.818
+  },
+  {
+   "texto": "It set the ships in the harbor on fire.",
+   "parrafo": 0,
+   "t0": 21.997,
+   "dur": 2.436
+  },
+  {
+   "texto": "Most people died in seconds, from breathing the burning air.",
+   "parrafo": 0,
+   "t0": 24.883,
+   "dur": 2.98
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cloud.",
+   "inicio": 0.14,
+   "dur": 0.32
+  },
+  {
+   "palabra": "At",
+   "inicio": 1.227,
+   "dur": 0.22
+  },
+  {
+   "palabra": "seven",
+   "inicio": 1.447,
+   "dur": 0.38
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 1.827,
+   "dur": 0.4
+  },
+  {
+   "palabra": "two",
+   "inicio": 2.227,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.467,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.627,
+   "dur": 0.08
+  },
+  {
+   "palabra": "morning,",
+   "inicio": 2.707,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.427,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mountain",
+   "inicio": 3.527,
+   "dur": 0.5
+  },
+  {
+   "palabra": "exploded.",
+   "inicio": 4.027,
+   "dur": 0.66
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.909,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cloud",
+   "inicio": 6.029,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.369,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hot",
+   "inicio": 6.509,
+   "dur": 0.3
+  },
+  {
+   "palabra": "gas,",
+   "inicio": 6.809,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ash",
+   "inicio": 7.329,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.589,
+   "dur": 0.24
+  },
+  {
+   "palabra": "rocks",
+   "inicio": 7.829,
+   "dur": 0.3
+  },
+  {
+   "palabra": "raced",
+   "inicio": 8.129,
+   "dur": 0.5
+  },
+  {
+   "palabra": "down",
+   "inicio": 8.629,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.849,
+   "dur": 0.16
+  },
+  {
+   "palabra": "slope,",
+   "inicio": 9.009,
+   "dur": 0.32
+  },
+  {
+   "palabra": "faster",
+   "inicio": 9.549,
+   "dur": 0.44
+  },
+  {
+   "palabra": "than",
+   "inicio": 9.989,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.249,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 10.389,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.629,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 10.829,
+   "dur": 0.24
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 11.069,
+   "dur": 0.52
+  },
+  {
+   "palabra": "an",
+   "inicio": 11.589,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 11.869,
+   "dur": 0.24
+  },
+  {
+   "palabra": "It",
+   "inicio": 12.849,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hit",
+   "inicio": 13.009,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.209,
+   "dur": 0.16
+  },
+  {
+   "palabra": "city",
+   "inicio": 13.369,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.609,
+   "dur": 0.14
+  },
+  {
+   "palabra": "less",
+   "inicio": 13.749,
+   "dur": 0.16
+  },
+  {
+   "palabra": "than",
+   "inicio": 13.909,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.089,
+   "dur": 0.1
+  },
+  {
+   "palabra": "minute.",
+   "inicio": 14.189,
+   "dur": 0.18
+  },
+  {
+   "palabra": "It",
+   "inicio": 14.982,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 15.142,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hundreds",
+   "inicio": 15.342,
+   "dur": 0.5
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.842,
+   "dur": 0.2
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 16.042,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Celsius.",
+   "inicio": 16.342,
+   "dur": 0.36
+  },
+  {
+   "palabra": "It",
+   "inicio": 17.729,
+   "dur": 0.16
+  },
+  {
+   "palabra": "knocked",
+   "inicio": 17.889,
+   "dur": 0.3
+  },
+  {
+   "palabra": "down",
+   "inicio": 18.189,
+   "dur": 0.28
+  },
+  {
+   "palabra": "walls",
+   "inicio": 18.469,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 18.829,
+   "dur": 0.28
+  },
+  {
+   "palabra": "threw",
+   "inicio": 19.109,
+   "dur": 0.24
+  },
+  {
+   "palabra": "stone",
+   "inicio": 19.349,
+   "dur": 0.42
+  },
+  {
+   "palabra": "statues",
+   "inicio": 19.769,
+   "dur": 0.5
+  },
+  {
+   "palabra": "across",
+   "inicio": 20.269,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.569,
+   "dur": 0.28
+  },
+  {
+   "palabra": "streets.",
+   "inicio": 20.849,
+   "dur": 0.2
+  },
+  {
+   "palabra": "It",
+   "inicio": 21.996,
+   "dur": 0.14
+  },
+  {
+   "palabra": "set",
+   "inicio": 22.136,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.437,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ships",
+   "inicio": 22.676,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 22.917,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.117,
+   "dur": 0.12
+  },
+  {
+   "palabra": "harbor",
+   "inicio": 23.236,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 23.496,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fire.",
+   "inicio": 23.716,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Most",
+   "inicio": 24.883,
+   "dur": 0.28
+  },
+  {
+   "palabra": "people",
+   "inicio": 25.163,
+   "dur": 0.32
+  },
+  {
+   "palabra": "died",
+   "inicio": 25.483,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 25.763,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seconds,",
+   "inicio": 25.943,
+   "dur": 0.34
+  },
+  {
+   "palabra": "from",
+   "inicio": 26.283,
+   "dur": 0.3
+  },
+  {
+   "palabra": "breathing",
+   "inicio": 26.583,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 26.923,
+   "dur": 0.18
+  },
+  {
+   "palabra": "burning",
+   "inicio": 27.103,
+   "dur": 0.24
+  },
+  {
+   "palabra": "air.",
+   "inicio": 27.343,
+   "dur": 0.3
+  }
+ ]
+}
