@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Right then, a tour boat, the Maid of the Mist, was close by. The crew spotted a small orange shape bobbing in the water. Captain Clifford Keech turned the boat toward him. They threw him a life ring. Roger missed it. They threw again. He missed it again. On the third try, he got it, and they pulled him on board.",
+ "lineas": [
+  {
+   "texto": "Right then, a tour boat, the Maid of the Mist, was close by.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.284
+  },
+  {
+   "texto": "The crew spotted a small orange shape bobbing in the water.",
+   "parrafo": 0,
+   "t0": 4.734,
+   "dur": 3.578
+  },
+  {
+   "texto": "Captain Clifford Keech turned the boat toward him.",
+   "parrafo": 0,
+   "t0": 8.762,
+   "dur": 2.461
+  },
+  {
+   "texto": "They threw him a life ring.",
+   "parrafo": 0,
+   "t0": 11.672,
+   "dur": 1.397
+  },
+  {
+   "texto": "Roger missed it.",
+   "parrafo": 0,
+   "t0": 13.519,
+   "dur": 0.953
+  },
+  {
+   "texto": "They threw again.",
+   "parrafo": 0,
+   "t0": 14.922,
+   "dur": 0.975
+  },
+  {
+   "texto": "He missed it again.",
+   "parrafo": 0,
+   "t0": 16.347,
+   "dur": 1.154
+  },
+  {
+   "texto": "On the third try, he got it, and they pulled him on board.",
+   "parrafo": 0,
+   "t0": 17.951,
+   "dur": 3.264
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Right",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "then,",
+   "inicio": 0.24,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.98,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tour",
+   "inicio": 1.04,
+   "dur": 0.24
+  },
+  {
+   "palabra": "boat,",
+   "inicio": 1.28,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.9,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Maid",
+   "inicio": 2.04,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.38,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.48,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Mist,",
+   "inicio": 2.58,
+   "dur": 0.26
+  },
+  {
+   "palabra": "was",
+   "inicio": 2.96,
+   "dur": 0.1
+  },
+  {
+   "palabra": "close",
+   "inicio": 3.06,
+   "dur": 0.3
+  },
+  {
+   "palabra": "by.",
+   "inicio": 3.36,
+   "dur": 0.42
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.734,
+   "dur": 0.12
+  },
+  {
+   "palabra": "crew",
+   "inicio": 4.854,
+   "dur": 0.28
+  },
+  {
+   "palabra": "spotted",
+   "inicio": 5.134,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.554,
+   "dur": 0.22
+  },
+  {
+   "palabra": "small",
+   "inicio": 5.774,
+   "dur": 0.26
+  },
+  {
+   "palabra": "orange",
+   "inicio": 6.034,
+   "dur": 0.46
+  },
+  {
+   "palabra": "shape",
+   "inicio": 6.494,
+   "dur": 0.42
+  },
+  {
+   "palabra": "bobbing",
+   "inicio": 6.914,
+   "dur": 0.64
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.554,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.674,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water.",
+   "inicio": 7.774,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Captain",
+   "inicio": 8.762,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Clifford",
+   "inicio": 9.102,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Keech",
+   "inicio": 9.562,
+   "dur": 0.4
+  },
+  {
+   "palabra": "turned",
+   "inicio": 9.962,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.202,
+   "dur": 0.16
+  },
+  {
+   "palabra": "boat",
+   "inicio": 10.362,
+   "dur": 0.22
+  },
+  {
+   "palabra": "toward",
+   "inicio": 10.582,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him.",
+   "inicio": 10.862,
+   "dur": 0.22
+  },
+  {
+   "palabra": "They",
+   "inicio": 11.672,
+   "dur": 0.14
+  },
+  {
+   "palabra": "threw",
+   "inicio": 11.812,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 12.072,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.252,
+   "dur": 0.1
+  },
+  {
+   "palabra": "life",
+   "inicio": 12.352,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ring.",
+   "inicio": 12.592,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Roger",
+   "inicio": 13.519,
+   "dur": 0.34
+  },
+  {
+   "palabra": "missed",
+   "inicio": 13.859,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it.",
+   "inicio": 14.199,
+   "dur": 0.18
+  },
+  {
+   "palabra": "They",
+   "inicio": 14.922,
+   "dur": 0.14
+  },
+  {
+   "palabra": "threw",
+   "inicio": 15.062,
+   "dur": 0.24
+  },
+  {
+   "palabra": "again.",
+   "inicio": 15.302,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 16.347,
+   "dur": 0.14
+  },
+  {
+   "palabra": "missed",
+   "inicio": 16.487,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it",
+   "inicio": 16.787,
+   "dur": 0.16
+  },
+  {
+   "palabra": "again.",
+   "inicio": 16.947,
+   "dur": 0.26
+  },
+  {
+   "palabra": "On",
+   "inicio": 17.951,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.111,
+   "dur": 0.1
+  },
+  {
+   "palabra": "third",
+   "inicio": 18.211,
+   "dur": 0.24
+  },
+  {
+   "palabra": "try,",
+   "inicio": 18.451,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he",
+   "inicio": 19.091,
+   "dur": 0.12
+  },
+  {
+   "palabra": "got",
+   "inicio": 19.211,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it,",
+   "inicio": 19.471,
+   "dur": 0.18
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.931,
+   "dur": 0.1
+  },
+  {
+   "palabra": "they",
+   "inicio": 20.031,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 20.151,
+   "dur": 0.3
+  },
+  {
+   "palabra": "him",
+   "inicio": 20.451,
+   "dur": 0.16
+  },
+  {
+   "palabra": "on",
+   "inicio": 20.611,
+   "dur": 0.14
+  },
+  {
+   "palabra": "board.",
+   "inicio": 20.751,
+   "dur": 0.22
+  }
+ ]
+}
