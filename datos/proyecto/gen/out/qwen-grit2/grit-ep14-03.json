@@ -1,0 +1,207 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So we know what it does to a human body. We'll go step by step. The sandstorm. The thirst. The shelter. The long walk. And the rescue. Here's the scoreboard.",
+ "lineas": [
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.459
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 2.909,
+   "dur": 1.237
+  },
+  {
+   "texto": "The sandstorm.",
+   "parrafo": 0,
+   "t0": 4.596,
+   "dur": 1.427
+  },
+  {
+   "texto": "The thirst.",
+   "parrafo": 0,
+   "t0": 6.473,
+   "dur": 0.768
+  },
+  {
+   "texto": "The shelter.",
+   "parrafo": 0,
+   "t0": 7.691,
+   "dur": 0.859
+  },
+  {
+   "texto": "The long walk.",
+   "parrafo": 0,
+   "t0": 9.001,
+   "dur": 1.069
+  },
+  {
+   "texto": "And the rescue.",
+   "parrafo": 0,
+   "t0": 10.52,
+   "dur": 0.937
+  },
+  {
+   "texto": "Here's the scoreboard.",
+   "parrafo": 1,
+   "t0": 11.907,
+   "dur": 1.173
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "we",
+   "inicio": 0.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "know",
+   "inicio": 0.54,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 0.74,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 0.92,
+   "dur": 0.1
+  },
+  {
+   "palabra": "does",
+   "inicio": 1.02,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.28,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.48,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 1.6,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body.",
+   "inicio": 1.82,
+   "dur": 0.4
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 2.909,
+   "dur": 0.2
+  },
+  {
+   "palabra": "go",
+   "inicio": 3.109,
+   "dur": 0.1
+  },
+  {
+   "palabra": "step",
+   "inicio": 3.209,
+   "dur": 0.24
+  },
+  {
+   "palabra": "by",
+   "inicio": 3.449,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 3.649,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.596,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sandstorm.",
+   "inicio": 4.736,
+   "dur": 0.88
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.473,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thirst.",
+   "inicio": 6.613,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.691,
+   "dur": 0.14
+  },
+  {
+   "palabra": "shelter.",
+   "inicio": 7.831,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.001,
+   "dur": 0.14
+  },
+  {
+   "palabra": "long",
+   "inicio": 9.141,
+   "dur": 0.34
+  },
+  {
+   "palabra": "walk.",
+   "inicio": 9.481,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 10.52,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.72,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 10.86,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Here's",
+   "inicio": 11.907,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.227,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 12.327,
+   "dur": 0.5
+  }
+ ]
+}
