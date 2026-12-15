@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "His name is Mauro Prosperi. He was a police officer from Italy, and a former pentathlon athlete. He was thirty nine, and very fit. He had signed up for one of the hardest races in the world, the Marathon des Sables. More than two hundred kilometers across the desert, in about a week. On day four, the longest day, he was having a great race. Stage one. The sandstorm.",
+ "lineas": [
+  {
+   "texto": "His name is Mauro Prosperi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.986
+  },
+  {
+   "texto": "He was a police officer from Italy, and a former pentathlon athlete.",
+   "parrafo": 0,
+   "t0": 2.436,
+   "dur": 4.08
+  },
+  {
+   "texto": "He was thirty nine, and very fit.",
+   "parrafo": 0,
+   "t0": 6.966,
+   "dur": 1.861
+  },
+  {
+   "texto": "He had signed up for one of the hardest races in the world, the Marathon des Sables.",
+   "parrafo": 0,
+   "t0": 9.277,
+   "dur": 5.008
+  },
+  {
+   "texto": "More than two hundred kilometers across the desert, in about a week.",
+   "parrafo": 0,
+   "t0": 14.735,
+   "dur": 3.713
+  },
+  {
+   "texto": "On day four, the longest day, he was having a great race.",
+   "parrafo": 0,
+   "t0": 18.898,
+   "dur": 3.168
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 22.516,
+   "dur": 0.848
+  },
+  {
+   "texto": "The sandstorm.",
+   "parrafo": 1,
+   "t0": 23.814,
+   "dur": 0.979
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "His",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "name",
+   "inicio": 0.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.5,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Mauro",
+   "inicio": 0.68,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Prosperi.",
+   "inicio": 1.1,
+   "dur": 0.7
+  },
+  {
+   "palabra": "He",
+   "inicio": 2.436,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 2.616,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.776,
+   "dur": 0.1
+  },
+  {
+   "palabra": "police",
+   "inicio": 2.876,
+   "dur": 0.26
+  },
+  {
+   "palabra": "officer",
+   "inicio": 3.136,
+   "dur": 0.5
+  },
+  {
+   "palabra": "from",
+   "inicio": 3.636,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Italy,",
+   "inicio": 3.836,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.456,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.556,
+   "dur": 0.14
+  },
+  {
+   "palabra": "former",
+   "inicio": 4.696,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pentathlon",
+   "inicio": 4.996,
+   "dur": 0.88
+  },
+  {
+   "palabra": "athlete.",
+   "inicio": 5.876,
+   "dur": 0.4
+  },
+  {
+   "palabra": "He",
+   "inicio": 6.966,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 7.086,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 7.226,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nine,",
+   "inicio": 7.466,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.966,
+   "dur": 0.08
+  },
+  {
+   "palabra": "very",
+   "inicio": 8.046,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fit.",
+   "inicio": 8.286,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.277,
+   "dur": 0.22
+  },
+  {
+   "palabra": "had",
+   "inicio": 9.497,
+   "dur": 0.24
+  },
+  {
+   "palabra": "signed",
+   "inicio": 9.737,
+   "dur": 0.36
+  },
+  {
+   "palabra": "up",
+   "inicio": 10.097,
+   "dur": 0.2
+  },
+  {
+   "palabra": "for",
+   "inicio": 10.297,
+   "dur": 0.18
+  },
+  {
+   "palabra": "one",
+   "inicio": 10.477,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.637,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.737,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hardest",
+   "inicio": 10.837,
+   "dur": 0.34
+  },
+  {
+   "palabra": "races",
+   "inicio": 11.177,
+   "dur": 0.48
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.657,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.857,
+   "dur": 0.1
+  },
+  {
+   "palabra": "world,",
+   "inicio": 11.957,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.657,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Marathon",
+   "inicio": 12.757,
+   "dur": 0.56
+  },
+  {
+   "palabra": "des",
+   "inicio": 13.317,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Sables.",
+   "inicio": 13.517,
+   "dur": 0.5
+  },
+  {
+   "palabra": "More",
+   "inicio": 14.735,
+   "dur": 0.26
+  },
+  {
+   "palabra": "than",
+   "inicio": 14.995,
+   "dur": 0.2
+  },
+  {
+   "palabra": "two",
+   "inicio": 15.195,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 15.455,
+   "dur": 0.22
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 15.675,
+   "dur": 0.46
+  },
+  {
+   "palabra": "across",
+   "inicio": 16.135,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.455,
+   "dur": 0.26
+  },
+  {
+   "palabra": "desert,",
+   "inicio": 16.715,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 17.135,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 17.295,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.595,
+   "dur": 0.26
+  },
+  {
+   "palabra": "week.",
+   "inicio": 17.855,
+   "dur": 0.28
+  },
+  {
+   "palabra": "On",
+   "inicio": 18.898,
+   "dur": 0.2
+  },
+  {
+   "palabra": "day",
+   "inicio": 19.098,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four,",
+   "inicio": 19.318,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.758,
+   "dur": 0.06
+  },
+  {
+   "palabra": "longest",
+   "inicio": 19.818,
+   "dur": 0.42
+  },
+  {
+   "palabra": "day,",
+   "inicio": 20.238,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he",
+   "inicio": 20.678,
+   "dur": 0.08
+  },
+  {
+   "palabra": "was",
+   "inicio": 20.758,
+   "dur": 0.14
+  },
+  {
+   "palabra": "having",
+   "inicio": 20.898,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.118,
+   "dur": 0.16
+  },
+  {
+   "palabra": "great",
+   "inicio": 21.278,
+   "dur": 0.24
+  },
+  {
+   "palabra": "race.",
+   "inicio": 21.518,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 22.516,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 22.816,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 23.814,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sandstorm.",
+   "inicio": 23.914,
+   "dur": 0.58
+  }
+ ]
+}
