@@ -1,0 +1,302 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He lit his emergency flare. But the helicopter flew right past. The next day a small plane came. He built a fire to make smoke. The plane didn't see it either. For you, the shelter is yellow. Shade, a little food, but nobody knows where you are. For me?",
+ "lineas": [
+  {
+   "texto": "He lit his emergency flare.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.861
+  },
+  {
+   "texto": "But the helicopter flew right past.",
+   "parrafo": 0,
+   "t0": 2.311,
+   "dur": 2.39
+  },
+  {
+   "texto": "The next day a small plane came.",
+   "parrafo": 0,
+   "t0": 5.151,
+   "dur": 1.98
+  },
+  {
+   "texto": "He built a fire to make smoke.",
+   "parrafo": 0,
+   "t0": 7.581,
+   "dur": 1.771
+  },
+  {
+   "texto": "The plane didn't see it either.",
+   "parrafo": 0,
+   "t0": 9.802,
+   "dur": 1.371
+  },
+  {
+   "texto": "For you, the shelter is yellow.",
+   "parrafo": 0,
+   "t0": 11.624,
+   "dur": 2.289
+  },
+  {
+   "texto": "Shade, a little food, but nobody knows where you are.",
+   "parrafo": 0,
+   "t0": 14.362,
+   "dur": 3.087
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 17.9,
+   "dur": 0.708
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lit",
+   "inicio": 0.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "his",
+   "inicio": 0.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "emergency",
+   "inicio": 0.64,
+   "dur": 0.46
+  },
+  {
+   "palabra": "flare.",
+   "inicio": 1.1,
+   "dur": 0.4
+  },
+  {
+   "palabra": "But",
+   "inicio": 2.311,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.491,
+   "dur": 0.18
+  },
+  {
+   "palabra": "helicopter",
+   "inicio": 2.671,
+   "dur": 0.44
+  },
+  {
+   "palabra": "flew",
+   "inicio": 3.111,
+   "dur": 0.5
+  },
+  {
+   "palabra": "right",
+   "inicio": 3.611,
+   "dur": 0.34
+  },
+  {
+   "palabra": "past.",
+   "inicio": 3.951,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.151,
+   "dur": 0.12
+  },
+  {
+   "palabra": "next",
+   "inicio": 5.271,
+   "dur": 0.26
+  },
+  {
+   "palabra": "day",
+   "inicio": 5.531,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.831,
+   "dur": 0.12
+  },
+  {
+   "palabra": "small",
+   "inicio": 5.951,
+   "dur": 0.26
+  },
+  {
+   "palabra": "plane",
+   "inicio": 6.211,
+   "dur": 0.3
+  },
+  {
+   "palabra": "came.",
+   "inicio": 6.511,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 7.581,
+   "dur": 0.14
+  },
+  {
+   "palabra": "built",
+   "inicio": 7.721,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.921,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fire",
+   "inicio": 8.081,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.361,
+   "dur": 0.2
+  },
+  {
+   "palabra": "make",
+   "inicio": 8.561,
+   "dur": 0.16
+  },
+  {
+   "palabra": "smoke.",
+   "inicio": 8.721,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.802,
+   "dur": 0.1
+  },
+  {
+   "palabra": "plane",
+   "inicio": 9.902,
+   "dur": 0.24
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 10.142,
+   "dur": 0.36
+  },
+  {
+   "palabra": "see",
+   "inicio": 10.502,
+   "dur": 0.14
+  },
+  {
+   "palabra": "it",
+   "inicio": 10.642,
+   "dur": 0.12
+  },
+  {
+   "palabra": "either.",
+   "inicio": 10.762,
+   "dur": 0.18
+  },
+  {
+   "palabra": "For",
+   "inicio": 11.624,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 11.824,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.524,
+   "dur": 0.14
+  },
+  {
+   "palabra": "shelter",
+   "inicio": 12.664,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.964,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 13.244,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Shade,",
+   "inicio": 14.362,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.042,
+   "dur": 0.1
+  },
+  {
+   "palabra": "little",
+   "inicio": 15.142,
+   "dur": 0.18
+  },
+  {
+   "palabra": "food,",
+   "inicio": 15.322,
+   "dur": 0.4
+  },
+  {
+   "palabra": "but",
+   "inicio": 15.862,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 15.962,
+   "dur": 0.34
+  },
+  {
+   "palabra": "knows",
+   "inicio": 16.302,
+   "dur": 0.26
+  },
+  {
+   "palabra": "where",
+   "inicio": 16.562,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 16.782,
+   "dur": 0.16
+  },
+  {
+   "palabra": "are.",
+   "inicio": 16.942,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 17.9,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 18.08,
+   "dur": 0.26
+  }
+ ]
+}
