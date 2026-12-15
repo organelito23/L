@@ -1,0 +1,367 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "September, twenty twelve. The North Sea. A diver named Chris Lemons is working on the seabed, a hundred meters down. His air, his heat, his light, and his voice all come through one cable. Then the ship above him starts to drift. The cable snaps. Now he's alone, in the dark, with just a few minutes of air on his back. Hi.",
+ "lineas": [
+  {
+   "texto": "September, twenty twelve.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.605
+  },
+  {
+   "texto": "The North Sea.",
+   "parrafo": 0,
+   "t0": 2.055,
+   "dur": 1.041
+  },
+  {
+   "texto": "A diver named Chris Lemons is working on the seabed, a hundred meters down.",
+   "parrafo": 0,
+   "t0": 3.546,
+   "dur": 4.495
+  },
+  {
+   "texto": "His air, his heat, his light, and his voice all come through one cable.",
+   "parrafo": 0,
+   "t0": 8.49,
+   "dur": 4.198
+  },
+  {
+   "texto": "Then the ship above him starts to drift.",
+   "parrafo": 0,
+   "t0": 13.138,
+   "dur": 2.197
+  },
+  {
+   "texto": "The cable snaps.",
+   "parrafo": 0,
+   "t0": 15.786,
+   "dur": 1.013
+  },
+  {
+   "texto": "Now he's alone, in the dark, with just a few minutes of air on his back.",
+   "parrafo": 0,
+   "t0": 17.249,
+   "dur": 4.442
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 22.141,
+   "dur": 0.745
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "September,",
+   "inicio": 0.0,
+   "dur": 0.44
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 0.7,
+   "dur": 0.24
+  },
+  {
+   "palabra": "twelve.",
+   "inicio": 0.94,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.055,
+   "dur": 0.1
+  },
+  {
+   "palabra": "North",
+   "inicio": 2.155,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Sea.",
+   "inicio": 2.355,
+   "dur": 0.44
+  },
+  {
+   "palabra": "A",
+   "inicio": 3.546,
+   "dur": 0.14
+  },
+  {
+   "palabra": "diver",
+   "inicio": 3.686,
+   "dur": 0.34
+  },
+  {
+   "palabra": "named",
+   "inicio": 4.026,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Chris",
+   "inicio": 4.286,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Lemons",
+   "inicio": 4.646,
+   "dur": 0.58
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.226,
+   "dur": 0.16
+  },
+  {
+   "palabra": "working",
+   "inicio": 5.386,
+   "dur": 0.28
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.666,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.866,
+   "dur": 0.12
+  },
+  {
+   "palabra": "seabed,",
+   "inicio": 5.986,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.666,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 6.806,
+   "dur": 0.3
+  },
+  {
+   "palabra": "meters",
+   "inicio": 7.106,
+   "dur": 0.26
+  },
+  {
+   "palabra": "down.",
+   "inicio": 7.366,
+   "dur": 0.48
+  },
+  {
+   "palabra": "His",
+   "inicio": 8.49,
+   "dur": 0.18
+  },
+  {
+   "palabra": "air,",
+   "inicio": 8.67,
+   "dur": 0.44
+  },
+  {
+   "palabra": "his",
+   "inicio": 9.45,
+   "dur": 0.08
+  },
+  {
+   "palabra": "heat,",
+   "inicio": 9.53,
+   "dur": 0.3
+  },
+  {
+   "palabra": "his",
+   "inicio": 10.07,
+   "dur": 0.08
+  },
+  {
+   "palabra": "light,",
+   "inicio": 10.15,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.61,
+   "dur": 0.1
+  },
+  {
+   "palabra": "his",
+   "inicio": 10.71,
+   "dur": 0.12
+  },
+  {
+   "palabra": "voice",
+   "inicio": 10.83,
+   "dur": 0.3
+  },
+  {
+   "palabra": "all",
+   "inicio": 11.13,
+   "dur": 0.32
+  },
+  {
+   "palabra": "come",
+   "inicio": 11.45,
+   "dur": 0.22
+  },
+  {
+   "palabra": "through",
+   "inicio": 11.67,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one",
+   "inicio": 11.87,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cable.",
+   "inicio": 12.11,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Then",
+   "inicio": 13.138,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.338,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ship",
+   "inicio": 13.498,
+   "dur": 0.22
+  },
+  {
+   "palabra": "above",
+   "inicio": 13.718,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 13.978,
+   "dur": 0.24
+  },
+  {
+   "palabra": "starts",
+   "inicio": 14.218,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.518,
+   "dur": 0.26
+  },
+  {
+   "palabra": "drift.",
+   "inicio": 14.778,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.786,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cable",
+   "inicio": 15.906,
+   "dur": 0.24
+  },
+  {
+   "palabra": "snaps.",
+   "inicio": 16.146,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Now",
+   "inicio": 17.249,
+   "dur": 0.3
+  },
+  {
+   "palabra": "he's",
+   "inicio": 17.549,
+   "dur": 0.32
+  },
+  {
+   "palabra": "alone,",
+   "inicio": 17.869,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 18.569,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.689,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dark,",
+   "inicio": 18.789,
+   "dur": 0.3
+  },
+  {
+   "palabra": "with",
+   "inicio": 19.369,
+   "dur": 0.26
+  },
+  {
+   "palabra": "just",
+   "inicio": 19.629,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.809,
+   "dur": 0.2
+  },
+  {
+   "palabra": "few",
+   "inicio": 20.009,
+   "dur": 0.22
+  },
+  {
+   "palabra": "minutes",
+   "inicio": 20.229,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 20.489,
+   "dur": 0.18
+  },
+  {
+   "palabra": "air",
+   "inicio": 20.669,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 20.929,
+   "dur": 0.14
+  },
+  {
+   "palabra": "his",
+   "inicio": 21.069,
+   "dur": 0.12
+  },
+  {
+   "palabra": "back.",
+   "inicio": 21.189,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 22.141,
+   "dur": 0.34
+  }
+ ]
+}
