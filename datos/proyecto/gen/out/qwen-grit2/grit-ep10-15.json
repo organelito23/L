@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Yellow. So what happened next? Anna woke up ten days later, paralyzed from the neck down. She spent weeks on a breathing machine, and about two months in intensive care. But her brain was fine. Slowly, the paralysis went away. She went back to skiing. And she went back to work as a doctor, at the same hospital that saved her.",
+ "lineas": [
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.723
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 1.173,
+   "dur": 1.208
+  },
+  {
+   "texto": "Anna woke up ten days later, paralyzed from the neck down.",
+   "parrafo": 1,
+   "t0": 2.881,
+   "dur": 3.207
+  },
+  {
+   "texto": "She spent weeks on a breathing machine, and about two months in intensive care.",
+   "parrafo": 1,
+   "t0": 6.537,
+   "dur": 4.156
+  },
+  {
+   "texto": "But her brain was fine.",
+   "parrafo": 1,
+   "t0": 11.143,
+   "dur": 1.489
+  },
+  {
+   "texto": "Slowly, the paralysis went away.",
+   "parrafo": 1,
+   "t0": 13.082,
+   "dur": 2.374
+  },
+  {
+   "texto": "She went back to skiing.",
+   "parrafo": 1,
+   "t0": 15.907,
+   "dur": 1.509
+  },
+  {
+   "texto": "And she went back to work as a doctor, at the same hospital that saved her.",
+   "parrafo": 1,
+   "t0": 17.866,
+   "dur": 4.247
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Yellow.",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "So",
+   "inicio": 1.173,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 1.373,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happened",
+   "inicio": 1.553,
+   "dur": 0.22
+  },
+  {
+   "palabra": "next?",
+   "inicio": 1.773,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Anna",
+   "inicio": 2.881,
+   "dur": 0.26
+  },
+  {
+   "palabra": "woke",
+   "inicio": 3.141,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up",
+   "inicio": 3.381,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ten",
+   "inicio": 3.581,
+   "dur": 0.26
+  },
+  {
+   "palabra": "days",
+   "inicio": 3.841,
+   "dur": 0.28
+  },
+  {
+   "palabra": "later,",
+   "inicio": 4.121,
+   "dur": 0.24
+  },
+  {
+   "palabra": "paralyzed",
+   "inicio": 4.521,
+   "dur": 0.36
+  },
+  {
+   "palabra": "from",
+   "inicio": 4.881,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.221,
+   "dur": 0.14
+  },
+  {
+   "palabra": "neck",
+   "inicio": 5.361,
+   "dur": 0.2
+  },
+  {
+   "palabra": "down.",
+   "inicio": 5.561,
+   "dur": 0.28
+  },
+  {
+   "palabra": "She",
+   "inicio": 6.537,
+   "dur": 0.2
+  },
+  {
+   "palabra": "spent",
+   "inicio": 6.737,
+   "dur": 0.28
+  },
+  {
+   "palabra": "weeks",
+   "inicio": 7.017,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on",
+   "inicio": 7.377,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.637,
+   "dur": 0.12
+  },
+  {
+   "palabra": "breathing",
+   "inicio": 7.757,
+   "dur": 0.34
+  },
+  {
+   "palabra": "machine,",
+   "inicio": 8.097,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.717,
+   "dur": 0.08
+  },
+  {
+   "palabra": "about",
+   "inicio": 8.797,
+   "dur": 0.18
+  },
+  {
+   "palabra": "two",
+   "inicio": 8.977,
+   "dur": 0.34
+  },
+  {
+   "palabra": "months",
+   "inicio": 9.317,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.577,
+   "dur": 0.2
+  },
+  {
+   "palabra": "intensive",
+   "inicio": 9.777,
+   "dur": 0.3
+  },
+  {
+   "palabra": "care.",
+   "inicio": 10.077,
+   "dur": 0.4
+  },
+  {
+   "palabra": "But",
+   "inicio": 11.143,
+   "dur": 0.16
+  },
+  {
+   "palabra": "her",
+   "inicio": 11.303,
+   "dur": 0.16
+  },
+  {
+   "palabra": "brain",
+   "inicio": 11.463,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.763,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 12.023,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Slowly,",
+   "inicio": 13.082,
+   "dur": 0.56
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.942,
+   "dur": 0.08
+  },
+  {
+   "palabra": "paralysis",
+   "inicio": 14.022,
+   "dur": 0.5
+  },
+  {
+   "palabra": "went",
+   "inicio": 14.522,
+   "dur": 0.36
+  },
+  {
+   "palabra": "away.",
+   "inicio": 14.882,
+   "dur": 0.3
+  },
+  {
+   "palabra": "She",
+   "inicio": 15.907,
+   "dur": 0.22
+  },
+  {
+   "palabra": "went",
+   "inicio": 16.127,
+   "dur": 0.2
+  },
+  {
+   "palabra": "back",
+   "inicio": 16.327,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.587,
+   "dur": 0.2
+  },
+  {
+   "palabra": "skiing.",
+   "inicio": 16.787,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 17.866,
+   "dur": 0.12
+  },
+  {
+   "palabra": "she",
+   "inicio": 17.986,
+   "dur": 0.2
+  },
+  {
+   "palabra": "went",
+   "inicio": 18.186,
+   "dur": 0.24
+  },
+  {
+   "palabra": "back",
+   "inicio": 18.426,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.646,
+   "dur": 0.18
+  },
+  {
+   "palabra": "work",
+   "inicio": 18.826,
+   "dur": 0.24
+  },
+  {
+   "palabra": "as",
+   "inicio": 19.066,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.286,
+   "dur": 0.08
+  },
+  {
+   "palabra": "doctor,",
+   "inicio": 19.366,
+   "dur": 0.38
+  },
+  {
+   "palabra": "at",
+   "inicio": 19.966,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.086,
+   "dur": 0.16
+  },
+  {
+   "palabra": "same",
+   "inicio": 20.246,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hospital",
+   "inicio": 20.526,
+   "dur": 0.46
+  },
+  {
+   "palabra": "that",
+   "inicio": 20.986,
+   "dur": 0.24
+  },
+  {
+   "palabra": "saved",
+   "inicio": 21.226,
+   "dur": 0.4
+  },
+  {
+   "palabra": "her.",
+   "inicio": 21.626,
+   "dur": 0.3
+  }
+ ]
+}
