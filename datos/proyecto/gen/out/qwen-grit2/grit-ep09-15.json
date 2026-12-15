@@ -1,0 +1,187 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He went back to work as a cook. But on land. Let's look at the scoreboard. The capsize. The cold. The air. The pressure. The rescue.",
+ "lineas": [
+  {
+   "texto": "He went back to work as a cook.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.78
+  },
+  {
+   "texto": "But on land.",
+   "parrafo": 0,
+   "t0": 2.23,
+   "dur": 1.097
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 3.778,
+   "dur": 1.45
+  },
+  {
+   "texto": "The capsize.",
+   "parrafo": 1,
+   "t0": 5.678,
+   "dur": 1.068
+  },
+  {
+   "texto": "The cold.",
+   "parrafo": 1,
+   "t0": 7.195,
+   "dur": 0.722
+  },
+  {
+   "texto": "The air.",
+   "parrafo": 1,
+   "t0": 8.367,
+   "dur": 0.851
+  },
+  {
+   "texto": "The pressure.",
+   "parrafo": 1,
+   "t0": 9.668,
+   "dur": 0.749
+  },
+  {
+   "texto": "The rescue.",
+   "parrafo": 1,
+   "t0": 10.867,
+   "dur": 0.832
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "went",
+   "inicio": 0.14,
+   "dur": 0.22
+  },
+  {
+   "palabra": "back",
+   "inicio": 0.36,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.62,
+   "dur": 0.2
+  },
+  {
+   "palabra": "work",
+   "inicio": 0.82,
+   "dur": 0.2
+  },
+  {
+   "palabra": "as",
+   "inicio": 1.02,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.24,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cook.",
+   "inicio": 1.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "But",
+   "inicio": 2.23,
+   "dur": 0.16
+  },
+  {
+   "palabra": "on",
+   "inicio": 2.39,
+   "dur": 0.26
+  },
+  {
+   "palabra": "land.",
+   "inicio": 2.65,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 3.778,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 4.058,
+   "dur": 0.12
+  },
+  {
+   "palabra": "at",
+   "inicio": 4.178,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.298,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 4.378,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.678,
+   "dur": 0.14
+  },
+  {
+   "palabra": "capsize.",
+   "inicio": 5.818,
+   "dur": 0.62
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.195,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 7.335,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.367,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air.",
+   "inicio": 8.507,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.668,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pressure.",
+   "inicio": 9.808,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.867,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 11.007,
+   "dur": 0.38
+  }
+ ]
+}
