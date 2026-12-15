@@ -1,1 +1,1 @@
-qwen-grit2: grit-ep25-12b
+qwen-grit2: grit-ep26-01, grit-ep26-02, grit-ep26-03, grit-ep26-04, grit-ep26-05, grit-ep26-06, grit-ep26-07, grit-ep26-08, grit-ep26-09, grit-ep26-10, grit-ep26-11, grit-ep26-12, grit-ep26-13, grit-ep26-14, grit-ep26-15, grit-ep26-16, grit-ep26-17, grit-ep26-18, grit-ep26-19, grit-ep26-20, grit-ep26-21
