@@ -1,0 +1,477 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Here's why that matters. Your body is full of liquid, and the air around you presses on it, and keeps it in place. Take away that pressure, and your tissue starts to swell. Above about nineteen kilometers, the water in an exposed body can start to boil, at body temperature. His hand swelled to twice its normal size, and it hurt badly. He could barely use it. If his whole suit had failed, he would have passed out in seconds. He kept going anyway.",
+ "lineas": [
+  {
+   "texto": "Here's why that matters.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.377
+  },
+  {
+   "texto": "Your body is full of liquid, and the air around you presses on it, and keeps it in place.",
+   "parrafo": 0,
+   "t0": 1.827,
+   "dur": 4.476
+  },
+  {
+   "texto": "Take away that pressure, and your tissue starts to swell.",
+   "parrafo": 0,
+   "t0": 6.754,
+   "dur": 3.054
+  },
+  {
+   "texto": "Above about nineteen kilometers, the water in an exposed body can start to boil, at body temperature.",
+   "parrafo": 0,
+   "t0": 10.258,
+   "dur": 6.583
+  },
+  {
+   "texto": "His hand swelled to twice its normal size, and it hurt badly.",
+   "parrafo": 0,
+   "t0": 17.291,
+   "dur": 3.802
+  },
+  {
+   "texto": "He could barely use it.",
+   "parrafo": 0,
+   "t0": 21.543,
+   "dur": 1.433
+  },
+  {
+   "texto": "If his whole suit had failed, he would have passed out in seconds.",
+   "parrafo": 0,
+   "t0": 23.425,
+   "dur": 3.976
+  },
+  {
+   "texto": "He kept going anyway.",
+   "parrafo": 0,
+   "t0": 27.851,
+   "dur": 1.373
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Here's",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "why",
+   "inicio": 0.34,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 0.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "matters.",
+   "inicio": 0.7,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Your",
+   "inicio": 1.828,
+   "dur": 0.16
+  },
+  {
+   "palabra": "body",
+   "inicio": 1.987,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.288,
+   "dur": 0.2
+  },
+  {
+   "palabra": "full",
+   "inicio": 2.488,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.728,
+   "dur": 0.12
+  },
+  {
+   "palabra": "liquid,",
+   "inicio": 2.848,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.367,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.367,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air",
+   "inicio": 3.508,
+   "dur": 0.2
+  },
+  {
+   "palabra": "around",
+   "inicio": 3.707,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 4.048,
+   "dur": 0.18
+  },
+  {
+   "palabra": "presses",
+   "inicio": 4.228,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.548,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it,",
+   "inicio": 4.868,
+   "dur": 0.12
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.087,
+   "dur": 0.08
+  },
+  {
+   "palabra": "keeps",
+   "inicio": 5.167,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.428,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.608,
+   "dur": 0.1
+  },
+  {
+   "palabra": "place.",
+   "inicio": 5.708,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Take",
+   "inicio": 6.754,
+   "dur": 0.2
+  },
+  {
+   "palabra": "away",
+   "inicio": 6.954,
+   "dur": 0.22
+  },
+  {
+   "palabra": "that",
+   "inicio": 7.174,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pressure,",
+   "inicio": 7.354,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.034,
+   "dur": 0.12
+  },
+  {
+   "palabra": "your",
+   "inicio": 8.154,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tissue",
+   "inicio": 8.294,
+   "dur": 0.34
+  },
+  {
+   "palabra": "starts",
+   "inicio": 8.634,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.994,
+   "dur": 0.24
+  },
+  {
+   "palabra": "swell.",
+   "inicio": 9.234,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Above",
+   "inicio": 10.258,
+   "dur": 0.06
+  },
+  {
+   "palabra": "about",
+   "inicio": 10.258,
+   "dur": 0.06
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 10.258,
+   "dur": 0.06
+  },
+  {
+   "palabra": "kilometers,",
+   "inicio": 10.258,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.258,
+   "dur": 0.98
+  },
+  {
+   "palabra": "water",
+   "inicio": 11.238,
+   "dur": 1.74
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.978,
+   "dur": 0.26
+  },
+  {
+   "palabra": "an",
+   "inicio": 13.238,
+   "dur": 0.12
+  },
+  {
+   "palabra": "exposed",
+   "inicio": 13.358,
+   "dur": 0.36
+  },
+  {
+   "palabra": "body",
+   "inicio": 13.718,
+   "dur": 0.58
+  },
+  {
+   "palabra": "can",
+   "inicio": 14.298,
+   "dur": 0.26
+  },
+  {
+   "palabra": "start",
+   "inicio": 14.558,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.858,
+   "dur": 0.2
+  },
+  {
+   "palabra": "boil,",
+   "inicio": 15.058,
+   "dur": 0.36
+  },
+  {
+   "palabra": "at",
+   "inicio": 15.598,
+   "dur": 0.12
+  },
+  {
+   "palabra": "body",
+   "inicio": 15.718,
+   "dur": 0.3
+  },
+  {
+   "palabra": "temperature.",
+   "inicio": 16.018,
+   "dur": 0.5
+  },
+  {
+   "palabra": "His",
+   "inicio": 17.291,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hand",
+   "inicio": 17.431,
+   "dur": 0.3
+  },
+  {
+   "palabra": "swelled",
+   "inicio": 17.731,
+   "dur": 0.44
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.171,
+   "dur": 0.14
+  },
+  {
+   "palabra": "twice",
+   "inicio": 18.311,
+   "dur": 0.26
+  },
+  {
+   "palabra": "its",
+   "inicio": 18.571,
+   "dur": 0.24
+  },
+  {
+   "palabra": "normal",
+   "inicio": 18.811,
+   "dur": 0.24
+  },
+  {
+   "palabra": "size,",
+   "inicio": 19.051,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.831,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 20.011,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hurt",
+   "inicio": 20.131,
+   "dur": 0.18
+  },
+  {
+   "palabra": "badly.",
+   "inicio": 20.311,
+   "dur": 0.42
+  },
+  {
+   "palabra": "He",
+   "inicio": 21.543,
+   "dur": 0.14
+  },
+  {
+   "palabra": "could",
+   "inicio": 21.683,
+   "dur": 0.18
+  },
+  {
+   "palabra": "barely",
+   "inicio": 21.863,
+   "dur": 0.38
+  },
+  {
+   "palabra": "use",
+   "inicio": 22.243,
+   "dur": 0.38
+  },
+  {
+   "palabra": "it.",
+   "inicio": 22.623,
+   "dur": 0.18
+  },
+  {
+   "palabra": "If",
+   "inicio": 23.425,
+   "dur": 0.18
+  },
+  {
+   "palabra": "his",
+   "inicio": 23.605,
+   "dur": 0.18
+  },
+  {
+   "palabra": "whole",
+   "inicio": 23.785,
+   "dur": 0.24
+  },
+  {
+   "palabra": "suit",
+   "inicio": 24.025,
+   "dur": 0.3
+  },
+  {
+   "palabra": "had",
+   "inicio": 24.325,
+   "dur": 0.22
+  },
+  {
+   "palabra": "failed,",
+   "inicio": 24.545,
+   "dur": 0.46
+  },
+  {
+   "palabra": "he",
+   "inicio": 25.305,
+   "dur": 0.12
+  },
+  {
+   "palabra": "would",
+   "inicio": 25.425,
+   "dur": 0.14
+  },
+  {
+   "palabra": "have",
+   "inicio": 25.565,
+   "dur": 0.1
+  },
+  {
+   "palabra": "passed",
+   "inicio": 25.665,
+   "dur": 0.34
+  },
+  {
+   "palabra": "out",
+   "inicio": 26.005,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 26.305,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seconds.",
+   "inicio": 26.585,
+   "dur": 0.38
+  },
+  {
+   "palabra": "He",
+   "inicio": 27.851,
+   "dur": 0.14
+  },
+  {
+   "palabra": "kept",
+   "inicio": 27.991,
+   "dur": 0.26
+  },
+  {
+   "palabra": "going",
+   "inicio": 28.251,
+   "dur": 0.26
+  },
+  {
+   "palabra": "anyway.",
+   "inicio": 28.511,
+   "dur": 0.36
+  }
+ ]
+}
