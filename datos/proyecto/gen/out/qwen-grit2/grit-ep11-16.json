@@ -1,0 +1,412 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Rescue, ruins, it's all the same to me. Green. So what happened next? Sylbaris survived his burns. He was pardoned for his crime, and set free. A year later, he was in New York, traveling with the Barnum and Bailey circus. They called him the man who lived through Doomsday, and showed him inside a copy of his cell. He later worked in Panama, and died there around nineteen twenty nine.",
+ "lineas": [
+  {
+   "texto": "Rescue, ruins, it's all the same to me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.131
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 3.581,
+   "dur": 0.798
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 4.829,
+   "dur": 1.208
+  },
+  {
+   "texto": "Sylbaris survived his burns.",
+   "parrafo": 1,
+   "t0": 6.537,
+   "dur": 1.977
+  },
+  {
+   "texto": "He was pardoned for his crime, and set free.",
+   "parrafo": 1,
+   "t0": 8.964,
+   "dur": 2.462
+  },
+  {
+   "texto": "A year later, he was in New York, traveling with the Barnum and Bailey circus.",
+   "parrafo": 1,
+   "t0": 11.876,
+   "dur": 4.219
+  },
+  {
+   "texto": "They called him the man who lived through Doomsday, and showed him inside a copy of his cell.",
+   "parrafo": 1,
+   "t0": 16.545,
+   "dur": 4.405
+  },
+  {
+   "texto": "He later worked in Panama, and died there around nineteen twenty nine.",
+   "parrafo": 1,
+   "t0": 21.4,
+   "dur": 3.954
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Rescue,",
+   "inicio": 0.56,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ruins,",
+   "inicio": 1.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it's",
+   "inicio": 1.82,
+   "dur": 0.18
+  },
+  {
+   "palabra": "all",
+   "inicio": 2.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "same",
+   "inicio": 2.38,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.62,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me.",
+   "inicio": 2.78,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 3.581,
+   "dur": 0.32
+  },
+  {
+   "palabra": "So",
+   "inicio": 4.829,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 5.029,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happened",
+   "inicio": 5.209,
+   "dur": 0.22
+  },
+  {
+   "palabra": "next?",
+   "inicio": 5.429,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Sylbaris",
+   "inicio": 6.536,
+   "dur": 0.66
+  },
+  {
+   "palabra": "survived",
+   "inicio": 7.196,
+   "dur": 0.42
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.616,
+   "dur": 0.28
+  },
+  {
+   "palabra": "burns.",
+   "inicio": 7.897,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 8.964,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.104,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pardoned",
+   "inicio": 9.244,
+   "dur": 0.52
+  },
+  {
+   "palabra": "for",
+   "inicio": 9.764,
+   "dur": 0.1
+  },
+  {
+   "palabra": "his",
+   "inicio": 9.864,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crime,",
+   "inicio": 10.004,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.444,
+   "dur": 0.16
+  },
+  {
+   "palabra": "set",
+   "inicio": 10.604,
+   "dur": 0.22
+  },
+  {
+   "palabra": "free.",
+   "inicio": 10.824,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 11.876,
+   "dur": 0.14
+  },
+  {
+   "palabra": "year",
+   "inicio": 12.016,
+   "dur": 0.22
+  },
+  {
+   "palabra": "later,",
+   "inicio": 12.236,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he",
+   "inicio": 12.796,
+   "dur": 0.08
+  },
+  {
+   "palabra": "was",
+   "inicio": 12.876,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.056,
+   "dur": 0.1
+  },
+  {
+   "palabra": "New",
+   "inicio": 13.156,
+   "dur": 0.2
+  },
+  {
+   "palabra": "York,",
+   "inicio": 13.356,
+   "dur": 0.3
+  },
+  {
+   "palabra": "traveling",
+   "inicio": 13.816,
+   "dur": 0.32
+  },
+  {
+   "palabra": "with",
+   "inicio": 14.136,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.416,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Barnum",
+   "inicio": 14.516,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.936,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Bailey",
+   "inicio": 15.056,
+   "dur": 0.26
+  },
+  {
+   "palabra": "circus.",
+   "inicio": 15.316,
+   "dur": 0.38
+  },
+  {
+   "palabra": "They",
+   "inicio": 16.545,
+   "dur": 0.14
+  },
+  {
+   "palabra": "called",
+   "inicio": 16.685,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him",
+   "inicio": 16.965,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.165,
+   "dur": 0.14
+  },
+  {
+   "palabra": "man",
+   "inicio": 17.305,
+   "dur": 0.22
+  },
+  {
+   "palabra": "who",
+   "inicio": 17.525,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lived",
+   "inicio": 17.725,
+   "dur": 0.22
+  },
+  {
+   "palabra": "through",
+   "inicio": 17.945,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Doomsday,",
+   "inicio": 18.225,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 18.985,
+   "dur": 0.06
+  },
+  {
+   "palabra": "showed",
+   "inicio": 19.045,
+   "dur": 0.24
+  },
+  {
+   "palabra": "him",
+   "inicio": 19.285,
+   "dur": 0.18
+  },
+  {
+   "palabra": "inside",
+   "inicio": 19.465,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.725,
+   "dur": 0.2
+  },
+  {
+   "palabra": "copy",
+   "inicio": 19.925,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 20.185,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 20.345,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cell.",
+   "inicio": 20.465,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 21.4,
+   "dur": 0.16
+  },
+  {
+   "palabra": "later",
+   "inicio": 21.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "worked",
+   "inicio": 21.82,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 22.12,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Panama,",
+   "inicio": 22.28,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 22.96,
+   "dur": 0.1
+  },
+  {
+   "palabra": "died",
+   "inicio": 23.06,
+   "dur": 0.28
+  },
+  {
+   "palabra": "there",
+   "inicio": 23.34,
+   "dur": 0.24
+  },
+  {
+   "palabra": "around",
+   "inicio": 23.58,
+   "dur": 0.3
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 23.88,
+   "dur": 0.26
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 24.14,
+   "dur": 0.58
+  },
+  {
+   "palabra": "nine.",
+   "inicio": 24.72,
+   "dur": 0.34
+  }
+ ]
+}
