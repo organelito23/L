@@ -1,0 +1,327 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And next to you, me. A tardigrade. Half a millimeter long. Let's see who does better. First, the ranger. Roy Sullivan was born in Virginia in nineteen twelve. He worked as a park ranger in Shenandoah National Park, in the Blue Ridge Mountains. That means long days outside, on high ground, in summer storms.",
+ "lineas": [
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.786
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 2.236,
+   "dur": 1.194
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 3.88,
+   "dur": 1.828
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 6.157,
+   "dur": 1.381
+  },
+  {
+   "texto": "First, the ranger.",
+   "parrafo": 1,
+   "t0": 7.988,
+   "dur": 1.634
+  },
+  {
+   "texto": "Roy Sullivan was born in Virginia in nineteen twelve.",
+   "parrafo": 1,
+   "t0": 10.072,
+   "dur": 3.12
+  },
+  {
+   "texto": "He worked as a park ranger in Shenandoah National Park, in the Blue Ridge Mountains.",
+   "parrafo": 1,
+   "t0": 13.642,
+   "dur": 4.513
+  },
+  {
+   "texto": "That means long days outside, on high ground, in summer storms.",
+   "parrafo": 1,
+   "t0": 18.604,
+   "dur": 4.103
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me.",
+   "inicio": 1.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.236,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.396,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Half",
+   "inicio": 3.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 4.44,
+   "dur": 0.38
+  },
+  {
+   "palabra": "long.",
+   "inicio": 4.82,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 6.157,
+   "dur": 0.32
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.477,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.637,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 6.757,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 6.977,
+   "dur": 0.28
+  },
+  {
+   "palabra": "First,",
+   "inicio": 7.988,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.728,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ranger.",
+   "inicio": 8.928,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Roy",
+   "inicio": 10.072,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Sullivan",
+   "inicio": 10.332,
+   "dur": 0.46
+  },
+  {
+   "palabra": "was",
+   "inicio": 10.792,
+   "dur": 0.34
+  },
+  {
+   "palabra": "born",
+   "inicio": 11.132,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.372,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Virginia",
+   "inicio": 11.552,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.852,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 12.192,
+   "dur": 0.3
+  },
+  {
+   "palabra": "twelve.",
+   "inicio": 12.492,
+   "dur": 0.4
+  },
+  {
+   "palabra": "He",
+   "inicio": 13.642,
+   "dur": 0.14
+  },
+  {
+   "palabra": "worked",
+   "inicio": 13.782,
+   "dur": 0.28
+  },
+  {
+   "palabra": "as",
+   "inicio": 14.062,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.242,
+   "dur": 0.08
+  },
+  {
+   "palabra": "park",
+   "inicio": 14.322,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ranger",
+   "inicio": 14.542,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.922,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Shenandoah",
+   "inicio": 15.142,
+   "dur": 0.74
+  },
+  {
+   "palabra": "National",
+   "inicio": 15.882,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Park,",
+   "inicio": 16.122,
+   "dur": 0.46
+  },
+  {
+   "palabra": "in",
+   "inicio": 16.902,
+   "dur": 0.08
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.982,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Blue",
+   "inicio": 17.062,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Ridge",
+   "inicio": 17.262,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Mountains.",
+   "inicio": 17.482,
+   "dur": 0.28
+  },
+  {
+   "palabra": "That",
+   "inicio": 18.604,
+   "dur": 0.2
+  },
+  {
+   "palabra": "means",
+   "inicio": 18.804,
+   "dur": 0.26
+  },
+  {
+   "palabra": "long",
+   "inicio": 19.064,
+   "dur": 0.42
+  },
+  {
+   "palabra": "days",
+   "inicio": 19.484,
+   "dur": 0.28
+  },
+  {
+   "palabra": "outside,",
+   "inicio": 19.764,
+   "dur": 0.52
+  },
+  {
+   "palabra": "on",
+   "inicio": 20.524,
+   "dur": 0.28
+  },
+  {
+   "palabra": "high",
+   "inicio": 20.804,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ground,",
+   "inicio": 21.084,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 21.644,
+   "dur": 0.12
+  },
+  {
+   "palabra": "summer",
+   "inicio": 21.764,
+   "dur": 0.22
+  },
+  {
+   "palabra": "storms.",
+   "inicio": 21.984,
+   "dur": 0.34
+  }
+ ]
+}
