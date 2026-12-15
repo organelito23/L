@@ -1,0 +1,252 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Her friends grabbed her feet, but they couldn't pull her out. For you, the fall is yellow. It didn't hurt her badly. It trapped her. For me? I'm so light that falling can't really hurt me. Green. Stage two.",
+ "lineas": [
+  {
+   "texto": "Her friends grabbed her feet, but they couldn't pull her out.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.462
+  },
+  {
+   "texto": "For you, the fall is yellow.",
+   "parrafo": 0,
+   "t0": 2.912,
+   "dur": 1.806
+  },
+  {
+   "texto": "It didn't hurt her badly.",
+   "parrafo": 0,
+   "t0": 5.168,
+   "dur": 1.902
+  },
+  {
+   "texto": "It trapped her.",
+   "parrafo": 0,
+   "t0": 7.52,
+   "dur": 0.891
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 8.861,
+   "dur": 0.562
+  },
+  {
+   "texto": "I'm so light that falling can't really hurt me.",
+   "parrafo": 0,
+   "t0": 9.923,
+   "dur": 2.761
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 13.134,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 14.313,
+   "dur": 0.795
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Her",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "friends",
+   "inicio": 0.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "grabbed",
+   "inicio": 0.42,
+   "dur": 0.3
+  },
+  {
+   "palabra": "her",
+   "inicio": 0.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "feet,",
+   "inicio": 0.94,
+   "dur": 0.22
+  },
+  {
+   "palabra": "but",
+   "inicio": 1.28,
+   "dur": 0.08
+  },
+  {
+   "palabra": "they",
+   "inicio": 1.36,
+   "dur": 0.14
+  },
+  {
+   "palabra": "couldn't",
+   "inicio": 1.5,
+   "dur": 0.32
+  },
+  {
+   "palabra": "pull",
+   "inicio": 1.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "her",
+   "inicio": 1.96,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 2.08,
+   "dur": 0.18
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.912,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 3.092,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.512,
+   "dur": 0.08
+  },
+  {
+   "palabra": "fall",
+   "inicio": 3.592,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.872,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 4.052,
+   "dur": 0.26
+  },
+  {
+   "palabra": "It",
+   "inicio": 5.168,
+   "dur": 0.16
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 5.328,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hurt",
+   "inicio": 5.728,
+   "dur": 0.16
+  },
+  {
+   "palabra": "her",
+   "inicio": 5.888,
+   "dur": 0.22
+  },
+  {
+   "palabra": "badly.",
+   "inicio": 6.108,
+   "dur": 0.38
+  },
+  {
+   "palabra": "It",
+   "inicio": 7.52,
+   "dur": 0.16
+  },
+  {
+   "palabra": "trapped",
+   "inicio": 7.68,
+   "dur": 0.3
+  },
+  {
+   "palabra": "her.",
+   "inicio": 7.98,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.861,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 9.021,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 9.923,
+   "dur": 0.22
+  },
+  {
+   "palabra": "so",
+   "inicio": 10.143,
+   "dur": 0.34
+  },
+  {
+   "palabra": "light",
+   "inicio": 10.483,
+   "dur": 0.3
+  },
+  {
+   "palabra": "that",
+   "inicio": 10.783,
+   "dur": 0.22
+  },
+  {
+   "palabra": "falling",
+   "inicio": 11.003,
+   "dur": 0.4
+  },
+  {
+   "palabra": "can't",
+   "inicio": 11.403,
+   "dur": 0.44
+  },
+  {
+   "palabra": "really",
+   "inicio": 11.843,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hurt",
+   "inicio": 12.023,
+   "dur": 0.28
+  },
+  {
+   "palabra": "me.",
+   "inicio": 12.303,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 13.134,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 14.313,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 14.633,
+   "dur": 0.3
+  }
+ ]
+}
