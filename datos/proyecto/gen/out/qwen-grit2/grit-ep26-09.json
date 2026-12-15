@@ -1,0 +1,317 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "People ran to their windows to see what it was. Then the shock wave arrived. It blew in the glass of thousands of windows. About fifteen hundred people needed a doctor. Most of them were cut by flying glass. Not by the rock. By the windows. For you, the boom is yellow.",
+ "lineas": [
+  {
+   "texto": "People ran to their windows to see what it was.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.704
+  },
+  {
+   "texto": "Then the shock wave arrived.",
+   "parrafo": 0,
+   "t0": 3.154,
+   "dur": 1.821
+  },
+  {
+   "texto": "It blew in the glass of thousands of windows.",
+   "parrafo": 0,
+   "t0": 5.425,
+   "dur": 2.585
+  },
+  {
+   "texto": "About fifteen hundred people needed a doctor.",
+   "parrafo": 0,
+   "t0": 8.46,
+   "dur": 2.707
+  },
+  {
+   "texto": "Most of them were cut by flying glass.",
+   "parrafo": 0,
+   "t0": 11.617,
+   "dur": 2.298
+  },
+  {
+   "texto": "Not by the rock.",
+   "parrafo": 0,
+   "t0": 14.365,
+   "dur": 1.076
+  },
+  {
+   "texto": "By the windows.",
+   "parrafo": 0,
+   "t0": 15.891,
+   "dur": 0.807
+  },
+  {
+   "texto": "For you, the boom is yellow.",
+   "parrafo": 0,
+   "t0": 17.148,
+   "dur": 2.511
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "People",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ran",
+   "inicio": 0.3,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.6,
+   "dur": 0.18
+  },
+  {
+   "palabra": "their",
+   "inicio": 0.78,
+   "dur": 0.14
+  },
+  {
+   "palabra": "windows",
+   "inicio": 0.92,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.22,
+   "dur": 0.3
+  },
+  {
+   "palabra": "see",
+   "inicio": 1.52,
+   "dur": 0.22
+  },
+  {
+   "palabra": "what",
+   "inicio": 1.74,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 1.96,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was.",
+   "inicio": 2.08,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Then",
+   "inicio": 3.154,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.414,
+   "dur": 0.3
+  },
+  {
+   "palabra": "shock",
+   "inicio": 3.714,
+   "dur": 0.28
+  },
+  {
+   "palabra": "wave",
+   "inicio": 3.994,
+   "dur": 0.26
+  },
+  {
+   "palabra": "arrived.",
+   "inicio": 4.254,
+   "dur": 0.42
+  },
+  {
+   "palabra": "It",
+   "inicio": 5.425,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blew",
+   "inicio": 5.565,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.805,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.985,
+   "dur": 0.08
+  },
+  {
+   "palabra": "glass",
+   "inicio": 6.065,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.425,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thousands",
+   "inicio": 6.585,
+   "dur": 0.44
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.025,
+   "dur": 0.26
+  },
+  {
+   "palabra": "windows.",
+   "inicio": 7.285,
+   "dur": 0.32
+  },
+  {
+   "palabra": "About",
+   "inicio": 8.46,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fifteen",
+   "inicio": 8.74,
+   "dur": 0.54
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 9.28,
+   "dur": 0.36
+  },
+  {
+   "palabra": "people",
+   "inicio": 9.64,
+   "dur": 0.36
+  },
+  {
+   "palabra": "needed",
+   "inicio": 10.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.32,
+   "dur": 0.2
+  },
+  {
+   "palabra": "doctor.",
+   "inicio": 10.52,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Most",
+   "inicio": 11.617,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.897,
+   "dur": 0.22
+  },
+  {
+   "palabra": "them",
+   "inicio": 12.117,
+   "dur": 0.12
+  },
+  {
+   "palabra": "were",
+   "inicio": 12.237,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cut",
+   "inicio": 12.377,
+   "dur": 0.24
+  },
+  {
+   "palabra": "by",
+   "inicio": 12.617,
+   "dur": 0.22
+  },
+  {
+   "palabra": "flying",
+   "inicio": 12.837,
+   "dur": 0.36
+  },
+  {
+   "palabra": "glass.",
+   "inicio": 13.197,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Not",
+   "inicio": 14.365,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 14.685,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.945,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rock.",
+   "inicio": 15.085,
+   "dur": 0.22
+  },
+  {
+   "palabra": "By",
+   "inicio": 15.891,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.031,
+   "dur": 0.12
+  },
+  {
+   "palabra": "windows.",
+   "inicio": 16.151,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 17.148,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 17.348,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.108,
+   "dur": 0.18
+  },
+  {
+   "palabra": "boom",
+   "inicio": 18.288,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 18.668,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 18.948,
+   "dur": 0.3
+  }
+ ]
+}
