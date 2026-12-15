@@ -1,0 +1,217 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "One man lived through exactly that. So we know what it does to a human body. We'll go step by step. The fall. Staying afloat. The night. The sun. And the search.",
+ "lineas": [
+  {
+   "texto": "One man lived through exactly that.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.974
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 2.424,
+   "dur": 2.197
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 5.071,
+   "dur": 1.569
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 0,
+   "t0": 7.091,
+   "dur": 0.667
+  },
+  {
+   "texto": "Staying afloat.",
+   "parrafo": 0,
+   "t0": 8.208,
+   "dur": 1.089
+  },
+  {
+   "texto": "The night.",
+   "parrafo": 0,
+   "t0": 9.747,
+   "dur": 0.732
+  },
+  {
+   "texto": "The sun.",
+   "parrafo": 0,
+   "t0": 10.93,
+   "dur": 0.9
+  },
+  {
+   "texto": "And the search.",
+   "parrafo": 0,
+   "t0": 12.279,
+   "dur": 1.063
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "One",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "man",
+   "inicio": 0.24,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lived",
+   "inicio": 0.46,
+   "dur": 0.24
+  },
+  {
+   "palabra": "through",
+   "inicio": 0.7,
+   "dur": 0.24
+  },
+  {
+   "palabra": "exactly",
+   "inicio": 0.94,
+   "dur": 0.4
+  },
+  {
+   "palabra": "that.",
+   "inicio": 1.34,
+   "dur": 0.42
+  },
+  {
+   "palabra": "So",
+   "inicio": 2.424,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 2.644,
+   "dur": 0.16
+  },
+  {
+   "palabra": "know",
+   "inicio": 2.804,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 2.964,
+   "dur": 0.14
+  },
+  {
+   "palabra": "it",
+   "inicio": 3.104,
+   "dur": 0.08
+  },
+  {
+   "palabra": "does",
+   "inicio": 3.184,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.404,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.584,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 3.704,
+   "dur": 0.2
+  },
+  {
+   "palabra": "body.",
+   "inicio": 3.904,
+   "dur": 0.38
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 5.071,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 5.251,
+   "dur": 0.14
+  },
+  {
+   "palabra": "step",
+   "inicio": 5.391,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 5.711,
+   "dur": 0.24
+  },
+  {
+   "palabra": "step.",
+   "inicio": 5.951,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.091,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 7.231,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Staying",
+   "inicio": 8.208,
+   "dur": 0.44
+  },
+  {
+   "palabra": "afloat.",
+   "inicio": 8.648,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.747,
+   "dur": 0.12
+  },
+  {
+   "palabra": "night.",
+   "inicio": 9.867,
+   "dur": 0.16
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.93,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sun.",
+   "inicio": 11.07,
+   "dur": 0.4
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.279,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.539,
+   "dur": 0.16
+  },
+  {
+   "palabra": "search.",
+   "inicio": 12.699,
+   "dur": 0.24
+  }
+ ]
+}
