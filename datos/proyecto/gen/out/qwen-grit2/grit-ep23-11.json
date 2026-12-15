@@ -1,0 +1,452 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Now add a wind that's faster than any hurricane. It pulls the heat out of your skin in seconds. Nigel got frostbite on his face, just from being next to the hole. The captain got frostbite too. For you, the cold is yellow. Twenty minutes is enough to freeze skin, but not enough to freeze you solid. For me? When I dry out and curl up, scientists have cooled tardigrades to almost absolute zero, and they woke up again.",
+ "lineas": [
+  {
+   "texto": "Now add a wind that's faster than any hurricane.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.387
+  },
+  {
+   "texto": "It pulls the heat out of your skin in seconds.",
+   "parrafo": 0,
+   "t0": 3.837,
+   "dur": 2.617
+  },
+  {
+   "texto": "Nigel got frostbite on his face, just from being next to the hole.",
+   "parrafo": 0,
+   "t0": 6.904,
+   "dur": 4.484
+  },
+  {
+   "texto": "The captain got frostbite too.",
+   "parrafo": 0,
+   "t0": 11.838,
+   "dur": 1.867
+  },
+  {
+   "texto": "For you, the cold is yellow.",
+   "parrafo": 0,
+   "t0": 14.155,
+   "dur": 2.206
+  },
+  {
+   "texto": "Twenty minutes is enough to freeze skin, but not enough to freeze you solid.",
+   "parrafo": 0,
+   "t0": 16.812,
+   "dur": 4.399
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 21.66,
+   "dur": 0.708
+  },
+  {
+   "texto": "When I dry out and curl up, scientists have cooled tardigrades to almost absolute zero, and they woke up again.",
+   "parrafo": 0,
+   "t0": 22.868,
+   "dur": 6.311
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Now",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "add",
+   "inicio": 0.34,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.78,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wind",
+   "inicio": 0.88,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that's",
+   "inicio": 1.2,
+   "dur": 0.38
+  },
+  {
+   "palabra": "faster",
+   "inicio": 1.58,
+   "dur": 0.36
+  },
+  {
+   "palabra": "than",
+   "inicio": 1.94,
+   "dur": 0.22
+  },
+  {
+   "palabra": "any",
+   "inicio": 2.16,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hurricane.",
+   "inicio": 2.54,
+   "dur": 0.42
+  },
+  {
+   "palabra": "It",
+   "inicio": 3.837,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 3.977,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.257,
+   "dur": 0.26
+  },
+  {
+   "palabra": "heat",
+   "inicio": 4.517,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out",
+   "inicio": 4.757,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.917,
+   "dur": 0.12
+  },
+  {
+   "palabra": "your",
+   "inicio": 5.037,
+   "dur": 0.1
+  },
+  {
+   "palabra": "skin",
+   "inicio": 5.137,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.477,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seconds.",
+   "inicio": 5.657,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Nigel",
+   "inicio": 7.624,
+   "dur": 0.48
+  },
+  {
+   "palabra": "got",
+   "inicio": 8.104,
+   "dur": 0.18
+  },
+  {
+   "palabra": "frostbite",
+   "inicio": 8.284,
+   "dur": 0.68
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.964,
+   "dur": 0.12
+  },
+  {
+   "palabra": "his",
+   "inicio": 9.084,
+   "dur": 0.18
+  },
+  {
+   "palabra": "face,",
+   "inicio": 9.264,
+   "dur": 0.24
+  },
+  {
+   "palabra": "just",
+   "inicio": 9.644,
+   "dur": 0.18
+  },
+  {
+   "palabra": "from",
+   "inicio": 9.824,
+   "dur": 0.24
+  },
+  {
+   "palabra": "being",
+   "inicio": 10.064,
+   "dur": 0.24
+  },
+  {
+   "palabra": "next",
+   "inicio": 10.304,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.584,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.804,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hole.",
+   "inicio": 10.884,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.838,
+   "dur": 0.1
+  },
+  {
+   "palabra": "captain",
+   "inicio": 11.938,
+   "dur": 0.36
+  },
+  {
+   "palabra": "got",
+   "inicio": 12.298,
+   "dur": 0.3
+  },
+  {
+   "palabra": "frostbite",
+   "inicio": 12.598,
+   "dur": 0.62
+  },
+  {
+   "palabra": "too.",
+   "inicio": 13.218,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 14.155,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 14.375,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.015,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cold",
+   "inicio": 15.195,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 15.515,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 15.715,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Twenty",
+   "inicio": 16.812,
+   "dur": 0.28
+  },
+  {
+   "palabra": "minutes",
+   "inicio": 17.092,
+   "dur": 0.52
+  },
+  {
+   "palabra": "is",
+   "inicio": 17.612,
+   "dur": 0.24
+  },
+  {
+   "palabra": "enough",
+   "inicio": 17.852,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.092,
+   "dur": 0.22
+  },
+  {
+   "palabra": "freeze",
+   "inicio": 18.312,
+   "dur": 0.28
+  },
+  {
+   "palabra": "skin,",
+   "inicio": 18.592,
+   "dur": 0.38
+  },
+  {
+   "palabra": "but",
+   "inicio": 19.272,
+   "dur": 0.12
+  },
+  {
+   "palabra": "not",
+   "inicio": 19.392,
+   "dur": 0.2
+  },
+  {
+   "palabra": "enough",
+   "inicio": 19.592,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 19.892,
+   "dur": 0.2
+  },
+  {
+   "palabra": "freeze",
+   "inicio": 20.092,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 20.312,
+   "dur": 0.22
+  },
+  {
+   "palabra": "solid.",
+   "inicio": 20.532,
+   "dur": 0.42
+  },
+  {
+   "palabra": "For",
+   "inicio": 21.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 21.84,
+   "dur": 0.26
+  },
+  {
+   "palabra": "When",
+   "inicio": 22.868,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 23.028,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dry",
+   "inicio": 23.168,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out",
+   "inicio": 23.448,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 23.728,
+   "dur": 0.12
+  },
+  {
+   "palabra": "curl",
+   "inicio": 23.848,
+   "dur": 0.32
+  },
+  {
+   "palabra": "up,",
+   "inicio": 24.168,
+   "dur": 0.22
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 24.488,
+   "dur": 0.36
+  },
+  {
+   "palabra": "have",
+   "inicio": 24.848,
+   "dur": 0.32
+  },
+  {
+   "palabra": "cooled",
+   "inicio": 25.168,
+   "dur": 0.3
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 25.468,
+   "dur": 0.64
+  },
+  {
+   "palabra": "to",
+   "inicio": 26.108,
+   "dur": 0.18
+  },
+  {
+   "palabra": "almost",
+   "inicio": 26.288,
+   "dur": 0.26
+  },
+  {
+   "palabra": "absolute",
+   "inicio": 26.548,
+   "dur": 0.58
+  },
+  {
+   "palabra": "zero,",
+   "inicio": 27.128,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 27.988,
+   "dur": 0.12
+  },
+  {
+   "palabra": "they",
+   "inicio": 28.108,
+   "dur": 0.12
+  },
+  {
+   "palabra": "woke",
+   "inicio": 28.228,
+   "dur": 0.18
+  },
+  {
+   "palabra": "up",
+   "inicio": 28.408,
+   "dur": 0.22
+  },
+  {
+   "palabra": "again.",
+   "inicio": 28.628,
+   "dur": 0.28
+  }
+ ]
+}
