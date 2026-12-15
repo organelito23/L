@@ -1,0 +1,55 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It's the worm against an unprotected human body.",
+ "lineas": [
+  {
+   "texto": "It's the worm against an unprotected human body.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.917
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It's",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.24,
+   "dur": 0.1
+  },
+  {
+   "palabra": "worm",
+   "inicio": 0.34,
+   "dur": 0.26
+  },
+  {
+   "palabra": "against",
+   "inicio": 0.6,
+   "dur": 0.34
+  },
+  {
+   "palabra": "an",
+   "inicio": 0.94,
+   "dur": 0.24
+  },
+  {
+   "palabra": "unprotected",
+   "inicio": 1.18,
+   "dur": 0.76
+  },
+  {
+   "palabra": "human",
+   "inicio": 1.94,
+   "dur": 0.28
+  },
+  {
+   "palabra": "body.",
+   "inicio": 2.22,
+   "dur": 0.38
+  }
+ ]
+}
