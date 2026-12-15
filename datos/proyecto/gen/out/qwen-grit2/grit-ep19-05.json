@@ -1,0 +1,432 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage one. The dive. Fourteen meters down, the water presses on you with more than twice the pressure you feel right now. It's cold, and it's dim, but divers work at this depth all the time. His tank sends air to a mouthpiece called a regulator. As long as it stays in his mouth, he can breathe. For you, the dive is green. With a tank and some training, fourteen meters is an ordinary day.",
+ "lineas": [
+  {
+   "texto": "Stage one.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.829
+  },
+  {
+   "texto": "The dive.",
+   "parrafo": 0,
+   "t0": 1.279,
+   "dur": 0.725
+  },
+  {
+   "texto": "Fourteen meters down, the water presses on you with more than twice the pressure you feel right now.",
+   "parrafo": 0,
+   "t0": 2.454,
+   "dur": 5.153
+  },
+  {
+   "texto": "It's cold, and it's dim, but divers work at this depth all the time.",
+   "parrafo": 0,
+   "t0": 8.057,
+   "dur": 5.422
+  },
+  {
+   "texto": "His tank sends air to a mouthpiece called a regulator.",
+   "parrafo": 0,
+   "t0": 13.929,
+   "dur": 2.927
+  },
+  {
+   "texto": "As long as it stays in his mouth, he can breathe.",
+   "parrafo": 0,
+   "t0": 17.306,
+   "dur": 2.517
+  },
+  {
+   "texto": "For you, the dive is green.",
+   "parrafo": 0,
+   "t0": 20.274,
+   "dur": 2.528
+  },
+  {
+   "texto": "With a tank and some training, fourteen meters is an ordinary day.",
+   "parrafo": 0,
+   "t0": 23.252,
+   "dur": 4.37
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 0.3,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.279,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dive.",
+   "inicio": 1.439,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Fourteen",
+   "inicio": 2.454,
+   "dur": 0.5
+  },
+  {
+   "palabra": "meters",
+   "inicio": 2.954,
+   "dur": 0.3
+  },
+  {
+   "palabra": "down,",
+   "inicio": 3.254,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.014,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water",
+   "inicio": 4.114,
+   "dur": 0.24
+  },
+  {
+   "palabra": "presses",
+   "inicio": 4.354,
+   "dur": 0.34
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.694,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 4.954,
+   "dur": 0.12
+  },
+  {
+   "palabra": "with",
+   "inicio": 5.074,
+   "dur": 0.16
+  },
+  {
+   "palabra": "more",
+   "inicio": 5.234,
+   "dur": 0.18
+  },
+  {
+   "palabra": "than",
+   "inicio": 5.414,
+   "dur": 0.18
+  },
+  {
+   "palabra": "twice",
+   "inicio": 5.594,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.834,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 6.114,
+   "dur": 0.3
+  },
+  {
+   "palabra": "you",
+   "inicio": 6.414,
+   "dur": 0.2
+  },
+  {
+   "palabra": "feel",
+   "inicio": 6.614,
+   "dur": 0.22
+  },
+  {
+   "palabra": "right",
+   "inicio": 6.834,
+   "dur": 0.22
+  },
+  {
+   "palabra": "now.",
+   "inicio": 7.054,
+   "dur": 0.26
+  },
+  {
+   "palabra": "It's",
+   "inicio": 8.057,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cold,",
+   "inicio": 8.337,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.097,
+   "dur": 0.06
+  },
+  {
+   "palabra": "it's",
+   "inicio": 9.157,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dim,",
+   "inicio": 9.437,
+   "dur": 0.24
+  },
+  {
+   "palabra": "but",
+   "inicio": 10.197,
+   "dur": 0.18
+  },
+  {
+   "palabra": "divers",
+   "inicio": 10.377,
+   "dur": 0.44
+  },
+  {
+   "palabra": "work",
+   "inicio": 10.817,
+   "dur": 0.5
+  },
+  {
+   "palabra": "at",
+   "inicio": 11.317,
+   "dur": 0.28
+  },
+  {
+   "palabra": "this",
+   "inicio": 11.597,
+   "dur": 0.26
+  },
+  {
+   "palabra": "depth",
+   "inicio": 11.857,
+   "dur": 0.36
+  },
+  {
+   "palabra": "all",
+   "inicio": 12.217,
+   "dur": 0.5
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.717,
+   "dur": 0.16
+  },
+  {
+   "palabra": "time.",
+   "inicio": 12.877,
+   "dur": 0.3
+  },
+  {
+   "palabra": "His",
+   "inicio": 13.929,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tank",
+   "inicio": 14.069,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sends",
+   "inicio": 14.409,
+   "dur": 0.3
+  },
+  {
+   "palabra": "air",
+   "inicio": 14.709,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.009,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.189,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mouthpiece",
+   "inicio": 15.309,
+   "dur": 0.46
+  },
+  {
+   "palabra": "called",
+   "inicio": 15.769,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.029,
+   "dur": 0.08
+  },
+  {
+   "palabra": "regulator.",
+   "inicio": 16.109,
+   "dur": 0.32
+  },
+  {
+   "palabra": "As",
+   "inicio": 17.306,
+   "dur": 0.16
+  },
+  {
+   "palabra": "long",
+   "inicio": 17.466,
+   "dur": 0.26
+  },
+  {
+   "palabra": "as",
+   "inicio": 17.726,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.906,
+   "dur": 0.1
+  },
+  {
+   "palabra": "stays",
+   "inicio": 18.006,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 18.246,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 18.446,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mouth,",
+   "inicio": 18.566,
+   "dur": 0.28
+  },
+  {
+   "palabra": "he",
+   "inicio": 19.046,
+   "dur": 0.1
+  },
+  {
+   "palabra": "can",
+   "inicio": 19.146,
+   "dur": 0.16
+  },
+  {
+   "palabra": "breathe.",
+   "inicio": 19.306,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 20.274,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 20.454,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.034,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dive",
+   "inicio": 21.194,
+   "dur": 0.46
+  },
+  {
+   "palabra": "is",
+   "inicio": 21.654,
+   "dur": 0.24
+  },
+  {
+   "palabra": "green.",
+   "inicio": 21.894,
+   "dur": 0.44
+  },
+  {
+   "palabra": "With",
+   "inicio": 23.252,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.412,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tank",
+   "inicio": 23.592,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 23.932,
+   "dur": 0.24
+  },
+  {
+   "palabra": "some",
+   "inicio": 24.172,
+   "dur": 0.16
+  },
+  {
+   "palabra": "training,",
+   "inicio": 24.332,
+   "dur": 0.4
+  },
+  {
+   "palabra": "fourteen",
+   "inicio": 25.052,
+   "dur": 0.36
+  },
+  {
+   "palabra": "meters",
+   "inicio": 25.412,
+   "dur": 0.42
+  },
+  {
+   "palabra": "is",
+   "inicio": 25.832,
+   "dur": 0.28
+  },
+  {
+   "palabra": "an",
+   "inicio": 26.112,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ordinary",
+   "inicio": 26.232,
+   "dur": 0.52
+  },
+  {
+   "palabra": "day.",
+   "inicio": 26.752,
+   "dur": 0.44
+  }
+ ]
+}
