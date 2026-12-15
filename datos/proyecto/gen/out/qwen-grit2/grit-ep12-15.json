@@ -1,0 +1,237 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Sun or no sun. Green. Stage five. The search. Back on the boat, Anthony woke up hours later. John was gone. He called the Coast Guard. They had no idea when or where John fell in.",
+ "lineas": [
+  {
+   "texto": "Sun or no sun.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.872
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 2.322,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 3.473,
+   "dur": 0.905
+  },
+  {
+   "texto": "The search.",
+   "parrafo": 1,
+   "t0": 4.828,
+   "dur": 0.796
+  },
+  {
+   "texto": "Back on the boat, Anthony woke up hours later.",
+   "parrafo": 1,
+   "t0": 6.074,
+   "dur": 3.095
+  },
+  {
+   "texto": "John was gone.",
+   "parrafo": 1,
+   "t0": 9.619,
+   "dur": 1.26
+  },
+  {
+   "texto": "He called the Coast Guard.",
+   "parrafo": 1,
+   "t0": 11.328,
+   "dur": 1.388
+  },
+  {
+   "texto": "They had no idea when or where John fell in.",
+   "parrafo": 1,
+   "t0": 13.166,
+   "dur": 2.738
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Sun",
+   "inicio": 0.0,
+   "dur": 0.54
+  },
+  {
+   "palabra": "or",
+   "inicio": 0.54,
+   "dur": 0.36
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.9,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sun.",
+   "inicio": 1.18,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 2.322,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 3.473,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five.",
+   "inicio": 3.793,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.828,
+   "dur": 0.14
+  },
+  {
+   "palabra": "search.",
+   "inicio": 4.968,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Back",
+   "inicio": 6.074,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 6.294,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.534,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boat,",
+   "inicio": 6.654,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Anthony",
+   "inicio": 7.134,
+   "dur": 0.26
+  },
+  {
+   "palabra": "woke",
+   "inicio": 7.394,
+   "dur": 0.38
+  },
+  {
+   "palabra": "up",
+   "inicio": 7.774,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hours",
+   "inicio": 8.014,
+   "dur": 0.36
+  },
+  {
+   "palabra": "later.",
+   "inicio": 8.374,
+   "dur": 0.42
+  },
+  {
+   "palabra": "John",
+   "inicio": 9.619,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.919,
+   "dur": 0.26
+  },
+  {
+   "palabra": "gone.",
+   "inicio": 10.179,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.328,
+   "dur": 0.14
+  },
+  {
+   "palabra": "called",
+   "inicio": 11.468,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.748,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Coast",
+   "inicio": 11.928,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Guard.",
+   "inicio": 12.168,
+   "dur": 0.3
+  },
+  {
+   "palabra": "They",
+   "inicio": 13.166,
+   "dur": 0.14
+  },
+  {
+   "palabra": "had",
+   "inicio": 13.306,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.526,
+   "dur": 0.2
+  },
+  {
+   "palabra": "idea",
+   "inicio": 13.726,
+   "dur": 0.34
+  },
+  {
+   "palabra": "when",
+   "inicio": 14.066,
+   "dur": 0.4
+  },
+  {
+   "palabra": "or",
+   "inicio": 14.466,
+   "dur": 0.26
+  },
+  {
+   "palabra": "where",
+   "inicio": 14.726,
+   "dur": 0.28
+  },
+  {
+   "palabra": "John",
+   "inicio": 15.006,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fell",
+   "inicio": 15.286,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in.",
+   "inicio": 15.526,
+   "dur": 0.2
+  }
+ ]
+}
