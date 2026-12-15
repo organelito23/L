@@ -1,0 +1,247 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'd be blown off instantly. But I weigh almost nothing, so I'd float down without a scratch. Somewhere over England. Alone. Yellow. Stage three. The cold. At that height, the air is usually around twenty degrees below zero.",
+ "lineas": [
+  {
+   "texto": "I'd be blown off instantly.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.914
+  },
+  {
+   "texto": "But I weigh almost nothing, so I'd float down without a scratch.",
+   "parrafo": 0,
+   "t0": 2.364,
+   "dur": 3.43
+  },
+  {
+   "texto": "Somewhere over England.",
+   "parrafo": 0,
+   "t0": 6.244,
+   "dur": 1.684
+  },
+  {
+   "texto": "Alone.",
+   "parrafo": 0,
+   "t0": 8.377,
+   "dur": 0.759
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 9.586,
+   "dur": 0.788
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 10.823,
+   "dur": 0.97
+  },
+  {
+   "texto": "The cold.",
+   "parrafo": 1,
+   "t0": 12.243,
+   "dur": 0.718
+  },
+  {
+   "texto": "At that height, the air is usually around twenty degrees below zero.",
+   "parrafo": 1,
+   "t0": 13.411,
+   "dur": 3.981
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'd",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "be",
+   "inicio": 0.24,
+   "dur": 0.12
+  },
+  {
+   "palabra": "blown",
+   "inicio": 0.36,
+   "dur": 0.4
+  },
+  {
+   "palabra": "off",
+   "inicio": 0.76,
+   "dur": 0.3
+  },
+  {
+   "palabra": "instantly.",
+   "inicio": 1.06,
+   "dur": 0.42
+  },
+  {
+   "palabra": "But",
+   "inicio": 2.364,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 2.524,
+   "dur": 0.14
+  },
+  {
+   "palabra": "weigh",
+   "inicio": 2.664,
+   "dur": 0.22
+  },
+  {
+   "palabra": "almost",
+   "inicio": 2.884,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nothing,",
+   "inicio": 3.244,
+   "dur": 0.48
+  },
+  {
+   "palabra": "so",
+   "inicio": 3.724,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 4.064,
+   "dur": 0.16
+  },
+  {
+   "palabra": "float",
+   "inicio": 4.224,
+   "dur": 0.18
+  },
+  {
+   "palabra": "down",
+   "inicio": 4.404,
+   "dur": 0.26
+  },
+  {
+   "palabra": "without",
+   "inicio": 4.664,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.944,
+   "dur": 0.18
+  },
+  {
+   "palabra": "scratch.",
+   "inicio": 5.124,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Somewhere",
+   "inicio": 6.244,
+   "dur": 0.66
+  },
+  {
+   "palabra": "over",
+   "inicio": 6.904,
+   "dur": 0.34
+  },
+  {
+   "palabra": "England.",
+   "inicio": 7.244,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Alone.",
+   "inicio": 8.377,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 9.586,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 10.823,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 11.163,
+   "dur": 0.42
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.243,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 12.383,
+   "dur": 0.3
+  },
+  {
+   "palabra": "At",
+   "inicio": 13.411,
+   "dur": 0.2
+  },
+  {
+   "palabra": "that",
+   "inicio": 13.611,
+   "dur": 0.22
+  },
+  {
+   "palabra": "height,",
+   "inicio": 13.831,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.431,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air",
+   "inicio": 14.551,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.811,
+   "dur": 0.16
+  },
+  {
+   "palabra": "usually",
+   "inicio": 14.971,
+   "dur": 0.3
+  },
+  {
+   "palabra": "around",
+   "inicio": 15.271,
+   "dur": 0.36
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 15.631,
+   "dur": 0.42
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 16.051,
+   "dur": 0.32
+  },
+  {
+   "palabra": "below",
+   "inicio": 16.371,
+   "dur": 0.32
+  },
+  {
+   "palabra": "zero.",
+   "inicio": 16.691,
+   "dur": 0.38
+  }
+ ]
+}
