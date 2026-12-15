@@ -1,0 +1,217 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "One girl lived through exactly that. So we know what it does to a human body. We'll go step by step. The storm. The fall. The jungle. The river. And the rescue.",
+ "lineas": [
+  {
+   "texto": "One girl lived through exactly that.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.213
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 2.663,
+   "dur": 2.335
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 5.448,
+   "dur": 1.162
+  },
+  {
+   "texto": "The storm.",
+   "parrafo": 0,
+   "t0": 7.06,
+   "dur": 0.868
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 0,
+   "t0": 8.379,
+   "dur": 0.885
+  },
+  {
+   "texto": "The jungle.",
+   "parrafo": 0,
+   "t0": 9.714,
+   "dur": 1.342
+  },
+  {
+   "texto": "The river.",
+   "parrafo": 0,
+   "t0": 11.506,
+   "dur": 0.762
+  },
+  {
+   "texto": "And the rescue.",
+   "parrafo": 0,
+   "t0": 12.718,
+   "dur": 1.047
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "One",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "girl",
+   "inicio": 0.22,
+   "dur": 0.32
+  },
+  {
+   "palabra": "lived",
+   "inicio": 0.54,
+   "dur": 0.3
+  },
+  {
+   "palabra": "through",
+   "inicio": 0.84,
+   "dur": 0.28
+  },
+  {
+   "palabra": "exactly",
+   "inicio": 1.12,
+   "dur": 0.42
+  },
+  {
+   "palabra": "that.",
+   "inicio": 1.54,
+   "dur": 0.46
+  },
+  {
+   "palabra": "So",
+   "inicio": 2.663,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 2.883,
+   "dur": 0.16
+  },
+  {
+   "palabra": "know",
+   "inicio": 3.043,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 3.203,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 3.383,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 3.503,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.743,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.923,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 4.043,
+   "dur": 0.26
+  },
+  {
+   "palabra": "body.",
+   "inicio": 4.303,
+   "dur": 0.4
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 5.448,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 5.628,
+   "dur": 0.12
+  },
+  {
+   "palabra": "step",
+   "inicio": 5.748,
+   "dur": 0.22
+  },
+  {
+   "palabra": "by",
+   "inicio": 5.968,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 6.168,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.06,
+   "dur": 0.14
+  },
+  {
+   "palabra": "storm.",
+   "inicio": 7.2,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.379,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 8.539,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.714,
+   "dur": 0.16
+  },
+  {
+   "palabra": "jungle.",
+   "inicio": 9.874,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.506,
+   "dur": 0.14
+  },
+  {
+   "palabra": "river.",
+   "inicio": 11.646,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.718,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.978,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 13.118,
+   "dur": 0.32
+  }
+ ]
+}
