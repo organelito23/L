@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Salí corriendo de la casa, descalzo, sin mirar atrás. Me quedé en la calle, temblando, hasta que llegó la policía. Revisaron todo. El clóset estaba vacío. Ninguna ventana forzada. Me dijeron que seguro yo mismo había tomado las fotos sin darme cuenta. Esa noche dormí en un hotel. A las tres de la mañana, el celular vibró. Una foto nueva. Era yo, dormido... en la cama del hotel. FIN. Seguime para la próxima historia.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.36,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.48,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Salí",
+   "inicio": 1.126,
+   "dur": 0.36
+  },
+  {
+   "palabra": "corriendo",
+   "inicio": 1.486,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.846,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.986,
+   "dur": 0.08
+  },
+  {
+   "palabra": "casa,",
+   "inicio": 2.066,
+   "dur": 0.28
+  },
+  {
+   "palabra": "descalzo,",
+   "inicio": 2.746,
+   "dur": 0.6
+  },
+  {
+   "palabra": "sin",
+   "inicio": 3.546,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mirar",
+   "inicio": 3.686,
+   "dur": 0.3
+  },
+  {
+   "palabra": "atrás.",
+   "inicio": 3.986,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Me",
+   "inicio": 4.943,
+   "dur": 0.16
+  },
+  {
+   "palabra": "quedé",
+   "inicio": 5.103,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.403,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.483,
+   "dur": 0.1
+  },
+  {
+   "palabra": "calle,",
+   "inicio": 5.583,
+   "dur": 0.34
+  },
+  {
+   "palabra": "temblando,",
+   "inicio": 6.123,
+   "dur": 0.56
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 6.923,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.083,
+   "dur": 0.14
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 7.223,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.403,
+   "dur": 0.14
+  },
+  {
+   "palabra": "policía.",
+   "inicio": 7.543,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Revisaron",
+   "inicio": 8.681,
+   "dur": 0.62
+  },
+  {
+   "palabra": "todo.",
+   "inicio": 9.301,
+   "dur": 0.3
+  },
+  {
+   "palabra": "El",
+   "inicio": 10.348,
+   "dur": 0.16
+  },
+  {
+   "palabra": "clóset",
+   "inicio": 10.508,
+   "dur": 0.5
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 11.008,
+   "dur": 0.34
+  },
+  {
+   "palabra": "vacío.",
+   "inicio": 11.348,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Ninguna",
+   "inicio": 12.409,
+   "dur": 0.44
+  },
+  {
+   "palabra": "ventana",
+   "inicio": 12.849,
+   "dur": 0.38
+  },
+  {
+   "palabra": "forzada.",
+   "inicio": 13.229,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Me",
+   "inicio": 14.306,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dijeron",
+   "inicio": 14.446,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.886,
+   "dur": 0.12
+  },
+  {
+   "palabra": "seguro",
+   "inicio": 15.006,
+   "dur": 0.34
+  },
+  {
+   "palabra": "yo",
+   "inicio": 15.346,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 15.526,
+   "dur": 0.3
+  },
+  {
+   "palabra": "había",
+   "inicio": 15.826,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tomado",
+   "inicio": 16.086,
+   "dur": 0.4
+  },
+  {
+   "palabra": "las",
+   "inicio": 16.486,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fotos",
+   "inicio": 16.626,
+   "dur": 0.32
+  },
+  {
+   "palabra": "sin",
+   "inicio": 16.946,
+   "dur": 0.3
+  },
+  {
+   "palabra": "darme",
+   "inicio": 17.246,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cuenta.",
+   "inicio": 17.546,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Esa",
+   "inicio": 18.506,
+   "dur": 0.28
+  },
+  {
+   "palabra": "noche",
+   "inicio": 18.786,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dormí",
+   "inicio": 19.006,
+   "dur": 0.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.526,
+   "dur": 0.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 19.646,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hotel.",
+   "inicio": 19.766,
+   "dur": 0.22
+  },
+  {
+   "palabra": "A",
+   "inicio": 20.689,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 20.829,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tres",
+   "inicio": 20.949,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.169,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.309,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mañana,",
+   "inicio": 21.409,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.149,
+   "dur": 0.1
+  },
+  {
+   "palabra": "celular",
+   "inicio": 22.249,
+   "dur": 0.38
+  },
+  {
+   "palabra": "vibró.",
+   "inicio": 22.629,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Una",
+   "inicio": 23.71,
+   "dur": 0.2
+  },
+  {
+   "palabra": "foto",
+   "inicio": 23.91,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nueva.",
+   "inicio": 24.15,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Era",
+   "inicio": 25.157,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yo,",
+   "inicio": 25.377,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dormido...",
+   "inicio": 25.657,
+   "dur": 1.14
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.797,
+   "dur": 0.46
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.257,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cama",
+   "inicio": 27.357,
+   "dur": 0.22
+  },
+  {
+   "palabra": "del",
+   "inicio": 27.577,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hotel.",
+   "inicio": 27.777,
+   "dur": 0.2
+  },
+  {
+   "palabra": "FIN.",
+   "inicio": 28.659,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Seguime",
+   "inicio": 29.562,
+   "dur": 0.44
+  },
+  {
+   "palabra": "para",
+   "inicio": 30.002,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.222,
+   "dur": 0.16
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 30.382,
+   "dur": 0.26
+  },
+  {
+   "palabra": "historia.",
+   "inicio": 30.642,
+   "dur": 0.34
+  }
+ ]
+}
