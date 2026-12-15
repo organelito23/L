@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you fell out of the sky, from ten kilometers up, with no parachute? Vesna Vulović lived through it. So we know what it does to a human body. We'll go step by step. The blast. The air.",
+ "lineas": [
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.631
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 1.081,
+   "dur": 5.073
+  },
+  {
+   "texto": "Today's question: what would happen if you fell out of the sky, from ten kilometers up, with no parachute?",
+   "parrafo": 0,
+   "t0": 6.604,
+   "dur": 5.715
+  },
+  {
+   "texto": "Vesna Vulović lived through it.",
+   "parrafo": 0,
+   "t0": 12.818,
+   "dur": 1.789
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 15.057,
+   "dur": 2.459
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 17.967,
+   "dur": 1.237
+  },
+  {
+   "texto": "The blast.",
+   "parrafo": 0,
+   "t0": 19.653,
+   "dur": 0.833
+  },
+  {
+   "texto": "The air.",
+   "parrafo": 0,
+   "t0": 20.936,
+   "dur": 0.851
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 0.24,
+   "dur": 0.28
+  },
+  {
+   "palabra": "On",
+   "inicio": 1.081,
+   "dur": 0.18
+  },
+  {
+   "palabra": "this",
+   "inicio": 1.261,
+   "dur": 0.22
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 1.481,
+   "dur": 0.5
+  },
+  {
+   "palabra": "we",
+   "inicio": 2.281,
+   "dur": 0.24
+  },
+  {
+   "palabra": "put",
+   "inicio": 2.521,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 2.761,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 2.881,
+   "dur": 0.18
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 3.061,
+   "dur": 0.54
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 3.601,
+   "dur": 0.8
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.641,
+   "dur": 0.28
+  },
+  {
+   "palabra": "see",
+   "inicio": 4.921,
+   "dur": 0.24
+  },
+  {
+   "palabra": "if",
+   "inicio": 5.161,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 5.281,
+   "dur": 0.14
+  },
+  {
+   "palabra": "make",
+   "inicio": 5.421,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.601,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 5.721,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 6.604,
+   "dur": 0.36
+  },
+  {
+   "palabra": "question:",
+   "inicio": 6.964,
+   "dur": 0.32
+  },
+  {
+   "palabra": "what",
+   "inicio": 7.644,
+   "dur": 0.18
+  },
+  {
+   "palabra": "would",
+   "inicio": 7.824,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happen",
+   "inicio": 7.964,
+   "dur": 0.4
+  },
+  {
+   "palabra": "if",
+   "inicio": 8.364,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 8.564,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fell",
+   "inicio": 8.664,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out",
+   "inicio": 8.864,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.064,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.164,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sky,",
+   "inicio": 9.244,
+   "dur": 0.3
+  },
+  {
+   "palabra": "from",
+   "inicio": 9.624,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ten",
+   "inicio": 9.784,
+   "dur": 0.32
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 10.104,
+   "dur": 0.46
+  },
+  {
+   "palabra": "up,",
+   "inicio": 10.564,
+   "dur": 0.48
+  },
+  {
+   "palabra": "with",
+   "inicio": 11.184,
+   "dur": 0.1
+  },
+  {
+   "palabra": "no",
+   "inicio": 11.284,
+   "dur": 0.2
+  },
+  {
+   "palabra": "parachute?",
+   "inicio": 11.484,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Vesna",
+   "inicio": 12.818,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Vulović",
+   "inicio": 13.218,
+   "dur": 0.56
+  },
+  {
+   "palabra": "lived",
+   "inicio": 13.778,
+   "dur": 0.24
+  },
+  {
+   "palabra": "through",
+   "inicio": 14.018,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it.",
+   "inicio": 14.318,
+   "dur": 0.2
+  },
+  {
+   "palabra": "So",
+   "inicio": 15.057,
+   "dur": 0.34
+  },
+  {
+   "palabra": "we",
+   "inicio": 15.397,
+   "dur": 0.2
+  },
+  {
+   "palabra": "know",
+   "inicio": 15.597,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 15.797,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 15.977,
+   "dur": 0.1
+  },
+  {
+   "palabra": "does",
+   "inicio": 16.077,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.337,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.537,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 16.657,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body.",
+   "inicio": 16.877,
+   "dur": 0.4
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 17.967,
+   "dur": 0.2
+  },
+  {
+   "palabra": "go",
+   "inicio": 18.167,
+   "dur": 0.1
+  },
+  {
+   "palabra": "step",
+   "inicio": 18.267,
+   "dur": 0.24
+  },
+  {
+   "palabra": "by",
+   "inicio": 18.507,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 18.707,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 19.653,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blast.",
+   "inicio": 19.793,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 20.936,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air.",
+   "inicio": 21.076,
+   "dur": 0.34
+  }
+ ]
+}
