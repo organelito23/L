@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Deanne is swept toward the brink too. On the shore, two tourists see her. John Hayes and John Quattrochi. John Hayes reaches out and grabs her thumb. They pull her out about six meters from the edge. Six meters. A couple of seconds more, and she would have gone over. Roger is farther out in the river.",
+ "lineas": [
+  {
+   "texto": "Deanne is swept toward the brink too.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.233
+  },
+  {
+   "texto": "On the shore, two tourists see her.",
+   "parrafo": 0,
+   "t0": 2.683,
+   "dur": 2.465
+  },
+  {
+   "texto": "John Hayes and John Quattrochi.",
+   "parrafo": 0,
+   "t0": 5.598,
+   "dur": 1.779
+  },
+  {
+   "texto": "John Hayes reaches out and grabs her thumb.",
+   "parrafo": 0,
+   "t0": 7.827,
+   "dur": 2.221
+  },
+  {
+   "texto": "They pull her out about six meters from the edge.",
+   "parrafo": 0,
+   "t0": 10.498,
+   "dur": 2.657
+  },
+  {
+   "texto": "Six meters.",
+   "parrafo": 0,
+   "t0": 13.605,
+   "dur": 1.251
+  },
+  {
+   "texto": "A couple of seconds more, and she would have gone over.",
+   "parrafo": 0,
+   "t0": 15.306,
+   "dur": 3.138
+  },
+  {
+   "texto": "Roger is farther out in the river.",
+   "parrafo": 0,
+   "t0": 18.893,
+   "dur": 1.964
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Deanne",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "swept",
+   "inicio": 0.46,
+   "dur": 0.3
+  },
+  {
+   "palabra": "toward",
+   "inicio": 0.76,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.1,
+   "dur": 0.18
+  },
+  {
+   "palabra": "brink",
+   "inicio": 1.28,
+   "dur": 0.34
+  },
+  {
+   "palabra": "too.",
+   "inicio": 1.62,
+   "dur": 0.3
+  },
+  {
+   "palabra": "On",
+   "inicio": 2.683,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.863,
+   "dur": 0.14
+  },
+  {
+   "palabra": "shore,",
+   "inicio": 3.003,
+   "dur": 0.3
+  },
+  {
+   "palabra": "two",
+   "inicio": 3.683,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tourists",
+   "inicio": 3.903,
+   "dur": 0.5
+  },
+  {
+   "palabra": "see",
+   "inicio": 4.403,
+   "dur": 0.34
+  },
+  {
+   "palabra": "her.",
+   "inicio": 4.743,
+   "dur": 0.22
+  },
+  {
+   "palabra": "John",
+   "inicio": 5.598,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Hayes",
+   "inicio": 5.858,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.198,
+   "dur": 0.1
+  },
+  {
+   "palabra": "John",
+   "inicio": 6.298,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Quattrochi.",
+   "inicio": 6.538,
+   "dur": 0.6
+  },
+  {
+   "palabra": "John",
+   "inicio": 7.827,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Hayes",
+   "inicio": 8.067,
+   "dur": 0.4
+  },
+  {
+   "palabra": "reaches",
+   "inicio": 8.467,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out",
+   "inicio": 8.707,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.927,
+   "dur": 0.18
+  },
+  {
+   "palabra": "grabs",
+   "inicio": 9.107,
+   "dur": 0.28
+  },
+  {
+   "palabra": "her",
+   "inicio": 9.387,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thumb.",
+   "inicio": 9.607,
+   "dur": 0.28
+  },
+  {
+   "palabra": "They",
+   "inicio": 10.498,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pull",
+   "inicio": 10.638,
+   "dur": 0.26
+  },
+  {
+   "palabra": "her",
+   "inicio": 10.898,
+   "dur": 0.18
+  },
+  {
+   "palabra": "out",
+   "inicio": 11.078,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 11.238,
+   "dur": 0.22
+  },
+  {
+   "palabra": "six",
+   "inicio": 11.458,
+   "dur": 0.36
+  },
+  {
+   "palabra": "meters",
+   "inicio": 11.818,
+   "dur": 0.38
+  },
+  {
+   "palabra": "from",
+   "inicio": 12.198,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.498,
+   "dur": 0.14
+  },
+  {
+   "palabra": "edge.",
+   "inicio": 12.638,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Six",
+   "inicio": 13.605,
+   "dur": 0.4
+  },
+  {
+   "palabra": "meters.",
+   "inicio": 14.005,
+   "dur": 0.44
+  },
+  {
+   "palabra": "A",
+   "inicio": 15.306,
+   "dur": 0.16
+  },
+  {
+   "palabra": "couple",
+   "inicio": 15.466,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.706,
+   "dur": 0.14
+  },
+  {
+   "palabra": "seconds",
+   "inicio": 15.846,
+   "dur": 0.28
+  },
+  {
+   "palabra": "more,",
+   "inicio": 16.126,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.846,
+   "dur": 0.12
+  },
+  {
+   "palabra": "she",
+   "inicio": 16.966,
+   "dur": 0.24
+  },
+  {
+   "palabra": "would",
+   "inicio": 17.206,
+   "dur": 0.18
+  },
+  {
+   "palabra": "have",
+   "inicio": 17.386,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gone",
+   "inicio": 17.506,
+   "dur": 0.22
+  },
+  {
+   "palabra": "over.",
+   "inicio": 17.726,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Roger",
+   "inicio": 18.893,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 19.233,
+   "dur": 0.3
+  },
+  {
+   "palabra": "farther",
+   "inicio": 19.533,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out",
+   "inicio": 19.813,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 20.113,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.293,
+   "dur": 0.08
+  },
+  {
+   "palabra": "river.",
+   "inicio": 20.373,
+   "dur": 0.2
+  }
+ ]
+}
