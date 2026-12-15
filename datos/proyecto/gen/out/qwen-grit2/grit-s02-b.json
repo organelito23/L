@@ -1,0 +1,255 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "On board were tiny worms, sealed in metal canisters about the size of a thermos. The shuttle came apart. The canisters didn't. They fell all the way down to Texas. Almost three months later, scientists opened them. And the worms were moving.",
+ "lineas": [
+  {
+   "texto": "On board were tiny worms, sealed in metal canisters about the size of a thermos.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.835
+  },
+  {
+   "texto": "The shuttle came apart.",
+   "parrafo": 0,
+   "t0": 5.285,
+   "dur": 1.378
+  },
+  {
+   "texto": "The canisters didn't.",
+   "parrafo": 0,
+   "t0": 7.113,
+   "dur": 1.262
+  },
+  {
+   "texto": "They fell all the way down to Texas.",
+   "parrafo": 1,
+   "t0": 8.826,
+   "dur": 2.107
+  },
+  {
+   "texto": "Almost three months later, scientists opened them.",
+   "parrafo": 1,
+   "t0": 11.383,
+   "dur": 2.693
+  },
+  {
+   "texto": "And the worms were moving.",
+   "parrafo": 1,
+   "t0": 14.526,
+   "dur": 1.718
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "On",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "board",
+   "inicio": 0.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "were",
+   "inicio": 0.44,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 0.62,
+   "dur": 0.38
+  },
+  {
+   "palabra": "worms,",
+   "inicio": 1.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "sealed",
+   "inicio": 1.74,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.02,
+   "dur": 0.2
+  },
+  {
+   "palabra": "metal",
+   "inicio": 2.22,
+   "dur": 0.28
+  },
+  {
+   "palabra": "canisters",
+   "inicio": 2.5,
+   "dur": 0.56
+  },
+  {
+   "palabra": "about",
+   "inicio": 3.06,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "size",
+   "inicio": 3.64,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.96,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.12,
+   "dur": 0.06
+  },
+  {
+   "palabra": "thermos.",
+   "inicio": 4.18,
+   "dur": 0.52
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.285,
+   "dur": 0.12
+  },
+  {
+   "palabra": "shuttle",
+   "inicio": 5.405,
+   "dur": 0.28
+  },
+  {
+   "palabra": "came",
+   "inicio": 5.685,
+   "dur": 0.3
+  },
+  {
+   "palabra": "apart.",
+   "inicio": 5.985,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.113,
+   "dur": 0.12
+  },
+  {
+   "palabra": "canisters",
+   "inicio": 7.233,
+   "dur": 0.52
+  },
+  {
+   "palabra": "didn't.",
+   "inicio": 7.753,
+   "dur": 0.54
+  },
+  {
+   "palabra": "They",
+   "inicio": 8.826,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fell",
+   "inicio": 8.986,
+   "dur": 0.3
+  },
+  {
+   "palabra": "all",
+   "inicio": 9.286,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.646,
+   "dur": 0.12
+  },
+  {
+   "palabra": "way",
+   "inicio": 9.766,
+   "dur": 0.12
+  },
+  {
+   "palabra": "down",
+   "inicio": 9.886,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.066,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Texas.",
+   "inicio": 10.226,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Almost",
+   "inicio": 11.383,
+   "dur": 0.36
+  },
+  {
+   "palabra": "three",
+   "inicio": 11.743,
+   "dur": 0.32
+  },
+  {
+   "palabra": "months",
+   "inicio": 12.063,
+   "dur": 0.2
+  },
+  {
+   "palabra": "later,",
+   "inicio": 12.263,
+   "dur": 0.36
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 12.763,
+   "dur": 0.38
+  },
+  {
+   "palabra": "opened",
+   "inicio": 13.143,
+   "dur": 0.46
+  },
+  {
+   "palabra": "them.",
+   "inicio": 13.603,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 14.526,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.686,
+   "dur": 0.14
+  },
+  {
+   "palabra": "worms",
+   "inicio": 14.826,
+   "dur": 0.28
+  },
+  {
+   "palabra": "were",
+   "inicio": 15.106,
+   "dur": 0.28
+  },
+  {
+   "palabra": "moving.",
+   "inicio": 15.386,
+   "dur": 0.38
+  }
+ ]
+}
