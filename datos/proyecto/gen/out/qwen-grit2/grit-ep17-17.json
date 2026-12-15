@@ -1,0 +1,302 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "After sixty nine days, they had been trapped underground longer than anyone known to have survived. Millions of people around the world watched the rescue live. Doctors found most of the men in surprisingly good shape. Let's look at the scoreboard. The collapse. The hunger. The heat. The wait.",
+ "lineas": [
+  {
+   "texto": "After sixty nine days, they had been trapped underground longer than anyone known to have survived.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.04
+  },
+  {
+   "texto": "Millions of people around the world watched the rescue live.",
+   "parrafo": 0,
+   "t0": 5.49,
+   "dur": 3.182
+  },
+  {
+   "texto": "Doctors found most of the men in surprisingly good shape.",
+   "parrafo": 0,
+   "t0": 9.122,
+   "dur": 3.347
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 12.919,
+   "dur": 1.45
+  },
+  {
+   "texto": "The collapse.",
+   "parrafo": 1,
+   "t0": 14.818,
+   "dur": 0.857
+  },
+  {
+   "texto": "The hunger.",
+   "parrafo": 1,
+   "t0": 16.126,
+   "dur": 0.923
+  },
+  {
+   "texto": "The heat.",
+   "parrafo": 1,
+   "t0": 17.499,
+   "dur": 0.56
+  },
+  {
+   "texto": "The wait.",
+   "parrafo": 1,
+   "t0": 18.509,
+   "dur": 0.571
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "After",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 0.28,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nine",
+   "inicio": 0.62,
+   "dur": 0.32
+  },
+  {
+   "palabra": "days,",
+   "inicio": 0.94,
+   "dur": 0.36
+  },
+  {
+   "palabra": "they",
+   "inicio": 1.54,
+   "dur": 0.12
+  },
+  {
+   "palabra": "had",
+   "inicio": 1.66,
+   "dur": 0.12
+  },
+  {
+   "palabra": "been",
+   "inicio": 1.78,
+   "dur": 0.16
+  },
+  {
+   "palabra": "trapped",
+   "inicio": 1.94,
+   "dur": 0.26
+  },
+  {
+   "palabra": "underground",
+   "inicio": 2.2,
+   "dur": 0.58
+  },
+  {
+   "palabra": "longer",
+   "inicio": 2.78,
+   "dur": 0.38
+  },
+  {
+   "palabra": "than",
+   "inicio": 3.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "anyone",
+   "inicio": 3.42,
+   "dur": 0.38
+  },
+  {
+   "palabra": "known",
+   "inicio": 3.8,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.06,
+   "dur": 0.18
+  },
+  {
+   "palabra": "have",
+   "inicio": 4.24,
+   "dur": 0.12
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 4.36,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Millions",
+   "inicio": 5.49,
+   "dur": 0.54
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.03,
+   "dur": 0.12
+  },
+  {
+   "palabra": "people",
+   "inicio": 6.15,
+   "dur": 0.26
+  },
+  {
+   "palabra": "around",
+   "inicio": 6.41,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.75,
+   "dur": 0.2
+  },
+  {
+   "palabra": "world",
+   "inicio": 6.95,
+   "dur": 0.3
+  },
+  {
+   "palabra": "watched",
+   "inicio": 7.25,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.57,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 7.73,
+   "dur": 0.34
+  },
+  {
+   "palabra": "live.",
+   "inicio": 8.07,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Doctors",
+   "inicio": 9.151,
+   "dur": 0.261
+  },
+  {
+   "palabra": "found",
+   "inicio": 9.702,
+   "dur": 0.16
+  },
+  {
+   "palabra": "most",
+   "inicio": 9.862,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.142,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.322,
+   "dur": 0.1
+  },
+  {
+   "palabra": "men",
+   "inicio": 10.422,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.682,
+   "dur": 0.26
+  },
+  {
+   "palabra": "surprisingly",
+   "inicio": 10.942,
+   "dur": 0.64
+  },
+  {
+   "palabra": "good",
+   "inicio": 11.582,
+   "dur": 0.4
+  },
+  {
+   "palabra": "shape.",
+   "inicio": 11.982,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 12.919,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 13.199,
+   "dur": 0.12
+  },
+  {
+   "palabra": "at",
+   "inicio": 13.319,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.439,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 13.519,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.818,
+   "dur": 0.14
+  },
+  {
+   "palabra": "collapse.",
+   "inicio": 14.958,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.126,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hunger.",
+   "inicio": 16.286,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 17.499,
+   "dur": 0.14
+  },
+  {
+   "palabra": "heat.",
+   "inicio": 17.639,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.509,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 18.649,
+   "dur": 0.18
+  }
+ ]
+}
