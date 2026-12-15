@@ -1,0 +1,287 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The storm. About twenty five minutes after takeoff, the plane flew into a huge thunderstorm. It shook hard. Bags and Christmas presents fell out of the overhead bins. People screamed. Juliane was sitting by the window. She saw a bright light on the right wing. Lightning.",
+ "lineas": [
+  {
+   "texto": "The storm.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.855
+  },
+  {
+   "texto": "About twenty five minutes after takeoff, the plane flew into a huge thunderstorm.",
+   "parrafo": 0,
+   "t0": 1.305,
+   "dur": 5.024
+  },
+  {
+   "texto": "It shook hard.",
+   "parrafo": 0,
+   "t0": 6.779,
+   "dur": 1.079
+  },
+  {
+   "texto": "Bags and Christmas presents fell out of the overhead bins.",
+   "parrafo": 0,
+   "t0": 8.308,
+   "dur": 3.009
+  },
+  {
+   "texto": "People screamed.",
+   "parrafo": 0,
+   "t0": 11.767,
+   "dur": 1.086
+  },
+  {
+   "texto": "Juliane was sitting by the window.",
+   "parrafo": 0,
+   "t0": 13.304,
+   "dur": 1.855
+  },
+  {
+   "texto": "She saw a bright light on the right wing.",
+   "parrafo": 0,
+   "t0": 15.609,
+   "dur": 2.355
+  },
+  {
+   "texto": "Lightning.",
+   "parrafo": 0,
+   "t0": 18.414,
+   "dur": 0.685
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "storm.",
+   "inicio": 0.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "About",
+   "inicio": 1.305,
+   "dur": 0.26
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 1.565,
+   "dur": 0.52
+  },
+  {
+   "palabra": "five",
+   "inicio": 2.085,
+   "dur": 0.4
+  },
+  {
+   "palabra": "minutes",
+   "inicio": 2.485,
+   "dur": 0.38
+  },
+  {
+   "palabra": "after",
+   "inicio": 2.865,
+   "dur": 0.34
+  },
+  {
+   "palabra": "takeoff,",
+   "inicio": 3.205,
+   "dur": 0.56
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.965,
+   "dur": 0.14
+  },
+  {
+   "palabra": "plane",
+   "inicio": 4.105,
+   "dur": 0.34
+  },
+  {
+   "palabra": "flew",
+   "inicio": 4.445,
+   "dur": 0.3
+  },
+  {
+   "palabra": "into",
+   "inicio": 4.745,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.945,
+   "dur": 0.18
+  },
+  {
+   "palabra": "huge",
+   "inicio": 5.125,
+   "dur": 0.28
+  },
+  {
+   "palabra": "thunderstorm.",
+   "inicio": 5.405,
+   "dur": 0.38
+  },
+  {
+   "palabra": "It",
+   "inicio": 6.779,
+   "dur": 0.16
+  },
+  {
+   "palabra": "shook",
+   "inicio": 6.939,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hard.",
+   "inicio": 7.159,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Bags",
+   "inicio": 8.308,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.648,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Christmas",
+   "inicio": 8.788,
+   "dur": 0.28
+  },
+  {
+   "palabra": "presents",
+   "inicio": 9.068,
+   "dur": 0.46
+  },
+  {
+   "palabra": "fell",
+   "inicio": 9.528,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out",
+   "inicio": 9.808,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.048,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.148,
+   "dur": 0.1
+  },
+  {
+   "palabra": "overhead",
+   "inicio": 10.248,
+   "dur": 0.32
+  },
+  {
+   "palabra": "bins.",
+   "inicio": 10.568,
+   "dur": 0.42
+  },
+  {
+   "palabra": "People",
+   "inicio": 11.767,
+   "dur": 0.26
+  },
+  {
+   "palabra": "screamed.",
+   "inicio": 12.027,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Juliane",
+   "inicio": 13.304,
+   "dur": 0.5
+  },
+  {
+   "palabra": "was",
+   "inicio": 13.804,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sitting",
+   "inicio": 14.004,
+   "dur": 0.24
+  },
+  {
+   "palabra": "by",
+   "inicio": 14.244,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.464,
+   "dur": 0.12
+  },
+  {
+   "palabra": "window.",
+   "inicio": 14.584,
+   "dur": 0.24
+  },
+  {
+   "palabra": "She",
+   "inicio": 15.609,
+   "dur": 0.18
+  },
+  {
+   "palabra": "saw",
+   "inicio": 15.789,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.049,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bright",
+   "inicio": 16.189,
+   "dur": 0.34
+  },
+  {
+   "palabra": "light",
+   "inicio": 16.529,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 16.909,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.109,
+   "dur": 0.12
+  },
+  {
+   "palabra": "right",
+   "inicio": 17.229,
+   "dur": 0.22
+  },
+  {
+   "palabra": "wing.",
+   "inicio": 17.449,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Lightning.",
+   "inicio": 18.414,
+   "dur": 0.38
+  }
+ ]
+}
