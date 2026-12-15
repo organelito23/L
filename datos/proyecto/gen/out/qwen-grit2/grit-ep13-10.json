@@ -1,0 +1,367 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And she landed in the thick jungle, where trees and leaves broke her fall. She woke up the next day with a broken collarbone, a deep cut on her arm, and one eye swollen shut. For you, the fall should be red. Almost nobody survives a fall like this. But she did. So, just barely, yellow. For me? Small things fall slowly.",
+ "lineas": [
+  {
+   "texto": "And she landed in the thick jungle, where trees and leaves broke her fall.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.278
+  },
+  {
+   "texto": "She woke up the next day with a broken collarbone, a deep cut on her arm, and one eye swollen shut.",
+   "parrafo": 0,
+   "t0": 4.728,
+   "dur": 6.935
+  },
+  {
+   "texto": "For you, the fall should be red.",
+   "parrafo": 0,
+   "t0": 12.113,
+   "dur": 2.019
+  },
+  {
+   "texto": "Almost nobody survives a fall like this.",
+   "parrafo": 0,
+   "t0": 14.582,
+   "dur": 2.28
+  },
+  {
+   "texto": "But she did.",
+   "parrafo": 0,
+   "t0": 17.312,
+   "dur": 0.842
+  },
+  {
+   "texto": "So, just barely, yellow.",
+   "parrafo": 0,
+   "t0": 18.604,
+   "dur": 2.126
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 21.179,
+   "dur": 0.677
+  },
+  {
+   "texto": "Small things fall slowly.",
+   "parrafo": 0,
+   "t0": 22.356,
+   "dur": 1.697
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "she",
+   "inicio": 0.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "landed",
+   "inicio": 0.36,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 0.76,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.96,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thick",
+   "inicio": 1.06,
+   "dur": 0.26
+  },
+  {
+   "palabra": "jungle,",
+   "inicio": 1.32,
+   "dur": 0.4
+  },
+  {
+   "palabra": "where",
+   "inicio": 1.96,
+   "dur": 0.24
+  },
+  {
+   "palabra": "trees",
+   "inicio": 2.2,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "leaves",
+   "inicio": 2.8,
+   "dur": 0.3
+  },
+  {
+   "palabra": "broke",
+   "inicio": 3.1,
+   "dur": 0.36
+  },
+  {
+   "palabra": "her",
+   "inicio": 3.46,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 3.66,
+   "dur": 0.34
+  },
+  {
+   "palabra": "She",
+   "inicio": 4.728,
+   "dur": 0.2
+  },
+  {
+   "palabra": "woke",
+   "inicio": 4.928,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up",
+   "inicio": 5.168,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.348,
+   "dur": 0.16
+  },
+  {
+   "palabra": "next",
+   "inicio": 5.508,
+   "dur": 0.2
+  },
+  {
+   "palabra": "day",
+   "inicio": 5.708,
+   "dur": 0.28
+  },
+  {
+   "palabra": "with",
+   "inicio": 5.988,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.148,
+   "dur": 0.14
+  },
+  {
+   "palabra": "broken",
+   "inicio": 6.288,
+   "dur": 0.34
+  },
+  {
+   "palabra": "collarbone,",
+   "inicio": 6.628,
+   "dur": 0.76
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.768,
+   "dur": 0.1
+  },
+  {
+   "palabra": "deep",
+   "inicio": 7.868,
+   "dur": 0.38
+  },
+  {
+   "palabra": "cut",
+   "inicio": 8.248,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.628,
+   "dur": 0.22
+  },
+  {
+   "palabra": "her",
+   "inicio": 8.848,
+   "dur": 0.16
+  },
+  {
+   "palabra": "arm,",
+   "inicio": 9.008,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.628,
+   "dur": 0.14
+  },
+  {
+   "palabra": "one",
+   "inicio": 9.768,
+   "dur": 0.32
+  },
+  {
+   "palabra": "eye",
+   "inicio": 10.088,
+   "dur": 0.4
+  },
+  {
+   "palabra": "swollen",
+   "inicio": 10.488,
+   "dur": 0.42
+  },
+  {
+   "palabra": "shut.",
+   "inicio": 10.908,
+   "dur": 0.48
+  },
+  {
+   "palabra": "For",
+   "inicio": 12.113,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 12.293,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.793,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fall",
+   "inicio": 12.893,
+   "dur": 0.22
+  },
+  {
+   "palabra": "should",
+   "inicio": 13.113,
+   "dur": 0.2
+  },
+  {
+   "palabra": "be",
+   "inicio": 13.313,
+   "dur": 0.16
+  },
+  {
+   "palabra": "red.",
+   "inicio": 13.473,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Almost",
+   "inicio": 14.582,
+   "dur": 0.3
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 14.882,
+   "dur": 0.36
+  },
+  {
+   "palabra": "survives",
+   "inicio": 15.242,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.542,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fall",
+   "inicio": 15.862,
+   "dur": 0.2
+  },
+  {
+   "palabra": "like",
+   "inicio": 16.062,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this.",
+   "inicio": 16.282,
+   "dur": 0.32
+  },
+  {
+   "palabra": "But",
+   "inicio": 17.312,
+   "dur": 0.16
+  },
+  {
+   "palabra": "she",
+   "inicio": 17.472,
+   "dur": 0.22
+  },
+  {
+   "palabra": "did.",
+   "inicio": 17.692,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So,",
+   "inicio": 18.604,
+   "dur": 0.34
+  },
+  {
+   "palabra": "just",
+   "inicio": 19.204,
+   "dur": 0.26
+  },
+  {
+   "palabra": "barely,",
+   "inicio": 19.464,
+   "dur": 0.44
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 20.144,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 21.179,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 21.379,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Small",
+   "inicio": 22.356,
+   "dur": 0.36
+  },
+  {
+   "palabra": "things",
+   "inicio": 22.716,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fall",
+   "inicio": 22.976,
+   "dur": 0.34
+  },
+  {
+   "palabra": "slowly.",
+   "inicio": 23.316,
+   "dur": 0.34
+  }
+ ]
+}
