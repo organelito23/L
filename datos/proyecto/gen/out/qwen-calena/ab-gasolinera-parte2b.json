@@ -1,0 +1,422 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Le dije: señora, su tarjeta no pasó, ¿me acompaña a la caja? Se bajó molesta. Adentro le susurré lo que había visto, y llamamos a la policía. Cuando salimos, el carro seguía ahí. Las puertas cerradas. La policía abrió la de atrás... y estaba vacía. Revisaron las cámaras de la gasolinera. En el video, el hombre nunca se bajó del carro. Se bajó del techo de la tienda. Y entró justo detrás de nosotros. FIN. Seguime para la próxima historia.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.42,
+   "dur": 0.14
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.56,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Le",
+   "inicio": 1.32,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dije:",
+   "inicio": 1.48,
+   "dur": 0.28
+  },
+  {
+   "palabra": "señora,",
+   "inicio": 2.34,
+   "dur": 0.42
+  },
+  {
+   "palabra": "su",
+   "inicio": 3.24,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tarjeta",
+   "inicio": 3.36,
+   "dur": 0.42
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.78,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pasó,",
+   "inicio": 3.9,
+   "dur": 0.3
+  },
+  {
+   "palabra": "¿me",
+   "inicio": 4.62,
+   "dur": 0.12
+  },
+  {
+   "palabra": "acompaña",
+   "inicio": 4.74,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.2,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.28,
+   "dur": 0.06
+  },
+  {
+   "palabra": "caja?",
+   "inicio": 5.32,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Se",
+   "inicio": 6.251,
+   "dur": 0.34
+  },
+  {
+   "palabra": "bajó",
+   "inicio": 6.591,
+   "dur": 0.34
+  },
+  {
+   "palabra": "molesta.",
+   "inicio": 6.931,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Adentro",
+   "inicio": 7.974,
+   "dur": 0.48
+  },
+  {
+   "palabra": "le",
+   "inicio": 8.454,
+   "dur": 0.12
+  },
+  {
+   "palabra": "susurré",
+   "inicio": 8.574,
+   "dur": 0.44
+  },
+  {
+   "palabra": "lo",
+   "inicio": 9.014,
+   "dur": 0.08
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.094,
+   "dur": 0.12
+  },
+  {
+   "palabra": "había",
+   "inicio": 9.214,
+   "dur": 0.2
+  },
+  {
+   "palabra": "visto,",
+   "inicio": 9.414,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.134,
+   "dur": 0.42
+  },
+  {
+   "palabra": "llamamos",
+   "inicio": 10.554,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.954,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.054,
+   "dur": 0.06
+  },
+  {
+   "palabra": "policía.",
+   "inicio": 11.114,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 12.108,
+   "dur": 0.18
+  },
+  {
+   "palabra": "salimos,",
+   "inicio": 12.288,
+   "dur": 0.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.948,
+   "dur": 0.12
+  },
+  {
+   "palabra": "carro",
+   "inicio": 13.068,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seguía",
+   "inicio": 13.348,
+   "dur": 0.46
+  },
+  {
+   "palabra": "ahí.",
+   "inicio": 13.808,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Las",
+   "inicio": 14.565,
+   "dur": 0.16
+  },
+  {
+   "palabra": "puertas",
+   "inicio": 14.725,
+   "dur": 0.32
+  },
+  {
+   "palabra": "cerradas.",
+   "inicio": 15.045,
+   "dur": 0.42
+  },
+  {
+   "palabra": "La",
+   "inicio": 16.196,
+   "dur": 0.12
+  },
+  {
+   "palabra": "policía",
+   "inicio": 16.316,
+   "dur": 0.52
+  },
+  {
+   "palabra": "abrió",
+   "inicio": 16.836,
+   "dur": 0.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.116,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.256,
+   "dur": 0.1
+  },
+  {
+   "palabra": "atrás...",
+   "inicio": 17.356,
+   "dur": 0.74
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.096,
+   "dur": 0.3
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 18.396,
+   "dur": 0.26
+  },
+  {
+   "palabra": "vacía.",
+   "inicio": 18.656,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Revisaron",
+   "inicio": 19.786,
+   "dur": 0.52
+  },
+  {
+   "palabra": "las",
+   "inicio": 20.306,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cámaras",
+   "inicio": 20.486,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.886,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.986,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gasolinera.",
+   "inicio": 21.066,
+   "dur": 0.62
+  },
+  {
+   "palabra": "En",
+   "inicio": 22.275,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.435,
+   "dur": 0.12
+  },
+  {
+   "palabra": "video,",
+   "inicio": 22.555,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.195,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hombre",
+   "inicio": 23.335,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 23.555,
+   "dur": 0.32
+  },
+  {
+   "palabra": "se",
+   "inicio": 23.875,
+   "dur": 0.24
+  },
+  {
+   "palabra": "bajó",
+   "inicio": 24.115,
+   "dur": 0.32
+  },
+  {
+   "palabra": "del",
+   "inicio": 24.435,
+   "dur": 0.12
+  },
+  {
+   "palabra": "carro.",
+   "inicio": 24.555,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Se",
+   "inicio": 25.522,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bajó",
+   "inicio": 25.702,
+   "dur": 0.42
+  },
+  {
+   "palabra": "del",
+   "inicio": 26.122,
+   "dur": 0.12
+  },
+  {
+   "palabra": "techo",
+   "inicio": 26.242,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.642,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.722,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tienda.",
+   "inicio": 26.822,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Y",
+   "inicio": 27.849,
+   "dur": 0.18
+  },
+  {
+   "palabra": "entró",
+   "inicio": 28.029,
+   "dur": 0.32
+  },
+  {
+   "palabra": "justo",
+   "inicio": 28.349,
+   "dur": 0.24
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 28.589,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.069,
+   "dur": 0.08
+  },
+  {
+   "palabra": "nosotros.",
+   "inicio": 29.149,
+   "dur": 0.26
+  },
+  {
+   "palabra": "FIN.",
+   "inicio": 30.324,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Seguime",
+   "inicio": 31.227,
+   "dur": 0.48
+  },
+  {
+   "palabra": "para",
+   "inicio": 31.707,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 31.907,
+   "dur": 0.14
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 32.047,
+   "dur": 0.3
+  },
+  {
+   "palabra": "historia.",
+   "inicio": 32.347,
+   "dur": 0.3
+  }
+ ]
+}
