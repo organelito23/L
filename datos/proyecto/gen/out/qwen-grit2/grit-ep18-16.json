@@ -1,0 +1,210 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The training helped. The ship coming back helped. But when the air ran out, what saved him was a partner who went straight back for him. I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "The training helped.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.2
+  },
+  {
+   "texto": "The ship coming back helped.",
+   "parrafo": 0,
+   "t0": 1.65,
+   "dur": 1.499
+  },
+  {
+   "texto": "But when the air ran out, what saved him was a partner who went straight back for him.",
+   "parrafo": 0,
+   "t0": 3.599,
+   "dur": 5.192
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 9.241,
+   "dur": 0.619
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 1,
+   "t0": 10.31,
+   "dur": 1.58
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 1,
+   "t0": 12.339,
+   "dur": 1.081
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "training",
+   "inicio": 0.1,
+   "dur": 0.4
+  },
+  {
+   "palabra": "helped.",
+   "inicio": 0.5,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.65,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 1.75,
+   "dur": 0.22
+  },
+  {
+   "palabra": "coming",
+   "inicio": 1.97,
+   "dur": 0.28
+  },
+  {
+   "palabra": "back",
+   "inicio": 2.25,
+   "dur": 0.3
+  },
+  {
+   "palabra": "helped.",
+   "inicio": 2.55,
+   "dur": 0.32
+  },
+  {
+   "palabra": "But",
+   "inicio": 3.599,
+   "dur": 0.16
+  },
+  {
+   "palabra": "when",
+   "inicio": 3.759,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.999,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air",
+   "inicio": 4.139,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ran",
+   "inicio": 4.419,
+   "dur": 0.34
+  },
+  {
+   "palabra": "out,",
+   "inicio": 4.759,
+   "dur": 0.4
+  },
+  {
+   "palabra": "what",
+   "inicio": 5.559,
+   "dur": 0.22
+  },
+  {
+   "palabra": "saved",
+   "inicio": 5.779,
+   "dur": 0.48
+  },
+  {
+   "palabra": "him",
+   "inicio": 6.259,
+   "dur": 0.22
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.479,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.659,
+   "dur": 0.12
+  },
+  {
+   "palabra": "partner",
+   "inicio": 6.779,
+   "dur": 0.34
+  },
+  {
+   "palabra": "who",
+   "inicio": 7.119,
+   "dur": 0.24
+  },
+  {
+   "palabra": "went",
+   "inicio": 7.359,
+   "dur": 0.16
+  },
+  {
+   "palabra": "straight",
+   "inicio": 7.519,
+   "dur": 0.3
+  },
+  {
+   "palabra": "back",
+   "inicio": 7.819,
+   "dur": 0.32
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.139,
+   "dur": 0.24
+  },
+  {
+   "palabra": "him.",
+   "inicio": 8.379,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 9.241,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 9.441,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 10.31,
+   "dur": 0.24
+  },
+  {
+   "palabra": "not",
+   "inicio": 10.55,
+   "dur": 0.16
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 10.71,
+   "dur": 0.78
+  },
+  {
+   "palabra": "Just",
+   "inicio": 12.339,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 12.579,
+   "dur": 0.4
+  }
+ ]
+}
