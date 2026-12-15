@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A year later, in nineteen seventy, Roy is in his own front yard. Lightning hits a power transformer nearby and jumps to his left shoulder. It burns him. In nineteen seventy two, he's inside a ranger station. Lightning hits again, and this time, his hair catches fire. He puts it out with wet towels. August, nineteen seventy three. Roy is out on patrol and steps out of his truck.",
+ "lineas": [
+  {
+   "texto": "A year later, in nineteen seventy, Roy is in his own front yard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.075
+  },
+  {
+   "texto": "Lightning hits a power transformer nearby and jumps to his left shoulder.",
+   "parrafo": 0,
+   "t0": 4.525,
+   "dur": 3.888
+  },
+  {
+   "texto": "It burns him.",
+   "parrafo": 0,
+   "t0": 8.863,
+   "dur": 1.022
+  },
+  {
+   "texto": "In nineteen seventy two, he's inside a ranger station.",
+   "parrafo": 0,
+   "t0": 10.336,
+   "dur": 3.165
+  },
+  {
+   "texto": "Lightning hits again, and this time, his hair catches fire.",
+   "parrafo": 0,
+   "t0": 13.951,
+   "dur": 4.484
+  },
+  {
+   "texto": "He puts it out with wet towels.",
+   "parrafo": 0,
+   "t0": 18.885,
+   "dur": 1.911
+  },
+  {
+   "texto": "August, nineteen seventy three.",
+   "parrafo": 0,
+   "t0": 21.246,
+   "dur": 1.766
+  },
+  {
+   "texto": "Roy is out on patrol and steps out of his truck.",
+   "parrafo": 0,
+   "t0": 23.462,
+   "dur": 2.824
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "year",
+   "inicio": 0.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "later,",
+   "inicio": 0.42,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.0,
+   "dur": 0.06
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 1.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "seventy,",
+   "inicio": 1.26,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Roy",
+   "inicio": 2.32,
+   "dur": 0.18
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.5,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.8,
+   "dur": 0.1
+  },
+  {
+   "palabra": "his",
+   "inicio": 2.9,
+   "dur": 0.14
+  },
+  {
+   "palabra": "own",
+   "inicio": 3.04,
+   "dur": 0.22
+  },
+  {
+   "palabra": "front",
+   "inicio": 3.26,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yard.",
+   "inicio": 3.54,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Lightning",
+   "inicio": 4.525,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hits",
+   "inicio": 4.825,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.145,
+   "dur": 0.12
+  },
+  {
+   "palabra": "power",
+   "inicio": 5.265,
+   "dur": 0.28
+  },
+  {
+   "palabra": "transformer",
+   "inicio": 5.545,
+   "dur": 0.54
+  },
+  {
+   "palabra": "nearby",
+   "inicio": 6.085,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.525,
+   "dur": 0.32
+  },
+  {
+   "palabra": "jumps",
+   "inicio": 6.845,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.145,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.385,
+   "dur": 0.16
+  },
+  {
+   "palabra": "left",
+   "inicio": 7.545,
+   "dur": 0.24
+  },
+  {
+   "palabra": "shoulder.",
+   "inicio": 7.785,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It",
+   "inicio": 8.863,
+   "dur": 0.14
+  },
+  {
+   "palabra": "burns",
+   "inicio": 9.003,
+   "dur": 0.36
+  },
+  {
+   "palabra": "him.",
+   "inicio": 9.363,
+   "dur": 0.32
+  },
+  {
+   "palabra": "In",
+   "inicio": 10.336,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 10.496,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 10.776,
+   "dur": 0.46
+  },
+  {
+   "palabra": "two,",
+   "inicio": 11.236,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he's",
+   "inicio": 11.776,
+   "dur": 0.22
+  },
+  {
+   "palabra": "inside",
+   "inicio": 11.996,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.356,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ranger",
+   "inicio": 12.496,
+   "dur": 0.3
+  },
+  {
+   "palabra": "station.",
+   "inicio": 12.796,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Lightning",
+   "inicio": 13.951,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hits",
+   "inicio": 14.291,
+   "dur": 0.34
+  },
+  {
+   "palabra": "again,",
+   "inicio": 14.631,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.211,
+   "dur": 0.14
+  },
+  {
+   "palabra": "this",
+   "inicio": 15.351,
+   "dur": 0.3
+  },
+  {
+   "palabra": "time,",
+   "inicio": 15.651,
+   "dur": 0.4
+  },
+  {
+   "palabra": "his",
+   "inicio": 16.451,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hair",
+   "inicio": 16.771,
+   "dur": 0.36
+  },
+  {
+   "palabra": "catches",
+   "inicio": 17.131,
+   "dur": 0.38
+  },
+  {
+   "palabra": "fire.",
+   "inicio": 17.511,
+   "dur": 0.54
+  },
+  {
+   "palabra": "He",
+   "inicio": 18.885,
+   "dur": 0.14
+  },
+  {
+   "palabra": "puts",
+   "inicio": 19.025,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it",
+   "inicio": 19.265,
+   "dur": 0.18
+  },
+  {
+   "palabra": "out",
+   "inicio": 19.445,
+   "dur": 0.12
+  },
+  {
+   "palabra": "with",
+   "inicio": 19.565,
+   "dur": 0.2
+  },
+  {
+   "palabra": "wet",
+   "inicio": 19.765,
+   "dur": 0.26
+  },
+  {
+   "palabra": "towels.",
+   "inicio": 20.025,
+   "dur": 0.42
+  },
+  {
+   "palabra": "August,",
+   "inicio": 21.246,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 21.786,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 21.966,
+   "dur": 0.42
+  },
+  {
+   "palabra": "three.",
+   "inicio": 22.386,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Roy",
+   "inicio": 23.462,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 23.702,
+   "dur": 0.34
+  },
+  {
+   "palabra": "out",
+   "inicio": 24.042,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 24.242,
+   "dur": 0.18
+  },
+  {
+   "palabra": "patrol",
+   "inicio": 24.422,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 24.782,
+   "dur": 0.3
+  },
+  {
+   "palabra": "steps",
+   "inicio": 25.082,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out",
+   "inicio": 25.382,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 25.602,
+   "dur": 0.12
+  },
+  {
+   "palabra": "his",
+   "inicio": 25.722,
+   "dur": 0.1
+  },
+  {
+   "palabra": "truck.",
+   "inicio": 25.822,
+   "dur": 0.28
+  }
+ ]
+}
