@@ -1,0 +1,357 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Most people black out at around five or six times their weight. Jim Zwayer didn't survive. He was killed during the breakup. So, for you, stage one is red. One of the two people on board didn't make it. For me? Scientists fired tardigrades out of a gun, into sand. Some survived hitting at about eight hundred meters per second.",
+ "lineas": [
+  {
+   "texto": "Most people black out at around five or six times their weight.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.414
+  },
+  {
+   "texto": "Jim Zwayer didn't survive.",
+   "parrafo": 0,
+   "t0": 3.864,
+   "dur": 1.66
+  },
+  {
+   "texto": "He was killed during the breakup.",
+   "parrafo": 0,
+   "t0": 5.973,
+   "dur": 1.576
+  },
+  {
+   "texto": "So, for you, stage one is red.",
+   "parrafo": 0,
+   "t0": 7.999,
+   "dur": 2.516
+  },
+  {
+   "texto": "One of the two people on board didn't make it.",
+   "parrafo": 0,
+   "t0": 10.966,
+   "dur": 2.214
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 13.63,
+   "dur": 0.562
+  },
+  {
+   "texto": "Scientists fired tardigrades out of a gun, into sand.",
+   "parrafo": 0,
+   "t0": 14.692,
+   "dur": 3.633
+  },
+  {
+   "texto": "Some survived hitting at about eight hundred meters per second.",
+   "parrafo": 0,
+   "t0": 18.774,
+   "dur": 3.602
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Most",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "people",
+   "inicio": 0.32,
+   "dur": 0.28
+  },
+  {
+   "palabra": "black",
+   "inicio": 0.6,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out",
+   "inicio": 0.92,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.22,
+   "dur": 0.14
+  },
+  {
+   "palabra": "around",
+   "inicio": 1.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "five",
+   "inicio": 1.58,
+   "dur": 0.36
+  },
+  {
+   "palabra": "or",
+   "inicio": 1.94,
+   "dur": 0.16
+  },
+  {
+   "palabra": "six",
+   "inicio": 2.1,
+   "dur": 0.22
+  },
+  {
+   "palabra": "times",
+   "inicio": 2.32,
+   "dur": 0.34
+  },
+  {
+   "palabra": "their",
+   "inicio": 2.66,
+   "dur": 0.22
+  },
+  {
+   "palabra": "weight.",
+   "inicio": 2.88,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Jim",
+   "inicio": 3.864,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Zwayer",
+   "inicio": 4.084,
+   "dur": 0.46
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 4.544,
+   "dur": 0.4
+  },
+  {
+   "palabra": "survive.",
+   "inicio": 4.944,
+   "dur": 0.2
+  },
+  {
+   "palabra": "He",
+   "inicio": 5.973,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.093,
+   "dur": 0.14
+  },
+  {
+   "palabra": "killed",
+   "inicio": 6.233,
+   "dur": 0.26
+  },
+  {
+   "palabra": "during",
+   "inicio": 6.493,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.773,
+   "dur": 0.14
+  },
+  {
+   "palabra": "breakup.",
+   "inicio": 6.913,
+   "dur": 0.32
+  },
+  {
+   "palabra": "So,",
+   "inicio": 7.999,
+   "dur": 0.4
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.639,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.799,
+   "dur": 0.24
+  },
+  {
+   "palabra": "stage",
+   "inicio": 9.259,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one",
+   "inicio": 9.459,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.799,
+   "dur": 0.2
+  },
+  {
+   "palabra": "red.",
+   "inicio": 9.999,
+   "dur": 0.28
+  },
+  {
+   "palabra": "One",
+   "inicio": 10.966,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.126,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.246,
+   "dur": 0.1
+  },
+  {
+   "palabra": "two",
+   "inicio": 11.346,
+   "dur": 0.16
+  },
+  {
+   "palabra": "people",
+   "inicio": 11.506,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 11.826,
+   "dur": 0.2
+  },
+  {
+   "palabra": "board",
+   "inicio": 12.026,
+   "dur": 0.22
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 12.246,
+   "dur": 0.4
+  },
+  {
+   "palabra": "make",
+   "inicio": 12.646,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it.",
+   "inicio": 12.846,
+   "dur": 0.18
+  },
+  {
+   "palabra": "For",
+   "inicio": 13.63,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 13.79,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 14.692,
+   "dur": 0.46
+  },
+  {
+   "palabra": "fired",
+   "inicio": 15.152,
+   "dur": 0.66
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 15.812,
+   "dur": 0.8
+  },
+  {
+   "palabra": "out",
+   "inicio": 16.612,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.772,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.872,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gun,",
+   "inicio": 16.972,
+   "dur": 0.32
+  },
+  {
+   "palabra": "into",
+   "inicio": 17.392,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 17.692,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Some",
+   "inicio": 18.774,
+   "dur": 0.38
+  },
+  {
+   "palabra": "survived",
+   "inicio": 19.154,
+   "dur": 0.5
+  },
+  {
+   "palabra": "hitting",
+   "inicio": 19.654,
+   "dur": 0.4
+  },
+  {
+   "palabra": "at",
+   "inicio": 20.054,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 20.274,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eight",
+   "inicio": 20.474,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 20.754,
+   "dur": 0.34
+  },
+  {
+   "palabra": "meters",
+   "inicio": 21.094,
+   "dur": 0.28
+  },
+  {
+   "palabra": "per",
+   "inicio": 21.374,
+   "dur": 0.32
+  },
+  {
+   "palabra": "second.",
+   "inicio": 21.694,
+   "dur": 0.42
+  }
+ ]
+}
