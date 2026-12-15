@@ -1,0 +1,372 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "You only make it out if the storm decides to let you go. For me, it's mostly green, with one big question mark. The lesson? A thunderstorm isn't just bad weather. From the inside, it's one of the most dangerous places on Earth. Two people came out of one alive. That's not because the storm is survivable. It's because they were incredibly lucky.",
+ "lineas": [
+  {
+   "texto": "You only make it out if the storm decides to let you go.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.847
+  },
+  {
+   "texto": "For me, it's mostly green, with one big question mark.",
+   "parrafo": 0,
+   "t0": 3.297,
+   "dur": 3.083
+  },
+  {
+   "texto": "The lesson?",
+   "parrafo": 0,
+   "t0": 6.829,
+   "dur": 0.692
+  },
+  {
+   "texto": "A thunderstorm isn't just bad weather.",
+   "parrafo": 0,
+   "t0": 8.021,
+   "dur": 2.17
+  },
+  {
+   "texto": "From the inside, it's one of the most dangerous places on Earth.",
+   "parrafo": 0,
+   "t0": 10.641,
+   "dur": 3.57
+  },
+  {
+   "texto": "Two people came out of one alive.",
+   "parrafo": 0,
+   "t0": 14.662,
+   "dur": 2.018
+  },
+  {
+   "texto": "That's not because the storm is survivable.",
+   "parrafo": 0,
+   "t0": 17.129,
+   "dur": 2.171
+  },
+  {
+   "texto": "It's because they were incredibly lucky.",
+   "parrafo": 0,
+   "t0": 19.75,
+   "dur": 2.35
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "You",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "only",
+   "inicio": 0.14,
+   "dur": 0.4
+  },
+  {
+   "palabra": "make",
+   "inicio": 0.54,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 0.8,
+   "dur": 0.1
+  },
+  {
+   "palabra": "out",
+   "inicio": 0.9,
+   "dur": 0.16
+  },
+  {
+   "palabra": "if",
+   "inicio": 1.06,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.2,
+   "dur": 0.14
+  },
+  {
+   "palabra": "storm",
+   "inicio": 1.34,
+   "dur": 0.24
+  },
+  {
+   "palabra": "decides",
+   "inicio": 1.58,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.86,
+   "dur": 0.22
+  },
+  {
+   "palabra": "let",
+   "inicio": 2.08,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you",
+   "inicio": 2.24,
+   "dur": 0.12
+  },
+  {
+   "palabra": "go.",
+   "inicio": 2.36,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.297,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.457,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it's",
+   "inicio": 3.857,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mostly",
+   "inicio": 4.037,
+   "dur": 0.26
+  },
+  {
+   "palabra": "green,",
+   "inicio": 4.297,
+   "dur": 0.38
+  },
+  {
+   "palabra": "with",
+   "inicio": 4.857,
+   "dur": 0.12
+  },
+  {
+   "palabra": "one",
+   "inicio": 4.977,
+   "dur": 0.22
+  },
+  {
+   "palabra": "big",
+   "inicio": 5.197,
+   "dur": 0.24
+  },
+  {
+   "palabra": "question",
+   "inicio": 5.437,
+   "dur": 0.44
+  },
+  {
+   "palabra": "mark.",
+   "inicio": 5.877,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.829,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lesson?",
+   "inicio": 6.969,
+   "dur": 0.32
+  },
+  {
+   "palabra": "A",
+   "inicio": 8.021,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thunderstorm",
+   "inicio": 8.141,
+   "dur": 0.42
+  },
+  {
+   "palabra": "isn't",
+   "inicio": 8.561,
+   "dur": 0.58
+  },
+  {
+   "palabra": "just",
+   "inicio": 9.141,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bad",
+   "inicio": 9.281,
+   "dur": 0.3
+  },
+  {
+   "palabra": "weather.",
+   "inicio": 9.581,
+   "dur": 0.32
+  },
+  {
+   "palabra": "From",
+   "inicio": 10.641,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.861,
+   "dur": 0.18
+  },
+  {
+   "palabra": "inside,",
+   "inicio": 11.041,
+   "dur": 0.46
+  },
+  {
+   "palabra": "it's",
+   "inicio": 11.741,
+   "dur": 0.08
+  },
+  {
+   "palabra": "one",
+   "inicio": 11.821,
+   "dur": 0.14
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.961,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.101,
+   "dur": 0.1
+  },
+  {
+   "palabra": "most",
+   "inicio": 12.201,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dangerous",
+   "inicio": 12.381,
+   "dur": 0.6
+  },
+  {
+   "palabra": "places",
+   "inicio": 12.981,
+   "dur": 0.46
+  },
+  {
+   "palabra": "on",
+   "inicio": 13.441,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Earth.",
+   "inicio": 13.741,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Two",
+   "inicio": 14.662,
+   "dur": 0.2
+  },
+  {
+   "palabra": "people",
+   "inicio": 14.862,
+   "dur": 0.3
+  },
+  {
+   "palabra": "came",
+   "inicio": 15.162,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out",
+   "inicio": 15.402,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.602,
+   "dur": 0.1
+  },
+  {
+   "palabra": "one",
+   "inicio": 15.702,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 15.882,
+   "dur": 0.38
+  },
+  {
+   "palabra": "That's",
+   "inicio": 17.129,
+   "dur": 0.28
+  },
+  {
+   "palabra": "not",
+   "inicio": 17.409,
+   "dur": 0.12
+  },
+  {
+   "palabra": "because",
+   "inicio": 17.529,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.749,
+   "dur": 0.22
+  },
+  {
+   "palabra": "storm",
+   "inicio": 17.969,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 18.249,
+   "dur": 0.16
+  },
+  {
+   "palabra": "survivable.",
+   "inicio": 18.409,
+   "dur": 0.66
+  },
+  {
+   "palabra": "It's",
+   "inicio": 19.75,
+   "dur": 0.26
+  },
+  {
+   "palabra": "because",
+   "inicio": 20.01,
+   "dur": 0.32
+  },
+  {
+   "palabra": "they",
+   "inicio": 20.33,
+   "dur": 0.28
+  },
+  {
+   "palabra": "were",
+   "inicio": 20.61,
+   "dur": 0.22
+  },
+  {
+   "palabra": "incredibly",
+   "inicio": 20.83,
+   "dur": 0.48
+  },
+  {
+   "palabra": "lucky.",
+   "inicio": 21.31,
+   "dur": 0.48
+  }
+ ]
+}
