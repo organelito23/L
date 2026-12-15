@@ -1,2 +1,2 @@
 # una línea por motor: motor: guion1, guion2
-qwen-calena: turno-noche-1301-parte2a
+qwen-calena: ab-fotos-parte1, ab-fotos-parte2a, ab-fotos-parte2b, ab-gasolinera-parte1, ab-gasolinera-parte2a, ab-gasolinera-parte2b, ab-voz-mama-parte1, ab-voz-mama-parte2a, ab-voz-mama-parte2b
