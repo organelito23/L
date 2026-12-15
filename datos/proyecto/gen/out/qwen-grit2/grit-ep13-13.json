@@ -1,0 +1,267 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Most people would panic here. Juliane didn't. She remembered what her father had taught her. If you're lost in the jungle, find water. Follow it downhill. Small streams lead to bigger streams. Bigger streams lead to rivers. And people live by rivers.",
+ "lineas": [
+  {
+   "texto": "Most people would panic here.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.724
+  },
+  {
+   "texto": "Juliane didn't.",
+   "parrafo": 0,
+   "t0": 2.174,
+   "dur": 1.019
+  },
+  {
+   "texto": "She remembered what her father had taught her.",
+   "parrafo": 0,
+   "t0": 3.643,
+   "dur": 2.167
+  },
+  {
+   "texto": "If you're lost in the jungle, find water.",
+   "parrafo": 0,
+   "t0": 6.26,
+   "dur": 2.714
+  },
+  {
+   "texto": "Follow it downhill.",
+   "parrafo": 0,
+   "t0": 9.424,
+   "dur": 1.629
+  },
+  {
+   "texto": "Small streams lead to bigger streams.",
+   "parrafo": 0,
+   "t0": 11.503,
+   "dur": 2.342
+  },
+  {
+   "texto": "Bigger streams lead to rivers.",
+   "parrafo": 0,
+   "t0": 14.295,
+   "dur": 1.971
+  },
+  {
+   "texto": "And people live by rivers.",
+   "parrafo": 0,
+   "t0": 16.716,
+   "dur": 1.87
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Most",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "people",
+   "inicio": 0.28,
+   "dur": 0.28
+  },
+  {
+   "palabra": "would",
+   "inicio": 0.56,
+   "dur": 0.2
+  },
+  {
+   "palabra": "panic",
+   "inicio": 0.76,
+   "dur": 0.36
+  },
+  {
+   "palabra": "here.",
+   "inicio": 1.12,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Juliane",
+   "inicio": 2.174,
+   "dur": 0.48
+  },
+  {
+   "palabra": "didn't.",
+   "inicio": 2.654,
+   "dur": 0.46
+  },
+  {
+   "palabra": "She",
+   "inicio": 3.643,
+   "dur": 0.2
+  },
+  {
+   "palabra": "remembered",
+   "inicio": 3.843,
+   "dur": 0.34
+  },
+  {
+   "palabra": "what",
+   "inicio": 4.183,
+   "dur": 0.3
+  },
+  {
+   "palabra": "her",
+   "inicio": 4.483,
+   "dur": 0.1
+  },
+  {
+   "palabra": "father",
+   "inicio": 4.583,
+   "dur": 0.32
+  },
+  {
+   "palabra": "had",
+   "inicio": 4.903,
+   "dur": 0.24
+  },
+  {
+   "palabra": "taught",
+   "inicio": 5.143,
+   "dur": 0.24
+  },
+  {
+   "palabra": "her.",
+   "inicio": 5.383,
+   "dur": 0.24
+  },
+  {
+   "palabra": "If",
+   "inicio": 6.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you're",
+   "inicio": 6.44,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lost",
+   "inicio": 6.6,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.84,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.04,
+   "dur": 0.08
+  },
+  {
+   "palabra": "jungle,",
+   "inicio": 7.12,
+   "dur": 0.36
+  },
+  {
+   "palabra": "find",
+   "inicio": 7.9,
+   "dur": 0.32
+  },
+  {
+   "palabra": "water.",
+   "inicio": 8.22,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Follow",
+   "inicio": 9.424,
+   "dur": 0.48
+  },
+  {
+   "palabra": "it",
+   "inicio": 9.904,
+   "dur": 0.24
+  },
+  {
+   "palabra": "downhill.",
+   "inicio": 10.144,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Small",
+   "inicio": 11.503,
+   "dur": 0.34
+  },
+  {
+   "palabra": "streams",
+   "inicio": 11.843,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lead",
+   "inicio": 12.223,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.583,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bigger",
+   "inicio": 12.743,
+   "dur": 0.26
+  },
+  {
+   "palabra": "streams.",
+   "inicio": 13.003,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Bigger",
+   "inicio": 14.295,
+   "dur": 0.3
+  },
+  {
+   "palabra": "streams",
+   "inicio": 14.595,
+   "dur": 0.4
+  },
+  {
+   "palabra": "lead",
+   "inicio": 14.995,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.395,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rivers.",
+   "inicio": 15.575,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 16.716,
+   "dur": 0.18
+  },
+  {
+   "palabra": "people",
+   "inicio": 16.896,
+   "dur": 0.32
+  },
+  {
+   "palabra": "live",
+   "inicio": 17.216,
+   "dur": 0.34
+  },
+  {
+   "palabra": "by",
+   "inicio": 17.556,
+   "dur": 0.26
+  },
+  {
+   "palabra": "rivers.",
+   "inicio": 17.816,
+   "dur": 0.3
+  }
+ ]
+}
