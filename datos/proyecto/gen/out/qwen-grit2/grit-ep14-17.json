@@ -1,0 +1,332 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "They gave him goat's milk, and took him to a village. That's when Mauro found out where he was. He wasn't in Morocco anymore. He had walked into Algeria, nearly three hundred kilometers from the race. For you, the rescue is green. You made it out. For me? Nobody is coming to look for me.",
+ "lineas": [
+  {
+   "texto": "They gave him goat's milk, and took him to a village.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.713
+  },
+  {
+   "texto": "That's when Mauro found out where he was.",
+   "parrafo": 0,
+   "t0": 3.163,
+   "dur": 2.297
+  },
+  {
+   "texto": "He wasn't in Morocco anymore.",
+   "parrafo": 0,
+   "t0": 5.91,
+   "dur": 1.78
+  },
+  {
+   "texto": "He had walked into Algeria, nearly three hundred kilometers from the race.",
+   "parrafo": 0,
+   "t0": 8.14,
+   "dur": 4.441
+  },
+  {
+   "texto": "For you, the rescue is green.",
+   "parrafo": 0,
+   "t0": 13.031,
+   "dur": 2.004
+  },
+  {
+   "texto": "You made it out.",
+   "parrafo": 0,
+   "t0": 15.485,
+   "dur": 0.834
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 16.769,
+   "dur": 0.677
+  },
+  {
+   "texto": "Nobody is coming to look for me.",
+   "parrafo": 0,
+   "t0": 17.946,
+   "dur": 1.915
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "They",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gave",
+   "inicio": 0.14,
+   "dur": 0.2
+  },
+  {
+   "palabra": "him",
+   "inicio": 0.34,
+   "dur": 0.18
+  },
+  {
+   "palabra": "goat's",
+   "inicio": 0.52,
+   "dur": 0.4
+  },
+  {
+   "palabra": "milk,",
+   "inicio": 0.92,
+   "dur": 0.2
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.38,
+   "dur": 0.06
+  },
+  {
+   "palabra": "took",
+   "inicio": 1.44,
+   "dur": 0.22
+  },
+  {
+   "palabra": "him",
+   "inicio": 1.66,
+   "dur": 0.16
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.96,
+   "dur": 0.14
+  },
+  {
+   "palabra": "village.",
+   "inicio": 2.1,
+   "dur": 0.24
+  },
+  {
+   "palabra": "That's",
+   "inicio": 3.163,
+   "dur": 0.3
+  },
+  {
+   "palabra": "when",
+   "inicio": 3.463,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Mauro",
+   "inicio": 3.603,
+   "dur": 0.36
+  },
+  {
+   "palabra": "found",
+   "inicio": 3.963,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out",
+   "inicio": 4.223,
+   "dur": 0.26
+  },
+  {
+   "palabra": "where",
+   "inicio": 4.483,
+   "dur": 0.2
+  },
+  {
+   "palabra": "he",
+   "inicio": 4.683,
+   "dur": 0.2
+  },
+  {
+   "palabra": "was.",
+   "inicio": 4.883,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 5.91,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wasn't",
+   "inicio": 6.07,
+   "dur": 0.42
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.49,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Morocco",
+   "inicio": 6.59,
+   "dur": 0.36
+  },
+  {
+   "palabra": "anymore.",
+   "inicio": 6.95,
+   "dur": 0.36
+  },
+  {
+   "palabra": "He",
+   "inicio": 8.14,
+   "dur": 0.2
+  },
+  {
+   "palabra": "had",
+   "inicio": 8.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "walked",
+   "inicio": 8.54,
+   "dur": 0.26
+  },
+  {
+   "palabra": "into",
+   "inicio": 8.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Algeria,",
+   "inicio": 9.08,
+   "dur": 0.72
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 9.96,
+   "dur": 0.3
+  },
+  {
+   "palabra": "three",
+   "inicio": 10.26,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 10.64,
+   "dur": 0.36
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 11.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "from",
+   "inicio": 11.42,
+   "dur": 0.48
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.9,
+   "dur": 0.14
+  },
+  {
+   "palabra": "race.",
+   "inicio": 12.04,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 13.031,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 13.211,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.591,
+   "dur": 0.08
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 13.671,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 13.991,
+   "dur": 0.3
+  },
+  {
+   "palabra": "green.",
+   "inicio": 14.291,
+   "dur": 0.32
+  },
+  {
+   "palabra": "You",
+   "inicio": 15.485,
+   "dur": 0.18
+  },
+  {
+   "palabra": "made",
+   "inicio": 15.665,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 15.845,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 15.985,
+   "dur": 0.2
+  },
+  {
+   "palabra": "For",
+   "inicio": 16.769,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 16.969,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 17.946,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 18.346,
+   "dur": 0.26
+  },
+  {
+   "palabra": "coming",
+   "inicio": 18.606,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.826,
+   "dur": 0.2
+  },
+  {
+   "palabra": "look",
+   "inicio": 19.026,
+   "dur": 0.16
+  },
+  {
+   "palabra": "for",
+   "inicio": 19.186,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me.",
+   "inicio": 19.386,
+   "dur": 0.18
+  }
+ ]
+}
