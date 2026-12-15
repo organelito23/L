@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "First, the girl. Her name is Juliane Koepcke. She was seventeen, and she had finished high school in Lima the day before. Her parents were biologists. Her father ran a research station deep in the rainforest. She grew up there, learning how the jungle works. That Christmas Eve, Juliane and her mother were flying to meet him. Stage one.",
+ "lineas": [
+  {
+   "texto": "First, the girl.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.197
+  },
+  {
+   "texto": "Her name is Juliane Koepcke.",
+   "parrafo": 0,
+   "t0": 1.647,
+   "dur": 2.144
+  },
+  {
+   "texto": "She was seventeen, and she had finished high school in Lima the day before.",
+   "parrafo": 0,
+   "t0": 4.241,
+   "dur": 4.034
+  },
+  {
+   "texto": "Her parents were biologists.",
+   "parrafo": 0,
+   "t0": 8.725,
+   "dur": 1.765
+  },
+  {
+   "texto": "Her father ran a research station deep in the rainforest.",
+   "parrafo": 0,
+   "t0": 10.94,
+   "dur": 3.276
+  },
+  {
+   "texto": "She grew up there, learning how the jungle works.",
+   "parrafo": 0,
+   "t0": 14.667,
+   "dur": 2.774
+  },
+  {
+   "texto": "That Christmas Eve, Juliane and her mother were flying to meet him.",
+   "parrafo": 0,
+   "t0": 17.89,
+   "dur": 3.603
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 21.944,
+   "dur": 0.848
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "First,",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.64,
+   "dur": 0.08
+  },
+  {
+   "palabra": "girl.",
+   "inicio": 0.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Her",
+   "inicio": 1.647,
+   "dur": 0.18
+  },
+  {
+   "palabra": "name",
+   "inicio": 1.827,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.087,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Juliane",
+   "inicio": 2.387,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Koepcke.",
+   "inicio": 2.927,
+   "dur": 0.48
+  },
+  {
+   "palabra": "She",
+   "inicio": 4.241,
+   "dur": 0.2
+  },
+  {
+   "palabra": "was",
+   "inicio": 4.441,
+   "dur": 0.16
+  },
+  {
+   "palabra": "seventeen,",
+   "inicio": 4.601,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.421,
+   "dur": 0.1
+  },
+  {
+   "palabra": "she",
+   "inicio": 5.521,
+   "dur": 0.16
+  },
+  {
+   "palabra": "had",
+   "inicio": 5.681,
+   "dur": 0.16
+  },
+  {
+   "palabra": "finished",
+   "inicio": 5.841,
+   "dur": 0.24
+  },
+  {
+   "palabra": "high",
+   "inicio": 6.081,
+   "dur": 0.34
+  },
+  {
+   "palabra": "school",
+   "inicio": 6.421,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.681,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Lima",
+   "inicio": 6.941,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.201,
+   "dur": 0.2
+  },
+  {
+   "palabra": "day",
+   "inicio": 7.401,
+   "dur": 0.2
+  },
+  {
+   "palabra": "before.",
+   "inicio": 7.601,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Her",
+   "inicio": 8.725,
+   "dur": 0.14
+  },
+  {
+   "palabra": "parents",
+   "inicio": 8.865,
+   "dur": 0.4
+  },
+  {
+   "palabra": "were",
+   "inicio": 9.265,
+   "dur": 0.18
+  },
+  {
+   "palabra": "biologists.",
+   "inicio": 9.445,
+   "dur": 0.7
+  },
+  {
+   "palabra": "Her",
+   "inicio": 10.94,
+   "dur": 0.14
+  },
+  {
+   "palabra": "father",
+   "inicio": 11.08,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ran",
+   "inicio": 11.42,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.72,
+   "dur": 0.12
+  },
+  {
+   "palabra": "research",
+   "inicio": 11.84,
+   "dur": 0.38
+  },
+  {
+   "palabra": "station",
+   "inicio": 12.22,
+   "dur": 0.46
+  },
+  {
+   "palabra": "deep",
+   "inicio": 12.68,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.06,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.26,
+   "dur": 0.1
+  },
+  {
+   "palabra": "rainforest.",
+   "inicio": 13.36,
+   "dur": 0.28
+  },
+  {
+   "palabra": "She",
+   "inicio": 14.667,
+   "dur": 0.24
+  },
+  {
+   "palabra": "grew",
+   "inicio": 14.907,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up",
+   "inicio": 15.187,
+   "dur": 0.3
+  },
+  {
+   "palabra": "there,",
+   "inicio": 15.487,
+   "dur": 0.24
+  },
+  {
+   "palabra": "learning",
+   "inicio": 15.887,
+   "dur": 0.2
+  },
+  {
+   "palabra": "how",
+   "inicio": 16.087,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.347,
+   "dur": 0.12
+  },
+  {
+   "palabra": "jungle",
+   "inicio": 16.467,
+   "dur": 0.32
+  },
+  {
+   "palabra": "works.",
+   "inicio": 16.787,
+   "dur": 0.38
+  },
+  {
+   "palabra": "That",
+   "inicio": 17.89,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Christmas",
+   "inicio": 18.05,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Eve,",
+   "inicio": 18.43,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Juliane",
+   "inicio": 18.99,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.41,
+   "dur": 0.18
+  },
+  {
+   "palabra": "her",
+   "inicio": 19.59,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mother",
+   "inicio": 19.73,
+   "dur": 0.26
+  },
+  {
+   "palabra": "were",
+   "inicio": 19.99,
+   "dur": 0.22
+  },
+  {
+   "palabra": "flying",
+   "inicio": 20.21,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 20.61,
+   "dur": 0.28
+  },
+  {
+   "palabra": "meet",
+   "inicio": 20.89,
+   "dur": 0.18
+  },
+  {
+   "palabra": "him.",
+   "inicio": 21.07,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 21.944,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 22.244,
+   "dur": 0.34
+  }
+ ]
+}
