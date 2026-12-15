@@ -1,0 +1,317 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It picks us up with the dust and drops us somewhere new. Free ride. Green. Stage two. The thirst. In the Sahara, the heat can take more than a liter of water out of your body every hour. Mauro's water was almost gone. He did something most people would never think of.",
+ "lineas": [
+  {
+   "texto": "It picks us up with the dust and drops us somewhere new.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.974
+  },
+  {
+   "texto": "Free ride.",
+   "parrafo": 0,
+   "t0": 3.424,
+   "dur": 1.116
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 4.99,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 6.169,
+   "dur": 0.795
+  },
+  {
+   "texto": "The thirst.",
+   "parrafo": 1,
+   "t0": 7.415,
+   "dur": 0.768
+  },
+  {
+   "texto": "In the Sahara, the heat can take more than a liter of water out of your body every hour.",
+   "parrafo": 1,
+   "t0": 8.633,
+   "dur": 5.337
+  },
+  {
+   "texto": "Mauro's water was almost gone.",
+   "parrafo": 1,
+   "t0": 14.42,
+   "dur": 2.271
+  },
+  {
+   "texto": "He did something most people would never think of.",
+   "parrafo": 1,
+   "t0": 17.141,
+   "dur": 3.016
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "picks",
+   "inicio": 0.14,
+   "dur": 0.24
+  },
+  {
+   "palabra": "us",
+   "inicio": 0.38,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up",
+   "inicio": 0.6,
+   "dur": 0.14
+  },
+  {
+   "palabra": "with",
+   "inicio": 0.74,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.9,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dust",
+   "inicio": 1.02,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.32,
+   "dur": 0.2
+  },
+  {
+   "palabra": "drops",
+   "inicio": 1.52,
+   "dur": 0.28
+  },
+  {
+   "palabra": "us",
+   "inicio": 1.8,
+   "dur": 0.24
+  },
+  {
+   "palabra": "somewhere",
+   "inicio": 2.04,
+   "dur": 0.36
+  },
+  {
+   "palabra": "new.",
+   "inicio": 2.4,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Free",
+   "inicio": 3.424,
+   "dur": 0.38
+  },
+  {
+   "palabra": "ride.",
+   "inicio": 3.804,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 4.99,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 6.169,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 6.489,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.414,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thirst.",
+   "inicio": 7.554,
+   "dur": 0.32
+  },
+  {
+   "palabra": "In",
+   "inicio": 8.633,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.813,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Sahara,",
+   "inicio": 8.913,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.653,
+   "dur": 0.08
+  },
+  {
+   "palabra": "heat",
+   "inicio": 9.733,
+   "dur": 0.22
+  },
+  {
+   "palabra": "can",
+   "inicio": 9.953,
+   "dur": 0.24
+  },
+  {
+   "palabra": "take",
+   "inicio": 10.193,
+   "dur": 0.24
+  },
+  {
+   "palabra": "more",
+   "inicio": 10.433,
+   "dur": 0.3
+  },
+  {
+   "palabra": "than",
+   "inicio": 10.733,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.933,
+   "dur": 0.14
+  },
+  {
+   "palabra": "liter",
+   "inicio": 11.073,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.253,
+   "dur": 0.22
+  },
+  {
+   "palabra": "water",
+   "inicio": 11.473,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out",
+   "inicio": 11.773,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.993,
+   "dur": 0.12
+  },
+  {
+   "palabra": "your",
+   "inicio": 12.113,
+   "dur": 0.1
+  },
+  {
+   "palabra": "body",
+   "inicio": 12.213,
+   "dur": 0.3
+  },
+  {
+   "palabra": "every",
+   "inicio": 12.513,
+   "dur": 0.56
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 13.073,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Mauro's",
+   "inicio": 14.42,
+   "dur": 0.52
+  },
+  {
+   "palabra": "water",
+   "inicio": 14.94,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 15.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "almost",
+   "inicio": 15.42,
+   "dur": 0.4
+  },
+  {
+   "palabra": "gone.",
+   "inicio": 15.82,
+   "dur": 0.46
+  },
+  {
+   "palabra": "He",
+   "inicio": 17.141,
+   "dur": 0.16
+  },
+  {
+   "palabra": "did",
+   "inicio": 17.301,
+   "dur": 0.18
+  },
+  {
+   "palabra": "something",
+   "inicio": 17.481,
+   "dur": 0.34
+  },
+  {
+   "palabra": "most",
+   "inicio": 17.821,
+   "dur": 0.42
+  },
+  {
+   "palabra": "people",
+   "inicio": 18.241,
+   "dur": 0.46
+  },
+  {
+   "palabra": "would",
+   "inicio": 18.701,
+   "dur": 0.26
+  },
+  {
+   "palabra": "never",
+   "inicio": 18.961,
+   "dur": 0.36
+  },
+  {
+   "palabra": "think",
+   "inicio": 19.321,
+   "dur": 0.4
+  },
+  {
+   "palabra": "of.",
+   "inicio": 19.721,
+   "dur": 0.24
+  }
+ ]
+}
