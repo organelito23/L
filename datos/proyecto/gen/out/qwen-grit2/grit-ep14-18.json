@@ -1,0 +1,357 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "But I'd probably just ride the next breeze home. Yellow. So what happened next? Mauro had lost about fifteen kilos. Doctors had to put liters of fluid back into his body. His liver was damaged, and for months he couldn.t eat solid food. It took him about two years to fully recover. Some people have questioned parts of his story.",
+ "lineas": [
+  {
+   "texto": "But I'd probably just ride the next breeze home.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.11
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 3.56,
+   "dur": 0.807
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 4.817,
+   "dur": 1.337
+  },
+  {
+   "texto": "Mauro had lost about fifteen kilos.",
+   "parrafo": 1,
+   "t0": 6.654,
+   "dur": 3.183
+  },
+  {
+   "texto": "Doctors had to put liters of fluid back into his body.",
+   "parrafo": 1,
+   "t0": 10.287,
+   "dur": 3.399
+  },
+  {
+   "texto": "His liver was damaged, and for months he couldn.t eat solid food.",
+   "parrafo": 1,
+   "t0": 14.135,
+   "dur": 3.716
+  },
+  {
+   "texto": "It took him about two years to fully recover.",
+   "parrafo": 1,
+   "t0": 18.301,
+   "dur": 2.347
+  },
+  {
+   "texto": "Some people have questioned parts of his story.",
+   "parrafo": 1,
+   "t0": 21.099,
+   "dur": 2.354
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "But",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 0.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "probably",
+   "inicio": 0.36,
+   "dur": 0.38
+  },
+  {
+   "palabra": "just",
+   "inicio": 0.74,
+   "dur": 0.44
+  },
+  {
+   "palabra": "ride",
+   "inicio": 1.18,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.52,
+   "dur": 0.24
+  },
+  {
+   "palabra": "next",
+   "inicio": 1.76,
+   "dur": 0.28
+  },
+  {
+   "palabra": "breeze",
+   "inicio": 2.04,
+   "dur": 0.36
+  },
+  {
+   "palabra": "home.",
+   "inicio": 2.4,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 3.56,
+   "dur": 0.4
+  },
+  {
+   "palabra": "So",
+   "inicio": 4.817,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 5.017,
+   "dur": 0.26
+  },
+  {
+   "palabra": "happened",
+   "inicio": 5.277,
+   "dur": 0.26
+  },
+  {
+   "palabra": "next?",
+   "inicio": 5.537,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Mauro",
+   "inicio": 6.654,
+   "dur": 0.86
+  },
+  {
+   "palabra": "had",
+   "inicio": 7.514,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lost",
+   "inicio": 7.734,
+   "dur": 0.32
+  },
+  {
+   "palabra": "about",
+   "inicio": 8.054,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fifteen",
+   "inicio": 8.294,
+   "dur": 0.58
+  },
+  {
+   "palabra": "kilos.",
+   "inicio": 8.874,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Doctors",
+   "inicio": 10.315,
+   "dur": 0.252
+  },
+  {
+   "palabra": "had",
+   "inicio": 10.847,
+   "dur": 0.08
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.927,
+   "dur": 0.14
+  },
+  {
+   "palabra": "put",
+   "inicio": 11.067,
+   "dur": 0.2
+  },
+  {
+   "palabra": "liters",
+   "inicio": 11.267,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.627,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fluid",
+   "inicio": 11.907,
+   "dur": 0.36
+  },
+  {
+   "palabra": "back",
+   "inicio": 12.267,
+   "dur": 0.32
+  },
+  {
+   "palabra": "into",
+   "inicio": 12.587,
+   "dur": 0.26
+  },
+  {
+   "palabra": "his",
+   "inicio": 12.847,
+   "dur": 0.2
+  },
+  {
+   "palabra": "body.",
+   "inicio": 13.047,
+   "dur": 0.3
+  },
+  {
+   "palabra": "His",
+   "inicio": 14.135,
+   "dur": 0.16
+  },
+  {
+   "palabra": "liver",
+   "inicio": 14.295,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 14.595,
+   "dur": 0.22
+  },
+  {
+   "palabra": "damaged,",
+   "inicio": 14.815,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.415,
+   "dur": 0.16
+  },
+  {
+   "palabra": "for",
+   "inicio": 15.575,
+   "dur": 0.18
+  },
+  {
+   "palabra": "months",
+   "inicio": 15.755,
+   "dur": 0.32
+  },
+  {
+   "palabra": "he",
+   "inicio": 16.075,
+   "dur": 0.2
+  },
+  {
+   "palabra": "couldn.t",
+   "inicio": 16.298,
+   "dur": 0.207
+  },
+  {
+   "palabra": "eat",
+   "inicio": 16.735,
+   "dur": 0.12
+  },
+  {
+   "palabra": "solid",
+   "inicio": 16.855,
+   "dur": 0.4
+  },
+  {
+   "palabra": "food.",
+   "inicio": 17.255,
+   "dur": 0.36
+  },
+  {
+   "palabra": "It",
+   "inicio": 18.301,
+   "dur": 0.12
+  },
+  {
+   "palabra": "took",
+   "inicio": 18.421,
+   "dur": 0.2
+  },
+  {
+   "palabra": "him",
+   "inicio": 18.621,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 18.781,
+   "dur": 0.18
+  },
+  {
+   "palabra": "two",
+   "inicio": 18.961,
+   "dur": 0.34
+  },
+  {
+   "palabra": "years",
+   "inicio": 19.301,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 19.561,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fully",
+   "inicio": 19.781,
+   "dur": 0.24
+  },
+  {
+   "palabra": "recover.",
+   "inicio": 20.021,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Some",
+   "inicio": 21.099,
+   "dur": 0.26
+  },
+  {
+   "palabra": "people",
+   "inicio": 21.359,
+   "dur": 0.26
+  },
+  {
+   "palabra": "have",
+   "inicio": 21.619,
+   "dur": 0.22
+  },
+  {
+   "palabra": "questioned",
+   "inicio": 21.839,
+   "dur": 0.36
+  },
+  {
+   "palabra": "parts",
+   "inicio": 22.199,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 22.539,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 22.739,
+   "dur": 0.12
+  },
+  {
+   "palabra": "story.",
+   "inicio": 22.859,
+   "dur": 0.28
+  }
+ ]
+}
