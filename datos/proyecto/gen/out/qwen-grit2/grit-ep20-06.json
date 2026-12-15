@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He was the only person from that ship who survived. For you, the sinking is red. Out of everyone on that ship, only one person lived. For me? Falling into water is basically coming home. Lots of tardigrades live in the ocean. Green. Stage two.",
+ "lineas": [
+  {
+   "texto": "He was the only person from that ship who survived.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.094
+  },
+  {
+   "texto": "For you, the sinking is red.",
+   "parrafo": 0,
+   "t0": 3.544,
+   "dur": 1.637
+  },
+  {
+   "texto": "Out of everyone on that ship, only one person lived.",
+   "parrafo": 0,
+   "t0": 5.631,
+   "dur": 2.812
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 8.893,
+   "dur": 0.677
+  },
+  {
+   "texto": "Falling into water is basically coming home.",
+   "parrafo": 0,
+   "t0": 10.07,
+   "dur": 2.808
+  },
+  {
+   "texto": "Lots of tardigrades live in the ocean.",
+   "parrafo": 0,
+   "t0": 13.328,
+   "dur": 2.123
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 15.901,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 17.052,
+   "dur": 1.009
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.18,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.36,
+   "dur": 0.14
+  },
+  {
+   "palabra": "only",
+   "inicio": 0.5,
+   "dur": 0.36
+  },
+  {
+   "palabra": "person",
+   "inicio": 0.86,
+   "dur": 0.42
+  },
+  {
+   "palabra": "from",
+   "inicio": 1.28,
+   "dur": 0.22
+  },
+  {
+   "palabra": "that",
+   "inicio": 1.5,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ship",
+   "inicio": 1.7,
+   "dur": 0.26
+  },
+  {
+   "palabra": "who",
+   "inicio": 1.96,
+   "dur": 0.18
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 2.14,
+   "dur": 0.38
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.544,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 3.724,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.104,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sinking",
+   "inicio": 4.184,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.444,
+   "dur": 0.24
+  },
+  {
+   "palabra": "red.",
+   "inicio": 4.684,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Out",
+   "inicio": 5.631,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.791,
+   "dur": 0.18
+  },
+  {
+   "palabra": "everyone",
+   "inicio": 5.971,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 6.351,
+   "dur": 0.24
+  },
+  {
+   "palabra": "that",
+   "inicio": 6.591,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ship,",
+   "inicio": 6.731,
+   "dur": 0.26
+  },
+  {
+   "palabra": "only",
+   "inicio": 7.111,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one",
+   "inicio": 7.311,
+   "dur": 0.26
+  },
+  {
+   "palabra": "person",
+   "inicio": 7.571,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lived.",
+   "inicio": 7.911,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.894,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 9.093,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Falling",
+   "inicio": 10.07,
+   "dur": 0.54
+  },
+  {
+   "palabra": "into",
+   "inicio": 10.61,
+   "dur": 0.18
+  },
+  {
+   "palabra": "water",
+   "inicio": 10.79,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.11,
+   "dur": 0.32
+  },
+  {
+   "palabra": "basically",
+   "inicio": 11.43,
+   "dur": 0.52
+  },
+  {
+   "palabra": "coming",
+   "inicio": 11.95,
+   "dur": 0.3
+  },
+  {
+   "palabra": "home.",
+   "inicio": 12.25,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Lots",
+   "inicio": 13.328,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.588,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 13.788,
+   "dur": 0.54
+  },
+  {
+   "palabra": "live",
+   "inicio": 14.328,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.528,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.668,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ocean.",
+   "inicio": 14.788,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 15.901,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 17.052,
+   "dur": 0.34
+  },
+  {
+   "palabra": "two.",
+   "inicio": 17.392,
+   "dur": 0.44
+  }
+ ]
+}
