@@ -1,0 +1,312 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "In one huge tornado outbreak, more than one in five deaths came from head injuries. For you, the debris is red. It's the thing most likely to kill you. For me? Most debris is gigantic next to me. It's like a planet flying past a speck of dust. Green. Stage three.",
+ "lineas": [
+  {
+   "texto": "In one huge tornado outbreak, more than one in five deaths came from head injuries.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.016
+  },
+  {
+   "texto": "For you, the debris is red.",
+   "parrafo": 0,
+   "t0": 5.466,
+   "dur": 1.641
+  },
+  {
+   "texto": "It's the thing most likely to kill you.",
+   "parrafo": 0,
+   "t0": 7.556,
+   "dur": 2.056
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 10.062,
+   "dur": 0.562
+  },
+  {
+   "texto": "Most debris is gigantic next to me.",
+   "parrafo": 0,
+   "t0": 11.124,
+   "dur": 2.388
+  },
+  {
+   "texto": "It's like a planet flying past a speck of dust.",
+   "parrafo": 0,
+   "t0": 13.962,
+   "dur": 2.665
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 17.077,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 18.256,
+   "dur": 0.946
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "In",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "one",
+   "inicio": 0.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "huge",
+   "inicio": 0.42,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tornado",
+   "inicio": 0.74,
+   "dur": 0.48
+  },
+  {
+   "palabra": "outbreak,",
+   "inicio": 1.22,
+   "dur": 0.52
+  },
+  {
+   "palabra": "more",
+   "inicio": 2.12,
+   "dur": 0.14
+  },
+  {
+   "palabra": "than",
+   "inicio": 2.26,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one",
+   "inicio": 2.46,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.7,
+   "dur": 0.14
+  },
+  {
+   "palabra": "five",
+   "inicio": 2.84,
+   "dur": 0.32
+  },
+  {
+   "palabra": "deaths",
+   "inicio": 3.16,
+   "dur": 0.4
+  },
+  {
+   "palabra": "came",
+   "inicio": 3.56,
+   "dur": 0.3
+  },
+  {
+   "palabra": "from",
+   "inicio": 3.86,
+   "dur": 0.16
+  },
+  {
+   "palabra": "head",
+   "inicio": 4.02,
+   "dur": 0.28
+  },
+  {
+   "palabra": "injuries.",
+   "inicio": 4.3,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.466,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 5.646,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.926,
+   "dur": 0.1
+  },
+  {
+   "palabra": "debris",
+   "inicio": 6.026,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.346,
+   "dur": 0.22
+  },
+  {
+   "palabra": "red.",
+   "inicio": 6.566,
+   "dur": 0.28
+  },
+  {
+   "palabra": "It's",
+   "inicio": 7.556,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.776,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thing",
+   "inicio": 7.916,
+   "dur": 0.18
+  },
+  {
+   "palabra": "most",
+   "inicio": 8.096,
+   "dur": 0.24
+  },
+  {
+   "palabra": "likely",
+   "inicio": 8.336,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.696,
+   "dur": 0.16
+  },
+  {
+   "palabra": "kill",
+   "inicio": 8.856,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you.",
+   "inicio": 9.116,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 10.062,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 10.222,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Most",
+   "inicio": 11.124,
+   "dur": 0.3
+  },
+  {
+   "palabra": "debris",
+   "inicio": 11.424,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.724,
+   "dur": 0.26
+  },
+  {
+   "palabra": "gigantic",
+   "inicio": 11.984,
+   "dur": 0.54
+  },
+  {
+   "palabra": "next",
+   "inicio": 12.524,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.924,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me.",
+   "inicio": 13.164,
+   "dur": 0.12
+  },
+  {
+   "palabra": "It's",
+   "inicio": 13.962,
+   "dur": 0.2
+  },
+  {
+   "palabra": "like",
+   "inicio": 14.162,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.262,
+   "dur": 0.12
+  },
+  {
+   "palabra": "planet",
+   "inicio": 14.382,
+   "dur": 0.4
+  },
+  {
+   "palabra": "flying",
+   "inicio": 14.782,
+   "dur": 0.34
+  },
+  {
+   "palabra": "past",
+   "inicio": 15.122,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.442,
+   "dur": 0.18
+  },
+  {
+   "palabra": "speck",
+   "inicio": 15.622,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.922,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dust.",
+   "inicio": 16.002,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 17.077,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 18.256,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 18.596,
+   "dur": 0.36
+  }
+ ]
+}
