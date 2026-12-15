@@ -1,0 +1,337 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He says a short prayer. Then he steps off. Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you jumped from the edge of space? One man actually did it. So we know what it does to a human body.",
+ "lineas": [
+  {
+   "texto": "He says a short prayer.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.512
+  },
+  {
+   "texto": "Then he steps off.",
+   "parrafo": 0,
+   "t0": 1.962,
+   "dur": 1.012
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 3.424,
+   "dur": 0.576
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 4.45,
+   "dur": 0.54
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 1,
+   "t0": 5.44,
+   "dur": 4.896
+  },
+  {
+   "texto": "Today's question: what would happen if you jumped from the edge of space?",
+   "parrafo": 1,
+   "t0": 10.786,
+   "dur": 3.963
+  },
+  {
+   "texto": "One man actually did it.",
+   "parrafo": 1,
+   "t0": 15.249,
+   "dur": 1.654
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 1,
+   "t0": 17.353,
+   "dur": 2.197
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "says",
+   "inicio": 0.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.42,
+   "dur": 0.24
+  },
+  {
+   "palabra": "short",
+   "inicio": 0.66,
+   "dur": 0.22
+  },
+  {
+   "palabra": "prayer.",
+   "inicio": 0.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Then",
+   "inicio": 1.962,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 2.142,
+   "dur": 0.06
+  },
+  {
+   "palabra": "steps",
+   "inicio": 2.202,
+   "dur": 0.22
+  },
+  {
+   "palabra": "off.",
+   "inicio": 2.422,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 3.424,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 4.45,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 4.69,
+   "dur": 0.24
+  },
+  {
+   "palabra": "On",
+   "inicio": 5.44,
+   "dur": 0.2
+  },
+  {
+   "palabra": "this",
+   "inicio": 5.64,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 5.88,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 6.56,
+   "dur": 0.12
+  },
+  {
+   "palabra": "put",
+   "inicio": 6.68,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 6.86,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.98,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 7.14,
+   "dur": 0.64
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 7.78,
+   "dur": 0.78
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.86,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 9.04,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.34,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 9.5,
+   "dur": 0.16
+  },
+  {
+   "palabra": "make",
+   "inicio": 9.66,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 9.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 9.96,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 10.786,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 11.186,
+   "dur": 0.32
+  },
+  {
+   "palabra": "what",
+   "inicio": 11.946,
+   "dur": 0.2
+  },
+  {
+   "palabra": "would",
+   "inicio": 12.146,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happen",
+   "inicio": 12.286,
+   "dur": 0.28
+  },
+  {
+   "palabra": "if",
+   "inicio": 12.566,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 12.766,
+   "dur": 0.1
+  },
+  {
+   "palabra": "jumped",
+   "inicio": 12.866,
+   "dur": 0.32
+  },
+  {
+   "palabra": "from",
+   "inicio": 13.186,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.406,
+   "dur": 0.16
+  },
+  {
+   "palabra": "edge",
+   "inicio": 13.566,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.846,
+   "dur": 0.16
+  },
+  {
+   "palabra": "space?",
+   "inicio": 14.006,
+   "dur": 0.32
+  },
+  {
+   "palabra": "One",
+   "inicio": 15.249,
+   "dur": 0.24
+  },
+  {
+   "palabra": "man",
+   "inicio": 15.489,
+   "dur": 0.26
+  },
+  {
+   "palabra": "actually",
+   "inicio": 15.749,
+   "dur": 0.5
+  },
+  {
+   "palabra": "did",
+   "inicio": 16.249,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it.",
+   "inicio": 16.569,
+   "dur": 0.16
+  },
+  {
+   "palabra": "So",
+   "inicio": 17.353,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 17.573,
+   "dur": 0.16
+  },
+  {
+   "palabra": "know",
+   "inicio": 17.733,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 17.893,
+   "dur": 0.14
+  },
+  {
+   "palabra": "it",
+   "inicio": 18.033,
+   "dur": 0.08
+  },
+  {
+   "palabra": "does",
+   "inicio": 18.113,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.333,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.513,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 18.633,
+   "dur": 0.2
+  },
+  {
+   "palabra": "body.",
+   "inicio": 18.833,
+   "dur": 0.38
+  }
+ ]
+}
