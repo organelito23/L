@@ -1,0 +1,159 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "What kept them going was each other. Sharing two spoonfuls of tuna, and refusing to give up. I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "What kept them going was each other.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.813
+  },
+  {
+   "texto": "Sharing two spoonfuls of tuna, and refusing to give up.",
+   "parrafo": 0,
+   "t0": 2.263,
+   "dur": 3.251
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 5.965,
+   "dur": 0.631
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 1,
+   "t0": 7.045,
+   "dur": 1.383
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 1,
+   "t0": 8.878,
+   "dur": 0.875
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "What",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "kept",
+   "inicio": 0.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "them",
+   "inicio": 0.36,
+   "dur": 0.24
+  },
+  {
+   "palabra": "going",
+   "inicio": 0.6,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.84,
+   "dur": 0.3
+  },
+  {
+   "palabra": "each",
+   "inicio": 1.14,
+   "dur": 0.2
+  },
+  {
+   "palabra": "other.",
+   "inicio": 1.34,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Sharing",
+   "inicio": 2.263,
+   "dur": 0.4
+  },
+  {
+   "palabra": "two",
+   "inicio": 2.663,
+   "dur": 0.32
+  },
+  {
+   "palabra": "spoonfuls",
+   "inicio": 2.983,
+   "dur": 0.68
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.663,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tuna,",
+   "inicio": 3.703,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.243,
+   "dur": 0.08
+  },
+  {
+   "palabra": "refusing",
+   "inicio": 4.323,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.683,
+   "dur": 0.28
+  },
+  {
+   "palabra": "give",
+   "inicio": 4.963,
+   "dur": 0.14
+  },
+  {
+   "palabra": "up.",
+   "inicio": 5.103,
+   "dur": 0.22
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 5.965,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 6.205,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 7.045,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not",
+   "inicio": 7.265,
+   "dur": 0.2
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 7.465,
+   "dur": 0.8
+  },
+  {
+   "palabra": "Just",
+   "inicio": 8.878,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 9.118,
+   "dur": 0.3
+  }
+ ]
+}
