@@ -1,0 +1,387 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "But breathing pressurized air for days fills your blood and your body with extra gas. If you come up too fast, that gas forms bubbles inside you. It can cripple you, or kill you. For you, the pressure is yellow. It kept him alive, and then it made getting out dangerous. For me? In one experiment, tardigrades survived pressure six thousand times stronger than air. Green.",
+ "lineas": [
+  {
+   "texto": "But breathing pressurized air for days fills your blood and your body with extra gas.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.679
+  },
+  {
+   "texto": "If you come up too fast, that gas forms bubbles inside you.",
+   "parrafo": 0,
+   "t0": 5.129,
+   "dur": 3.501
+  },
+  {
+   "texto": "It can cripple you, or kill you.",
+   "parrafo": 0,
+   "t0": 9.079,
+   "dur": 2.183
+  },
+  {
+   "texto": "For you, the pressure is yellow.",
+   "parrafo": 0,
+   "t0": 11.713,
+   "dur": 2.307
+  },
+  {
+   "texto": "It kept him alive, and then it made getting out dangerous.",
+   "parrafo": 0,
+   "t0": 14.47,
+   "dur": 3.262
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 18.182,
+   "dur": 0.562
+  },
+  {
+   "texto": "In one experiment, tardigrades survived pressure six thousand times stronger than air.",
+   "parrafo": 0,
+   "t0": 19.243,
+   "dur": 4.43
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 24.123,
+   "dur": 0.729
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "But",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "breathing",
+   "inicio": 0.16,
+   "dur": 0.38
+  },
+  {
+   "palabra": "pressurized",
+   "inicio": 0.54,
+   "dur": 0.82
+  },
+  {
+   "palabra": "air",
+   "inicio": 1.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.58,
+   "dur": 0.2
+  },
+  {
+   "palabra": "days",
+   "inicio": 1.78,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fills",
+   "inicio": 2.08,
+   "dur": 0.34
+  },
+  {
+   "palabra": "your",
+   "inicio": 2.42,
+   "dur": 0.24
+  },
+  {
+   "palabra": "blood",
+   "inicio": 2.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.96,
+   "dur": 0.18
+  },
+  {
+   "palabra": "your",
+   "inicio": 3.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "body",
+   "inicio": 3.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "with",
+   "inicio": 3.56,
+   "dur": 0.2
+  },
+  {
+   "palabra": "extra",
+   "inicio": 3.76,
+   "dur": 0.34
+  },
+  {
+   "palabra": "gas.",
+   "inicio": 4.1,
+   "dur": 0.32
+  },
+  {
+   "palabra": "If",
+   "inicio": 5.129,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you",
+   "inicio": 5.289,
+   "dur": 0.12
+  },
+  {
+   "palabra": "come",
+   "inicio": 5.409,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up",
+   "inicio": 5.629,
+   "dur": 0.12
+  },
+  {
+   "palabra": "too",
+   "inicio": 5.749,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fast,",
+   "inicio": 5.949,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that",
+   "inicio": 6.549,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gas",
+   "inicio": 6.649,
+   "dur": 0.24
+  },
+  {
+   "palabra": "forms",
+   "inicio": 6.889,
+   "dur": 0.36
+  },
+  {
+   "palabra": "bubbles",
+   "inicio": 7.249,
+   "dur": 0.36
+  },
+  {
+   "palabra": "inside",
+   "inicio": 7.609,
+   "dur": 0.52
+  },
+  {
+   "palabra": "you.",
+   "inicio": 8.129,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It",
+   "inicio": 9.079,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can",
+   "inicio": 9.219,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cripple",
+   "inicio": 9.379,
+   "dur": 0.5
+  },
+  {
+   "palabra": "you,",
+   "inicio": 9.879,
+   "dur": 0.2
+  },
+  {
+   "palabra": "or",
+   "inicio": 10.239,
+   "dur": 0.08
+  },
+  {
+   "palabra": "kill",
+   "inicio": 10.319,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you.",
+   "inicio": 10.659,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 11.713,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 11.893,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.433,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 12.613,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.973,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 13.253,
+   "dur": 0.34
+  },
+  {
+   "palabra": "It",
+   "inicio": 14.47,
+   "dur": 0.16
+  },
+  {
+   "palabra": "kept",
+   "inicio": 14.63,
+   "dur": 0.22
+  },
+  {
+   "palabra": "him",
+   "inicio": 14.85,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alive,",
+   "inicio": 15.03,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.69,
+   "dur": 0.28
+  },
+  {
+   "palabra": "then",
+   "inicio": 15.97,
+   "dur": 0.14
+  },
+  {
+   "palabra": "it",
+   "inicio": 16.11,
+   "dur": 0.12
+  },
+  {
+   "palabra": "made",
+   "inicio": 16.23,
+   "dur": 0.16
+  },
+  {
+   "palabra": "getting",
+   "inicio": 16.39,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out",
+   "inicio": 16.65,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dangerous.",
+   "inicio": 16.89,
+   "dur": 0.38
+  },
+  {
+   "palabra": "For",
+   "inicio": 18.182,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 18.342,
+   "dur": 0.16
+  },
+  {
+   "palabra": "In",
+   "inicio": 19.243,
+   "dur": 0.14
+  },
+  {
+   "palabra": "one",
+   "inicio": 19.383,
+   "dur": 0.2
+  },
+  {
+   "palabra": "experiment,",
+   "inicio": 19.583,
+   "dur": 0.56
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 20.283,
+   "dur": 0.5
+  },
+  {
+   "palabra": "survived",
+   "inicio": 20.783,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 21.083,
+   "dur": 0.5
+  },
+  {
+   "palabra": "six",
+   "inicio": 21.583,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 21.903,
+   "dur": 0.48
+  },
+  {
+   "palabra": "times",
+   "inicio": 22.383,
+   "dur": 0.28
+  },
+  {
+   "palabra": "stronger",
+   "inicio": 22.663,
+   "dur": 0.28
+  },
+  {
+   "palabra": "than",
+   "inicio": 22.943,
+   "dur": 0.3
+  },
+  {
+   "palabra": "air.",
+   "inicio": 23.243,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 24.124,
+   "dur": 0.34
+  }
+ ]
+}
