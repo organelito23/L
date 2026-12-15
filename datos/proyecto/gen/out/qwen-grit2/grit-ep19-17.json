@@ -1,0 +1,62 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.619
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 0,
+   "t0": 1.069,
+   "dur": 1.58
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 0,
+   "t0": 3.099,
+   "dur": 1.081
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 0.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.069,
+   "dur": 0.24
+  },
+  {
+   "palabra": "not",
+   "inicio": 1.309,
+   "dur": 0.16
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 1.469,
+   "dur": 0.78
+  },
+  {
+   "palabra": "Just",
+   "inicio": 3.099,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 3.339,
+   "dur": 0.4
+  }
+ ]
+}
