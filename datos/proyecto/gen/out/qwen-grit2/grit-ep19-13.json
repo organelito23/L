@@ -1,0 +1,447 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Then the whale started moving. It swam up toward the surface. It burst out of the water, shook its head, and spat him out. Michael was thrown into the air, and landed in the sea. He floated there, and watched the whale's tail go by. His crewmate saw the whole thing, and pulled him back onto the boat. For you, the spit is green. Once you're out, you're just a diver in the water, next to your boat.",
+ "lineas": [
+  {
+   "texto": "Then the whale started moving.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.633
+  },
+  {
+   "texto": "It swam up toward the surface.",
+   "parrafo": 0,
+   "t0": 2.083,
+   "dur": 1.982
+  },
+  {
+   "texto": "It burst out of the water, shook its head, and spat him out.",
+   "parrafo": 0,
+   "t0": 4.515,
+   "dur": 3.367
+  },
+  {
+   "texto": "Michael was thrown into the air, and landed in the sea.",
+   "parrafo": 0,
+   "t0": 8.333,
+   "dur": 2.975
+  },
+  {
+   "texto": "He floated there, and watched the whale's tail go by.",
+   "parrafo": 0,
+   "t0": 11.758,
+   "dur": 3.164
+  },
+  {
+   "texto": "His crewmate saw the whole thing, and pulled him back onto the boat.",
+   "parrafo": 0,
+   "t0": 15.371,
+   "dur": 3.816
+  },
+  {
+   "texto": "For you, the spit is green.",
+   "parrafo": 0,
+   "t0": 19.638,
+   "dur": 2.114
+  },
+  {
+   "texto": "Once you're out, you're just a diver in the water, next to your boat.",
+   "parrafo": 0,
+   "t0": 22.201,
+   "dur": 3.1
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Then",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "whale",
+   "inicio": 0.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "started",
+   "inicio": 0.52,
+   "dur": 0.38
+  },
+  {
+   "palabra": "moving.",
+   "inicio": 0.9,
+   "dur": 0.36
+  },
+  {
+   "palabra": "It",
+   "inicio": 2.083,
+   "dur": 0.16
+  },
+  {
+   "palabra": "swam",
+   "inicio": 2.243,
+   "dur": 0.48
+  },
+  {
+   "palabra": "up",
+   "inicio": 2.723,
+   "dur": 0.16
+  },
+  {
+   "palabra": "toward",
+   "inicio": 2.883,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.123,
+   "dur": 0.22
+  },
+  {
+   "palabra": "surface.",
+   "inicio": 3.343,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It",
+   "inicio": 4.515,
+   "dur": 0.16
+  },
+  {
+   "palabra": "burst",
+   "inicio": 4.675,
+   "dur": 0.34
+  },
+  {
+   "palabra": "out",
+   "inicio": 5.015,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.315,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.435,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water,",
+   "inicio": 5.535,
+   "dur": 0.24
+  },
+  {
+   "palabra": "shook",
+   "inicio": 5.995,
+   "dur": 0.16
+  },
+  {
+   "palabra": "its",
+   "inicio": 6.155,
+   "dur": 0.22
+  },
+  {
+   "palabra": "head,",
+   "inicio": 6.375,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.795,
+   "dur": 0.06
+  },
+  {
+   "palabra": "spat",
+   "inicio": 6.855,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him",
+   "inicio": 7.135,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out.",
+   "inicio": 7.435,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Michael",
+   "inicio": 8.333,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.633,
+   "dur": 0.26
+  },
+  {
+   "palabra": "thrown",
+   "inicio": 8.893,
+   "dur": 0.3
+  },
+  {
+   "palabra": "into",
+   "inicio": 9.193,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.473,
+   "dur": 0.16
+  },
+  {
+   "palabra": "air,",
+   "inicio": 9.633,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.093,
+   "dur": 0.08
+  },
+  {
+   "palabra": "landed",
+   "inicio": 10.173,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.513,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.713,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sea.",
+   "inicio": 10.813,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.758,
+   "dur": 0.14
+  },
+  {
+   "palabra": "floated",
+   "inicio": 11.898,
+   "dur": 0.44
+  },
+  {
+   "palabra": "there,",
+   "inicio": 12.338,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.858,
+   "dur": 0.2
+  },
+  {
+   "palabra": "watched",
+   "inicio": 13.058,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.398,
+   "dur": 0.18
+  },
+  {
+   "palabra": "whale's",
+   "inicio": 13.578,
+   "dur": 0.38
+  },
+  {
+   "palabra": "tail",
+   "inicio": 13.958,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 14.138,
+   "dur": 0.26
+  },
+  {
+   "palabra": "by.",
+   "inicio": 14.398,
+   "dur": 0.26
+  },
+  {
+   "palabra": "His",
+   "inicio": 15.371,
+   "dur": 0.16
+  },
+  {
+   "palabra": "crewmate",
+   "inicio": 15.531,
+   "dur": 0.48
+  },
+  {
+   "palabra": "saw",
+   "inicio": 16.011,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.311,
+   "dur": 0.16
+  },
+  {
+   "palabra": "whole",
+   "inicio": 16.471,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thing,",
+   "inicio": 16.631,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.271,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 17.511,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 17.771,
+   "dur": 0.24
+  },
+  {
+   "palabra": "back",
+   "inicio": 18.011,
+   "dur": 0.22
+  },
+  {
+   "palabra": "onto",
+   "inicio": 18.231,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.511,
+   "dur": 0.16
+  },
+  {
+   "palabra": "boat.",
+   "inicio": 18.671,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 19.638,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 19.818,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.398,
+   "dur": 0.16
+  },
+  {
+   "palabra": "spit",
+   "inicio": 20.558,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.838,
+   "dur": 0.18
+  },
+  {
+   "palabra": "green.",
+   "inicio": 21.018,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Once",
+   "inicio": 22.201,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you're",
+   "inicio": 22.401,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out,",
+   "inicio": 22.661,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you're",
+   "inicio": 23.121,
+   "dur": 0.16
+  },
+  {
+   "palabra": "just",
+   "inicio": 23.281,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.441,
+   "dur": 0.12
+  },
+  {
+   "palabra": "diver",
+   "inicio": 23.561,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 23.861,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 24.041,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water,",
+   "inicio": 24.141,
+   "dur": 0.24
+  },
+  {
+   "palabra": "next",
+   "inicio": 24.481,
+   "dur": 0.16
+  },
+  {
+   "palabra": "to",
+   "inicio": 24.641,
+   "dur": 0.22
+  },
+  {
+   "palabra": "your",
+   "inicio": 24.861,
+   "dur": 0.08
+  },
+  {
+   "palabra": "boat.",
+   "inicio": 24.941,
+   "dur": 0.22
+  }
+ ]
+}
