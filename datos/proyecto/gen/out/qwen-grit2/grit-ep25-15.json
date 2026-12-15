@@ -1,0 +1,397 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And the water at the bottom is full of foam and air. But mostly, he was very, very lucky. He came out of it with a concussion, and cuts and bruises. For you, the impact is red. From that height, hitting the water can break bones, or worse. For me? Scientists once fired tardigrades out of a gun. Some survived hitting at about three thousand kilometers an hour.",
+ "lineas": [
+  {
+   "texto": "And the water at the bottom is full of foam and air.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.061
+  },
+  {
+   "texto": "But mostly, he was very, very lucky.",
+   "parrafo": 0,
+   "t0": 3.511,
+   "dur": 2.357
+  },
+  {
+   "texto": "He came out of it with a concussion, and cuts and bruises.",
+   "parrafo": 0,
+   "t0": 6.318,
+   "dur": 3.29
+  },
+  {
+   "texto": "For you, the impact is red.",
+   "parrafo": 0,
+   "t0": 10.057,
+   "dur": 1.765
+  },
+  {
+   "texto": "From that height, hitting the water can break bones, or worse.",
+   "parrafo": 0,
+   "t0": 12.272,
+   "dur": 3.945
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 16.667,
+   "dur": 0.677
+  },
+  {
+   "texto": "Scientists once fired tardigrades out of a gun.",
+   "parrafo": 0,
+   "t0": 17.844,
+   "dur": 2.861
+  },
+  {
+   "texto": "Some survived hitting at about three thousand kilometers an hour.",
+   "parrafo": 0,
+   "t0": 21.155,
+   "dur": 3.744
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "water",
+   "inicio": 0.28,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.58,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.8,
+   "dur": 0.08
+  },
+  {
+   "palabra": "bottom",
+   "inicio": 0.88,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "full",
+   "inicio": 1.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.64,
+   "dur": 0.12
+  },
+  {
+   "palabra": "foam",
+   "inicio": 1.76,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "air.",
+   "inicio": 2.48,
+   "dur": 0.3
+  },
+  {
+   "palabra": "But",
+   "inicio": 3.541,
+   "dur": 0.265
+  },
+  {
+   "palabra": "mostly,",
+   "inicio": 3.835,
+   "dur": 0.265
+  },
+  {
+   "palabra": "he",
+   "inicio": 4.13,
+   "dur": 0.265
+  },
+  {
+   "palabra": "was",
+   "inicio": 4.424,
+   "dur": 0.265
+  },
+  {
+   "palabra": "very,",
+   "inicio": 4.719,
+   "dur": 0.265
+  },
+  {
+   "palabra": "very",
+   "inicio": 5.013,
+   "dur": 0.265
+  },
+  {
+   "palabra": "lucky.",
+   "inicio": 5.308,
+   "dur": 0.265
+  },
+  {
+   "palabra": "He",
+   "inicio": 6.318,
+   "dur": 0.14
+  },
+  {
+   "palabra": "came",
+   "inicio": 6.458,
+   "dur": 0.34
+  },
+  {
+   "palabra": "out",
+   "inicio": 6.798,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.038,
+   "dur": 0.12
+  },
+  {
+   "palabra": "it",
+   "inicio": 7.158,
+   "dur": 0.1
+  },
+  {
+   "palabra": "with",
+   "inicio": 7.258,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.438,
+   "dur": 0.1
+  },
+  {
+   "palabra": "concussion,",
+   "inicio": 7.538,
+   "dur": 0.54
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.238,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuts",
+   "inicio": 8.338,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.658,
+   "dur": 0.2
+  },
+  {
+   "palabra": "bruises.",
+   "inicio": 8.858,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 10.057,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 10.237,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.657,
+   "dur": 0.08
+  },
+  {
+   "palabra": "impact",
+   "inicio": 10.737,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.037,
+   "dur": 0.28
+  },
+  {
+   "palabra": "red.",
+   "inicio": 11.317,
+   "dur": 0.26
+  },
+  {
+   "palabra": "From",
+   "inicio": 12.272,
+   "dur": 0.22
+  },
+  {
+   "palabra": "that",
+   "inicio": 12.492,
+   "dur": 0.28
+  },
+  {
+   "palabra": "height,",
+   "inicio": 12.772,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hitting",
+   "inicio": 13.232,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.392,
+   "dur": 0.22
+  },
+  {
+   "palabra": "water",
+   "inicio": 13.612,
+   "dur": 0.26
+  },
+  {
+   "palabra": "can",
+   "inicio": 13.872,
+   "dur": 0.26
+  },
+  {
+   "palabra": "break",
+   "inicio": 14.132,
+   "dur": 0.32
+  },
+  {
+   "palabra": "bones,",
+   "inicio": 14.452,
+   "dur": 0.46
+  },
+  {
+   "palabra": "or",
+   "inicio": 15.092,
+   "dur": 0.34
+  },
+  {
+   "palabra": "worse.",
+   "inicio": 15.432,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 16.667,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 16.867,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 17.844,
+   "dur": 0.5
+  },
+  {
+   "palabra": "once",
+   "inicio": 18.344,
+   "dur": 0.42
+  },
+  {
+   "palabra": "fired",
+   "inicio": 18.764,
+   "dur": 0.38
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 19.144,
+   "dur": 0.68
+  },
+  {
+   "palabra": "out",
+   "inicio": 19.824,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 20.084,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.204,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gun.",
+   "inicio": 20.284,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Some",
+   "inicio": 21.155,
+   "dur": 0.28
+  },
+  {
+   "palabra": "survived",
+   "inicio": 21.435,
+   "dur": 0.42
+  },
+  {
+   "palabra": "hitting",
+   "inicio": 21.855,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 22.175,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 22.375,
+   "dur": 0.22
+  },
+  {
+   "palabra": "three",
+   "inicio": 22.595,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 22.915,
+   "dur": 0.58
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 23.495,
+   "dur": 0.54
+  },
+  {
+   "palabra": "an",
+   "inicio": 24.035,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 24.355,
+   "dur": 0.26
+  }
+ ]
+}
