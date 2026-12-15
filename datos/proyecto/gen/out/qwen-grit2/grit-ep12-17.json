@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Then a helicopter that was low on fuel, about to head home, made one last pass. And there he was. A speck in the sea. A rescue swimmer jumped in, and pulled him into a basket. He'd been in the water for about twelve hours. For you, the search is green. They found you, just in time. For me?",
+ "lineas": [
+  {
+   "texto": "Then a helicopter that was low on fuel, about to head home, made one last pass.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.827
+  },
+  {
+   "texto": "And there he was.",
+   "parrafo": 0,
+   "t0": 5.277,
+   "dur": 1.204
+  },
+  {
+   "texto": "A speck in the sea.",
+   "parrafo": 0,
+   "t0": 6.93,
+   "dur": 1.267
+  },
+  {
+   "texto": "A rescue swimmer jumped in, and pulled him into a basket.",
+   "parrafo": 0,
+   "t0": 8.647,
+   "dur": 3.285
+  },
+  {
+   "texto": "He'd been in the water for about twelve hours.",
+   "parrafo": 0,
+   "t0": 12.382,
+   "dur": 2.616
+  },
+  {
+   "texto": "For you, the search is green.",
+   "parrafo": 0,
+   "t0": 15.448,
+   "dur": 2.199
+  },
+  {
+   "texto": "They found you, just in time.",
+   "parrafo": 0,
+   "t0": 18.097,
+   "dur": 2.01
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 20.557,
+   "dur": 0.708
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Then",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "helicopter",
+   "inicio": 0.3,
+   "dur": 0.42
+  },
+  {
+   "palabra": "that",
+   "inicio": 0.72,
+   "dur": 0.34
+  },
+  {
+   "palabra": "was",
+   "inicio": 1.06,
+   "dur": 0.18
+  },
+  {
+   "palabra": "low",
+   "inicio": 1.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 1.48,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fuel,",
+   "inicio": 1.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.06,
+   "dur": 0.14
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "head",
+   "inicio": 2.42,
+   "dur": 0.14
+  },
+  {
+   "palabra": "home,",
+   "inicio": 2.56,
+   "dur": 0.3
+  },
+  {
+   "palabra": "made",
+   "inicio": 3.24,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 3.46,
+   "dur": 0.32
+  },
+  {
+   "palabra": "last",
+   "inicio": 3.78,
+   "dur": 0.38
+  },
+  {
+   "palabra": "pass.",
+   "inicio": 4.16,
+   "dur": 0.38
+  },
+  {
+   "palabra": "And",
+   "inicio": 5.277,
+   "dur": 0.18
+  },
+  {
+   "palabra": "there",
+   "inicio": 5.457,
+   "dur": 0.26
+  },
+  {
+   "palabra": "he",
+   "inicio": 5.717,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was.",
+   "inicio": 5.877,
+   "dur": 0.26
+  },
+  {
+   "palabra": "A",
+   "inicio": 6.93,
+   "dur": 0.16
+  },
+  {
+   "palabra": "speck",
+   "inicio": 7.09,
+   "dur": 0.42
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.51,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.63,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sea.",
+   "inicio": 7.75,
+   "dur": 0.2
+  },
+  {
+   "palabra": "A",
+   "inicio": 8.647,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 8.787,
+   "dur": 0.38
+  },
+  {
+   "palabra": "swimmer",
+   "inicio": 9.167,
+   "dur": 0.46
+  },
+  {
+   "palabra": "jumped",
+   "inicio": 9.627,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in,",
+   "inicio": 9.907,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.427,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 10.507,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him",
+   "inicio": 10.787,
+   "dur": 0.2
+  },
+  {
+   "palabra": "into",
+   "inicio": 10.987,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.187,
+   "dur": 0.12
+  },
+  {
+   "palabra": "basket.",
+   "inicio": 11.307,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He'd",
+   "inicio": 12.382,
+   "dur": 0.28
+  },
+  {
+   "palabra": "been",
+   "inicio": 12.662,
+   "dur": 0.14
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.802,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.922,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water",
+   "inicio": 13.022,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 13.282,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 13.502,
+   "dur": 0.22
+  },
+  {
+   "palabra": "twelve",
+   "inicio": 13.722,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 14.062,
+   "dur": 0.58
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.448,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 15.648,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.168,
+   "dur": 0.1
+  },
+  {
+   "palabra": "search",
+   "inicio": 16.268,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.628,
+   "dur": 0.2
+  },
+  {
+   "palabra": "green.",
+   "inicio": 16.828,
+   "dur": 0.38
+  },
+  {
+   "palabra": "They",
+   "inicio": 18.097,
+   "dur": 0.14
+  },
+  {
+   "palabra": "found",
+   "inicio": 18.237,
+   "dur": 0.3
+  },
+  {
+   "palabra": "you,",
+   "inicio": 18.537,
+   "dur": 0.28
+  },
+  {
+   "palabra": "just",
+   "inicio": 19.037,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 19.257,
+   "dur": 0.24
+  },
+  {
+   "palabra": "time.",
+   "inicio": 19.497,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 20.557,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 20.737,
+   "dur": 0.26
+  }
+ ]
+}
