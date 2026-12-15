@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "December twenty fourth, nineteen seventy one. Christmas Eve, over the rainforest of Peru. A plane with ninety two people on board flies into a thunderstorm. Lightning hits the wing. The plane breaks apart in the air. A seventeen year old girl is still strapped into her seat. But the plane is gone. She is falling, about three kilometers, toward the jungle.",
+ "lineas": [
+  {
+   "texto": "December twenty fourth, nineteen seventy one.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.883
+  },
+  {
+   "texto": "Christmas Eve, over the rainforest of Peru.",
+   "parrafo": 0,
+   "t0": 3.333,
+   "dur": 2.908
+  },
+  {
+   "texto": "A plane with ninety two people on board flies into a thunderstorm.",
+   "parrafo": 0,
+   "t0": 6.691,
+   "dur": 4.224
+  },
+  {
+   "texto": "Lightning hits the wing.",
+   "parrafo": 0,
+   "t0": 11.364,
+   "dur": 1.342
+  },
+  {
+   "texto": "The plane breaks apart in the air.",
+   "parrafo": 0,
+   "t0": 13.157,
+   "dur": 1.673
+  },
+  {
+   "texto": "A seventeen year old girl is still strapped into her seat.",
+   "parrafo": 0,
+   "t0": 15.28,
+   "dur": 3.362
+  },
+  {
+   "texto": "But the plane is gone.",
+   "parrafo": 0,
+   "t0": 19.092,
+   "dur": 2.577
+  },
+  {
+   "texto": "She is falling, about three kilometers, toward the jungle.",
+   "parrafo": 0,
+   "t0": 22.119,
+   "dur": 3.283
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "December",
+   "inicio": 0.0,
+   "dur": 0.44
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 0.44,
+   "dur": 0.44
+  },
+  {
+   "palabra": "fourth,",
+   "inicio": 0.88,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 1.46,
+   "dur": 0.2
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 1.66,
+   "dur": 0.58
+  },
+  {
+   "palabra": "one.",
+   "inicio": 2.24,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Christmas",
+   "inicio": 3.333,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Eve,",
+   "inicio": 3.673,
+   "dur": 0.5
+  },
+  {
+   "palabra": "over",
+   "inicio": 4.293,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.473,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rainforest",
+   "inicio": 4.633,
+   "dur": 0.48
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.113,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Peru.",
+   "inicio": 5.493,
+   "dur": 0.32
+  },
+  {
+   "palabra": "A",
+   "inicio": 6.691,
+   "dur": 0.14
+  },
+  {
+   "palabra": "plane",
+   "inicio": 6.831,
+   "dur": 0.3
+  },
+  {
+   "palabra": "with",
+   "inicio": 7.131,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ninety",
+   "inicio": 7.411,
+   "dur": 0.3
+  },
+  {
+   "palabra": "two",
+   "inicio": 7.711,
+   "dur": 0.32
+  },
+  {
+   "palabra": "people",
+   "inicio": 8.031,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.391,
+   "dur": 0.24
+  },
+  {
+   "palabra": "board",
+   "inicio": 8.631,
+   "dur": 0.28
+  },
+  {
+   "palabra": "flies",
+   "inicio": 8.911,
+   "dur": 0.44
+  },
+  {
+   "palabra": "into",
+   "inicio": 9.351,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.711,
+   "dur": 0.18
+  },
+  {
+   "palabra": "thunderstorm.",
+   "inicio": 9.891,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Lightning",
+   "inicio": 11.364,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hits",
+   "inicio": 11.704,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.004,
+   "dur": 0.22
+  },
+  {
+   "palabra": "wing.",
+   "inicio": 12.224,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.157,
+   "dur": 0.1
+  },
+  {
+   "palabra": "plane",
+   "inicio": 13.257,
+   "dur": 0.26
+  },
+  {
+   "palabra": "breaks",
+   "inicio": 13.517,
+   "dur": 0.28
+  },
+  {
+   "palabra": "apart",
+   "inicio": 13.797,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.097,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.337,
+   "dur": 0.1
+  },
+  {
+   "palabra": "air.",
+   "inicio": 14.437,
+   "dur": 0.2
+  },
+  {
+   "palabra": "A",
+   "inicio": 15.28,
+   "dur": 0.12
+  },
+  {
+   "palabra": "seventeen",
+   "inicio": 15.4,
+   "dur": 0.42
+  },
+  {
+   "palabra": "year",
+   "inicio": 15.82,
+   "dur": 0.36
+  },
+  {
+   "palabra": "old",
+   "inicio": 16.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "girl",
+   "inicio": 16.32,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.66,
+   "dur": 0.24
+  },
+  {
+   "palabra": "still",
+   "inicio": 16.9,
+   "dur": 0.26
+  },
+  {
+   "palabra": "strapped",
+   "inicio": 17.16,
+   "dur": 0.46
+  },
+  {
+   "palabra": "into",
+   "inicio": 17.62,
+   "dur": 0.2
+  },
+  {
+   "palabra": "her",
+   "inicio": 17.82,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seat.",
+   "inicio": 18.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "But",
+   "inicio": 19.092,
+   "dur": 0.48
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.572,
+   "dur": 0.56
+  },
+  {
+   "palabra": "plane",
+   "inicio": 20.132,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.512,
+   "dur": 0.26
+  },
+  {
+   "palabra": "gone.",
+   "inicio": 20.772,
+   "dur": 0.44
+  },
+  {
+   "palabra": "She",
+   "inicio": 22.119,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 22.359,
+   "dur": 0.2
+  },
+  {
+   "palabra": "falling,",
+   "inicio": 22.559,
+   "dur": 0.4
+  },
+  {
+   "palabra": "about",
+   "inicio": 23.019,
+   "dur": 0.24
+  },
+  {
+   "palabra": "three",
+   "inicio": 23.259,
+   "dur": 0.38
+  },
+  {
+   "palabra": "kilometers,",
+   "inicio": 23.639,
+   "dur": 0.52
+  },
+  {
+   "palabra": "toward",
+   "inicio": 24.339,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 24.579,
+   "dur": 0.18
+  },
+  {
+   "palabra": "jungle.",
+   "inicio": 24.759,
+   "dur": 0.3
+  }
+ ]
+}
