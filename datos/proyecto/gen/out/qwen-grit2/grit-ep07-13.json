@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Over all his rides, Stapp broke his wrists, cracked his ribs, and even lost fillings from his teeth. His body was covered in bruises and blisters after the big run. But nothing that didn't heal. For you, the bones are yellow. You'd hurt for weeks, but you'd heal. For me? I don't have bones at all. Green.",
+ "lineas": [
+  {
+   "texto": "Over all his rides, Stapp broke his wrists, cracked his ribs, and even lost fillings from his teeth.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.584
+  },
+  {
+   "texto": "His body was covered in bruises and blisters after the big run.",
+   "parrafo": 0,
+   "t0": 6.034,
+   "dur": 3.783
+  },
+  {
+   "texto": "But nothing that didn't heal.",
+   "parrafo": 0,
+   "t0": 10.267,
+   "dur": 1.896
+  },
+  {
+   "texto": "For you, the bones are yellow.",
+   "parrafo": 0,
+   "t0": 12.613,
+   "dur": 1.872
+  },
+  {
+   "texto": "You'd hurt for weeks, but you'd heal.",
+   "parrafo": 0,
+   "t0": 14.935,
+   "dur": 2.205
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 17.591,
+   "dur": 0.677
+  },
+  {
+   "texto": "I don't have bones at all.",
+   "parrafo": 0,
+   "t0": 18.767,
+   "dur": 1.512
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 20.729,
+   "dur": 0.702
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Over",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "all",
+   "inicio": 0.22,
+   "dur": 0.3
+  },
+  {
+   "palabra": "his",
+   "inicio": 0.52,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rides,",
+   "inicio": 0.72,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Stapp",
+   "inicio": 1.36,
+   "dur": 0.24
+  },
+  {
+   "palabra": "broke",
+   "inicio": 1.6,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 1.8,
+   "dur": 0.22
+  },
+  {
+   "palabra": "wrists,",
+   "inicio": 2.02,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cracked",
+   "inicio": 2.64,
+   "dur": 0.28
+  },
+  {
+   "palabra": "his",
+   "inicio": 2.92,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ribs,",
+   "inicio": 3.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.76,
+   "dur": 0.06
+  },
+  {
+   "palabra": "even",
+   "inicio": 3.82,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lost",
+   "inicio": 4.08,
+   "dur": 0.34
+  },
+  {
+   "palabra": "fillings",
+   "inicio": 4.42,
+   "dur": 0.5
+  },
+  {
+   "palabra": "from",
+   "inicio": 4.92,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 5.08,
+   "dur": 0.14
+  },
+  {
+   "palabra": "teeth.",
+   "inicio": 5.22,
+   "dur": 0.2
+  },
+  {
+   "palabra": "His",
+   "inicio": 6.034,
+   "dur": 0.18
+  },
+  {
+   "palabra": "body",
+   "inicio": 6.214,
+   "dur": 0.36
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.574,
+   "dur": 0.22
+  },
+  {
+   "palabra": "covered",
+   "inicio": 6.794,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.134,
+   "dur": 0.22
+  },
+  {
+   "palabra": "bruises",
+   "inicio": 7.354,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.834,
+   "dur": 0.16
+  },
+  {
+   "palabra": "blisters",
+   "inicio": 7.994,
+   "dur": 0.46
+  },
+  {
+   "palabra": "after",
+   "inicio": 8.454,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.734,
+   "dur": 0.18
+  },
+  {
+   "palabra": "big",
+   "inicio": 8.914,
+   "dur": 0.24
+  },
+  {
+   "palabra": "run.",
+   "inicio": 9.154,
+   "dur": 0.36
+  },
+  {
+   "palabra": "But",
+   "inicio": 10.299,
+   "dur": 0.284
+  },
+  {
+   "palabra": "nothing",
+   "inicio": 10.615,
+   "dur": 0.284
+  },
+  {
+   "palabra": "that",
+   "inicio": 10.931,
+   "dur": 0.284
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 11.247,
+   "dur": 0.284
+  },
+  {
+   "palabra": "heal.",
+   "inicio": 11.563,
+   "dur": 0.284
+  },
+  {
+   "palabra": "For",
+   "inicio": 12.613,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 12.793,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.193,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bones",
+   "inicio": 13.293,
+   "dur": 0.28
+  },
+  {
+   "palabra": "are",
+   "inicio": 13.573,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 13.773,
+   "dur": 0.32
+  },
+  {
+   "palabra": "You'd",
+   "inicio": 14.935,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hurt",
+   "inicio": 15.235,
+   "dur": 0.18
+  },
+  {
+   "palabra": "for",
+   "inicio": 15.415,
+   "dur": 0.2
+  },
+  {
+   "palabra": "weeks,",
+   "inicio": 15.615,
+   "dur": 0.3
+  },
+  {
+   "palabra": "but",
+   "inicio": 16.175,
+   "dur": 0.1
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 16.275,
+   "dur": 0.28
+  },
+  {
+   "palabra": "heal.",
+   "inicio": 16.555,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 17.591,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 17.79,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I",
+   "inicio": 18.767,
+   "dur": 0.14
+  },
+  {
+   "palabra": "don't",
+   "inicio": 18.907,
+   "dur": 0.3
+  },
+  {
+   "palabra": "have",
+   "inicio": 19.207,
+   "dur": 0.08
+  },
+  {
+   "palabra": "bones",
+   "inicio": 19.287,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 19.587,
+   "dur": 0.22
+  },
+  {
+   "palabra": "all.",
+   "inicio": 19.807,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 20.729,
+   "dur": 0.3
+  }
+ ]
+}
