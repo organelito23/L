@@ -1,0 +1,252 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Red means you don't. And next to you, me. A tardigrade. Half a millimeter long. Let's see who does better. First, the miners. They worked at the San José mine, in the north of Chile. The youngest was nineteen.",
+ "lineas": [
+  {
+   "texto": "Red means you don't.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.039
+  },
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 2.489,
+   "dur": 1.785
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 4.724,
+   "dur": 1.025
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 6.2,
+   "dur": 1.337
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 7.986,
+   "dur": 1.314
+  },
+  {
+   "texto": "First, the miners.",
+   "parrafo": 1,
+   "t0": 9.751,
+   "dur": 1.876
+  },
+  {
+   "texto": "They worked at the San José mine, in the north of Chile.",
+   "parrafo": 1,
+   "t0": 12.077,
+   "dur": 3.195
+  },
+  {
+   "texto": "The youngest was nineteen.",
+   "parrafo": 1,
+   "t0": 15.722,
+   "dur": 1.673
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Red",
+   "inicio": 0.029,
+   "dur": 0.261
+  },
+  {
+   "palabra": "means",
+   "inicio": 0.58,
+   "dur": 0.56
+  },
+  {
+   "palabra": "you",
+   "inicio": 1.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "don't.",
+   "inicio": 1.42,
+   "dur": 0.5
+  },
+  {
+   "palabra": "And",
+   "inicio": 2.489,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 2.669,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.929,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you,",
+   "inicio": 3.169,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me.",
+   "inicio": 3.649,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.724,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 4.884,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Half",
+   "inicio": 6.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.46,
+   "dur": 0.16
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 6.62,
+   "dur": 0.26
+  },
+  {
+   "palabra": "long.",
+   "inicio": 6.88,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 7.986,
+   "dur": 0.34
+  },
+  {
+   "palabra": "see",
+   "inicio": 8.326,
+   "dur": 0.14
+  },
+  {
+   "palabra": "who",
+   "inicio": 8.466,
+   "dur": 0.14
+  },
+  {
+   "palabra": "does",
+   "inicio": 8.606,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 8.826,
+   "dur": 0.24
+  },
+  {
+   "palabra": "First,",
+   "inicio": 9.751,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.571,
+   "dur": 0.18
+  },
+  {
+   "palabra": "miners.",
+   "inicio": 10.751,
+   "dur": 0.42
+  },
+  {
+   "palabra": "They",
+   "inicio": 12.077,
+   "dur": 0.16
+  },
+  {
+   "palabra": "worked",
+   "inicio": 12.237,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 12.537,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.717,
+   "dur": 0.12
+  },
+  {
+   "palabra": "San",
+   "inicio": 12.837,
+   "dur": 0.26
+  },
+  {
+   "palabra": "José",
+   "inicio": 13.097,
+   "dur": 0.32
+  },
+  {
+   "palabra": "mine,",
+   "inicio": 13.417,
+   "dur": 0.48
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.057,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.157,
+   "dur": 0.08
+  },
+  {
+   "palabra": "north",
+   "inicio": 14.237,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.497,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Chile.",
+   "inicio": 14.657,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.722,
+   "dur": 0.12
+  },
+  {
+   "palabra": "youngest",
+   "inicio": 15.842,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 16.082,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nineteen.",
+   "inicio": 16.442,
+   "dur": 0.34
+  }
+ ]
+}
