@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The plane rolled further, and its nose pitched up. Weaver pushed the stick all the way the other way. Nothing. At that speed, the air hitting a plane sideways is like a wall. It took two or three seconds. Weaver said the plane literally came apart around them. The forces ripped both men right out of the cockpit. He blacked out from the G forces.",
+ "lineas": [
+  {
+   "texto": "The plane rolled further, and its nose pitched up.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.776
+  },
+  {
+   "texto": "Weaver pushed the stick all the way the other way.",
+   "parrafo": 0,
+   "t0": 3.226,
+   "dur": 2.432
+  },
+  {
+   "texto": "Nothing.",
+   "parrafo": 0,
+   "t0": 6.108,
+   "dur": 0.772
+  },
+  {
+   "texto": "At that speed, the air hitting a plane sideways is like a wall.",
+   "parrafo": 0,
+   "t0": 7.33,
+   "dur": 3.394
+  },
+  {
+   "texto": "It took two or three seconds.",
+   "parrafo": 0,
+   "t0": 11.173,
+   "dur": 1.694
+  },
+  {
+   "texto": "Weaver said the plane literally came apart around them.",
+   "parrafo": 0,
+   "t0": 13.317,
+   "dur": 2.776
+  },
+  {
+   "texto": "The forces ripped both men right out of the cockpit.",
+   "parrafo": 0,
+   "t0": 16.543,
+   "dur": 2.774
+  },
+  {
+   "texto": "He blacked out from the G forces.",
+   "parrafo": 0,
+   "t0": 19.767,
+   "dur": 2.129
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "plane",
+   "inicio": 0.12,
+   "dur": 0.34
+  },
+  {
+   "palabra": "rolled",
+   "inicio": 0.46,
+   "dur": 0.28
+  },
+  {
+   "palabra": "further,",
+   "inicio": 0.74,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.48,
+   "dur": 0.1
+  },
+  {
+   "palabra": "its",
+   "inicio": 1.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nose",
+   "inicio": 1.74,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pitched",
+   "inicio": 2.04,
+   "dur": 0.36
+  },
+  {
+   "palabra": "up.",
+   "inicio": 2.4,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Weaver",
+   "inicio": 3.226,
+   "dur": 0.38
+  },
+  {
+   "palabra": "pushed",
+   "inicio": 3.606,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.866,
+   "dur": 0.22
+  },
+  {
+   "palabra": "stick",
+   "inicio": 4.086,
+   "dur": 0.22
+  },
+  {
+   "palabra": "all",
+   "inicio": 4.306,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.646,
+   "dur": 0.14
+  },
+  {
+   "palabra": "way",
+   "inicio": 4.786,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.926,
+   "dur": 0.14
+  },
+  {
+   "palabra": "other",
+   "inicio": 5.066,
+   "dur": 0.16
+  },
+  {
+   "palabra": "way.",
+   "inicio": 5.226,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Nothing.",
+   "inicio": 6.108,
+   "dur": 0.34
+  },
+  {
+   "palabra": "At",
+   "inicio": 7.33,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 7.51,
+   "dur": 0.22
+  },
+  {
+   "palabra": "speed,",
+   "inicio": 7.73,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.31,
+   "dur": 0.08
+  },
+  {
+   "palabra": "air",
+   "inicio": 8.39,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hitting",
+   "inicio": 8.63,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.85,
+   "dur": 0.16
+  },
+  {
+   "palabra": "plane",
+   "inicio": 9.01,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sideways",
+   "inicio": 9.19,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.59,
+   "dur": 0.32
+  },
+  {
+   "palabra": "like",
+   "inicio": 9.91,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.07,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wall.",
+   "inicio": 10.17,
+   "dur": 0.26
+  },
+  {
+   "palabra": "It",
+   "inicio": 11.173,
+   "dur": 0.12
+  },
+  {
+   "palabra": "took",
+   "inicio": 11.293,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 11.513,
+   "dur": 0.36
+  },
+  {
+   "palabra": "or",
+   "inicio": 11.873,
+   "dur": 0.12
+  },
+  {
+   "palabra": "three",
+   "inicio": 11.993,
+   "dur": 0.2
+  },
+  {
+   "palabra": "seconds.",
+   "inicio": 12.193,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Weaver",
+   "inicio": 13.317,
+   "dur": 0.36
+  },
+  {
+   "palabra": "said",
+   "inicio": 13.677,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.897,
+   "dur": 0.18
+  },
+  {
+   "palabra": "plane",
+   "inicio": 14.077,
+   "dur": 0.22
+  },
+  {
+   "palabra": "literally",
+   "inicio": 14.297,
+   "dur": 0.44
+  },
+  {
+   "palabra": "came",
+   "inicio": 14.737,
+   "dur": 0.36
+  },
+  {
+   "palabra": "apart",
+   "inicio": 15.097,
+   "dur": 0.26
+  },
+  {
+   "palabra": "around",
+   "inicio": 15.357,
+   "dur": 0.32
+  },
+  {
+   "palabra": "them.",
+   "inicio": 15.677,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.543,
+   "dur": 0.1
+  },
+  {
+   "palabra": "forces",
+   "inicio": 16.643,
+   "dur": 0.42
+  },
+  {
+   "palabra": "ripped",
+   "inicio": 17.063,
+   "dur": 0.4
+  },
+  {
+   "palabra": "both",
+   "inicio": 17.463,
+   "dur": 0.34
+  },
+  {
+   "palabra": "men",
+   "inicio": 17.803,
+   "dur": 0.28
+  },
+  {
+   "palabra": "right",
+   "inicio": 18.083,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out",
+   "inicio": 18.363,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 18.543,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.643,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cockpit.",
+   "inicio": 18.743,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 19.767,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blacked",
+   "inicio": 19.907,
+   "dur": 0.5
+  },
+  {
+   "palabra": "out",
+   "inicio": 20.407,
+   "dur": 0.12
+  },
+  {
+   "palabra": "from",
+   "inicio": 20.527,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.727,
+   "dur": 0.12
+  },
+  {
+   "palabra": "G",
+   "inicio": 20.847,
+   "dur": 0.24
+  },
+  {
+   "palabra": "forces.",
+   "inicio": 21.087,
+   "dur": 0.36
+  }
+ ]
+}
