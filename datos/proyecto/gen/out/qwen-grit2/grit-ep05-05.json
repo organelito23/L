@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Number one. William Rankin, a United States Marine pilot. July twenty sixth, nineteen fifty nine. His jet was an F-8 Crusader. Number two. Ewa Wisnierska, a German paraglider pilot. February fourteenth, two thousand seven, near Manilla, in Australia. She was training for the world championships.",
+ "lineas": [
+  {
+   "texto": "Number one.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.849
+  },
+  {
+   "texto": "William Rankin, a United States Marine pilot.",
+   "parrafo": 0,
+   "t0": 1.299,
+   "dur": 3.227
+  },
+  {
+   "texto": "July twenty sixth, nineteen fifty nine.",
+   "parrafo": 0,
+   "t0": 4.976,
+   "dur": 2.169
+  },
+  {
+   "texto": "His jet was an F-8 Crusader.",
+   "parrafo": 0,
+   "t0": 7.595,
+   "dur": 2.27
+  },
+  {
+   "texto": "Number two.",
+   "parrafo": 0,
+   "t0": 10.315,
+   "dur": 1.023
+  },
+  {
+   "texto": "Ewa Wisnierska, a German paraglider pilot.",
+   "parrafo": 0,
+   "t0": 11.788,
+   "dur": 3.932
+  },
+  {
+   "texto": "February fourteenth, two thousand seven, near Manilla, in Australia.",
+   "parrafo": 0,
+   "t0": 16.17,
+   "dur": 4.291
+  },
+  {
+   "texto": "She was training for the world championships.",
+   "parrafo": 0,
+   "t0": 20.911,
+   "dur": 2.448
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Number",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "one.",
+   "inicio": 0.34,
+   "dur": 0.3
+  },
+  {
+   "palabra": "William",
+   "inicio": 1.299,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Rankin,",
+   "inicio": 1.579,
+   "dur": 0.56
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.419,
+   "dur": 0.14
+  },
+  {
+   "palabra": "United",
+   "inicio": 2.559,
+   "dur": 0.3
+  },
+  {
+   "palabra": "States",
+   "inicio": 2.859,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Marine",
+   "inicio": 3.339,
+   "dur": 0.44
+  },
+  {
+   "palabra": "pilot.",
+   "inicio": 3.779,
+   "dur": 0.52
+  },
+  {
+   "palabra": "July",
+   "inicio": 4.976,
+   "dur": 0.26
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 5.236,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sixth,",
+   "inicio": 5.516,
+   "dur": 0.32
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 6.016,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 6.196,
+   "dur": 0.38
+  },
+  {
+   "palabra": "nine.",
+   "inicio": 6.576,
+   "dur": 0.3
+  },
+  {
+   "palabra": "His",
+   "inicio": 7.595,
+   "dur": 0.18
+  },
+  {
+   "palabra": "jet",
+   "inicio": 7.775,
+   "dur": 0.32
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.095,
+   "dur": 0.22
+  },
+  {
+   "palabra": "an",
+   "inicio": 8.315,
+   "dur": 0.16
+  },
+  {
+   "palabra": "F-8",
+   "inicio": 8.501,
+   "dur": 0.234
+  },
+  {
+   "palabra": "Crusader.",
+   "inicio": 8.995,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Number",
+   "inicio": 10.315,
+   "dur": 0.38
+  },
+  {
+   "palabra": "two.",
+   "inicio": 10.695,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Ewa",
+   "inicio": 11.788,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Wisnierska,",
+   "inicio": 12.328,
+   "dur": 1.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.888,
+   "dur": 0.1
+  },
+  {
+   "palabra": "German",
+   "inicio": 13.988,
+   "dur": 0.34
+  },
+  {
+   "palabra": "paraglider",
+   "inicio": 14.328,
+   "dur": 0.8
+  },
+  {
+   "palabra": "pilot.",
+   "inicio": 15.128,
+   "dur": 0.32
+  },
+  {
+   "palabra": "February",
+   "inicio": 16.17,
+   "dur": 0.36
+  },
+  {
+   "palabra": "fourteenth,",
+   "inicio": 16.53,
+   "dur": 0.88
+  },
+  {
+   "palabra": "two",
+   "inicio": 17.67,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 17.79,
+   "dur": 0.34
+  },
+  {
+   "palabra": "seven,",
+   "inicio": 18.13,
+   "dur": 0.44
+  },
+  {
+   "palabra": "near",
+   "inicio": 18.75,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Manilla,",
+   "inicio": 18.91,
+   "dur": 0.48
+  },
+  {
+   "palabra": "in",
+   "inicio": 19.57,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Australia.",
+   "inicio": 19.69,
+   "dur": 0.22
+  },
+  {
+   "palabra": "She",
+   "inicio": 20.911,
+   "dur": 0.2
+  },
+  {
+   "palabra": "was",
+   "inicio": 21.111,
+   "dur": 0.16
+  },
+  {
+   "palabra": "training",
+   "inicio": 21.271,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 21.611,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.851,
+   "dur": 0.1
+  },
+  {
+   "palabra": "world",
+   "inicio": 21.951,
+   "dur": 0.22
+  },
+  {
+   "palabra": "championships.",
+   "inicio": 22.171,
+   "dur": 0.66
+  }
+ ]
+}
