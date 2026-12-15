@@ -1,0 +1,262 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He and Anthony wrote a book about that night, called A Speck in the Sea. And now, everyone on the Anna Mary wears a life jacket. Let's look at the scoreboard. The fall. Staying afloat. The night. The sun. The search.",
+ "lineas": [
+  {
+   "texto": "He and Anthony wrote a book about that night, called A Speck in the Sea.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.659
+  },
+  {
+   "texto": "And now, everyone on the Anna Mary wears a life jacket.",
+   "parrafo": 0,
+   "t0": 4.109,
+   "dur": 3.401
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 7.96,
+   "dur": 1.385
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 1,
+   "t0": 9.795,
+   "dur": 0.885
+  },
+  {
+   "texto": "Staying afloat.",
+   "parrafo": 1,
+   "t0": 11.13,
+   "dur": 0.985
+  },
+  {
+   "texto": "The night.",
+   "parrafo": 1,
+   "t0": 12.566,
+   "dur": 0.616
+  },
+  {
+   "texto": "The sun.",
+   "parrafo": 1,
+   "t0": 13.632,
+   "dur": 0.979
+  },
+  {
+   "texto": "The search.",
+   "parrafo": 1,
+   "t0": 15.061,
+   "dur": 0.796
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 0.22,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Anthony",
+   "inicio": 0.46,
+   "dur": 0.36
+  },
+  {
+   "palabra": "wrote",
+   "inicio": 0.82,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.1,
+   "dur": 0.06
+  },
+  {
+   "palabra": "book",
+   "inicio": 1.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 1.36,
+   "dur": 0.2
+  },
+  {
+   "palabra": "that",
+   "inicio": 1.56,
+   "dur": 0.22
+  },
+  {
+   "palabra": "night,",
+   "inicio": 1.78,
+   "dur": 0.24
+  },
+  {
+   "palabra": "called",
+   "inicio": 2.16,
+   "dur": 0.18
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Speck",
+   "inicio": 2.54,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.92,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.08,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Sea.",
+   "inicio": 3.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 4.109,
+   "dur": 0.18
+  },
+  {
+   "palabra": "now,",
+   "inicio": 4.289,
+   "dur": 0.3
+  },
+  {
+   "palabra": "everyone",
+   "inicio": 4.889,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.269,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.549,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Anna",
+   "inicio": 5.669,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Mary",
+   "inicio": 5.929,
+   "dur": 0.34
+  },
+  {
+   "palabra": "wears",
+   "inicio": 6.269,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.529,
+   "dur": 0.18
+  },
+  {
+   "palabra": "life",
+   "inicio": 6.709,
+   "dur": 0.22
+  },
+  {
+   "palabra": "jacket.",
+   "inicio": 6.929,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 7.96,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 8.24,
+   "dur": 0.14
+  },
+  {
+   "palabra": "at",
+   "inicio": 8.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.5,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 8.6,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.795,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 9.955,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Staying",
+   "inicio": 11.13,
+   "dur": 0.44
+  },
+  {
+   "palabra": "afloat.",
+   "inicio": 11.57,
+   "dur": 0.46
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.566,
+   "dur": 0.12
+  },
+  {
+   "palabra": "night.",
+   "inicio": 12.686,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.632,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sun.",
+   "inicio": 13.772,
+   "dur": 0.42
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.061,
+   "dur": 0.14
+  },
+  {
+   "palabra": "search.",
+   "inicio": 15.201,
+   "dur": 0.26
+  }
+ ]
+}
