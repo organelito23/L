@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I can wake up after a few hours. Not much more. Yellow. Stage five. The rescue. When the ship finally got back into position, an underwater robot found Chris on the structure. Dave went straight back out, and pulled him to the bell. Inside, Chris wasn't breathing.",
+ "lineas": [
+  {
+   "texto": "I can wake up after a few hours.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.14
+  },
+  {
+   "texto": "Not much more.",
+   "parrafo": 0,
+   "t0": 2.59,
+   "dur": 1.218
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 4.259,
+   "dur": 0.788
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 5.496,
+   "dur": 0.886
+  },
+  {
+   "texto": "The rescue.",
+   "parrafo": 1,
+   "t0": 6.832,
+   "dur": 0.998
+  },
+  {
+   "texto": "When the ship finally got back into position, an underwater robot found Chris on the structure.",
+   "parrafo": 1,
+   "t0": 8.281,
+   "dur": 5.206
+  },
+  {
+   "texto": "Dave went straight back out, and pulled him to the bell.",
+   "parrafo": 1,
+   "t0": 13.937,
+   "dur": 2.871
+  },
+  {
+   "texto": "Inside, Chris wasn't breathing.",
+   "parrafo": 1,
+   "t0": 17.258,
+   "dur": 1.835
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can",
+   "inicio": 0.14,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wake",
+   "inicio": 0.3,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up",
+   "inicio": 0.52,
+   "dur": 0.26
+  },
+  {
+   "palabra": "after",
+   "inicio": 0.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.04,
+   "dur": 0.18
+  },
+  {
+   "palabra": "few",
+   "inicio": 1.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 1.38,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Not",
+   "inicio": 2.59,
+   "dur": 0.28
+  },
+  {
+   "palabra": "much",
+   "inicio": 2.87,
+   "dur": 0.34
+  },
+  {
+   "palabra": "more.",
+   "inicio": 3.21,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 4.259,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 5.496,
+   "dur": 0.3
+  },
+  {
+   "palabra": "five.",
+   "inicio": 5.796,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.832,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 6.972,
+   "dur": 0.44
+  },
+  {
+   "palabra": "When",
+   "inicio": 8.281,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.401,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ship",
+   "inicio": 8.541,
+   "dur": 0.22
+  },
+  {
+   "palabra": "finally",
+   "inicio": 8.761,
+   "dur": 0.42
+  },
+  {
+   "palabra": "got",
+   "inicio": 9.181,
+   "dur": 0.28
+  },
+  {
+   "palabra": "back",
+   "inicio": 9.461,
+   "dur": 0.22
+  },
+  {
+   "palabra": "into",
+   "inicio": 9.681,
+   "dur": 0.24
+  },
+  {
+   "palabra": "position,",
+   "inicio": 9.921,
+   "dur": 0.48
+  },
+  {
+   "palabra": "an",
+   "inicio": 10.661,
+   "dur": 0.16
+  },
+  {
+   "palabra": "underwater",
+   "inicio": 10.821,
+   "dur": 0.42
+  },
+  {
+   "palabra": "robot",
+   "inicio": 11.241,
+   "dur": 0.54
+  },
+  {
+   "palabra": "found",
+   "inicio": 11.781,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Chris",
+   "inicio": 12.161,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 12.461,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.721,
+   "dur": 0.12
+  },
+  {
+   "palabra": "structure.",
+   "inicio": 12.841,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Dave",
+   "inicio": 13.937,
+   "dur": 0.22
+  },
+  {
+   "palabra": "went",
+   "inicio": 14.157,
+   "dur": 0.28
+  },
+  {
+   "palabra": "straight",
+   "inicio": 14.437,
+   "dur": 0.42
+  },
+  {
+   "palabra": "back",
+   "inicio": 14.857,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out,",
+   "inicio": 15.157,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.657,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 15.697,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 15.957,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.157,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.297,
+   "dur": 0.08
+  },
+  {
+   "palabra": "bell.",
+   "inicio": 16.377,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Inside,",
+   "inicio": 17.258,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Chris",
+   "inicio": 17.958,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wasn't",
+   "inicio": 18.098,
+   "dur": 0.44
+  },
+  {
+   "palabra": "breathing.",
+   "inicio": 18.538,
+   "dur": 0.26
+  }
+ ]
+}
