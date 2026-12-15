@@ -1,0 +1,290 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Each strike was over in a blink, and most of it ran over his skin. If you hear thunder, you're close enough to be hit. So go inside, and stay away from lone trees and high ground until the storm has passed. I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "Each strike was over in a blink, and most of it ran over his skin.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.102
+  },
+  {
+   "texto": "If you hear thunder, you're close enough to be hit.",
+   "parrafo": 0,
+   "t0": 4.552,
+   "dur": 2.457
+  },
+  {
+   "texto": "So go inside, and stay away from lone trees and high ground until the storm has passed.",
+   "parrafo": 0,
+   "t0": 7.459,
+   "dur": 5.116
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 13.026,
+   "dur": 0.54
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 1,
+   "t0": 14.015,
+   "dur": 1.522
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 1,
+   "t0": 15.987,
+   "dur": 1.137
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Each",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "strike",
+   "inicio": 0.26,
+   "dur": 0.44
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.7,
+   "dur": 0.24
+  },
+  {
+   "palabra": "over",
+   "inicio": 0.94,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.44,
+   "dur": 0.08
+  },
+  {
+   "palabra": "blink,",
+   "inicio": 1.52,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.18,
+   "dur": 0.08
+  },
+  {
+   "palabra": "most",
+   "inicio": 2.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.56,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 2.74,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ran",
+   "inicio": 2.82,
+   "dur": 0.26
+  },
+  {
+   "palabra": "over",
+   "inicio": 3.08,
+   "dur": 0.22
+  },
+  {
+   "palabra": "his",
+   "inicio": 3.3,
+   "dur": 0.18
+  },
+  {
+   "palabra": "skin.",
+   "inicio": 3.48,
+   "dur": 0.36
+  },
+  {
+   "palabra": "If",
+   "inicio": 4.552,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 4.732,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hear",
+   "inicio": 4.872,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thunder,",
+   "inicio": 5.072,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you're",
+   "inicio": 5.612,
+   "dur": 0.16
+  },
+  {
+   "palabra": "close",
+   "inicio": 5.772,
+   "dur": 0.28
+  },
+  {
+   "palabra": "enough",
+   "inicio": 6.052,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.292,
+   "dur": 0.18
+  },
+  {
+   "palabra": "be",
+   "inicio": 6.472,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hit.",
+   "inicio": 6.612,
+   "dur": 0.22
+  },
+  {
+   "palabra": "So",
+   "inicio": 7.459,
+   "dur": 0.2
+  },
+  {
+   "palabra": "go",
+   "inicio": 7.659,
+   "dur": 0.22
+  },
+  {
+   "palabra": "inside,",
+   "inicio": 7.879,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.559,
+   "dur": 0.1
+  },
+  {
+   "palabra": "stay",
+   "inicio": 8.659,
+   "dur": 0.26
+  },
+  {
+   "palabra": "away",
+   "inicio": 8.919,
+   "dur": 0.26
+  },
+  {
+   "palabra": "from",
+   "inicio": 9.179,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lone",
+   "inicio": 9.379,
+   "dur": 0.24
+  },
+  {
+   "palabra": "trees",
+   "inicio": 9.619,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.979,
+   "dur": 0.28
+  },
+  {
+   "palabra": "high",
+   "inicio": 10.259,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ground",
+   "inicio": 10.519,
+   "dur": 0.34
+  },
+  {
+   "palabra": "until",
+   "inicio": 10.859,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.199,
+   "dur": 0.18
+  },
+  {
+   "palabra": "storm",
+   "inicio": 11.379,
+   "dur": 0.32
+  },
+  {
+   "palabra": "has",
+   "inicio": 11.699,
+   "dur": 0.2
+  },
+  {
+   "palabra": "passed.",
+   "inicio": 11.899,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 13.026,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 13.266,
+   "dur": 0.24
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 14.015,
+   "dur": 0.24
+  },
+  {
+   "palabra": "not",
+   "inicio": 14.255,
+   "dur": 0.18
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 14.435,
+   "dur": 0.86
+  },
+  {
+   "palabra": "Just",
+   "inicio": 15.987,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 16.207,
+   "dur": 0.42
+  }
+ ]
+}
