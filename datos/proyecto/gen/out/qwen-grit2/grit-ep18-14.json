@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So what happened next? Doctors found no lasting damage. About three weeks later, Chris was back at work, diving again. Nobody knows exactly why he survived. The best guess is the cold, which slows the body down, and the oxygen rich gas he'd been breathing. His story became a documentary, and later a movie, both called Last Breath. Let's look at the scoreboard. The depth.",
+ "lineas": [
+  {
+   "texto": "So what happened next?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.337
+  },
+  {
+   "texto": "Doctors found no lasting damage.",
+   "parrafo": 0,
+   "t0": 1.837,
+   "dur": 2.223
+  },
+  {
+   "texto": "About three weeks later, Chris was back at work, diving again.",
+   "parrafo": 0,
+   "t0": 4.51,
+   "dur": 3.455
+  },
+  {
+   "texto": "Nobody knows exactly why he survived.",
+   "parrafo": 0,
+   "t0": 8.414,
+   "dur": 2.568
+  },
+  {
+   "texto": "The best guess is the cold, which slows the body down, and the oxygen rich gas he'd been breathing.",
+   "parrafo": 0,
+   "t0": 11.432,
+   "dur": 5.585
+  },
+  {
+   "texto": "His story became a documentary, and later a movie, both called Last Breath.",
+   "parrafo": 0,
+   "t0": 17.467,
+   "dur": 4.236
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 22.154,
+   "dur": 1.385
+  },
+  {
+   "texto": "The depth.",
+   "parrafo": 1,
+   "t0": 23.989,
+   "dur": 0.815
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 0.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "happened",
+   "inicio": 0.46,
+   "dur": 0.26
+  },
+  {
+   "palabra": "next?",
+   "inicio": 0.72,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Doctors",
+   "inicio": 1.837,
+   "dur": 0.36
+  },
+  {
+   "palabra": "found",
+   "inicio": 2.197,
+   "dur": 0.4
+  },
+  {
+   "palabra": "no",
+   "inicio": 2.597,
+   "dur": 0.3
+  },
+  {
+   "palabra": "lasting",
+   "inicio": 2.897,
+   "dur": 0.38
+  },
+  {
+   "palabra": "damage.",
+   "inicio": 3.277,
+   "dur": 0.42
+  },
+  {
+   "palabra": "About",
+   "inicio": 4.538,
+   "dur": 0.259
+  },
+  {
+   "palabra": "three",
+   "inicio": 4.826,
+   "dur": 0.259
+  },
+  {
+   "palabra": "weeks",
+   "inicio": 5.114,
+   "dur": 0.259
+  },
+  {
+   "palabra": "later,",
+   "inicio": 5.402,
+   "dur": 0.259
+  },
+  {
+   "palabra": "Chris",
+   "inicio": 5.69,
+   "dur": 0.259
+  },
+  {
+   "palabra": "was",
+   "inicio": 5.978,
+   "dur": 0.259
+  },
+  {
+   "palabra": "back",
+   "inicio": 6.266,
+   "dur": 0.259
+  },
+  {
+   "palabra": "at",
+   "inicio": 6.554,
+   "dur": 0.259
+  },
+  {
+   "palabra": "work,",
+   "inicio": 6.842,
+   "dur": 0.259
+  },
+  {
+   "palabra": "diving",
+   "inicio": 7.13,
+   "dur": 0.259
+  },
+  {
+   "palabra": "again.",
+   "inicio": 7.417,
+   "dur": 0.259
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 8.414,
+   "dur": 0.4
+  },
+  {
+   "palabra": "knows",
+   "inicio": 8.814,
+   "dur": 0.36
+  },
+  {
+   "palabra": "exactly",
+   "inicio": 9.174,
+   "dur": 0.36
+  },
+  {
+   "palabra": "why",
+   "inicio": 9.534,
+   "dur": 0.4
+  },
+  {
+   "palabra": "he",
+   "inicio": 9.934,
+   "dur": 0.2
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 10.134,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.432,
+   "dur": 0.14
+  },
+  {
+   "palabra": "best",
+   "inicio": 11.572,
+   "dur": 0.38
+  },
+  {
+   "palabra": "guess",
+   "inicio": 11.952,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.172,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.432,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cold,",
+   "inicio": 12.572,
+   "dur": 0.3
+  },
+  {
+   "palabra": "which",
+   "inicio": 13.012,
+   "dur": 0.1
+  },
+  {
+   "palabra": "slows",
+   "inicio": 13.112,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.412,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body",
+   "inicio": 13.632,
+   "dur": 0.22
+  },
+  {
+   "palabra": "down,",
+   "inicio": 13.852,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.472,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.672,
+   "dur": 0.12
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 14.792,
+   "dur": 0.44
+  },
+  {
+   "palabra": "rich",
+   "inicio": 15.232,
+   "dur": 0.3
+  },
+  {
+   "palabra": "gas",
+   "inicio": 15.532,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he'd",
+   "inicio": 15.912,
+   "dur": 0.26
+  },
+  {
+   "palabra": "been",
+   "inicio": 16.172,
+   "dur": 0.12
+  },
+  {
+   "palabra": "breathing.",
+   "inicio": 16.292,
+   "dur": 0.34
+  },
+  {
+   "palabra": "His",
+   "inicio": 17.467,
+   "dur": 0.16
+  },
+  {
+   "palabra": "story",
+   "inicio": 17.627,
+   "dur": 0.36
+  },
+  {
+   "palabra": "became",
+   "inicio": 17.987,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.327,
+   "dur": 0.14
+  },
+  {
+   "palabra": "documentary,",
+   "inicio": 18.467,
+   "dur": 0.54
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.367,
+   "dur": 0.1
+  },
+  {
+   "palabra": "later",
+   "inicio": 19.467,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.667,
+   "dur": 0.22
+  },
+  {
+   "palabra": "movie,",
+   "inicio": 19.887,
+   "dur": 0.3
+  },
+  {
+   "palabra": "both",
+   "inicio": 20.427,
+   "dur": 0.16
+  },
+  {
+   "palabra": "called",
+   "inicio": 20.587,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Last",
+   "inicio": 20.887,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Breath.",
+   "inicio": 21.227,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 22.154,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 22.434,
+   "dur": 0.14
+  },
+  {
+   "palabra": "at",
+   "inicio": 22.574,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.694,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 22.794,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 23.989,
+   "dur": 0.14
+  },
+  {
+   "palabra": "depth.",
+   "inicio": 24.129,
+   "dur": 0.36
+  }
+ ]
+}
