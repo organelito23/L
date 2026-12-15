@@ -1,0 +1,237 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Yellow means you barely make it. Red means you don't. And next to you, me. A tardigrade. Smaller than a grain of sand. Let's see who does better. First, the man. His name is Ludger Sylbaris.",
+ "lineas": [
+  {
+   "texto": "Yellow means you barely make it.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.198
+  },
+  {
+   "texto": "Red means you don't.",
+   "parrafo": 0,
+   "t0": 2.648,
+   "dur": 1.652
+  },
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 4.75,
+   "dur": 1.785
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 6.985,
+   "dur": 1.025
+  },
+  {
+   "texto": "Smaller than a grain of sand.",
+   "parrafo": 0,
+   "t0": 8.46,
+   "dur": 1.81
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 10.72,
+   "dur": 1.314
+  },
+  {
+   "texto": "First, the man.",
+   "parrafo": 1,
+   "t0": 12.485,
+   "dur": 1.166
+  },
+  {
+   "texto": "His name is Ludger Sylbaris.",
+   "parrafo": 1,
+   "t0": 14.101,
+   "dur": 2.146
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Yellow",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "means",
+   "inicio": 0.36,
+   "dur": 0.36
+  },
+  {
+   "palabra": "you",
+   "inicio": 0.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "barely",
+   "inicio": 0.94,
+   "dur": 0.32
+  },
+  {
+   "palabra": "make",
+   "inicio": 1.26,
+   "dur": 0.44
+  },
+  {
+   "palabra": "it.",
+   "inicio": 1.7,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Red",
+   "inicio": 2.928,
+   "dur": 0.24
+  },
+  {
+   "palabra": "means",
+   "inicio": 3.168,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.488,
+   "dur": 0.24
+  },
+  {
+   "palabra": "don't.",
+   "inicio": 3.728,
+   "dur": 0.44
+  },
+  {
+   "palabra": "And",
+   "inicio": 4.75,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 4.93,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.19,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you,",
+   "inicio": 5.43,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me.",
+   "inicio": 5.91,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 6.985,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 7.145,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Smaller",
+   "inicio": 8.46,
+   "dur": 0.62
+  },
+  {
+   "palabra": "than",
+   "inicio": 9.08,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.22,
+   "dur": 0.1
+  },
+  {
+   "palabra": "grain",
+   "inicio": 9.32,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.52,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 9.66,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 10.72,
+   "dur": 0.34
+  },
+  {
+   "palabra": "see",
+   "inicio": 11.06,
+   "dur": 0.14
+  },
+  {
+   "palabra": "who",
+   "inicio": 11.2,
+   "dur": 0.14
+  },
+  {
+   "palabra": "does",
+   "inicio": 11.34,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 11.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "First,",
+   "inicio": 12.485,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.085,
+   "dur": 0.08
+  },
+  {
+   "palabra": "man.",
+   "inicio": 13.165,
+   "dur": 0.24
+  },
+  {
+   "palabra": "His",
+   "inicio": 14.101,
+   "dur": 0.2
+  },
+  {
+   "palabra": "name",
+   "inicio": 14.301,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.601,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Ludger",
+   "inicio": 14.741,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Sylbaris.",
+   "inicio": 15.141,
+   "dur": 0.84
+  }
+ ]
+}
