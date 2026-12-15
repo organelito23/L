@@ -1,0 +1,25 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Just nearly.",
+ "lineas": [
+  {
+   "texto": "Just nearly.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.081
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Just",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 0.24,
+   "dur": 0.4
+  }
+ ]
+}
