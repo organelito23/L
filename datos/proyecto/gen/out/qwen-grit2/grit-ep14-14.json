@@ -1,0 +1,492 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Walk only in the early morning, and in the evening, when it's cooler. In the hottest hours, dig into the sand and hide from the sun. He ate lizards and beetles. He chewed on roots, to get a little bit of water. Then, after days of walking, he found a small pool of water in a dry riverbed. He wanted to drink it all. But he forced himself to take tiny sips. When you're that dried out, drinking too much too fast can make you very sick.",
+ "lineas": [
+  {
+   "texto": "Walk only in the early morning, and in the evening, when it's cooler.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.867
+  },
+  {
+   "texto": "In the hottest hours, dig into the sand and hide from the sun.",
+   "parrafo": 0,
+   "t0": 4.317,
+   "dur": 3.665
+  },
+  {
+   "texto": "He ate lizards and beetles.",
+   "parrafo": 0,
+   "t0": 8.432,
+   "dur": 1.947
+  },
+  {
+   "texto": "He chewed on roots, to get a little bit of water.",
+   "parrafo": 0,
+   "t0": 10.829,
+   "dur": 2.585
+  },
+  {
+   "texto": "Then, after days of walking, he found a small pool of water in a dry riverbed.",
+   "parrafo": 0,
+   "t0": 13.864,
+   "dur": 4.872
+  },
+  {
+   "texto": "He wanted to drink it all.",
+   "parrafo": 0,
+   "t0": 19.186,
+   "dur": 1.336
+  },
+  {
+   "texto": "But he forced himself to take tiny sips.",
+   "parrafo": 0,
+   "t0": 20.972,
+   "dur": 2.468
+  },
+  {
+   "texto": "When you're that dried out, drinking too much too fast can make you very sick.",
+   "parrafo": 0,
+   "t0": 23.89,
+   "dur": 4.405
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Walk",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "only",
+   "inicio": 0.26,
+   "dur": 0.44
+  },
+  {
+   "palabra": "in",
+   "inicio": 0.7,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.88,
+   "dur": 0.1
+  },
+  {
+   "palabra": "early",
+   "inicio": 0.98,
+   "dur": 0.2
+  },
+  {
+   "palabra": "morning,",
+   "inicio": 1.18,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.88,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.12,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.24,
+   "dur": 0.1
+  },
+  {
+   "palabra": "evening,",
+   "inicio": 2.34,
+   "dur": 0.44
+  },
+  {
+   "palabra": "when",
+   "inicio": 2.92,
+   "dur": 0.12
+  },
+  {
+   "palabra": "it's",
+   "inicio": 3.04,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cooler.",
+   "inicio": 3.24,
+   "dur": 0.28
+  },
+  {
+   "palabra": "In",
+   "inicio": 4.317,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.457,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hottest",
+   "inicio": 4.597,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hours,",
+   "inicio": 4.877,
+   "dur": 0.52
+  },
+  {
+   "palabra": "dig",
+   "inicio": 5.737,
+   "dur": 0.24
+  },
+  {
+   "palabra": "into",
+   "inicio": 5.977,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.177,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sand",
+   "inicio": 6.337,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.657,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hide",
+   "inicio": 6.877,
+   "dur": 0.28
+  },
+  {
+   "palabra": "from",
+   "inicio": 7.157,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.377,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sun.",
+   "inicio": 7.497,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 8.432,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ate",
+   "inicio": 8.572,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lizards",
+   "inicio": 8.792,
+   "dur": 0.64
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.432,
+   "dur": 0.24
+  },
+  {
+   "palabra": "beetles.",
+   "inicio": 9.672,
+   "dur": 0.5
+  },
+  {
+   "palabra": "He",
+   "inicio": 10.829,
+   "dur": 0.14
+  },
+  {
+   "palabra": "chewed",
+   "inicio": 10.969,
+   "dur": 0.46
+  },
+  {
+   "palabra": "on",
+   "inicio": 11.429,
+   "dur": 0.08
+  },
+  {
+   "palabra": "roots,",
+   "inicio": 11.509,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.929,
+   "dur": 0.1
+  },
+  {
+   "palabra": "get",
+   "inicio": 12.029,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.149,
+   "dur": 0.12
+  },
+  {
+   "palabra": "little",
+   "inicio": 12.269,
+   "dur": 0.22
+  },
+  {
+   "palabra": "bit",
+   "inicio": 12.489,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.669,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water.",
+   "inicio": 12.809,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Then,",
+   "inicio": 13.864,
+   "dur": 0.22
+  },
+  {
+   "palabra": "after",
+   "inicio": 14.224,
+   "dur": 0.24
+  },
+  {
+   "palabra": "days",
+   "inicio": 14.464,
+   "dur": 0.4
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.864,
+   "dur": 0.2
+  },
+  {
+   "palabra": "walking,",
+   "inicio": 15.064,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 15.824,
+   "dur": 0.08
+  },
+  {
+   "palabra": "found",
+   "inicio": 15.904,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.144,
+   "dur": 0.12
+  },
+  {
+   "palabra": "small",
+   "inicio": 16.264,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pool",
+   "inicio": 16.564,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.864,
+   "dur": 0.18
+  },
+  {
+   "palabra": "water",
+   "inicio": 17.044,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 17.364,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.564,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dry",
+   "inicio": 17.664,
+   "dur": 0.32
+  },
+  {
+   "palabra": "riverbed.",
+   "inicio": 17.984,
+   "dur": 0.58
+  },
+  {
+   "palabra": "He",
+   "inicio": 19.186,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wanted",
+   "inicio": 19.306,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 19.606,
+   "dur": 0.18
+  },
+  {
+   "palabra": "drink",
+   "inicio": 19.786,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 20.006,
+   "dur": 0.16
+  },
+  {
+   "palabra": "all.",
+   "inicio": 20.166,
+   "dur": 0.2
+  },
+  {
+   "palabra": "But",
+   "inicio": 20.972,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 21.132,
+   "dur": 0.12
+  },
+  {
+   "palabra": "forced",
+   "inicio": 21.252,
+   "dur": 0.28
+  },
+  {
+   "palabra": "himself",
+   "inicio": 21.532,
+   "dur": 0.42
+  },
+  {
+   "palabra": "to",
+   "inicio": 21.952,
+   "dur": 0.24
+  },
+  {
+   "palabra": "take",
+   "inicio": 22.192,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 22.372,
+   "dur": 0.42
+  },
+  {
+   "palabra": "sips.",
+   "inicio": 22.792,
+   "dur": 0.42
+  },
+  {
+   "palabra": "When",
+   "inicio": 23.89,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you're",
+   "inicio": 24.05,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 24.23,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dried",
+   "inicio": 24.43,
+   "dur": 0.34
+  },
+  {
+   "palabra": "out,",
+   "inicio": 24.77,
+   "dur": 0.26
+  },
+  {
+   "palabra": "drinking",
+   "inicio": 25.33,
+   "dur": 0.26
+  },
+  {
+   "palabra": "too",
+   "inicio": 25.59,
+   "dur": 0.46
+  },
+  {
+   "palabra": "much",
+   "inicio": 26.05,
+   "dur": 0.28
+  },
+  {
+   "palabra": "too",
+   "inicio": 26.33,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fast",
+   "inicio": 26.53,
+   "dur": 0.3
+  },
+  {
+   "palabra": "can",
+   "inicio": 26.83,
+   "dur": 0.24
+  },
+  {
+   "palabra": "make",
+   "inicio": 27.07,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 27.29,
+   "dur": 0.12
+  },
+  {
+   "palabra": "very",
+   "inicio": 27.41,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sick.",
+   "inicio": 27.71,
+   "dur": 0.34
+  }
+ ]
+}
