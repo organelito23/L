@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Smaller than a grain of sand. Let's see who does better. First, the man. His name is Harrison Okene. He was twenty nine, and he was the cook on a tugboat called the Jascon four. The boat was towing an oil tanker, about thirty kilometers from the coast. Twelve men were on board. At night, the doors were kept locked, as protection against pirates.",
+ "lineas": [
+  {
+   "texto": "Smaller than a grain of sand.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.931
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 2.381,
+   "dur": 1.524
+  },
+  {
+   "texto": "First, the man.",
+   "parrafo": 1,
+   "t0": 4.355,
+   "dur": 1.015
+  },
+  {
+   "texto": "His name is Harrison Okene.",
+   "parrafo": 1,
+   "t0": 5.82,
+   "dur": 1.789
+  },
+  {
+   "texto": "He was twenty nine, and he was the cook on a tugboat called the Jascon four.",
+   "parrafo": 1,
+   "t0": 8.059,
+   "dur": 4.178
+  },
+  {
+   "texto": "The boat was towing an oil tanker, about thirty kilometers from the coast.",
+   "parrafo": 1,
+   "t0": 12.687,
+   "dur": 3.94
+  },
+  {
+   "texto": "Twelve men were on board.",
+   "parrafo": 1,
+   "t0": 17.077,
+   "dur": 1.402
+  },
+  {
+   "texto": "At night, the doors were kept locked, as protection against pirates.",
+   "parrafo": 1,
+   "t0": 18.929,
+   "dur": 3.681
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Smaller",
+   "inicio": 0.0,
+   "dur": 0.6
+  },
+  {
+   "palabra": "than",
+   "inicio": 0.6,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.76,
+   "dur": 0.08
+  },
+  {
+   "palabra": "grain",
+   "inicio": 0.84,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.08,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 1.24,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 2.381,
+   "dur": 0.38
+  },
+  {
+   "palabra": "see",
+   "inicio": 2.761,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 2.921,
+   "dur": 0.16
+  },
+  {
+   "palabra": "does",
+   "inicio": 3.081,
+   "dur": 0.24
+  },
+  {
+   "palabra": "better.",
+   "inicio": 3.321,
+   "dur": 0.3
+  },
+  {
+   "palabra": "First,",
+   "inicio": 4.355,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.835,
+   "dur": 0.08
+  },
+  {
+   "palabra": "man.",
+   "inicio": 4.915,
+   "dur": 0.24
+  },
+  {
+   "palabra": "His",
+   "inicio": 5.82,
+   "dur": 0.16
+  },
+  {
+   "palabra": "name",
+   "inicio": 5.98,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.26,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Harrison",
+   "inicio": 6.42,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Okene.",
+   "inicio": 6.8,
+   "dur": 0.58
+  },
+  {
+   "palabra": "He",
+   "inicio": 8.059,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.199,
+   "dur": 0.16
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 8.359,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nine,",
+   "inicio": 8.579,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.239,
+   "dur": 0.1
+  },
+  {
+   "palabra": "he",
+   "inicio": 9.339,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.459,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.599,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cook",
+   "inicio": 9.759,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 9.959,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.199,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tugboat",
+   "inicio": 10.299,
+   "dur": 0.42
+  },
+  {
+   "palabra": "called",
+   "inicio": 10.719,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.999,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Jascon",
+   "inicio": 11.179,
+   "dur": 0.5
+  },
+  {
+   "palabra": "four.",
+   "inicio": 11.679,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.687,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boat",
+   "inicio": 12.807,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 13.107,
+   "dur": 0.2
+  },
+  {
+   "palabra": "towing",
+   "inicio": 13.307,
+   "dur": 0.32
+  },
+  {
+   "palabra": "an",
+   "inicio": 13.627,
+   "dur": 0.1
+  },
+  {
+   "palabra": "oil",
+   "inicio": 13.727,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tanker,",
+   "inicio": 13.947,
+   "dur": 0.46
+  },
+  {
+   "palabra": "about",
+   "inicio": 14.487,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 14.647,
+   "dur": 0.44
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 15.087,
+   "dur": 0.44
+  },
+  {
+   "palabra": "from",
+   "inicio": 15.527,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.947,
+   "dur": 0.1
+  },
+  {
+   "palabra": "coast.",
+   "inicio": 16.047,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Twelve",
+   "inicio": 17.077,
+   "dur": 0.26
+  },
+  {
+   "palabra": "men",
+   "inicio": 17.337,
+   "dur": 0.3
+  },
+  {
+   "palabra": "were",
+   "inicio": 17.637,
+   "dur": 0.18
+  },
+  {
+   "palabra": "on",
+   "inicio": 17.817,
+   "dur": 0.16
+  },
+  {
+   "palabra": "board.",
+   "inicio": 17.977,
+   "dur": 0.24
+  },
+  {
+   "palabra": "At",
+   "inicio": 18.929,
+   "dur": 0.16
+  },
+  {
+   "palabra": "night,",
+   "inicio": 19.089,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.609,
+   "dur": 0.06
+  },
+  {
+   "palabra": "doors",
+   "inicio": 19.649,
+   "dur": 0.26
+  },
+  {
+   "palabra": "were",
+   "inicio": 19.909,
+   "dur": 0.2
+  },
+  {
+   "palabra": "kept",
+   "inicio": 20.109,
+   "dur": 0.2
+  },
+  {
+   "palabra": "locked,",
+   "inicio": 20.309,
+   "dur": 0.38
+  },
+  {
+   "palabra": "as",
+   "inicio": 20.889,
+   "dur": 0.12
+  },
+  {
+   "palabra": "protection",
+   "inicio": 21.009,
+   "dur": 0.42
+  },
+  {
+   "palabra": "against",
+   "inicio": 21.429,
+   "dur": 0.38
+  },
+  {
+   "palabra": "pirates.",
+   "inicio": 21.809,
+   "dur": 0.44
+  }
+ ]
+}
