@@ -1,0 +1,372 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hitting the water from there has been compared to a car crash at about eighty five kilometers an hour. And they practice for years, and go in feet first, perfectly straight. Roger didn't get to practice. He went over in a tumble of water. So how did he survive? Nobody knows exactly. He was small and light. He was wearing a life jacket.",
+ "lineas": [
+  {
+   "texto": "Hitting the water from there has been compared to a car crash at about eighty five kilometers an hour.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.902
+  },
+  {
+   "texto": "And they practice for years, and go in feet first, perfectly straight.",
+   "parrafo": 0,
+   "t0": 5.352,
+   "dur": 4.605
+  },
+  {
+   "texto": "Roger didn't get to practice.",
+   "parrafo": 0,
+   "t0": 10.407,
+   "dur": 1.705
+  },
+  {
+   "texto": "He went over in a tumble of water.",
+   "parrafo": 0,
+   "t0": 12.562,
+   "dur": 2.116
+  },
+  {
+   "texto": "So how did he survive?",
+   "parrafo": 0,
+   "t0": 15.128,
+   "dur": 1.509
+  },
+  {
+   "texto": "Nobody knows exactly.",
+   "parrafo": 0,
+   "t0": 17.137,
+   "dur": 1.711
+  },
+  {
+   "texto": "He was small and light.",
+   "parrafo": 0,
+   "t0": 19.298,
+   "dur": 1.331
+  },
+  {
+   "texto": "He was wearing a life jacket.",
+   "parrafo": 0,
+   "t0": 21.079,
+   "dur": 1.695
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hitting",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.3,
+   "dur": 0.18
+  },
+  {
+   "palabra": "water",
+   "inicio": 0.48,
+   "dur": 0.24
+  },
+  {
+   "palabra": "from",
+   "inicio": 0.72,
+   "dur": 0.26
+  },
+  {
+   "palabra": "there",
+   "inicio": 0.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "has",
+   "inicio": 1.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "been",
+   "inicio": 1.4,
+   "dur": 0.16
+  },
+  {
+   "palabra": "compared",
+   "inicio": 1.56,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.9,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.1,
+   "dur": 0.1
+  },
+  {
+   "palabra": "car",
+   "inicio": 2.2,
+   "dur": 0.24
+  },
+  {
+   "palabra": "crash",
+   "inicio": 2.44,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 2.76,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.96,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 3.16,
+   "dur": 0.3
+  },
+  {
+   "palabra": "five",
+   "inicio": 3.46,
+   "dur": 0.32
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 3.78,
+   "dur": 0.46
+  },
+  {
+   "palabra": "an",
+   "inicio": 4.24,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 4.52,
+   "dur": 0.2
+  },
+  {
+   "palabra": "And",
+   "inicio": 5.352,
+   "dur": 0.14
+  },
+  {
+   "palabra": "they",
+   "inicio": 5.492,
+   "dur": 0.12
+  },
+  {
+   "palabra": "practice",
+   "inicio": 5.612,
+   "dur": 0.36
+  },
+  {
+   "palabra": "for",
+   "inicio": 5.972,
+   "dur": 0.3
+  },
+  {
+   "palabra": "years,",
+   "inicio": 6.272,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.032,
+   "dur": 0.26
+  },
+  {
+   "palabra": "go",
+   "inicio": 7.292,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.532,
+   "dur": 0.14
+  },
+  {
+   "palabra": "feet",
+   "inicio": 7.672,
+   "dur": 0.28
+  },
+  {
+   "palabra": "first,",
+   "inicio": 7.952,
+   "dur": 0.42
+  },
+  {
+   "palabra": "perfectly",
+   "inicio": 8.652,
+   "dur": 0.54
+  },
+  {
+   "palabra": "straight.",
+   "inicio": 9.192,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Roger",
+   "inicio": 10.407,
+   "dur": 0.3
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 10.707,
+   "dur": 0.4
+  },
+  {
+   "palabra": "get",
+   "inicio": 11.107,
+   "dur": 0.1
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.207,
+   "dur": 0.14
+  },
+  {
+   "palabra": "practice.",
+   "inicio": 11.347,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 12.562,
+   "dur": 0.16
+  },
+  {
+   "palabra": "went",
+   "inicio": 12.722,
+   "dur": 0.2
+  },
+  {
+   "palabra": "over",
+   "inicio": 12.922,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.262,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.502,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tumble",
+   "inicio": 13.622,
+   "dur": 0.38
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.002,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water.",
+   "inicio": 14.102,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So",
+   "inicio": 15.128,
+   "dur": 0.22
+  },
+  {
+   "palabra": "how",
+   "inicio": 15.348,
+   "dur": 0.22
+  },
+  {
+   "palabra": "did",
+   "inicio": 15.568,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 15.748,
+   "dur": 0.1
+  },
+  {
+   "palabra": "survive?",
+   "inicio": 15.848,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 17.137,
+   "dur": 0.42
+  },
+  {
+   "palabra": "knows",
+   "inicio": 17.557,
+   "dur": 0.4
+  },
+  {
+   "palabra": "exactly.",
+   "inicio": 17.957,
+   "dur": 0.44
+  },
+  {
+   "palabra": "He",
+   "inicio": 19.298,
+   "dur": 0.1
+  },
+  {
+   "palabra": "was",
+   "inicio": 19.398,
+   "dur": 0.14
+  },
+  {
+   "palabra": "small",
+   "inicio": 19.538,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.958,
+   "dur": 0.2
+  },
+  {
+   "palabra": "light.",
+   "inicio": 20.158,
+   "dur": 0.24
+  },
+  {
+   "palabra": "He",
+   "inicio": 21.079,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 21.259,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wearing",
+   "inicio": 21.419,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.679,
+   "dur": 0.16
+  },
+  {
+   "palabra": "life",
+   "inicio": 21.839,
+   "dur": 0.28
+  },
+  {
+   "palabra": "jacket.",
+   "inicio": 22.119,
+   "dur": 0.42
+  }
+ ]
+}
