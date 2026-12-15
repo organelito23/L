@@ -1,0 +1,307 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I don't need to float. I just need to stay wet. Green. Stage three. The night. The water was warm for the ocean, a little over twenty degrees Celsius. But it was still colder than his body. Water pulls heat out of you about twenty five times faster than air.",
+ "lineas": [
+  {
+   "texto": "I don't need to float.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.382
+  },
+  {
+   "texto": "I just need to stay wet.",
+   "parrafo": 0,
+   "t0": 1.832,
+   "dur": 1.501
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 3.783,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 4.962,
+   "dur": 0.946
+  },
+  {
+   "texto": "The night.",
+   "parrafo": 1,
+   "t0": 6.358,
+   "dur": 0.639
+  },
+  {
+   "texto": "The water was warm for the ocean, a little over twenty degrees Celsius.",
+   "parrafo": 1,
+   "t0": 7.446,
+   "dur": 4.322
+  },
+  {
+   "texto": "But it was still colder than his body.",
+   "parrafo": 1,
+   "t0": 12.219,
+   "dur": 2.167
+  },
+  {
+   "texto": "Water pulls heat out of you about twenty five times faster than air.",
+   "parrafo": 1,
+   "t0": 14.835,
+   "dur": 3.656
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "don't",
+   "inicio": 0.16,
+   "dur": 0.24
+  },
+  {
+   "palabra": "need",
+   "inicio": 0.4,
+   "dur": 0.16
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.56,
+   "dur": 0.18
+  },
+  {
+   "palabra": "float.",
+   "inicio": 0.74,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I",
+   "inicio": 1.832,
+   "dur": 0.14
+  },
+  {
+   "palabra": "just",
+   "inicio": 1.972,
+   "dur": 0.22
+  },
+  {
+   "palabra": "need",
+   "inicio": 2.192,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.372,
+   "dur": 0.16
+  },
+  {
+   "palabra": "stay",
+   "inicio": 2.532,
+   "dur": 0.22
+  },
+  {
+   "palabra": "wet.",
+   "inicio": 2.752,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 3.783,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 4.962,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 5.302,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.358,
+   "dur": 0.14
+  },
+  {
+   "palabra": "night.",
+   "inicio": 6.498,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.446,
+   "dur": 0.12
+  },
+  {
+   "palabra": "water",
+   "inicio": 7.566,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 7.866,
+   "dur": 0.28
+  },
+  {
+   "palabra": "warm",
+   "inicio": 8.146,
+   "dur": 0.32
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.466,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.686,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ocean,",
+   "inicio": 8.826,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.606,
+   "dur": 0.1
+  },
+  {
+   "palabra": "little",
+   "inicio": 9.706,
+   "dur": 0.18
+  },
+  {
+   "palabra": "over",
+   "inicio": 9.886,
+   "dur": 0.3
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 10.186,
+   "dur": 0.36
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 10.546,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Celsius.",
+   "inicio": 10.846,
+   "dur": 0.36
+  },
+  {
+   "palabra": "But",
+   "inicio": 12.219,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 12.379,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 12.519,
+   "dur": 0.18
+  },
+  {
+   "palabra": "still",
+   "inicio": 12.699,
+   "dur": 0.28
+  },
+  {
+   "palabra": "colder",
+   "inicio": 12.979,
+   "dur": 0.38
+  },
+  {
+   "palabra": "than",
+   "inicio": 13.359,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 13.599,
+   "dur": 0.16
+  },
+  {
+   "palabra": "body.",
+   "inicio": 13.759,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Water",
+   "inicio": 14.835,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 15.075,
+   "dur": 0.3
+  },
+  {
+   "palabra": "heat",
+   "inicio": 15.375,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out",
+   "inicio": 15.655,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.875,
+   "dur": 0.14
+  },
+  {
+   "palabra": "you",
+   "inicio": 16.015,
+   "dur": 0.1
+  },
+  {
+   "palabra": "about",
+   "inicio": 16.115,
+   "dur": 0.22
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 16.335,
+   "dur": 0.4
+  },
+  {
+   "palabra": "five",
+   "inicio": 16.735,
+   "dur": 0.32
+  },
+  {
+   "palabra": "times",
+   "inicio": 17.055,
+   "dur": 0.3
+  },
+  {
+   "palabra": "faster",
+   "inicio": 17.355,
+   "dur": 0.38
+  },
+  {
+   "palabra": "than",
+   "inicio": 17.735,
+   "dur": 0.26
+  },
+  {
+   "palabra": "air.",
+   "inicio": 17.995,
+   "dur": 0.24
+  }
+ ]
+}
