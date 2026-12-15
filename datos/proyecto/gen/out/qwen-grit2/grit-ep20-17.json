@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "But here's the thing. He had no training for this. He was a steward who served food on a ship. What kept him alive was a flashlight wire, a nail, and the rain. And he never stopped trying. I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.018
+  },
+  {
+   "texto": "He had no training for this.",
+   "parrafo": 0,
+   "t0": 1.468,
+   "dur": 1.613
+  },
+  {
+   "texto": "He was a steward who served food on a ship.",
+   "parrafo": 0,
+   "t0": 3.53,
+   "dur": 2.338
+  },
+  {
+   "texto": "What kept him alive was a flashlight wire, a nail, and the rain.",
+   "parrafo": 0,
+   "t0": 6.318,
+   "dur": 4.534
+  },
+  {
+   "texto": "And he never stopped trying.",
+   "parrafo": 0,
+   "t0": 11.302,
+   "dur": 1.784
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 13.537,
+   "dur": 0.631
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 1,
+   "t0": 14.617,
+   "dur": 1.383
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 1,
+   "t0": 16.451,
+   "dur": 0.875
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "But",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 0.18,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.52,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 0.62,
+   "dur": 0.22
+  },
+  {
+   "palabra": "He",
+   "inicio": 1.468,
+   "dur": 0.14
+  },
+  {
+   "palabra": "had",
+   "inicio": 1.608,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.808,
+   "dur": 0.22
+  },
+  {
+   "palabra": "training",
+   "inicio": 2.028,
+   "dur": 0.32
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.348,
+   "dur": 0.24
+  },
+  {
+   "palabra": "this.",
+   "inicio": 2.588,
+   "dur": 0.2
+  },
+  {
+   "palabra": "He",
+   "inicio": 3.53,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.71,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.91,
+   "dur": 0.1
+  },
+  {
+   "palabra": "steward",
+   "inicio": 4.01,
+   "dur": 0.38
+  },
+  {
+   "palabra": "who",
+   "inicio": 4.39,
+   "dur": 0.16
+  },
+  {
+   "palabra": "served",
+   "inicio": 4.55,
+   "dur": 0.3
+  },
+  {
+   "palabra": "food",
+   "inicio": 4.85,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.17,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.39,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ship.",
+   "inicio": 5.51,
+   "dur": 0.22
+  },
+  {
+   "palabra": "What",
+   "inicio": 6.318,
+   "dur": 0.16
+  },
+  {
+   "palabra": "kept",
+   "inicio": 6.478,
+   "dur": 0.3
+  },
+  {
+   "palabra": "him",
+   "inicio": 6.778,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alive",
+   "inicio": 6.978,
+   "dur": 0.36
+  },
+  {
+   "palabra": "was",
+   "inicio": 7.338,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.618,
+   "dur": 0.12
+  },
+  {
+   "palabra": "flashlight",
+   "inicio": 7.738,
+   "dur": 0.44
+  },
+  {
+   "palabra": "wire,",
+   "inicio": 8.178,
+   "dur": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.018,
+   "dur": 0.06
+  },
+  {
+   "palabra": "nail,",
+   "inicio": 9.078,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.858,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.138,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rain.",
+   "inicio": 10.318,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 11.302,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 11.482,
+   "dur": 0.08
+  },
+  {
+   "palabra": "never",
+   "inicio": 11.562,
+   "dur": 0.34
+  },
+  {
+   "palabra": "stopped",
+   "inicio": 11.902,
+   "dur": 0.4
+  },
+  {
+   "palabra": "trying.",
+   "inicio": 12.302,
+   "dur": 0.4
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 13.537,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 13.777,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 14.617,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not",
+   "inicio": 14.837,
+   "dur": 0.2
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 15.037,
+   "dur": 0.8
+  },
+  {
+   "palabra": "Just",
+   "inicio": 16.451,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 16.691,
+   "dur": 0.3
+  }
+ ]
+}
