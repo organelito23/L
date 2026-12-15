@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The floor started moving like jelly. A mobile home can be destroyed by much weaker winds than a normal house. For you, the wind is yellow. It's terrifying, but the wind itself isn't what hurts you most. The problem is what the wind is carrying. For me? I weigh almost nothing. Scientists think tiny tardigrades like me can ride the wind from place to place.",
+ "lineas": [
+  {
+   "texto": "The floor started moving like jelly.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.22
+  },
+  {
+   "texto": "A mobile home can be destroyed by much weaker winds than a normal house.",
+   "parrafo": 0,
+   "t0": 2.67,
+   "dur": 4.024
+  },
+  {
+   "texto": "For you, the wind is yellow.",
+   "parrafo": 0,
+   "t0": 7.144,
+   "dur": 1.923
+  },
+  {
+   "texto": "It's terrifying, but the wind itself isn't what hurts you most.",
+   "parrafo": 0,
+   "t0": 9.518,
+   "dur": 3.949
+  },
+  {
+   "texto": "The problem is what the wind is carrying.",
+   "parrafo": 0,
+   "t0": 13.917,
+   "dur": 2.198
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 16.565,
+   "dur": 0.677
+  },
+  {
+   "texto": "I weigh almost nothing.",
+   "parrafo": 0,
+   "t0": 17.741,
+   "dur": 1.459
+  },
+  {
+   "texto": "Scientists think tiny tardigrades like me can ride the wind from place to place.",
+   "parrafo": 0,
+   "t0": 19.65,
+   "dur": 4.255
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "floor",
+   "inicio": 0.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "started",
+   "inicio": 0.42,
+   "dur": 0.4
+  },
+  {
+   "palabra": "moving",
+   "inicio": 0.82,
+   "dur": 0.36
+  },
+  {
+   "palabra": "like",
+   "inicio": 1.18,
+   "dur": 0.3
+  },
+  {
+   "palabra": "jelly.",
+   "inicio": 1.48,
+   "dur": 0.38
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.67,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mobile",
+   "inicio": 2.83,
+   "dur": 0.26
+  },
+  {
+   "palabra": "home",
+   "inicio": 3.09,
+   "dur": 0.3
+  },
+  {
+   "palabra": "can",
+   "inicio": 3.39,
+   "dur": 0.16
+  },
+  {
+   "palabra": "be",
+   "inicio": 3.55,
+   "dur": 0.16
+  },
+  {
+   "palabra": "destroyed",
+   "inicio": 3.71,
+   "dur": 0.42
+  },
+  {
+   "palabra": "by",
+   "inicio": 4.13,
+   "dur": 0.26
+  },
+  {
+   "palabra": "much",
+   "inicio": 4.39,
+   "dur": 0.3
+  },
+  {
+   "palabra": "weaker",
+   "inicio": 4.69,
+   "dur": 0.36
+  },
+  {
+   "palabra": "winds",
+   "inicio": 5.05,
+   "dur": 0.34
+  },
+  {
+   "palabra": "than",
+   "inicio": 5.39,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.61,
+   "dur": 0.12
+  },
+  {
+   "palabra": "normal",
+   "inicio": 5.73,
+   "dur": 0.24
+  },
+  {
+   "palabra": "house.",
+   "inicio": 5.97,
+   "dur": 0.42
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.144,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 7.324,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.744,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wind",
+   "inicio": 7.844,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.104,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 8.304,
+   "dur": 0.28
+  },
+  {
+   "palabra": "It's",
+   "inicio": 9.518,
+   "dur": 0.28
+  },
+  {
+   "palabra": "terrifying,",
+   "inicio": 9.798,
+   "dur": 0.4
+  },
+  {
+   "palabra": "but",
+   "inicio": 10.738,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.858,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wind",
+   "inicio": 10.998,
+   "dur": 0.26
+  },
+  {
+   "palabra": "itself",
+   "inicio": 11.258,
+   "dur": 0.46
+  },
+  {
+   "palabra": "isn't",
+   "inicio": 11.718,
+   "dur": 0.46
+  },
+  {
+   "palabra": "what",
+   "inicio": 12.178,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hurts",
+   "inicio": 12.258,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you",
+   "inicio": 12.538,
+   "dur": 0.24
+  },
+  {
+   "palabra": "most.",
+   "inicio": 12.778,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.917,
+   "dur": 0.14
+  },
+  {
+   "palabra": "problem",
+   "inicio": 14.057,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.457,
+   "dur": 0.24
+  },
+  {
+   "palabra": "what",
+   "inicio": 14.697,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.837,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wind",
+   "inicio": 14.977,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 15.217,
+   "dur": 0.18
+  },
+  {
+   "palabra": "carrying.",
+   "inicio": 15.397,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 16.565,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 16.765,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I",
+   "inicio": 17.741,
+   "dur": 0.2
+  },
+  {
+   "palabra": "weigh",
+   "inicio": 17.941,
+   "dur": 0.16
+  },
+  {
+   "palabra": "almost",
+   "inicio": 18.101,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nothing.",
+   "inicio": 18.441,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 19.65,
+   "dur": 0.44
+  },
+  {
+   "palabra": "think",
+   "inicio": 20.09,
+   "dur": 0.44
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 20.53,
+   "dur": 0.4
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 20.93,
+   "dur": 0.6
+  },
+  {
+   "palabra": "like",
+   "inicio": 21.53,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me",
+   "inicio": 21.71,
+   "dur": 0.18
+  },
+  {
+   "palabra": "can",
+   "inicio": 21.89,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ride",
+   "inicio": 22.07,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.37,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wind",
+   "inicio": 22.53,
+   "dur": 0.22
+  },
+  {
+   "palabra": "from",
+   "inicio": 22.75,
+   "dur": 0.22
+  },
+  {
+   "palabra": "place",
+   "inicio": 22.97,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 23.19,
+   "dur": 0.16
+  },
+  {
+   "palabra": "place.",
+   "inicio": 23.35,
+   "dur": 0.26
+  }
+ ]
+}
