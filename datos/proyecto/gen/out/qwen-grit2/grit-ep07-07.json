@@ -1,0 +1,272 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For me? I'm so light, there's almost nothing to push. Scientists have spun tardigrades in machines at sixteen thousand times the force of gravity. And they survived. Green. Stage two. The wind. There was no roof and no window in front of him.",
+ "lineas": [
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.677
+  },
+  {
+   "texto": "I'm so light, there's almost nothing to push.",
+   "parrafo": 0,
+   "t0": 1.177,
+   "dur": 2.842
+  },
+  {
+   "texto": "Scientists have spun tardigrades in machines at sixteen thousand times the force of gravity.",
+   "parrafo": 0,
+   "t0": 4.469,
+   "dur": 5.016
+  },
+  {
+   "texto": "And they survived.",
+   "parrafo": 0,
+   "t0": 9.935,
+   "dur": 1.174
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 11.559,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 12.711,
+   "dur": 1.009
+  },
+  {
+   "texto": "The wind.",
+   "parrafo": 1,
+   "t0": 14.17,
+   "dur": 0.631
+  },
+  {
+   "texto": "There was no roof and no window in front of him.",
+   "parrafo": 1,
+   "t0": 15.25,
+   "dur": 2.588
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 0.2,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.177,
+   "dur": 0.22
+  },
+  {
+   "palabra": "so",
+   "inicio": 1.397,
+   "dur": 0.28
+  },
+  {
+   "palabra": "light,",
+   "inicio": 1.677,
+   "dur": 0.3
+  },
+  {
+   "palabra": "there's",
+   "inicio": 2.297,
+   "dur": 0.3
+  },
+  {
+   "palabra": "almost",
+   "inicio": 2.597,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nothing",
+   "inicio": 2.877,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.217,
+   "dur": 0.2
+  },
+  {
+   "palabra": "push.",
+   "inicio": 3.417,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 4.469,
+   "dur": 0.46
+  },
+  {
+   "palabra": "have",
+   "inicio": 4.929,
+   "dur": 0.38
+  },
+  {
+   "palabra": "spun",
+   "inicio": 5.309,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 5.549,
+   "dur": 0.7
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.249,
+   "dur": 0.14
+  },
+  {
+   "palabra": "machines",
+   "inicio": 6.389,
+   "dur": 0.36
+  },
+  {
+   "palabra": "at",
+   "inicio": 6.749,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sixteen",
+   "inicio": 6.989,
+   "dur": 0.36
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 7.349,
+   "dur": 0.54
+  },
+  {
+   "palabra": "times",
+   "inicio": 7.889,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.289,
+   "dur": 0.2
+  },
+  {
+   "palabra": "force",
+   "inicio": 8.489,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.709,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gravity.",
+   "inicio": 8.869,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 9.935,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they",
+   "inicio": 10.095,
+   "dur": 0.16
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 10.255,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 11.559,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 12.711,
+   "dur": 0.34
+  },
+  {
+   "palabra": "two.",
+   "inicio": 13.051,
+   "dur": 0.44
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.17,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wind.",
+   "inicio": 14.31,
+   "dur": 0.22
+  },
+  {
+   "palabra": "There",
+   "inicio": 15.25,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 15.41,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 15.59,
+   "dur": 0.26
+  },
+  {
+   "palabra": "roof",
+   "inicio": 15.85,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.15,
+   "dur": 0.28
+  },
+  {
+   "palabra": "no",
+   "inicio": 16.43,
+   "dur": 0.22
+  },
+  {
+   "palabra": "window",
+   "inicio": 16.65,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 16.97,
+   "dur": 0.22
+  },
+  {
+   "palabra": "front",
+   "inicio": 17.19,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 17.35,
+   "dur": 0.18
+  },
+  {
+   "palabra": "him.",
+   "inicio": 17.53,
+   "dur": 0.14
+  }
+ ]
+}
