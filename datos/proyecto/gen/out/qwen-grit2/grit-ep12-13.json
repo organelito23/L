@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The sun. At sunrise, John spotted two orange buoys from fishing traps. He swam to them, and tied them together. Now he had a raft, sort of. But the sun came up, and there was no shade. He had nothing to drink. Drinking sea water would only make him thirstier, so he didn't. Seabirds landed nearby and pecked at his head.",
+ "lineas": [
+  {
+   "texto": "The sun.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.979
+  },
+  {
+   "texto": "At sunrise, John spotted two orange buoys from fishing traps.",
+   "parrafo": 0,
+   "t0": 1.429,
+   "dur": 3.859
+  },
+  {
+   "texto": "He swam to them, and tied them together.",
+   "parrafo": 0,
+   "t0": 5.738,
+   "dur": 2.357
+  },
+  {
+   "texto": "Now he had a raft, sort of.",
+   "parrafo": 0,
+   "t0": 8.545,
+   "dur": 2.108
+  },
+  {
+   "texto": "But the sun came up, and there was no shade.",
+   "parrafo": 0,
+   "t0": 11.103,
+   "dur": 2.614
+  },
+  {
+   "texto": "He had nothing to drink.",
+   "parrafo": 0,
+   "t0": 14.167,
+   "dur": 1.47
+  },
+  {
+   "texto": "Drinking sea water would only make him thirstier, so he didn't.",
+   "parrafo": 0,
+   "t0": 16.088,
+   "dur": 3.501
+  },
+  {
+   "texto": "Seabirds landed nearby and pecked at his head.",
+   "parrafo": 0,
+   "t0": 20.039,
+   "dur": 2.82
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sun.",
+   "inicio": 0.14,
+   "dur": 0.42
+  },
+  {
+   "palabra": "At",
+   "inicio": 1.429,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sunrise,",
+   "inicio": 1.629,
+   "dur": 0.5
+  },
+  {
+   "palabra": "John",
+   "inicio": 2.449,
+   "dur": 0.18
+  },
+  {
+   "palabra": "spotted",
+   "inicio": 2.629,
+   "dur": 0.4
+  },
+  {
+   "palabra": "two",
+   "inicio": 3.029,
+   "dur": 0.32
+  },
+  {
+   "palabra": "orange",
+   "inicio": 3.349,
+   "dur": 0.32
+  },
+  {
+   "palabra": "buoys",
+   "inicio": 3.669,
+   "dur": 0.48
+  },
+  {
+   "palabra": "from",
+   "inicio": 4.149,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fishing",
+   "inicio": 4.329,
+   "dur": 0.3
+  },
+  {
+   "palabra": "traps.",
+   "inicio": 4.629,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 5.738,
+   "dur": 0.14
+  },
+  {
+   "palabra": "swam",
+   "inicio": 5.878,
+   "dur": 0.46
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.338,
+   "dur": 0.14
+  },
+  {
+   "palabra": "them,",
+   "inicio": 6.478,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.798,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tied",
+   "inicio": 6.938,
+   "dur": 0.34
+  },
+  {
+   "palabra": "them",
+   "inicio": 7.278,
+   "dur": 0.22
+  },
+  {
+   "palabra": "together.",
+   "inicio": 7.498,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Now",
+   "inicio": 8.545,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he",
+   "inicio": 8.905,
+   "dur": 0.28
+  },
+  {
+   "palabra": "had",
+   "inicio": 9.185,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.425,
+   "dur": 0.1
+  },
+  {
+   "palabra": "raft,",
+   "inicio": 9.525,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sort",
+   "inicio": 10.025,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of.",
+   "inicio": 10.225,
+   "dur": 0.24
+  },
+  {
+   "palabra": "But",
+   "inicio": 11.103,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.243,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sun",
+   "inicio": 11.383,
+   "dur": 0.28
+  },
+  {
+   "palabra": "came",
+   "inicio": 11.663,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up,",
+   "inicio": 11.923,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.363,
+   "dur": 0.08
+  },
+  {
+   "palabra": "there",
+   "inicio": 12.443,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 12.603,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 12.783,
+   "dur": 0.24
+  },
+  {
+   "palabra": "shade.",
+   "inicio": 13.023,
+   "dur": 0.38
+  },
+  {
+   "palabra": "He",
+   "inicio": 14.167,
+   "dur": 0.14
+  },
+  {
+   "palabra": "had",
+   "inicio": 14.307,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nothing",
+   "inicio": 14.507,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.827,
+   "dur": 0.26
+  },
+  {
+   "palabra": "drink.",
+   "inicio": 15.087,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Drinking",
+   "inicio": 16.088,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sea",
+   "inicio": 16.428,
+   "dur": 0.26
+  },
+  {
+   "palabra": "water",
+   "inicio": 16.688,
+   "dur": 0.28
+  },
+  {
+   "palabra": "would",
+   "inicio": 16.968,
+   "dur": 0.18
+  },
+  {
+   "palabra": "only",
+   "inicio": 17.148,
+   "dur": 0.3
+  },
+  {
+   "palabra": "make",
+   "inicio": 17.448,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 17.708,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thirstier,",
+   "inicio": 17.828,
+   "dur": 0.68
+  },
+  {
+   "palabra": "so",
+   "inicio": 18.688,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he",
+   "inicio": 18.828,
+   "dur": 0.18
+  },
+  {
+   "palabra": "didn't.",
+   "inicio": 19.008,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Seabirds",
+   "inicio": 20.039,
+   "dur": 0.68
+  },
+  {
+   "palabra": "landed",
+   "inicio": 20.719,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearby",
+   "inicio": 20.959,
+   "dur": 0.52
+  },
+  {
+   "palabra": "and",
+   "inicio": 21.479,
+   "dur": 0.34
+  },
+  {
+   "palabra": "pecked",
+   "inicio": 21.819,
+   "dur": 0.36
+  },
+  {
+   "palabra": "at",
+   "inicio": 22.179,
+   "dur": 0.1
+  },
+  {
+   "palabra": "his",
+   "inicio": 22.279,
+   "dur": 0.14
+  },
+  {
+   "palabra": "head.",
+   "inicio": 22.419,
+   "dur": 0.24
+  }
+ ]
+}
