@@ -1,0 +1,203 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He was trapped at the bottom of the sea. For sixty hours. May, two thousand thirteen, off the coast of Nigeria. A tugboat flips over before dawn, and sinks thirty meters to the bottom.",
+ "lineas": [
+  {
+   "texto": "He was trapped at the bottom of the sea.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.191
+  },
+  {
+   "texto": "For sixty hours.",
+   "parrafo": 0,
+   "t0": 2.641,
+   "dur": 1.527
+  },
+  {
+   "texto": "May, two thousand thirteen, off the coast of Nigeria.",
+   "parrafo": 1,
+   "t0": 4.617,
+   "dur": 3.747
+  },
+  {
+   "texto": "A tugboat flips over before dawn, and sinks thirty meters to the bottom.",
+   "parrafo": 1,
+   "t0": 8.814,
+   "dur": 3.924
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "trapped",
+   "inicio": 0.4,
+   "dur": 0.4
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.8,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.04,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bottom",
+   "inicio": 1.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.42,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.58,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sea.",
+   "inicio": 1.72,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.641,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 2.801,
+   "dur": 0.46
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 3.261,
+   "dur": 0.44
+  },
+  {
+   "palabra": "May,",
+   "inicio": 4.617,
+   "dur": 0.36
+  },
+  {
+   "palabra": "two",
+   "inicio": 5.217,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 5.417,
+   "dur": 0.36
+  },
+  {
+   "palabra": "thirteen,",
+   "inicio": 5.777,
+   "dur": 0.5
+  },
+  {
+   "palabra": "off",
+   "inicio": 6.657,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.817,
+   "dur": 0.22
+  },
+  {
+   "palabra": "coast",
+   "inicio": 7.037,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.297,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Nigeria.",
+   "inicio": 7.497,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 8.814,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tugboat",
+   "inicio": 8.934,
+   "dur": 0.44
+  },
+  {
+   "palabra": "flips",
+   "inicio": 9.374,
+   "dur": 0.24
+  },
+  {
+   "palabra": "over",
+   "inicio": 9.614,
+   "dur": 0.4
+  },
+  {
+   "palabra": "before",
+   "inicio": 10.014,
+   "dur": 0.3
+  },
+  {
+   "palabra": "dawn,",
+   "inicio": 10.314,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.874,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sinks",
+   "inicio": 10.954,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 11.154,
+   "dur": 0.36
+  },
+  {
+   "palabra": "meters",
+   "inicio": 11.514,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.834,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.094,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bottom.",
+   "inicio": 12.194,
+   "dur": 0.26
+  }
+ ]
+}
