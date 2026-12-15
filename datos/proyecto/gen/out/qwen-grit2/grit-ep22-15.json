@@ -1,0 +1,417 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "In the days after the second bomb, Tsutomu had a high fever, and he couldn't stop vomiting for more than a week. His hair fell out. His wounds got worse. He could barely eat. Doctors today say that a big enough dose of radiation, about two and a half to five grays, kills half of the people who get it. For you, the sickness is yellow. He survived it. Many people didn't.",
+ "lineas": [
+  {
+   "texto": "In the days after the second bomb, Tsutomu had a high fever, and he couldn't stop vomiting for more than a week.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 6.193
+  },
+  {
+   "texto": "His hair fell out.",
+   "parrafo": 0,
+   "t0": 6.643,
+   "dur": 1.053
+  },
+  {
+   "texto": "His wounds got worse.",
+   "parrafo": 0,
+   "t0": 8.146,
+   "dur": 1.318
+  },
+  {
+   "texto": "He could barely eat.",
+   "parrafo": 0,
+   "t0": 9.913,
+   "dur": 1.373
+  },
+  {
+   "texto": "Doctors today say that a big enough dose of radiation, about two and a half to five grays, kills half of the people who get it.",
+   "parrafo": 0,
+   "t0": 11.736,
+   "dur": 6.69
+  },
+  {
+   "texto": "For you, the sickness is yellow.",
+   "parrafo": 0,
+   "t0": 18.876,
+   "dur": 2.014
+  },
+  {
+   "texto": "He survived it.",
+   "parrafo": 0,
+   "t0": 21.34,
+   "dur": 0.869
+  },
+  {
+   "texto": "Many people didn't.",
+   "parrafo": 0,
+   "t0": 22.659,
+   "dur": 1.049
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "In",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.16,
+   "dur": 0.1
+  },
+  {
+   "palabra": "days",
+   "inicio": 0.26,
+   "dur": 0.28
+  },
+  {
+   "palabra": "after",
+   "inicio": 0.54,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.8,
+   "dur": 0.16
+  },
+  {
+   "palabra": "second",
+   "inicio": 0.96,
+   "dur": 0.28
+  },
+  {
+   "palabra": "bomb,",
+   "inicio": 1.24,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Tsutomu",
+   "inicio": 1.9,
+   "dur": 0.5
+  },
+  {
+   "palabra": "had",
+   "inicio": 2.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.54,
+   "dur": 0.12
+  },
+  {
+   "palabra": "high",
+   "inicio": 2.66,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fever,",
+   "inicio": 2.92,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.54,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 3.76,
+   "dur": 0.12
+  },
+  {
+   "palabra": "couldn't",
+   "inicio": 3.88,
+   "dur": 0.4
+  },
+  {
+   "palabra": "stop",
+   "inicio": 4.28,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vomiting",
+   "inicio": 4.5,
+   "dur": 0.44
+  },
+  {
+   "palabra": "for",
+   "inicio": 4.94,
+   "dur": 0.32
+  },
+  {
+   "palabra": "more",
+   "inicio": 5.26,
+   "dur": 0.22
+  },
+  {
+   "palabra": "than",
+   "inicio": 5.48,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.66,
+   "dur": 0.12
+  },
+  {
+   "palabra": "week.",
+   "inicio": 5.78,
+   "dur": 0.18
+  },
+  {
+   "palabra": "His",
+   "inicio": 6.643,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hair",
+   "inicio": 6.783,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fell",
+   "inicio": 7.063,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out.",
+   "inicio": 7.303,
+   "dur": 0.26
+  },
+  {
+   "palabra": "His",
+   "inicio": 8.146,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wounds",
+   "inicio": 8.306,
+   "dur": 0.26
+  },
+  {
+   "palabra": "got",
+   "inicio": 8.566,
+   "dur": 0.24
+  },
+  {
+   "palabra": "worse.",
+   "inicio": 8.806,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.913,
+   "dur": 0.14
+  },
+  {
+   "palabra": "could",
+   "inicio": 10.053,
+   "dur": 0.18
+  },
+  {
+   "palabra": "barely",
+   "inicio": 10.233,
+   "dur": 0.38
+  },
+  {
+   "palabra": "eat.",
+   "inicio": 10.613,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Doctors",
+   "inicio": 11.736,
+   "dur": 0.36
+  },
+  {
+   "palabra": "today",
+   "inicio": 12.096,
+   "dur": 0.42
+  },
+  {
+   "palabra": "say",
+   "inicio": 12.516,
+   "dur": 0.38
+  },
+  {
+   "palabra": "that",
+   "inicio": 12.896,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.076,
+   "dur": 0.08
+  },
+  {
+   "palabra": "big",
+   "inicio": 13.156,
+   "dur": 0.2
+  },
+  {
+   "palabra": "enough",
+   "inicio": 13.356,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dose",
+   "inicio": 13.556,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.836,
+   "dur": 0.2
+  },
+  {
+   "palabra": "radiation,",
+   "inicio": 14.036,
+   "dur": 0.58
+  },
+  {
+   "palabra": "about",
+   "inicio": 14.756,
+   "dur": 0.18
+  },
+  {
+   "palabra": "two",
+   "inicio": 14.936,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.236,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.376,
+   "dur": 0.1
+  },
+  {
+   "palabra": "half",
+   "inicio": 15.476,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.696,
+   "dur": 0.14
+  },
+  {
+   "palabra": "five",
+   "inicio": 15.836,
+   "dur": 0.3
+  },
+  {
+   "palabra": "grays,",
+   "inicio": 16.136,
+   "dur": 0.54
+  },
+  {
+   "palabra": "kills",
+   "inicio": 16.756,
+   "dur": 0.2
+  },
+  {
+   "palabra": "half",
+   "inicio": 16.956,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 17.256,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.456,
+   "dur": 0.1
+  },
+  {
+   "palabra": "people",
+   "inicio": 17.556,
+   "dur": 0.22
+  },
+  {
+   "palabra": "who",
+   "inicio": 17.776,
+   "dur": 0.2
+  },
+  {
+   "palabra": "get",
+   "inicio": 17.976,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it.",
+   "inicio": 18.176,
+   "dur": 0.16
+  },
+  {
+   "palabra": "For",
+   "inicio": 18.876,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 19.056,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.396,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sickness",
+   "inicio": 19.476,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 19.736,
+   "dur": 0.32
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 20.056,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He",
+   "inicio": 21.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "survived",
+   "inicio": 21.46,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it.",
+   "inicio": 21.78,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Many",
+   "inicio": 22.659,
+   "dur": 0.26
+  },
+  {
+   "palabra": "people",
+   "inicio": 22.919,
+   "dur": 0.28
+  },
+  {
+   "palabra": "didn't.",
+   "inicio": 23.199,
+   "dur": 0.42
+  }
+ ]
+}
