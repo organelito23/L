@@ -1,0 +1,207 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For me? A thunderstorm just means rain. And rain means water. That's a party. Green. Stage two. The fall. Juliane was falling, still buckled into a row of three seats.",
+ "lineas": [
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.677
+  },
+  {
+   "texto": "A thunderstorm just means rain.",
+   "parrafo": 0,
+   "t0": 1.177,
+   "dur": 1.976
+  },
+  {
+   "texto": "And rain means water.",
+   "parrafo": 0,
+   "t0": 3.603,
+   "dur": 1.35
+  },
+  {
+   "texto": "That's a party.",
+   "parrafo": 0,
+   "t0": 5.403,
+   "dur": 0.931
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 6.784,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 7.936,
+   "dur": 1.009
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 1,
+   "t0": 9.395,
+   "dur": 0.885
+  },
+  {
+   "texto": "Juliane was falling, still buckled into a row of three seats.",
+   "parrafo": 1,
+   "t0": 10.73,
+   "dur": 3.962
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 0.2,
+   "dur": 0.2
+  },
+  {
+   "palabra": "A",
+   "inicio": 1.177,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thunderstorm",
+   "inicio": 1.297,
+   "dur": 0.48
+  },
+  {
+   "palabra": "just",
+   "inicio": 1.777,
+   "dur": 0.44
+  },
+  {
+   "palabra": "means",
+   "inicio": 2.217,
+   "dur": 0.26
+  },
+  {
+   "palabra": "rain.",
+   "inicio": 2.477,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.603,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rain",
+   "inicio": 3.803,
+   "dur": 0.2
+  },
+  {
+   "palabra": "means",
+   "inicio": 4.003,
+   "dur": 0.3
+  },
+  {
+   "palabra": "water.",
+   "inicio": 4.303,
+   "dur": 0.32
+  },
+  {
+   "palabra": "That's",
+   "inicio": 5.403,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.683,
+   "dur": 0.06
+  },
+  {
+   "palabra": "party.",
+   "inicio": 5.743,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 6.784,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 7.936,
+   "dur": 0.34
+  },
+  {
+   "palabra": "two.",
+   "inicio": 8.276,
+   "dur": 0.44
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.395,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 9.555,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Juliane",
+   "inicio": 10.73,
+   "dur": 0.48
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.21,
+   "dur": 0.2
+  },
+  {
+   "palabra": "falling,",
+   "inicio": 11.41,
+   "dur": 0.38
+  },
+  {
+   "palabra": "still",
+   "inicio": 12.17,
+   "dur": 0.28
+  },
+  {
+   "palabra": "buckled",
+   "inicio": 12.45,
+   "dur": 0.48
+  },
+  {
+   "palabra": "into",
+   "inicio": 12.93,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.15,
+   "dur": 0.2
+  },
+  {
+   "palabra": "row",
+   "inicio": 13.35,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.59,
+   "dur": 0.18
+  },
+  {
+   "palabra": "three",
+   "inicio": 13.77,
+   "dur": 0.26
+  },
+  {
+   "palabra": "seats.",
+   "inicio": 14.03,
+   "dur": 0.34
+  }
+ ]
+}
