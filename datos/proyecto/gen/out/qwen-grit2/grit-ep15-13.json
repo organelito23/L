@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Dan Mazur, Andrew Brash, Myles Osborne, and Jangbu Sherpa. On a narrow ridge, they saw someone sitting in the snow. It was Lincoln. He had no hat, no gloves, and no oxygen. His suit was unzipped to the waist. He looked up and said, I imagine you're surprised to see me here. He was still confused. He seemed to think he was on a boat.",
+ "lineas": [
+  {
+   "texto": "Dan Mazur, Andrew Brash, Myles Osborne, and Jangbu Sherpa.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.7
+  },
+  {
+   "texto": "On a narrow ridge, they saw someone sitting in the snow.",
+   "parrafo": 0,
+   "t0": 5.15,
+   "dur": 3.058
+  },
+  {
+   "texto": "It was Lincoln.",
+   "parrafo": 0,
+   "t0": 8.657,
+   "dur": 1.134
+  },
+  {
+   "texto": "He had no hat, no gloves, and no oxygen.",
+   "parrafo": 0,
+   "t0": 10.242,
+   "dur": 3.657
+  },
+  {
+   "texto": "His suit was unzipped to the waist.",
+   "parrafo": 0,
+   "t0": 14.349,
+   "dur": 2.229
+  },
+  {
+   "texto": "He looked up and said, I imagine you're surprised to see me here.",
+   "parrafo": 0,
+   "t0": 17.028,
+   "dur": 3.665
+  },
+  {
+   "texto": "He was still confused.",
+   "parrafo": 0,
+   "t0": 21.143,
+   "dur": 1.339
+  },
+  {
+   "texto": "He seemed to think he was on a boat.",
+   "parrafo": 0,
+   "t0": 22.932,
+   "dur": 2.022
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Dan",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Mazur,",
+   "inicio": 0.28,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Andrew",
+   "inicio": 1.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Brash,",
+   "inicio": 1.54,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Myles",
+   "inicio": 2.32,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Osborne,",
+   "inicio": 2.78,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.56,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Jangbu",
+   "inicio": 3.66,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Sherpa.",
+   "inicio": 4.14,
+   "dur": 0.4
+  },
+  {
+   "palabra": "On",
+   "inicio": 5.15,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.35,
+   "dur": 0.14
+  },
+  {
+   "palabra": "narrow",
+   "inicio": 5.49,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ridge,",
+   "inicio": 5.75,
+   "dur": 0.48
+  },
+  {
+   "palabra": "they",
+   "inicio": 6.33,
+   "dur": 0.12
+  },
+  {
+   "palabra": "saw",
+   "inicio": 6.45,
+   "dur": 0.26
+  },
+  {
+   "palabra": "someone",
+   "inicio": 6.71,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sitting",
+   "inicio": 7.09,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.33,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.51,
+   "dur": 0.1
+  },
+  {
+   "palabra": "snow.",
+   "inicio": 7.61,
+   "dur": 0.22
+  },
+  {
+   "palabra": "It",
+   "inicio": 8.657,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.817,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Lincoln.",
+   "inicio": 9.037,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 10.242,
+   "dur": 0.18
+  },
+  {
+   "palabra": "had",
+   "inicio": 10.422,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.602,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hat,",
+   "inicio": 10.782,
+   "dur": 0.36
+  },
+  {
+   "palabra": "no",
+   "inicio": 11.482,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gloves,",
+   "inicio": 11.622,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.402,
+   "dur": 0.12
+  },
+  {
+   "palabra": "no",
+   "inicio": 12.522,
+   "dur": 0.26
+  },
+  {
+   "palabra": "oxygen.",
+   "inicio": 12.782,
+   "dur": 0.52
+  },
+  {
+   "palabra": "His",
+   "inicio": 14.349,
+   "dur": 0.16
+  },
+  {
+   "palabra": "suit",
+   "inicio": 14.509,
+   "dur": 0.32
+  },
+  {
+   "palabra": "was",
+   "inicio": 14.829,
+   "dur": 0.2
+  },
+  {
+   "palabra": "unzipped",
+   "inicio": 15.029,
+   "dur": 0.62
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.649,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.789,
+   "dur": 0.1
+  },
+  {
+   "palabra": "waist.",
+   "inicio": 15.889,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 17.028,
+   "dur": 0.16
+  },
+  {
+   "palabra": "looked",
+   "inicio": 17.188,
+   "dur": 0.2
+  },
+  {
+   "palabra": "up",
+   "inicio": 17.388,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.608,
+   "dur": 0.16
+  },
+  {
+   "palabra": "said,",
+   "inicio": 17.768,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I",
+   "inicio": 18.408,
+   "dur": 0.16
+  },
+  {
+   "palabra": "imagine",
+   "inicio": 18.568,
+   "dur": 0.38
+  },
+  {
+   "palabra": "you're",
+   "inicio": 18.948,
+   "dur": 0.26
+  },
+  {
+   "palabra": "surprised",
+   "inicio": 19.208,
+   "dur": 0.38
+  },
+  {
+   "palabra": "to",
+   "inicio": 19.588,
+   "dur": 0.26
+  },
+  {
+   "palabra": "see",
+   "inicio": 19.848,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me",
+   "inicio": 20.008,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here.",
+   "inicio": 20.188,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 21.143,
+   "dur": 0.1
+  },
+  {
+   "palabra": "was",
+   "inicio": 21.243,
+   "dur": 0.14
+  },
+  {
+   "palabra": "still",
+   "inicio": 21.383,
+   "dur": 0.22
+  },
+  {
+   "palabra": "confused.",
+   "inicio": 21.603,
+   "dur": 0.38
+  },
+  {
+   "palabra": "He",
+   "inicio": 22.932,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seemed",
+   "inicio": 23.112,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 23.372,
+   "dur": 0.18
+  },
+  {
+   "palabra": "think",
+   "inicio": 23.552,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 23.712,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 23.892,
+   "dur": 0.14
+  },
+  {
+   "palabra": "on",
+   "inicio": 24.032,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.192,
+   "dur": 0.1
+  },
+  {
+   "palabra": "boat.",
+   "inicio": 24.292,
+   "dur": 0.3
+  }
+ ]
+}
