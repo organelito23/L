@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For me, it's all green. But here's the thing. Matt Suter didn't survive because he was tough. He was unconscious the whole time. He survived because of luck. A soft field, and nothing big in his way. So if a tornado warning comes, don't count on luck. Get out of a mobile home, and get to a strong building, as low as you can go.",
+ "lineas": [
+  {
+   "texto": "For me, it's all green.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.399
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 1.849,
+   "dur": 1.018
+  },
+  {
+   "texto": "Matt Suter didn't survive because he was tough.",
+   "parrafo": 0,
+   "t0": 3.317,
+   "dur": 2.467
+  },
+  {
+   "texto": "He was unconscious the whole time.",
+   "parrafo": 0,
+   "t0": 6.234,
+   "dur": 2.053
+  },
+  {
+   "texto": "He survived because of luck.",
+   "parrafo": 0,
+   "t0": 8.736,
+   "dur": 1.659
+  },
+  {
+   "texto": "A soft field, and nothing big in his way.",
+   "parrafo": 0,
+   "t0": 10.845,
+   "dur": 2.784
+  },
+  {
+   "texto": "So if a tornado warning comes, don't count on luck.",
+   "parrafo": 0,
+   "t0": 14.078,
+   "dur": 3.687
+  },
+  {
+   "texto": "Get out of a mobile home, and get to a strong building, as low as you can go.",
+   "parrafo": 0,
+   "t0": 18.216,
+   "dur": 4.77
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me,",
+   "inicio": 0.16,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it's",
+   "inicio": 0.48,
+   "dur": 0.14
+  },
+  {
+   "palabra": "all",
+   "inicio": 0.62,
+   "dur": 0.1
+  },
+  {
+   "palabra": "green.",
+   "inicio": 0.72,
+   "dur": 0.28
+  },
+  {
+   "palabra": "But",
+   "inicio": 1.849,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 2.029,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.369,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 2.469,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Matt",
+   "inicio": 3.317,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Suter",
+   "inicio": 3.577,
+   "dur": 0.34
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 3.917,
+   "dur": 0.32
+  },
+  {
+   "palabra": "survive",
+   "inicio": 4.237,
+   "dur": 0.36
+  },
+  {
+   "palabra": "because",
+   "inicio": 4.597,
+   "dur": 0.42
+  },
+  {
+   "palabra": "he",
+   "inicio": 5.017,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 5.177,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tough.",
+   "inicio": 5.337,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 6.234,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.374,
+   "dur": 0.14
+  },
+  {
+   "palabra": "unconscious",
+   "inicio": 6.514,
+   "dur": 0.58
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.094,
+   "dur": 0.4
+  },
+  {
+   "palabra": "whole",
+   "inicio": 7.494,
+   "dur": 0.22
+  },
+  {
+   "palabra": "time.",
+   "inicio": 7.714,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 8.736,
+   "dur": 0.14
+  },
+  {
+   "palabra": "survived",
+   "inicio": 8.876,
+   "dur": 0.44
+  },
+  {
+   "palabra": "because",
+   "inicio": 9.316,
+   "dur": 0.42
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.736,
+   "dur": 0.2
+  },
+  {
+   "palabra": "luck.",
+   "inicio": 9.936,
+   "dur": 0.2
+  },
+  {
+   "palabra": "A",
+   "inicio": 10.845,
+   "dur": 0.16
+  },
+  {
+   "palabra": "soft",
+   "inicio": 11.005,
+   "dur": 0.4
+  },
+  {
+   "palabra": "field,",
+   "inicio": 11.405,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.105,
+   "dur": 0.06
+  },
+  {
+   "palabra": "nothing",
+   "inicio": 12.165,
+   "dur": 0.32
+  },
+  {
+   "palabra": "big",
+   "inicio": 12.485,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.825,
+   "dur": 0.18
+  },
+  {
+   "palabra": "his",
+   "inicio": 13.005,
+   "dur": 0.18
+  },
+  {
+   "palabra": "way.",
+   "inicio": 13.185,
+   "dur": 0.24
+  },
+  {
+   "palabra": "So",
+   "inicio": 14.078,
+   "dur": 0.46
+  },
+  {
+   "palabra": "if",
+   "inicio": 14.538,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.878,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tornado",
+   "inicio": 14.978,
+   "dur": 0.36
+  },
+  {
+   "palabra": "warning",
+   "inicio": 15.338,
+   "dur": 0.36
+  },
+  {
+   "palabra": "comes,",
+   "inicio": 15.698,
+   "dur": 0.48
+  },
+  {
+   "palabra": "don't",
+   "inicio": 16.578,
+   "dur": 0.26
+  },
+  {
+   "palabra": "count",
+   "inicio": 16.838,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 17.058,
+   "dur": 0.2
+  },
+  {
+   "palabra": "luck.",
+   "inicio": 17.258,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Get",
+   "inicio": 18.216,
+   "dur": 0.18
+  },
+  {
+   "palabra": "out",
+   "inicio": 18.396,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 18.676,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.816,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mobile",
+   "inicio": 18.936,
+   "dur": 0.22
+  },
+  {
+   "palabra": "home,",
+   "inicio": 19.156,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.816,
+   "dur": 0.18
+  },
+  {
+   "palabra": "get",
+   "inicio": 19.996,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 20.176,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.376,
+   "dur": 0.1
+  },
+  {
+   "palabra": "strong",
+   "inicio": 20.476,
+   "dur": 0.38
+  },
+  {
+   "palabra": "building,",
+   "inicio": 20.856,
+   "dur": 0.46
+  },
+  {
+   "palabra": "as",
+   "inicio": 21.336,
+   "dur": 0.32
+  },
+  {
+   "palabra": "low",
+   "inicio": 21.656,
+   "dur": 0.34
+  },
+  {
+   "palabra": "as",
+   "inicio": 21.996,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 22.216,
+   "dur": 0.1
+  },
+  {
+   "palabra": "can",
+   "inicio": 22.316,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go.",
+   "inicio": 22.496,
+   "dur": 0.24
+  }
+ ]
+}
