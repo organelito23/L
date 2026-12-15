@@ -1,0 +1,417 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So you speed up, fast. He reached about nine hundred and eighty eight kilometers per hour. Close to the speed of sound. And he couldn't feel it. With no thick air rushing past, there's no wind, no sound, and no sense of speed. But the fall had a hidden danger. A spin. On an earlier test jump, in nineteen fifty nine, a small parachute opened too soon and wrapped around his neck.",
+ "lineas": [
+  {
+   "texto": "So you speed up, fast.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.662
+  },
+  {
+   "texto": "He reached about nine hundred and eighty eight kilometers per hour.",
+   "parrafo": 0,
+   "t0": 2.112,
+   "dur": 3.776
+  },
+  {
+   "texto": "Close to the speed of sound.",
+   "parrafo": 0,
+   "t0": 6.338,
+   "dur": 1.752
+  },
+  {
+   "texto": "And he couldn't feel it.",
+   "parrafo": 0,
+   "t0": 8.541,
+   "dur": 1.181
+  },
+  {
+   "texto": "With no thick air rushing past, there's no wind, no sound, and no sense of speed.",
+   "parrafo": 0,
+   "t0": 10.172,
+   "dur": 5.244
+  },
+  {
+   "texto": "But the fall had a hidden danger.",
+   "parrafo": 0,
+   "t0": 15.866,
+   "dur": 2.223
+  },
+  {
+   "texto": "A spin.",
+   "parrafo": 0,
+   "t0": 18.539,
+   "dur": 0.785
+  },
+  {
+   "texto": "On an earlier test jump, in nineteen fifty nine, a small parachute opened too soon and wrapped around his neck.",
+   "parrafo": 0,
+   "t0": 19.774,
+   "dur": 6.096
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 0.2,
+   "dur": 0.16
+  },
+  {
+   "palabra": "speed",
+   "inicio": 0.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up,",
+   "inicio": 0.58,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fast.",
+   "inicio": 1.02,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He",
+   "inicio": 2.112,
+   "dur": 0.2
+  },
+  {
+   "palabra": "reached",
+   "inicio": 2.312,
+   "dur": 0.34
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.652,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nine",
+   "inicio": 2.932,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 3.272,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.732,
+   "dur": 0.22
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 3.952,
+   "dur": 0.3
+  },
+  {
+   "palabra": "eight",
+   "inicio": 4.252,
+   "dur": 0.26
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 4.512,
+   "dur": 0.44
+  },
+  {
+   "palabra": "per",
+   "inicio": 4.952,
+   "dur": 0.44
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 5.392,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Close",
+   "inicio": 6.338,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.578,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.838,
+   "dur": 0.1
+  },
+  {
+   "palabra": "speed",
+   "inicio": 6.938,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.198,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sound.",
+   "inicio": 7.338,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 8.541,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 8.721,
+   "dur": 0.08
+  },
+  {
+   "palabra": "couldn't",
+   "inicio": 8.801,
+   "dur": 0.34
+  },
+  {
+   "palabra": "feel",
+   "inicio": 9.141,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it.",
+   "inicio": 9.321,
+   "dur": 0.22
+  },
+  {
+   "palabra": "With",
+   "inicio": 10.172,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.332,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thick",
+   "inicio": 10.632,
+   "dur": 0.28
+  },
+  {
+   "palabra": "air",
+   "inicio": 10.912,
+   "dur": 0.32
+  },
+  {
+   "palabra": "rushing",
+   "inicio": 11.232,
+   "dur": 0.38
+  },
+  {
+   "palabra": "past,",
+   "inicio": 11.612,
+   "dur": 0.4
+  },
+  {
+   "palabra": "there's",
+   "inicio": 12.292,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 12.512,
+   "dur": 0.22
+  },
+  {
+   "palabra": "wind,",
+   "inicio": 12.732,
+   "dur": 0.38
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.332,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sound,",
+   "inicio": 13.492,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.132,
+   "dur": 0.06
+  },
+  {
+   "palabra": "no",
+   "inicio": 14.192,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sense",
+   "inicio": 14.392,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.672,
+   "dur": 0.16
+  },
+  {
+   "palabra": "speed.",
+   "inicio": 14.832,
+   "dur": 0.34
+  },
+  {
+   "palabra": "But",
+   "inicio": 15.866,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.026,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall",
+   "inicio": 16.186,
+   "dur": 0.34
+  },
+  {
+   "palabra": "had",
+   "inicio": 16.526,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.766,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hidden",
+   "inicio": 16.886,
+   "dur": 0.26
+  },
+  {
+   "palabra": "danger.",
+   "inicio": 17.146,
+   "dur": 0.56
+  },
+  {
+   "palabra": "A",
+   "inicio": 18.539,
+   "dur": 0.14
+  },
+  {
+   "palabra": "spin.",
+   "inicio": 18.679,
+   "dur": 0.3
+  },
+  {
+   "palabra": "On",
+   "inicio": 19.774,
+   "dur": 0.18
+  },
+  {
+   "palabra": "an",
+   "inicio": 19.954,
+   "dur": 0.14
+  },
+  {
+   "palabra": "earlier",
+   "inicio": 20.094,
+   "dur": 0.36
+  },
+  {
+   "palabra": "test",
+   "inicio": 20.454,
+   "dur": 0.32
+  },
+  {
+   "palabra": "jump,",
+   "inicio": 20.774,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 21.294,
+   "dur": 0.06
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 21.294,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 21.534,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nine,",
+   "inicio": 21.894,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.634,
+   "dur": 0.12
+  },
+  {
+   "palabra": "small",
+   "inicio": 22.754,
+   "dur": 0.26
+  },
+  {
+   "palabra": "parachute",
+   "inicio": 23.014,
+   "dur": 0.38
+  },
+  {
+   "palabra": "opened",
+   "inicio": 23.394,
+   "dur": 0.44
+  },
+  {
+   "palabra": "too",
+   "inicio": 23.834,
+   "dur": 0.26
+  },
+  {
+   "palabra": "soon",
+   "inicio": 24.094,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 24.434,
+   "dur": 0.26
+  },
+  {
+   "palabra": "wrapped",
+   "inicio": 24.694,
+   "dur": 0.22
+  },
+  {
+   "palabra": "around",
+   "inicio": 24.914,
+   "dur": 0.28
+  },
+  {
+   "palabra": "his",
+   "inicio": 25.194,
+   "dur": 0.2
+  },
+  {
+   "palabra": "neck.",
+   "inicio": 25.394,
+   "dur": 0.22
+  }
+ ]
+}
