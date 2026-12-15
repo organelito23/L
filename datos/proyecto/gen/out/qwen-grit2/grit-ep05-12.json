@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "That's an elevator going up at more than seventy kilometers per hour. And you can't press stop. Rankin's parachute had a switch that should open it low, at about three kilometers. But the storm's crazy pressure fooled it. It opened way too high. So instead of falling through the cloud, he became a kite inside it. The updrafts threw him up. The downdrafts dropped him.",
+ "lineas": [
+  {
+   "texto": "That's an elevator going up at more than seventy kilometers per hour.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.365
+  },
+  {
+   "texto": "And you can't press stop.",
+   "parrafo": 0,
+   "t0": 3.815,
+   "dur": 1.362
+  },
+  {
+   "texto": "Rankin's parachute had a switch that should open it low, at about three kilometers.",
+   "parrafo": 0,
+   "t0": 5.627,
+   "dur": 4.39
+  },
+  {
+   "texto": "But the storm's crazy pressure fooled it.",
+   "parrafo": 0,
+   "t0": 10.467,
+   "dur": 2.426
+  },
+  {
+   "texto": "It opened way too high.",
+   "parrafo": 0,
+   "t0": 13.342,
+   "dur": 1.772
+  },
+  {
+   "texto": "So instead of falling through the cloud, he became a kite inside it.",
+   "parrafo": 0,
+   "t0": 15.564,
+   "dur": 4.105
+  },
+  {
+   "texto": "The updrafts threw him up.",
+   "parrafo": 0,
+   "t0": 20.12,
+   "dur": 1.697
+  },
+  {
+   "texto": "The downdrafts dropped him.",
+   "parrafo": 0,
+   "t0": 22.267,
+   "dur": 1.637
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "That's",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "an",
+   "inicio": 0.28,
+   "dur": 0.08
+  },
+  {
+   "palabra": "elevator",
+   "inicio": 0.36,
+   "dur": 0.36
+  },
+  {
+   "palabra": "going",
+   "inicio": 0.72,
+   "dur": 0.36
+  },
+  {
+   "palabra": "up",
+   "inicio": 1.08,
+   "dur": 0.2
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.28,
+   "dur": 0.1
+  },
+  {
+   "palabra": "more",
+   "inicio": 1.38,
+   "dur": 0.14
+  },
+  {
+   "palabra": "than",
+   "inicio": 1.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 1.7,
+   "dur": 0.36
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 2.06,
+   "dur": 0.44
+  },
+  {
+   "palabra": "per",
+   "inicio": 2.5,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 2.86,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.814,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.995,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can't",
+   "inicio": 4.134,
+   "dur": 0.34
+  },
+  {
+   "palabra": "press",
+   "inicio": 4.474,
+   "dur": 0.18
+  },
+  {
+   "palabra": "stop.",
+   "inicio": 4.655,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Rankin's",
+   "inicio": 5.627,
+   "dur": 0.46
+  },
+  {
+   "palabra": "parachute",
+   "inicio": 6.087,
+   "dur": 0.46
+  },
+  {
+   "palabra": "had",
+   "inicio": 6.547,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.747,
+   "dur": 0.1
+  },
+  {
+   "palabra": "switch",
+   "inicio": 6.847,
+   "dur": 0.26
+  },
+  {
+   "palabra": "that",
+   "inicio": 7.107,
+   "dur": 0.26
+  },
+  {
+   "palabra": "should",
+   "inicio": 7.367,
+   "dur": 0.16
+  },
+  {
+   "palabra": "open",
+   "inicio": 7.527,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it",
+   "inicio": 7.867,
+   "dur": 0.14
+  },
+  {
+   "palabra": "low,",
+   "inicio": 8.007,
+   "dur": 0.28
+  },
+  {
+   "palabra": "at",
+   "inicio": 8.487,
+   "dur": 0.1
+  },
+  {
+   "palabra": "about",
+   "inicio": 8.587,
+   "dur": 0.18
+  },
+  {
+   "palabra": "three",
+   "inicio": 8.767,
+   "dur": 0.38
+  },
+  {
+   "palabra": "kilometers.",
+   "inicio": 9.147,
+   "dur": 0.42
+  },
+  {
+   "palabra": "But",
+   "inicio": 10.467,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.647,
+   "dur": 0.16
+  },
+  {
+   "palabra": "storm's",
+   "inicio": 10.807,
+   "dur": 0.4
+  },
+  {
+   "palabra": "crazy",
+   "inicio": 11.207,
+   "dur": 0.42
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 11.627,
+   "dur": 0.46
+  },
+  {
+   "palabra": "fooled",
+   "inicio": 12.087,
+   "dur": 0.38
+  },
+  {
+   "palabra": "it.",
+   "inicio": 12.467,
+   "dur": 0.24
+  },
+  {
+   "palabra": "It",
+   "inicio": 13.342,
+   "dur": 0.14
+  },
+  {
+   "palabra": "opened",
+   "inicio": 13.482,
+   "dur": 0.32
+  },
+  {
+   "palabra": "way",
+   "inicio": 13.802,
+   "dur": 0.38
+  },
+  {
+   "palabra": "too",
+   "inicio": 14.182,
+   "dur": 0.26
+  },
+  {
+   "palabra": "high.",
+   "inicio": 14.442,
+   "dur": 0.36
+  },
+  {
+   "palabra": "So",
+   "inicio": 15.564,
+   "dur": 0.32
+  },
+  {
+   "palabra": "instead",
+   "inicio": 15.884,
+   "dur": 0.42
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.304,
+   "dur": 0.22
+  },
+  {
+   "palabra": "falling",
+   "inicio": 16.524,
+   "dur": 0.26
+  },
+  {
+   "palabra": "through",
+   "inicio": 16.784,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.004,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cloud,",
+   "inicio": 17.144,
+   "dur": 0.4
+  },
+  {
+   "palabra": "he",
+   "inicio": 17.844,
+   "dur": 0.12
+  },
+  {
+   "palabra": "became",
+   "inicio": 17.964,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.284,
+   "dur": 0.2
+  },
+  {
+   "palabra": "kite",
+   "inicio": 18.484,
+   "dur": 0.24
+  },
+  {
+   "palabra": "inside",
+   "inicio": 18.724,
+   "dur": 0.44
+  },
+  {
+   "palabra": "it.",
+   "inicio": 19.164,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 20.12,
+   "dur": 0.12
+  },
+  {
+   "palabra": "updrafts",
+   "inicio": 20.24,
+   "dur": 0.78
+  },
+  {
+   "palabra": "threw",
+   "inicio": 21.02,
+   "dur": 0.22
+  },
+  {
+   "palabra": "him",
+   "inicio": 21.24,
+   "dur": 0.2
+  },
+  {
+   "palabra": "up.",
+   "inicio": 21.44,
+   "dur": 0.14
+  },
+  {
+   "palabra": "The",
+   "inicio": 22.267,
+   "dur": 0.14
+  },
+  {
+   "palabra": "downdrafts",
+   "inicio": 22.407,
+   "dur": 0.8
+  },
+  {
+   "palabra": "dropped",
+   "inicio": 23.207,
+   "dur": 0.2
+  },
+  {
+   "palabra": "him.",
+   "inicio": 23.407,
+   "dur": 0.32
+  }
+ ]
+}
