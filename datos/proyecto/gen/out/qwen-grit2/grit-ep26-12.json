@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Ann and her mother didn't know what had happened. At first, they thought the chimney had fallen in, or the heater had blown up. For you, the roof is yellow. A roof slows a falling rock down. But it doesn't always stop it. For me? I live in moss and in dirt. A hole in a roof is just more space.",
+ "lineas": [
+  {
+   "texto": "Ann and her mother didn't know what had happened.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.408
+  },
+  {
+   "texto": "At first, they thought the chimney had fallen in, or the heater had blown up.",
+   "parrafo": 0,
+   "t0": 2.858,
+   "dur": 3.97
+  },
+  {
+   "texto": "For you, the roof is yellow.",
+   "parrafo": 0,
+   "t0": 7.277,
+   "dur": 2.048
+  },
+  {
+   "texto": "A roof slows a falling rock down.",
+   "parrafo": 0,
+   "t0": 9.775,
+   "dur": 2.187
+  },
+  {
+   "texto": "But it doesn't always stop it.",
+   "parrafo": 0,
+   "t0": 12.413,
+   "dur": 1.679
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 14.542,
+   "dur": 0.562
+  },
+  {
+   "texto": "I live in moss and in dirt.",
+   "parrafo": 0,
+   "t0": 15.604,
+   "dur": 1.918
+  },
+  {
+   "texto": "A hole in a roof is just more space.",
+   "parrafo": 0,
+   "t0": 17.972,
+   "dur": 2.29
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Ann",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 0.26,
+   "dur": 0.14
+  },
+  {
+   "palabra": "her",
+   "inicio": 0.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mother",
+   "inicio": 0.54,
+   "dur": 0.26
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 0.8,
+   "dur": 0.38
+  },
+  {
+   "palabra": "know",
+   "inicio": 1.18,
+   "dur": 0.18
+  },
+  {
+   "palabra": "what",
+   "inicio": 1.36,
+   "dur": 0.26
+  },
+  {
+   "palabra": "had",
+   "inicio": 1.62,
+   "dur": 0.12
+  },
+  {
+   "palabra": "happened.",
+   "inicio": 1.74,
+   "dur": 0.34
+  },
+  {
+   "palabra": "At",
+   "inicio": 2.858,
+   "dur": 0.22
+  },
+  {
+   "palabra": "first,",
+   "inicio": 3.078,
+   "dur": 0.28
+  },
+  {
+   "palabra": "they",
+   "inicio": 3.498,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thought",
+   "inicio": 3.618,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.798,
+   "dur": 0.16
+  },
+  {
+   "palabra": "chimney",
+   "inicio": 3.958,
+   "dur": 0.28
+  },
+  {
+   "palabra": "had",
+   "inicio": 4.238,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fallen",
+   "inicio": 4.458,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in,",
+   "inicio": 4.778,
+   "dur": 0.24
+  },
+  {
+   "palabra": "or",
+   "inicio": 5.298,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.478,
+   "dur": 0.2
+  },
+  {
+   "palabra": "heater",
+   "inicio": 5.678,
+   "dur": 0.24
+  },
+  {
+   "palabra": "had",
+   "inicio": 5.918,
+   "dur": 0.26
+  },
+  {
+   "palabra": "blown",
+   "inicio": 6.178,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up.",
+   "inicio": 6.418,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.277,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 7.457,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.037,
+   "dur": 0.16
+  },
+  {
+   "palabra": "roof",
+   "inicio": 8.197,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.397,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 8.617,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 9.775,
+   "dur": 0.12
+  },
+  {
+   "palabra": "roof",
+   "inicio": 9.895,
+   "dur": 0.26
+  },
+  {
+   "palabra": "slows",
+   "inicio": 10.155,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.555,
+   "dur": 0.24
+  },
+  {
+   "palabra": "falling",
+   "inicio": 10.795,
+   "dur": 0.3
+  },
+  {
+   "palabra": "rock",
+   "inicio": 11.095,
+   "dur": 0.3
+  },
+  {
+   "palabra": "down.",
+   "inicio": 11.395,
+   "dur": 0.32
+  },
+  {
+   "palabra": "But",
+   "inicio": 12.413,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 12.573,
+   "dur": 0.12
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 12.693,
+   "dur": 0.36
+  },
+  {
+   "palabra": "always",
+   "inicio": 13.053,
+   "dur": 0.2
+  },
+  {
+   "palabra": "stop",
+   "inicio": 13.253,
+   "dur": 0.42
+  },
+  {
+   "palabra": "it.",
+   "inicio": 13.673,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 14.542,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 14.702,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 15.604,
+   "dur": 0.16
+  },
+  {
+   "palabra": "live",
+   "inicio": 15.764,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.944,
+   "dur": 0.14
+  },
+  {
+   "palabra": "moss",
+   "inicio": 16.084,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.424,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 16.804,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dirt.",
+   "inicio": 16.964,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 17.972,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hole",
+   "inicio": 18.132,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 18.352,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.532,
+   "dur": 0.08
+  },
+  {
+   "palabra": "roof",
+   "inicio": 18.612,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 18.852,
+   "dur": 0.18
+  },
+  {
+   "palabra": "just",
+   "inicio": 19.032,
+   "dur": 0.22
+  },
+  {
+   "palabra": "more",
+   "inicio": 19.252,
+   "dur": 0.3
+  },
+  {
+   "palabra": "space.",
+   "inicio": 19.552,
+   "dur": 0.26
+  }
+ ]
+}
