@@ -1,0 +1,437 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "As he climbed, the air got thinner and thinner. Up there, there's almost nothing left to breathe. And it gets cold. On the way down, he would pass through air as cold as minus seventy degrees Celsius. To stay alive, he wore a pressure suit, a helmet, and layers of clothes, and he breathed oxygen from a tank. For you, the climb is yellow. With the right suit, you can survive it. Without it, you can't.",
+ "lineas": [
+  {
+   "texto": "As he climbed, the air got thinner and thinner.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.975
+  },
+  {
+   "texto": "Up there, there's almost nothing left to breathe.",
+   "parrafo": 0,
+   "t0": 3.425,
+   "dur": 2.442
+  },
+  {
+   "texto": "And it gets cold.",
+   "parrafo": 0,
+   "t0": 6.317,
+   "dur": 1.009
+  },
+  {
+   "texto": "On the way down, he would pass through air as cold as minus seventy degrees Celsius.",
+   "parrafo": 0,
+   "t0": 7.776,
+   "dur": 5.034
+  },
+  {
+   "texto": "To stay alive, he wore a pressure suit, a helmet, and layers of clothes, and he breathed oxygen from a tank.",
+   "parrafo": 0,
+   "t0": 13.26,
+   "dur": 6.401
+  },
+  {
+   "texto": "For you, the climb is yellow.",
+   "parrafo": 0,
+   "t0": 20.111,
+   "dur": 2.006
+  },
+  {
+   "texto": "With the right suit, you can survive it.",
+   "parrafo": 0,
+   "t0": 22.567,
+   "dur": 2.054
+  },
+  {
+   "texto": "Without it, you can't.",
+   "parrafo": 0,
+   "t0": 25.071,
+   "dur": 1.639
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "As",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 0.22,
+   "dur": 0.14
+  },
+  {
+   "palabra": "climbed,",
+   "inicio": 0.36,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.98,
+   "dur": 0.06
+  },
+  {
+   "palabra": "air",
+   "inicio": 1.04,
+   "dur": 0.26
+  },
+  {
+   "palabra": "got",
+   "inicio": 1.3,
+   "dur": 0.26
+  },
+  {
+   "palabra": "thinner",
+   "inicio": 1.56,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "thinner.",
+   "inicio": 2.36,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Up",
+   "inicio": 3.425,
+   "dur": 0.18
+  },
+  {
+   "palabra": "there,",
+   "inicio": 3.605,
+   "dur": 0.3
+  },
+  {
+   "palabra": "there's",
+   "inicio": 4.065,
+   "dur": 0.2
+  },
+  {
+   "palabra": "almost",
+   "inicio": 4.265,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nothing",
+   "inicio": 4.525,
+   "dur": 0.5
+  },
+  {
+   "palabra": "left",
+   "inicio": 5.025,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.305,
+   "dur": 0.22
+  },
+  {
+   "palabra": "breathe.",
+   "inicio": 5.525,
+   "dur": 0.14
+  },
+  {
+   "palabra": "And",
+   "inicio": 6.317,
+   "dur": 0.14
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.457,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gets",
+   "inicio": 6.557,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 6.737,
+   "dur": 0.32
+  },
+  {
+   "palabra": "On",
+   "inicio": 7.776,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.996,
+   "dur": 0.12
+  },
+  {
+   "palabra": "way",
+   "inicio": 8.116,
+   "dur": 0.16
+  },
+  {
+   "palabra": "down,",
+   "inicio": 8.276,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 8.976,
+   "dur": 0.1
+  },
+  {
+   "palabra": "would",
+   "inicio": 9.076,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pass",
+   "inicio": 9.216,
+   "dur": 0.3
+  },
+  {
+   "palabra": "through",
+   "inicio": 9.516,
+   "dur": 0.28
+  },
+  {
+   "palabra": "air",
+   "inicio": 9.796,
+   "dur": 0.24
+  },
+  {
+   "palabra": "as",
+   "inicio": 10.036,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cold",
+   "inicio": 10.276,
+   "dur": 0.32
+  },
+  {
+   "palabra": "as",
+   "inicio": 10.596,
+   "dur": 0.22
+  },
+  {
+   "palabra": "minus",
+   "inicio": 10.816,
+   "dur": 0.3
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 11.116,
+   "dur": 0.42
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 11.536,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Celsius.",
+   "inicio": 11.896,
+   "dur": 0.38
+  },
+  {
+   "palabra": "To",
+   "inicio": 13.26,
+   "dur": 0.12
+  },
+  {
+   "palabra": "stay",
+   "inicio": 13.38,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alive,",
+   "inicio": 13.62,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 14.14,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wore",
+   "inicio": 14.24,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.46,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 14.56,
+   "dur": 0.34
+  },
+  {
+   "palabra": "suit,",
+   "inicio": 14.9,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.7,
+   "dur": 0.06
+  },
+  {
+   "palabra": "helmet,",
+   "inicio": 15.74,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.46,
+   "dur": 0.1
+  },
+  {
+   "palabra": "layers",
+   "inicio": 16.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.8,
+   "dur": 0.24
+  },
+  {
+   "palabra": "clothes,",
+   "inicio": 17.04,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.68,
+   "dur": 0.06
+  },
+  {
+   "palabra": "he",
+   "inicio": 17.74,
+   "dur": 0.12
+  },
+  {
+   "palabra": "breathed",
+   "inicio": 17.86,
+   "dur": 0.5
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 18.36,
+   "dur": 0.46
+  },
+  {
+   "palabra": "from",
+   "inicio": 18.82,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.08,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tank.",
+   "inicio": 19.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 20.111,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 20.291,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.831,
+   "dur": 0.18
+  },
+  {
+   "palabra": "climb",
+   "inicio": 21.011,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 21.271,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 21.491,
+   "dur": 0.28
+  },
+  {
+   "palabra": "With",
+   "inicio": 22.567,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.727,
+   "dur": 0.16
+  },
+  {
+   "palabra": "right",
+   "inicio": 22.887,
+   "dur": 0.2
+  },
+  {
+   "palabra": "suit,",
+   "inicio": 23.087,
+   "dur": 0.36
+  },
+  {
+   "palabra": "you",
+   "inicio": 23.567,
+   "dur": 0.12
+  },
+  {
+   "palabra": "can",
+   "inicio": 23.687,
+   "dur": 0.16
+  },
+  {
+   "palabra": "survive",
+   "inicio": 23.847,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it.",
+   "inicio": 24.127,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Without",
+   "inicio": 25.071,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it,",
+   "inicio": 25.351,
+   "dur": 0.3
+  },
+  {
+   "palabra": "you",
+   "inicio": 25.931,
+   "dur": 0.1
+  },
+  {
+   "palabra": "can't.",
+   "inicio": 26.031,
+   "dur": 0.56
+  }
+ ]
+}
