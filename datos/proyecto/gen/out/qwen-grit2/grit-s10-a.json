@@ -1,0 +1,208 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Her heart stopped for two hours and thirty five minutes. And she lived. May, nineteen ninety nine, in northern Norway. A young doctor, Anna Bågenholm, falls head first through the ice of a frozen stream.",
+ "lineas": [
+  {
+   "texto": "Her heart stopped for two hours and thirty five minutes.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.765
+  },
+  {
+   "texto": "And she lived.",
+   "parrafo": 0,
+   "t0": 3.215,
+   "dur": 0.995
+  },
+  {
+   "texto": "May, nineteen ninety nine, in northern Norway.",
+   "parrafo": 1,
+   "t0": 4.66,
+   "dur": 2.991
+  },
+  {
+   "texto": "A young doctor, Anna Bågenholm, falls head first through the ice of a frozen stream.",
+   "parrafo": 1,
+   "t0": 8.101,
+   "dur": 4.814
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Her",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "heart",
+   "inicio": 0.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "stopped",
+   "inicio": 0.42,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 0.76,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 0.98,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hours",
+   "inicio": 1.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.5,
+   "dur": 0.18
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 1.68,
+   "dur": 0.2
+  },
+  {
+   "palabra": "five",
+   "inicio": 1.88,
+   "dur": 0.28
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 2.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.215,
+   "dur": 0.14
+  },
+  {
+   "palabra": "she",
+   "inicio": 3.355,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lived.",
+   "inicio": 3.575,
+   "dur": 0.3
+  },
+  {
+   "palabra": "May,",
+   "inicio": 4.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 5.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ninety",
+   "inicio": 5.4,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nine,",
+   "inicio": 5.76,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.3,
+   "dur": 0.14
+  },
+  {
+   "palabra": "northern",
+   "inicio": 6.44,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Norway.",
+   "inicio": 6.74,
+   "dur": 0.4
+  },
+  {
+   "palabra": "A",
+   "inicio": 8.101,
+   "dur": 0.14
+  },
+  {
+   "palabra": "young",
+   "inicio": 8.241,
+   "dur": 0.28
+  },
+  {
+   "palabra": "doctor,",
+   "inicio": 8.521,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Anna",
+   "inicio": 9.181,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Bågenholm,",
+   "inicio": 9.341,
+   "dur": 0.66
+  },
+  {
+   "palabra": "falls",
+   "inicio": 10.321,
+   "dur": 0.2
+  },
+  {
+   "palabra": "head",
+   "inicio": 10.521,
+   "dur": 0.3
+  },
+  {
+   "palabra": "first",
+   "inicio": 10.821,
+   "dur": 0.3
+  },
+  {
+   "palabra": "through",
+   "inicio": 11.121,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.381,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ice",
+   "inicio": 11.501,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.781,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.921,
+   "dur": 0.1
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 12.021,
+   "dur": 0.28
+  },
+  {
+   "palabra": "stream.",
+   "inicio": 12.301,
+   "dur": 0.36
+  }
+ ]
+}
