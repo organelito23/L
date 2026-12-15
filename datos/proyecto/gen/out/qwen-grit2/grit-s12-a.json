@@ -1,0 +1,250 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He fell off a boat in the middle of the night. Forty miles from land. No life jacket. July, two thousand thirteen. Fisherman John Aldridge is working alone on the back of his boat, when a handle snaps. He flies overboard.",
+ "lineas": [
+  {
+   "texto": "He fell off a boat in the middle of the night.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.212
+  },
+  {
+   "texto": "Forty miles from land.",
+   "parrafo": 0,
+   "t0": 2.662,
+   "dur": 1.388
+  },
+  {
+   "texto": "No life jacket.",
+   "parrafo": 0,
+   "t0": 4.5,
+   "dur": 1.173
+  },
+  {
+   "texto": "July, two thousand thirteen.",
+   "parrafo": 1,
+   "t0": 6.123,
+   "dur": 1.901
+  },
+  {
+   "texto": "Fisherman John Aldridge is working alone on the back of his boat, when a handle snaps.",
+   "parrafo": 1,
+   "t0": 8.474,
+   "dur": 4.827
+  },
+  {
+   "texto": "He flies overboard.",
+   "parrafo": 1,
+   "t0": 13.75,
+   "dur": 1.207
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fell",
+   "inicio": 0.14,
+   "dur": 0.22
+  },
+  {
+   "palabra": "off",
+   "inicio": 0.36,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.6,
+   "dur": 0.1
+  },
+  {
+   "palabra": "boat",
+   "inicio": 0.7,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 0.92,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.12,
+   "dur": 0.1
+  },
+  {
+   "palabra": "middle",
+   "inicio": 1.22,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.42,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.6,
+   "dur": 0.14
+  },
+  {
+   "palabra": "night.",
+   "inicio": 1.74,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Forty",
+   "inicio": 2.662,
+   "dur": 0.38
+  },
+  {
+   "palabra": "miles",
+   "inicio": 3.042,
+   "dur": 0.22
+  },
+  {
+   "palabra": "from",
+   "inicio": 3.262,
+   "dur": 0.26
+  },
+  {
+   "palabra": "land.",
+   "inicio": 3.522,
+   "dur": 0.26
+  },
+  {
+   "palabra": "No",
+   "inicio": 4.5,
+   "dur": 0.26
+  },
+  {
+   "palabra": "life",
+   "inicio": 4.76,
+   "dur": 0.26
+  },
+  {
+   "palabra": "jacket.",
+   "inicio": 5.02,
+   "dur": 0.36
+  },
+  {
+   "palabra": "July,",
+   "inicio": 6.123,
+   "dur": 0.28
+  },
+  {
+   "palabra": "two",
+   "inicio": 6.723,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 6.863,
+   "dur": 0.28
+  },
+  {
+   "palabra": "thirteen.",
+   "inicio": 7.143,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Fisherman",
+   "inicio": 8.474,
+   "dur": 0.6
+  },
+  {
+   "palabra": "John",
+   "inicio": 9.074,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Aldridge",
+   "inicio": 9.314,
+   "dur": 0.54
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.854,
+   "dur": 0.16
+  },
+  {
+   "palabra": "working",
+   "inicio": 10.014,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alone",
+   "inicio": 10.254,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.614,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.814,
+   "dur": 0.1
+  },
+  {
+   "palabra": "back",
+   "inicio": 10.914,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.114,
+   "dur": 0.12
+  },
+  {
+   "palabra": "his",
+   "inicio": 11.234,
+   "dur": 0.1
+  },
+  {
+   "palabra": "boat,",
+   "inicio": 11.334,
+   "dur": 0.28
+  },
+  {
+   "palabra": "when",
+   "inicio": 11.874,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.054,
+   "dur": 0.12
+  },
+  {
+   "palabra": "handle",
+   "inicio": 12.174,
+   "dur": 0.32
+  },
+  {
+   "palabra": "snaps.",
+   "inicio": 12.494,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 13.75,
+   "dur": 0.14
+  },
+  {
+   "palabra": "flies",
+   "inicio": 13.89,
+   "dur": 0.28
+  },
+  {
+   "palabra": "overboard.",
+   "inicio": 14.17,
+   "dur": 0.36
+  }
+ ]
+}
