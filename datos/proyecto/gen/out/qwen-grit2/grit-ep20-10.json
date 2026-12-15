@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He even caught a shark, and fought it right there on the raft. By the end, he had lost about nine kilograms. For you, the hunger is yellow. You can last weeks without food. But only if you keep finding some. For me? If I run out of food, I just dry up into a little ball and wait. For years, if I have to.",
+ "lineas": [
+  {
+   "texto": "He even caught a shark, and fought it right there on the raft.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.72
+  },
+  {
+   "texto": "By the end, he had lost about nine kilograms.",
+   "parrafo": 0,
+   "t0": 4.17,
+   "dur": 3.183
+  },
+  {
+   "texto": "For you, the hunger is yellow.",
+   "parrafo": 0,
+   "t0": 7.804,
+   "dur": 1.791
+  },
+  {
+   "texto": "You can last weeks without food.",
+   "parrafo": 0,
+   "t0": 10.045,
+   "dur": 2.058
+  },
+  {
+   "texto": "But only if you keep finding some.",
+   "parrafo": 0,
+   "t0": 12.553,
+   "dur": 2.098
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 15.1,
+   "dur": 0.677
+  },
+  {
+   "texto": "If I run out of food, I just dry up into a little ball and wait.",
+   "parrafo": 0,
+   "t0": 16.277,
+   "dur": 3.325
+  },
+  {
+   "texto": "For years, if I have to.",
+   "parrafo": 0,
+   "t0": 20.052,
+   "dur": 1.883
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "even",
+   "inicio": 0.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "caught",
+   "inicio": 0.54,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.86,
+   "dur": 0.12
+  },
+  {
+   "palabra": "shark,",
+   "inicio": 0.98,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.7,
+   "dur": 0.06
+  },
+  {
+   "palabra": "fought",
+   "inicio": 1.72,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it",
+   "inicio": 2.04,
+   "dur": 0.14
+  },
+  {
+   "palabra": "right",
+   "inicio": 2.18,
+   "dur": 0.3
+  },
+  {
+   "palabra": "there",
+   "inicio": 2.48,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 2.8,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "raft.",
+   "inicio": 3.1,
+   "dur": 0.28
+  },
+  {
+   "palabra": "By",
+   "inicio": 4.17,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.35,
+   "dur": 0.18
+  },
+  {
+   "palabra": "end,",
+   "inicio": 4.53,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he",
+   "inicio": 5.03,
+   "dur": 0.1
+  },
+  {
+   "palabra": "had",
+   "inicio": 5.13,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lost",
+   "inicio": 5.29,
+   "dur": 0.32
+  },
+  {
+   "palabra": "about",
+   "inicio": 5.61,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nine",
+   "inicio": 5.85,
+   "dur": 0.44
+  },
+  {
+   "palabra": "kilograms.",
+   "inicio": 6.29,
+   "dur": 0.56
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.804,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 7.984,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.404,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hunger",
+   "inicio": 8.504,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.724,
+   "dur": 0.24
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 8.964,
+   "dur": 0.28
+  },
+  {
+   "palabra": "You",
+   "inicio": 10.045,
+   "dur": 0.18
+  },
+  {
+   "palabra": "can",
+   "inicio": 10.225,
+   "dur": 0.18
+  },
+  {
+   "palabra": "last",
+   "inicio": 10.405,
+   "dur": 0.28
+  },
+  {
+   "palabra": "weeks",
+   "inicio": 10.685,
+   "dur": 0.32
+  },
+  {
+   "palabra": "without",
+   "inicio": 11.005,
+   "dur": 0.38
+  },
+  {
+   "palabra": "food.",
+   "inicio": 11.385,
+   "dur": 0.38
+  },
+  {
+   "palabra": "But",
+   "inicio": 12.553,
+   "dur": 0.16
+  },
+  {
+   "palabra": "only",
+   "inicio": 12.713,
+   "dur": 0.36
+  },
+  {
+   "palabra": "if",
+   "inicio": 13.073,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 13.293,
+   "dur": 0.1
+  },
+  {
+   "palabra": "keep",
+   "inicio": 13.393,
+   "dur": 0.22
+  },
+  {
+   "palabra": "finding",
+   "inicio": 13.613,
+   "dur": 0.38
+  },
+  {
+   "palabra": "some.",
+   "inicio": 13.993,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.1,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 15.3,
+   "dur": 0.2
+  },
+  {
+   "palabra": "If",
+   "inicio": 16.277,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 16.437,
+   "dur": 0.12
+  },
+  {
+   "palabra": "run",
+   "inicio": 16.557,
+   "dur": 0.16
+  },
+  {
+   "palabra": "out",
+   "inicio": 16.717,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.897,
+   "dur": 0.1
+  },
+  {
+   "palabra": "food,",
+   "inicio": 16.997,
+   "dur": 0.24
+  },
+  {
+   "palabra": "I",
+   "inicio": 17.417,
+   "dur": 0.08
+  },
+  {
+   "palabra": "just",
+   "inicio": 17.497,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dry",
+   "inicio": 17.697,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up",
+   "inicio": 17.977,
+   "dur": 0.2
+  },
+  {
+   "palabra": "into",
+   "inicio": 18.177,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.337,
+   "dur": 0.16
+  },
+  {
+   "palabra": "little",
+   "inicio": 18.497,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ball",
+   "inicio": 18.617,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 18.937,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 19.097,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 20.052,
+   "dur": 0.18
+  },
+  {
+   "palabra": "years,",
+   "inicio": 20.232,
+   "dur": 0.52
+  },
+  {
+   "palabra": "if",
+   "inicio": 20.932,
+   "dur": 0.08
+  },
+  {
+   "palabra": "I",
+   "inicio": 21.012,
+   "dur": 0.14
+  },
+  {
+   "palabra": "have",
+   "inicio": 21.152,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to.",
+   "inicio": 21.372,
+   "dur": 0.24
+  }
+ ]
+}
