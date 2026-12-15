@@ -1,0 +1,372 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "November, nineteen forty two. The middle of the Atlantic Ocean. A cargo ship is torpedoed by a German submarine. It sinks in about two minutes. One young sailor is pulled under, and comes back up alone. He climbs onto a small wooden raft. He has no idea he's going to be on it for the next one hundred and thirty three days. Hi.",
+ "lineas": [
+  {
+   "texto": "November, nineteen forty two.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.219
+  },
+  {
+   "texto": "The middle of the Atlantic Ocean.",
+   "parrafo": 0,
+   "t0": 2.669,
+   "dur": 1.973
+  },
+  {
+   "texto": "A cargo ship is torpedoed by a German submarine.",
+   "parrafo": 0,
+   "t0": 5.092,
+   "dur": 3.201
+  },
+  {
+   "texto": "It sinks in about two minutes.",
+   "parrafo": 0,
+   "t0": 8.743,
+   "dur": 2.138
+  },
+  {
+   "texto": "One young sailor is pulled under, and comes back up alone.",
+   "parrafo": 0,
+   "t0": 11.331,
+   "dur": 3.227
+  },
+  {
+   "texto": "He climbs onto a small wooden raft.",
+   "parrafo": 0,
+   "t0": 15.008,
+   "dur": 2.377
+  },
+  {
+   "texto": "He has no idea he's going to be on it for the next one hundred and thirty three days.",
+   "parrafo": 0,
+   "t0": 17.835,
+   "dur": 5.0
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 23.284,
+   "dur": 0.576
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "November,",
+   "inicio": 0.0,
+   "dur": 0.48
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.8,
+   "dur": 0.22
+  },
+  {
+   "palabra": "forty",
+   "inicio": 1.02,
+   "dur": 0.66
+  },
+  {
+   "palabra": "two.",
+   "inicio": 1.68,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.669,
+   "dur": 0.12
+  },
+  {
+   "palabra": "middle",
+   "inicio": 2.789,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.089,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.309,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Atlantic",
+   "inicio": 3.429,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Ocean.",
+   "inicio": 3.789,
+   "dur": 0.42
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.092,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cargo",
+   "inicio": 5.232,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ship",
+   "inicio": 5.572,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.912,
+   "dur": 0.22
+  },
+  {
+   "palabra": "torpedoed",
+   "inicio": 6.132,
+   "dur": 0.64
+  },
+  {
+   "palabra": "by",
+   "inicio": 6.772,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.892,
+   "dur": 0.1
+  },
+  {
+   "palabra": "German",
+   "inicio": 6.992,
+   "dur": 0.32
+  },
+  {
+   "palabra": "submarine.",
+   "inicio": 7.312,
+   "dur": 0.4
+  },
+  {
+   "palabra": "It",
+   "inicio": 8.743,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sinks",
+   "inicio": 8.903,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.203,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 9.463,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 9.683,
+   "dur": 0.44
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 10.123,
+   "dur": 0.4
+  },
+  {
+   "palabra": "One",
+   "inicio": 11.331,
+   "dur": 0.22
+  },
+  {
+   "palabra": "young",
+   "inicio": 11.551,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sailor",
+   "inicio": 11.751,
+   "dur": 0.52
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.271,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 12.391,
+   "dur": 0.2
+  },
+  {
+   "palabra": "under,",
+   "inicio": 12.591,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.171,
+   "dur": 0.06
+  },
+  {
+   "palabra": "comes",
+   "inicio": 13.231,
+   "dur": 0.3
+  },
+  {
+   "palabra": "back",
+   "inicio": 13.531,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up",
+   "inicio": 13.771,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alone.",
+   "inicio": 13.951,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 15.008,
+   "dur": 0.16
+  },
+  {
+   "palabra": "climbs",
+   "inicio": 15.168,
+   "dur": 0.34
+  },
+  {
+   "palabra": "onto",
+   "inicio": 15.508,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.868,
+   "dur": 0.22
+  },
+  {
+   "palabra": "small",
+   "inicio": 16.088,
+   "dur": 0.3
+  },
+  {
+   "palabra": "wooden",
+   "inicio": 16.388,
+   "dur": 0.32
+  },
+  {
+   "palabra": "raft.",
+   "inicio": 16.708,
+   "dur": 0.4
+  },
+  {
+   "palabra": "He",
+   "inicio": 17.835,
+   "dur": 0.2
+  },
+  {
+   "palabra": "has",
+   "inicio": 18.035,
+   "dur": 0.3
+  },
+  {
+   "palabra": "no",
+   "inicio": 18.335,
+   "dur": 0.28
+  },
+  {
+   "palabra": "idea",
+   "inicio": 18.615,
+   "dur": 0.4
+  },
+  {
+   "palabra": "he's",
+   "inicio": 19.015,
+   "dur": 0.3
+  },
+  {
+   "palabra": "going",
+   "inicio": 19.315,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 19.495,
+   "dur": 0.18
+  },
+  {
+   "palabra": "be",
+   "inicio": 19.675,
+   "dur": 0.1
+  },
+  {
+   "palabra": "on",
+   "inicio": 19.775,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 20.035,
+   "dur": 0.1
+  },
+  {
+   "palabra": "for",
+   "inicio": 20.135,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.295,
+   "dur": 0.12
+  },
+  {
+   "palabra": "next",
+   "inicio": 20.415,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 20.635,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 20.995,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 21.275,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 21.475,
+   "dur": 0.22
+  },
+  {
+   "palabra": "three",
+   "inicio": 21.695,
+   "dur": 0.32
+  },
+  {
+   "palabra": "days.",
+   "inicio": 22.015,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 23.284,
+   "dur": 0.3
+  }
+ ]
+}
