@@ -1,0 +1,227 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the flight is yellow. If you're lucky, you miss everything else in the air. For me? I'd drift down slowly. Air pushes harder on very tiny things. Green. Stage five. The landing.",
+ "lineas": [
+  {
+   "texto": "For you, the flight is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.517
+  },
+  {
+   "texto": "If you're lucky, you miss everything else in the air.",
+   "parrafo": 0,
+   "t0": 2.967,
+   "dur": 2.708
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 6.124,
+   "dur": 0.677
+  },
+  {
+   "texto": "I'd drift down slowly.",
+   "parrafo": 0,
+   "t0": 7.301,
+   "dur": 1.625
+  },
+  {
+   "texto": "Air pushes harder on very tiny things.",
+   "parrafo": 0,
+   "t0": 9.376,
+   "dur": 2.664
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 12.49,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 13.642,
+   "dur": 0.905
+  },
+  {
+   "texto": "The landing.",
+   "parrafo": 1,
+   "t0": 14.996,
+   "dur": 0.979
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.2,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "flight",
+   "inicio": 1.3,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.62,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.88,
+   "dur": 0.3
+  },
+  {
+   "palabra": "If",
+   "inicio": 2.967,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you're",
+   "inicio": 3.127,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lucky,",
+   "inicio": 3.286,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.786,
+   "dur": 0.1
+  },
+  {
+   "palabra": "miss",
+   "inicio": 3.887,
+   "dur": 0.26
+  },
+  {
+   "palabra": "everything",
+   "inicio": 4.147,
+   "dur": 0.5
+  },
+  {
+   "palabra": "else",
+   "inicio": 4.647,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.906,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.066,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air.",
+   "inicio": 5.206,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 6.124,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 6.324,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 7.301,
+   "dur": 0.26
+  },
+  {
+   "palabra": "drift",
+   "inicio": 7.561,
+   "dur": 0.2
+  },
+  {
+   "palabra": "down",
+   "inicio": 7.761,
+   "dur": 0.34
+  },
+  {
+   "palabra": "slowly.",
+   "inicio": 8.101,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Air",
+   "inicio": 9.376,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pushes",
+   "inicio": 9.596,
+   "dur": 0.3
+  },
+  {
+   "palabra": "harder",
+   "inicio": 9.896,
+   "dur": 0.4
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.296,
+   "dur": 0.24
+  },
+  {
+   "palabra": "very",
+   "inicio": 10.536,
+   "dur": 0.38
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 10.916,
+   "dur": 0.36
+  },
+  {
+   "palabra": "things.",
+   "inicio": 11.276,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 12.49,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 13.642,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five.",
+   "inicio": 13.962,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.996,
+   "dur": 0.14
+  },
+  {
+   "palabra": "landing.",
+   "inicio": 15.136,
+   "dur": 0.44
+  }
+ ]
+}
