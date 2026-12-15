@@ -1,0 +1,239 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "His jet fell apart at three times the speed of sound. And he woke up falling. January, nineteen sixty six. Bill Weaver is flying an SR seventy one Blackbird, twenty four kilometers above New Mexico. About one kilometer every second.",
+ "lineas": [
+  {
+   "texto": "His jet fell apart at three times the speed of sound.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.999
+  },
+  {
+   "texto": "And he woke up falling.",
+   "parrafo": 0,
+   "t0": 3.449,
+   "dur": 1.259
+  },
+  {
+   "texto": "January, nineteen sixty six.",
+   "parrafo": 1,
+   "t0": 5.158,
+   "dur": 2.222
+  },
+  {
+   "texto": "Bill Weaver is flying an SR seventy one Blackbird, twenty four kilometers above New Mexico.",
+   "parrafo": 1,
+   "t0": 7.83,
+   "dur": 5.011
+  },
+  {
+   "texto": "About one kilometer every second.",
+   "parrafo": 1,
+   "t0": 13.291,
+   "dur": 2.58
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "His",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "jet",
+   "inicio": 0.14,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fell",
+   "inicio": 0.46,
+   "dur": 0.26
+  },
+  {
+   "palabra": "apart",
+   "inicio": 0.72,
+   "dur": 0.28
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "three",
+   "inicio": 1.22,
+   "dur": 0.26
+  },
+  {
+   "palabra": "times",
+   "inicio": 1.48,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.84,
+   "dur": 0.2
+  },
+  {
+   "palabra": "speed",
+   "inicio": 2.04,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.28,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sound.",
+   "inicio": 2.4,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.449,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 3.629,
+   "dur": 0.08
+  },
+  {
+   "palabra": "woke",
+   "inicio": 3.709,
+   "dur": 0.18
+  },
+  {
+   "palabra": "up",
+   "inicio": 3.889,
+   "dur": 0.2
+  },
+  {
+   "palabra": "falling.",
+   "inicio": 4.089,
+   "dur": 0.32
+  },
+  {
+   "palabra": "January,",
+   "inicio": 5.158,
+   "dur": 0.48
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 5.878,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 6.058,
+   "dur": 0.6
+  },
+  {
+   "palabra": "six.",
+   "inicio": 6.658,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Bill",
+   "inicio": 7.83,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Weaver",
+   "inicio": 8.03,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.39,
+   "dur": 0.18
+  },
+  {
+   "palabra": "flying",
+   "inicio": 8.57,
+   "dur": 0.28
+  },
+  {
+   "palabra": "an",
+   "inicio": 8.85,
+   "dur": 0.18
+  },
+  {
+   "palabra": "SR",
+   "inicio": 9.03,
+   "dur": 0.32
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 9.35,
+   "dur": 0.42
+  },
+  {
+   "palabra": "one",
+   "inicio": 9.77,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Blackbird,",
+   "inicio": 10.03,
+   "dur": 0.56
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 10.73,
+   "dur": 0.16
+  },
+  {
+   "palabra": "four",
+   "inicio": 10.89,
+   "dur": 0.26
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 11.15,
+   "dur": 0.42
+  },
+  {
+   "palabra": "above",
+   "inicio": 11.57,
+   "dur": 0.36
+  },
+  {
+   "palabra": "New",
+   "inicio": 11.93,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Mexico.",
+   "inicio": 12.13,
+   "dur": 0.26
+  },
+  {
+   "palabra": "About",
+   "inicio": 13.291,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one",
+   "inicio": 13.591,
+   "dur": 0.38
+  },
+  {
+   "palabra": "kilometer",
+   "inicio": 13.971,
+   "dur": 0.56
+  },
+  {
+   "palabra": "every",
+   "inicio": 14.531,
+   "dur": 0.5
+  },
+  {
+   "palabra": "second.",
+   "inicio": 15.031,
+   "dur": 0.46
+  }
+ ]
+}
