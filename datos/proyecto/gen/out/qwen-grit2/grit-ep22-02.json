@@ -1,0 +1,367 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you lived through an atomic bomb, and then, three days later, a second one? Tsutomu Yamaguchi lived through both. So we know what it does to a human body. We'll go step by step. The flash. The blast.",
+ "lineas": [
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.631
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 1.081,
+   "dur": 5.073
+  },
+  {
+   "texto": "Today's question: what would happen if you lived through an atomic bomb, and then, three days later, a second one?",
+   "parrafo": 0,
+   "t0": 6.604,
+   "dur": 6.74
+  },
+  {
+   "texto": "Tsutomu Yamaguchi lived through both.",
+   "parrafo": 0,
+   "t0": 13.843,
+   "dur": 2.129
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 16.422,
+   "dur": 2.459
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 19.332,
+   "dur": 1.237
+  },
+  {
+   "texto": "The flash.",
+   "parrafo": 0,
+   "t0": 21.018,
+   "dur": 0.938
+  },
+  {
+   "texto": "The blast.",
+   "parrafo": 0,
+   "t0": 22.406,
+   "dur": 0.833
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 0.24,
+   "dur": 0.28
+  },
+  {
+   "palabra": "On",
+   "inicio": 1.081,
+   "dur": 0.18
+  },
+  {
+   "palabra": "this",
+   "inicio": 1.261,
+   "dur": 0.22
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 1.481,
+   "dur": 0.5
+  },
+  {
+   "palabra": "we",
+   "inicio": 2.281,
+   "dur": 0.24
+  },
+  {
+   "palabra": "put",
+   "inicio": 2.521,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 2.761,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 2.881,
+   "dur": 0.18
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 3.061,
+   "dur": 0.54
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 3.601,
+   "dur": 0.8
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.641,
+   "dur": 0.28
+  },
+  {
+   "palabra": "see",
+   "inicio": 4.921,
+   "dur": 0.24
+  },
+  {
+   "palabra": "if",
+   "inicio": 5.161,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 5.281,
+   "dur": 0.14
+  },
+  {
+   "palabra": "make",
+   "inicio": 5.421,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.601,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 5.721,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 6.604,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 7.004,
+   "dur": 0.32
+  },
+  {
+   "palabra": "what",
+   "inicio": 7.744,
+   "dur": 0.24
+  },
+  {
+   "palabra": "would",
+   "inicio": 7.984,
+   "dur": 0.16
+  },
+  {
+   "palabra": "happen",
+   "inicio": 8.144,
+   "dur": 0.36
+  },
+  {
+   "palabra": "if",
+   "inicio": 8.504,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you",
+   "inicio": 8.784,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lived",
+   "inicio": 8.904,
+   "dur": 0.22
+  },
+  {
+   "palabra": "through",
+   "inicio": 9.124,
+   "dur": 0.26
+  },
+  {
+   "palabra": "an",
+   "inicio": 9.384,
+   "dur": 0.16
+  },
+  {
+   "palabra": "atomic",
+   "inicio": 9.544,
+   "dur": 0.36
+  },
+  {
+   "palabra": "bomb,",
+   "inicio": 9.904,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.564,
+   "dur": 0.3
+  },
+  {
+   "palabra": "then,",
+   "inicio": 10.864,
+   "dur": 0.2
+  },
+  {
+   "palabra": "three",
+   "inicio": 11.324,
+   "dur": 0.2
+  },
+  {
+   "palabra": "days",
+   "inicio": 11.524,
+   "dur": 0.24
+  },
+  {
+   "palabra": "later,",
+   "inicio": 11.764,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.504,
+   "dur": 0.1
+  },
+  {
+   "palabra": "second",
+   "inicio": 12.604,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one?",
+   "inicio": 12.904,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Tsutomu",
+   "inicio": 13.843,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Yamaguchi",
+   "inicio": 14.463,
+   "dur": 0.56
+  },
+  {
+   "palabra": "lived",
+   "inicio": 15.023,
+   "dur": 0.3
+  },
+  {
+   "palabra": "through",
+   "inicio": 15.323,
+   "dur": 0.26
+  },
+  {
+   "palabra": "both.",
+   "inicio": 15.583,
+   "dur": 0.24
+  },
+  {
+   "palabra": "So",
+   "inicio": 16.422,
+   "dur": 0.34
+  },
+  {
+   "palabra": "we",
+   "inicio": 16.762,
+   "dur": 0.2
+  },
+  {
+   "palabra": "know",
+   "inicio": 16.962,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 17.162,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.342,
+   "dur": 0.1
+  },
+  {
+   "palabra": "does",
+   "inicio": 17.442,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.702,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.902,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 18.022,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body.",
+   "inicio": 18.242,
+   "dur": 0.4
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 19.332,
+   "dur": 0.2
+  },
+  {
+   "palabra": "go",
+   "inicio": 19.532,
+   "dur": 0.1
+  },
+  {
+   "palabra": "step",
+   "inicio": 19.632,
+   "dur": 0.24
+  },
+  {
+   "palabra": "by",
+   "inicio": 19.872,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 20.072,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 21.018,
+   "dur": 0.12
+  },
+  {
+   "palabra": "flash.",
+   "inicio": 21.138,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 22.406,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blast.",
+   "inicio": 22.546,
+   "dur": 0.28
+  }
+ ]
+}
