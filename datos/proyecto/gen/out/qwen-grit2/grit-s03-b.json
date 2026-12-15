@@ -1,0 +1,249 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "In two thousand eighteen, scientists carried that frozen dirt into a lab, and warmed it up slowly. And something crawled out. It ate. And it started making copies of itself. Its great great great grandkids are still alive in a lab today.",
+ "lineas": [
+  {
+   "texto": "In two thousand eighteen, scientists carried that frozen dirt into a lab, and warmed it up slowly.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 6.09
+  },
+  {
+   "texto": "And something crawled out.",
+   "parrafo": 0,
+   "t0": 6.54,
+   "dur": 1.276
+  },
+  {
+   "texto": "It ate.",
+   "parrafo": 1,
+   "t0": 8.267,
+   "dur": 0.715
+  },
+  {
+   "texto": "And it started making copies of itself.",
+   "parrafo": 1,
+   "t0": 9.432,
+   "dur": 2.253
+  },
+  {
+   "texto": "Its great great great grandkids are still alive in a lab today.",
+   "parrafo": 1,
+   "t0": 12.135,
+   "dur": 3.865
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "In",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "two",
+   "inicio": 0.16,
+   "dur": 0.18
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 0.34,
+   "dur": 0.3
+  },
+  {
+   "palabra": "eighteen,",
+   "inicio": 0.64,
+   "dur": 0.38
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 1.48,
+   "dur": 0.48
+  },
+  {
+   "palabra": "carried",
+   "inicio": 1.96,
+   "dur": 0.6
+  },
+  {
+   "palabra": "that",
+   "inicio": 2.56,
+   "dur": 0.22
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 2.78,
+   "dur": 0.36
+  },
+  {
+   "palabra": "dirt",
+   "inicio": 3.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.44,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.72,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lab,",
+   "inicio": 3.88,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.48,
+   "dur": 0.2
+  },
+  {
+   "palabra": "warmed",
+   "inicio": 4.68,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.02,
+   "dur": 0.2
+  },
+  {
+   "palabra": "up",
+   "inicio": 5.22,
+   "dur": 0.12
+  },
+  {
+   "palabra": "slowly.",
+   "inicio": 5.34,
+   "dur": 0.38
+  },
+  {
+   "palabra": "And",
+   "inicio": 6.54,
+   "dur": 0.16
+  },
+  {
+   "palabra": "something",
+   "inicio": 6.7,
+   "dur": 0.36
+  },
+  {
+   "palabra": "crawled",
+   "inicio": 7.06,
+   "dur": 0.46
+  },
+  {
+   "palabra": "out.",
+   "inicio": 7.52,
+   "dur": 0.16
+  },
+  {
+   "palabra": "It",
+   "inicio": 8.267,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ate.",
+   "inicio": 8.447,
+   "dur": 0.22
+  },
+  {
+   "palabra": "And",
+   "inicio": 9.432,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 9.632,
+   "dur": 0.12
+  },
+  {
+   "palabra": "started",
+   "inicio": 9.752,
+   "dur": 0.28
+  },
+  {
+   "palabra": "making",
+   "inicio": 10.032,
+   "dur": 0.3
+  },
+  {
+   "palabra": "copies",
+   "inicio": 10.332,
+   "dur": 0.52
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.852,
+   "dur": 0.24
+  },
+  {
+   "palabra": "itself.",
+   "inicio": 11.092,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Its",
+   "inicio": 12.135,
+   "dur": 0.3
+  },
+  {
+   "palabra": "great",
+   "inicio": 12.435,
+   "dur": 0.34
+  },
+  {
+   "palabra": "great",
+   "inicio": 12.775,
+   "dur": 0.48
+  },
+  {
+   "palabra": "great",
+   "inicio": 13.255,
+   "dur": 0.34
+  },
+  {
+   "palabra": "grandkids",
+   "inicio": 13.595,
+   "dur": 0.52
+  },
+  {
+   "palabra": "are",
+   "inicio": 14.115,
+   "dur": 0.18
+  },
+  {
+   "palabra": "still",
+   "inicio": 14.295,
+   "dur": 0.3
+  },
+  {
+   "palabra": "alive",
+   "inicio": 14.595,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.955,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.115,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lab",
+   "inicio": 15.215,
+   "dur": 0.2
+  },
+  {
+   "palabra": "today.",
+   "inicio": 15.415,
+   "dur": 0.28
+  }
+ ]
+}
