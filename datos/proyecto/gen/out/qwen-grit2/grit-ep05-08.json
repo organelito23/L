@@ -1,0 +1,267 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "His eyes, ears, nose and mouth started bleeding. Wisnierska didn't jump. The storm lifted her. To almost ten thousand meters. Higher than Everest, in a paraglider. She had no oxygen at all. She passed out. So, for you, stage one is red.",
+ "lineas": [
+  {
+   "texto": "His eyes, ears, nose and mouth started bleeding.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.861
+  },
+  {
+   "texto": "Wisnierska didn't jump.",
+   "parrafo": 0,
+   "t0": 3.311,
+   "dur": 1.433
+  },
+  {
+   "texto": "The storm lifted her.",
+   "parrafo": 0,
+   "t0": 5.194,
+   "dur": 1.273
+  },
+  {
+   "texto": "To almost ten thousand meters.",
+   "parrafo": 0,
+   "t0": 6.917,
+   "dur": 2.295
+  },
+  {
+   "texto": "Higher than Everest, in a paraglider.",
+   "parrafo": 0,
+   "t0": 9.663,
+   "dur": 2.726
+  },
+  {
+   "texto": "She had no oxygen at all.",
+   "parrafo": 0,
+   "t0": 12.839,
+   "dur": 2.083
+  },
+  {
+   "texto": "She passed out.",
+   "parrafo": 0,
+   "t0": 15.373,
+   "dur": 0.986
+  },
+  {
+   "texto": "So, for you, stage one is red.",
+   "parrafo": 0,
+   "t0": 16.808,
+   "dur": 2.516
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "His",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "eyes,",
+   "inicio": 0.14,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ears,",
+   "inicio": 0.68,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nose",
+   "inicio": 1.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.18,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mouth",
+   "inicio": 1.44,
+   "dur": 0.22
+  },
+  {
+   "palabra": "started",
+   "inicio": 1.66,
+   "dur": 0.38
+  },
+  {
+   "palabra": "bleeding.",
+   "inicio": 2.04,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Wisnierska",
+   "inicio": 3.311,
+   "dur": 0.64
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 3.951,
+   "dur": 0.38
+  },
+  {
+   "palabra": "jump.",
+   "inicio": 4.331,
+   "dur": 0.18
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.194,
+   "dur": 0.12
+  },
+  {
+   "palabra": "storm",
+   "inicio": 5.314,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lifted",
+   "inicio": 5.694,
+   "dur": 0.38
+  },
+  {
+   "palabra": "her.",
+   "inicio": 6.074,
+   "dur": 0.22
+  },
+  {
+   "palabra": "To",
+   "inicio": 6.917,
+   "dur": 0.12
+  },
+  {
+   "palabra": "almost",
+   "inicio": 7.037,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ten",
+   "inicio": 7.377,
+   "dur": 0.38
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 7.757,
+   "dur": 0.56
+  },
+  {
+   "palabra": "meters.",
+   "inicio": 8.317,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Higher",
+   "inicio": 9.663,
+   "dur": 0.38
+  },
+  {
+   "palabra": "than",
+   "inicio": 10.043,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Everest,",
+   "inicio": 10.343,
+   "dur": 0.52
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.243,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.343,
+   "dur": 0.1
+  },
+  {
+   "palabra": "paraglider.",
+   "inicio": 11.443,
+   "dur": 0.72
+  },
+  {
+   "palabra": "She",
+   "inicio": 12.839,
+   "dur": 0.22
+  },
+  {
+   "palabra": "had",
+   "inicio": 13.059,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.239,
+   "dur": 0.3
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 13.539,
+   "dur": 0.46
+  },
+  {
+   "palabra": "at",
+   "inicio": 13.999,
+   "dur": 0.36
+  },
+  {
+   "palabra": "all.",
+   "inicio": 14.359,
+   "dur": 0.36
+  },
+  {
+   "palabra": "She",
+   "inicio": 15.372,
+   "dur": 0.2
+  },
+  {
+   "palabra": "passed",
+   "inicio": 15.572,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out.",
+   "inicio": 15.853,
+   "dur": 0.3
+  },
+  {
+   "palabra": "So,",
+   "inicio": 16.808,
+   "dur": 0.4
+  },
+  {
+   "palabra": "for",
+   "inicio": 17.448,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you,",
+   "inicio": 17.608,
+   "dur": 0.24
+  },
+  {
+   "palabra": "stage",
+   "inicio": 18.068,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one",
+   "inicio": 18.268,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 18.608,
+   "dur": 0.2
+  },
+  {
+   "palabra": "red.",
+   "inicio": 18.808,
+   "dur": 0.28
+  }
+ ]
+}
