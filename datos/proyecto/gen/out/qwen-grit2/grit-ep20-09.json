@@ -1,0 +1,367 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Yellow. Stage three. The hunger. His food ran out too. So he took apart his flashlight, and bent the wire inside into a fish hook. He made a fishing line from rope, and used bits of biscuit as bait. Later, he pulled a nail out of the raft, and turned it into a stronger hook. He caught fish, and he caught seabirds.",
+ "lineas": [
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.807
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 1.258,
+   "dur": 0.932
+  },
+  {
+   "texto": "The hunger.",
+   "parrafo": 1,
+   "t0": 2.639,
+   "dur": 0.911
+  },
+  {
+   "texto": "His food ran out too.",
+   "parrafo": 1,
+   "t0": 4.0,
+   "dur": 1.426
+  },
+  {
+   "texto": "So he took apart his flashlight, and bent the wire inside into a fish hook.",
+   "parrafo": 1,
+   "t0": 5.877,
+   "dur": 4.072
+  },
+  {
+   "texto": "He made a fishing line from rope, and used bits of biscuit as bait.",
+   "parrafo": 1,
+   "t0": 10.399,
+   "dur": 4.026
+  },
+  {
+   "texto": "Later, he pulled a nail out of the raft, and turned it into a stronger hook.",
+   "parrafo": 1,
+   "t0": 14.875,
+   "dur": 4.454
+  },
+  {
+   "texto": "He caught fish, and he caught seabirds.",
+   "parrafo": 1,
+   "t0": 19.779,
+   "dur": 2.622
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Yellow.",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 1.258,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 1.598,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.64,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hunger.",
+   "inicio": 2.78,
+   "dur": 0.34
+  },
+  {
+   "palabra": "His",
+   "inicio": 4.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "food",
+   "inicio": 4.18,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ran",
+   "inicio": 4.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out",
+   "inicio": 4.68,
+   "dur": 0.2
+  },
+  {
+   "palabra": "too.",
+   "inicio": 4.88,
+   "dur": 0.28
+  },
+  {
+   "palabra": "So",
+   "inicio": 5.877,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 6.097,
+   "dur": 0.16
+  },
+  {
+   "palabra": "took",
+   "inicio": 6.257,
+   "dur": 0.14
+  },
+  {
+   "palabra": "apart",
+   "inicio": 6.397,
+   "dur": 0.28
+  },
+  {
+   "palabra": "his",
+   "inicio": 6.677,
+   "dur": 0.14
+  },
+  {
+   "palabra": "flashlight,",
+   "inicio": 6.817,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.577,
+   "dur": 0.06
+  },
+  {
+   "palabra": "bent",
+   "inicio": 7.637,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.957,
+   "dur": 0.18
+  },
+  {
+   "palabra": "wire",
+   "inicio": 8.137,
+   "dur": 0.24
+  },
+  {
+   "palabra": "inside",
+   "inicio": 8.377,
+   "dur": 0.44
+  },
+  {
+   "palabra": "into",
+   "inicio": 8.817,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.117,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fish",
+   "inicio": 9.257,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hook.",
+   "inicio": 9.497,
+   "dur": 0.24
+  },
+  {
+   "palabra": "He",
+   "inicio": 10.399,
+   "dur": 0.14
+  },
+  {
+   "palabra": "made",
+   "inicio": 10.539,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.739,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fishing",
+   "inicio": 10.839,
+   "dur": 0.32
+  },
+  {
+   "palabra": "line",
+   "inicio": 11.159,
+   "dur": 0.36
+  },
+  {
+   "palabra": "from",
+   "inicio": 11.519,
+   "dur": 0.26
+  },
+  {
+   "palabra": "rope,",
+   "inicio": 11.779,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.319,
+   "dur": 0.26
+  },
+  {
+   "palabra": "used",
+   "inicio": 12.579,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bits",
+   "inicio": 12.839,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.139,
+   "dur": 0.2
+  },
+  {
+   "palabra": "biscuit",
+   "inicio": 13.339,
+   "dur": 0.32
+  },
+  {
+   "palabra": "as",
+   "inicio": 13.659,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bait.",
+   "inicio": 13.919,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Later,",
+   "inicio": 14.875,
+   "dur": 0.4
+  },
+  {
+   "palabra": "he",
+   "inicio": 15.555,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 15.655,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.895,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nail",
+   "inicio": 16.035,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out",
+   "inicio": 16.315,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.535,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.635,
+   "dur": 0.08
+  },
+  {
+   "palabra": "raft,",
+   "inicio": 16.715,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.515,
+   "dur": 0.08
+  },
+  {
+   "palabra": "turned",
+   "inicio": 17.595,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.835,
+   "dur": 0.16
+  },
+  {
+   "palabra": "into",
+   "inicio": 17.995,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.235,
+   "dur": 0.18
+  },
+  {
+   "palabra": "stronger",
+   "inicio": 18.415,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hook.",
+   "inicio": 18.735,
+   "dur": 0.36
+  },
+  {
+   "palabra": "He",
+   "inicio": 19.779,
+   "dur": 0.14
+  },
+  {
+   "palabra": "caught",
+   "inicio": 19.919,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fish,",
+   "inicio": 20.219,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 20.859,
+   "dur": 0.28
+  },
+  {
+   "palabra": "he",
+   "inicio": 21.139,
+   "dur": 0.12
+  },
+  {
+   "palabra": "caught",
+   "inicio": 21.259,
+   "dur": 0.3
+  },
+  {
+   "palabra": "seabirds.",
+   "inicio": 21.559,
+   "dur": 0.74
+  }
+ ]
+}
