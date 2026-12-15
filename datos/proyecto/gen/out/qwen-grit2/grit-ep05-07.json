@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Rankin jumped at around fourteen kilometers up. Up there, the air pressure is about one seventh of what you feel right now. Without extra oxygen, you'd have only about ten seconds before you pass out. Red. Rankin had a small emergency oxygen bottle, so he stayed awake. But the low pressure still got him. The gas inside his body expanded. His belly swelled up like a balloon.",
+ "lineas": [
+  {
+   "texto": "Rankin jumped at around fourteen kilometers up.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.459
+  },
+  {
+   "texto": "Up there, the air pressure is about one seventh of what you feel right now.",
+   "parrafo": 0,
+   "t0": 2.909,
+   "dur": 4.225
+  },
+  {
+   "texto": "Without extra oxygen, you'd have only about ten seconds before you pass out.",
+   "parrafo": 0,
+   "t0": 7.583,
+   "dur": 4.331
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 12.365,
+   "dur": 0.521
+  },
+  {
+   "texto": "Rankin had a small emergency oxygen bottle, so he stayed awake.",
+   "parrafo": 0,
+   "t0": 13.336,
+   "dur": 4.067
+  },
+  {
+   "texto": "But the low pressure still got him.",
+   "parrafo": 0,
+   "t0": 17.853,
+   "dur": 1.868
+  },
+  {
+   "texto": "The gas inside his body expanded.",
+   "parrafo": 0,
+   "t0": 20.171,
+   "dur": 2.189
+  },
+  {
+   "texto": "His belly swelled up like a balloon.",
+   "parrafo": 0,
+   "t0": 22.81,
+   "dur": 1.898
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Rankin",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "jumped",
+   "inicio": 0.4,
+   "dur": 0.24
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.64,
+   "dur": 0.24
+  },
+  {
+   "palabra": "around",
+   "inicio": 0.88,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fourteen",
+   "inicio": 1.1,
+   "dur": 0.5
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 1.6,
+   "dur": 0.5
+  },
+  {
+   "palabra": "up.",
+   "inicio": 2.1,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Up",
+   "inicio": 2.909,
+   "dur": 0.06
+  },
+  {
+   "palabra": "there,",
+   "inicio": 2.909,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.909,
+   "dur": 0.48
+  },
+  {
+   "palabra": "air",
+   "inicio": 3.389,
+   "dur": 0.86
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 4.249,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.609,
+   "dur": 0.24
+  },
+  {
+   "palabra": "about",
+   "inicio": 4.849,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one",
+   "inicio": 5.049,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seventh",
+   "inicio": 5.329,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.649,
+   "dur": 0.26
+  },
+  {
+   "palabra": "what",
+   "inicio": 5.909,
+   "dur": 0.14
+  },
+  {
+   "palabra": "you",
+   "inicio": 6.049,
+   "dur": 0.14
+  },
+  {
+   "palabra": "feel",
+   "inicio": 6.189,
+   "dur": 0.24
+  },
+  {
+   "palabra": "right",
+   "inicio": 6.429,
+   "dur": 0.26
+  },
+  {
+   "palabra": "now.",
+   "inicio": 6.689,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Without",
+   "inicio": 7.583,
+   "dur": 0.28
+  },
+  {
+   "palabra": "extra",
+   "inicio": 7.863,
+   "dur": 0.4
+  },
+  {
+   "palabra": "oxygen,",
+   "inicio": 8.263,
+   "dur": 0.56
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 9.103,
+   "dur": 0.24
+  },
+  {
+   "palabra": "have",
+   "inicio": 9.343,
+   "dur": 0.14
+  },
+  {
+   "palabra": "only",
+   "inicio": 9.483,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 9.763,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ten",
+   "inicio": 10.023,
+   "dur": 0.32
+  },
+  {
+   "palabra": "seconds",
+   "inicio": 10.343,
+   "dur": 0.48
+  },
+  {
+   "palabra": "before",
+   "inicio": 10.823,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 11.083,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pass",
+   "inicio": 11.263,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out.",
+   "inicio": 11.483,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 12.365,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Rankin",
+   "inicio": 13.336,
+   "dur": 0.46
+  },
+  {
+   "palabra": "had",
+   "inicio": 13.796,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.996,
+   "dur": 0.14
+  },
+  {
+   "palabra": "small",
+   "inicio": 14.136,
+   "dur": 0.26
+  },
+  {
+   "palabra": "emergency",
+   "inicio": 14.396,
+   "dur": 0.54
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 14.936,
+   "dur": 0.58
+  },
+  {
+   "palabra": "bottle,",
+   "inicio": 15.516,
+   "dur": 0.36
+  },
+  {
+   "palabra": "so",
+   "inicio": 16.236,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he",
+   "inicio": 16.376,
+   "dur": 0.14
+  },
+  {
+   "palabra": "stayed",
+   "inicio": 16.516,
+   "dur": 0.24
+  },
+  {
+   "palabra": "awake.",
+   "inicio": 16.756,
+   "dur": 0.36
+  },
+  {
+   "palabra": "But",
+   "inicio": 17.853,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.013,
+   "dur": 0.16
+  },
+  {
+   "palabra": "low",
+   "inicio": 18.173,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 18.373,
+   "dur": 0.34
+  },
+  {
+   "palabra": "still",
+   "inicio": 18.713,
+   "dur": 0.34
+  },
+  {
+   "palabra": "got",
+   "inicio": 19.053,
+   "dur": 0.24
+  },
+  {
+   "palabra": "him.",
+   "inicio": 19.293,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 20.171,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gas",
+   "inicio": 20.271,
+   "dur": 0.28
+  },
+  {
+   "palabra": "inside",
+   "inicio": 20.551,
+   "dur": 0.26
+  },
+  {
+   "palabra": "his",
+   "inicio": 20.811,
+   "dur": 0.3
+  },
+  {
+   "palabra": "body",
+   "inicio": 21.111,
+   "dur": 0.28
+  },
+  {
+   "palabra": "expanded.",
+   "inicio": 21.391,
+   "dur": 0.4
+  },
+  {
+   "palabra": "His",
+   "inicio": 22.81,
+   "dur": 0.14
+  },
+  {
+   "palabra": "belly",
+   "inicio": 22.95,
+   "dur": 0.28
+  },
+  {
+   "palabra": "swelled",
+   "inicio": 23.23,
+   "dur": 0.46
+  },
+  {
+   "palabra": "up",
+   "inicio": 23.69,
+   "dur": 0.12
+  },
+  {
+   "palabra": "like",
+   "inicio": 23.81,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.99,
+   "dur": 0.1
+  },
+  {
+   "palabra": "balloon.",
+   "inicio": 24.09,
+   "dur": 0.24
+  }
+ ]
+}
