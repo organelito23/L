@@ -1,0 +1,387 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So what happened next? Roy survived all seven strikes. Guinness World Records lists him as the person hit by lightning the most times. He died in nineteen eighty three, at seventy one years old. Doctors now know that many lightning survivors live with headaches, memory problems or trouble focusing for years. Surviving isn't the same as walking away untouched. Let's look at the scoreboard. The flash.",
+ "lineas": [
+  {
+   "texto": "So what happened next?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.337
+  },
+  {
+   "texto": "Roy survived all seven strikes.",
+   "parrafo": 0,
+   "t0": 1.837,
+   "dur": 2.294
+  },
+  {
+   "texto": "Guinness World Records lists him as the person hit by lightning the most times.",
+   "parrafo": 0,
+   "t0": 4.58,
+   "dur": 4.105
+  },
+  {
+   "texto": "He died in nineteen eighty three, at seventy one years old.",
+   "parrafo": 0,
+   "t0": 9.136,
+   "dur": 3.211
+  },
+  {
+   "texto": "Doctors now know that many lightning survivors live with headaches, memory problems or trouble focusing for years.",
+   "parrafo": 0,
+   "t0": 12.797,
+   "dur": 6.62
+  },
+  {
+   "texto": "Surviving isn't the same as walking away untouched.",
+   "parrafo": 0,
+   "t0": 19.867,
+   "dur": 2.869
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 23.185,
+   "dur": 1.385
+  },
+  {
+   "texto": "The flash.",
+   "parrafo": 1,
+   "t0": 25.02,
+   "dur": 0.725
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 0.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "happened",
+   "inicio": 0.46,
+   "dur": 0.26
+  },
+  {
+   "palabra": "next?",
+   "inicio": 0.72,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Roy",
+   "inicio": 1.837,
+   "dur": 0.26
+  },
+  {
+   "palabra": "survived",
+   "inicio": 2.097,
+   "dur": 0.4
+  },
+  {
+   "palabra": "all",
+   "inicio": 2.497,
+   "dur": 0.52
+  },
+  {
+   "palabra": "seven",
+   "inicio": 3.017,
+   "dur": 0.34
+  },
+  {
+   "palabra": "strikes.",
+   "inicio": 3.357,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Guinness",
+   "inicio": 4.58,
+   "dur": 0.34
+  },
+  {
+   "palabra": "World",
+   "inicio": 4.92,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Records",
+   "inicio": 5.12,
+   "dur": 0.44
+  },
+  {
+   "palabra": "lists",
+   "inicio": 5.56,
+   "dur": 0.38
+  },
+  {
+   "palabra": "him",
+   "inicio": 5.94,
+   "dur": 0.22
+  },
+  {
+   "palabra": "as",
+   "inicio": 6.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.36,
+   "dur": 0.12
+  },
+  {
+   "palabra": "person",
+   "inicio": 6.48,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hit",
+   "inicio": 6.74,
+   "dur": 0.26
+  },
+  {
+   "palabra": "by",
+   "inicio": 7.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lightning",
+   "inicio": 7.2,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.52,
+   "dur": 0.26
+  },
+  {
+   "palabra": "most",
+   "inicio": 7.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "times.",
+   "inicio": 8.04,
+   "dur": 0.38
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.136,
+   "dur": 0.12
+  },
+  {
+   "palabra": "died",
+   "inicio": 9.256,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.516,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 9.696,
+   "dur": 0.22
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 9.916,
+   "dur": 0.28
+  },
+  {
+   "palabra": "three,",
+   "inicio": 10.196,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 10.696,
+   "dur": 0.16
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 10.856,
+   "dur": 0.38
+  },
+  {
+   "palabra": "one",
+   "inicio": 11.236,
+   "dur": 0.32
+  },
+  {
+   "palabra": "years",
+   "inicio": 11.556,
+   "dur": 0.24
+  },
+  {
+   "palabra": "old.",
+   "inicio": 11.796,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Doctors",
+   "inicio": 12.797,
+   "dur": 0.32
+  },
+  {
+   "palabra": "now",
+   "inicio": 13.117,
+   "dur": 0.4
+  },
+  {
+   "palabra": "know",
+   "inicio": 13.517,
+   "dur": 0.26
+  },
+  {
+   "palabra": "that",
+   "inicio": 13.777,
+   "dur": 0.18
+  },
+  {
+   "palabra": "many",
+   "inicio": 13.957,
+   "dur": 0.3
+  },
+  {
+   "palabra": "lightning",
+   "inicio": 14.257,
+   "dur": 0.32
+  },
+  {
+   "palabra": "survivors",
+   "inicio": 14.577,
+   "dur": 0.64
+  },
+  {
+   "palabra": "live",
+   "inicio": 15.217,
+   "dur": 0.3
+  },
+  {
+   "palabra": "with",
+   "inicio": 15.517,
+   "dur": 0.22
+  },
+  {
+   "palabra": "headaches,",
+   "inicio": 15.737,
+   "dur": 0.42
+  },
+  {
+   "palabra": "memory",
+   "inicio": 16.557,
+   "dur": 0.28
+  },
+  {
+   "palabra": "problems",
+   "inicio": 16.837,
+   "dur": 0.52
+  },
+  {
+   "palabra": "or",
+   "inicio": 17.357,
+   "dur": 0.3
+  },
+  {
+   "palabra": "trouble",
+   "inicio": 17.657,
+   "dur": 0.26
+  },
+  {
+   "palabra": "focusing",
+   "inicio": 17.917,
+   "dur": 0.44
+  },
+  {
+   "palabra": "for",
+   "inicio": 18.357,
+   "dur": 0.3
+  },
+  {
+   "palabra": "years.",
+   "inicio": 18.657,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Surviving",
+   "inicio": 19.867,
+   "dur": 0.6
+  },
+  {
+   "palabra": "isn't",
+   "inicio": 20.467,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.867,
+   "dur": 0.1
+  },
+  {
+   "palabra": "same",
+   "inicio": 20.967,
+   "dur": 0.22
+  },
+  {
+   "palabra": "as",
+   "inicio": 21.187,
+   "dur": 0.16
+  },
+  {
+   "palabra": "walking",
+   "inicio": 21.347,
+   "dur": 0.28
+  },
+  {
+   "palabra": "away",
+   "inicio": 21.627,
+   "dur": 0.32
+  },
+  {
+   "palabra": "untouched.",
+   "inicio": 21.947,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 23.185,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 23.465,
+   "dur": 0.14
+  },
+  {
+   "palabra": "at",
+   "inicio": 23.605,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.725,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 23.825,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 25.02,
+   "dur": 0.12
+  },
+  {
+   "palabra": "flash.",
+   "inicio": 25.14,
+   "dur": 0.22
+  }
+ ]
+}
