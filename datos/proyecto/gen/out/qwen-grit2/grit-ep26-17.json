@@ -1,0 +1,452 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Then it was handed over to the Air Force, at a base in Alabama, so they could check what it was. It really was a meteorite. A kind called a chondrite. Then the owner of the house said the rock was hers, because it fell on her property. In the end, they settled, and Ann got to keep it. Ann went to the hospital the day after. Mostly, she was shaken up. Her photo ended up in Life magazine.",
+ "lineas": [
+  {
+   "texto": "Then it was handed over to the Air Force, at a base in Alabama, so they could check what it was.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.7
+  },
+  {
+   "texto": "It really was a meteorite.",
+   "parrafo": 0,
+   "t0": 5.15,
+   "dur": 1.807
+  },
+  {
+   "texto": "A kind called a chondrite.",
+   "parrafo": 0,
+   "t0": 7.407,
+   "dur": 1.772
+  },
+  {
+   "texto": "Then the owner of the house said the rock was hers, because it fell on her property.",
+   "parrafo": 0,
+   "t0": 9.629,
+   "dur": 4.334
+  },
+  {
+   "texto": "In the end, they settled, and Ann got to keep it.",
+   "parrafo": 0,
+   "t0": 14.414,
+   "dur": 3.336
+  },
+  {
+   "texto": "Ann went to the hospital the day after.",
+   "parrafo": 0,
+   "t0": 18.2,
+   "dur": 2.156
+  },
+  {
+   "texto": "Mostly, she was shaken up.",
+   "parrafo": 0,
+   "t0": 20.806,
+   "dur": 1.868
+  },
+  {
+   "texto": "Her photo ended up in Life magazine.",
+   "parrafo": 0,
+   "t0": 23.124,
+   "dur": 2.236
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Then",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 0.22,
+   "dur": 0.26
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.48,
+   "dur": 0.1
+  },
+  {
+   "palabra": "handed",
+   "inicio": 0.58,
+   "dur": 0.28
+  },
+  {
+   "palabra": "over",
+   "inicio": 0.86,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.08,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Air",
+   "inicio": 1.32,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Force,",
+   "inicio": 1.52,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.94,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.04,
+   "dur": 0.1
+  },
+  {
+   "palabra": "base",
+   "inicio": 2.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Alabama,",
+   "inicio": 2.54,
+   "dur": 0.42
+  },
+  {
+   "palabra": "so",
+   "inicio": 3.22,
+   "dur": 0.1
+  },
+  {
+   "palabra": "they",
+   "inicio": 3.32,
+   "dur": 0.14
+  },
+  {
+   "palabra": "could",
+   "inicio": 3.46,
+   "dur": 0.12
+  },
+  {
+   "palabra": "check",
+   "inicio": 3.58,
+   "dur": 0.26
+  },
+  {
+   "palabra": "what",
+   "inicio": 3.84,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.06,
+   "dur": 0.1
+  },
+  {
+   "palabra": "was.",
+   "inicio": 4.16,
+   "dur": 0.22
+  },
+  {
+   "palabra": "It",
+   "inicio": 5.15,
+   "dur": 0.16
+  },
+  {
+   "palabra": "really",
+   "inicio": 5.31,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 5.59,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.89,
+   "dur": 0.16
+  },
+  {
+   "palabra": "meteorite.",
+   "inicio": 6.05,
+   "dur": 0.6
+  },
+  {
+   "palabra": "A",
+   "inicio": 7.407,
+   "dur": 0.14
+  },
+  {
+   "palabra": "kind",
+   "inicio": 7.547,
+   "dur": 0.36
+  },
+  {
+   "palabra": "called",
+   "inicio": 7.907,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.207,
+   "dur": 0.14
+  },
+  {
+   "palabra": "chondrite.",
+   "inicio": 8.347,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Then",
+   "inicio": 9.629,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.809,
+   "dur": 0.18
+  },
+  {
+   "palabra": "owner",
+   "inicio": 9.989,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.249,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.469,
+   "dur": 0.12
+  },
+  {
+   "palabra": "house",
+   "inicio": 10.589,
+   "dur": 0.26
+  },
+  {
+   "palabra": "said",
+   "inicio": 10.849,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.269,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rock",
+   "inicio": 11.429,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.709,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hers,",
+   "inicio": 11.869,
+   "dur": 0.28
+  },
+  {
+   "palabra": "because",
+   "inicio": 12.389,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 12.589,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fell",
+   "inicio": 12.769,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 12.969,
+   "dur": 0.18
+  },
+  {
+   "palabra": "her",
+   "inicio": 13.149,
+   "dur": 0.12
+  },
+  {
+   "palabra": "property.",
+   "inicio": 13.269,
+   "dur": 0.36
+  },
+  {
+   "palabra": "In",
+   "inicio": 14.414,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.594,
+   "dur": 0.14
+  },
+  {
+   "palabra": "end,",
+   "inicio": 14.734,
+   "dur": 0.28
+  },
+  {
+   "palabra": "they",
+   "inicio": 15.254,
+   "dur": 0.12
+  },
+  {
+   "palabra": "settled,",
+   "inicio": 15.374,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.234,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Ann",
+   "inicio": 16.354,
+   "dur": 0.34
+  },
+  {
+   "palabra": "got",
+   "inicio": 16.694,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.014,
+   "dur": 0.2
+  },
+  {
+   "palabra": "keep",
+   "inicio": 17.214,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it.",
+   "inicio": 17.434,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Ann",
+   "inicio": 18.2,
+   "dur": 0.24
+  },
+  {
+   "palabra": "went",
+   "inicio": 18.44,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.62,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.8,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hospital",
+   "inicio": 18.9,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.3,
+   "dur": 0.22
+  },
+  {
+   "palabra": "day",
+   "inicio": 19.52,
+   "dur": 0.22
+  },
+  {
+   "palabra": "after.",
+   "inicio": 19.74,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Mostly,",
+   "inicio": 20.806,
+   "dur": 0.5
+  },
+  {
+   "palabra": "she",
+   "inicio": 21.406,
+   "dur": 0.22
+  },
+  {
+   "palabra": "was",
+   "inicio": 21.626,
+   "dur": 0.22
+  },
+  {
+   "palabra": "shaken",
+   "inicio": 21.846,
+   "dur": 0.34
+  },
+  {
+   "palabra": "up.",
+   "inicio": 22.186,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Her",
+   "inicio": 23.124,
+   "dur": 0.14
+  },
+  {
+   "palabra": "photo",
+   "inicio": 23.264,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ended",
+   "inicio": 23.564,
+   "dur": 0.32
+  },
+  {
+   "palabra": "up",
+   "inicio": 23.884,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 24.124,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Life",
+   "inicio": 24.244,
+   "dur": 0.26
+  },
+  {
+   "palabra": "magazine.",
+   "inicio": 24.504,
+   "dur": 0.48
+  }
+ ]
+}
