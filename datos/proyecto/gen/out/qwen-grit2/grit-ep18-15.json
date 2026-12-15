@@ -1,0 +1,227 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The snap. The dark. No air. The rescue. For you, it's two greens, two yellows, and one red. For me, three greens, one yellow, and one red. But here's the thing. The gear helped.",
+ "lineas": [
+  {
+   "texto": "The snap.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.595
+  },
+  {
+   "texto": "The dark.",
+   "parrafo": 0,
+   "t0": 1.044,
+   "dur": 0.713
+  },
+  {
+   "texto": "No air.",
+   "parrafo": 0,
+   "t0": 2.208,
+   "dur": 1.012
+  },
+  {
+   "texto": "The rescue.",
+   "parrafo": 0,
+   "t0": 3.67,
+   "dur": 0.998
+  },
+  {
+   "texto": "For you, it's two greens, two yellows, and one red.",
+   "parrafo": 0,
+   "t0": 5.118,
+   "dur": 4.041
+  },
+  {
+   "texto": "For me, three greens, one yellow, and one red.",
+   "parrafo": 0,
+   "t0": 9.609,
+   "dur": 3.088
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 13.147,
+   "dur": 1.018
+  },
+  {
+   "texto": "The gear helped.",
+   "parrafo": 0,
+   "t0": 14.615,
+   "dur": 1.184
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "snap.",
+   "inicio": 0.14,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.044,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dark.",
+   "inicio": 1.184,
+   "dur": 0.34
+  },
+  {
+   "palabra": "No",
+   "inicio": 2.208,
+   "dur": 0.3
+  },
+  {
+   "palabra": "air.",
+   "inicio": 2.508,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.67,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 3.81,
+   "dur": 0.44
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.118,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you,",
+   "inicio": 5.378,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it's",
+   "inicio": 5.878,
+   "dur": 0.24
+  },
+  {
+   "palabra": "two",
+   "inicio": 6.118,
+   "dur": 0.3
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 6.418,
+   "dur": 0.44
+  },
+  {
+   "palabra": "two",
+   "inicio": 7.298,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellows,",
+   "inicio": 7.498,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.178,
+   "dur": 0.08
+  },
+  {
+   "palabra": "one",
+   "inicio": 8.258,
+   "dur": 0.28
+  },
+  {
+   "palabra": "red.",
+   "inicio": 8.538,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.609,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me,",
+   "inicio": 9.829,
+   "dur": 0.2
+  },
+  {
+   "palabra": "three",
+   "inicio": 10.229,
+   "dur": 0.22
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 10.449,
+   "dur": 0.5
+  },
+  {
+   "palabra": "one",
+   "inicio": 11.209,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yellow,",
+   "inicio": 11.369,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.929,
+   "dur": 0.06
+  },
+  {
+   "palabra": "one",
+   "inicio": 11.989,
+   "dur": 0.22
+  },
+  {
+   "palabra": "red.",
+   "inicio": 12.209,
+   "dur": 0.28
+  },
+  {
+   "palabra": "But",
+   "inicio": 13.147,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 13.327,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.647,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 13.787,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.615,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gear",
+   "inicio": 14.755,
+   "dur": 0.28
+  },
+  {
+   "palabra": "helped.",
+   "inicio": 15.035,
+   "dur": 0.44
+  }
+ ]
+}
