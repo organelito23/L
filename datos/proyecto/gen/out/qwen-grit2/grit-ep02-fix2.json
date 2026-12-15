@@ -1,0 +1,65 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "This video is dedicated to the seven astronauts of Columbia.",
+ "lineas": [
+  {
+   "texto": "This video is dedicated to the seven astronauts of Columbia.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.543
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "This",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "video",
+   "inicio": 0.22,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.56,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dedicated",
+   "inicio": 0.78,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.14,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.52,
+   "dur": 0.12
+  },
+  {
+   "palabra": "seven",
+   "inicio": 1.64,
+   "dur": 0.32
+  },
+  {
+   "palabra": "astronauts",
+   "inicio": 1.96,
+   "dur": 0.62
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.58,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Columbia.",
+   "inicio": 2.8,
+   "dur": 0.42
+  }
+ ]
+}
