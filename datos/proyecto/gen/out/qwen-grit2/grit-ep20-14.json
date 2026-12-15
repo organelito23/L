@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He kept watching the horizon. The current slowly carried his raft west, toward South America. On April fifth, nineteen forty three, three fishermen off the coast of Brazil saw a man on a raft. It was Poon Lim. He had been alone at sea for one hundred and thirty three days. For you, the time is red. Almost nobody can hold on that long, alone. For me?",
+ "lineas": [
+  {
+   "texto": "He kept watching the horizon.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.807
+  },
+  {
+   "texto": "The current slowly carried his raft west, toward South America.",
+   "parrafo": 0,
+   "t0": 2.257,
+   "dur": 3.871
+  },
+  {
+   "texto": "On April fifth, nineteen forty three, three fishermen off the coast of Brazil saw a man on a raft.",
+   "parrafo": 0,
+   "t0": 6.578,
+   "dur": 6.737
+  },
+  {
+   "texto": "It was Poon Lim.",
+   "parrafo": 0,
+   "t0": 13.765,
+   "dur": 1.408
+  },
+  {
+   "texto": "He had been alone at sea for one hundred and thirty three days.",
+   "parrafo": 0,
+   "t0": 15.623,
+   "dur": 3.458
+  },
+  {
+   "texto": "For you, the time is red.",
+   "parrafo": 0,
+   "t0": 19.53,
+   "dur": 1.815
+  },
+  {
+   "texto": "Almost nobody can hold on that long, alone.",
+   "parrafo": 0,
+   "t0": 21.795,
+   "dur": 3.031
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 25.275,
+   "dur": 0.708
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "kept",
+   "inicio": 0.14,
+   "dur": 0.32
+  },
+  {
+   "palabra": "watching",
+   "inicio": 0.46,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.84,
+   "dur": 0.22
+  },
+  {
+   "palabra": "horizon.",
+   "inicio": 1.06,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.257,
+   "dur": 0.14
+  },
+  {
+   "palabra": "current",
+   "inicio": 2.397,
+   "dur": 0.32
+  },
+  {
+   "palabra": "slowly",
+   "inicio": 2.717,
+   "dur": 0.54
+  },
+  {
+   "palabra": "carried",
+   "inicio": 3.257,
+   "dur": 0.44
+  },
+  {
+   "palabra": "his",
+   "inicio": 3.697,
+   "dur": 0.22
+  },
+  {
+   "palabra": "raft",
+   "inicio": 3.917,
+   "dur": 0.32
+  },
+  {
+   "palabra": "west,",
+   "inicio": 4.237,
+   "dur": 0.38
+  },
+  {
+   "palabra": "toward",
+   "inicio": 4.857,
+   "dur": 0.18
+  },
+  {
+   "palabra": "South",
+   "inicio": 5.037,
+   "dur": 0.3
+  },
+  {
+   "palabra": "America.",
+   "inicio": 5.337,
+   "dur": 0.4
+  },
+  {
+   "palabra": "On",
+   "inicio": 6.578,
+   "dur": 0.2
+  },
+  {
+   "palabra": "April",
+   "inicio": 6.778,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fifth,",
+   "inicio": 7.098,
+   "dur": 0.42
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 7.798,
+   "dur": 0.16
+  },
+  {
+   "palabra": "forty",
+   "inicio": 7.958,
+   "dur": 0.62
+  },
+  {
+   "palabra": "three,",
+   "inicio": 8.578,
+   "dur": 0.48
+  },
+  {
+   "palabra": "three",
+   "inicio": 9.378,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fishermen",
+   "inicio": 9.698,
+   "dur": 0.46
+  },
+  {
+   "palabra": "off",
+   "inicio": 10.158,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.478,
+   "dur": 0.18
+  },
+  {
+   "palabra": "coast",
+   "inicio": 10.658,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.858,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Brazil",
+   "inicio": 11.058,
+   "dur": 0.34
+  },
+  {
+   "palabra": "saw",
+   "inicio": 11.398,
+   "dur": 0.68
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.078,
+   "dur": 0.2
+  },
+  {
+   "palabra": "man",
+   "inicio": 12.278,
+   "dur": 0.18
+  },
+  {
+   "palabra": "on",
+   "inicio": 12.458,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.638,
+   "dur": 0.1
+  },
+  {
+   "palabra": "raft.",
+   "inicio": 12.738,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It",
+   "inicio": 13.765,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 13.925,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Poon",
+   "inicio": 14.125,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Lim.",
+   "inicio": 14.525,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 15.623,
+   "dur": 0.18
+  },
+  {
+   "palabra": "had",
+   "inicio": 15.803,
+   "dur": 0.08
+  },
+  {
+   "palabra": "been",
+   "inicio": 15.883,
+   "dur": 0.16
+  },
+  {
+   "palabra": "alone",
+   "inicio": 16.043,
+   "dur": 0.26
+  },
+  {
+   "palabra": "at",
+   "inicio": 16.303,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sea",
+   "inicio": 16.463,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 16.743,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 16.963,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 17.243,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.583,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 17.783,
+   "dur": 0.22
+  },
+  {
+   "palabra": "three",
+   "inicio": 18.003,
+   "dur": 0.34
+  },
+  {
+   "palabra": "days.",
+   "inicio": 18.343,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 19.53,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you,",
+   "inicio": 19.79,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.25,
+   "dur": 0.08
+  },
+  {
+   "palabra": "time",
+   "inicio": 20.33,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.67,
+   "dur": 0.22
+  },
+  {
+   "palabra": "red.",
+   "inicio": 20.89,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Almost",
+   "inicio": 21.795,
+   "dur": 0.3
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 22.095,
+   "dur": 0.42
+  },
+  {
+   "palabra": "can",
+   "inicio": 22.515,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hold",
+   "inicio": 22.775,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 22.995,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 23.175,
+   "dur": 0.2
+  },
+  {
+   "palabra": "long,",
+   "inicio": 23.375,
+   "dur": 0.34
+  },
+  {
+   "palabra": "alone.",
+   "inicio": 23.975,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 25.275,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 25.455,
+   "dur": 0.26
+  }
+ ]
+}
