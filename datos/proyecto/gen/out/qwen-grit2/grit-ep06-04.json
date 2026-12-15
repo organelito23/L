@@ -1,0 +1,372 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And next to you, me. A tardigrade. Smaller than a grain of sand. Let's see who does better. First, the people. The jet was an S R seventy one Blackbird, a spy plane built to fly higher and faster than anything that could chase it. The pilot was Bill Weaver, a Lockheed test pilot. Behind him sat Jim Zwayer, a flight test engineer.",
+ "lineas": [
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.057
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 2.507,
+   "dur": 1.035
+  },
+  {
+   "texto": "Smaller than a grain of sand.",
+   "parrafo": 0,
+   "t0": 3.992,
+   "dur": 1.931
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 6.373,
+   "dur": 1.524
+  },
+  {
+   "texto": "First, the people.",
+   "parrafo": 1,
+   "t0": 8.347,
+   "dur": 1.365
+  },
+  {
+   "texto": "The jet was an S R seventy one Blackbird, a spy plane built to fly higher and faster than anything that could chase it.",
+   "parrafo": 1,
+   "t0": 10.162,
+   "dur": 6.564
+  },
+  {
+   "texto": "The pilot was Bill Weaver, a Lockheed test pilot.",
+   "parrafo": 1,
+   "t0": 17.176,
+   "dur": 3.809
+  },
+  {
+   "texto": "Behind him sat Jim Zwayer, a flight test engineer.",
+   "parrafo": 1,
+   "t0": 21.435,
+   "dur": 3.157
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.16,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.68,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me.",
+   "inicio": 1.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.507,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.667,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Smaller",
+   "inicio": 3.992,
+   "dur": 0.6
+  },
+  {
+   "palabra": "than",
+   "inicio": 4.592,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.752,
+   "dur": 0.08
+  },
+  {
+   "palabra": "grain",
+   "inicio": 4.832,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.072,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 5.232,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 6.373,
+   "dur": 0.38
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.753,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.913,
+   "dur": 0.16
+  },
+  {
+   "palabra": "does",
+   "inicio": 7.073,
+   "dur": 0.24
+  },
+  {
+   "palabra": "better.",
+   "inicio": 7.313,
+   "dur": 0.3
+  },
+  {
+   "palabra": "First,",
+   "inicio": 8.347,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.987,
+   "dur": 0.12
+  },
+  {
+   "palabra": "people.",
+   "inicio": 9.107,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.162,
+   "dur": 0.14
+  },
+  {
+   "palabra": "jet",
+   "inicio": 10.302,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 10.542,
+   "dur": 0.24
+  },
+  {
+   "palabra": "an",
+   "inicio": 10.782,
+   "dur": 0.16
+  },
+  {
+   "palabra": "S",
+   "inicio": 10.942,
+   "dur": 0.22
+  },
+  {
+   "palabra": "R",
+   "inicio": 11.162,
+   "dur": 0.2
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 11.362,
+   "dur": 0.34
+  },
+  {
+   "palabra": "one",
+   "inicio": 11.702,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Blackbird,",
+   "inicio": 12.022,
+   "dur": 0.64
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.942,
+   "dur": 0.14
+  },
+  {
+   "palabra": "spy",
+   "inicio": 13.082,
+   "dur": 0.22
+  },
+  {
+   "palabra": "plane",
+   "inicio": 13.302,
+   "dur": 0.36
+  },
+  {
+   "palabra": "built",
+   "inicio": 13.662,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.882,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fly",
+   "inicio": 14.082,
+   "dur": 0.16
+  },
+  {
+   "palabra": "higher",
+   "inicio": 14.242,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.622,
+   "dur": 0.16
+  },
+  {
+   "palabra": "faster",
+   "inicio": 14.782,
+   "dur": 0.36
+  },
+  {
+   "palabra": "than",
+   "inicio": 15.142,
+   "dur": 0.22
+  },
+  {
+   "palabra": "anything",
+   "inicio": 15.362,
+   "dur": 0.36
+  },
+  {
+   "palabra": "that",
+   "inicio": 15.722,
+   "dur": 0.28
+  },
+  {
+   "palabra": "could",
+   "inicio": 16.002,
+   "dur": 0.14
+  },
+  {
+   "palabra": "chase",
+   "inicio": 16.142,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it.",
+   "inicio": 16.362,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 17.176,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pilot",
+   "inicio": 17.316,
+   "dur": 0.46
+  },
+  {
+   "palabra": "was",
+   "inicio": 17.776,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Bill",
+   "inicio": 18.056,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Weaver,",
+   "inicio": 18.456,
+   "dur": 0.62
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.476,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Lockheed",
+   "inicio": 19.536,
+   "dur": 0.62
+  },
+  {
+   "palabra": "test",
+   "inicio": 20.156,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pilot.",
+   "inicio": 20.396,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Behind",
+   "inicio": 21.435,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 21.695,
+   "dur": 0.32
+  },
+  {
+   "palabra": "sat",
+   "inicio": 22.015,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Jim",
+   "inicio": 22.275,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Zwayer,",
+   "inicio": 22.595,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.275,
+   "dur": 0.06
+  },
+  {
+   "palabra": "flight",
+   "inicio": 23.315,
+   "dur": 0.26
+  },
+  {
+   "palabra": "test",
+   "inicio": 23.575,
+   "dur": 0.24
+  },
+  {
+   "palabra": "engineer.",
+   "inicio": 23.815,
+   "dur": 0.46
+  }
+ ]
+}
