@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A man is broken. I'm a lot smaller than a mouse. Green. Stage four. The impact. Water feels soft when you slide into it. At a hundred kilometers an hour, it doesn't. Professional high divers jump from twenty seven meters, about half as high as the falls.",
+ "lineas": [
+  {
+   "texto": "A man is broken.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.254
+  },
+  {
+   "texto": "I'm a lot smaller than a mouse.",
+   "parrafo": 0,
+   "t0": 1.704,
+   "dur": 1.974
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 4.128,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 5.307,
+   "dur": 0.869
+  },
+  {
+   "texto": "The impact.",
+   "parrafo": 1,
+   "t0": 6.626,
+   "dur": 0.933
+  },
+  {
+   "texto": "Water feels soft when you slide into it.",
+   "parrafo": 1,
+   "t0": 8.01,
+   "dur": 2.405
+  },
+  {
+   "texto": "At a hundred kilometers an hour, it doesn't.",
+   "parrafo": 1,
+   "t0": 10.864,
+   "dur": 3.203
+  },
+  {
+   "texto": "Professional high divers jump from twenty seven meters, about half as high as the falls.",
+   "parrafo": 1,
+   "t0": 14.517,
+   "dur": 4.736
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "man",
+   "inicio": 0.16,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.4,
+   "dur": 0.2
+  },
+  {
+   "palabra": "broken.",
+   "inicio": 0.6,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.704,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.944,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lot",
+   "inicio": 2.024,
+   "dur": 0.24
+  },
+  {
+   "palabra": "smaller",
+   "inicio": 2.264,
+   "dur": 0.48
+  },
+  {
+   "palabra": "than",
+   "inicio": 2.744,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.984,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mouse.",
+   "inicio": 3.104,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 4.128,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 5.307,
+   "dur": 0.34
+  },
+  {
+   "palabra": "four.",
+   "inicio": 5.647,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.626,
+   "dur": 0.14
+  },
+  {
+   "palabra": "impact.",
+   "inicio": 6.766,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Water",
+   "inicio": 8.01,
+   "dur": 0.26
+  },
+  {
+   "palabra": "feels",
+   "inicio": 8.27,
+   "dur": 0.34
+  },
+  {
+   "palabra": "soft",
+   "inicio": 8.61,
+   "dur": 0.4
+  },
+  {
+   "palabra": "when",
+   "inicio": 9.01,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you",
+   "inicio": 9.29,
+   "dur": 0.12
+  },
+  {
+   "palabra": "slide",
+   "inicio": 9.41,
+   "dur": 0.24
+  },
+  {
+   "palabra": "into",
+   "inicio": 9.65,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it.",
+   "inicio": 9.99,
+   "dur": 0.2
+  },
+  {
+   "palabra": "At",
+   "inicio": 10.864,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.044,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 11.184,
+   "dur": 0.3
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 11.484,
+   "dur": 0.52
+  },
+  {
+   "palabra": "an",
+   "inicio": 12.004,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hour,",
+   "inicio": 12.364,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it",
+   "inicio": 13.124,
+   "dur": 0.16
+  },
+  {
+   "palabra": "doesn't.",
+   "inicio": 13.284,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Professional",
+   "inicio": 14.517,
+   "dur": 0.46
+  },
+  {
+   "palabra": "high",
+   "inicio": 14.977,
+   "dur": 0.38
+  },
+  {
+   "palabra": "divers",
+   "inicio": 15.357,
+   "dur": 0.34
+  },
+  {
+   "palabra": "jump",
+   "inicio": 15.697,
+   "dur": 0.36
+  },
+  {
+   "palabra": "from",
+   "inicio": 16.057,
+   "dur": 0.24
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 16.297,
+   "dur": 0.32
+  },
+  {
+   "palabra": "seven",
+   "inicio": 16.617,
+   "dur": 0.34
+  },
+  {
+   "palabra": "meters,",
+   "inicio": 16.957,
+   "dur": 0.4
+  },
+  {
+   "palabra": "about",
+   "inicio": 17.597,
+   "dur": 0.16
+  },
+  {
+   "palabra": "half",
+   "inicio": 17.757,
+   "dur": 0.34
+  },
+  {
+   "palabra": "as",
+   "inicio": 18.097,
+   "dur": 0.18
+  },
+  {
+   "palabra": "high",
+   "inicio": 18.277,
+   "dur": 0.18
+  },
+  {
+   "palabra": "as",
+   "inicio": 18.457,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.577,
+   "dur": 0.12
+  },
+  {
+   "palabra": "falls.",
+   "inicio": 18.697,
+   "dur": 0.26
+  }
+ ]
+}
