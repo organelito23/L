@@ -1,0 +1,427 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "August, nineteen sixty. Above the desert of New Mexico. A man is sitting in an open box, hanging under a giant balloon. He is more than thirty one kilometers up. Three times higher than a passenger jet. Above him, the sky is black, even though the sun is shining. His right hand has swollen to twice its normal size. Under the door, a small sign says, this is the highest step in the world.",
+ "lineas": [
+  {
+   "texto": "August, nineteen sixty.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.801
+  },
+  {
+   "texto": "Above the desert of New Mexico.",
+   "parrafo": 0,
+   "t0": 2.251,
+   "dur": 1.953
+  },
+  {
+   "texto": "A man is sitting in an open box, hanging under a giant balloon.",
+   "parrafo": 0,
+   "t0": 4.654,
+   "dur": 4.037
+  },
+  {
+   "texto": "He is more than thirty one kilometers up.",
+   "parrafo": 0,
+   "t0": 9.142,
+   "dur": 2.323
+  },
+  {
+   "texto": "Three times higher than a passenger jet.",
+   "parrafo": 0,
+   "t0": 11.914,
+   "dur": 2.264
+  },
+  {
+   "texto": "Above him, the sky is black, even though the sun is shining.",
+   "parrafo": 0,
+   "t0": 14.628,
+   "dur": 3.763
+  },
+  {
+   "texto": "His right hand has swollen to twice its normal size.",
+   "parrafo": 0,
+   "t0": 18.841,
+   "dur": 3.336
+  },
+  {
+   "texto": "Under the door, a small sign says, this is the highest step in the world.",
+   "parrafo": 0,
+   "t0": 22.627,
+   "dur": 4.469
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "August,",
+   "inicio": 0.0,
+   "dur": 0.44
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.68,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sixty.",
+   "inicio": 0.96,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Above",
+   "inicio": 2.251,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.511,
+   "dur": 0.3
+  },
+  {
+   "palabra": "desert",
+   "inicio": 2.811,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.091,
+   "dur": 0.18
+  },
+  {
+   "palabra": "New",
+   "inicio": 3.271,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Mexico.",
+   "inicio": 3.451,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.654,
+   "dur": 0.16
+  },
+  {
+   "palabra": "man",
+   "inicio": 4.814,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.114,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sitting",
+   "inicio": 5.294,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.494,
+   "dur": 0.18
+  },
+  {
+   "palabra": "an",
+   "inicio": 5.674,
+   "dur": 0.1
+  },
+  {
+   "palabra": "open",
+   "inicio": 5.774,
+   "dur": 0.24
+  },
+  {
+   "palabra": "box,",
+   "inicio": 6.014,
+   "dur": 0.46
+  },
+  {
+   "palabra": "hanging",
+   "inicio": 6.734,
+   "dur": 0.26
+  },
+  {
+   "palabra": "under",
+   "inicio": 6.994,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.334,
+   "dur": 0.18
+  },
+  {
+   "palabra": "giant",
+   "inicio": 7.514,
+   "dur": 0.36
+  },
+  {
+   "palabra": "balloon.",
+   "inicio": 7.874,
+   "dur": 0.38
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.142,
+   "dur": 0.18
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.322,
+   "dur": 0.14
+  },
+  {
+   "palabra": "more",
+   "inicio": 9.462,
+   "dur": 0.2
+  },
+  {
+   "palabra": "than",
+   "inicio": 9.662,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 9.862,
+   "dur": 0.32
+  },
+  {
+   "palabra": "one",
+   "inicio": 10.182,
+   "dur": 0.32
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 10.502,
+   "dur": 0.52
+  },
+  {
+   "palabra": "up.",
+   "inicio": 11.022,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Three",
+   "inicio": 11.914,
+   "dur": 0.2
+  },
+  {
+   "palabra": "times",
+   "inicio": 12.114,
+   "dur": 0.42
+  },
+  {
+   "palabra": "higher",
+   "inicio": 12.534,
+   "dur": 0.3
+  },
+  {
+   "palabra": "than",
+   "inicio": 12.834,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.094,
+   "dur": 0.1
+  },
+  {
+   "palabra": "passenger",
+   "inicio": 13.194,
+   "dur": 0.42
+  },
+  {
+   "palabra": "jet.",
+   "inicio": 13.614,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Above",
+   "inicio": 14.628,
+   "dur": 0.24
+  },
+  {
+   "palabra": "him,",
+   "inicio": 14.868,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.508,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sky",
+   "inicio": 15.608,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 15.948,
+   "dur": 0.24
+  },
+  {
+   "palabra": "black,",
+   "inicio": 16.188,
+   "dur": 0.32
+  },
+  {
+   "palabra": "even",
+   "inicio": 16.768,
+   "dur": 0.22
+  },
+  {
+   "palabra": "though",
+   "inicio": 16.988,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.188,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sun",
+   "inicio": 17.328,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 17.568,
+   "dur": 0.14
+  },
+  {
+   "palabra": "shining.",
+   "inicio": 17.708,
+   "dur": 0.34
+  },
+  {
+   "palabra": "His",
+   "inicio": 18.841,
+   "dur": 0.16
+  },
+  {
+   "palabra": "right",
+   "inicio": 19.001,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hand",
+   "inicio": 19.261,
+   "dur": 0.34
+  },
+  {
+   "palabra": "has",
+   "inicio": 19.601,
+   "dur": 0.16
+  },
+  {
+   "palabra": "swollen",
+   "inicio": 19.761,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 20.081,
+   "dur": 0.28
+  },
+  {
+   "palabra": "twice",
+   "inicio": 20.361,
+   "dur": 0.38
+  },
+  {
+   "palabra": "its",
+   "inicio": 20.741,
+   "dur": 0.28
+  },
+  {
+   "palabra": "normal",
+   "inicio": 21.021,
+   "dur": 0.26
+  },
+  {
+   "palabra": "size.",
+   "inicio": 21.281,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Under",
+   "inicio": 22.627,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.887,
+   "dur": 0.18
+  },
+  {
+   "palabra": "door,",
+   "inicio": 23.067,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.567,
+   "dur": 0.1
+  },
+  {
+   "palabra": "small",
+   "inicio": 23.667,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sign",
+   "inicio": 23.967,
+   "dur": 0.36
+  },
+  {
+   "palabra": "says,",
+   "inicio": 24.327,
+   "dur": 0.36
+  },
+  {
+   "palabra": "this",
+   "inicio": 25.107,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 25.367,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 25.527,
+   "dur": 0.16
+  },
+  {
+   "palabra": "highest",
+   "inicio": 25.687,
+   "dur": 0.3
+  },
+  {
+   "palabra": "step",
+   "inicio": 25.987,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 26.307,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 26.487,
+   "dur": 0.1
+  },
+  {
+   "palabra": "world.",
+   "inicio": 26.587,
+   "dur": 0.3
+  }
+ ]
+}
