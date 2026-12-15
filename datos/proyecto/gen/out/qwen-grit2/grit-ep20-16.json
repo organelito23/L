@@ -1,0 +1,207 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Let's look at the scoreboard. The sinking. The thirst. The hunger. The ships. The time. For you, it's three yellows, and two reds. For me, three greens, and two yellows.",
+ "lineas": [
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.385
+  },
+  {
+   "texto": "The sinking.",
+   "parrafo": 0,
+   "t0": 1.835,
+   "dur": 1.015
+  },
+  {
+   "texto": "The thirst.",
+   "parrafo": 0,
+   "t0": 3.301,
+   "dur": 0.857
+  },
+  {
+   "texto": "The hunger.",
+   "parrafo": 0,
+   "t0": 4.608,
+   "dur": 0.911
+  },
+  {
+   "texto": "The ships.",
+   "parrafo": 0,
+   "t0": 5.969,
+   "dur": 0.694
+  },
+  {
+   "texto": "The time.",
+   "parrafo": 0,
+   "t0": 7.113,
+   "dur": 0.724
+  },
+  {
+   "texto": "For you, it's three yellows, and two reds.",
+   "parrafo": 0,
+   "t0": 8.286,
+   "dur": 3.352
+  },
+  {
+   "texto": "For me, three greens, and two yellows.",
+   "parrafo": 0,
+   "t0": 12.088,
+   "dur": 2.691
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Let's",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 0.28,
+   "dur": 0.14
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 0.64,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.835,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sinking.",
+   "inicio": 1.995,
+   "dur": 0.46
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.301,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thirst.",
+   "inicio": 3.441,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.608,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hunger.",
+   "inicio": 4.748,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.969,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ships.",
+   "inicio": 6.089,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.113,
+   "dur": 0.14
+  },
+  {
+   "palabra": "time.",
+   "inicio": 7.253,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.286,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.466,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it's",
+   "inicio": 9.266,
+   "dur": 0.28
+  },
+  {
+   "palabra": "three",
+   "inicio": 9.546,
+   "dur": 0.24
+  },
+  {
+   "palabra": "yellows,",
+   "inicio": 9.786,
+   "dur": 0.7
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.546,
+   "dur": 0.06
+  },
+  {
+   "palabra": "two",
+   "inicio": 10.606,
+   "dur": 0.3
+  },
+  {
+   "palabra": "reds.",
+   "inicio": 10.906,
+   "dur": 0.62
+  },
+  {
+   "palabra": "For",
+   "inicio": 12.088,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 12.268,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three",
+   "inicio": 12.728,
+   "dur": 0.2
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 12.928,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.468,
+   "dur": 0.2
+  },
+  {
+   "palabra": "two",
+   "inicio": 13.668,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellows.",
+   "inicio": 13.928,
+   "dur": 0.6
+  }
+ ]
+}
