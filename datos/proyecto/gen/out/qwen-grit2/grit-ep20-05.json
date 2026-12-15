@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage one. The sinking. On November twenty third, a German submarine fired two torpedoes into the ship. The ship went down in about two minutes. Poon ended up in the sea, in a life jacket. The sinking ship pulled him under. When he came back up, he was alone in the water. About two hours later, he found an empty wooden raft, about two and a half meters wide.",
+ "lineas": [
+  {
+   "texto": "Stage one.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.829
+  },
+  {
+   "texto": "The sinking.",
+   "parrafo": 0,
+   "t0": 1.279,
+   "dur": 1.014
+  },
+  {
+   "texto": "On November twenty third, a German submarine fired two torpedoes into the ship.",
+   "parrafo": 0,
+   "t0": 2.743,
+   "dur": 4.98
+  },
+  {
+   "texto": "The ship went down in about two minutes.",
+   "parrafo": 0,
+   "t0": 8.173,
+   "dur": 2.222
+  },
+  {
+   "texto": "Poon ended up in the sea, in a life jacket.",
+   "parrafo": 0,
+   "t0": 10.845,
+   "dur": 4.299
+  },
+  {
+   "texto": "The sinking ship pulled him under.",
+   "parrafo": 0,
+   "t0": 15.594,
+   "dur": 2.017
+  },
+  {
+   "texto": "When he came back up, he was alone in the water.",
+   "parrafo": 0,
+   "t0": 18.061,
+   "dur": 2.532
+  },
+  {
+   "texto": "About two hours later, he found an empty wooden raft, about two and a half meters wide.",
+   "parrafo": 0,
+   "t0": 21.043,
+   "dur": 5.984
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 0.3,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.279,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sinking.",
+   "inicio": 1.439,
+   "dur": 0.42
+  },
+  {
+   "palabra": "On",
+   "inicio": 2.743,
+   "dur": 0.16
+  },
+  {
+   "palabra": "November",
+   "inicio": 2.903,
+   "dur": 0.28
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 3.183,
+   "dur": 0.36
+  },
+  {
+   "palabra": "third,",
+   "inicio": 3.543,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.223,
+   "dur": 0.12
+  },
+  {
+   "palabra": "German",
+   "inicio": 4.343,
+   "dur": 0.32
+  },
+  {
+   "palabra": "submarine",
+   "inicio": 4.663,
+   "dur": 0.6
+  },
+  {
+   "palabra": "fired",
+   "inicio": 5.263,
+   "dur": 0.46
+  },
+  {
+   "palabra": "two",
+   "inicio": 5.723,
+   "dur": 0.44
+  },
+  {
+   "palabra": "torpedoes",
+   "inicio": 6.163,
+   "dur": 0.82
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.983,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.143,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ship.",
+   "inicio": 7.303,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.173,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 8.273,
+   "dur": 0.24
+  },
+  {
+   "palabra": "went",
+   "inicio": 8.513,
+   "dur": 0.22
+  },
+  {
+   "palabra": "down",
+   "inicio": 8.733,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.973,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 9.133,
+   "dur": 0.2
+  },
+  {
+   "palabra": "two",
+   "inicio": 9.333,
+   "dur": 0.3
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 9.633,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Poon",
+   "inicio": 12.485,
+   "dur": 0.4
+  },
+  {
+   "palabra": "ended",
+   "inicio": 12.885,
+   "dur": 0.44
+  },
+  {
+   "palabra": "up",
+   "inicio": 13.325,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.525,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.645,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sea,",
+   "inicio": 13.765,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.205,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.305,
+   "dur": 0.1
+  },
+  {
+   "palabra": "life",
+   "inicio": 14.405,
+   "dur": 0.2
+  },
+  {
+   "palabra": "jacket.",
+   "inicio": 14.605,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.594,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sinking",
+   "inicio": 15.694,
+   "dur": 0.42
+  },
+  {
+   "palabra": "ship",
+   "inicio": 16.114,
+   "dur": 0.44
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 16.554,
+   "dur": 0.34
+  },
+  {
+   "palabra": "him",
+   "inicio": 16.894,
+   "dur": 0.22
+  },
+  {
+   "palabra": "under.",
+   "inicio": 17.114,
+   "dur": 0.22
+  },
+  {
+   "palabra": "When",
+   "inicio": 18.061,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 18.221,
+   "dur": 0.12
+  },
+  {
+   "palabra": "came",
+   "inicio": 18.341,
+   "dur": 0.2
+  },
+  {
+   "palabra": "back",
+   "inicio": 18.541,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up,",
+   "inicio": 18.761,
+   "dur": 0.28
+  },
+  {
+   "palabra": "he",
+   "inicio": 19.201,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 19.321,
+   "dur": 0.16
+  },
+  {
+   "palabra": "alone",
+   "inicio": 19.481,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 19.801,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.981,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water.",
+   "inicio": 20.081,
+   "dur": 0.28
+  },
+  {
+   "palabra": "About",
+   "inicio": 21.043,
+   "dur": 0.26
+  },
+  {
+   "palabra": "two",
+   "inicio": 21.303,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hours",
+   "inicio": 21.683,
+   "dur": 0.32
+  },
+  {
+   "palabra": "later,",
+   "inicio": 22.003,
+   "dur": 0.4
+  },
+  {
+   "palabra": "he",
+   "inicio": 22.423,
+   "dur": 0.28
+  },
+  {
+   "palabra": "found",
+   "inicio": 22.703,
+   "dur": 0.28
+  },
+  {
+   "palabra": "an",
+   "inicio": 22.983,
+   "dur": 0.2
+  },
+  {
+   "palabra": "empty",
+   "inicio": 23.183,
+   "dur": 0.4
+  },
+  {
+   "palabra": "wooden",
+   "inicio": 23.583,
+   "dur": 0.36
+  },
+  {
+   "palabra": "raft,",
+   "inicio": 23.943,
+   "dur": 0.46
+  },
+  {
+   "palabra": "about",
+   "inicio": 24.723,
+   "dur": 0.24
+  },
+  {
+   "palabra": "two",
+   "inicio": 24.963,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 25.303,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.503,
+   "dur": 0.12
+  },
+  {
+   "palabra": "half",
+   "inicio": 25.623,
+   "dur": 0.26
+  },
+  {
+   "palabra": "meters",
+   "inicio": 25.883,
+   "dur": 0.22
+  },
+  {
+   "palabra": "wide.",
+   "inicio": 26.103,
+   "dur": 0.48
+  }
+ ]
+}
