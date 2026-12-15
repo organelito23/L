@@ -1,0 +1,168 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, freezing means sharp ice ripping your cells apart. So what's the worm's trick? It's all in the full video. And yes, I'm a little jealous.",
+ "lineas": [
+  {
+   "texto": "For you, freezing means sharp ice ripping your cells apart.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.911
+  },
+  {
+   "texto": "So what's the worm's trick?",
+   "parrafo": 0,
+   "t0": 4.361,
+   "dur": 1.486
+  },
+  {
+   "texto": "It's all in the full video.",
+   "parrafo": 1,
+   "t0": 6.347,
+   "dur": 1.907
+  },
+  {
+   "texto": "And yes, I'm a little jealous.",
+   "parrafo": 1,
+   "t0": 8.704,
+   "dur": 2.217
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.26
+  },
+  {
+   "palabra": "freezing",
+   "inicio": 0.68,
+   "dur": 0.36
+  },
+  {
+   "palabra": "means",
+   "inicio": 1.04,
+   "dur": 0.36
+  },
+  {
+   "palabra": "sharp",
+   "inicio": 1.4,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ice",
+   "inicio": 1.76,
+   "dur": 0.38
+  },
+  {
+   "palabra": "ripping",
+   "inicio": 2.14,
+   "dur": 0.46
+  },
+  {
+   "palabra": "your",
+   "inicio": 2.6,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cells",
+   "inicio": 2.88,
+   "dur": 0.28
+  },
+  {
+   "palabra": "apart.",
+   "inicio": 3.16,
+   "dur": 0.42
+  },
+  {
+   "palabra": "So",
+   "inicio": 4.361,
+   "dur": 0.24
+  },
+  {
+   "palabra": "what's",
+   "inicio": 4.601,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.921,
+   "dur": 0.1
+  },
+  {
+   "palabra": "worm's",
+   "inicio": 5.021,
+   "dur": 0.38
+  },
+  {
+   "palabra": "trick?",
+   "inicio": 5.401,
+   "dur": 0.2
+  },
+  {
+   "palabra": "It's",
+   "inicio": 6.347,
+   "dur": 0.28
+  },
+  {
+   "palabra": "all",
+   "inicio": 6.627,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.907,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.167,
+   "dur": 0.1
+  },
+  {
+   "palabra": "full",
+   "inicio": 7.267,
+   "dur": 0.26
+  },
+  {
+   "palabra": "video.",
+   "inicio": 7.527,
+   "dur": 0.38
+  },
+  {
+   "palabra": "And",
+   "inicio": 8.704,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yes,",
+   "inicio": 8.924,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 9.484,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.684,
+   "dur": 0.08
+  },
+  {
+   "palabra": "little",
+   "inicio": 9.764,
+   "dur": 0.2
+  },
+  {
+   "palabra": "jealous.",
+   "inicio": 9.964,
+   "dur": 0.42
+  }
+ ]
+}
