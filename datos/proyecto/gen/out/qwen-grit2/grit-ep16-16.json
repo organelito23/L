@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Yellow. So what happened next? His jump set world records. The highest jump, and the fastest fall, anyone had ever made. It stood for fifty two years. In twenty twelve, another man, Felix Baumgartner, jumped from even higher. And the voice on the radio, guiding him from the ground, was Joseph Kittinger. Let's look at the scoreboard.",
+ "lineas": [
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.807
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 1.258,
+   "dur": 1.337
+  },
+  {
+   "texto": "His jump set world records.",
+   "parrafo": 1,
+   "t0": 3.094,
+   "dur": 1.91
+  },
+  {
+   "texto": "The highest jump, and the fastest fall, anyone had ever made.",
+   "parrafo": 1,
+   "t0": 5.455,
+   "dur": 3.92
+  },
+  {
+   "texto": "It stood for fifty two years.",
+   "parrafo": 1,
+   "t0": 9.824,
+   "dur": 2.032
+  },
+  {
+   "texto": "In twenty twelve, another man, Felix Baumgartner, jumped from even higher.",
+   "parrafo": 1,
+   "t0": 12.306,
+   "dur": 4.982
+  },
+  {
+   "texto": "And the voice on the radio, guiding him from the ground, was Joseph Kittinger.",
+   "parrafo": 1,
+   "t0": 17.738,
+   "dur": 3.823
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 2,
+   "t0": 22.011,
+   "dur": 1.385
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Yellow.",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "So",
+   "inicio": 1.258,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 1.458,
+   "dur": 0.26
+  },
+  {
+   "palabra": "happened",
+   "inicio": 1.718,
+   "dur": 0.26
+  },
+  {
+   "palabra": "next?",
+   "inicio": 1.978,
+   "dur": 0.32
+  },
+  {
+   "palabra": "His",
+   "inicio": 3.094,
+   "dur": 0.18
+  },
+  {
+   "palabra": "jump",
+   "inicio": 3.274,
+   "dur": 0.32
+  },
+  {
+   "palabra": "set",
+   "inicio": 3.594,
+   "dur": 0.28
+  },
+  {
+   "palabra": "world",
+   "inicio": 3.874,
+   "dur": 0.36
+  },
+  {
+   "palabra": "records.",
+   "inicio": 4.234,
+   "dur": 0.42
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.455,
+   "dur": 0.14
+  },
+  {
+   "palabra": "highest",
+   "inicio": 5.595,
+   "dur": 0.4
+  },
+  {
+   "palabra": "jump,",
+   "inicio": 5.995,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.615,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.675,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fastest",
+   "inicio": 6.815,
+   "dur": 0.38
+  },
+  {
+   "palabra": "fall,",
+   "inicio": 7.195,
+   "dur": 0.44
+  },
+  {
+   "palabra": "anyone",
+   "inicio": 7.915,
+   "dur": 0.38
+  },
+  {
+   "palabra": "had",
+   "inicio": 8.295,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ever",
+   "inicio": 8.595,
+   "dur": 0.24
+  },
+  {
+   "palabra": "made.",
+   "inicio": 8.835,
+   "dur": 0.34
+  },
+  {
+   "palabra": "It",
+   "inicio": 9.824,
+   "dur": 0.14
+  },
+  {
+   "palabra": "stood",
+   "inicio": 9.964,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 10.224,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 10.484,
+   "dur": 0.34
+  },
+  {
+   "palabra": "two",
+   "inicio": 10.824,
+   "dur": 0.36
+  },
+  {
+   "palabra": "years.",
+   "inicio": 11.184,
+   "dur": 0.34
+  },
+  {
+   "palabra": "In",
+   "inicio": 12.306,
+   "dur": 0.14
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 12.446,
+   "dur": 0.34
+  },
+  {
+   "palabra": "twelve,",
+   "inicio": 12.786,
+   "dur": 0.44
+  },
+  {
+   "palabra": "another",
+   "inicio": 13.426,
+   "dur": 0.24
+  },
+  {
+   "palabra": "man,",
+   "inicio": 13.666,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Felix",
+   "inicio": 14.486,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Baumgartner,",
+   "inicio": 14.786,
+   "dur": 0.82
+  },
+  {
+   "palabra": "jumped",
+   "inicio": 15.846,
+   "dur": 0.24
+  },
+  {
+   "palabra": "from",
+   "inicio": 16.086,
+   "dur": 0.26
+  },
+  {
+   "palabra": "even",
+   "inicio": 16.346,
+   "dur": 0.24
+  },
+  {
+   "palabra": "higher.",
+   "inicio": 16.586,
+   "dur": 0.38
+  },
+  {
+   "palabra": "And",
+   "inicio": 17.738,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.858,
+   "dur": 0.12
+  },
+  {
+   "palabra": "voice",
+   "inicio": 17.978,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 18.238,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.418,
+   "dur": 0.1
+  },
+  {
+   "palabra": "radio,",
+   "inicio": 18.518,
+   "dur": 0.4
+  },
+  {
+   "palabra": "guiding",
+   "inicio": 19.058,
+   "dur": 0.3
+  },
+  {
+   "palabra": "him",
+   "inicio": 19.358,
+   "dur": 0.22
+  },
+  {
+   "palabra": "from",
+   "inicio": 19.578,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.718,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ground,",
+   "inicio": 19.858,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 20.278,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Joseph",
+   "inicio": 20.438,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Kittinger.",
+   "inicio": 20.858,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 22.011,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 22.292,
+   "dur": 0.14
+  },
+  {
+   "palabra": "at",
+   "inicio": 22.432,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.551,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 22.652,
+   "dur": 0.48
+  }
+ ]
+}
