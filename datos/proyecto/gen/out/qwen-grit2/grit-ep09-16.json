@@ -1,0 +1,492 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, it's four yellows, and one red. And that red was the only thing you can't control: where you are when the boat flips. For me, four greens, and one yellow. But here's the thing. Harrison Okene didn't survive because he was strong. He survived because he kept his head above the water, and never stopped waiting. And because a small bubble of air happened to be just big enough. So if you're ever trapped, stay calm, get out of the cold water, and make noise.",
+ "lineas": [
+  {
+   "texto": "For you, it's four yellows, and one red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.242
+  },
+  {
+   "texto": "And that red was the only thing you can't control: where you are when the boat flips.",
+   "parrafo": 0,
+   "t0": 3.692,
+   "dur": 4.515
+  },
+  {
+   "texto": "For me, four greens, and one yellow.",
+   "parrafo": 0,
+   "t0": 8.657,
+   "dur": 2.725
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 11.833,
+   "dur": 1.018
+  },
+  {
+   "texto": "Harrison Okene didn't survive because he was strong.",
+   "parrafo": 0,
+   "t0": 13.301,
+   "dur": 3.067
+  },
+  {
+   "texto": "He survived because he kept his head above the water, and never stopped waiting.",
+   "parrafo": 0,
+   "t0": 16.818,
+   "dur": 3.932
+  },
+  {
+   "texto": "And because a small bubble of air happened to be just big enough.",
+   "parrafo": 0,
+   "t0": 21.2,
+   "dur": 3.396
+  },
+  {
+   "texto": "So if you're ever trapped, stay calm, get out of the cold water, and make noise.",
+   "parrafo": 0,
+   "t0": 25.046,
+   "dur": 5.495
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.26,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it's",
+   "inicio": 0.92,
+   "dur": 0.28
+  },
+  {
+   "palabra": "four",
+   "inicio": 1.2,
+   "dur": 0.34
+  },
+  {
+   "palabra": "yellows,",
+   "inicio": 1.54,
+   "dur": 0.8
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.38,
+   "dur": 0.08
+  },
+  {
+   "palabra": "one",
+   "inicio": 2.46,
+   "dur": 0.28
+  },
+  {
+   "palabra": "red.",
+   "inicio": 2.74,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.692,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 3.872,
+   "dur": 0.24
+  },
+  {
+   "palabra": "red",
+   "inicio": 4.112,
+   "dur": 0.2
+  },
+  {
+   "palabra": "was",
+   "inicio": 4.312,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.532,
+   "dur": 0.18
+  },
+  {
+   "palabra": "only",
+   "inicio": 4.712,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thing",
+   "inicio": 5.032,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 5.272,
+   "dur": 0.16
+  },
+  {
+   "palabra": "can't",
+   "inicio": 5.432,
+   "dur": 0.26
+  },
+  {
+   "palabra": "control:",
+   "inicio": 5.692,
+   "dur": 0.42
+  },
+  {
+   "palabra": "where",
+   "inicio": 6.112,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 6.452,
+   "dur": 0.24
+  },
+  {
+   "palabra": "are",
+   "inicio": 6.692,
+   "dur": 0.34
+  },
+  {
+   "palabra": "when",
+   "inicio": 7.032,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.232,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boat",
+   "inicio": 7.352,
+   "dur": 0.2
+  },
+  {
+   "palabra": "flips.",
+   "inicio": 7.552,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.657,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me,",
+   "inicio": 8.877,
+   "dur": 0.2
+  },
+  {
+   "palabra": "four",
+   "inicio": 9.457,
+   "dur": 0.3
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 9.757,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.357,
+   "dur": 0.14
+  },
+  {
+   "palabra": "one",
+   "inicio": 10.497,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 10.777,
+   "dur": 0.32
+  },
+  {
+   "palabra": "But",
+   "inicio": 11.833,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 12.013,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.333,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 12.473,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Harrison",
+   "inicio": 13.301,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Okene",
+   "inicio": 13.681,
+   "dur": 0.54
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 14.221,
+   "dur": 0.38
+  },
+  {
+   "palabra": "survive",
+   "inicio": 14.601,
+   "dur": 0.32
+  },
+  {
+   "palabra": "because",
+   "inicio": 14.921,
+   "dur": 0.42
+  },
+  {
+   "palabra": "he",
+   "inicio": 15.341,
+   "dur": 0.22
+  },
+  {
+   "palabra": "was",
+   "inicio": 15.561,
+   "dur": 0.12
+  },
+  {
+   "palabra": "strong.",
+   "inicio": 15.681,
+   "dur": 0.4
+  },
+  {
+   "palabra": "He",
+   "inicio": 16.818,
+   "dur": 0.18
+  },
+  {
+   "palabra": "survived",
+   "inicio": 16.998,
+   "dur": 0.38
+  },
+  {
+   "palabra": "because",
+   "inicio": 17.378,
+   "dur": 0.4
+  },
+  {
+   "palabra": "he",
+   "inicio": 17.778,
+   "dur": 0.2
+  },
+  {
+   "palabra": "kept",
+   "inicio": 17.978,
+   "dur": 0.26
+  },
+  {
+   "palabra": "his",
+   "inicio": 18.238,
+   "dur": 0.18
+  },
+  {
+   "palabra": "head",
+   "inicio": 18.418,
+   "dur": 0.16
+  },
+  {
+   "palabra": "above",
+   "inicio": 18.578,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.798,
+   "dur": 0.2
+  },
+  {
+   "palabra": "water,",
+   "inicio": 18.998,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.478,
+   "dur": 0.06
+  },
+  {
+   "palabra": "never",
+   "inicio": 19.538,
+   "dur": 0.28
+  },
+  {
+   "palabra": "stopped",
+   "inicio": 19.818,
+   "dur": 0.3
+  },
+  {
+   "palabra": "waiting.",
+   "inicio": 20.118,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 21.2,
+   "dur": 0.16
+  },
+  {
+   "palabra": "because",
+   "inicio": 21.36,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.7,
+   "dur": 0.26
+  },
+  {
+   "palabra": "small",
+   "inicio": 21.96,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bubble",
+   "inicio": 22.22,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 22.54,
+   "dur": 0.18
+  },
+  {
+   "palabra": "air",
+   "inicio": 22.72,
+   "dur": 0.26
+  },
+  {
+   "palabra": "happened",
+   "inicio": 22.98,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 23.3,
+   "dur": 0.16
+  },
+  {
+   "palabra": "be",
+   "inicio": 23.46,
+   "dur": 0.1
+  },
+  {
+   "palabra": "just",
+   "inicio": 23.56,
+   "dur": 0.28
+  },
+  {
+   "palabra": "big",
+   "inicio": 23.84,
+   "dur": 0.26
+  },
+  {
+   "palabra": "enough.",
+   "inicio": 24.1,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So",
+   "inicio": 25.046,
+   "dur": 0.34
+  },
+  {
+   "palabra": "if",
+   "inicio": 25.386,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you're",
+   "inicio": 25.706,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ever",
+   "inicio": 25.966,
+   "dur": 0.26
+  },
+  {
+   "palabra": "trapped,",
+   "inicio": 26.226,
+   "dur": 0.52
+  },
+  {
+   "palabra": "stay",
+   "inicio": 27.166,
+   "dur": 0.2
+  },
+  {
+   "palabra": "calm,",
+   "inicio": 27.366,
+   "dur": 0.42
+  },
+  {
+   "palabra": "get",
+   "inicio": 28.086,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out",
+   "inicio": 28.206,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 28.546,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 28.686,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cold",
+   "inicio": 28.786,
+   "dur": 0.22
+  },
+  {
+   "palabra": "water,",
+   "inicio": 29.006,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 29.486,
+   "dur": 0.1
+  },
+  {
+   "palabra": "make",
+   "inicio": 29.586,
+   "dur": 0.22
+  },
+  {
+   "palabra": "noise.",
+   "inicio": 29.806,
+   "dur": 0.36
+  }
+ ]
+}
