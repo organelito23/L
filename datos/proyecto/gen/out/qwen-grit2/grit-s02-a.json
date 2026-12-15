@@ -1,0 +1,255 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A space shuttle broke apart at the edge of space. And something inside came home alive. February, two thousand three. Columbia was sixty two kilometers above Texas, at eighteen times the speed of sound. Then it broke apart. Seven astronauts were lost.",
+ "lineas": [
+  {
+   "texto": "A space shuttle broke apart at the edge of space.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.625
+  },
+  {
+   "texto": "And something inside came home alive.",
+   "parrafo": 0,
+   "t0": 3.075,
+   "dur": 2.643
+  },
+  {
+   "texto": "February, two thousand three.",
+   "parrafo": 1,
+   "t0": 6.168,
+   "dur": 2.409
+  },
+  {
+   "texto": "Columbia was sixty two kilometers above Texas, at eighteen times the speed of sound.",
+   "parrafo": 1,
+   "t0": 9.027,
+   "dur": 5.174
+  },
+  {
+   "texto": "Then it broke apart.",
+   "parrafo": 1,
+   "t0": 14.652,
+   "dur": 0.911
+  },
+  {
+   "texto": "Seven astronauts were lost.",
+   "parrafo": 1,
+   "t0": 16.013,
+   "dur": 1.968
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "space",
+   "inicio": 0.16,
+   "dur": 0.3
+  },
+  {
+   "palabra": "shuttle",
+   "inicio": 0.46,
+   "dur": 0.34
+  },
+  {
+   "palabra": "broke",
+   "inicio": 0.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "apart",
+   "inicio": 1.08,
+   "dur": 0.36
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.44,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.6,
+   "dur": 0.12
+  },
+  {
+   "palabra": "edge",
+   "inicio": 1.72,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.9,
+   "dur": 0.12
+  },
+  {
+   "palabra": "space.",
+   "inicio": 2.02,
+   "dur": 0.3
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.075,
+   "dur": 0.2
+  },
+  {
+   "palabra": "something",
+   "inicio": 3.275,
+   "dur": 0.4
+  },
+  {
+   "palabra": "inside",
+   "inicio": 3.675,
+   "dur": 0.6
+  },
+  {
+   "palabra": "came",
+   "inicio": 4.275,
+   "dur": 0.44
+  },
+  {
+   "palabra": "home",
+   "inicio": 4.715,
+   "dur": 0.3
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 5.015,
+   "dur": 0.4
+  },
+  {
+   "palabra": "February,",
+   "inicio": 6.168,
+   "dur": 0.64
+  },
+  {
+   "palabra": "two",
+   "inicio": 7.228,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 7.348,
+   "dur": 0.4
+  },
+  {
+   "palabra": "three.",
+   "inicio": 7.748,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Columbia",
+   "inicio": 9.027,
+   "dur": 0.36
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.387,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 9.727,
+   "dur": 0.3
+  },
+  {
+   "palabra": "two",
+   "inicio": 10.027,
+   "dur": 0.34
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 10.367,
+   "dur": 0.46
+  },
+  {
+   "palabra": "above",
+   "inicio": 10.827,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Texas,",
+   "inicio": 11.287,
+   "dur": 0.46
+  },
+  {
+   "palabra": "at",
+   "inicio": 12.007,
+   "dur": 0.12
+  },
+  {
+   "palabra": "eighteen",
+   "inicio": 12.127,
+   "dur": 0.44
+  },
+  {
+   "palabra": "times",
+   "inicio": 12.567,
+   "dur": 0.44
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.007,
+   "dur": 0.24
+  },
+  {
+   "palabra": "speed",
+   "inicio": 13.247,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.527,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sound.",
+   "inicio": 13.667,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Then",
+   "inicio": 14.652,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 14.812,
+   "dur": 0.06
+  },
+  {
+   "palabra": "broke",
+   "inicio": 14.872,
+   "dur": 0.2
+  },
+  {
+   "palabra": "apart.",
+   "inicio": 15.072,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Seven",
+   "inicio": 16.013,
+   "dur": 0.46
+  },
+  {
+   "palabra": "astronauts",
+   "inicio": 16.473,
+   "dur": 0.6
+  },
+  {
+   "palabra": "were",
+   "inicio": 17.073,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lost.",
+   "inicio": 17.333,
+   "dur": 0.3
+  }
+ ]
+}
