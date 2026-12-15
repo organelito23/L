@@ -1,0 +1,250 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Her plane broke apart in the sky. She fell three kilometers into the jungle. And lived. Christmas Eve, nineteen seventy one, over Peru. Lightning hits the wing, and the plane breaks apart. Juliane Koepcke, seventeen, is still strapped into her seat.",
+ "lineas": [
+  {
+   "texto": "Her plane broke apart in the sky.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.829
+  },
+  {
+   "texto": "She fell three kilometers into the jungle.",
+   "parrafo": 0,
+   "t0": 2.279,
+   "dur": 2.469
+  },
+  {
+   "texto": "And lived.",
+   "parrafo": 0,
+   "t0": 5.198,
+   "dur": 1.116
+  },
+  {
+   "texto": "Christmas Eve, nineteen seventy one, over Peru.",
+   "parrafo": 1,
+   "t0": 6.763,
+   "dur": 3.767
+  },
+  {
+   "texto": "Lightning hits the wing, and the plane breaks apart.",
+   "parrafo": 1,
+   "t0": 10.98,
+   "dur": 2.772
+  },
+  {
+   "texto": "Juliane Koepcke, seventeen, is still strapped into her seat.",
+   "parrafo": 1,
+   "t0": 14.202,
+   "dur": 3.624
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Her",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "plane",
+   "inicio": 0.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "broke",
+   "inicio": 0.44,
+   "dur": 0.22
+  },
+  {
+   "palabra": "apart",
+   "inicio": 0.66,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 0.98,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.16,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sky.",
+   "inicio": 1.26,
+   "dur": 0.2
+  },
+  {
+   "palabra": "She",
+   "inicio": 2.279,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fell",
+   "inicio": 2.519,
+   "dur": 0.3
+  },
+  {
+   "palabra": "three",
+   "inicio": 2.819,
+   "dur": 0.4
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 3.219,
+   "dur": 0.52
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.739,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.099,
+   "dur": 0.12
+  },
+  {
+   "palabra": "jungle.",
+   "inicio": 4.219,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 5.198,
+   "dur": 0.32
+  },
+  {
+   "palabra": "lived.",
+   "inicio": 5.518,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Christmas",
+   "inicio": 6.763,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Eve,",
+   "inicio": 7.103,
+   "dur": 0.52
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 7.883,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 8.163,
+   "dur": 0.58
+  },
+  {
+   "palabra": "one,",
+   "inicio": 8.743,
+   "dur": 0.44
+  },
+  {
+   "palabra": "over",
+   "inicio": 9.683,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Peru.",
+   "inicio": 9.883,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Lightning",
+   "inicio": 10.98,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hits",
+   "inicio": 11.34,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.68,
+   "dur": 0.22
+  },
+  {
+   "palabra": "wing,",
+   "inicio": 11.9,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.32,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "plane",
+   "inicio": 12.5,
+   "dur": 0.32
+  },
+  {
+   "palabra": "breaks",
+   "inicio": 12.82,
+   "dur": 0.32
+  },
+  {
+   "palabra": "apart.",
+   "inicio": 13.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Juliane",
+   "inicio": 14.202,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Koepcke,",
+   "inicio": 14.742,
+   "dur": 0.54
+  },
+  {
+   "palabra": "seventeen,",
+   "inicio": 15.402,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.182,
+   "dur": 0.12
+  },
+  {
+   "palabra": "still",
+   "inicio": 16.302,
+   "dur": 0.24
+  },
+  {
+   "palabra": "strapped",
+   "inicio": 16.542,
+   "dur": 0.44
+  },
+  {
+   "palabra": "into",
+   "inicio": 16.982,
+   "dur": 0.18
+  },
+  {
+   "palabra": "her",
+   "inicio": 17.162,
+   "dur": 0.16
+  },
+  {
+   "palabra": "seat.",
+   "inicio": 17.322,
+   "dur": 0.28
+  }
+ ]
+}
