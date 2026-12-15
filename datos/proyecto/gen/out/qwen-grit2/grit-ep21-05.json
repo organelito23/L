@@ -1,0 +1,357 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage one. The blast. On January twenty sixth, a little after four in the afternoon, a bomb exploded in the baggage compartment. Investigators believed it was hidden inside a briefcase. At ten thousand one hundred and sixty meters, the plane broke into pieces. Twenty seven people died. Vesna was the only one who survived. She doesn't remember any of it.",
+ "lineas": [
+  {
+   "texto": "Stage one.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.869
+  },
+  {
+   "texto": "The blast.",
+   "parrafo": 0,
+   "t0": 1.319,
+   "dur": 0.853
+  },
+  {
+   "texto": "On January twenty sixth, a little after four in the afternoon, a bomb exploded in the baggage compartment.",
+   "parrafo": 0,
+   "t0": 2.621,
+   "dur": 6.092
+  },
+  {
+   "texto": "Investigators believed it was hidden inside a briefcase.",
+   "parrafo": 0,
+   "t0": 9.163,
+   "dur": 3.256
+  },
+  {
+   "texto": "At ten thousand one hundred and sixty meters, the plane broke into pieces.",
+   "parrafo": 0,
+   "t0": 12.868,
+   "dur": 4.474
+  },
+  {
+   "texto": "Twenty seven people died.",
+   "parrafo": 0,
+   "t0": 17.792,
+   "dur": 1.746
+  },
+  {
+   "texto": "Vesna was the only one who survived.",
+   "parrafo": 0,
+   "t0": 19.988,
+   "dur": 2.46
+  },
+  {
+   "texto": "She doesn't remember any of it.",
+   "parrafo": 0,
+   "t0": 22.898,
+   "dur": 1.976
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 0.3,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.319,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blast.",
+   "inicio": 1.459,
+   "dur": 0.34
+  },
+  {
+   "palabra": "On",
+   "inicio": 2.621,
+   "dur": 0.18
+  },
+  {
+   "palabra": "January",
+   "inicio": 2.801,
+   "dur": 0.42
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 3.221,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sixth,",
+   "inicio": 3.601,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.261,
+   "dur": 0.06
+  },
+  {
+   "palabra": "little",
+   "inicio": 4.281,
+   "dur": 0.16
+  },
+  {
+   "palabra": "after",
+   "inicio": 4.441,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four",
+   "inicio": 4.741,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.101,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.261,
+   "dur": 0.1
+  },
+  {
+   "palabra": "afternoon,",
+   "inicio": 5.361,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.281,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bomb",
+   "inicio": 6.401,
+   "dur": 0.26
+  },
+  {
+   "palabra": "exploded",
+   "inicio": 6.661,
+   "dur": 0.62
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.281,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.501,
+   "dur": 0.08
+  },
+  {
+   "palabra": "baggage",
+   "inicio": 7.581,
+   "dur": 0.3
+  },
+  {
+   "palabra": "compartment.",
+   "inicio": 7.881,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Investigators",
+   "inicio": 9.163,
+   "dur": 0.8
+  },
+  {
+   "palabra": "believed",
+   "inicio": 9.963,
+   "dur": 0.36
+  },
+  {
+   "palabra": "it",
+   "inicio": 10.323,
+   "dur": 0.26
+  },
+  {
+   "palabra": "was",
+   "inicio": 10.583,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hidden",
+   "inicio": 10.723,
+   "dur": 0.26
+  },
+  {
+   "palabra": "inside",
+   "inicio": 10.983,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.523,
+   "dur": 0.16
+  },
+  {
+   "palabra": "briefcase.",
+   "inicio": 11.683,
+   "dur": 0.5
+  },
+  {
+   "palabra": "At",
+   "inicio": 12.868,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ten",
+   "inicio": 13.068,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 13.368,
+   "dur": 0.44
+  },
+  {
+   "palabra": "one",
+   "inicio": 13.808,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 14.108,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.408,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 14.588,
+   "dur": 0.26
+  },
+  {
+   "palabra": "meters,",
+   "inicio": 14.848,
+   "dur": 0.48
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.708,
+   "dur": 0.1
+  },
+  {
+   "palabra": "plane",
+   "inicio": 15.808,
+   "dur": 0.28
+  },
+  {
+   "palabra": "broke",
+   "inicio": 16.088,
+   "dur": 0.28
+  },
+  {
+   "palabra": "into",
+   "inicio": 16.368,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pieces.",
+   "inicio": 16.588,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Twenty",
+   "inicio": 17.792,
+   "dur": 0.26
+  },
+  {
+   "palabra": "seven",
+   "inicio": 18.052,
+   "dur": 0.38
+  },
+  {
+   "palabra": "people",
+   "inicio": 18.432,
+   "dur": 0.38
+  },
+  {
+   "palabra": "died.",
+   "inicio": 18.812,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Vesna",
+   "inicio": 19.988,
+   "dur": 0.42
+  },
+  {
+   "palabra": "was",
+   "inicio": 20.408,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.608,
+   "dur": 0.14
+  },
+  {
+   "palabra": "only",
+   "inicio": 20.748,
+   "dur": 0.34
+  },
+  {
+   "palabra": "one",
+   "inicio": 21.088,
+   "dur": 0.32
+  },
+  {
+   "palabra": "who",
+   "inicio": 21.408,
+   "dur": 0.16
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 21.568,
+   "dur": 0.36
+  },
+  {
+   "palabra": "She",
+   "inicio": 22.898,
+   "dur": 0.2
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 23.098,
+   "dur": 0.36
+  },
+  {
+   "palabra": "remember",
+   "inicio": 23.458,
+   "dur": 0.32
+  },
+  {
+   "palabra": "any",
+   "inicio": 23.778,
+   "dur": 0.42
+  },
+  {
+   "palabra": "of",
+   "inicio": 24.198,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it.",
+   "inicio": 24.458,
+   "dur": 0.16
+  }
+ ]
+}
