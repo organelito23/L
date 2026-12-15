@@ -1,0 +1,277 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Out in the street, nobody had a chance. For me? Here's a surprise. Scientists heated dried out tardigrades. After an hour at about eighty three degrees, half of them were dead. This cloud was hundreds of degrees. Even curled up, I'd be cooked. Red.",
+ "lineas": [
+  {
+   "texto": "Out in the street, nobody had a chance.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.303
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 2.753,
+   "dur": 0.677
+  },
+  {
+   "texto": "Here's a surprise.",
+   "parrafo": 0,
+   "t0": 3.93,
+   "dur": 1.355
+  },
+  {
+   "texto": "Scientists heated dried out tardigrades.",
+   "parrafo": 0,
+   "t0": 5.735,
+   "dur": 2.534
+  },
+  {
+   "texto": "After an hour at about eighty three degrees, half of them were dead.",
+   "parrafo": 0,
+   "t0": 8.719,
+   "dur": 3.983
+  },
+  {
+   "texto": "This cloud was hundreds of degrees.",
+   "parrafo": 0,
+   "t0": 13.152,
+   "dur": 2.22
+  },
+  {
+   "texto": "Even curled up, I'd be cooked.",
+   "parrafo": 0,
+   "t0": 15.823,
+   "dur": 2.334
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 18.607,
+   "dur": 0.912
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Out",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 0.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.38,
+   "dur": 0.1
+  },
+  {
+   "palabra": "street,",
+   "inicio": 0.48,
+   "dur": 0.3
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 1.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "had",
+   "inicio": 1.26,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "chance.",
+   "inicio": 1.64,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.753,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 2.953,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Here's",
+   "inicio": 3.93,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.31,
+   "dur": 0.1
+  },
+  {
+   "palabra": "surprise.",
+   "inicio": 4.41,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 5.735,
+   "dur": 0.52
+  },
+  {
+   "palabra": "heated",
+   "inicio": 6.255,
+   "dur": 0.56
+  },
+  {
+   "palabra": "dried",
+   "inicio": 6.815,
+   "dur": 0.38
+  },
+  {
+   "palabra": "out",
+   "inicio": 7.195,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tardigrades.",
+   "inicio": 7.435,
+   "dur": 0.64
+  },
+  {
+   "palabra": "After",
+   "inicio": 8.719,
+   "dur": 0.32
+  },
+  {
+   "palabra": "an",
+   "inicio": 9.039,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hour",
+   "inicio": 9.259,
+   "dur": 0.26
+  },
+  {
+   "palabra": "at",
+   "inicio": 9.519,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 9.779,
+   "dur": 0.18
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 9.959,
+   "dur": 0.32
+  },
+  {
+   "palabra": "three",
+   "inicio": 10.279,
+   "dur": 0.32
+  },
+  {
+   "palabra": "degrees,",
+   "inicio": 10.599,
+   "dur": 0.44
+  },
+  {
+   "palabra": "half",
+   "inicio": 11.399,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.599,
+   "dur": 0.18
+  },
+  {
+   "palabra": "them",
+   "inicio": 11.779,
+   "dur": 0.18
+  },
+  {
+   "palabra": "were",
+   "inicio": 11.959,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dead.",
+   "inicio": 12.119,
+   "dur": 0.32
+  },
+  {
+   "palabra": "This",
+   "inicio": 13.152,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cloud",
+   "inicio": 13.332,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 13.632,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hundreds",
+   "inicio": 13.852,
+   "dur": 0.48
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.332,
+   "dur": 0.24
+  },
+  {
+   "palabra": "degrees.",
+   "inicio": 14.572,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Even",
+   "inicio": 15.823,
+   "dur": 0.28
+  },
+  {
+   "palabra": "curled",
+   "inicio": 16.103,
+   "dur": 0.52
+  },
+  {
+   "palabra": "up,",
+   "inicio": 16.623,
+   "dur": 0.22
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 17.123,
+   "dur": 0.24
+  },
+  {
+   "palabra": "be",
+   "inicio": 17.363,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cooked.",
+   "inicio": 17.463,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 18.652,
+   "dur": 0.41
+  }
+ ]
+}
