@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "They try to swim after the boat, and they wear themselves out. John didn't. He watched the lights go, and he told himself one thing. Don't panic. For you, the fall is yellow. Alone in the dark with no life jacket. But you're still breathing. For me?",
+ "lineas": [
+  {
+   "texto": "They try to swim after the boat, and they wear themselves out.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.082
+  },
+  {
+   "texto": "John didn't.",
+   "parrafo": 0,
+   "t0": 3.532,
+   "dur": 1.019
+  },
+  {
+   "texto": "He watched the lights go, and he told himself one thing.",
+   "parrafo": 0,
+   "t0": 5.001,
+   "dur": 3.055
+  },
+  {
+   "texto": "Don't panic.",
+   "parrafo": 0,
+   "t0": 8.506,
+   "dur": 0.781
+  },
+  {
+   "texto": "For you, the fall is yellow.",
+   "parrafo": 0,
+   "t0": 9.737,
+   "dur": 1.877
+  },
+  {
+   "texto": "Alone in the dark with no life jacket.",
+   "parrafo": 0,
+   "t0": 12.064,
+   "dur": 2.18
+  },
+  {
+   "texto": "But you're still breathing.",
+   "parrafo": 0,
+   "t0": 14.694,
+   "dur": 1.573
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 16.716,
+   "dur": 0.708
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "They",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "try",
+   "inicio": 0.14,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.36,
+   "dur": 0.14
+  },
+  {
+   "palabra": "swim",
+   "inicio": 0.5,
+   "dur": 0.24
+  },
+  {
+   "palabra": "after",
+   "inicio": 0.74,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.02,
+   "dur": 0.16
+  },
+  {
+   "palabra": "boat,",
+   "inicio": 1.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.58,
+   "dur": 0.08
+  },
+  {
+   "palabra": "they",
+   "inicio": 1.66,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wear",
+   "inicio": 1.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "themselves",
+   "inicio": 2.04,
+   "dur": 0.4
+  },
+  {
+   "palabra": "out.",
+   "inicio": 2.44,
+   "dur": 0.42
+  },
+  {
+   "palabra": "John",
+   "inicio": 3.532,
+   "dur": 0.32
+  },
+  {
+   "palabra": "didn't.",
+   "inicio": 3.852,
+   "dur": 0.58
+  },
+  {
+   "palabra": "He",
+   "inicio": 5.001,
+   "dur": 0.16
+  },
+  {
+   "palabra": "watched",
+   "inicio": 5.161,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.521,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lights",
+   "inicio": 5.721,
+   "dur": 0.24
+  },
+  {
+   "palabra": "go,",
+   "inicio": 5.961,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.501,
+   "dur": 0.1
+  },
+  {
+   "palabra": "he",
+   "inicio": 6.601,
+   "dur": 0.08
+  },
+  {
+   "palabra": "told",
+   "inicio": 6.681,
+   "dur": 0.2
+  },
+  {
+   "palabra": "himself",
+   "inicio": 6.881,
+   "dur": 0.36
+  },
+  {
+   "palabra": "one",
+   "inicio": 7.241,
+   "dur": 0.34
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 7.581,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Don't",
+   "inicio": 8.506,
+   "dur": 0.26
+  },
+  {
+   "palabra": "panic.",
+   "inicio": 8.766,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.737,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 9.917,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.237,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fall",
+   "inicio": 10.337,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 10.677,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 10.857,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Alone",
+   "inicio": 12.064,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.364,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.584,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dark",
+   "inicio": 12.684,
+   "dur": 0.28
+  },
+  {
+   "palabra": "with",
+   "inicio": 12.964,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.184,
+   "dur": 0.26
+  },
+  {
+   "palabra": "life",
+   "inicio": 13.444,
+   "dur": 0.24
+  },
+  {
+   "palabra": "jacket.",
+   "inicio": 13.684,
+   "dur": 0.36
+  },
+  {
+   "palabra": "But",
+   "inicio": 14.694,
+   "dur": 0.14
+  },
+  {
+   "palabra": "you're",
+   "inicio": 14.834,
+   "dur": 0.18
+  },
+  {
+   "palabra": "still",
+   "inicio": 15.014,
+   "dur": 0.22
+  },
+  {
+   "palabra": "breathing.",
+   "inicio": 15.234,
+   "dur": 0.5
+  },
+  {
+   "palabra": "For",
+   "inicio": 16.716,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 16.896,
+   "dur": 0.26
+  }
+ ]
+}
