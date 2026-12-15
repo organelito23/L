@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Green. Stage two. The wind. A flight attendant named Nigel ran into the cockpit, and grabbed the captain around the waist. Outside, the captain's body was bent back over the top of the plane. The wind had ripped his shirt off. Nigel later said they were falling at nearly six hundred and fifty kilometers an hour. His face was hitting the side of the plane.",
+ "lineas": [
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 1.179,
+   "dur": 0.795
+  },
+  {
+   "texto": "The wind.",
+   "parrafo": 1,
+   "t0": 2.424,
+   "dur": 0.617
+  },
+  {
+   "texto": "A flight attendant named Nigel ran into the cockpit, and grabbed the captain around the waist.",
+   "parrafo": 1,
+   "t0": 3.492,
+   "dur": 4.77
+  },
+  {
+   "texto": "Outside, the captain's body was bent back over the top of the plane.",
+   "parrafo": 1,
+   "t0": 8.712,
+   "dur": 3.8
+  },
+  {
+   "texto": "The wind had ripped his shirt off.",
+   "parrafo": 1,
+   "t0": 12.962,
+   "dur": 2.124
+  },
+  {
+   "texto": "Nigel later said they were falling at nearly six hundred and fifty kilometers an hour.",
+   "parrafo": 1,
+   "t0": 15.536,
+   "dur": 5.701
+  },
+  {
+   "texto": "His face was hitting the side of the plane.",
+   "parrafo": 1,
+   "t0": 21.687,
+   "dur": 1.961
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Green.",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 1.179,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 1.499,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.424,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wind.",
+   "inicio": 2.564,
+   "dur": 0.2
+  },
+  {
+   "palabra": "A",
+   "inicio": 3.492,
+   "dur": 0.1
+  },
+  {
+   "palabra": "flight",
+   "inicio": 3.592,
+   "dur": 0.26
+  },
+  {
+   "palabra": "attendant",
+   "inicio": 3.852,
+   "dur": 0.38
+  },
+  {
+   "palabra": "named",
+   "inicio": 4.232,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Nigel",
+   "inicio": 4.552,
+   "dur": 0.56
+  },
+  {
+   "palabra": "ran",
+   "inicio": 5.112,
+   "dur": 0.24
+  },
+  {
+   "palabra": "into",
+   "inicio": 5.352,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.592,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cockpit,",
+   "inicio": 5.712,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.472,
+   "dur": 0.06
+  },
+  {
+   "palabra": "grabbed",
+   "inicio": 6.532,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.832,
+   "dur": 0.14
+  },
+  {
+   "palabra": "captain",
+   "inicio": 6.972,
+   "dur": 0.34
+  },
+  {
+   "palabra": "around",
+   "inicio": 7.312,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.612,
+   "dur": 0.16
+  },
+  {
+   "palabra": "waist.",
+   "inicio": 7.772,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Outside,",
+   "inicio": 8.712,
+   "dur": 0.5
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.372,
+   "dur": 0.1
+  },
+  {
+   "palabra": "captain's",
+   "inicio": 9.472,
+   "dur": 0.48
+  },
+  {
+   "palabra": "body",
+   "inicio": 9.952,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 10.232,
+   "dur": 0.22
+  },
+  {
+   "palabra": "bent",
+   "inicio": 10.452,
+   "dur": 0.26
+  },
+  {
+   "palabra": "back",
+   "inicio": 10.712,
+   "dur": 0.36
+  },
+  {
+   "palabra": "over",
+   "inicio": 11.072,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.332,
+   "dur": 0.16
+  },
+  {
+   "palabra": "top",
+   "inicio": 11.492,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.732,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.852,
+   "dur": 0.1
+  },
+  {
+   "palabra": "plane.",
+   "inicio": 11.952,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.962,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wind",
+   "inicio": 13.102,
+   "dur": 0.36
+  },
+  {
+   "palabra": "had",
+   "inicio": 13.462,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ripped",
+   "inicio": 13.722,
+   "dur": 0.3
+  },
+  {
+   "palabra": "his",
+   "inicio": 14.022,
+   "dur": 0.22
+  },
+  {
+   "palabra": "shirt",
+   "inicio": 14.242,
+   "dur": 0.3
+  },
+  {
+   "palabra": "off.",
+   "inicio": 14.542,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Nigel",
+   "inicio": 16.876,
+   "dur": 0.54
+  },
+  {
+   "palabra": "later",
+   "inicio": 17.416,
+   "dur": 0.14
+  },
+  {
+   "palabra": "said",
+   "inicio": 17.556,
+   "dur": 0.28
+  },
+  {
+   "palabra": "they",
+   "inicio": 17.836,
+   "dur": 0.16
+  },
+  {
+   "palabra": "were",
+   "inicio": 17.996,
+   "dur": 0.14
+  },
+  {
+   "palabra": "falling",
+   "inicio": 18.136,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 18.436,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 18.636,
+   "dur": 0.26
+  },
+  {
+   "palabra": "six",
+   "inicio": 18.896,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 19.296,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.596,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 19.756,
+   "dur": 0.22
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 19.976,
+   "dur": 0.5
+  },
+  {
+   "palabra": "an",
+   "inicio": 20.476,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 20.776,
+   "dur": 0.22
+  },
+  {
+   "palabra": "His",
+   "inicio": 21.687,
+   "dur": 0.14
+  },
+  {
+   "palabra": "face",
+   "inicio": 21.827,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 22.127,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hitting",
+   "inicio": 22.347,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.507,
+   "dur": 0.22
+  },
+  {
+   "palabra": "side",
+   "inicio": 22.727,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 22.907,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.027,
+   "dur": 0.1
+  },
+  {
+   "palabra": "plane.",
+   "inicio": 23.127,
+   "dur": 0.22
+  }
+ ]
+}
