@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "May twentieth, nineteen ninety nine. Northern Norway. A young doctor is skiing down a steep mountain, after work, with two friends. She loses control, and falls head first onto a frozen stream. The ice breaks. Only her skis and her feet are left sticking out. Her body would get colder than any doctor thought a person could survive. Hi.",
+ "lineas": [
+  {
+   "texto": "May twentieth, nineteen ninety nine.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.282
+  },
+  {
+   "texto": "Northern Norway.",
+   "parrafo": 0,
+   "t0": 2.732,
+   "dur": 1.346
+  },
+  {
+   "texto": "A young doctor is skiing down a steep mountain, after work, with two friends.",
+   "parrafo": 0,
+   "t0": 4.528,
+   "dur": 4.526
+  },
+  {
+   "texto": "She loses control, and falls head first onto a frozen stream.",
+   "parrafo": 0,
+   "t0": 9.504,
+   "dur": 4.022
+  },
+  {
+   "texto": "The ice breaks.",
+   "parrafo": 0,
+   "t0": 13.976,
+   "dur": 1.126
+  },
+  {
+   "texto": "Only her skis and her feet are left sticking out.",
+   "parrafo": 0,
+   "t0": 15.552,
+   "dur": 2.432
+  },
+  {
+   "texto": "Her body would get colder than any doctor thought a person could survive.",
+   "parrafo": 0,
+   "t0": 18.434,
+   "dur": 4.008
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 22.891,
+   "dur": 0.608
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "May",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "twentieth,",
+   "inicio": 0.18,
+   "dur": 0.62
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 1.02,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ninety",
+   "inicio": 1.3,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nine.",
+   "inicio": 1.64,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Northern",
+   "inicio": 2.732,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Norway.",
+   "inicio": 3.132,
+   "dur": 0.54
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.528,
+   "dur": 0.14
+  },
+  {
+   "palabra": "young",
+   "inicio": 4.668,
+   "dur": 0.3
+  },
+  {
+   "palabra": "doctor",
+   "inicio": 4.968,
+   "dur": 0.42
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.388,
+   "dur": 0.3
+  },
+  {
+   "palabra": "skiing",
+   "inicio": 5.688,
+   "dur": 0.26
+  },
+  {
+   "palabra": "down",
+   "inicio": 5.948,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.288,
+   "dur": 0.18
+  },
+  {
+   "palabra": "steep",
+   "inicio": 6.468,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mountain,",
+   "inicio": 6.708,
+   "dur": 0.38
+  },
+  {
+   "palabra": "after",
+   "inicio": 7.188,
+   "dur": 0.24
+  },
+  {
+   "palabra": "work,",
+   "inicio": 7.428,
+   "dur": 0.36
+  },
+  {
+   "palabra": "with",
+   "inicio": 7.948,
+   "dur": 0.14
+  },
+  {
+   "palabra": "two",
+   "inicio": 8.088,
+   "dur": 0.22
+  },
+  {
+   "palabra": "friends.",
+   "inicio": 8.308,
+   "dur": 0.38
+  },
+  {
+   "palabra": "She",
+   "inicio": 9.504,
+   "dur": 0.22
+  },
+  {
+   "palabra": "loses",
+   "inicio": 9.724,
+   "dur": 0.38
+  },
+  {
+   "palabra": "control,",
+   "inicio": 10.104,
+   "dur": 0.5
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.844,
+   "dur": 0.06
+  },
+  {
+   "palabra": "falls",
+   "inicio": 10.904,
+   "dur": 0.32
+  },
+  {
+   "palabra": "head",
+   "inicio": 11.224,
+   "dur": 0.36
+  },
+  {
+   "palabra": "first",
+   "inicio": 11.584,
+   "dur": 0.32
+  },
+  {
+   "palabra": "onto",
+   "inicio": 11.904,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.224,
+   "dur": 0.22
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 12.444,
+   "dur": 0.34
+  },
+  {
+   "palabra": "stream.",
+   "inicio": 12.784,
+   "dur": 0.44
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.976,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ice",
+   "inicio": 14.096,
+   "dur": 0.28
+  },
+  {
+   "palabra": "breaks.",
+   "inicio": 14.376,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Only",
+   "inicio": 15.552,
+   "dur": 0.24
+  },
+  {
+   "palabra": "her",
+   "inicio": 15.792,
+   "dur": 0.2
+  },
+  {
+   "palabra": "skis",
+   "inicio": 15.992,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.392,
+   "dur": 0.1
+  },
+  {
+   "palabra": "her",
+   "inicio": 16.492,
+   "dur": 0.14
+  },
+  {
+   "palabra": "feet",
+   "inicio": 16.632,
+   "dur": 0.22
+  },
+  {
+   "palabra": "are",
+   "inicio": 16.852,
+   "dur": 0.18
+  },
+  {
+   "palabra": "left",
+   "inicio": 17.032,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sticking",
+   "inicio": 17.252,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out.",
+   "inicio": 17.552,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Her",
+   "inicio": 18.434,
+   "dur": 0.18
+  },
+  {
+   "palabra": "body",
+   "inicio": 18.614,
+   "dur": 0.4
+  },
+  {
+   "palabra": "would",
+   "inicio": 19.014,
+   "dur": 0.22
+  },
+  {
+   "palabra": "get",
+   "inicio": 19.234,
+   "dur": 0.18
+  },
+  {
+   "palabra": "colder",
+   "inicio": 19.414,
+   "dur": 0.38
+  },
+  {
+   "palabra": "than",
+   "inicio": 19.794,
+   "dur": 0.26
+  },
+  {
+   "palabra": "any",
+   "inicio": 20.054,
+   "dur": 0.36
+  },
+  {
+   "palabra": "doctor",
+   "inicio": 20.414,
+   "dur": 0.34
+  },
+  {
+   "palabra": "thought",
+   "inicio": 20.754,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.094,
+   "dur": 0.16
+  },
+  {
+   "palabra": "person",
+   "inicio": 21.254,
+   "dur": 0.3
+  },
+  {
+   "palabra": "could",
+   "inicio": 21.554,
+   "dur": 0.22
+  },
+  {
+   "palabra": "survive.",
+   "inicio": 21.774,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 22.891,
+   "dur": 0.32
+  }
+ ]
+}
