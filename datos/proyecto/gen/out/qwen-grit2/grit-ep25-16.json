@@ -1,0 +1,317 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A waterfall? Green. Stage five. The deep water. At the bottom of the falls, the river is about as deep as the falls are tall. The water churns and swirls, and it can pull things under. This is where the life jacket matters most. It pulled Roger back up to the surface.",
+ "lineas": [
+  {
+   "texto": "A waterfall?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.957
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 1.457,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 2.609,
+   "dur": 0.905
+  },
+  {
+   "texto": "The deep water.",
+   "parrafo": 1,
+   "t0": 3.963,
+   "dur": 1.004
+  },
+  {
+   "texto": "At the bottom of the falls, the river is about as deep as the falls are tall.",
+   "parrafo": 1,
+   "t0": 5.418,
+   "dur": 4.352
+  },
+  {
+   "texto": "The water churns and swirls, and it can pull things under.",
+   "parrafo": 1,
+   "t0": 10.219,
+   "dur": 3.138
+  },
+  {
+   "texto": "This is where the life jacket matters most.",
+   "parrafo": 1,
+   "t0": 13.807,
+   "dur": 2.397
+  },
+  {
+   "texto": "It pulled Roger back up to the surface.",
+   "parrafo": 1,
+   "t0": 16.654,
+   "dur": 2.057
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "waterfall?",
+   "inicio": 0.14,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 1.457,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 2.609,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five.",
+   "inicio": 2.929,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.963,
+   "dur": 0.12
+  },
+  {
+   "palabra": "deep",
+   "inicio": 4.083,
+   "dur": 0.22
+  },
+  {
+   "palabra": "water.",
+   "inicio": 4.303,
+   "dur": 0.34
+  },
+  {
+   "palabra": "At",
+   "inicio": 5.418,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.578,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bottom",
+   "inicio": 5.718,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.978,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.158,
+   "dur": 0.1
+  },
+  {
+   "palabra": "falls,",
+   "inicio": 6.258,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.978,
+   "dur": 0.14
+  },
+  {
+   "palabra": "river",
+   "inicio": 7.118,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 7.378,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 7.638,
+   "dur": 0.2
+  },
+  {
+   "palabra": "as",
+   "inicio": 7.838,
+   "dur": 0.22
+  },
+  {
+   "palabra": "deep",
+   "inicio": 8.058,
+   "dur": 0.22
+  },
+  {
+   "palabra": "as",
+   "inicio": 8.278,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.478,
+   "dur": 0.14
+  },
+  {
+   "palabra": "falls",
+   "inicio": 8.618,
+   "dur": 0.32
+  },
+  {
+   "palabra": "are",
+   "inicio": 8.938,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tall.",
+   "inicio": 9.118,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.219,
+   "dur": 0.12
+  },
+  {
+   "palabra": "water",
+   "inicio": 10.339,
+   "dur": 0.32
+  },
+  {
+   "palabra": "churns",
+   "inicio": 10.659,
+   "dur": 0.6
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.259,
+   "dur": 0.12
+  },
+  {
+   "palabra": "swirls,",
+   "inicio": 11.379,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.059,
+   "dur": 0.1
+  },
+  {
+   "palabra": "it",
+   "inicio": 12.159,
+   "dur": 0.1
+  },
+  {
+   "palabra": "can",
+   "inicio": 12.259,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pull",
+   "inicio": 12.359,
+   "dur": 0.22
+  },
+  {
+   "palabra": "things",
+   "inicio": 12.579,
+   "dur": 0.24
+  },
+  {
+   "palabra": "under.",
+   "inicio": 12.819,
+   "dur": 0.28
+  },
+  {
+   "palabra": "This",
+   "inicio": 13.807,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.027,
+   "dur": 0.16
+  },
+  {
+   "palabra": "where",
+   "inicio": 14.187,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.347,
+   "dur": 0.14
+  },
+  {
+   "palabra": "life",
+   "inicio": 14.487,
+   "dur": 0.24
+  },
+  {
+   "palabra": "jacket",
+   "inicio": 14.727,
+   "dur": 0.32
+  },
+  {
+   "palabra": "matters",
+   "inicio": 15.047,
+   "dur": 0.42
+  },
+  {
+   "palabra": "most.",
+   "inicio": 15.467,
+   "dur": 0.38
+  },
+  {
+   "palabra": "It",
+   "inicio": 16.654,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 16.794,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Roger",
+   "inicio": 17.054,
+   "dur": 0.34
+  },
+  {
+   "palabra": "back",
+   "inicio": 17.394,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 17.654,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.834,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.974,
+   "dur": 0.1
+  },
+  {
+   "palabra": "surface.",
+   "inicio": 18.074,
+   "dur": 0.28
+  }
+ ]
+}
