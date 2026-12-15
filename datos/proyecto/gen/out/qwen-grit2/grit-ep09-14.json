@@ -1,0 +1,417 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Nobody would come looking for something this small. I'd have to wait for a fish, or a current. Yellow. So what happened next? Coming up was only half of it. Harrison spent about sixty more hours inside a decompression chamber, while his body slowly got rid of the extra gas. The salt water had taken the skin off his tongue. And for a long time after, he had nightmares about the sea.",
+ "lineas": [
+  {
+   "texto": "Nobody would come looking for something this small.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.844
+  },
+  {
+   "texto": "I'd have to wait for a fish, or a current.",
+   "parrafo": 0,
+   "t0": 3.294,
+   "dur": 2.621
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 6.365,
+   "dur": 0.788
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 7.602,
+   "dur": 1.208
+  },
+  {
+   "texto": "Coming up was only half of it.",
+   "parrafo": 1,
+   "t0": 9.31,
+   "dur": 1.803
+  },
+  {
+   "texto": "Harrison spent about sixty more hours inside a decompression chamber, while his body slowly got rid of the extra gas.",
+   "parrafo": 1,
+   "t0": 11.564,
+   "dur": 6.357
+  },
+  {
+   "texto": "The salt water had taken the skin off his tongue.",
+   "parrafo": 1,
+   "t0": 18.37,
+   "dur": 3.022
+  },
+  {
+   "texto": "And for a long time after, he had nightmares about the sea.",
+   "parrafo": 1,
+   "t0": 21.843,
+   "dur": 3.444
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Nobody",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "would",
+   "inicio": 0.4,
+   "dur": 0.26
+  },
+  {
+   "palabra": "come",
+   "inicio": 0.66,
+   "dur": 0.22
+  },
+  {
+   "palabra": "looking",
+   "inicio": 0.88,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.14,
+   "dur": 0.24
+  },
+  {
+   "palabra": "something",
+   "inicio": 1.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "this",
+   "inicio": 1.68,
+   "dur": 0.34
+  },
+  {
+   "palabra": "small.",
+   "inicio": 2.02,
+   "dur": 0.48
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 3.294,
+   "dur": 0.22
+  },
+  {
+   "palabra": "have",
+   "inicio": 3.514,
+   "dur": 0.14
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.654,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wait",
+   "inicio": 3.814,
+   "dur": 0.18
+  },
+  {
+   "palabra": "for",
+   "inicio": 3.994,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.194,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fish,",
+   "inicio": 4.314,
+   "dur": 0.44
+  },
+  {
+   "palabra": "or",
+   "inicio": 5.014,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.154,
+   "dur": 0.14
+  },
+  {
+   "palabra": "current.",
+   "inicio": 5.294,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 6.365,
+   "dur": 0.36
+  },
+  {
+   "palabra": "So",
+   "inicio": 7.602,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 7.802,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happened",
+   "inicio": 7.982,
+   "dur": 0.22
+  },
+  {
+   "palabra": "next?",
+   "inicio": 8.202,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Coming",
+   "inicio": 9.31,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up",
+   "inicio": 9.61,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.89,
+   "dur": 0.18
+  },
+  {
+   "palabra": "only",
+   "inicio": 10.07,
+   "dur": 0.22
+  },
+  {
+   "palabra": "half",
+   "inicio": 10.29,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.63,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it.",
+   "inicio": 10.85,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Harrison",
+   "inicio": 11.564,
+   "dur": 0.3
+  },
+  {
+   "palabra": "spent",
+   "inicio": 11.864,
+   "dur": 0.44
+  },
+  {
+   "palabra": "about",
+   "inicio": 12.304,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 12.564,
+   "dur": 0.44
+  },
+  {
+   "palabra": "more",
+   "inicio": 13.004,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hours",
+   "inicio": 13.284,
+   "dur": 0.3
+  },
+  {
+   "palabra": "inside",
+   "inicio": 13.584,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.004,
+   "dur": 0.14
+  },
+  {
+   "palabra": "decompression",
+   "inicio": 14.144,
+   "dur": 0.52
+  },
+  {
+   "palabra": "chamber,",
+   "inicio": 14.664,
+   "dur": 0.42
+  },
+  {
+   "palabra": "while",
+   "inicio": 15.344,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 15.504,
+   "dur": 0.16
+  },
+  {
+   "palabra": "body",
+   "inicio": 15.664,
+   "dur": 0.26
+  },
+  {
+   "palabra": "slowly",
+   "inicio": 15.924,
+   "dur": 0.38
+  },
+  {
+   "palabra": "got",
+   "inicio": 16.304,
+   "dur": 0.26
+  },
+  {
+   "palabra": "rid",
+   "inicio": 16.564,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.744,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.884,
+   "dur": 0.1
+  },
+  {
+   "palabra": "extra",
+   "inicio": 16.984,
+   "dur": 0.28
+  },
+  {
+   "palabra": "gas.",
+   "inicio": 17.264,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.37,
+   "dur": 0.12
+  },
+  {
+   "palabra": "salt",
+   "inicio": 18.49,
+   "dur": 0.3
+  },
+  {
+   "palabra": "water",
+   "inicio": 18.79,
+   "dur": 0.34
+  },
+  {
+   "palabra": "had",
+   "inicio": 19.13,
+   "dur": 0.24
+  },
+  {
+   "palabra": "taken",
+   "inicio": 19.37,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.65,
+   "dur": 0.22
+  },
+  {
+   "palabra": "skin",
+   "inicio": 19.87,
+   "dur": 0.26
+  },
+  {
+   "palabra": "off",
+   "inicio": 20.13,
+   "dur": 0.36
+  },
+  {
+   "palabra": "his",
+   "inicio": 20.49,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tongue.",
+   "inicio": 20.69,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 21.843,
+   "dur": 0.16
+  },
+  {
+   "palabra": "for",
+   "inicio": 22.003,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.203,
+   "dur": 0.12
+  },
+  {
+   "palabra": "long",
+   "inicio": 22.323,
+   "dur": 0.24
+  },
+  {
+   "palabra": "time",
+   "inicio": 22.563,
+   "dur": 0.3
+  },
+  {
+   "palabra": "after,",
+   "inicio": 22.863,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 23.503,
+   "dur": 0.12
+  },
+  {
+   "palabra": "had",
+   "inicio": 23.623,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nightmares",
+   "inicio": 23.823,
+   "dur": 0.42
+  },
+  {
+   "palabra": "about",
+   "inicio": 24.243,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 24.583,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sea.",
+   "inicio": 24.783,
+   "dur": 0.24
+  }
+ ]
+}
