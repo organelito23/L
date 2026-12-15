@@ -1,0 +1,207 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So we know what it does to a human body. We'll go step by step. The rapids. The edge. The drop. The impact. And the deep water. Here's the scoreboard.",
+ "lineas": [
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.335
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 2.785,
+   "dur": 1.162
+  },
+  {
+   "texto": "The rapids.",
+   "parrafo": 0,
+   "t0": 4.397,
+   "dur": 0.963
+  },
+  {
+   "texto": "The edge.",
+   "parrafo": 0,
+   "t0": 5.811,
+   "dur": 0.793
+  },
+  {
+   "texto": "The drop.",
+   "parrafo": 0,
+   "t0": 7.053,
+   "dur": 0.564
+  },
+  {
+   "texto": "The impact.",
+   "parrafo": 0,
+   "t0": 8.067,
+   "dur": 1.177
+  },
+  {
+   "texto": "And the deep water.",
+   "parrafo": 0,
+   "t0": 9.695,
+   "dur": 1.021
+  },
+  {
+   "texto": "Here's the scoreboard.",
+   "parrafo": 1,
+   "t0": 11.165,
+   "dur": 1.238
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 0.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "know",
+   "inicio": 0.38,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 0.54,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 0.72,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 0.84,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.08,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.26,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 1.38,
+   "dur": 0.26
+  },
+  {
+   "palabra": "body.",
+   "inicio": 1.64,
+   "dur": 0.4
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 2.785,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 2.965,
+   "dur": 0.12
+  },
+  {
+   "palabra": "step",
+   "inicio": 3.085,
+   "dur": 0.22
+  },
+  {
+   "palabra": "by",
+   "inicio": 3.305,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 3.505,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.397,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rapids.",
+   "inicio": 4.517,
+   "dur": 0.64
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.811,
+   "dur": 0.14
+  },
+  {
+   "palabra": "edge.",
+   "inicio": 5.951,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.053,
+   "dur": 0.12
+  },
+  {
+   "palabra": "drop.",
+   "inicio": 7.173,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.067,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impact.",
+   "inicio": 8.227,
+   "dur": 0.48
+  },
+  {
+   "palabra": "And",
+   "inicio": 9.695,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.875,
+   "dur": 0.1
+  },
+  {
+   "palabra": "deep",
+   "inicio": 9.975,
+   "dur": 0.2
+  },
+  {
+   "palabra": "water.",
+   "inicio": 10.175,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Here's",
+   "inicio": 11.165,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.565,
+   "dur": 0.12
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 11.685,
+   "dur": 0.48
+  }
+ ]
+}
