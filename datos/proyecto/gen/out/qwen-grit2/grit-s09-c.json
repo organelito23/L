@@ -1,0 +1,209 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Almost three days later, divers come. They expect only bodies. Then a hand reaches out, and touches one of them. So how did one bubble of air keep him alive? Watch the full video.",
+ "lineas": [
+  {
+   "texto": "Almost three days later, divers come.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.374
+  },
+  {
+   "texto": "They expect only bodies.",
+   "parrafo": 0,
+   "t0": 2.824,
+   "dur": 1.633
+  },
+  {
+   "texto": "Then a hand reaches out, and touches one of them.",
+   "parrafo": 0,
+   "t0": 4.907,
+   "dur": 2.527
+  },
+  {
+   "texto": "So how did one bubble of air keep him alive?",
+   "parrafo": 1,
+   "t0": 7.884,
+   "dur": 2.854
+  },
+  {
+   "texto": "Watch the full video.",
+   "parrafo": 1,
+   "t0": 11.239,
+   "dur": 1.5
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Almost",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "three",
+   "inicio": 0.4,
+   "dur": 0.26
+  },
+  {
+   "palabra": "days",
+   "inicio": 0.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "later,",
+   "inicio": 0.84,
+   "dur": 0.36
+  },
+  {
+   "palabra": "divers",
+   "inicio": 1.4,
+   "dur": 0.28
+  },
+  {
+   "palabra": "come.",
+   "inicio": 1.68,
+   "dur": 0.42
+  },
+  {
+   "palabra": "They",
+   "inicio": 2.824,
+   "dur": 0.16
+  },
+  {
+   "palabra": "expect",
+   "inicio": 2.984,
+   "dur": 0.3
+  },
+  {
+   "palabra": "only",
+   "inicio": 3.284,
+   "dur": 0.4
+  },
+  {
+   "palabra": "bodies.",
+   "inicio": 3.684,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Then",
+   "inicio": 4.907,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.087,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hand",
+   "inicio": 5.227,
+   "dur": 0.24
+  },
+  {
+   "palabra": "reaches",
+   "inicio": 5.467,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out,",
+   "inicio": 5.747,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.287,
+   "dur": 0.06
+  },
+  {
+   "palabra": "touches",
+   "inicio": 6.307,
+   "dur": 0.34
+  },
+  {
+   "palabra": "one",
+   "inicio": 6.647,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.927,
+   "dur": 0.12
+  },
+  {
+   "palabra": "them.",
+   "inicio": 7.047,
+   "dur": 0.16
+  },
+  {
+   "palabra": "So",
+   "inicio": 7.884,
+   "dur": 0.22
+  },
+  {
+   "palabra": "how",
+   "inicio": 8.104,
+   "dur": 0.28
+  },
+  {
+   "palabra": "did",
+   "inicio": 8.384,
+   "dur": 0.18
+  },
+  {
+   "palabra": "one",
+   "inicio": 8.564,
+   "dur": 0.24
+  },
+  {
+   "palabra": "bubble",
+   "inicio": 8.804,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.084,
+   "dur": 0.2
+  },
+  {
+   "palabra": "air",
+   "inicio": 9.284,
+   "dur": 0.24
+  },
+  {
+   "palabra": "keep",
+   "inicio": 9.524,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him",
+   "inicio": 9.804,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alive?",
+   "inicio": 9.984,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Watch",
+   "inicio": 11.239,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.479,
+   "dur": 0.24
+  },
+  {
+   "palabra": "full",
+   "inicio": 11.719,
+   "dur": 0.2
+  },
+  {
+   "palabra": "video.",
+   "inicio": 11.919,
+   "dur": 0.34
+  }
+ ]
+}
