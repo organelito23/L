@@ -1,0 +1,412 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A tardigrade. Half a millimeter long. Let's see who does better. First, the sailor. Poon Lim was twenty four years old, and he came from Hainan, an island in the south of China. He worked as a steward on a British cargo ship, called the Benlomond. His job was serving food to the crew. The ship had left Cape Town, in South Africa, and was crossing the Atlantic on its own.",
+ "lineas": [
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.194
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 1.644,
+   "dur": 1.828
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 3.921,
+   "dur": 1.381
+  },
+  {
+   "texto": "First, the sailor.",
+   "parrafo": 1,
+   "t0": 5.752,
+   "dur": 1.682
+  },
+  {
+   "texto": "Poon Lim was twenty four years old, and he came from Hainan, an island in the south of China.",
+   "parrafo": 1,
+   "t0": 7.884,
+   "dur": 4.955
+  },
+  {
+   "texto": "He worked as a steward on a British cargo ship, called the Benlomond.",
+   "parrafo": 1,
+   "t0": 13.289,
+   "dur": 3.534
+  },
+  {
+   "texto": "His job was serving food to the crew.",
+   "parrafo": 1,
+   "t0": 17.273,
+   "dur": 2.235
+  },
+  {
+   "texto": "The ship had left Cape Town, in South Africa, and was crossing the Atlantic on its own.",
+   "parrafo": 1,
+   "t0": 19.958,
+   "dur": 4.782
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 0.16,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Half",
+   "inicio": 1.644,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.984,
+   "dur": 0.22
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 2.204,
+   "dur": 0.38
+  },
+  {
+   "palabra": "long.",
+   "inicio": 2.584,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 3.921,
+   "dur": 0.32
+  },
+  {
+   "palabra": "see",
+   "inicio": 4.241,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 4.401,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 4.521,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 4.741,
+   "dur": 0.28
+  },
+  {
+   "palabra": "First,",
+   "inicio": 5.752,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.552,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sailor.",
+   "inicio": 6.792,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Poon",
+   "inicio": 7.884,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Lim",
+   "inicio": 8.184,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.364,
+   "dur": 0.24
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 8.604,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four",
+   "inicio": 8.904,
+   "dur": 0.26
+  },
+  {
+   "palabra": "years",
+   "inicio": 9.164,
+   "dur": 0.22
+  },
+  {
+   "palabra": "old,",
+   "inicio": 9.384,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.864,
+   "dur": 0.06
+  },
+  {
+   "palabra": "he",
+   "inicio": 9.924,
+   "dur": 0.08
+  },
+  {
+   "palabra": "came",
+   "inicio": 10.004,
+   "dur": 0.2
+  },
+  {
+   "palabra": "from",
+   "inicio": 10.204,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Hainan,",
+   "inicio": 10.384,
+   "dur": 0.46
+  },
+  {
+   "palabra": "an",
+   "inicio": 11.004,
+   "dur": 0.26
+  },
+  {
+   "palabra": "island",
+   "inicio": 11.264,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.584,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.844,
+   "dur": 0.1
+  },
+  {
+   "palabra": "south",
+   "inicio": 11.944,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.124,
+   "dur": 0.18
+  },
+  {
+   "palabra": "China.",
+   "inicio": 12.304,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 13.289,
+   "dur": 0.14
+  },
+  {
+   "palabra": "worked",
+   "inicio": 13.429,
+   "dur": 0.26
+  },
+  {
+   "palabra": "as",
+   "inicio": 13.689,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.889,
+   "dur": 0.1
+  },
+  {
+   "palabra": "steward",
+   "inicio": 13.989,
+   "dur": 0.42
+  },
+  {
+   "palabra": "on",
+   "inicio": 14.409,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.569,
+   "dur": 0.1
+  },
+  {
+   "palabra": "British",
+   "inicio": 14.669,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cargo",
+   "inicio": 14.969,
+   "dur": 0.38
+  },
+  {
+   "palabra": "ship,",
+   "inicio": 15.349,
+   "dur": 0.34
+  },
+  {
+   "palabra": "called",
+   "inicio": 15.809,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.969,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Benlomond.",
+   "inicio": 16.109,
+   "dur": 0.56
+  },
+  {
+   "palabra": "His",
+   "inicio": 17.273,
+   "dur": 0.16
+  },
+  {
+   "palabra": "job",
+   "inicio": 17.433,
+   "dur": 0.38
+  },
+  {
+   "palabra": "was",
+   "inicio": 17.813,
+   "dur": 0.22
+  },
+  {
+   "palabra": "serving",
+   "inicio": 18.033,
+   "dur": 0.32
+  },
+  {
+   "palabra": "food",
+   "inicio": 18.353,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.673,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.873,
+   "dur": 0.1
+  },
+  {
+   "palabra": "crew.",
+   "inicio": 18.973,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 19.958,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ship",
+   "inicio": 20.078,
+   "dur": 0.22
+  },
+  {
+   "palabra": "had",
+   "inicio": 20.298,
+   "dur": 0.2
+  },
+  {
+   "palabra": "left",
+   "inicio": 20.498,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Cape",
+   "inicio": 20.718,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Town,",
+   "inicio": 20.998,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 21.498,
+   "dur": 0.06
+  },
+  {
+   "palabra": "South",
+   "inicio": 21.558,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Africa,",
+   "inicio": 21.838,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 22.618,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 22.778,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crossing",
+   "inicio": 22.918,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.258,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Atlantic",
+   "inicio": 23.498,
+   "dur": 0.4
+  },
+  {
+   "palabra": "on",
+   "inicio": 23.898,
+   "dur": 0.28
+  },
+  {
+   "palabra": "its",
+   "inicio": 24.178,
+   "dur": 0.14
+  },
+  {
+   "palabra": "own.",
+   "inicio": 24.318,
+   "dur": 0.24
+  }
+ ]
+}
