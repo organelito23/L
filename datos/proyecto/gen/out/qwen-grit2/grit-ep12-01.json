@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "July twenty fourth, twenty thirteen. The middle of the Atlantic Ocean, about forty miles off the coast of New York. It's two thirty in the morning. Pitch black. A fisherman is moving a heavy cooler on the back of his boat. The handle snaps. He flies backward, over the edge, and into the ocean. No life jacket.",
+ "lineas": [
+  {
+   "texto": "July twenty fourth, twenty thirteen.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.403
+  },
+  {
+   "texto": "The middle of the Atlantic Ocean, about forty miles off the coast of New York.",
+   "parrafo": 0,
+   "t0": 2.853,
+   "dur": 3.843
+  },
+  {
+   "texto": "It's two thirty in the morning.",
+   "parrafo": 0,
+   "t0": 7.145,
+   "dur": 1.574
+  },
+  {
+   "texto": "Pitch black.",
+   "parrafo": 0,
+   "t0": 9.169,
+   "dur": 0.791
+  },
+  {
+   "texto": "A fisherman is moving a heavy cooler on the back of his boat.",
+   "parrafo": 0,
+   "t0": 10.41,
+   "dur": 3.186
+  },
+  {
+   "texto": "The handle snaps.",
+   "parrafo": 0,
+   "t0": 14.046,
+   "dur": 1.173
+  },
+  {
+   "texto": "He flies backward, over the edge, and into the ocean.",
+   "parrafo": 0,
+   "t0": 15.669,
+   "dur": 3.335
+  },
+  {
+   "texto": "No life jacket.",
+   "parrafo": 0,
+   "t0": 19.454,
+   "dur": 1.175
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "July",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 0.28,
+   "dur": 0.36
+  },
+  {
+   "palabra": "fourth,",
+   "inicio": 0.64,
+   "dur": 0.36
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 1.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thirteen.",
+   "inicio": 1.42,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.853,
+   "dur": 0.12
+  },
+  {
+   "palabra": "middle",
+   "inicio": 2.973,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.273,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.433,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Atlantic",
+   "inicio": 3.513,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Ocean,",
+   "inicio": 3.873,
+   "dur": 0.44
+  },
+  {
+   "palabra": "about",
+   "inicio": 4.453,
+   "dur": 0.18
+  },
+  {
+   "palabra": "forty",
+   "inicio": 4.633,
+   "dur": 0.36
+  },
+  {
+   "palabra": "miles",
+   "inicio": 4.993,
+   "dur": 0.28
+  },
+  {
+   "palabra": "off",
+   "inicio": 5.273,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.593,
+   "dur": 0.16
+  },
+  {
+   "palabra": "coast",
+   "inicio": 5.753,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.933,
+   "dur": 0.2
+  },
+  {
+   "palabra": "New",
+   "inicio": 6.133,
+   "dur": 0.14
+  },
+  {
+   "palabra": "York.",
+   "inicio": 6.273,
+   "dur": 0.22
+  },
+  {
+   "palabra": "It's",
+   "inicio": 7.145,
+   "dur": 0.26
+  },
+  {
+   "palabra": "two",
+   "inicio": 7.405,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 7.605,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.885,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.105,
+   "dur": 0.08
+  },
+  {
+   "palabra": "morning.",
+   "inicio": 8.185,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Pitch",
+   "inicio": 9.169,
+   "dur": 0.28
+  },
+  {
+   "palabra": "black.",
+   "inicio": 9.449,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 10.41,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fisherman",
+   "inicio": 10.57,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 10.89,
+   "dur": 0.3
+  },
+  {
+   "palabra": "moving",
+   "inicio": 11.19,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.43,
+   "dur": 0.2
+  },
+  {
+   "palabra": "heavy",
+   "inicio": 11.63,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cooler",
+   "inicio": 11.91,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 12.29,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.53,
+   "dur": 0.1
+  },
+  {
+   "palabra": "back",
+   "inicio": 12.63,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.85,
+   "dur": 0.14
+  },
+  {
+   "palabra": "his",
+   "inicio": 12.99,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boat.",
+   "inicio": 13.11,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.046,
+   "dur": 0.14
+  },
+  {
+   "palabra": "handle",
+   "inicio": 14.186,
+   "dur": 0.32
+  },
+  {
+   "palabra": "snaps.",
+   "inicio": 14.506,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He",
+   "inicio": 15.669,
+   "dur": 0.16
+  },
+  {
+   "palabra": "flies",
+   "inicio": 15.829,
+   "dur": 0.3
+  },
+  {
+   "palabra": "backward,",
+   "inicio": 16.129,
+   "dur": 0.58
+  },
+  {
+   "palabra": "over",
+   "inicio": 17.009,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.189,
+   "dur": 0.18
+  },
+  {
+   "palabra": "edge,",
+   "inicio": 17.369,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.829,
+   "dur": 0.08
+  },
+  {
+   "palabra": "into",
+   "inicio": 17.909,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.209,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ocean.",
+   "inicio": 18.389,
+   "dur": 0.3
+  },
+  {
+   "palabra": "No",
+   "inicio": 19.454,
+   "dur": 0.28
+  },
+  {
+   "palabra": "life",
+   "inicio": 19.734,
+   "dur": 0.28
+  },
+  {
+   "palabra": "jacket.",
+   "inicio": 20.014,
+   "dur": 0.38
+  }
+ ]
+}
