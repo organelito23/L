@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm not good with heat. In tests, an hour at about eighty three degrees killed half of the dried out tardigrades. But nobody has ever tested lightning on one of us. It's so fast, it might be fine. I honestly don't know. Yellow. Stage two. The current.",
+ "lineas": [
+  {
+   "texto": "I'm not good with heat.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.286
+  },
+  {
+   "texto": "In tests, an hour at about eighty three degrees killed half of the dried out tardigrades.",
+   "parrafo": 0,
+   "t0": 1.736,
+   "dur": 4.809
+  },
+  {
+   "texto": "But nobody has ever tested lightning on one of us.",
+   "parrafo": 0,
+   "t0": 6.995,
+   "dur": 2.849
+  },
+  {
+   "texto": "It's so fast, it might be fine.",
+   "parrafo": 0,
+   "t0": 10.294,
+   "dur": 2.276
+  },
+  {
+   "texto": "I honestly don't know.",
+   "parrafo": 0,
+   "t0": 13.02,
+   "dur": 1.639
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 15.11,
+   "dur": 0.807
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 16.367,
+   "dur": 1.009
+  },
+  {
+   "texto": "The current.",
+   "parrafo": 1,
+   "t0": 17.826,
+   "dur": 0.686
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "not",
+   "inicio": 0.24,
+   "dur": 0.14
+  },
+  {
+   "palabra": "good",
+   "inicio": 0.38,
+   "dur": 0.2
+  },
+  {
+   "palabra": "with",
+   "inicio": 0.58,
+   "dur": 0.18
+  },
+  {
+   "palabra": "heat.",
+   "inicio": 0.76,
+   "dur": 0.28
+  },
+  {
+   "palabra": "In",
+   "inicio": 1.736,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tests,",
+   "inicio": 1.936,
+   "dur": 0.3
+  },
+  {
+   "palabra": "an",
+   "inicio": 2.596,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hour",
+   "inicio": 2.716,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 3.016,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 3.176,
+   "dur": 0.18
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 3.356,
+   "dur": 0.3
+  },
+  {
+   "palabra": "three",
+   "inicio": 3.656,
+   "dur": 0.3
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 3.956,
+   "dur": 0.34
+  },
+  {
+   "palabra": "killed",
+   "inicio": 4.296,
+   "dur": 0.38
+  },
+  {
+   "palabra": "half",
+   "inicio": 4.676,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.016,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.176,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dried",
+   "inicio": 5.276,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out",
+   "inicio": 5.536,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrades.",
+   "inicio": 5.696,
+   "dur": 0.64
+  },
+  {
+   "palabra": "But",
+   "inicio": 7.002,
+   "dur": 0.065
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 7.074,
+   "dur": 0.065
+  },
+  {
+   "palabra": "has",
+   "inicio": 7.146,
+   "dur": 0.065
+  },
+  {
+   "palabra": "ever",
+   "inicio": 7.218,
+   "dur": 0.065
+  },
+  {
+   "palabra": "tested",
+   "inicio": 7.29,
+   "dur": 0.065
+  },
+  {
+   "palabra": "lightning",
+   "inicio": 7.362,
+   "dur": 0.065
+  },
+  {
+   "palabra": "on",
+   "inicio": 7.434,
+   "dur": 0.065
+  },
+  {
+   "palabra": "one",
+   "inicio": 7.506,
+   "dur": 0.065
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.578,
+   "dur": 0.065
+  },
+  {
+   "palabra": "us.",
+   "inicio": 7.715,
+   "dur": 0.06
+  },
+  {
+   "palabra": "It's",
+   "inicio": 10.294,
+   "dur": 0.26
+  },
+  {
+   "palabra": "so",
+   "inicio": 10.554,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fast,",
+   "inicio": 10.774,
+   "dur": 0.4
+  },
+  {
+   "palabra": "it",
+   "inicio": 11.414,
+   "dur": 0.08
+  },
+  {
+   "palabra": "might",
+   "inicio": 11.494,
+   "dur": 0.18
+  },
+  {
+   "palabra": "be",
+   "inicio": 11.674,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 11.894,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I",
+   "inicio": 13.02,
+   "dur": 0.16
+  },
+  {
+   "palabra": "honestly",
+   "inicio": 13.18,
+   "dur": 0.42
+  },
+  {
+   "palabra": "don't",
+   "inicio": 13.6,
+   "dur": 0.5
+  },
+  {
+   "palabra": "know.",
+   "inicio": 14.1,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 15.11,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 16.367,
+   "dur": 0.34
+  },
+  {
+   "palabra": "two.",
+   "inicio": 16.707,
+   "dur": 0.44
+  },
+  {
+   "palabra": "The",
+   "inicio": 17.826,
+   "dur": 0.14
+  },
+  {
+   "palabra": "current.",
+   "inicio": 17.966,
+   "dur": 0.28
+  }
+ ]
+}
