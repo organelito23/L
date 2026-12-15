@@ -1,0 +1,332 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if your jet fell apart at Mach three? One man lived through exactly that. So we know what it does to a human body. We'll go step by step. The breakup.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.553
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.003,
+   "dur": 0.54
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 1.992,
+   "dur": 4.896
+  },
+  {
+   "texto": "Today's question: what would happen if your jet fell apart at Mach three?",
+   "parrafo": 0,
+   "t0": 7.338,
+   "dur": 4.539
+  },
+  {
+   "texto": "One man lived through exactly that.",
+   "parrafo": 0,
+   "t0": 12.377,
+   "dur": 1.899
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 14.726,
+   "dur": 2.197
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 17.373,
+   "dur": 1.569
+  },
+  {
+   "texto": "The breakup.",
+   "parrafo": 0,
+   "t0": 19.393,
+   "dur": 0.891
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.003,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.243,
+   "dur": 0.24
+  },
+  {
+   "palabra": "On",
+   "inicio": 1.992,
+   "dur": 0.2
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.192,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 2.432,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.112,
+   "dur": 0.12
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.232,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.412,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.532,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 3.692,
+   "dur": 0.64
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 4.332,
+   "dur": 0.78
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.412,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.592,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 5.892,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.052,
+   "dur": 0.16
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.212,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.372,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.512,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 7.338,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 7.738,
+   "dur": 0.32
+  },
+  {
+   "palabra": "what",
+   "inicio": 8.518,
+   "dur": 0.32
+  },
+  {
+   "palabra": "would",
+   "inicio": 8.838,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happen",
+   "inicio": 9.018,
+   "dur": 0.36
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.378,
+   "dur": 0.3
+  },
+  {
+   "palabra": "your",
+   "inicio": 9.678,
+   "dur": 0.16
+  },
+  {
+   "palabra": "jet",
+   "inicio": 9.838,
+   "dur": 0.36
+  },
+  {
+   "palabra": "fell",
+   "inicio": 10.198,
+   "dur": 0.26
+  },
+  {
+   "palabra": "apart",
+   "inicio": 10.458,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 10.758,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Mach",
+   "inicio": 10.998,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three?",
+   "inicio": 11.258,
+   "dur": 0.36
+  },
+  {
+   "palabra": "One",
+   "inicio": 12.377,
+   "dur": 0.24
+  },
+  {
+   "palabra": "man",
+   "inicio": 12.617,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lived",
+   "inicio": 12.837,
+   "dur": 0.24
+  },
+  {
+   "palabra": "through",
+   "inicio": 13.077,
+   "dur": 0.22
+  },
+  {
+   "palabra": "exactly",
+   "inicio": 13.297,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that.",
+   "inicio": 13.617,
+   "dur": 0.42
+  },
+  {
+   "palabra": "So",
+   "inicio": 14.726,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 14.946,
+   "dur": 0.16
+  },
+  {
+   "palabra": "know",
+   "inicio": 15.106,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 15.266,
+   "dur": 0.14
+  },
+  {
+   "palabra": "it",
+   "inicio": 15.406,
+   "dur": 0.08
+  },
+  {
+   "palabra": "does",
+   "inicio": 15.486,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.706,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.886,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 16.006,
+   "dur": 0.2
+  },
+  {
+   "palabra": "body.",
+   "inicio": 16.206,
+   "dur": 0.38
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 17.373,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 17.553,
+   "dur": 0.14
+  },
+  {
+   "palabra": "step",
+   "inicio": 17.693,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 18.013,
+   "dur": 0.24
+  },
+  {
+   "palabra": "step.",
+   "inicio": 18.253,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 19.393,
+   "dur": 0.14
+  },
+  {
+   "palabra": "breakup.",
+   "inicio": 19.533,
+   "dur": 0.42
+  }
+ ]
+}
