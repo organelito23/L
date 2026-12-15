@@ -1,0 +1,302 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage four. The cold. At that height, the air is around minus fifty five degrees Celsius. Weaver's faceplate froze over completely. He couldn't see anything. For a moment, he later said, he thought he had died. Then he realized he was still falling. And that he was still breathing.",
+ "lineas": [
+  {
+   "texto": "Stage four.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.869
+  },
+  {
+   "texto": "The cold.",
+   "parrafo": 0,
+   "t0": 1.319,
+   "dur": 0.674
+  },
+  {
+   "texto": "At that height, the air is around minus fifty five degrees Celsius.",
+   "parrafo": 0,
+   "t0": 2.443,
+   "dur": 4.172
+  },
+  {
+   "texto": "Weaver's faceplate froze over completely.",
+   "parrafo": 0,
+   "t0": 7.065,
+   "dur": 2.834
+  },
+  {
+   "texto": "He couldn't see anything.",
+   "parrafo": 0,
+   "t0": 10.349,
+   "dur": 1.652
+  },
+  {
+   "texto": "For a moment, he later said, he thought he had died.",
+   "parrafo": 0,
+   "t0": 12.452,
+   "dur": 3.511
+  },
+  {
+   "texto": "Then he realized he was still falling.",
+   "parrafo": 0,
+   "t0": 16.413,
+   "dur": 1.993
+  },
+  {
+   "texto": "And that he was still breathing.",
+   "parrafo": 0,
+   "t0": 18.856,
+   "dur": 1.533
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four.",
+   "inicio": 0.3,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.319,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 1.459,
+   "dur": 0.3
+  },
+  {
+   "palabra": "At",
+   "inicio": 2.443,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 2.623,
+   "dur": 0.28
+  },
+  {
+   "palabra": "height,",
+   "inicio": 2.903,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.443,
+   "dur": 0.1
+  },
+  {
+   "palabra": "air",
+   "inicio": 3.543,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.783,
+   "dur": 0.18
+  },
+  {
+   "palabra": "around",
+   "inicio": 3.963,
+   "dur": 0.3
+  },
+  {
+   "palabra": "minus",
+   "inicio": 4.263,
+   "dur": 0.38
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 4.643,
+   "dur": 0.36
+  },
+  {
+   "palabra": "five",
+   "inicio": 5.003,
+   "dur": 0.34
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 5.343,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Celsius.",
+   "inicio": 5.643,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Weaver's",
+   "inicio": 7.065,
+   "dur": 0.56
+  },
+  {
+   "palabra": "faceplate",
+   "inicio": 7.625,
+   "dur": 0.48
+  },
+  {
+   "palabra": "froze",
+   "inicio": 8.105,
+   "dur": 0.4
+  },
+  {
+   "palabra": "over",
+   "inicio": 8.505,
+   "dur": 0.42
+  },
+  {
+   "palabra": "completely.",
+   "inicio": 8.925,
+   "dur": 0.54
+  },
+  {
+   "palabra": "He",
+   "inicio": 10.349,
+   "dur": 0.1
+  },
+  {
+   "palabra": "couldn't",
+   "inicio": 10.449,
+   "dur": 0.46
+  },
+  {
+   "palabra": "see",
+   "inicio": 10.909,
+   "dur": 0.14
+  },
+  {
+   "palabra": "anything.",
+   "inicio": 11.049,
+   "dur": 0.44
+  },
+  {
+   "palabra": "For",
+   "inicio": 12.452,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.712,
+   "dur": 0.16
+  },
+  {
+   "palabra": "moment,",
+   "inicio": 12.872,
+   "dur": 0.32
+  },
+  {
+   "palabra": "he",
+   "inicio": 13.392,
+   "dur": 0.14
+  },
+  {
+   "palabra": "later",
+   "inicio": 13.532,
+   "dur": 0.28
+  },
+  {
+   "palabra": "said,",
+   "inicio": 13.812,
+   "dur": 0.4
+  },
+  {
+   "palabra": "he",
+   "inicio": 14.612,
+   "dur": 0.18
+  },
+  {
+   "palabra": "thought",
+   "inicio": 14.792,
+   "dur": 0.26
+  },
+  {
+   "palabra": "he",
+   "inicio": 15.052,
+   "dur": 0.22
+  },
+  {
+   "palabra": "had",
+   "inicio": 15.272,
+   "dur": 0.14
+  },
+  {
+   "palabra": "died.",
+   "inicio": 15.412,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Then",
+   "inicio": 16.413,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 16.593,
+   "dur": 0.16
+  },
+  {
+   "palabra": "realized",
+   "inicio": 16.753,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he",
+   "inicio": 17.113,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 17.353,
+   "dur": 0.12
+  },
+  {
+   "palabra": "still",
+   "inicio": 17.473,
+   "dur": 0.24
+  },
+  {
+   "palabra": "falling.",
+   "inicio": 17.713,
+   "dur": 0.4
+  },
+  {
+   "palabra": "And",
+   "inicio": 18.856,
+   "dur": 0.14
+  },
+  {
+   "palabra": "that",
+   "inicio": 18.996,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he",
+   "inicio": 19.136,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 19.256,
+   "dur": 0.16
+  },
+  {
+   "palabra": "still",
+   "inicio": 19.416,
+   "dur": 0.28
+  },
+  {
+   "palabra": "breathing.",
+   "inicio": 19.696,
+   "dur": 0.36
+  }
+ ]
+}
