@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Almost everyone dies. But one man, locked in a jail cell, is still alive. Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if a volcano wiped out your city, and you were locked inside a jail cell? One man lived through exactly that. So we know what it does to a human body.",
+ "lineas": [
+  {
+   "texto": "Almost everyone dies.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.757
+  },
+  {
+   "texto": "But one man, locked in a jail cell, is still alive.",
+   "parrafo": 0,
+   "t0": 2.207,
+   "dur": 3.238
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 5.895,
+   "dur": 0.576
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 6.922,
+   "dur": 0.54
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 1,
+   "t0": 7.911,
+   "dur": 4.896
+  },
+  {
+   "texto": "Today's question: what would happen if a volcano wiped out your city, and you were locked inside a jail cell?",
+   "parrafo": 1,
+   "t0": 13.257,
+   "dur": 5.743
+  },
+  {
+   "texto": "One man lived through exactly that.",
+   "parrafo": 1,
+   "t0": 19.5,
+   "dur": 1.899
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 1,
+   "t0": 21.849,
+   "dur": 2.197
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Almost",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "everyone",
+   "inicio": 0.32,
+   "dur": 0.6
+  },
+  {
+   "palabra": "dies.",
+   "inicio": 0.92,
+   "dur": 0.44
+  },
+  {
+   "palabra": "But",
+   "inicio": 2.207,
+   "dur": 0.16
+  },
+  {
+   "palabra": "one",
+   "inicio": 2.367,
+   "dur": 0.36
+  },
+  {
+   "palabra": "man,",
+   "inicio": 2.727,
+   "dur": 0.34
+  },
+  {
+   "palabra": "locked",
+   "inicio": 3.267,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.487,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.687,
+   "dur": 0.1
+  },
+  {
+   "palabra": "jail",
+   "inicio": 3.787,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cell,",
+   "inicio": 4.067,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.507,
+   "dur": 0.06
+  },
+  {
+   "palabra": "still",
+   "inicio": 4.547,
+   "dur": 0.28
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 4.827,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 5.895,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 6.922,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 7.162,
+   "dur": 0.24
+  },
+  {
+   "palabra": "On",
+   "inicio": 7.911,
+   "dur": 0.2
+  },
+  {
+   "palabra": "this",
+   "inicio": 8.111,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 8.351,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 9.031,
+   "dur": 0.12
+  },
+  {
+   "palabra": "put",
+   "inicio": 9.151,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 9.331,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 9.451,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 9.611,
+   "dur": 0.64
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 10.251,
+   "dur": 0.78
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.331,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 11.511,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 11.811,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 11.971,
+   "dur": 0.16
+  },
+  {
+   "palabra": "make",
+   "inicio": 12.131,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 12.291,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 12.431,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 13.257,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 13.657,
+   "dur": 0.32
+  },
+  {
+   "palabra": "what",
+   "inicio": 14.357,
+   "dur": 0.26
+  },
+  {
+   "palabra": "would",
+   "inicio": 14.617,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happen",
+   "inicio": 14.797,
+   "dur": 0.34
+  },
+  {
+   "palabra": "if",
+   "inicio": 15.137,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.317,
+   "dur": 0.1
+  },
+  {
+   "palabra": "volcano",
+   "inicio": 15.417,
+   "dur": 0.42
+  },
+  {
+   "palabra": "wiped",
+   "inicio": 15.837,
+   "dur": 0.36
+  },
+  {
+   "palabra": "out",
+   "inicio": 16.197,
+   "dur": 0.18
+  },
+  {
+   "palabra": "your",
+   "inicio": 16.377,
+   "dur": 0.16
+  },
+  {
+   "palabra": "city,",
+   "inicio": 16.537,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.977,
+   "dur": 0.1
+  },
+  {
+   "palabra": "you",
+   "inicio": 17.077,
+   "dur": 0.12
+  },
+  {
+   "palabra": "were",
+   "inicio": 17.197,
+   "dur": 0.1
+  },
+  {
+   "palabra": "locked",
+   "inicio": 17.297,
+   "dur": 0.28
+  },
+  {
+   "palabra": "inside",
+   "inicio": 17.577,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.937,
+   "dur": 0.16
+  },
+  {
+   "palabra": "jail",
+   "inicio": 18.097,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cell?",
+   "inicio": 18.377,
+   "dur": 0.28
+  },
+  {
+   "palabra": "One",
+   "inicio": 19.5,
+   "dur": 0.24
+  },
+  {
+   "palabra": "man",
+   "inicio": 19.74,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lived",
+   "inicio": 19.96,
+   "dur": 0.24
+  },
+  {
+   "palabra": "through",
+   "inicio": 20.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "exactly",
+   "inicio": 20.42,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that.",
+   "inicio": 20.74,
+   "dur": 0.42
+  },
+  {
+   "palabra": "So",
+   "inicio": 21.849,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 22.069,
+   "dur": 0.16
+  },
+  {
+   "palabra": "know",
+   "inicio": 22.229,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 22.389,
+   "dur": 0.14
+  },
+  {
+   "palabra": "it",
+   "inicio": 22.529,
+   "dur": 0.08
+  },
+  {
+   "palabra": "does",
+   "inicio": 22.609,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 22.829,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.009,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 23.129,
+   "dur": 0.2
+  },
+  {
+   "palabra": "body.",
+   "inicio": 23.329,
+   "dur": 0.38
+  }
+ ]
+}
