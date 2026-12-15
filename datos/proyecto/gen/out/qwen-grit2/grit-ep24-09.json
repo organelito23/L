@@ -1,0 +1,432 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Your heart can stop, or start beating all wrong. And your breathing can stop with it. The heart sometimes starts again on its own. But if breathing doesn't, it can stop a second time. That's why CPR right away saves lives. And still, about nine out of ten people who are hit by lightning survive. For you, the current is red. It's the one thing in this story that can switch you off for good.",
+ "lineas": [
+  {
+   "texto": "Your heart can stop, or start beating all wrong.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.43
+  },
+  {
+   "texto": "And your breathing can stop with it.",
+   "parrafo": 0,
+   "t0": 3.88,
+   "dur": 1.83
+  },
+  {
+   "texto": "The heart sometimes starts again on its own.",
+   "parrafo": 0,
+   "t0": 6.16,
+   "dur": 2.386
+  },
+  {
+   "texto": "But if breathing doesn't, it can stop a second time.",
+   "parrafo": 0,
+   "t0": 8.996,
+   "dur": 2.841
+  },
+  {
+   "texto": "That's why CPR right away saves lives.",
+   "parrafo": 0,
+   "t0": 12.287,
+   "dur": 2.498
+  },
+  {
+   "texto": "And still, about nine out of ten people who are hit by lightning survive.",
+   "parrafo": 0,
+   "t0": 15.235,
+   "dur": 3.888
+  },
+  {
+   "texto": "For you, the current is red.",
+   "parrafo": 0,
+   "t0": 19.572,
+   "dur": 1.726
+  },
+  {
+   "texto": "It's the one thing in this story that can switch you off for good.",
+   "parrafo": 0,
+   "t0": 21.748,
+   "dur": 3.002
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Your",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "heart",
+   "inicio": 0.18,
+   "dur": 0.38
+  },
+  {
+   "palabra": "can",
+   "inicio": 0.56,
+   "dur": 0.3
+  },
+  {
+   "palabra": "stop,",
+   "inicio": 0.86,
+   "dur": 0.44
+  },
+  {
+   "palabra": "or",
+   "inicio": 1.56,
+   "dur": 0.1
+  },
+  {
+   "palabra": "start",
+   "inicio": 1.66,
+   "dur": 0.32
+  },
+  {
+   "palabra": "beating",
+   "inicio": 1.98,
+   "dur": 0.32
+  },
+  {
+   "palabra": "all",
+   "inicio": 2.3,
+   "dur": 0.4
+  },
+  {
+   "palabra": "wrong.",
+   "inicio": 2.7,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.88,
+   "dur": 0.2
+  },
+  {
+   "palabra": "your",
+   "inicio": 4.08,
+   "dur": 0.12
+  },
+  {
+   "palabra": "breathing",
+   "inicio": 4.2,
+   "dur": 0.4
+  },
+  {
+   "palabra": "can",
+   "inicio": 4.6,
+   "dur": 0.24
+  },
+  {
+   "palabra": "stop",
+   "inicio": 4.84,
+   "dur": 0.32
+  },
+  {
+   "palabra": "with",
+   "inicio": 5.16,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it.",
+   "inicio": 5.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.16,
+   "dur": 0.14
+  },
+  {
+   "palabra": "heart",
+   "inicio": 6.3,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sometimes",
+   "inicio": 6.6,
+   "dur": 0.36
+  },
+  {
+   "palabra": "starts",
+   "inicio": 6.96,
+   "dur": 0.42
+  },
+  {
+   "palabra": "again",
+   "inicio": 7.38,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 7.7,
+   "dur": 0.18
+  },
+  {
+   "palabra": "its",
+   "inicio": 7.88,
+   "dur": 0.16
+  },
+  {
+   "palabra": "own.",
+   "inicio": 8.04,
+   "dur": 0.26
+  },
+  {
+   "palabra": "But",
+   "inicio": 8.996,
+   "dur": 0.16
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.156,
+   "dur": 0.14
+  },
+  {
+   "palabra": "breathing",
+   "inicio": 9.296,
+   "dur": 0.32
+  },
+  {
+   "palabra": "doesn't,",
+   "inicio": 9.616,
+   "dur": 0.58
+  },
+  {
+   "palabra": "it",
+   "inicio": 10.316,
+   "dur": 0.08
+  },
+  {
+   "palabra": "can",
+   "inicio": 10.396,
+   "dur": 0.16
+  },
+  {
+   "palabra": "stop",
+   "inicio": 10.556,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.796,
+   "dur": 0.2
+  },
+  {
+   "palabra": "second",
+   "inicio": 10.996,
+   "dur": 0.24
+  },
+  {
+   "palabra": "time.",
+   "inicio": 11.236,
+   "dur": 0.34
+  },
+  {
+   "palabra": "That's",
+   "inicio": 12.287,
+   "dur": 0.32
+  },
+  {
+   "palabra": "why",
+   "inicio": 12.607,
+   "dur": 0.14
+  },
+  {
+   "palabra": "CPR",
+   "inicio": 12.747,
+   "dur": 0.4
+  },
+  {
+   "palabra": "right",
+   "inicio": 13.147,
+   "dur": 0.36
+  },
+  {
+   "palabra": "away",
+   "inicio": 13.507,
+   "dur": 0.22
+  },
+  {
+   "palabra": "saves",
+   "inicio": 13.727,
+   "dur": 0.32
+  },
+  {
+   "palabra": "lives.",
+   "inicio": 14.047,
+   "dur": 0.38
+  },
+  {
+   "palabra": "And",
+   "inicio": 15.235,
+   "dur": 0.2
+  },
+  {
+   "palabra": "still,",
+   "inicio": 15.435,
+   "dur": 0.3
+  },
+  {
+   "palabra": "about",
+   "inicio": 15.855,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nine",
+   "inicio": 16.035,
+   "dur": 0.4
+  },
+  {
+   "palabra": "out",
+   "inicio": 16.435,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.635,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ten",
+   "inicio": 16.755,
+   "dur": 0.2
+  },
+  {
+   "palabra": "people",
+   "inicio": 16.955,
+   "dur": 0.32
+  },
+  {
+   "palabra": "who",
+   "inicio": 17.275,
+   "dur": 0.2
+  },
+  {
+   "palabra": "are",
+   "inicio": 17.475,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hit",
+   "inicio": 17.595,
+   "dur": 0.18
+  },
+  {
+   "palabra": "by",
+   "inicio": 17.775,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lightning",
+   "inicio": 17.955,
+   "dur": 0.32
+  },
+  {
+   "palabra": "survive.",
+   "inicio": 18.275,
+   "dur": 0.42
+  },
+  {
+   "palabra": "For",
+   "inicio": 19.572,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 19.752,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.172,
+   "dur": 0.08
+  },
+  {
+   "palabra": "current",
+   "inicio": 20.252,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.512,
+   "dur": 0.22
+  },
+  {
+   "palabra": "red.",
+   "inicio": 20.732,
+   "dur": 0.3
+  },
+  {
+   "palabra": "It's",
+   "inicio": 21.748,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.968,
+   "dur": 0.14
+  },
+  {
+   "palabra": "one",
+   "inicio": 22.108,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thing",
+   "inicio": 22.328,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 22.608,
+   "dur": 0.14
+  },
+  {
+   "palabra": "this",
+   "inicio": 22.748,
+   "dur": 0.16
+  },
+  {
+   "palabra": "story",
+   "inicio": 22.908,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 23.188,
+   "dur": 0.16
+  },
+  {
+   "palabra": "can",
+   "inicio": 23.348,
+   "dur": 0.18
+  },
+  {
+   "palabra": "switch",
+   "inicio": 23.528,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you",
+   "inicio": 23.688,
+   "dur": 0.22
+  },
+  {
+   "palabra": "off",
+   "inicio": 23.908,
+   "dur": 0.18
+  },
+  {
+   "palabra": "for",
+   "inicio": 24.088,
+   "dur": 0.2
+  },
+  {
+   "palabra": "good.",
+   "inicio": 24.288,
+   "dur": 0.2
+  }
+ ]
+}
