@@ -1,0 +1,153 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Days later, men searching the ruins hear someone shouting. From the prison. So how did a jail cell save him? Watch the full video.",
+ "lineas": [
+  {
+   "texto": "Days later, men searching the ruins hear someone shouting.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.161
+  },
+  {
+   "texto": "From the prison.",
+   "parrafo": 0,
+   "t0": 3.611,
+   "dur": 1.007
+  },
+  {
+   "texto": "So how did a jail cell save him?",
+   "parrafo": 1,
+   "t0": 5.068,
+   "dur": 2.073
+  },
+  {
+   "texto": "Watch the full video.",
+   "parrafo": 1,
+   "t0": 7.641,
+   "dur": 1.5
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Days",
+   "inicio": 0.029,
+   "dur": 0.263
+  },
+  {
+   "palabra": "later,",
+   "inicio": 0.321,
+   "dur": 0.263
+  },
+  {
+   "palabra": "men",
+   "inicio": 0.613,
+   "dur": 0.263
+  },
+  {
+   "palabra": "searching",
+   "inicio": 0.905,
+   "dur": 0.263
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.46,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ruins",
+   "inicio": 1.612,
+   "dur": 0.285
+  },
+  {
+   "palabra": "hear",
+   "inicio": 1.928,
+   "dur": 0.285
+  },
+  {
+   "palabra": "someone",
+   "inicio": 2.244,
+   "dur": 0.285
+  },
+  {
+   "palabra": "shouting.",
+   "inicio": 2.56,
+   "dur": 0.285
+  },
+  {
+   "palabra": "From",
+   "inicio": 3.611,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.911,
+   "dur": 0.18
+  },
+  {
+   "palabra": "prison.",
+   "inicio": 4.091,
+   "dur": 0.3
+  },
+  {
+   "palabra": "So",
+   "inicio": 5.068,
+   "dur": 0.24
+  },
+  {
+   "palabra": "how",
+   "inicio": 5.308,
+   "dur": 0.24
+  },
+  {
+   "palabra": "did",
+   "inicio": 5.548,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.708,
+   "dur": 0.1
+  },
+  {
+   "palabra": "jail",
+   "inicio": 5.808,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cell",
+   "inicio": 6.028,
+   "dur": 0.24
+  },
+  {
+   "palabra": "save",
+   "inicio": 6.268,
+   "dur": 0.34
+  },
+  {
+   "palabra": "him?",
+   "inicio": 6.608,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Watch",
+   "inicio": 7.641,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.881,
+   "dur": 0.24
+  },
+  {
+   "palabra": "full",
+   "inicio": 8.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "video.",
+   "inicio": 8.321,
+   "dur": 0.34
+  }
+ ]
+}
