@@ -1,0 +1,412 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So what happened next? Not one of the eighty seven people on board died. Investigators traced it to the wrong bolts, fitted without checking the parts list. Less than five months later, Tim Lancaster was flying planes again. He kept flying for almost twenty more years, and retired in two thousand eight. Alastair later won an award for the way he flew that day. Let's look at the scoreboard. The bang.",
+ "lineas": [
+  {
+   "texto": "So what happened next?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.346
+  },
+  {
+   "texto": "Not one of the eighty seven people on board died.",
+   "parrafo": 0,
+   "t0": 1.846,
+   "dur": 2.88
+  },
+  {
+   "texto": "Investigators traced it to the wrong bolts, fitted without checking the parts list.",
+   "parrafo": 0,
+   "t0": 5.176,
+   "dur": 4.314
+  },
+  {
+   "texto": "Less than five months later, Tim Lancaster was flying planes again.",
+   "parrafo": 0,
+   "t0": 9.94,
+   "dur": 3.791
+  },
+  {
+   "texto": "He kept flying for almost twenty more years, and retired in two thousand eight.",
+   "parrafo": 0,
+   "t0": 14.181,
+   "dur": 4.109
+  },
+  {
+   "texto": "Alastair later won an award for the way he flew that day.",
+   "parrafo": 0,
+   "t0": 18.74,
+   "dur": 3.348
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 22.538,
+   "dur": 1.45
+  },
+  {
+   "texto": "The bang.",
+   "parrafo": 1,
+   "t0": 24.437,
+   "dur": 0.675
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "what",
+   "inicio": 0.22,
+   "dur": 0.2
+  },
+  {
+   "palabra": "happened",
+   "inicio": 0.42,
+   "dur": 0.24
+  },
+  {
+   "palabra": "next?",
+   "inicio": 0.66,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Not",
+   "inicio": 1.846,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one",
+   "inicio": 2.146,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.466,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.606,
+   "dur": 0.12
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 2.726,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seven",
+   "inicio": 2.906,
+   "dur": 0.34
+  },
+  {
+   "palabra": "people",
+   "inicio": 3.246,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 3.566,
+   "dur": 0.22
+  },
+  {
+   "palabra": "board",
+   "inicio": 3.786,
+   "dur": 0.24
+  },
+  {
+   "palabra": "died.",
+   "inicio": 4.026,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Investigators",
+   "inicio": 5.176,
+   "dur": 0.78
+  },
+  {
+   "palabra": "traced",
+   "inicio": 5.956,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.236,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.456,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.576,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wrong",
+   "inicio": 6.696,
+   "dur": 0.22
+  },
+  {
+   "palabra": "bolts,",
+   "inicio": 6.916,
+   "dur": 0.38
+  },
+  {
+   "palabra": "fitted",
+   "inicio": 7.556,
+   "dur": 0.28
+  },
+  {
+   "palabra": "without",
+   "inicio": 7.836,
+   "dur": 0.34
+  },
+  {
+   "palabra": "checking",
+   "inicio": 8.176,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.536,
+   "dur": 0.2
+  },
+  {
+   "palabra": "parts",
+   "inicio": 8.736,
+   "dur": 0.24
+  },
+  {
+   "palabra": "list.",
+   "inicio": 8.976,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Less",
+   "inicio": 9.94,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 10.18,
+   "dur": 0.28
+  },
+  {
+   "palabra": "five",
+   "inicio": 10.46,
+   "dur": 0.3
+  },
+  {
+   "palabra": "months",
+   "inicio": 10.76,
+   "dur": 0.24
+  },
+  {
+   "palabra": "later,",
+   "inicio": 11.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Tim",
+   "inicio": 11.56,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Lancaster",
+   "inicio": 11.7,
+   "dur": 0.58
+  },
+  {
+   "palabra": "was",
+   "inicio": 12.28,
+   "dur": 0.2
+  },
+  {
+   "palabra": "flying",
+   "inicio": 12.48,
+   "dur": 0.34
+  },
+  {
+   "palabra": "planes",
+   "inicio": 12.82,
+   "dur": 0.32
+  },
+  {
+   "palabra": "again.",
+   "inicio": 13.14,
+   "dur": 0.38
+  },
+  {
+   "palabra": "He",
+   "inicio": 14.181,
+   "dur": 0.16
+  },
+  {
+   "palabra": "kept",
+   "inicio": 14.341,
+   "dur": 0.3
+  },
+  {
+   "palabra": "flying",
+   "inicio": 14.641,
+   "dur": 0.46
+  },
+  {
+   "palabra": "for",
+   "inicio": 15.101,
+   "dur": 0.22
+  },
+  {
+   "palabra": "almost",
+   "inicio": 15.321,
+   "dur": 0.26
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 15.581,
+   "dur": 0.36
+  },
+  {
+   "palabra": "more",
+   "inicio": 15.941,
+   "dur": 0.24
+  },
+  {
+   "palabra": "years,",
+   "inicio": 16.181,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.681,
+   "dur": 0.06
+  },
+  {
+   "palabra": "retired",
+   "inicio": 16.741,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 17.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "two",
+   "inicio": 17.321,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 17.461,
+   "dur": 0.26
+  },
+  {
+   "palabra": "eight.",
+   "inicio": 17.721,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Alastair",
+   "inicio": 18.74,
+   "dur": 0.58
+  },
+  {
+   "palabra": "later",
+   "inicio": 19.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "won",
+   "inicio": 19.56,
+   "dur": 0.3
+  },
+  {
+   "palabra": "an",
+   "inicio": 19.86,
+   "dur": 0.14
+  },
+  {
+   "palabra": "award",
+   "inicio": 20.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "for",
+   "inicio": 20.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.58,
+   "dur": 0.12
+  },
+  {
+   "palabra": "way",
+   "inicio": 20.7,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 20.88,
+   "dur": 0.18
+  },
+  {
+   "palabra": "flew",
+   "inicio": 21.06,
+   "dur": 0.26
+  },
+  {
+   "palabra": "that",
+   "inicio": 21.32,
+   "dur": 0.28
+  },
+  {
+   "palabra": "day.",
+   "inicio": 21.6,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 22.538,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 22.818,
+   "dur": 0.12
+  },
+  {
+   "palabra": "at",
+   "inicio": 22.938,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.058,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 23.138,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 24.437,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bang.",
+   "inicio": 24.577,
+   "dur": 0.24
+  }
+ ]
+}
