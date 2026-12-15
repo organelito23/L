@@ -1,0 +1,212 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So we know exactly what it does to a human body. We'll go step by step. The thin air. The cold. The updrafts. The hail. And the lightning. Here's the scoreboard.",
+ "lineas": [
+  {
+   "texto": "So we know exactly what it does to a human body.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.789
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 3.239,
+   "dur": 1.237
+  },
+  {
+   "texto": "The thin air.",
+   "parrafo": 0,
+   "t0": 4.925,
+   "dur": 1.105
+  },
+  {
+   "texto": "The cold.",
+   "parrafo": 0,
+   "t0": 6.481,
+   "dur": 0.722
+  },
+  {
+   "texto": "The updrafts.",
+   "parrafo": 0,
+   "t0": 7.652,
+   "dur": 1.144
+  },
+  {
+   "texto": "The hail.",
+   "parrafo": 0,
+   "t0": 9.247,
+   "dur": 0.735
+  },
+  {
+   "texto": "And the lightning.",
+   "parrafo": 0,
+   "t0": 10.432,
+   "dur": 1.017
+  },
+  {
+   "texto": "Here's the scoreboard.",
+   "parrafo": 1,
+   "t0": 11.899,
+   "dur": 1.173
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 0.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "know",
+   "inicio": 0.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "exactly",
+   "inicio": 0.56,
+   "dur": 0.4
+  },
+  {
+   "palabra": "what",
+   "inicio": 0.96,
+   "dur": 0.44
+  },
+  {
+   "palabra": "it",
+   "inicio": 1.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "does",
+   "inicio": 1.54,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.74,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.9,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 2.02,
+   "dur": 0.2
+  },
+  {
+   "palabra": "body.",
+   "inicio": 2.22,
+   "dur": 0.34
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 3.239,
+   "dur": 0.2
+  },
+  {
+   "palabra": "go",
+   "inicio": 3.439,
+   "dur": 0.1
+  },
+  {
+   "palabra": "step",
+   "inicio": 3.539,
+   "dur": 0.24
+  },
+  {
+   "palabra": "by",
+   "inicio": 3.779,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 3.979,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.925,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thin",
+   "inicio": 5.045,
+   "dur": 0.32
+  },
+  {
+   "palabra": "air.",
+   "inicio": 5.365,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.481,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 6.621,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.652,
+   "dur": 0.12
+  },
+  {
+   "palabra": "updrafts.",
+   "inicio": 7.772,
+   "dur": 0.94
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.247,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hail.",
+   "inicio": 9.407,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 10.432,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.652,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lightning.",
+   "inicio": 10.792,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Here's",
+   "inicio": 11.899,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.219,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 12.319,
+   "dur": 0.5
+  }
+ ]
+}
