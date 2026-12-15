@@ -1,0 +1,297 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Water is my home. I take oxygen straight from it, through my skin. Green. Stage three. The freeze. Ice water pulls heat out of your body much faster than cold air. At about thirty five degrees Celsius, you start to be in trouble. Around thirty, you stop shivering.",
+ "lineas": [
+  {
+   "texto": "Water is my home.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.162
+  },
+  {
+   "texto": "I take oxygen straight from it, through my skin.",
+   "parrafo": 0,
+   "t0": 1.612,
+   "dur": 2.407
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 4.469,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 5.621,
+   "dur": 0.932
+  },
+  {
+   "texto": "The freeze.",
+   "parrafo": 1,
+   "t0": 7.003,
+   "dur": 0.724
+  },
+  {
+   "texto": "Ice water pulls heat out of your body much faster than cold air.",
+   "parrafo": 1,
+   "t0": 8.177,
+   "dur": 3.709
+  },
+  {
+   "texto": "At about thirty five degrees Celsius, you start to be in trouble.",
+   "parrafo": 1,
+   "t0": 12.336,
+   "dur": 3.394
+  },
+  {
+   "texto": "Around thirty, you stop shivering.",
+   "parrafo": 1,
+   "t0": 16.18,
+   "dur": 2.268
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Water",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.26,
+   "dur": 0.22
+  },
+  {
+   "palabra": "my",
+   "inicio": 0.48,
+   "dur": 0.18
+  },
+  {
+   "palabra": "home.",
+   "inicio": 0.66,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I",
+   "inicio": 1.612,
+   "dur": 0.14
+  },
+  {
+   "palabra": "take",
+   "inicio": 1.752,
+   "dur": 0.18
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 1.932,
+   "dur": 0.4
+  },
+  {
+   "palabra": "straight",
+   "inicio": 2.332,
+   "dur": 0.38
+  },
+  {
+   "palabra": "from",
+   "inicio": 2.712,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it,",
+   "inicio": 2.972,
+   "dur": 0.16
+  },
+  {
+   "palabra": "through",
+   "inicio": 3.152,
+   "dur": 0.14
+  },
+  {
+   "palabra": "my",
+   "inicio": 3.292,
+   "dur": 0.18
+  },
+  {
+   "palabra": "skin.",
+   "inicio": 3.472,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 4.469,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 5.621,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 5.961,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.003,
+   "dur": 0.14
+  },
+  {
+   "palabra": "freeze.",
+   "inicio": 7.143,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Ice",
+   "inicio": 8.177,
+   "dur": 0.22
+  },
+  {
+   "palabra": "water",
+   "inicio": 8.397,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 8.697,
+   "dur": 0.28
+  },
+  {
+   "palabra": "heat",
+   "inicio": 8.977,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out",
+   "inicio": 9.297,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.497,
+   "dur": 0.1
+  },
+  {
+   "palabra": "your",
+   "inicio": 9.597,
+   "dur": 0.12
+  },
+  {
+   "palabra": "body",
+   "inicio": 9.717,
+   "dur": 0.26
+  },
+  {
+   "palabra": "much",
+   "inicio": 9.977,
+   "dur": 0.3
+  },
+  {
+   "palabra": "faster",
+   "inicio": 10.277,
+   "dur": 0.44
+  },
+  {
+   "palabra": "than",
+   "inicio": 10.717,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cold",
+   "inicio": 10.957,
+   "dur": 0.28
+  },
+  {
+   "palabra": "air.",
+   "inicio": 11.237,
+   "dur": 0.34
+  },
+  {
+   "palabra": "At",
+   "inicio": 12.336,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 12.536,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 12.736,
+   "dur": 0.34
+  },
+  {
+   "palabra": "five",
+   "inicio": 13.076,
+   "dur": 0.32
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 13.396,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Celsius,",
+   "inicio": 13.656,
+   "dur": 0.46
+  },
+  {
+   "palabra": "you",
+   "inicio": 14.436,
+   "dur": 0.08
+  },
+  {
+   "palabra": "start",
+   "inicio": 14.516,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.736,
+   "dur": 0.18
+  },
+  {
+   "palabra": "be",
+   "inicio": 14.916,
+   "dur": 0.12
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.036,
+   "dur": 0.1
+  },
+  {
+   "palabra": "trouble.",
+   "inicio": 15.136,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Around",
+   "inicio": 16.18,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thirty,",
+   "inicio": 16.48,
+   "dur": 0.44
+  },
+  {
+   "palabra": "you",
+   "inicio": 17.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "stop",
+   "inicio": 17.28,
+   "dur": 0.28
+  },
+  {
+   "palabra": "shivering.",
+   "inicio": 17.56,
+   "dur": 0.44
+  }
+ ]
+}
