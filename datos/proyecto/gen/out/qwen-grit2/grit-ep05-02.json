@@ -1,0 +1,287 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He was inside it for forty. Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if a thunderstorm swallowed you? Not near it. Inside it. Two people actually lived through this.",
+ "lineas": [
+  {
+   "texto": "He was inside it for forty.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.723
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 2.173,
+   "dur": 0.745
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 3.369,
+   "dur": 0.619
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 1,
+   "t0": 4.438,
+   "dur": 5.021
+  },
+  {
+   "texto": "Today's question: what would happen if a thunderstorm swallowed you?",
+   "parrafo": 1,
+   "t0": 9.909,
+   "dur": 3.756
+  },
+  {
+   "texto": "Not near it.",
+   "parrafo": 1,
+   "t0": 14.165,
+   "dur": 1.066
+  },
+  {
+   "texto": "Inside it.",
+   "parrafo": 1,
+   "t0": 15.681,
+   "dur": 0.911
+  },
+  {
+   "texto": "Two people actually lived through this.",
+   "parrafo": 1,
+   "t0": 17.042,
+   "dur": 2.301
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.1,
+   "dur": 0.16
+  },
+  {
+   "palabra": "inside",
+   "inicio": 0.26,
+   "dur": 0.48
+  },
+  {
+   "palabra": "it",
+   "inicio": 0.74,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 0.98,
+   "dur": 0.14
+  },
+  {
+   "palabra": "forty.",
+   "inicio": 1.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 2.173,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 3.369,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 3.569,
+   "dur": 0.3
+  },
+  {
+   "palabra": "On",
+   "inicio": 4.438,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 4.658,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 4.898,
+   "dur": 0.44
+  },
+  {
+   "palabra": "we",
+   "inicio": 5.618,
+   "dur": 0.22
+  },
+  {
+   "palabra": "put",
+   "inicio": 5.838,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 6.098,
+   "dur": 0.14
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.238,
+   "dur": 0.22
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 6.458,
+   "dur": 0.6
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 7.058,
+   "dur": 0.82
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.078,
+   "dur": 0.16
+  },
+  {
+   "palabra": "see",
+   "inicio": 8.238,
+   "dur": 0.2
+  },
+  {
+   "palabra": "if",
+   "inicio": 8.438,
+   "dur": 0.14
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 8.578,
+   "dur": 0.14
+  },
+  {
+   "palabra": "make",
+   "inicio": 8.718,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 8.898,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 9.018,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 9.909,
+   "dur": 0.44
+  },
+  {
+   "palabra": "question:",
+   "inicio": 10.349,
+   "dur": 0.34
+  },
+  {
+   "palabra": "what",
+   "inicio": 11.129,
+   "dur": 0.18
+  },
+  {
+   "palabra": "would",
+   "inicio": 11.309,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happen",
+   "inicio": 11.489,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 11.809,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.009,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thunderstorm",
+   "inicio": 12.129,
+   "dur": 0.44
+  },
+  {
+   "palabra": "swallowed",
+   "inicio": 12.569,
+   "dur": 0.48
+  },
+  {
+   "palabra": "you?",
+   "inicio": 13.049,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Not",
+   "inicio": 14.165,
+   "dur": 0.3
+  },
+  {
+   "palabra": "near",
+   "inicio": 14.465,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it.",
+   "inicio": 14.805,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Inside",
+   "inicio": 15.681,
+   "dur": 0.52
+  },
+  {
+   "palabra": "it.",
+   "inicio": 16.201,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Two",
+   "inicio": 17.042,
+   "dur": 0.2
+  },
+  {
+   "palabra": "people",
+   "inicio": 17.242,
+   "dur": 0.36
+  },
+  {
+   "palabra": "actually",
+   "inicio": 17.602,
+   "dur": 0.5
+  },
+  {
+   "palabra": "lived",
+   "inicio": 18.102,
+   "dur": 0.44
+  },
+  {
+   "palabra": "through",
+   "inicio": 18.542,
+   "dur": 0.3
+  },
+  {
+   "palabra": "this.",
+   "inicio": 18.842,
+   "dur": 0.24
+  }
+ ]
+}
