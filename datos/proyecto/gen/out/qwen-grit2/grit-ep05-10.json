@@ -1,0 +1,397 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He had no warm suit. He got frostbite almost right away. Wisnierska went through the same kind of cold, around minus forty to minus fifty. When she woke up, she was covered in ice. Her ears were so frozen she nearly lost them. At minus fifty, bare skin can start to freeze in just a few minutes. Your hands and face go first. For you, yellow, at best.",
+ "lineas": [
+  {
+   "texto": "He had no warm suit.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.691
+  },
+  {
+   "texto": "He got frostbite almost right away.",
+   "parrafo": 0,
+   "t0": 2.141,
+   "dur": 2.335
+  },
+  {
+   "texto": "Wisnierska went through the same kind of cold, around minus forty to minus fifty.",
+   "parrafo": 0,
+   "t0": 4.926,
+   "dur": 4.78
+  },
+  {
+   "texto": "When she woke up, she was covered in ice.",
+   "parrafo": 0,
+   "t0": 10.156,
+   "dur": 2.28
+  },
+  {
+   "texto": "Her ears were so frozen she nearly lost them.",
+   "parrafo": 0,
+   "t0": 12.886,
+   "dur": 3.206
+  },
+  {
+   "texto": "At minus fifty, bare skin can start to freeze in just a few minutes.",
+   "parrafo": 0,
+   "t0": 16.542,
+   "dur": 3.891
+  },
+  {
+   "texto": "Your hands and face go first.",
+   "parrafo": 0,
+   "t0": 20.883,
+   "dur": 1.89
+  },
+  {
+   "texto": "For you, yellow, at best.",
+   "parrafo": 0,
+   "t0": 23.224,
+   "dur": 1.652
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "had",
+   "inicio": 0.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.42,
+   "dur": 0.3
+  },
+  {
+   "palabra": "warm",
+   "inicio": 0.72,
+   "dur": 0.38
+  },
+  {
+   "palabra": "suit.",
+   "inicio": 1.1,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 2.141,
+   "dur": 0.18
+  },
+  {
+   "palabra": "got",
+   "inicio": 2.321,
+   "dur": 0.22
+  },
+  {
+   "palabra": "frostbite",
+   "inicio": 2.541,
+   "dur": 0.7
+  },
+  {
+   "palabra": "almost",
+   "inicio": 3.241,
+   "dur": 0.26
+  },
+  {
+   "palabra": "right",
+   "inicio": 3.501,
+   "dur": 0.34
+  },
+  {
+   "palabra": "away.",
+   "inicio": 3.841,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Wisnierska",
+   "inicio": 4.926,
+   "dur": 0.72
+  },
+  {
+   "palabra": "went",
+   "inicio": 5.646,
+   "dur": 0.18
+  },
+  {
+   "palabra": "through",
+   "inicio": 5.826,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.986,
+   "dur": 0.14
+  },
+  {
+   "palabra": "same",
+   "inicio": 6.126,
+   "dur": 0.3
+  },
+  {
+   "palabra": "kind",
+   "inicio": 6.426,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.706,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cold,",
+   "inicio": 6.846,
+   "dur": 0.36
+  },
+  {
+   "palabra": "around",
+   "inicio": 7.446,
+   "dur": 0.24
+  },
+  {
+   "palabra": "minus",
+   "inicio": 7.686,
+   "dur": 0.4
+  },
+  {
+   "palabra": "forty",
+   "inicio": 8.086,
+   "dur": 0.46
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.546,
+   "dur": 0.24
+  },
+  {
+   "palabra": "minus",
+   "inicio": 8.786,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fifty.",
+   "inicio": 9.066,
+   "dur": 0.36
+  },
+  {
+   "palabra": "When",
+   "inicio": 10.156,
+   "dur": 0.14
+  },
+  {
+   "palabra": "she",
+   "inicio": 10.296,
+   "dur": 0.2
+  },
+  {
+   "palabra": "woke",
+   "inicio": 10.496,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up,",
+   "inicio": 10.736,
+   "dur": 0.24
+  },
+  {
+   "palabra": "she",
+   "inicio": 11.096,
+   "dur": 0.1
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.196,
+   "dur": 0.16
+  },
+  {
+   "palabra": "covered",
+   "inicio": 11.356,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.656,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ice.",
+   "inicio": 11.856,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Her",
+   "inicio": 12.886,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ears",
+   "inicio": 13.066,
+   "dur": 0.34
+  },
+  {
+   "palabra": "were",
+   "inicio": 13.406,
+   "dur": 0.24
+  },
+  {
+   "palabra": "so",
+   "inicio": 13.646,
+   "dur": 0.3
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 13.946,
+   "dur": 0.54
+  },
+  {
+   "palabra": "she",
+   "inicio": 14.486,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 14.766,
+   "dur": 0.32
+  },
+  {
+   "palabra": "lost",
+   "inicio": 15.086,
+   "dur": 0.44
+  },
+  {
+   "palabra": "them.",
+   "inicio": 15.526,
+   "dur": 0.32
+  },
+  {
+   "palabra": "At",
+   "inicio": 16.542,
+   "dur": 0.18
+  },
+  {
+   "palabra": "minus",
+   "inicio": 16.722,
+   "dur": 0.34
+  },
+  {
+   "palabra": "fifty,",
+   "inicio": 17.062,
+   "dur": 0.46
+  },
+  {
+   "palabra": "bare",
+   "inicio": 17.822,
+   "dur": 0.18
+  },
+  {
+   "palabra": "skin",
+   "inicio": 18.002,
+   "dur": 0.3
+  },
+  {
+   "palabra": "can",
+   "inicio": 18.302,
+   "dur": 0.28
+  },
+  {
+   "palabra": "start",
+   "inicio": 18.582,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.822,
+   "dur": 0.18
+  },
+  {
+   "palabra": "freeze",
+   "inicio": 19.002,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 19.222,
+   "dur": 0.18
+  },
+  {
+   "palabra": "just",
+   "inicio": 19.402,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.562,
+   "dur": 0.16
+  },
+  {
+   "palabra": "few",
+   "inicio": 19.722,
+   "dur": 0.14
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 19.862,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Your",
+   "inicio": 20.883,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hands",
+   "inicio": 21.023,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 21.323,
+   "dur": 0.2
+  },
+  {
+   "palabra": "face",
+   "inicio": 21.523,
+   "dur": 0.24
+  },
+  {
+   "palabra": "go",
+   "inicio": 21.763,
+   "dur": 0.3
+  },
+  {
+   "palabra": "first.",
+   "inicio": 22.063,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 23.224,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 23.424,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellow,",
+   "inicio": 23.764,
+   "dur": 0.24
+  },
+  {
+   "palabra": "at",
+   "inicio": 24.184,
+   "dur": 0.1
+  },
+  {
+   "palabra": "best.",
+   "inicio": 24.284,
+   "dur": 0.22
+  }
+ ]
+}
