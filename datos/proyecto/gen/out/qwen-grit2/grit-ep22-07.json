@@ -1,0 +1,317 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "In tests, an hour at about eighty three degrees killed half of the dried out tardigrades. A flash like that? I wouldn't count on it. Yellow. Stage two. The blast. A moment after the light, the blast wave hit. It threw him to the ground, and it burst both of his eardrums.",
+ "lineas": [
+  {
+   "texto": "In tests, an hour at about eighty three degrees killed half of the dried out tardigrades.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.516
+  },
+  {
+   "texto": "A flash like that?",
+   "parrafo": 0,
+   "t0": 4.966,
+   "dur": 1.156
+  },
+  {
+   "texto": "I wouldn't count on it.",
+   "parrafo": 0,
+   "t0": 6.622,
+   "dur": 1.321
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 8.392,
+   "dur": 0.642
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 9.484,
+   "dur": 0.795
+  },
+  {
+   "texto": "The blast.",
+   "parrafo": 1,
+   "t0": 10.73,
+   "dur": 0.833
+  },
+  {
+   "texto": "A moment after the light, the blast wave hit.",
+   "parrafo": 1,
+   "t0": 12.013,
+   "dur": 2.297
+  },
+  {
+   "texto": "It threw him to the ground, and it burst both of his eardrums.",
+   "parrafo": 1,
+   "t0": 14.76,
+   "dur": 3.444
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "In",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tests,",
+   "inicio": 0.18,
+   "dur": 0.3
+  },
+  {
+   "palabra": "an",
+   "inicio": 0.82,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hour",
+   "inicio": 0.92,
+   "dur": 0.28
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.2,
+   "dur": 0.18
+  },
+  {
+   "palabra": "about",
+   "inicio": 1.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 1.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three",
+   "inicio": 1.82,
+   "dur": 0.26
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 2.08,
+   "dur": 0.28
+  },
+  {
+   "palabra": "killed",
+   "inicio": 2.36,
+   "dur": 0.34
+  },
+  {
+   "palabra": "half",
+   "inicio": 2.7,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.04,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.22,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dried",
+   "inicio": 3.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out",
+   "inicio": 3.56,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrades.",
+   "inicio": 3.72,
+   "dur": 0.58
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.966,
+   "dur": 0.12
+  },
+  {
+   "palabra": "flash",
+   "inicio": 5.086,
+   "dur": 0.32
+  },
+  {
+   "palabra": "like",
+   "inicio": 5.406,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that?",
+   "inicio": 5.746,
+   "dur": 0.22
+  },
+  {
+   "palabra": "I",
+   "inicio": 6.622,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wouldn't",
+   "inicio": 6.782,
+   "dur": 0.44
+  },
+  {
+   "palabra": "count",
+   "inicio": 7.222,
+   "dur": 0.16
+  },
+  {
+   "palabra": "on",
+   "inicio": 7.382,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it.",
+   "inicio": 7.682,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 8.392,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 9.484,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 9.804,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.73,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blast.",
+   "inicio": 10.87,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 12.013,
+   "dur": 0.14
+  },
+  {
+   "palabra": "moment",
+   "inicio": 12.153,
+   "dur": 0.26
+  },
+  {
+   "palabra": "after",
+   "inicio": 12.413,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.733,
+   "dur": 0.18
+  },
+  {
+   "palabra": "light,",
+   "inicio": 12.913,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.273,
+   "dur": 0.06
+  },
+  {
+   "palabra": "blast",
+   "inicio": 13.313,
+   "dur": 0.32
+  },
+  {
+   "palabra": "wave",
+   "inicio": 13.633,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hit.",
+   "inicio": 13.933,
+   "dur": 0.26
+  },
+  {
+   "palabra": "It",
+   "inicio": 14.76,
+   "dur": 0.16
+  },
+  {
+   "palabra": "threw",
+   "inicio": 14.92,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 15.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.4,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.52,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ground,",
+   "inicio": 15.62,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.14,
+   "dur": 0.06
+  },
+  {
+   "palabra": "it",
+   "inicio": 16.16,
+   "dur": 0.14
+  },
+  {
+   "palabra": "burst",
+   "inicio": 16.3,
+   "dur": 0.2
+  },
+  {
+   "palabra": "both",
+   "inicio": 16.5,
+   "dur": 0.44
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.94,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 17.1,
+   "dur": 0.14
+  },
+  {
+   "palabra": "eardrums.",
+   "inicio": 17.24,
+   "dur": 0.66
+  }
+ ]
+}
