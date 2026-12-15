@@ -1,0 +1,407 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The rescue. On about her tenth day, Juliane found a small boat, and a shelter on the riverbank. It belonged to forest workers. She was too weak to take the boat, so she lay down and waited. The maggots in her arm were cleaned out with gasoline. It hurt, but it worked. The next day, the workers came back and found her. They could hardly believe what they were seeing.",
+ "lineas": [
+  {
+   "texto": "The rescue.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.945
+  },
+  {
+   "texto": "On about her tenth day, Juliane found a small boat, and a shelter on the riverbank.",
+   "parrafo": 0,
+   "t0": 1.395,
+   "dur": 4.587
+  },
+  {
+   "texto": "It belonged to forest workers.",
+   "parrafo": 0,
+   "t0": 6.432,
+   "dur": 1.977
+  },
+  {
+   "texto": "She was too weak to take the boat, so she lay down and waited.",
+   "parrafo": 0,
+   "t0": 8.859,
+   "dur": 3.401
+  },
+  {
+   "texto": "The maggots in her arm were cleaned out with gasoline.",
+   "parrafo": 0,
+   "t0": 12.71,
+   "dur": 3.577
+  },
+  {
+   "texto": "It hurt, but it worked.",
+   "parrafo": 0,
+   "t0": 16.736,
+   "dur": 1.497
+  },
+  {
+   "texto": "The next day, the workers came back and found her.",
+   "parrafo": 0,
+   "t0": 18.684,
+   "dur": 2.969
+  },
+  {
+   "texto": "They could hardly believe what they were seeing.",
+   "parrafo": 0,
+   "t0": 22.103,
+   "dur": 2.207
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 0.14,
+   "dur": 0.38
+  },
+  {
+   "palabra": "On",
+   "inicio": 1.395,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 1.595,
+   "dur": 0.18
+  },
+  {
+   "palabra": "her",
+   "inicio": 1.775,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tenth",
+   "inicio": 1.955,
+   "dur": 0.26
+  },
+  {
+   "palabra": "day,",
+   "inicio": 2.215,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Juliane",
+   "inicio": 2.895,
+   "dur": 0.4
+  },
+  {
+   "palabra": "found",
+   "inicio": 3.295,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.595,
+   "dur": 0.16
+  },
+  {
+   "palabra": "small",
+   "inicio": 3.755,
+   "dur": 0.26
+  },
+  {
+   "palabra": "boat,",
+   "inicio": 4.015,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.515,
+   "dur": 0.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.595,
+   "dur": 0.08
+  },
+  {
+   "palabra": "shelter",
+   "inicio": 4.675,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.935,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.175,
+   "dur": 0.1
+  },
+  {
+   "palabra": "riverbank.",
+   "inicio": 5.275,
+   "dur": 0.5
+  },
+  {
+   "palabra": "It",
+   "inicio": 6.432,
+   "dur": 0.12
+  },
+  {
+   "palabra": "belonged",
+   "inicio": 6.552,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.952,
+   "dur": 0.26
+  },
+  {
+   "palabra": "forest",
+   "inicio": 7.212,
+   "dur": 0.34
+  },
+  {
+   "palabra": "workers.",
+   "inicio": 7.552,
+   "dur": 0.4
+  },
+  {
+   "palabra": "She",
+   "inicio": 8.859,
+   "dur": 0.22
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.079,
+   "dur": 0.18
+  },
+  {
+   "palabra": "too",
+   "inicio": 9.259,
+   "dur": 0.28
+  },
+  {
+   "palabra": "weak",
+   "inicio": 9.539,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.799,
+   "dur": 0.24
+  },
+  {
+   "palabra": "take",
+   "inicio": 10.039,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.259,
+   "dur": 0.14
+  },
+  {
+   "palabra": "boat,",
+   "inicio": 10.399,
+   "dur": 0.26
+  },
+  {
+   "palabra": "so",
+   "inicio": 10.799,
+   "dur": 0.1
+  },
+  {
+   "palabra": "she",
+   "inicio": 10.899,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lay",
+   "inicio": 11.059,
+   "dur": 0.2
+  },
+  {
+   "palabra": "down",
+   "inicio": 11.259,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.539,
+   "dur": 0.14
+  },
+  {
+   "palabra": "waited.",
+   "inicio": 11.679,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.71,
+   "dur": 0.14
+  },
+  {
+   "palabra": "maggots",
+   "inicio": 12.85,
+   "dur": 0.5
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.35,
+   "dur": 0.14
+  },
+  {
+   "palabra": "her",
+   "inicio": 13.49,
+   "dur": 0.16
+  },
+  {
+   "palabra": "arm",
+   "inicio": 13.65,
+   "dur": 0.36
+  },
+  {
+   "palabra": "were",
+   "inicio": 14.01,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cleaned",
+   "inicio": 14.19,
+   "dur": 0.4
+  },
+  {
+   "palabra": "out",
+   "inicio": 14.59,
+   "dur": 0.28
+  },
+  {
+   "palabra": "with",
+   "inicio": 14.87,
+   "dur": 0.18
+  },
+  {
+   "palabra": "gasoline.",
+   "inicio": 15.05,
+   "dur": 0.46
+  },
+  {
+   "palabra": "It",
+   "inicio": 16.736,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hurt,",
+   "inicio": 16.916,
+   "dur": 0.32
+  },
+  {
+   "palabra": "but",
+   "inicio": 17.376,
+   "dur": 0.1
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.476,
+   "dur": 0.12
+  },
+  {
+   "palabra": "worked.",
+   "inicio": 17.596,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.684,
+   "dur": 0.12
+  },
+  {
+   "palabra": "next",
+   "inicio": 18.804,
+   "dur": 0.28
+  },
+  {
+   "palabra": "day,",
+   "inicio": 19.084,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.464,
+   "dur": 0.08
+  },
+  {
+   "palabra": "workers",
+   "inicio": 19.544,
+   "dur": 0.3
+  },
+  {
+   "palabra": "came",
+   "inicio": 19.844,
+   "dur": 0.34
+  },
+  {
+   "palabra": "back",
+   "inicio": 20.184,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 20.504,
+   "dur": 0.22
+  },
+  {
+   "palabra": "found",
+   "inicio": 20.724,
+   "dur": 0.38
+  },
+  {
+   "palabra": "her.",
+   "inicio": 21.104,
+   "dur": 0.3
+  },
+  {
+   "palabra": "They",
+   "inicio": 22.103,
+   "dur": 0.16
+  },
+  {
+   "palabra": "could",
+   "inicio": 22.263,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hardly",
+   "inicio": 22.443,
+   "dur": 0.3
+  },
+  {
+   "palabra": "believe",
+   "inicio": 22.743,
+   "dur": 0.38
+  },
+  {
+   "palabra": "what",
+   "inicio": 23.123,
+   "dur": 0.2
+  },
+  {
+   "palabra": "they",
+   "inicio": 23.323,
+   "dur": 0.14
+  },
+  {
+   "palabra": "were",
+   "inicio": 23.463,
+   "dur": 0.12
+  },
+  {
+   "palabra": "seeing.",
+   "inicio": 23.583,
+   "dur": 0.4
+  }
+ ]
+}
