@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He peed into his empty bottle, and saved it. Later, he drank it. In the mornings, he licked tiny drops of dew off the rocks. Without water, your blood gets thicker. Your heart has to work harder. Your head pounds, and your body starts to shut down. For you, the thirst is red. In heat like this, a person without water can die in about two days.",
+ "lineas": [
+  {
+   "texto": "He peed into his empty bottle, and saved it.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.429
+  },
+  {
+   "texto": "Later, he drank it.",
+   "parrafo": 0,
+   "t0": 2.879,
+   "dur": 1.039
+  },
+  {
+   "texto": "In the mornings, he licked tiny drops of dew off the rocks.",
+   "parrafo": 0,
+   "t0": 4.368,
+   "dur": 3.496
+  },
+  {
+   "texto": "Without water, your blood gets thicker.",
+   "parrafo": 0,
+   "t0": 8.314,
+   "dur": 2.147
+  },
+  {
+   "texto": "Your heart has to work harder.",
+   "parrafo": 0,
+   "t0": 10.911,
+   "dur": 1.903
+  },
+  {
+   "texto": "Your head pounds, and your body starts to shut down.",
+   "parrafo": 0,
+   "t0": 13.264,
+   "dur": 3.001
+  },
+  {
+   "texto": "For you, the thirst is red.",
+   "parrafo": 0,
+   "t0": 16.715,
+   "dur": 2.016
+  },
+  {
+   "texto": "In heat like this, a person without water can die in about two days.",
+   "parrafo": 0,
+   "t0": 19.181,
+   "dur": 4.105
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "peed",
+   "inicio": 0.14,
+   "dur": 0.36
+  },
+  {
+   "palabra": "into",
+   "inicio": 0.5,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 0.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "empty",
+   "inicio": 0.84,
+   "dur": 0.3
+  },
+  {
+   "palabra": "bottle,",
+   "inicio": 1.14,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.76,
+   "dur": 0.06
+  },
+  {
+   "palabra": "saved",
+   "inicio": 1.8,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it.",
+   "inicio": 2.14,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Later,",
+   "inicio": 2.879,
+   "dur": 0.28
+  },
+  {
+   "palabra": "he",
+   "inicio": 3.319,
+   "dur": 0.06
+  },
+  {
+   "palabra": "drank",
+   "inicio": 3.379,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it.",
+   "inicio": 3.599,
+   "dur": 0.22
+  },
+  {
+   "palabra": "In",
+   "inicio": 4.368,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.528,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mornings,",
+   "inicio": 4.628,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 5.248,
+   "dur": 0.14
+  },
+  {
+   "palabra": "licked",
+   "inicio": 5.388,
+   "dur": 0.3
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 5.688,
+   "dur": 0.34
+  },
+  {
+   "palabra": "drops",
+   "inicio": 6.028,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.368,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dew",
+   "inicio": 6.528,
+   "dur": 0.26
+  },
+  {
+   "palabra": "off",
+   "inicio": 6.788,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.148,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rocks.",
+   "inicio": 7.348,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Without",
+   "inicio": 8.314,
+   "dur": 0.28
+  },
+  {
+   "palabra": "water,",
+   "inicio": 8.594,
+   "dur": 0.44
+  },
+  {
+   "palabra": "your",
+   "inicio": 9.214,
+   "dur": 0.08
+  },
+  {
+   "palabra": "blood",
+   "inicio": 9.294,
+   "dur": 0.3
+  },
+  {
+   "palabra": "gets",
+   "inicio": 9.594,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thicker.",
+   "inicio": 9.914,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Your",
+   "inicio": 10.911,
+   "dur": 0.18
+  },
+  {
+   "palabra": "heart",
+   "inicio": 11.091,
+   "dur": 0.4
+  },
+  {
+   "palabra": "has",
+   "inicio": 11.491,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.731,
+   "dur": 0.18
+  },
+  {
+   "palabra": "work",
+   "inicio": 11.911,
+   "dur": 0.22
+  },
+  {
+   "palabra": "harder.",
+   "inicio": 12.131,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Your",
+   "inicio": 13.264,
+   "dur": 0.18
+  },
+  {
+   "palabra": "head",
+   "inicio": 13.444,
+   "dur": 0.32
+  },
+  {
+   "palabra": "pounds,",
+   "inicio": 13.764,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.384,
+   "dur": 0.08
+  },
+  {
+   "palabra": "your",
+   "inicio": 14.464,
+   "dur": 0.12
+  },
+  {
+   "palabra": "body",
+   "inicio": 14.584,
+   "dur": 0.3
+  },
+  {
+   "palabra": "starts",
+   "inicio": 14.884,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.204,
+   "dur": 0.22
+  },
+  {
+   "palabra": "shut",
+   "inicio": 15.424,
+   "dur": 0.18
+  },
+  {
+   "palabra": "down.",
+   "inicio": 15.604,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 16.715,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 16.895,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.195,
+   "dur": 0.08
+  },
+  {
+   "palabra": "thirst",
+   "inicio": 17.275,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 17.655,
+   "dur": 0.3
+  },
+  {
+   "palabra": "red.",
+   "inicio": 17.955,
+   "dur": 0.44
+  },
+  {
+   "palabra": "In",
+   "inicio": 19.181,
+   "dur": 0.16
+  },
+  {
+   "palabra": "heat",
+   "inicio": 19.341,
+   "dur": 0.28
+  },
+  {
+   "palabra": "like",
+   "inicio": 19.621,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this,",
+   "inicio": 19.841,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.361,
+   "dur": 0.08
+  },
+  {
+   "palabra": "person",
+   "inicio": 20.441,
+   "dur": 0.34
+  },
+  {
+   "palabra": "without",
+   "inicio": 20.781,
+   "dur": 0.26
+  },
+  {
+   "palabra": "water",
+   "inicio": 21.041,
+   "dur": 0.44
+  },
+  {
+   "palabra": "can",
+   "inicio": 21.481,
+   "dur": 0.24
+  },
+  {
+   "palabra": "die",
+   "inicio": 21.721,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 22.021,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 22.181,
+   "dur": 0.16
+  },
+  {
+   "palabra": "two",
+   "inicio": 22.341,
+   "dur": 0.3
+  },
+  {
+   "palabra": "days.",
+   "inicio": 22.641,
+   "dur": 0.3
+  }
+ ]
+}
