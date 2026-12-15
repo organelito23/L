@@ -1,0 +1,287 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He got two rescue breaths. And he woke up. For you, the rescue is green. Get oxygen back in time, and the body can bounce back. For me? Nobody dives a hundred meters to look for a speck in the water. I just drift away. Red.",
+ "lineas": [
+  {
+   "texto": "He got two rescue breaths.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.863
+  },
+  {
+   "texto": "And he woke up.",
+   "parrafo": 0,
+   "t0": 2.313,
+   "dur": 0.909
+  },
+  {
+   "texto": "For you, the rescue is green.",
+   "parrafo": 0,
+   "t0": 3.672,
+   "dur": 2.004
+  },
+  {
+   "texto": "Get oxygen back in time, and the body can bounce back.",
+   "parrafo": 0,
+   "t0": 6.127,
+   "dur": 3.537
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 10.114,
+   "dur": 0.677
+  },
+  {
+   "texto": "Nobody dives a hundred meters to look for a speck in the water.",
+   "parrafo": 0,
+   "t0": 11.291,
+   "dur": 3.664
+  },
+  {
+   "texto": "I just drift away.",
+   "parrafo": 0,
+   "t0": 15.404,
+   "dur": 1.329
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 17.183,
+   "dur": 0.912
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "got",
+   "inicio": 0.12,
+   "dur": 0.18
+  },
+  {
+   "palabra": "two",
+   "inicio": 0.3,
+   "dur": 0.34
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 0.64,
+   "dur": 0.48
+  },
+  {
+   "palabra": "breaths.",
+   "inicio": 1.12,
+   "dur": 0.36
+  },
+  {
+   "palabra": "And",
+   "inicio": 2.313,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 2.493,
+   "dur": 0.08
+  },
+  {
+   "palabra": "woke",
+   "inicio": 2.573,
+   "dur": 0.2
+  },
+  {
+   "palabra": "up.",
+   "inicio": 2.773,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.672,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 3.852,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.232,
+   "dur": 0.08
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 4.312,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.632,
+   "dur": 0.3
+  },
+  {
+   "palabra": "green.",
+   "inicio": 4.932,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Get",
+   "inicio": 6.127,
+   "dur": 0.2
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 6.327,
+   "dur": 0.48
+  },
+  {
+   "palabra": "back",
+   "inicio": 6.807,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.127,
+   "dur": 0.18
+  },
+  {
+   "palabra": "time,",
+   "inicio": 7.307,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.907,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.187,
+   "dur": 0.1
+  },
+  {
+   "palabra": "body",
+   "inicio": 8.287,
+   "dur": 0.28
+  },
+  {
+   "palabra": "can",
+   "inicio": 8.567,
+   "dur": 0.2
+  },
+  {
+   "palabra": "bounce",
+   "inicio": 8.767,
+   "dur": 0.26
+  },
+  {
+   "palabra": "back.",
+   "inicio": 9.027,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 10.114,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 10.314,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 11.291,
+   "dur": 0.44
+  },
+  {
+   "palabra": "dives",
+   "inicio": 11.731,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.251,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 12.451,
+   "dur": 0.34
+  },
+  {
+   "palabra": "meters",
+   "inicio": 12.791,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.151,
+   "dur": 0.26
+  },
+  {
+   "palabra": "look",
+   "inicio": 13.411,
+   "dur": 0.16
+  },
+  {
+   "palabra": "for",
+   "inicio": 13.571,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.751,
+   "dur": 0.1
+  },
+  {
+   "palabra": "speck",
+   "inicio": 13.851,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.191,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.291,
+   "dur": 0.08
+  },
+  {
+   "palabra": "water.",
+   "inicio": 14.371,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I",
+   "inicio": 15.404,
+   "dur": 0.16
+  },
+  {
+   "palabra": "just",
+   "inicio": 15.564,
+   "dur": 0.36
+  },
+  {
+   "palabra": "drift",
+   "inicio": 15.924,
+   "dur": 0.26
+  },
+  {
+   "palabra": "away.",
+   "inicio": 16.184,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 17.229,
+   "dur": 0.41
+  }
+ ]
+}
