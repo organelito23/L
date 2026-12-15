@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Nobody even knows I'm here. Then again, I don't need rescuing. The jungle is home. Yellow. So what happened next? Juliane's mother had not survived the crash. Juliane went back to the jungle anyway. She studied biology and became a scientist, just like her parents.",
+ "lineas": [
+  {
+   "texto": "Nobody even knows I'm here.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.891
+  },
+  {
+   "texto": "Then again, I don't need rescuing.",
+   "parrafo": 0,
+   "t0": 2.341,
+   "dur": 2.158
+  },
+  {
+   "texto": "The jungle is home.",
+   "parrafo": 0,
+   "t0": 4.95,
+   "dur": 1.473
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 6.873,
+   "dur": 0.642
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 7.965,
+   "dur": 1.346
+  },
+  {
+   "texto": "Juliane's mother had not survived the crash.",
+   "parrafo": 1,
+   "t0": 9.811,
+   "dur": 2.861
+  },
+  {
+   "texto": "Juliane went back to the jungle anyway.",
+   "parrafo": 1,
+   "t0": 13.122,
+   "dur": 2.366
+  },
+  {
+   "texto": "She studied biology and became a scientist, just like her parents.",
+   "parrafo": 1,
+   "t0": 15.938,
+   "dur": 3.942
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Nobody",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "even",
+   "inicio": 0.36,
+   "dur": 0.3
+  },
+  {
+   "palabra": "knows",
+   "inicio": 0.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 0.96,
+   "dur": 0.24
+  },
+  {
+   "palabra": "here.",
+   "inicio": 1.2,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Then",
+   "inicio": 2.341,
+   "dur": 0.16
+  },
+  {
+   "palabra": "again,",
+   "inicio": 2.501,
+   "dur": 0.24
+  },
+  {
+   "palabra": "I",
+   "inicio": 3.081,
+   "dur": 0.1
+  },
+  {
+   "palabra": "don't",
+   "inicio": 3.181,
+   "dur": 0.24
+  },
+  {
+   "palabra": "need",
+   "inicio": 3.421,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rescuing.",
+   "inicio": 3.601,
+   "dur": 0.7
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.95,
+   "dur": 0.16
+  },
+  {
+   "palabra": "jungle",
+   "inicio": 5.11,
+   "dur": 0.42
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.53,
+   "dur": 0.3
+  },
+  {
+   "palabra": "home.",
+   "inicio": 5.83,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 6.873,
+   "dur": 0.34
+  },
+  {
+   "palabra": "So",
+   "inicio": 7.965,
+   "dur": 0.22
+  },
+  {
+   "palabra": "what",
+   "inicio": 8.185,
+   "dur": 0.2
+  },
+  {
+   "palabra": "happened",
+   "inicio": 8.385,
+   "dur": 0.24
+  },
+  {
+   "palabra": "next?",
+   "inicio": 8.625,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Juliane's",
+   "inicio": 9.811,
+   "dur": 0.64
+  },
+  {
+   "palabra": "mother",
+   "inicio": 10.451,
+   "dur": 0.2
+  },
+  {
+   "palabra": "had",
+   "inicio": 10.651,
+   "dur": 0.26
+  },
+  {
+   "palabra": "not",
+   "inicio": 10.911,
+   "dur": 0.28
+  },
+  {
+   "palabra": "survived",
+   "inicio": 11.191,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.551,
+   "dur": 0.3
+  },
+  {
+   "palabra": "crash.",
+   "inicio": 11.851,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Juliane",
+   "inicio": 13.122,
+   "dur": 0.52
+  },
+  {
+   "palabra": "went",
+   "inicio": 13.642,
+   "dur": 0.24
+  },
+  {
+   "palabra": "back",
+   "inicio": 13.882,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.122,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.302,
+   "dur": 0.1
+  },
+  {
+   "palabra": "jungle",
+   "inicio": 14.402,
+   "dur": 0.32
+  },
+  {
+   "palabra": "anyway.",
+   "inicio": 14.722,
+   "dur": 0.4
+  },
+  {
+   "palabra": "She",
+   "inicio": 15.938,
+   "dur": 0.2
+  },
+  {
+   "palabra": "studied",
+   "inicio": 16.138,
+   "dur": 0.36
+  },
+  {
+   "palabra": "biology",
+   "inicio": 16.498,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.958,
+   "dur": 0.36
+  },
+  {
+   "palabra": "became",
+   "inicio": 17.318,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.578,
+   "dur": 0.18
+  },
+  {
+   "palabra": "scientist,",
+   "inicio": 17.758,
+   "dur": 0.5
+  },
+  {
+   "palabra": "just",
+   "inicio": 18.498,
+   "dur": 0.18
+  },
+  {
+   "palabra": "like",
+   "inicio": 18.678,
+   "dur": 0.22
+  },
+  {
+   "palabra": "her",
+   "inicio": 18.898,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parents.",
+   "inicio": 19.018,
+   "dur": 0.36
+  }
+ ]
+}
