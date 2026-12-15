@@ -1,0 +1,262 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "But Mauro has told it the same way for thirty years. And later, he went back to the Sahara, and ran the same race again. Let's look at the scoreboard. The sandstorm. The thirst. The shelter. The long walk. The rescue.",
+ "lineas": [
+  {
+   "texto": "But Mauro has told it the same way for thirty years.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.361
+  },
+  {
+   "texto": "And later, he went back to the Sahara, and ran the same race again.",
+   "parrafo": 0,
+   "t0": 3.811,
+   "dur": 3.792
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 8.053,
+   "dur": 1.385
+  },
+  {
+   "texto": "The sandstorm.",
+   "parrafo": 1,
+   "t0": 9.888,
+   "dur": 1.431
+  },
+  {
+   "texto": "The thirst.",
+   "parrafo": 1,
+   "t0": 11.768,
+   "dur": 0.857
+  },
+  {
+   "texto": "The shelter.",
+   "parrafo": 1,
+   "t0": 13.076,
+   "dur": 0.809
+  },
+  {
+   "texto": "The long walk.",
+   "parrafo": 1,
+   "t0": 14.335,
+   "dur": 1.066
+  },
+  {
+   "texto": "The rescue.",
+   "parrafo": 1,
+   "t0": 15.851,
+   "dur": 1.057
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "But",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Mauro",
+   "inicio": 0.18,
+   "dur": 0.52
+  },
+  {
+   "palabra": "has",
+   "inicio": 0.7,
+   "dur": 0.2
+  },
+  {
+   "palabra": "told",
+   "inicio": 0.9,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 1.12,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.26,
+   "dur": 0.12
+  },
+  {
+   "palabra": "same",
+   "inicio": 1.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "way",
+   "inicio": 1.68,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.94,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 2.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "years.",
+   "inicio": 2.54,
+   "dur": 0.5
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.811,
+   "dur": 0.18
+  },
+  {
+   "palabra": "later,",
+   "inicio": 3.991,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 4.431,
+   "dur": 0.12
+  },
+  {
+   "palabra": "went",
+   "inicio": 4.551,
+   "dur": 0.18
+  },
+  {
+   "palabra": "back",
+   "inicio": 4.731,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.971,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.131,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Sahara,",
+   "inicio": 5.231,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.871,
+   "dur": 0.06
+  },
+  {
+   "palabra": "ran",
+   "inicio": 5.931,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.171,
+   "dur": 0.2
+  },
+  {
+   "palabra": "same",
+   "inicio": 6.371,
+   "dur": 0.32
+  },
+  {
+   "palabra": "race",
+   "inicio": 6.691,
+   "dur": 0.3
+  },
+  {
+   "palabra": "again.",
+   "inicio": 6.991,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 8.053,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 8.333,
+   "dur": 0.14
+  },
+  {
+   "palabra": "at",
+   "inicio": 8.473,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.593,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 8.693,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.888,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sandstorm.",
+   "inicio": 10.028,
+   "dur": 0.9
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.768,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thirst.",
+   "inicio": 11.908,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.076,
+   "dur": 0.14
+  },
+  {
+   "palabra": "shelter.",
+   "inicio": 13.216,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.335,
+   "dur": 0.12
+  },
+  {
+   "palabra": "long",
+   "inicio": 14.455,
+   "dur": 0.36
+  },
+  {
+   "palabra": "walk.",
+   "inicio": 14.815,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.851,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 15.971,
+   "dur": 0.44
+  }
+ ]
+}
