@@ -1,0 +1,372 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "His main parachute opened about five kilometers up. From the step to the desert floor, the whole trip down took less than fourteen minutes. He landed safely in the New Mexico desert. His swollen hand went back to normal about three hours later. For you, the landing is green. If the parachutes work, you walk away. For me? Where would I even land?",
+ "lineas": [
+  {
+   "texto": "His main parachute opened about five kilometers up.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.659
+  },
+  {
+   "texto": "From the step to the desert floor, the whole trip down took less than fourteen minutes.",
+   "parrafo": 0,
+   "t0": 3.109,
+   "dur": 4.664
+  },
+  {
+   "texto": "He landed safely in the New Mexico desert.",
+   "parrafo": 0,
+   "t0": 8.223,
+   "dur": 2.437
+  },
+  {
+   "texto": "His swollen hand went back to normal about three hours later.",
+   "parrafo": 0,
+   "t0": 11.11,
+   "dur": 3.577
+  },
+  {
+   "texto": "For you, the landing is green.",
+   "parrafo": 0,
+   "t0": 15.137,
+   "dur": 2.196
+  },
+  {
+   "texto": "If the parachutes work, you walk away.",
+   "parrafo": 0,
+   "t0": 17.783,
+   "dur": 2.164
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 20.397,
+   "dur": 0.562
+  },
+  {
+   "texto": "Where would I even land?",
+   "parrafo": 0,
+   "t0": 21.458,
+   "dur": 1.493
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "His",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "main",
+   "inicio": 0.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "parachute",
+   "inicio": 0.42,
+   "dur": 0.44
+  },
+  {
+   "palabra": "opened",
+   "inicio": 0.86,
+   "dur": 0.38
+  },
+  {
+   "palabra": "about",
+   "inicio": 1.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "five",
+   "inicio": 1.48,
+   "dur": 0.34
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 1.82,
+   "dur": 0.44
+  },
+  {
+   "palabra": "up.",
+   "inicio": 2.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "From",
+   "inicio": 3.109,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.309,
+   "dur": 0.14
+  },
+  {
+   "palabra": "step",
+   "inicio": 3.449,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.689,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.889,
+   "dur": 0.1
+  },
+  {
+   "palabra": "desert",
+   "inicio": 3.989,
+   "dur": 0.22
+  },
+  {
+   "palabra": "floor,",
+   "inicio": 4.209,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.969,
+   "dur": 0.06
+  },
+  {
+   "palabra": "whole",
+   "inicio": 5.029,
+   "dur": 0.22
+  },
+  {
+   "palabra": "trip",
+   "inicio": 5.249,
+   "dur": 0.3
+  },
+  {
+   "palabra": "down",
+   "inicio": 5.549,
+   "dur": 0.38
+  },
+  {
+   "palabra": "took",
+   "inicio": 5.929,
+   "dur": 0.24
+  },
+  {
+   "palabra": "less",
+   "inicio": 6.169,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 6.409,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fourteen",
+   "inicio": 6.629,
+   "dur": 0.4
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 7.029,
+   "dur": 0.48
+  },
+  {
+   "palabra": "He",
+   "inicio": 8.223,
+   "dur": 0.16
+  },
+  {
+   "palabra": "landed",
+   "inicio": 8.383,
+   "dur": 0.34
+  },
+  {
+   "palabra": "safely",
+   "inicio": 8.723,
+   "dur": 0.44
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.163,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.383,
+   "dur": 0.1
+  },
+  {
+   "palabra": "New",
+   "inicio": 9.483,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Mexico",
+   "inicio": 9.623,
+   "dur": 0.34
+  },
+  {
+   "palabra": "desert.",
+   "inicio": 9.963,
+   "dur": 0.34
+  },
+  {
+   "palabra": "His",
+   "inicio": 11.11,
+   "dur": 0.14
+  },
+  {
+   "palabra": "swollen",
+   "inicio": 11.25,
+   "dur": 0.42
+  },
+  {
+   "palabra": "hand",
+   "inicio": 11.67,
+   "dur": 0.34
+  },
+  {
+   "palabra": "went",
+   "inicio": 12.01,
+   "dur": 0.24
+  },
+  {
+   "palabra": "back",
+   "inicio": 12.25,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.47,
+   "dur": 0.2
+  },
+  {
+   "palabra": "normal",
+   "inicio": 12.67,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 12.95,
+   "dur": 0.3
+  },
+  {
+   "palabra": "three",
+   "inicio": 13.25,
+   "dur": 0.42
+  },
+  {
+   "palabra": "hours",
+   "inicio": 13.67,
+   "dur": 0.34
+  },
+  {
+   "palabra": "later.",
+   "inicio": 14.01,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.137,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 15.317,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.857,
+   "dur": 0.2
+  },
+  {
+   "palabra": "landing",
+   "inicio": 16.057,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.397,
+   "dur": 0.28
+  },
+  {
+   "palabra": "green.",
+   "inicio": 16.677,
+   "dur": 0.3
+  },
+  {
+   "palabra": "If",
+   "inicio": 17.783,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.923,
+   "dur": 0.14
+  },
+  {
+   "palabra": "parachutes",
+   "inicio": 18.063,
+   "dur": 0.54
+  },
+  {
+   "palabra": "work,",
+   "inicio": 18.603,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 19.023,
+   "dur": 0.1
+  },
+  {
+   "palabra": "walk",
+   "inicio": 19.123,
+   "dur": 0.2
+  },
+  {
+   "palabra": "away.",
+   "inicio": 19.323,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 20.397,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 20.557,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Where",
+   "inicio": 21.458,
+   "dur": 0.18
+  },
+  {
+   "palabra": "would",
+   "inicio": 21.638,
+   "dur": 0.18
+  },
+  {
+   "palabra": "I",
+   "inicio": 21.818,
+   "dur": 0.12
+  },
+  {
+   "palabra": "even",
+   "inicio": 21.938,
+   "dur": 0.22
+  },
+  {
+   "palabra": "land?",
+   "inicio": 22.158,
+   "dur": 0.4
+  }
+ ]
+}
