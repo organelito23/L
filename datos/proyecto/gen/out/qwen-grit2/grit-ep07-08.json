@@ -1,0 +1,417 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Just open air, at more than a thousand kilometers per hour. At that speed, a loose arm can be ripped out of place. So his arms and legs were strapped down, so they couldn't fly around. He wore a helmet, and bit down on a mouthpiece to protect his teeth. For you, the wind is yellow. Only the straps keep you in one piece. For me? The air just flows around me.",
+ "lineas": [
+  {
+   "texto": "Just open air, at more than a thousand kilometers per hour.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.581
+  },
+  {
+   "texto": "At that speed, a loose arm can be ripped out of place.",
+   "parrafo": 0,
+   "t0": 4.031,
+   "dur": 3.111
+  },
+  {
+   "texto": "So his arms and legs were strapped down, so they couldn't fly around.",
+   "parrafo": 0,
+   "t0": 7.591,
+   "dur": 3.314
+  },
+  {
+   "texto": "He wore a helmet, and bit down on a mouthpiece to protect his teeth.",
+   "parrafo": 0,
+   "t0": 11.356,
+   "dur": 4.002
+  },
+  {
+   "texto": "For you, the wind is yellow.",
+   "parrafo": 0,
+   "t0": 15.808,
+   "dur": 2.319
+  },
+  {
+   "texto": "Only the straps keep you in one piece.",
+   "parrafo": 0,
+   "t0": 18.577,
+   "dur": 2.291
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 21.318,
+   "dur": 0.708
+  },
+  {
+   "texto": "The air just flows around me.",
+   "parrafo": 0,
+   "t0": 22.526,
+   "dur": 2.176
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Just",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "open",
+   "inicio": 0.2,
+   "dur": 0.38
+  },
+  {
+   "palabra": "air,",
+   "inicio": 0.58,
+   "dur": 0.42
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.12,
+   "dur": 0.1
+  },
+  {
+   "palabra": "more",
+   "inicio": 1.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "than",
+   "inicio": 1.4,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.6,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 1.72,
+   "dur": 0.46
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 2.18,
+   "dur": 0.56
+  },
+  {
+   "palabra": "per",
+   "inicio": 2.74,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 3.08,
+   "dur": 0.26
+  },
+  {
+   "palabra": "At",
+   "inicio": 4.031,
+   "dur": 0.2
+  },
+  {
+   "palabra": "that",
+   "inicio": 4.231,
+   "dur": 0.2
+  },
+  {
+   "palabra": "speed,",
+   "inicio": 4.431,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.971,
+   "dur": 0.1
+  },
+  {
+   "palabra": "loose",
+   "inicio": 5.071,
+   "dur": 0.2
+  },
+  {
+   "palabra": "arm",
+   "inicio": 5.271,
+   "dur": 0.32
+  },
+  {
+   "palabra": "can",
+   "inicio": 5.591,
+   "dur": 0.18
+  },
+  {
+   "palabra": "be",
+   "inicio": 5.771,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ripped",
+   "inicio": 5.931,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out",
+   "inicio": 6.171,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.391,
+   "dur": 0.14
+  },
+  {
+   "palabra": "place.",
+   "inicio": 6.531,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So",
+   "inicio": 7.592,
+   "dur": 0.22
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.812,
+   "dur": 0.16
+  },
+  {
+   "palabra": "arms",
+   "inicio": 7.972,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.192,
+   "dur": 0.18
+  },
+  {
+   "palabra": "legs",
+   "inicio": 8.372,
+   "dur": 0.2
+  },
+  {
+   "palabra": "were",
+   "inicio": 8.572,
+   "dur": 0.18
+  },
+  {
+   "palabra": "strapped",
+   "inicio": 8.752,
+   "dur": 0.42
+  },
+  {
+   "palabra": "down,",
+   "inicio": 9.172,
+   "dur": 0.24
+  },
+  {
+   "palabra": "so",
+   "inicio": 9.532,
+   "dur": 0.08
+  },
+  {
+   "palabra": "they",
+   "inicio": 9.612,
+   "dur": 0.12
+  },
+  {
+   "palabra": "couldn't",
+   "inicio": 9.732,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fly",
+   "inicio": 10.052,
+   "dur": 0.2
+  },
+  {
+   "palabra": "around.",
+   "inicio": 10.252,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.356,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wore",
+   "inicio": 11.516,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.736,
+   "dur": 0.14
+  },
+  {
+   "palabra": "helmet,",
+   "inicio": 11.876,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.616,
+   "dur": 0.08
+  },
+  {
+   "palabra": "bit",
+   "inicio": 12.696,
+   "dur": 0.28
+  },
+  {
+   "palabra": "down",
+   "inicio": 12.976,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on",
+   "inicio": 13.336,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.536,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mouthpiece",
+   "inicio": 13.636,
+   "dur": 0.52
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.156,
+   "dur": 0.22
+  },
+  {
+   "palabra": "protect",
+   "inicio": 14.376,
+   "dur": 0.36
+  },
+  {
+   "palabra": "his",
+   "inicio": 14.736,
+   "dur": 0.2
+  },
+  {
+   "palabra": "teeth.",
+   "inicio": 14.936,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.808,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 16.008,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.728,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wind",
+   "inicio": 16.888,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 17.208,
+   "dur": 0.24
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 17.448,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Only",
+   "inicio": 18.577,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.857,
+   "dur": 0.2
+  },
+  {
+   "palabra": "straps",
+   "inicio": 19.057,
+   "dur": 0.28
+  },
+  {
+   "palabra": "keep",
+   "inicio": 19.337,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 19.677,
+   "dur": 0.16
+  },
+  {
+   "palabra": "in",
+   "inicio": 19.837,
+   "dur": 0.16
+  },
+  {
+   "palabra": "one",
+   "inicio": 19.997,
+   "dur": 0.28
+  },
+  {
+   "palabra": "piece.",
+   "inicio": 20.277,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 21.318,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 21.498,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 22.526,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air",
+   "inicio": 22.666,
+   "dur": 0.38
+  },
+  {
+   "palabra": "just",
+   "inicio": 23.046,
+   "dur": 0.26
+  },
+  {
+   "palabra": "flows",
+   "inicio": 23.306,
+   "dur": 0.34
+  },
+  {
+   "palabra": "around",
+   "inicio": 23.646,
+   "dur": 0.46
+  },
+  {
+   "palabra": "me.",
+   "inicio": 24.106,
+   "dur": 0.34
+  }
+ ]
+}
