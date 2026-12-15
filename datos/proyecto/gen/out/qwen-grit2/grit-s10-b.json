@@ -1,0 +1,238 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Trapped under the ice, she finds a small pocket of air, and fights for about forty minutes. Then she stops moving. Her body gets colder than any doctor thought a person could survive. But that cold was also protecting her brain.",
+ "lineas": [
+  {
+   "texto": "Trapped under the ice, she finds a small pocket of air, and fights for about forty minutes.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.21
+  },
+  {
+   "texto": "Then she stops moving.",
+   "parrafo": 0,
+   "t0": 5.66,
+   "dur": 1.232
+  },
+  {
+   "texto": "Her body gets colder than any doctor thought a person could survive.",
+   "parrafo": 1,
+   "t0": 7.342,
+   "dur": 4.262
+  },
+  {
+   "texto": "But that cold was also protecting her brain.",
+   "parrafo": 1,
+   "t0": 12.054,
+   "dur": 2.639
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Trapped",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "under",
+   "inicio": 0.36,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.54,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ice,",
+   "inicio": 0.72,
+   "dur": 0.28
+  },
+  {
+   "palabra": "she",
+   "inicio": 1.28,
+   "dur": 0.12
+  },
+  {
+   "palabra": "finds",
+   "inicio": 1.4,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.7,
+   "dur": 0.18
+  },
+  {
+   "palabra": "small",
+   "inicio": 1.88,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pocket",
+   "inicio": 2.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.52,
+   "dur": 0.16
+  },
+  {
+   "palabra": "air,",
+   "inicio": 2.68,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.26,
+   "dur": 0.06
+  },
+  {
+   "palabra": "fights",
+   "inicio": 3.32,
+   "dur": 0.3
+  },
+  {
+   "palabra": "for",
+   "inicio": 3.62,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 3.9,
+   "dur": 0.22
+  },
+  {
+   "palabra": "forty",
+   "inicio": 4.12,
+   "dur": 0.36
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 4.48,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Then",
+   "inicio": 5.66,
+   "dur": 0.16
+  },
+  {
+   "palabra": "she",
+   "inicio": 5.82,
+   "dur": 0.16
+  },
+  {
+   "palabra": "stops",
+   "inicio": 5.98,
+   "dur": 0.3
+  },
+  {
+   "palabra": "moving.",
+   "inicio": 6.28,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Her",
+   "inicio": 7.342,
+   "dur": 0.18
+  },
+  {
+   "palabra": "body",
+   "inicio": 7.522,
+   "dur": 0.38
+  },
+  {
+   "palabra": "gets",
+   "inicio": 7.902,
+   "dur": 0.26
+  },
+  {
+   "palabra": "colder",
+   "inicio": 8.162,
+   "dur": 0.36
+  },
+  {
+   "palabra": "than",
+   "inicio": 8.522,
+   "dur": 0.26
+  },
+  {
+   "palabra": "any",
+   "inicio": 8.782,
+   "dur": 0.32
+  },
+  {
+   "palabra": "doctor",
+   "inicio": 9.102,
+   "dur": 0.38
+  },
+  {
+   "palabra": "thought",
+   "inicio": 9.482,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.882,
+   "dur": 0.12
+  },
+  {
+   "palabra": "person",
+   "inicio": 10.002,
+   "dur": 0.36
+  },
+  {
+   "palabra": "could",
+   "inicio": 10.362,
+   "dur": 0.24
+  },
+  {
+   "palabra": "survive.",
+   "inicio": 10.602,
+   "dur": 0.38
+  },
+  {
+   "palabra": "But",
+   "inicio": 12.077,
+   "dur": 0.212
+  },
+  {
+   "palabra": "that",
+   "inicio": 12.312,
+   "dur": 0.211
+  },
+  {
+   "palabra": "cold",
+   "inicio": 12.547,
+   "dur": 0.211
+  },
+  {
+   "palabra": "was",
+   "inicio": 12.994,
+   "dur": 0.06
+  },
+  {
+   "palabra": "also",
+   "inicio": 13.087,
+   "dur": 0.295
+  },
+  {
+   "palabra": "protecting",
+   "inicio": 13.414,
+   "dur": 0.295
+  },
+  {
+   "palabra": "her",
+   "inicio": 13.742,
+   "dur": 0.295
+  },
+  {
+   "palabra": "brain.",
+   "inicio": 14.07,
+   "dur": 0.295
+  }
+ ]
+}
