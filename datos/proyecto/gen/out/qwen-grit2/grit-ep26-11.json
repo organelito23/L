@@ -1,0 +1,337 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The roof. Back in Alabama, one piece of the rock is still falling. By now, the air has slowed it down a lot. But it's still heavy. Almost four kilos. It hits the roof of Ann's house. It punches a hole about a meter wide. And it comes down through the ceiling, into the living room.",
+ "lineas": [
+  {
+   "texto": "The roof.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.693
+  },
+  {
+   "texto": "Back in Alabama, one piece of the rock is still falling.",
+   "parrafo": 0,
+   "t0": 1.143,
+   "dur": 3.712
+  },
+  {
+   "texto": "By now, the air has slowed it down a lot.",
+   "parrafo": 0,
+   "t0": 5.305,
+   "dur": 3.147
+  },
+  {
+   "texto": "But it's still heavy.",
+   "parrafo": 0,
+   "t0": 8.902,
+   "dur": 1.121
+  },
+  {
+   "texto": "Almost four kilos.",
+   "parrafo": 0,
+   "t0": 10.473,
+   "dur": 1.47
+  },
+  {
+   "texto": "It hits the roof of Ann's house.",
+   "parrafo": 0,
+   "t0": 12.392,
+   "dur": 1.87
+  },
+  {
+   "texto": "It punches a hole about a meter wide.",
+   "parrafo": 0,
+   "t0": 14.713,
+   "dur": 2.271
+  },
+  {
+   "texto": "And it comes down through the ceiling, into the living room.",
+   "parrafo": 0,
+   "t0": 17.433,
+   "dur": 3.007
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "roof.",
+   "inicio": 0.14,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Back",
+   "inicio": 1.142,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.322,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Alabama,",
+   "inicio": 1.522,
+   "dur": 0.34
+  },
+  {
+   "palabra": "one",
+   "inicio": 2.522,
+   "dur": 0.3
+  },
+  {
+   "palabra": "piece",
+   "inicio": 2.822,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.102,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.262,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rock",
+   "inicio": 3.383,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.662,
+   "dur": 0.2
+  },
+  {
+   "palabra": "still",
+   "inicio": 3.863,
+   "dur": 0.26
+  },
+  {
+   "palabra": "falling.",
+   "inicio": 4.123,
+   "dur": 0.4
+  },
+  {
+   "palabra": "By",
+   "inicio": 5.305,
+   "dur": 0.2
+  },
+  {
+   "palabra": "now,",
+   "inicio": 5.505,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.025,
+   "dur": 0.1
+  },
+  {
+   "palabra": "air",
+   "inicio": 6.125,
+   "dur": 0.28
+  },
+  {
+   "palabra": "has",
+   "inicio": 6.405,
+   "dur": 0.18
+  },
+  {
+   "palabra": "slowed",
+   "inicio": 6.585,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.905,
+   "dur": 0.18
+  },
+  {
+   "palabra": "down",
+   "inicio": 7.085,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.425,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lot.",
+   "inicio": 7.805,
+   "dur": 0.34
+  },
+  {
+   "palabra": "But",
+   "inicio": 8.902,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it's",
+   "inicio": 9.062,
+   "dur": 0.24
+  },
+  {
+   "palabra": "still",
+   "inicio": 9.302,
+   "dur": 0.16
+  },
+  {
+   "palabra": "heavy.",
+   "inicio": 9.462,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Almost",
+   "inicio": 10.473,
+   "dur": 0.28
+  },
+  {
+   "palabra": "four",
+   "inicio": 10.753,
+   "dur": 0.38
+  },
+  {
+   "palabra": "kilos.",
+   "inicio": 11.133,
+   "dur": 0.34
+  },
+  {
+   "palabra": "It",
+   "inicio": 12.392,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hits",
+   "inicio": 12.552,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.792,
+   "dur": 0.22
+  },
+  {
+   "palabra": "roof",
+   "inicio": 13.012,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.232,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Ann's",
+   "inicio": 13.412,
+   "dur": 0.4
+  },
+  {
+   "palabra": "house.",
+   "inicio": 13.812,
+   "dur": 0.18
+  },
+  {
+   "palabra": "It",
+   "inicio": 14.713,
+   "dur": 0.14
+  },
+  {
+   "palabra": "punches",
+   "inicio": 14.853,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.193,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hole",
+   "inicio": 15.413,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 15.693,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.933,
+   "dur": 0.14
+  },
+  {
+   "palabra": "meter",
+   "inicio": 16.073,
+   "dur": 0.2
+  },
+  {
+   "palabra": "wide.",
+   "inicio": 16.272,
+   "dur": 0.4
+  },
+  {
+   "palabra": "And",
+   "inicio": 17.433,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.593,
+   "dur": 0.1
+  },
+  {
+   "palabra": "comes",
+   "inicio": 17.693,
+   "dur": 0.3
+  },
+  {
+   "palabra": "down",
+   "inicio": 17.993,
+   "dur": 0.34
+  },
+  {
+   "palabra": "through",
+   "inicio": 18.333,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.533,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ceiling,",
+   "inicio": 18.673,
+   "dur": 0.36
+  },
+  {
+   "palabra": "into",
+   "inicio": 19.273,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.473,
+   "dur": 0.2
+  },
+  {
+   "palabra": "living",
+   "inicio": 19.673,
+   "dur": 0.22
+  },
+  {
+   "palabra": "room.",
+   "inicio": 19.893,
+   "dur": 0.34
+  }
+ ]
+}
