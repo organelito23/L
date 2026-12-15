@@ -1,0 +1,287 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For me? Scientists blasted tardigrades with gamma rays. It took about five thousand grays to kill half of them. That's at least a thousand times more than you. Green. So what happened next? Japan surrendered a few days later, and the war ended. Tsutomu healed slowly.",
+ "lineas": [
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.562
+  },
+  {
+   "texto": "Scientists blasted tardigrades with gamma rays.",
+   "parrafo": 0,
+   "t0": 1.062,
+   "dur": 2.964
+  },
+  {
+   "texto": "It took about five thousand grays to kill half of them.",
+   "parrafo": 0,
+   "t0": 4.476,
+   "dur": 2.847
+  },
+  {
+   "texto": "That's at least a thousand times more than you.",
+   "parrafo": 0,
+   "t0": 7.773,
+   "dur": 2.594
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 10.816,
+   "dur": 0.729
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 11.996,
+   "dur": 1.346
+  },
+  {
+   "texto": "Japan surrendered a few days later, and the war ended.",
+   "parrafo": 1,
+   "t0": 13.841,
+   "dur": 3.058
+  },
+  {
+   "texto": "Tsutomu healed slowly.",
+   "parrafo": 1,
+   "t0": 17.349,
+   "dur": 1.631
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 0.16,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 1.062,
+   "dur": 0.48
+  },
+  {
+   "palabra": "blasted",
+   "inicio": 1.542,
+   "dur": 0.78
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 2.322,
+   "dur": 0.62
+  },
+  {
+   "palabra": "with",
+   "inicio": 2.942,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gamma",
+   "inicio": 3.102,
+   "dur": 0.3
+  },
+  {
+   "palabra": "rays.",
+   "inicio": 3.402,
+   "dur": 0.38
+  },
+  {
+   "palabra": "It",
+   "inicio": 4.476,
+   "dur": 0.12
+  },
+  {
+   "palabra": "took",
+   "inicio": 4.596,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 4.756,
+   "dur": 0.22
+  },
+  {
+   "palabra": "five",
+   "inicio": 4.976,
+   "dur": 0.34
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 5.316,
+   "dur": 0.34
+  },
+  {
+   "palabra": "grays",
+   "inicio": 5.656,
+   "dur": 0.46
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.116,
+   "dur": 0.12
+  },
+  {
+   "palabra": "kill",
+   "inicio": 6.236,
+   "dur": 0.2
+  },
+  {
+   "palabra": "half",
+   "inicio": 6.436,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.696,
+   "dur": 0.2
+  },
+  {
+   "palabra": "them.",
+   "inicio": 6.896,
+   "dur": 0.2
+  },
+  {
+   "palabra": "That's",
+   "inicio": 7.773,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 8.093,
+   "dur": 0.08
+  },
+  {
+   "palabra": "least",
+   "inicio": 8.173,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.353,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 8.593,
+   "dur": 0.36
+  },
+  {
+   "palabra": "times",
+   "inicio": 8.953,
+   "dur": 0.4
+  },
+  {
+   "palabra": "more",
+   "inicio": 9.353,
+   "dur": 0.32
+  },
+  {
+   "palabra": "than",
+   "inicio": 9.673,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you.",
+   "inicio": 9.913,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 10.816,
+   "dur": 0.34
+  },
+  {
+   "palabra": "So",
+   "inicio": 11.996,
+   "dur": 0.22
+  },
+  {
+   "palabra": "what",
+   "inicio": 12.216,
+   "dur": 0.2
+  },
+  {
+   "palabra": "happened",
+   "inicio": 12.416,
+   "dur": 0.24
+  },
+  {
+   "palabra": "next?",
+   "inicio": 12.656,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Japan",
+   "inicio": 13.841,
+   "dur": 0.44
+  },
+  {
+   "palabra": "surrendered",
+   "inicio": 14.281,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.821,
+   "dur": 0.2
+  },
+  {
+   "palabra": "few",
+   "inicio": 15.021,
+   "dur": 0.16
+  },
+  {
+   "palabra": "days",
+   "inicio": 15.181,
+   "dur": 0.2
+  },
+  {
+   "palabra": "later,",
+   "inicio": 15.381,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.881,
+   "dur": 0.08
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.961,
+   "dur": 0.1
+  },
+  {
+   "palabra": "war",
+   "inicio": 16.061,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ended.",
+   "inicio": 16.261,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Tsutomu",
+   "inicio": 17.349,
+   "dur": 0.6
+  },
+  {
+   "palabra": "healed",
+   "inicio": 17.949,
+   "dur": 0.22
+  },
+  {
+   "palabra": "slowly.",
+   "inicio": 18.169,
+   "dur": 0.38
+  }
+ ]
+}
