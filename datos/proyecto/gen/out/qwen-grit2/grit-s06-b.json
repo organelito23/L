@@ -1,0 +1,291 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "In a hard turn, an engine loses power. In two or three seconds, the plane comes apart around him. His crewmate, Jim Zwayer, didn't survive. Weaver blacks out. When he wakes up, his faceplate is frozen over. He can't see anything. For a moment, he thinks he's dead.",
+ "lineas": [
+  {
+   "texto": "In a hard turn, an engine loses power.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.836
+  },
+  {
+   "texto": "In two or three seconds, the plane comes apart around him.",
+   "parrafo": 0,
+   "t0": 3.286,
+   "dur": 3.147
+  },
+  {
+   "texto": "His crewmate, Jim Zwayer, didn't survive.",
+   "parrafo": 0,
+   "t0": 6.883,
+   "dur": 2.79
+  },
+  {
+   "texto": "Weaver blacks out.",
+   "parrafo": 1,
+   "t0": 10.124,
+   "dur": 1.149
+  },
+  {
+   "texto": "When he wakes up, his faceplate is frozen over.",
+   "parrafo": 1,
+   "t0": 11.723,
+   "dur": 2.532
+  },
+  {
+   "texto": "He can't see anything.",
+   "parrafo": 1,
+   "t0": 14.704,
+   "dur": 1.356
+  },
+  {
+   "texto": "For a moment, he thinks he's dead.",
+   "parrafo": 1,
+   "t0": 16.51,
+   "dur": 1.806
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "In",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hard",
+   "inicio": 0.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "turn,",
+   "inicio": 0.52,
+   "dur": 0.38
+  },
+  {
+   "palabra": "an",
+   "inicio": 1.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "engine",
+   "inicio": 1.4,
+   "dur": 0.36
+  },
+  {
+   "palabra": "loses",
+   "inicio": 1.76,
+   "dur": 0.34
+  },
+  {
+   "palabra": "power.",
+   "inicio": 2.1,
+   "dur": 0.46
+  },
+  {
+   "palabra": "In",
+   "inicio": 3.286,
+   "dur": 0.16
+  },
+  {
+   "palabra": "two",
+   "inicio": 3.446,
+   "dur": 0.3
+  },
+  {
+   "palabra": "or",
+   "inicio": 3.746,
+   "dur": 0.12
+  },
+  {
+   "palabra": "three",
+   "inicio": 3.866,
+   "dur": 0.24
+  },
+  {
+   "palabra": "seconds,",
+   "inicio": 4.106,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.706,
+   "dur": 0.08
+  },
+  {
+   "palabra": "plane",
+   "inicio": 4.786,
+   "dur": 0.24
+  },
+  {
+   "palabra": "comes",
+   "inicio": 5.026,
+   "dur": 0.28
+  },
+  {
+   "palabra": "apart",
+   "inicio": 5.306,
+   "dur": 0.2
+  },
+  {
+   "palabra": "around",
+   "inicio": 5.506,
+   "dur": 0.36
+  },
+  {
+   "palabra": "him.",
+   "inicio": 5.866,
+   "dur": 0.36
+  },
+  {
+   "palabra": "His",
+   "inicio": 6.883,
+   "dur": 0.16
+  },
+  {
+   "palabra": "crewmate,",
+   "inicio": 7.043,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Jim",
+   "inicio": 7.803,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Zwayer,",
+   "inicio": 7.983,
+   "dur": 0.54
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 8.643,
+   "dur": 0.28
+  },
+  {
+   "palabra": "survive.",
+   "inicio": 8.923,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Weaver",
+   "inicio": 10.124,
+   "dur": 0.32
+  },
+  {
+   "palabra": "blacks",
+   "inicio": 10.444,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out.",
+   "inicio": 10.664,
+   "dur": 0.36
+  },
+  {
+   "palabra": "When",
+   "inicio": 11.722,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he",
+   "inicio": 11.862,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wakes",
+   "inicio": 12.022,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up,",
+   "inicio": 12.282,
+   "dur": 0.22
+  },
+  {
+   "palabra": "his",
+   "inicio": 12.603,
+   "dur": 0.12
+  },
+  {
+   "palabra": "faceplate",
+   "inicio": 12.722,
+   "dur": 0.5
+  },
+  {
+   "palabra": "is",
+   "inicio": 13.222,
+   "dur": 0.18
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 13.402,
+   "dur": 0.32
+  },
+  {
+   "palabra": "over.",
+   "inicio": 13.722,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 14.704,
+   "dur": 0.12
+  },
+  {
+   "palabra": "can't",
+   "inicio": 14.824,
+   "dur": 0.34
+  },
+  {
+   "palabra": "see",
+   "inicio": 15.164,
+   "dur": 0.2
+  },
+  {
+   "palabra": "anything.",
+   "inicio": 15.364,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 16.51,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.67,
+   "dur": 0.12
+  },
+  {
+   "palabra": "moment,",
+   "inicio": 16.79,
+   "dur": 0.28
+  },
+  {
+   "palabra": "he",
+   "inicio": 17.21,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thinks",
+   "inicio": 17.31,
+   "dur": 0.24
+  },
+  {
+   "palabra": "he's",
+   "inicio": 17.55,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dead.",
+   "inicio": 17.83,
+   "dur": 0.22
+  }
+ ]
+}
