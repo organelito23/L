@@ -1,0 +1,492 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So what happened next? Matt woke up bleeding and confused, wearing only his boxer shorts. He climbed over a barbed wire fence, ran down a gravel road, and knocked on a neighbor's door. His brother came to pick him up. Back at the home, only the deck was still standing. His grandmother and his uncle had been buried under the wreckage. Both got themselves out alive. Today, his flight is still the Guinness World Record for the farthest anyone has been carried by a tornado and survived.",
+ "lineas": [
+  {
+   "texto": "So what happened next?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.337
+  },
+  {
+   "texto": "Matt woke up bleeding and confused, wearing only his boxer shorts.",
+   "parrafo": 0,
+   "t0": 1.837,
+   "dur": 3.973
+  },
+  {
+   "texto": "He climbed over a barbed wire fence, ran down a gravel road, and knocked on a neighbor's door.",
+   "parrafo": 0,
+   "t0": 6.259,
+   "dur": 5.184
+  },
+  {
+   "texto": "His brother came to pick him up.",
+   "parrafo": 0,
+   "t0": 11.893,
+   "dur": 1.708
+  },
+  {
+   "texto": "Back at the home, only the deck was still standing.",
+   "parrafo": 0,
+   "t0": 14.051,
+   "dur": 2.93
+  },
+  {
+   "texto": "His grandmother and his uncle had been buried under the wreckage.",
+   "parrafo": 0,
+   "t0": 17.431,
+   "dur": 3.434
+  },
+  {
+   "texto": "Both got themselves out alive.",
+   "parrafo": 0,
+   "t0": 21.315,
+   "dur": 1.782
+  },
+  {
+   "texto": "Today, his flight is still the Guinness World Record for the farthest anyone has been carried by a tornado and survived.",
+   "parrafo": 0,
+   "t0": 23.548,
+   "dur": 6.706
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 0.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "happened",
+   "inicio": 0.46,
+   "dur": 0.26
+  },
+  {
+   "palabra": "next?",
+   "inicio": 0.72,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Matt",
+   "inicio": 1.837,
+   "dur": 0.3
+  },
+  {
+   "palabra": "woke",
+   "inicio": 2.137,
+   "dur": 0.36
+  },
+  {
+   "palabra": "up",
+   "inicio": 2.497,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bleeding",
+   "inicio": 2.677,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.097,
+   "dur": 0.22
+  },
+  {
+   "palabra": "confused,",
+   "inicio": 3.317,
+   "dur": 0.48
+  },
+  {
+   "palabra": "wearing",
+   "inicio": 4.097,
+   "dur": 0.16
+  },
+  {
+   "palabra": "only",
+   "inicio": 4.257,
+   "dur": 0.36
+  },
+  {
+   "palabra": "his",
+   "inicio": 4.617,
+   "dur": 0.18
+  },
+  {
+   "palabra": "boxer",
+   "inicio": 4.797,
+   "dur": 0.3
+  },
+  {
+   "palabra": "shorts.",
+   "inicio": 5.097,
+   "dur": 0.36
+  },
+  {
+   "palabra": "He",
+   "inicio": 6.259,
+   "dur": 0.14
+  },
+  {
+   "palabra": "climbed",
+   "inicio": 6.399,
+   "dur": 0.38
+  },
+  {
+   "palabra": "over",
+   "inicio": 6.779,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.099,
+   "dur": 0.18
+  },
+  {
+   "palabra": "barbed",
+   "inicio": 7.279,
+   "dur": 0.3
+  },
+  {
+   "palabra": "wire",
+   "inicio": 7.579,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fence,",
+   "inicio": 7.779,
+   "dur": 0.42
+  },
+  {
+   "palabra": "ran",
+   "inicio": 8.479,
+   "dur": 0.26
+  },
+  {
+   "palabra": "down",
+   "inicio": 8.739,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.019,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gravel",
+   "inicio": 9.159,
+   "dur": 0.24
+  },
+  {
+   "palabra": "road,",
+   "inicio": 9.399,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.019,
+   "dur": 0.06
+  },
+  {
+   "palabra": "knocked",
+   "inicio": 10.079,
+   "dur": 0.28
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.359,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.539,
+   "dur": 0.1
+  },
+  {
+   "palabra": "neighbor's",
+   "inicio": 10.639,
+   "dur": 0.36
+  },
+  {
+   "palabra": "door.",
+   "inicio": 10.999,
+   "dur": 0.22
+  },
+  {
+   "palabra": "His",
+   "inicio": 11.893,
+   "dur": 0.18
+  },
+  {
+   "palabra": "brother",
+   "inicio": 12.073,
+   "dur": 0.32
+  },
+  {
+   "palabra": "came",
+   "inicio": 12.393,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.713,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pick",
+   "inicio": 12.873,
+   "dur": 0.2
+  },
+  {
+   "palabra": "him",
+   "inicio": 13.073,
+   "dur": 0.14
+  },
+  {
+   "palabra": "up.",
+   "inicio": 13.213,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Back",
+   "inicio": 14.051,
+   "dur": 0.2
+  },
+  {
+   "palabra": "at",
+   "inicio": 14.251,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.411,
+   "dur": 0.1
+  },
+  {
+   "palabra": "home,",
+   "inicio": 14.511,
+   "dur": 0.3
+  },
+  {
+   "palabra": "only",
+   "inicio": 15.031,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.291,
+   "dur": 0.2
+  },
+  {
+   "palabra": "deck",
+   "inicio": 15.491,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 15.771,
+   "dur": 0.16
+  },
+  {
+   "palabra": "still",
+   "inicio": 15.931,
+   "dur": 0.22
+  },
+  {
+   "palabra": "standing.",
+   "inicio": 16.151,
+   "dur": 0.44
+  },
+  {
+   "palabra": "His",
+   "inicio": 17.431,
+   "dur": 0.16
+  },
+  {
+   "palabra": "grandmother",
+   "inicio": 17.591,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 18.051,
+   "dur": 0.46
+  },
+  {
+   "palabra": "his",
+   "inicio": 18.511,
+   "dur": 0.18
+  },
+  {
+   "palabra": "uncle",
+   "inicio": 18.691,
+   "dur": 0.36
+  },
+  {
+   "palabra": "had",
+   "inicio": 19.051,
+   "dur": 0.2
+  },
+  {
+   "palabra": "been",
+   "inicio": 19.251,
+   "dur": 0.2
+  },
+  {
+   "palabra": "buried",
+   "inicio": 19.451,
+   "dur": 0.36
+  },
+  {
+   "palabra": "under",
+   "inicio": 19.811,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.111,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wreckage.",
+   "inicio": 20.271,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Both",
+   "inicio": 21.315,
+   "dur": 0.18
+  },
+  {
+   "palabra": "got",
+   "inicio": 21.495,
+   "dur": 0.24
+  },
+  {
+   "palabra": "themselves",
+   "inicio": 21.735,
+   "dur": 0.38
+  },
+  {
+   "palabra": "out",
+   "inicio": 22.115,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 22.355,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Today,",
+   "inicio": 23.548,
+   "dur": 0.38
+  },
+  {
+   "palabra": "his",
+   "inicio": 24.268,
+   "dur": 0.18
+  },
+  {
+   "palabra": "flight",
+   "inicio": 24.448,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 24.728,
+   "dur": 0.24
+  },
+  {
+   "palabra": "still",
+   "inicio": 24.968,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 25.268,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Guinness",
+   "inicio": 25.448,
+   "dur": 0.4
+  },
+  {
+   "palabra": "World",
+   "inicio": 25.848,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Record",
+   "inicio": 26.068,
+   "dur": 0.4
+  },
+  {
+   "palabra": "for",
+   "inicio": 26.468,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 26.668,
+   "dur": 0.12
+  },
+  {
+   "palabra": "farthest",
+   "inicio": 26.788,
+   "dur": 0.5
+  },
+  {
+   "palabra": "anyone",
+   "inicio": 27.288,
+   "dur": 0.34
+  },
+  {
+   "palabra": "has",
+   "inicio": 27.628,
+   "dur": 0.3
+  },
+  {
+   "palabra": "been",
+   "inicio": 27.928,
+   "dur": 0.16
+  },
+  {
+   "palabra": "carried",
+   "inicio": 28.088,
+   "dur": 0.28
+  },
+  {
+   "palabra": "by",
+   "inicio": 28.368,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.608,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tornado",
+   "inicio": 28.708,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 29.128,
+   "dur": 0.38
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 29.508,
+   "dur": 0.28
+  }
+ ]
+}
