@@ -1,0 +1,357 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "March 2006. A tornado is heading for a mobile home in Missouri. Inside, a nineteen year old is trying to shut a window. The walls come apart. Something hits his head. Everything goes black. When he wakes up, he's lying in a field, almost four hundred meters away. Nobody has ever been carried that far by a tornado and lived.",
+ "lineas": [
+  {
+   "texto": "March 2006.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.713
+  },
+  {
+   "texto": "A tornado is heading for a mobile home in Missouri.",
+   "parrafo": 0,
+   "t0": 2.163,
+   "dur": 2.393
+  },
+  {
+   "texto": "Inside, a nineteen year old is trying to shut a window.",
+   "parrafo": 0,
+   "t0": 5.006,
+   "dur": 3.385
+  },
+  {
+   "texto": "The walls come apart.",
+   "parrafo": 0,
+   "t0": 8.841,
+   "dur": 1.22
+  },
+  {
+   "texto": "Something hits his head.",
+   "parrafo": 0,
+   "t0": 10.511,
+   "dur": 1.161
+  },
+  {
+   "texto": "Everything goes black.",
+   "parrafo": 0,
+   "t0": 12.122,
+   "dur": 1.338
+  },
+  {
+   "texto": "When he wakes up, he's lying in a field, almost four hundred meters away.",
+   "parrafo": 0,
+   "t0": 13.91,
+   "dur": 4.458
+  },
+  {
+   "texto": "Nobody has ever been carried that far by a tornado and lived.",
+   "parrafo": 0,
+   "t0": 18.818,
+   "dur": 3.533
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "March",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "2006.",
+   "inicio": 0.3,
+   "dur": 0.88
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.163,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tornado",
+   "inicio": 2.283,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.683,
+   "dur": 0.26
+  },
+  {
+   "palabra": "heading",
+   "inicio": 2.943,
+   "dur": 0.16
+  },
+  {
+   "palabra": "for",
+   "inicio": 3.103,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.323,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mobile",
+   "inicio": 3.423,
+   "dur": 0.18
+  },
+  {
+   "palabra": "home",
+   "inicio": 3.603,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.883,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Missouri.",
+   "inicio": 3.963,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Inside,",
+   "inicio": 5.006,
+   "dur": 0.58
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.886,
+   "dur": 0.08
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 5.966,
+   "dur": 0.44
+  },
+  {
+   "palabra": "year",
+   "inicio": 6.406,
+   "dur": 0.26
+  },
+  {
+   "palabra": "old",
+   "inicio": 6.666,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.906,
+   "dur": 0.12
+  },
+  {
+   "palabra": "trying",
+   "inicio": 7.026,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.266,
+   "dur": 0.18
+  },
+  {
+   "palabra": "shut",
+   "inicio": 7.446,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.646,
+   "dur": 0.12
+  },
+  {
+   "palabra": "window.",
+   "inicio": 7.766,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.841,
+   "dur": 0.1
+  },
+  {
+   "palabra": "walls",
+   "inicio": 8.941,
+   "dur": 0.26
+  },
+  {
+   "palabra": "come",
+   "inicio": 9.201,
+   "dur": 0.28
+  },
+  {
+   "palabra": "apart.",
+   "inicio": 9.481,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Something",
+   "inicio": 10.511,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hits",
+   "inicio": 10.871,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 11.111,
+   "dur": 0.2
+  },
+  {
+   "palabra": "head.",
+   "inicio": 11.311,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Everything",
+   "inicio": 12.122,
+   "dur": 0.42
+  },
+  {
+   "palabra": "goes",
+   "inicio": 12.542,
+   "dur": 0.34
+  },
+  {
+   "palabra": "black.",
+   "inicio": 12.882,
+   "dur": 0.32
+  },
+  {
+   "palabra": "When",
+   "inicio": 13.91,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 14.07,
+   "dur": 0.2
+  },
+  {
+   "palabra": "wakes",
+   "inicio": 14.27,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up,",
+   "inicio": 14.57,
+   "dur": 0.32
+  },
+  {
+   "palabra": "he's",
+   "inicio": 15.05,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lying",
+   "inicio": 15.27,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.55,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.73,
+   "dur": 0.1
+  },
+  {
+   "palabra": "field,",
+   "inicio": 15.83,
+   "dur": 0.38
+  },
+  {
+   "palabra": "almost",
+   "inicio": 16.35,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 16.57,
+   "dur": 0.48
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 17.05,
+   "dur": 0.34
+  },
+  {
+   "palabra": "meters",
+   "inicio": 17.39,
+   "dur": 0.3
+  },
+  {
+   "palabra": "away.",
+   "inicio": 17.69,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 18.818,
+   "dur": 0.38
+  },
+  {
+   "palabra": "has",
+   "inicio": 19.198,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ever",
+   "inicio": 19.478,
+   "dur": 0.32
+  },
+  {
+   "palabra": "been",
+   "inicio": 19.798,
+   "dur": 0.22
+  },
+  {
+   "palabra": "carried",
+   "inicio": 20.018,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 20.298,
+   "dur": 0.2
+  },
+  {
+   "palabra": "far",
+   "inicio": 20.498,
+   "dur": 0.22
+  },
+  {
+   "palabra": "by",
+   "inicio": 20.718,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.918,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tornado",
+   "inicio": 20.998,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 21.378,
+   "dur": 0.36
+  },
+  {
+   "palabra": "lived.",
+   "inicio": 21.738,
+   "dur": 0.26
+  }
+ ]
+}
