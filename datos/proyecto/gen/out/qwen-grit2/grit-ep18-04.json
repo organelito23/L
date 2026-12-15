@@ -1,0 +1,332 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A tardigrade. Half a millimeter long. Let's see who does better. First, the diver. Chris Lemons was a saturation diver. It's one of the most dangerous jobs in the world. Saturation divers live for weeks inside a pressurized chamber on a ship. Each day, a small diving bell lowers them to the seabed to work.",
+ "lineas": [
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.035
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 1.485,
+   "dur": 1.514
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 3.449,
+   "dur": 1.524
+  },
+  {
+   "texto": "First, the diver.",
+   "parrafo": 1,
+   "t0": 5.423,
+   "dur": 1.338
+  },
+  {
+   "texto": "Chris Lemons was a saturation diver.",
+   "parrafo": 1,
+   "t0": 7.212,
+   "dur": 2.202
+  },
+  {
+   "texto": "It's one of the most dangerous jobs in the world.",
+   "parrafo": 1,
+   "t0": 9.863,
+   "dur": 2.615
+  },
+  {
+   "texto": "Saturation divers live for weeks inside a pressurized chamber on a ship.",
+   "parrafo": 1,
+   "t0": 12.929,
+   "dur": 4.026
+  },
+  {
+   "texto": "Each day, a small diving bell lowers them to the seabed to work.",
+   "parrafo": 1,
+   "t0": 17.405,
+   "dur": 3.962
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 0.16,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Half",
+   "inicio": 1.485,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.765,
+   "dur": 0.2
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 1.965,
+   "dur": 0.34
+  },
+  {
+   "palabra": "long.",
+   "inicio": 2.305,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 3.449,
+   "dur": 0.38
+  },
+  {
+   "palabra": "see",
+   "inicio": 3.829,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 3.989,
+   "dur": 0.16
+  },
+  {
+   "palabra": "does",
+   "inicio": 4.149,
+   "dur": 0.24
+  },
+  {
+   "palabra": "better.",
+   "inicio": 4.389,
+   "dur": 0.3
+  },
+  {
+   "palabra": "First,",
+   "inicio": 5.423,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.143,
+   "dur": 0.1
+  },
+  {
+   "palabra": "diver.",
+   "inicio": 6.243,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Chris",
+   "inicio": 7.212,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Lemons",
+   "inicio": 7.432,
+   "dur": 0.44
+  },
+  {
+   "palabra": "was",
+   "inicio": 7.872,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.992,
+   "dur": 0.12
+  },
+  {
+   "palabra": "saturation",
+   "inicio": 8.112,
+   "dur": 0.56
+  },
+  {
+   "palabra": "diver.",
+   "inicio": 8.672,
+   "dur": 0.42
+  },
+  {
+   "palabra": "It's",
+   "inicio": 9.863,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 10.083,
+   "dur": 0.12
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.203,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.323,
+   "dur": 0.08
+  },
+  {
+   "palabra": "most",
+   "inicio": 10.403,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dangerous",
+   "inicio": 10.563,
+   "dur": 0.52
+  },
+  {
+   "palabra": "jobs",
+   "inicio": 11.083,
+   "dur": 0.42
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.503,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.723,
+   "dur": 0.1
+  },
+  {
+   "palabra": "world.",
+   "inicio": 11.823,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Saturation",
+   "inicio": 12.929,
+   "dur": 0.74
+  },
+  {
+   "palabra": "divers",
+   "inicio": 13.669,
+   "dur": 0.34
+  },
+  {
+   "palabra": "live",
+   "inicio": 14.009,
+   "dur": 0.36
+  },
+  {
+   "palabra": "for",
+   "inicio": 14.369,
+   "dur": 0.22
+  },
+  {
+   "palabra": "weeks",
+   "inicio": 14.589,
+   "dur": 0.24
+  },
+  {
+   "palabra": "inside",
+   "inicio": 14.829,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.189,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pressurized",
+   "inicio": 15.369,
+   "dur": 0.6
+  },
+  {
+   "palabra": "chamber",
+   "inicio": 15.969,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 16.269,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.509,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship.",
+   "inicio": 16.609,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Each",
+   "inicio": 17.405,
+   "dur": 0.3
+  },
+  {
+   "palabra": "day,",
+   "inicio": 17.705,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.225,
+   "dur": 0.12
+  },
+  {
+   "palabra": "small",
+   "inicio": 18.345,
+   "dur": 0.34
+  },
+  {
+   "palabra": "diving",
+   "inicio": 18.685,
+   "dur": 0.38
+  },
+  {
+   "palabra": "bell",
+   "inicio": 19.065,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lowers",
+   "inicio": 19.405,
+   "dur": 0.34
+  },
+  {
+   "palabra": "them",
+   "inicio": 19.745,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 20.005,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.145,
+   "dur": 0.12
+  },
+  {
+   "palabra": "seabed",
+   "inicio": 20.265,
+   "dur": 0.44
+  },
+  {
+   "palabra": "to",
+   "inicio": 20.705,
+   "dur": 0.18
+  },
+  {
+   "palabra": "work.",
+   "inicio": 20.885,
+   "dur": 0.24
+  }
+ ]
+}
