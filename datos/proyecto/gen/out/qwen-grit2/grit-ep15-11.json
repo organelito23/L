@@ -1,0 +1,422 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And soon, no oxygen. At night up there, it's far colder than any freezer. When you get that cold, your body pulls blood away from your fingers and toes, to keep your heart and brain warm. That's how frostbite starts. Your skin freezes, and turns white, then black. And very cold people sometimes feel suddenly hot, and start taking off their clothes. Doctors call it paradoxical undressing. For you, the night is red.",
+ "lineas": [
+  {
+   "texto": "And soon, no oxygen.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.897
+  },
+  {
+   "texto": "At night up there, it's far colder than any freezer.",
+   "parrafo": 0,
+   "t0": 2.347,
+   "dur": 3.261
+  },
+  {
+   "texto": "When you get that cold, your body pulls blood away from your fingers and toes, to keep your heart and brain warm.",
+   "parrafo": 0,
+   "t0": 6.058,
+   "dur": 4.985
+  },
+  {
+   "texto": "That's how frostbite starts.",
+   "parrafo": 0,
+   "t0": 11.493,
+   "dur": 1.727
+  },
+  {
+   "texto": "Your skin freezes, and turns white, then black.",
+   "parrafo": 0,
+   "t0": 13.669,
+   "dur": 3.165
+  },
+  {
+   "texto": "And very cold people sometimes feel suddenly hot, and start taking off their clothes.",
+   "parrafo": 0,
+   "t0": 17.284,
+   "dur": 4.272
+  },
+  {
+   "texto": "Doctors call it paradoxical undressing.",
+   "parrafo": 0,
+   "t0": 22.006,
+   "dur": 2.615
+  },
+  {
+   "texto": "For you, the night is red.",
+   "parrafo": 0,
+   "t0": 25.071,
+   "dur": 1.728
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "soon,",
+   "inicio": 0.14,
+   "dur": 0.34
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.86,
+   "dur": 0.22
+  },
+  {
+   "palabra": "oxygen.",
+   "inicio": 1.08,
+   "dur": 0.44
+  },
+  {
+   "palabra": "At",
+   "inicio": 2.347,
+   "dur": 0.2
+  },
+  {
+   "palabra": "night",
+   "inicio": 2.547,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 2.807,
+   "dur": 0.2
+  },
+  {
+   "palabra": "there,",
+   "inicio": 3.007,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it's",
+   "inicio": 3.607,
+   "dur": 0.2
+  },
+  {
+   "palabra": "far",
+   "inicio": 3.807,
+   "dur": 0.28
+  },
+  {
+   "palabra": "colder",
+   "inicio": 4.087,
+   "dur": 0.34
+  },
+  {
+   "palabra": "than",
+   "inicio": 4.427,
+   "dur": 0.26
+  },
+  {
+   "palabra": "any",
+   "inicio": 4.687,
+   "dur": 0.26
+  },
+  {
+   "palabra": "freezer.",
+   "inicio": 4.947,
+   "dur": 0.34
+  },
+  {
+   "palabra": "When",
+   "inicio": 6.058,
+   "dur": 0.14
+  },
+  {
+   "palabra": "you",
+   "inicio": 6.198,
+   "dur": 0.12
+  },
+  {
+   "palabra": "get",
+   "inicio": 6.318,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 6.498,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cold,",
+   "inicio": 6.658,
+   "dur": 0.3
+  },
+  {
+   "palabra": "your",
+   "inicio": 7.078,
+   "dur": 0.06
+  },
+  {
+   "palabra": "body",
+   "inicio": 7.138,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 7.378,
+   "dur": 0.26
+  },
+  {
+   "palabra": "blood",
+   "inicio": 7.638,
+   "dur": 0.26
+  },
+  {
+   "palabra": "away",
+   "inicio": 7.898,
+   "dur": 0.24
+  },
+  {
+   "palabra": "from",
+   "inicio": 8.138,
+   "dur": 0.2
+  },
+  {
+   "palabra": "your",
+   "inicio": 8.338,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fingers",
+   "inicio": 8.438,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.718,
+   "dur": 0.18
+  },
+  {
+   "palabra": "toes,",
+   "inicio": 8.898,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.358,
+   "dur": 0.22
+  },
+  {
+   "palabra": "keep",
+   "inicio": 9.578,
+   "dur": 0.18
+  },
+  {
+   "palabra": "your",
+   "inicio": 9.758,
+   "dur": 0.16
+  },
+  {
+   "palabra": "heart",
+   "inicio": 9.918,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.138,
+   "dur": 0.12
+  },
+  {
+   "palabra": "brain",
+   "inicio": 10.258,
+   "dur": 0.2
+  },
+  {
+   "palabra": "warm.",
+   "inicio": 10.458,
+   "dur": 0.38
+  },
+  {
+   "palabra": "That's",
+   "inicio": 11.493,
+   "dur": 0.3
+  },
+  {
+   "palabra": "how",
+   "inicio": 11.793,
+   "dur": 0.1
+  },
+  {
+   "palabra": "frostbite",
+   "inicio": 11.893,
+   "dur": 0.6
+  },
+  {
+   "palabra": "starts.",
+   "inicio": 12.493,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Your",
+   "inicio": 13.669,
+   "dur": 0.16
+  },
+  {
+   "palabra": "skin",
+   "inicio": 13.829,
+   "dur": 0.3
+  },
+  {
+   "palabra": "freezes,",
+   "inicio": 14.129,
+   "dur": 0.6
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.909,
+   "dur": 0.06
+  },
+  {
+   "palabra": "turns",
+   "inicio": 14.969,
+   "dur": 0.26
+  },
+  {
+   "palabra": "white,",
+   "inicio": 15.229,
+   "dur": 0.42
+  },
+  {
+   "palabra": "then",
+   "inicio": 16.029,
+   "dur": 0.14
+  },
+  {
+   "palabra": "black.",
+   "inicio": 16.169,
+   "dur": 0.36
+  },
+  {
+   "palabra": "And",
+   "inicio": 17.284,
+   "dur": 0.18
+  },
+  {
+   "palabra": "very",
+   "inicio": 17.464,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cold",
+   "inicio": 17.724,
+   "dur": 0.26
+  },
+  {
+   "palabra": "people",
+   "inicio": 17.984,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sometimes",
+   "inicio": 18.324,
+   "dur": 0.42
+  },
+  {
+   "palabra": "feel",
+   "inicio": 18.744,
+   "dur": 0.36
+  },
+  {
+   "palabra": "suddenly",
+   "inicio": 19.104,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hot,",
+   "inicio": 19.424,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.924,
+   "dur": 0.1
+  },
+  {
+   "palabra": "start",
+   "inicio": 20.024,
+   "dur": 0.2
+  },
+  {
+   "palabra": "taking",
+   "inicio": 20.224,
+   "dur": 0.28
+  },
+  {
+   "palabra": "off",
+   "inicio": 20.504,
+   "dur": 0.24
+  },
+  {
+   "palabra": "their",
+   "inicio": 20.744,
+   "dur": 0.16
+  },
+  {
+   "palabra": "clothes.",
+   "inicio": 20.904,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Doctors",
+   "inicio": 22.006,
+   "dur": 0.34
+  },
+  {
+   "palabra": "call",
+   "inicio": 22.346,
+   "dur": 0.42
+  },
+  {
+   "palabra": "it",
+   "inicio": 22.766,
+   "dur": 0.12
+  },
+  {
+   "palabra": "paradoxical",
+   "inicio": 22.886,
+   "dur": 0.86
+  },
+  {
+   "palabra": "undressing.",
+   "inicio": 23.746,
+   "dur": 0.58
+  },
+  {
+   "palabra": "For",
+   "inicio": 25.071,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 25.29,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 25.771,
+   "dur": 0.14
+  },
+  {
+   "palabra": "night",
+   "inicio": 25.911,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 26.13,
+   "dur": 0.18
+  },
+  {
+   "palabra": "red.",
+   "inicio": 26.31,
+   "dur": 0.26
+  }
+ ]
+}
