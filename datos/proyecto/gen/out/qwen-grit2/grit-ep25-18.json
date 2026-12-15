@@ -1,0 +1,277 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the deep water is yellow, with a life jacket. Without one, it's red. For me? I don't have lungs. I take in oxygen right through my skin. And I already live in water, in the wet moss. Green. So what happened next?",
+ "lineas": [
+  {
+   "texto": "For you, the deep water is yellow, with a life jacket.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.162
+  },
+  {
+   "texto": "Without one, it's red.",
+   "parrafo": 0,
+   "t0": 3.612,
+   "dur": 1.586
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 5.648,
+   "dur": 0.677
+  },
+  {
+   "texto": "I don't have lungs.",
+   "parrafo": 0,
+   "t0": 6.825,
+   "dur": 1.243
+  },
+  {
+   "texto": "I take in oxygen right through my skin.",
+   "parrafo": 0,
+   "t0": 8.517,
+   "dur": 3.082
+  },
+  {
+   "texto": "And I already live in water, in the wet moss.",
+   "parrafo": 0,
+   "t0": 12.049,
+   "dur": 2.788
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 15.286,
+   "dur": 0.702
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 16.438,
+   "dur": 1.337
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.8,
+   "dur": 0.12
+  },
+  {
+   "palabra": "deep",
+   "inicio": 0.92,
+   "dur": 0.24
+  },
+  {
+   "palabra": "water",
+   "inicio": 1.16,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.44,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellow,",
+   "inicio": 1.7,
+   "dur": 0.26
+  },
+  {
+   "palabra": "with",
+   "inicio": 2.18,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.28,
+   "dur": 0.1
+  },
+  {
+   "palabra": "life",
+   "inicio": 2.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "jacket.",
+   "inicio": 2.56,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Without",
+   "inicio": 3.612,
+   "dur": 0.24
+  },
+  {
+   "palabra": "one,",
+   "inicio": 3.852,
+   "dur": 0.4
+  },
+  {
+   "palabra": "it's",
+   "inicio": 4.632,
+   "dur": 0.2
+  },
+  {
+   "palabra": "red.",
+   "inicio": 4.832,
+   "dur": 0.18
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.648,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 5.848,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I",
+   "inicio": 6.825,
+   "dur": 0.16
+  },
+  {
+   "palabra": "don't",
+   "inicio": 6.985,
+   "dur": 0.28
+  },
+  {
+   "palabra": "have",
+   "inicio": 7.265,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lungs.",
+   "inicio": 7.365,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I",
+   "inicio": 8.517,
+   "dur": 0.16
+  },
+  {
+   "palabra": "take",
+   "inicio": 8.677,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.997,
+   "dur": 0.2
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 9.197,
+   "dur": 0.52
+  },
+  {
+   "palabra": "right",
+   "inicio": 9.717,
+   "dur": 0.6
+  },
+  {
+   "palabra": "through",
+   "inicio": 10.317,
+   "dur": 0.26
+  },
+  {
+   "palabra": "my",
+   "inicio": 10.577,
+   "dur": 0.16
+  },
+  {
+   "palabra": "skin.",
+   "inicio": 10.737,
+   "dur": 0.38
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.049,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 12.209,
+   "dur": 0.16
+  },
+  {
+   "palabra": "already",
+   "inicio": 12.369,
+   "dur": 0.36
+  },
+  {
+   "palabra": "live",
+   "inicio": 12.729,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.049,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water,",
+   "inicio": 13.189,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.769,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.889,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wet",
+   "inicio": 13.989,
+   "dur": 0.22
+  },
+  {
+   "palabra": "moss.",
+   "inicio": 14.209,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 15.286,
+   "dur": 0.3
+  },
+  {
+   "palabra": "So",
+   "inicio": 16.438,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 16.638,
+   "dur": 0.26
+  },
+  {
+   "palabra": "happened",
+   "inicio": 16.898,
+   "dur": 0.26
+  },
+  {
+   "palabra": "next?",
+   "inicio": 17.158,
+   "dur": 0.32
+  }
+ ]
+}
