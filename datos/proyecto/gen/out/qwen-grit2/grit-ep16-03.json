@@ -1,0 +1,172 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "We'll go step by step. The climb. The glove. The step. The fall. And the landing. Here's the scoreboard. Green means you're fine.",
+ "lineas": [
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.162
+  },
+  {
+   "texto": "The climb.",
+   "parrafo": 0,
+   "t0": 1.612,
+   "dur": 0.857
+  },
+  {
+   "texto": "The glove.",
+   "parrafo": 0,
+   "t0": 2.919,
+   "dur": 0.745
+  },
+  {
+   "texto": "The step.",
+   "parrafo": 0,
+   "t0": 4.114,
+   "dur": 0.566
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 0,
+   "t0": 5.13,
+   "dur": 0.885
+  },
+  {
+   "texto": "And the landing.",
+   "parrafo": 0,
+   "t0": 6.465,
+   "dur": 0.948
+  },
+  {
+   "texto": "Here's the scoreboard.",
+   "parrafo": 1,
+   "t0": 7.862,
+   "dur": 1.238
+  },
+  {
+   "texto": "Green means you're fine.",
+   "parrafo": 1,
+   "t0": 9.55,
+   "dur": 1.911
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "We'll",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 0.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "step",
+   "inicio": 0.3,
+   "dur": 0.22
+  },
+  {
+   "palabra": "by",
+   "inicio": 0.52,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 0.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.612,
+   "dur": 0.14
+  },
+  {
+   "palabra": "climb.",
+   "inicio": 1.752,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.919,
+   "dur": 0.12
+  },
+  {
+   "palabra": "glove.",
+   "inicio": 3.039,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.114,
+   "dur": 0.16
+  },
+  {
+   "palabra": "step.",
+   "inicio": 4.274,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.13,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 5.29,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 6.465,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.685,
+   "dur": 0.12
+  },
+  {
+   "palabra": "landing.",
+   "inicio": 6.805,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Here's",
+   "inicio": 7.862,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.262,
+   "dur": 0.12
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 8.382,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Green",
+   "inicio": 9.55,
+   "dur": 0.28
+  },
+  {
+   "palabra": "means",
+   "inicio": 9.83,
+   "dur": 0.36
+  },
+  {
+   "palabra": "you're",
+   "inicio": 10.19,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 10.43,
+   "dur": 0.3
+  }
+ ]
+}
