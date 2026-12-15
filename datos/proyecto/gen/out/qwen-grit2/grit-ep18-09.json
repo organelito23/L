@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "With the cable gone, Chris lost his light, his radio, and his heat. The North Sea is cold. Without hot water, his suit started to chill him. He couldn't see the ship. He couldn't see anything. So he felt his way back to the structure, climbed on top, and waited. For you, the dark is yellow. The cold is dangerous, but it's not the first thing that gets you.",
+ "lineas": [
+  {
+   "texto": "With the cable gone, Chris lost his light, his radio, and his heat.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.824
+  },
+  {
+   "texto": "The North Sea is cold.",
+   "parrafo": 0,
+   "t0": 4.274,
+   "dur": 1.615
+  },
+  {
+   "texto": "Without hot water, his suit started to chill him.",
+   "parrafo": 0,
+   "t0": 6.339,
+   "dur": 2.904
+  },
+  {
+   "texto": "He couldn't see the ship.",
+   "parrafo": 0,
+   "t0": 9.693,
+   "dur": 1.407
+  },
+  {
+   "texto": "He couldn't see anything.",
+   "parrafo": 0,
+   "t0": 11.549,
+   "dur": 1.652
+  },
+  {
+   "texto": "So he felt his way back to the structure, climbed on top, and waited.",
+   "parrafo": 0,
+   "t0": 13.652,
+   "dur": 4.181
+  },
+  {
+   "texto": "For you, the dark is yellow.",
+   "parrafo": 0,
+   "t0": 18.283,
+   "dur": 1.809
+  },
+  {
+   "texto": "The cold is dangerous, but it's not the first thing that gets you.",
+   "parrafo": 0,
+   "t0": 20.541,
+   "dur": 3.644
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "With",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.16,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cable",
+   "inicio": 0.34,
+   "dur": 0.24
+  },
+  {
+   "palabra": "gone,",
+   "inicio": 0.58,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Chris",
+   "inicio": 1.24,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lost",
+   "inicio": 1.42,
+   "dur": 0.4
+  },
+  {
+   "palabra": "his",
+   "inicio": 1.82,
+   "dur": 0.24
+  },
+  {
+   "palabra": "light,",
+   "inicio": 2.06,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 2.52,
+   "dur": 0.08
+  },
+  {
+   "palabra": "radio,",
+   "inicio": 2.6,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.16,
+   "dur": 0.1
+  },
+  {
+   "palabra": "his",
+   "inicio": 3.26,
+   "dur": 0.16
+  },
+  {
+   "palabra": "heat.",
+   "inicio": 3.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.274,
+   "dur": 0.12
+  },
+  {
+   "palabra": "North",
+   "inicio": 4.394,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Sea",
+   "inicio": 4.694,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.994,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 5.134,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Without",
+   "inicio": 6.339,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hot",
+   "inicio": 6.619,
+   "dur": 0.36
+  },
+  {
+   "palabra": "water,",
+   "inicio": 6.979,
+   "dur": 0.42
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.599,
+   "dur": 0.1
+  },
+  {
+   "palabra": "suit",
+   "inicio": 7.699,
+   "dur": 0.28
+  },
+  {
+   "palabra": "started",
+   "inicio": 7.979,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.379,
+   "dur": 0.16
+  },
+  {
+   "palabra": "chill",
+   "inicio": 8.539,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him.",
+   "inicio": 8.819,
+   "dur": 0.24
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.693,
+   "dur": 0.14
+  },
+  {
+   "palabra": "couldn't",
+   "inicio": 9.833,
+   "dur": 0.44
+  },
+  {
+   "palabra": "see",
+   "inicio": 10.273,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.473,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ship.",
+   "inicio": 10.613,
+   "dur": 0.22
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.549,
+   "dur": 0.1
+  },
+  {
+   "palabra": "couldn't",
+   "inicio": 11.649,
+   "dur": 0.46
+  },
+  {
+   "palabra": "see",
+   "inicio": 12.109,
+   "dur": 0.14
+  },
+  {
+   "palabra": "anything.",
+   "inicio": 12.249,
+   "dur": 0.44
+  },
+  {
+   "palabra": "So",
+   "inicio": 13.652,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 13.872,
+   "dur": 0.16
+  },
+  {
+   "palabra": "felt",
+   "inicio": 14.032,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 14.232,
+   "dur": 0.2
+  },
+  {
+   "palabra": "way",
+   "inicio": 14.432,
+   "dur": 0.14
+  },
+  {
+   "palabra": "back",
+   "inicio": 14.572,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.812,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.972,
+   "dur": 0.12
+  },
+  {
+   "palabra": "structure,",
+   "inicio": 15.092,
+   "dur": 0.42
+  },
+  {
+   "palabra": "climbed",
+   "inicio": 15.912,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 16.292,
+   "dur": 0.28
+  },
+  {
+   "palabra": "top,",
+   "inicio": 16.572,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.132,
+   "dur": 0.08
+  },
+  {
+   "palabra": "waited.",
+   "inicio": 17.212,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 18.283,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 18.463,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.862,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dark",
+   "inicio": 18.943,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 19.243,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 19.443,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 20.541,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cold",
+   "inicio": 20.661,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.961,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dangerous,",
+   "inicio": 21.181,
+   "dur": 0.5
+  },
+  {
+   "palabra": "but",
+   "inicio": 21.961,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it's",
+   "inicio": 22.201,
+   "dur": 0.28
+  },
+  {
+   "palabra": "not",
+   "inicio": 22.481,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.641,
+   "dur": 0.2
+  },
+  {
+   "palabra": "first",
+   "inicio": 22.841,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thing",
+   "inicio": 23.041,
+   "dur": 0.24
+  },
+  {
+   "palabra": "that",
+   "inicio": 23.281,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gets",
+   "inicio": 23.441,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you.",
+   "inicio": 23.661,
+   "dur": 0.28
+  }
+ ]
+}
