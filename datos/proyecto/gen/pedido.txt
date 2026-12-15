@@ -1,2 +1,1 @@
-qwen-grit2: grit-ep15-14, grit-ep15-17
-# rehacer 14 y 17
+qwen-grit2: grit-ep16-01, grit-ep16-02, grit-ep16-03, grit-ep16-04, grit-ep16-05, grit-ep16-06, grit-ep16-07, grit-ep16-08, grit-ep16-09, grit-ep16-10, grit-ep16-11, grit-ep16-12, grit-ep16-13, grit-ep16-14, grit-ep16-15, grit-ep16-16, grit-ep16-17, grit-ep16-18
