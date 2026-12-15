@@ -1,0 +1,327 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "April, nineteen forty two. A young park ranger is standing in a fire lookout tower, high on a mountain in Virginia. A storm rolls in. The tower has no lightning rod yet. He runs. Lightning hits him a few steps from the door. He survives. Thirty five years later, it has happened seven times.",
+ "lineas": [
+  {
+   "texto": "April, nineteen forty two.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.739
+  },
+  {
+   "texto": "A young park ranger is standing in a fire lookout tower, high on a mountain in Virginia.",
+   "parrafo": 0,
+   "t0": 2.189,
+   "dur": 4.88
+  },
+  {
+   "texto": "A storm rolls in.",
+   "parrafo": 0,
+   "t0": 7.52,
+   "dur": 1.349
+  },
+  {
+   "texto": "The tower has no lightning rod yet.",
+   "parrafo": 0,
+   "t0": 9.319,
+   "dur": 2.213
+  },
+  {
+   "texto": "He runs.",
+   "parrafo": 0,
+   "t0": 11.982,
+   "dur": 0.79
+  },
+  {
+   "texto": "Lightning hits him a few steps from the door.",
+   "parrafo": 0,
+   "t0": 13.222,
+   "dur": 2.214
+  },
+  {
+   "texto": "He survives.",
+   "parrafo": 0,
+   "t0": 15.886,
+   "dur": 0.957
+  },
+  {
+   "texto": "Thirty five years later, it has happened seven times.",
+   "parrafo": 0,
+   "t0": 17.292,
+   "dur": 3.188
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "April,",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.54,
+   "dur": 0.22
+  },
+  {
+   "palabra": "forty",
+   "inicio": 0.76,
+   "dur": 0.42
+  },
+  {
+   "palabra": "two.",
+   "inicio": 1.18,
+   "dur": 0.34
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.189,
+   "dur": 0.14
+  },
+  {
+   "palabra": "young",
+   "inicio": 2.329,
+   "dur": 0.22
+  },
+  {
+   "palabra": "park",
+   "inicio": 2.549,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ranger",
+   "inicio": 2.829,
+   "dur": 0.42
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.249,
+   "dur": 0.2
+  },
+  {
+   "palabra": "standing",
+   "inicio": 3.449,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.789,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.009,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fire",
+   "inicio": 4.109,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lookout",
+   "inicio": 4.329,
+   "dur": 0.34
+  },
+  {
+   "palabra": "tower,",
+   "inicio": 4.669,
+   "dur": 0.5
+  },
+  {
+   "palabra": "high",
+   "inicio": 5.369,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.569,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.769,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mountain",
+   "inicio": 5.849,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.109,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Virginia.",
+   "inicio": 6.329,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 7.52,
+   "dur": 0.14
+  },
+  {
+   "palabra": "storm",
+   "inicio": 7.66,
+   "dur": 0.36
+  },
+  {
+   "palabra": "rolls",
+   "inicio": 8.02,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in.",
+   "inicio": 8.36,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.319,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tower",
+   "inicio": 9.439,
+   "dur": 0.38
+  },
+  {
+   "palabra": "has",
+   "inicio": 9.819,
+   "dur": 0.3
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.119,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lightning",
+   "inicio": 10.379,
+   "dur": 0.36
+  },
+  {
+   "palabra": "rod",
+   "inicio": 10.739,
+   "dur": 0.36
+  },
+  {
+   "palabra": "yet.",
+   "inicio": 11.099,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.982,
+   "dur": 0.16
+  },
+  {
+   "palabra": "runs.",
+   "inicio": 12.142,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Lightning",
+   "inicio": 13.222,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hits",
+   "inicio": 13.562,
+   "dur": 0.32
+  },
+  {
+   "palabra": "him",
+   "inicio": 13.882,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.042,
+   "dur": 0.1
+  },
+  {
+   "palabra": "few",
+   "inicio": 14.142,
+   "dur": 0.18
+  },
+  {
+   "palabra": "steps",
+   "inicio": 14.322,
+   "dur": 0.26
+  },
+  {
+   "palabra": "from",
+   "inicio": 14.582,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.862,
+   "dur": 0.12
+  },
+  {
+   "palabra": "door.",
+   "inicio": 14.982,
+   "dur": 0.22
+  },
+  {
+   "palabra": "He",
+   "inicio": 15.886,
+   "dur": 0.12
+  },
+  {
+   "palabra": "survives.",
+   "inicio": 16.006,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Thirty",
+   "inicio": 17.292,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five",
+   "inicio": 17.612,
+   "dur": 0.34
+  },
+  {
+   "palabra": "years",
+   "inicio": 17.952,
+   "dur": 0.28
+  },
+  {
+   "palabra": "later,",
+   "inicio": 18.232,
+   "dur": 0.42
+  },
+  {
+   "palabra": "it",
+   "inicio": 18.912,
+   "dur": 0.08
+  },
+  {
+   "palabra": "has",
+   "inicio": 18.992,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happened",
+   "inicio": 19.132,
+   "dur": 0.3
+  },
+  {
+   "palabra": "seven",
+   "inicio": 19.432,
+   "dur": 0.38
+  },
+  {
+   "palabra": "times.",
+   "inicio": 19.812,
+   "dur": 0.4
+  }
+ ]
+}
