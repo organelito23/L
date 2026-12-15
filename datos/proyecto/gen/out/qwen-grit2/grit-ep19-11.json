@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The whale's mouth was shut around him. He struggled, trying to get out. Michael thought he was going to die. He thought about his wife and his sons. But he could still breathe. His regulator was still feeding him air from his tank. He was in there for about thirty to forty seconds. For you, the air is yellow.",
+ "lineas": [
+  {
+   "texto": "The whale's mouth was shut around him.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.972
+  },
+  {
+   "texto": "He struggled, trying to get out.",
+   "parrafo": 0,
+   "t0": 2.422,
+   "dur": 1.753
+  },
+  {
+   "texto": "Michael thought he was going to die.",
+   "parrafo": 0,
+   "t0": 4.625,
+   "dur": 1.861
+  },
+  {
+   "texto": "He thought about his wife and his sons.",
+   "parrafo": 0,
+   "t0": 6.936,
+   "dur": 2.297
+  },
+  {
+   "texto": "But he could still breathe.",
+   "parrafo": 0,
+   "t0": 9.683,
+   "dur": 1.266
+  },
+  {
+   "texto": "His regulator was still feeding him air from his tank.",
+   "parrafo": 0,
+   "t0": 11.4,
+   "dur": 2.731
+  },
+  {
+   "texto": "He was in there for about thirty to forty seconds.",
+   "parrafo": 0,
+   "t0": 14.58,
+   "dur": 2.616
+  },
+  {
+   "texto": "For you, the air is yellow.",
+   "parrafo": 0,
+   "t0": 17.646,
+   "dur": 2.9
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "whale's",
+   "inicio": 0.1,
+   "dur": 0.42
+  },
+  {
+   "palabra": "mouth",
+   "inicio": 0.52,
+   "dur": 0.22
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.74,
+   "dur": 0.22
+  },
+  {
+   "palabra": "shut",
+   "inicio": 0.96,
+   "dur": 0.26
+  },
+  {
+   "palabra": "around",
+   "inicio": 1.22,
+   "dur": 0.3
+  },
+  {
+   "palabra": "him.",
+   "inicio": 1.52,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 2.422,
+   "dur": 0.12
+  },
+  {
+   "palabra": "struggled,",
+   "inicio": 2.542,
+   "dur": 0.46
+  },
+  {
+   "palabra": "trying",
+   "inicio": 3.182,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.422,
+   "dur": 0.2
+  },
+  {
+   "palabra": "get",
+   "inicio": 3.622,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 3.742,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Michael",
+   "inicio": 4.625,
+   "dur": 0.34
+  },
+  {
+   "palabra": "thought",
+   "inicio": 4.965,
+   "dur": 0.28
+  },
+  {
+   "palabra": "he",
+   "inicio": 5.245,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 5.425,
+   "dur": 0.16
+  },
+  {
+   "palabra": "going",
+   "inicio": 5.585,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.785,
+   "dur": 0.2
+  },
+  {
+   "palabra": "die.",
+   "inicio": 5.985,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 6.936,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thought",
+   "inicio": 7.096,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 7.316,
+   "dur": 0.26
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.576,
+   "dur": 0.22
+  },
+  {
+   "palabra": "wife",
+   "inicio": 7.796,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.136,
+   "dur": 0.3
+  },
+  {
+   "palabra": "his",
+   "inicio": 8.436,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sons.",
+   "inicio": 8.556,
+   "dur": 0.32
+  },
+  {
+   "palabra": "But",
+   "inicio": 9.683,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he",
+   "inicio": 9.823,
+   "dur": 0.14
+  },
+  {
+   "palabra": "could",
+   "inicio": 9.963,
+   "dur": 0.18
+  },
+  {
+   "palabra": "still",
+   "inicio": 10.143,
+   "dur": 0.24
+  },
+  {
+   "palabra": "breathe.",
+   "inicio": 10.383,
+   "dur": 0.28
+  },
+  {
+   "palabra": "His",
+   "inicio": 11.4,
+   "dur": 0.18
+  },
+  {
+   "palabra": "regulator",
+   "inicio": 11.58,
+   "dur": 0.5
+  },
+  {
+   "palabra": "was",
+   "inicio": 12.08,
+   "dur": 0.24
+  },
+  {
+   "palabra": "still",
+   "inicio": 12.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "feeding",
+   "inicio": 12.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 12.82,
+   "dur": 0.24
+  },
+  {
+   "palabra": "air",
+   "inicio": 13.06,
+   "dur": 0.2
+  },
+  {
+   "palabra": "from",
+   "inicio": 13.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "his",
+   "inicio": 13.44,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tank.",
+   "inicio": 13.6,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 14.58,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 14.76,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.94,
+   "dur": 0.18
+  },
+  {
+   "palabra": "there",
+   "inicio": 15.12,
+   "dur": 0.14
+  },
+  {
+   "palabra": "for",
+   "inicio": 15.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "about",
+   "inicio": 15.44,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 15.66,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.02,
+   "dur": 0.18
+  },
+  {
+   "palabra": "forty",
+   "inicio": 16.2,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seconds.",
+   "inicio": 16.48,
+   "dur": 0.42
+  },
+  {
+   "palabra": "For",
+   "inicio": 17.646,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 17.846,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.666,
+   "dur": 0.18
+  },
+  {
+   "palabra": "air",
+   "inicio": 18.846,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 19.226,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 19.446,
+   "dur": 0.38
+  }
+ ]
+}
