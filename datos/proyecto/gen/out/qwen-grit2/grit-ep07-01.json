@@ -1,0 +1,422 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "December 1954. A man is strapped into a rocket on rails, in the New Mexico desert. Nine rockets fire behind him. In about five seconds, he's going faster than a bullet. Then he slams into a wall of water. In one point four seconds, he goes from over a thousand kilometers per hour to nothing. His body takes more than forty six times the force of gravity. And he did it on purpose.",
+ "lineas": [
+  {
+   "texto": "December 1954.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.05
+  },
+  {
+   "texto": "A man is strapped into a rocket on rails, in the New Mexico desert.",
+   "parrafo": 0,
+   "t0": 2.5,
+   "dur": 4.028
+  },
+  {
+   "texto": "Nine rockets fire behind him.",
+   "parrafo": 0,
+   "t0": 6.978,
+   "dur": 2.136
+  },
+  {
+   "texto": "In about five seconds, he's going faster than a bullet.",
+   "parrafo": 0,
+   "t0": 9.564,
+   "dur": 3.107
+  },
+  {
+   "texto": "Then he slams into a wall of water.",
+   "parrafo": 0,
+   "t0": 13.121,
+   "dur": 2.314
+  },
+  {
+   "texto": "In one point four seconds, he goes from over a thousand kilometers per hour to nothing.",
+   "parrafo": 0,
+   "t0": 15.885,
+   "dur": 5.105
+  },
+  {
+   "texto": "His body takes more than forty six times the force of gravity.",
+   "parrafo": 0,
+   "t0": 21.44,
+   "dur": 3.757
+  },
+  {
+   "texto": "And he did it on purpose.",
+   "parrafo": 0,
+   "t0": 25.647,
+   "dur": 1.577
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "December",
+   "inicio": 0.0,
+   "dur": 0.54
+  },
+  {
+   "palabra": "1954.",
+   "inicio": 0.54,
+   "dur": 0.82
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.5,
+   "dur": 0.12
+  },
+  {
+   "palabra": "man",
+   "inicio": 2.62,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.88,
+   "dur": 0.14
+  },
+  {
+   "palabra": "strapped",
+   "inicio": 3.02,
+   "dur": 0.4
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.42,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.62,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rocket",
+   "inicio": 3.8,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.12,
+   "dur": 0.26
+  },
+  {
+   "palabra": "rails,",
+   "inicio": 4.38,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.94,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.04,
+   "dur": 0.1
+  },
+  {
+   "palabra": "New",
+   "inicio": 5.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Mexico",
+   "inicio": 5.26,
+   "dur": 0.4
+  },
+  {
+   "palabra": "desert.",
+   "inicio": 5.66,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Nine",
+   "inicio": 6.978,
+   "dur": 0.38
+  },
+  {
+   "palabra": "rockets",
+   "inicio": 7.358,
+   "dur": 0.5
+  },
+  {
+   "palabra": "fire",
+   "inicio": 7.858,
+   "dur": 0.38
+  },
+  {
+   "palabra": "behind",
+   "inicio": 8.238,
+   "dur": 0.32
+  },
+  {
+   "palabra": "him.",
+   "inicio": 8.558,
+   "dur": 0.36
+  },
+  {
+   "palabra": "In",
+   "inicio": 9.564,
+   "dur": 0.14
+  },
+  {
+   "palabra": "about",
+   "inicio": 9.704,
+   "dur": 0.2
+  },
+  {
+   "palabra": "five",
+   "inicio": 9.904,
+   "dur": 0.36
+  },
+  {
+   "palabra": "seconds,",
+   "inicio": 10.264,
+   "dur": 0.5
+  },
+  {
+   "palabra": "he's",
+   "inicio": 11.064,
+   "dur": 0.16
+  },
+  {
+   "palabra": "going",
+   "inicio": 11.224,
+   "dur": 0.12
+  },
+  {
+   "palabra": "faster",
+   "inicio": 11.344,
+   "dur": 0.42
+  },
+  {
+   "palabra": "than",
+   "inicio": 11.764,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.004,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bullet.",
+   "inicio": 12.104,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Then",
+   "inicio": 13.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "he",
+   "inicio": 13.321,
+   "dur": 0.14
+  },
+  {
+   "palabra": "slams",
+   "inicio": 13.461,
+   "dur": 0.52
+  },
+  {
+   "palabra": "into",
+   "inicio": 13.981,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.281,
+   "dur": 0.18
+  },
+  {
+   "palabra": "wall",
+   "inicio": 14.461,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.721,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water.",
+   "inicio": 14.881,
+   "dur": 0.28
+  },
+  {
+   "palabra": "In",
+   "inicio": 15.885,
+   "dur": 0.16
+  },
+  {
+   "palabra": "one",
+   "inicio": 16.045,
+   "dur": 0.28
+  },
+  {
+   "palabra": "point",
+   "inicio": 16.325,
+   "dur": 0.26
+  },
+  {
+   "palabra": "four",
+   "inicio": 16.585,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seconds,",
+   "inicio": 16.865,
+   "dur": 0.4
+  },
+  {
+   "palabra": "he",
+   "inicio": 17.485,
+   "dur": 0.22
+  },
+  {
+   "palabra": "goes",
+   "inicio": 17.705,
+   "dur": 0.2
+  },
+  {
+   "palabra": "from",
+   "inicio": 17.905,
+   "dur": 0.18
+  },
+  {
+   "palabra": "over",
+   "inicio": 18.085,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.345,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 18.505,
+   "dur": 0.46
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 18.965,
+   "dur": 0.5
+  },
+  {
+   "palabra": "per",
+   "inicio": 19.465,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hour",
+   "inicio": 19.785,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 20.025,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nothing.",
+   "inicio": 20.285,
+   "dur": 0.34
+  },
+  {
+   "palabra": "His",
+   "inicio": 21.44,
+   "dur": 0.18
+  },
+  {
+   "palabra": "body",
+   "inicio": 21.62,
+   "dur": 0.4
+  },
+  {
+   "palabra": "takes",
+   "inicio": 22.02,
+   "dur": 0.34
+  },
+  {
+   "palabra": "more",
+   "inicio": 22.36,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 22.6,
+   "dur": 0.18
+  },
+  {
+   "palabra": "forty",
+   "inicio": 22.78,
+   "dur": 0.32
+  },
+  {
+   "palabra": "six",
+   "inicio": 23.1,
+   "dur": 0.32
+  },
+  {
+   "palabra": "times",
+   "inicio": 23.42,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.84,
+   "dur": 0.22
+  },
+  {
+   "palabra": "force",
+   "inicio": 24.06,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 24.3,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gravity.",
+   "inicio": 24.44,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 25.647,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 25.807,
+   "dur": 0.08
+  },
+  {
+   "palabra": "did",
+   "inicio": 25.887,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 26.067,
+   "dur": 0.12
+  },
+  {
+   "palabra": "on",
+   "inicio": 26.187,
+   "dur": 0.14
+  },
+  {
+   "palabra": "purpose.",
+   "inicio": 26.327,
+   "dur": 0.36
+  }
+ ]
+}
