@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So they made a rule. Every other day, each man got two spoonfuls of tuna, a sip of milk, a bite of a cracker, and a piece of peach. That was it. For water, they dug into the rock until they found some. On average, each man lost about eight kilograms. Here's what hunger does. First, your body burns the sugar it has stored. Then it starts burning fat.",
+ "lineas": [
+  {
+   "texto": "So they made a rule.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.095
+  },
+  {
+   "texto": "Every other day, each man got two spoonfuls of tuna, a sip of milk, a bite of a cracker, and a piece of peach.",
+   "parrafo": 0,
+   "t0": 1.544,
+   "dur": 6.979
+  },
+  {
+   "texto": "That was it.",
+   "parrafo": 0,
+   "t0": 8.973,
+   "dur": 0.777
+  },
+  {
+   "texto": "For water, they dug into the rock until they found some.",
+   "parrafo": 0,
+   "t0": 10.2,
+   "dur": 3.205
+  },
+  {
+   "texto": "On average, each man lost about eight kilograms.",
+   "parrafo": 0,
+   "t0": 13.855,
+   "dur": 3.223
+  },
+  {
+   "texto": "Here's what hunger does.",
+   "parrafo": 0,
+   "t0": 17.528,
+   "dur": 1.498
+  },
+  {
+   "texto": "First, your body burns the sugar it has stored.",
+   "parrafo": 0,
+   "t0": 19.476,
+   "dur": 3.228
+  },
+  {
+   "texto": "Then it starts burning fat.",
+   "parrafo": 0,
+   "t0": 23.154,
+   "dur": 1.501
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "they",
+   "inicio": 0.2,
+   "dur": 0.14
+  },
+  {
+   "palabra": "made",
+   "inicio": 0.34,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.52,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rule.",
+   "inicio": 0.64,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Every",
+   "inicio": 1.544,
+   "dur": 0.34
+  },
+  {
+   "palabra": "other",
+   "inicio": 1.884,
+   "dur": 0.24
+  },
+  {
+   "palabra": "day,",
+   "inicio": 2.124,
+   "dur": 0.38
+  },
+  {
+   "palabra": "each",
+   "inicio": 2.904,
+   "dur": 0.26
+  },
+  {
+   "palabra": "man",
+   "inicio": 3.165,
+   "dur": 0.26
+  },
+  {
+   "palabra": "got",
+   "inicio": 3.424,
+   "dur": 0.24
+  },
+  {
+   "palabra": "two",
+   "inicio": 3.665,
+   "dur": 0.32
+  },
+  {
+   "palabra": "spoonfuls",
+   "inicio": 3.984,
+   "dur": 0.66
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.644,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tuna,",
+   "inicio": 4.704,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.304,
+   "dur": 0.06
+  },
+  {
+   "palabra": "sip",
+   "inicio": 5.364,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.624,
+   "dur": 0.16
+  },
+  {
+   "palabra": "milk,",
+   "inicio": 5.784,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.344,
+   "dur": 0.06
+  },
+  {
+   "palabra": "bite",
+   "inicio": 6.384,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.584,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.724,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cracker,",
+   "inicio": 6.804,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.365,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.464,
+   "dur": 0.1
+  },
+  {
+   "palabra": "piece",
+   "inicio": 7.564,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.764,
+   "dur": 0.14
+  },
+  {
+   "palabra": "peach.",
+   "inicio": 7.905,
+   "dur": 0.24
+  },
+  {
+   "palabra": "That",
+   "inicio": 8.973,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.153,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it.",
+   "inicio": 9.333,
+   "dur": 0.2
+  },
+  {
+   "palabra": "For",
+   "inicio": 10.2,
+   "dur": 0.24
+  },
+  {
+   "palabra": "water,",
+   "inicio": 10.44,
+   "dur": 0.36
+  },
+  {
+   "palabra": "they",
+   "inicio": 10.98,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dug",
+   "inicio": 11.1,
+   "dur": 0.28
+  },
+  {
+   "palabra": "into",
+   "inicio": 11.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.66,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rock",
+   "inicio": 11.82,
+   "dur": 0.28
+  },
+  {
+   "palabra": "until",
+   "inicio": 12.1,
+   "dur": 0.28
+  },
+  {
+   "palabra": "they",
+   "inicio": 12.38,
+   "dur": 0.2
+  },
+  {
+   "palabra": "found",
+   "inicio": 12.58,
+   "dur": 0.28
+  },
+  {
+   "palabra": "some.",
+   "inicio": 12.86,
+   "dur": 0.3
+  },
+  {
+   "palabra": "On",
+   "inicio": 13.855,
+   "dur": 0.2
+  },
+  {
+   "palabra": "average,",
+   "inicio": 14.055,
+   "dur": 0.42
+  },
+  {
+   "palabra": "each",
+   "inicio": 14.775,
+   "dur": 0.2
+  },
+  {
+   "palabra": "man",
+   "inicio": 14.975,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lost",
+   "inicio": 15.235,
+   "dur": 0.36
+  },
+  {
+   "palabra": "about",
+   "inicio": 15.595,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eight",
+   "inicio": 15.795,
+   "dur": 0.36
+  },
+  {
+   "palabra": "kilograms.",
+   "inicio": 16.155,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Here's",
+   "inicio": 17.528,
+   "dur": 0.4
+  },
+  {
+   "palabra": "what",
+   "inicio": 17.928,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hunger",
+   "inicio": 18.068,
+   "dur": 0.32
+  },
+  {
+   "palabra": "does.",
+   "inicio": 18.388,
+   "dur": 0.36
+  },
+  {
+   "palabra": "First,",
+   "inicio": 19.476,
+   "dur": 0.36
+  },
+  {
+   "palabra": "your",
+   "inicio": 20.136,
+   "dur": 0.14
+  },
+  {
+   "palabra": "body",
+   "inicio": 20.276,
+   "dur": 0.28
+  },
+  {
+   "palabra": "burns",
+   "inicio": 20.556,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.016,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sugar",
+   "inicio": 21.276,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 21.536,
+   "dur": 0.2
+  },
+  {
+   "palabra": "has",
+   "inicio": 21.736,
+   "dur": 0.14
+  },
+  {
+   "palabra": "stored.",
+   "inicio": 21.876,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Then",
+   "inicio": 23.154,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 23.354,
+   "dur": 0.12
+  },
+  {
+   "palabra": "starts",
+   "inicio": 23.474,
+   "dur": 0.24
+  },
+  {
+   "palabra": "burning",
+   "inicio": 23.714,
+   "dur": 0.36
+  },
+  {
+   "palabra": "fat.",
+   "inicio": 24.074,
+   "dur": 0.38
+  }
+ ]
+}
