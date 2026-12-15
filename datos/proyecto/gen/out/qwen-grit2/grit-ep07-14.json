@@ -1,0 +1,467 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So what did all that pain buy? Stapp proved that a person strapped in properly can live through forces nobody thought possible. Pilots got better harnesses and safer seats. Then he turned to cars. He pushed for seat belts in every car, so ordinary drivers could live through crashes. And he started a conference on car crashes that still runs today. He also made a famous saying popular: anything that can go wrong, will go wrong. He lived to be eighty nine.",
+ "lineas": [
+  {
+   "texto": "So what did all that pain buy?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.066
+  },
+  {
+   "texto": "Stapp proved that a person strapped in properly can live through forces nobody thought possible.",
+   "parrafo": 0,
+   "t0": 2.566,
+   "dur": 5.755
+  },
+  {
+   "texto": "Pilots got better harnesses and safer seats.",
+   "parrafo": 0,
+   "t0": 8.771,
+   "dur": 3.114
+  },
+  {
+   "texto": "Then he turned to cars.",
+   "parrafo": 0,
+   "t0": 12.335,
+   "dur": 1.248
+  },
+  {
+   "texto": "He pushed for seat belts in every car, so ordinary drivers could live through crashes.",
+   "parrafo": 0,
+   "t0": 14.033,
+   "dur": 4.691
+  },
+  {
+   "texto": "And he started a conference on car crashes that still runs today.",
+   "parrafo": 0,
+   "t0": 19.174,
+   "dur": 3.553
+  },
+  {
+   "texto": "He also made a famous saying popular: anything that can go wrong, will go wrong.",
+   "parrafo": 0,
+   "t0": 23.177,
+   "dur": 5.506
+  },
+  {
+   "texto": "He lived to be eighty nine.",
+   "parrafo": 0,
+   "t0": 29.134,
+   "dur": 1.792
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "what",
+   "inicio": 0.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "did",
+   "inicio": 0.44,
+   "dur": 0.16
+  },
+  {
+   "palabra": "all",
+   "inicio": 0.6,
+   "dur": 0.26
+  },
+  {
+   "palabra": "that",
+   "inicio": 0.86,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pain",
+   "inicio": 1.04,
+   "dur": 0.32
+  },
+  {
+   "palabra": "buy?",
+   "inicio": 1.36,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Stapp",
+   "inicio": 2.846,
+   "dur": 0.44
+  },
+  {
+   "palabra": "proved",
+   "inicio": 3.286,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that",
+   "inicio": 3.606,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.826,
+   "dur": 0.1
+  },
+  {
+   "palabra": "person",
+   "inicio": 3.926,
+   "dur": 0.3
+  },
+  {
+   "palabra": "strapped",
+   "inicio": 4.226,
+   "dur": 0.58
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.806,
+   "dur": 0.12
+  },
+  {
+   "palabra": "properly",
+   "inicio": 4.926,
+   "dur": 0.48
+  },
+  {
+   "palabra": "can",
+   "inicio": 5.406,
+   "dur": 0.48
+  },
+  {
+   "palabra": "live",
+   "inicio": 5.886,
+   "dur": 0.24
+  },
+  {
+   "palabra": "through",
+   "inicio": 6.126,
+   "dur": 0.22
+  },
+  {
+   "palabra": "forces",
+   "inicio": 6.346,
+   "dur": 0.42
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 6.766,
+   "dur": 0.5
+  },
+  {
+   "palabra": "thought",
+   "inicio": 7.266,
+   "dur": 0.34
+  },
+  {
+   "palabra": "possible.",
+   "inicio": 7.606,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Pilots",
+   "inicio": 8.771,
+   "dur": 0.54
+  },
+  {
+   "palabra": "got",
+   "inicio": 9.311,
+   "dur": 0.14
+  },
+  {
+   "palabra": "better",
+   "inicio": 9.451,
+   "dur": 0.38
+  },
+  {
+   "palabra": "harnesses",
+   "inicio": 9.831,
+   "dur": 0.7
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.531,
+   "dur": 0.22
+  },
+  {
+   "palabra": "safer",
+   "inicio": 10.751,
+   "dur": 0.52
+  },
+  {
+   "palabra": "seats.",
+   "inicio": 11.271,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Then",
+   "inicio": 12.335,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 12.515,
+   "dur": 0.12
+  },
+  {
+   "palabra": "turned",
+   "inicio": 12.635,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.835,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cars.",
+   "inicio": 13.015,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 14.033,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pushed",
+   "inicio": 14.173,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 14.413,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seat",
+   "inicio": 14.593,
+   "dur": 0.2
+  },
+  {
+   "palabra": "belts",
+   "inicio": 14.793,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.093,
+   "dur": 0.16
+  },
+  {
+   "palabra": "every",
+   "inicio": 15.253,
+   "dur": 0.3
+  },
+  {
+   "palabra": "car,",
+   "inicio": 15.553,
+   "dur": 0.36
+  },
+  {
+   "palabra": "so",
+   "inicio": 16.153,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ordinary",
+   "inicio": 16.293,
+   "dur": 0.46
+  },
+  {
+   "palabra": "drivers",
+   "inicio": 16.753,
+   "dur": 0.46
+  },
+  {
+   "palabra": "could",
+   "inicio": 17.213,
+   "dur": 0.28
+  },
+  {
+   "palabra": "live",
+   "inicio": 17.493,
+   "dur": 0.18
+  },
+  {
+   "palabra": "through",
+   "inicio": 17.673,
+   "dur": 0.22
+  },
+  {
+   "palabra": "crashes.",
+   "inicio": 17.893,
+   "dur": 0.4
+  },
+  {
+   "palabra": "And",
+   "inicio": 19.174,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 19.354,
+   "dur": 0.12
+  },
+  {
+   "palabra": "started",
+   "inicio": 19.474,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.794,
+   "dur": 0.2
+  },
+  {
+   "palabra": "conference",
+   "inicio": 19.994,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 20.314,
+   "dur": 0.24
+  },
+  {
+   "palabra": "car",
+   "inicio": 20.554,
+   "dur": 0.24
+  },
+  {
+   "palabra": "crashes",
+   "inicio": 20.794,
+   "dur": 0.42
+  },
+  {
+   "palabra": "that",
+   "inicio": 21.214,
+   "dur": 0.28
+  },
+  {
+   "palabra": "still",
+   "inicio": 21.494,
+   "dur": 0.3
+  },
+  {
+   "palabra": "runs",
+   "inicio": 21.794,
+   "dur": 0.28
+  },
+  {
+   "palabra": "today.",
+   "inicio": 22.074,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 23.177,
+   "dur": 0.14
+  },
+  {
+   "palabra": "also",
+   "inicio": 23.317,
+   "dur": 0.38
+  },
+  {
+   "palabra": "made",
+   "inicio": 23.697,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.997,
+   "dur": 0.1
+  },
+  {
+   "palabra": "famous",
+   "inicio": 24.097,
+   "dur": 0.32
+  },
+  {
+   "palabra": "saying",
+   "inicio": 24.417,
+   "dur": 0.32
+  },
+  {
+   "palabra": "popular:",
+   "inicio": 24.737,
+   "dur": 0.48
+  },
+  {
+   "palabra": "anything",
+   "inicio": 25.817,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 26.097,
+   "dur": 0.4
+  },
+  {
+   "palabra": "can",
+   "inicio": 26.497,
+   "dur": 0.2
+  },
+  {
+   "palabra": "go",
+   "inicio": 26.697,
+   "dur": 0.18
+  },
+  {
+   "palabra": "wrong,",
+   "inicio": 26.877,
+   "dur": 0.38
+  },
+  {
+   "palabra": "will",
+   "inicio": 27.457,
+   "dur": 0.32
+  },
+  {
+   "palabra": "go",
+   "inicio": 27.777,
+   "dur": 0.3
+  },
+  {
+   "palabra": "wrong.",
+   "inicio": 28.077,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 29.134,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lived",
+   "inicio": 29.374,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 29.594,
+   "dur": 0.22
+  },
+  {
+   "palabra": "be",
+   "inicio": 29.814,
+   "dur": 0.14
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 29.954,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nine.",
+   "inicio": 30.234,
+   "dur": 0.36
+  }
+ ]
+}
