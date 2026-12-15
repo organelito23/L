@@ -1,0 +1,482 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The water was freezing, and it was pitch black. He had two flashlights. Within a day, both of them died. For about a day, he held on to an upturned sink to keep his head up. Then he tore panels off the wall, and built a small platform, to get his body out of the water. Your body is in trouble once its core drops below thirty five degrees Celsius. Cold water steals heat much faster than cold air. For you, the cold is yellow.",
+ "lineas": [
+  {
+   "texto": "The water was freezing, and it was pitch black.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.688
+  },
+  {
+   "texto": "He had two flashlights.",
+   "parrafo": 0,
+   "t0": 3.138,
+   "dur": 1.628
+  },
+  {
+   "texto": "Within a day, both of them died.",
+   "parrafo": 0,
+   "t0": 5.216,
+   "dur": 2.068
+  },
+  {
+   "texto": "For about a day, he held on to an upturned sink to keep his head up.",
+   "parrafo": 0,
+   "t0": 7.735,
+   "dur": 3.355
+  },
+  {
+   "texto": "Then he tore panels off the wall, and built a small platform, to get his body out of the water.",
+   "parrafo": 0,
+   "t0": 11.54,
+   "dur": 5.061
+  },
+  {
+   "texto": "Your body is in trouble once its core drops below thirty five degrees Celsius.",
+   "parrafo": 0,
+   "t0": 17.051,
+   "dur": 4.154
+  },
+  {
+   "texto": "Cold water steals heat much faster than cold air.",
+   "parrafo": 0,
+   "t0": 21.655,
+   "dur": 3.034
+  },
+  {
+   "texto": "For you, the cold is yellow.",
+   "parrafo": 0,
+   "t0": 25.139,
+   "dur": 1.732
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "water",
+   "inicio": 0.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.42,
+   "dur": 0.24
+  },
+  {
+   "palabra": "freezing,",
+   "inicio": 0.66,
+   "dur": 0.52
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.42,
+   "dur": 0.06
+  },
+  {
+   "palabra": "it",
+   "inicio": 1.48,
+   "dur": 0.1
+  },
+  {
+   "palabra": "was",
+   "inicio": 1.58,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pitch",
+   "inicio": 1.7,
+   "dur": 0.36
+  },
+  {
+   "palabra": "black.",
+   "inicio": 2.06,
+   "dur": 0.38
+  },
+  {
+   "palabra": "He",
+   "inicio": 3.138,
+   "dur": 0.16
+  },
+  {
+   "palabra": "had",
+   "inicio": 3.298,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 3.518,
+   "dur": 0.32
+  },
+  {
+   "palabra": "flashlights.",
+   "inicio": 3.838,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Within",
+   "inicio": 5.216,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.476,
+   "dur": 0.2
+  },
+  {
+   "palabra": "day,",
+   "inicio": 5.676,
+   "dur": 0.2
+  },
+  {
+   "palabra": "both",
+   "inicio": 6.096,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.296,
+   "dur": 0.18
+  },
+  {
+   "palabra": "them",
+   "inicio": 6.476,
+   "dur": 0.16
+  },
+  {
+   "palabra": "died.",
+   "inicio": 6.636,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.735,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 7.895,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.095,
+   "dur": 0.18
+  },
+  {
+   "palabra": "day,",
+   "inicio": 8.275,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 8.595,
+   "dur": 0.12
+  },
+  {
+   "palabra": "held",
+   "inicio": 8.715,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.935,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.155,
+   "dur": 0.16
+  },
+  {
+   "palabra": "an",
+   "inicio": 9.315,
+   "dur": 0.1
+  },
+  {
+   "palabra": "upturned",
+   "inicio": 9.415,
+   "dur": 0.5
+  },
+  {
+   "palabra": "sink",
+   "inicio": 9.915,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.135,
+   "dur": 0.2
+  },
+  {
+   "palabra": "keep",
+   "inicio": 10.335,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 10.535,
+   "dur": 0.14
+  },
+  {
+   "palabra": "head",
+   "inicio": 10.675,
+   "dur": 0.16
+  },
+  {
+   "palabra": "up.",
+   "inicio": 10.835,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Then",
+   "inicio": 11.54,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 11.72,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tore",
+   "inicio": 11.84,
+   "dur": 0.18
+  },
+  {
+   "palabra": "panels",
+   "inicio": 12.02,
+   "dur": 0.4
+  },
+  {
+   "palabra": "off",
+   "inicio": 12.42,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.7,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wall,",
+   "inicio": 12.84,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.3,
+   "dur": 0.06
+  },
+  {
+   "palabra": "built",
+   "inicio": 13.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "small",
+   "inicio": 13.74,
+   "dur": 0.34
+  },
+  {
+   "palabra": "platform,",
+   "inicio": 14.08,
+   "dur": 0.58
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.84,
+   "dur": 0.1
+  },
+  {
+   "palabra": "get",
+   "inicio": 14.94,
+   "dur": 0.14
+  },
+  {
+   "palabra": "his",
+   "inicio": 15.08,
+   "dur": 0.18
+  },
+  {
+   "palabra": "body",
+   "inicio": 15.26,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out",
+   "inicio": 15.58,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.8,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.9,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water.",
+   "inicio": 16.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Your",
+   "inicio": 17.051,
+   "dur": 0.16
+  },
+  {
+   "palabra": "body",
+   "inicio": 17.211,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 17.511,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in",
+   "inicio": 17.711,
+   "dur": 0.1
+  },
+  {
+   "palabra": "trouble",
+   "inicio": 17.811,
+   "dur": 0.3
+  },
+  {
+   "palabra": "once",
+   "inicio": 18.111,
+   "dur": 0.26
+  },
+  {
+   "palabra": "its",
+   "inicio": 18.371,
+   "dur": 0.22
+  },
+  {
+   "palabra": "core",
+   "inicio": 18.591,
+   "dur": 0.24
+  },
+  {
+   "palabra": "drops",
+   "inicio": 18.831,
+   "dur": 0.36
+  },
+  {
+   "palabra": "below",
+   "inicio": 19.191,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 19.431,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five",
+   "inicio": 19.751,
+   "dur": 0.34
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 20.091,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Celsius.",
+   "inicio": 20.351,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Cold",
+   "inicio": 21.655,
+   "dur": 0.26
+  },
+  {
+   "palabra": "water",
+   "inicio": 21.915,
+   "dur": 0.32
+  },
+  {
+   "palabra": "steals",
+   "inicio": 22.235,
+   "dur": 0.34
+  },
+  {
+   "palabra": "heat",
+   "inicio": 22.575,
+   "dur": 0.36
+  },
+  {
+   "palabra": "much",
+   "inicio": 22.935,
+   "dur": 0.26
+  },
+  {
+   "palabra": "faster",
+   "inicio": 23.195,
+   "dur": 0.48
+  },
+  {
+   "palabra": "than",
+   "inicio": 23.675,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cold",
+   "inicio": 23.915,
+   "dur": 0.24
+  },
+  {
+   "palabra": "air.",
+   "inicio": 24.155,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 25.139,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 25.319,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 25.719,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cold",
+   "inicio": 25.799,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 26.059,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 26.279,
+   "dur": 0.28
+  }
+ ]
+}
