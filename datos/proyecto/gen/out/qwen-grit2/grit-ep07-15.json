@@ -1,0 +1,212 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Let's look at the scoreboard. The launch. The wind. The stop. The eyes. The bones. For you, it's one green, three yellows, and one red. And the red is the stop.",
+ "lineas": [
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.385
+  },
+  {
+   "texto": "The launch.",
+   "parrafo": 0,
+   "t0": 1.835,
+   "dur": 0.777
+  },
+  {
+   "texto": "The wind.",
+   "parrafo": 0,
+   "t0": 3.063,
+   "dur": 0.631
+  },
+  {
+   "texto": "The stop.",
+   "parrafo": 0,
+   "t0": 4.143,
+   "dur": 0.565
+  },
+  {
+   "texto": "The eyes.",
+   "parrafo": 0,
+   "t0": 5.158,
+   "dur": 0.934
+  },
+  {
+   "texto": "The bones.",
+   "parrafo": 0,
+   "t0": 6.542,
+   "dur": 1.068
+  },
+  {
+   "texto": "For you, it's one green, three yellows, and one red.",
+   "parrafo": 0,
+   "t0": 8.06,
+   "dur": 3.811
+  },
+  {
+   "texto": "And the red is the stop.",
+   "parrafo": 0,
+   "t0": 12.321,
+   "dur": 1.235
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Let's",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 0.28,
+   "dur": 0.14
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 0.64,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.835,
+   "dur": 0.14
+  },
+  {
+   "palabra": "launch.",
+   "inicio": 1.975,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.063,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wind.",
+   "inicio": 3.203,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.143,
+   "dur": 0.14
+  },
+  {
+   "palabra": "stop.",
+   "inicio": 4.283,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.158,
+   "dur": 0.14
+  },
+  {
+   "palabra": "eyes.",
+   "inicio": 5.298,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.542,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bones.",
+   "inicio": 6.682,
+   "dur": 0.48
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.06,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it's",
+   "inicio": 8.96,
+   "dur": 0.26
+  },
+  {
+   "palabra": "one",
+   "inicio": 9.22,
+   "dur": 0.24
+  },
+  {
+   "palabra": "green,",
+   "inicio": 9.46,
+   "dur": 0.3
+  },
+  {
+   "palabra": "three",
+   "inicio": 9.94,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellows,",
+   "inicio": 10.14,
+   "dur": 0.66
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.86,
+   "dur": 0.08
+  },
+  {
+   "palabra": "one",
+   "inicio": 10.94,
+   "dur": 0.28
+  },
+  {
+   "palabra": "red.",
+   "inicio": 11.22,
+   "dur": 0.36
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.32,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.481,
+   "dur": 0.12
+  },
+  {
+   "palabra": "red",
+   "inicio": 12.6,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.801,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.94,
+   "dur": 0.12
+  },
+  {
+   "palabra": "stop.",
+   "inicio": 13.061,
+   "dur": 0.2
+  }
+ ]
+}
