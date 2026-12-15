@@ -1,0 +1,397 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Lincoln lost the tips of several fingers to frostbite, and one toe. But he lived. He went home to his family, the same family that had been told he was dead. He wrote a book about it. He called it Dead Lucky. And the climbers who saved him? By then, it was too late for them to reach the top. Dan Mazur said, Lincoln only has one life.",
+ "lineas": [
+  {
+   "texto": "Lincoln lost the tips of several fingers to frostbite, and one toe.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.872
+  },
+  {
+   "texto": "But he lived.",
+   "parrafo": 0,
+   "t0": 4.322,
+   "dur": 0.769
+  },
+  {
+   "texto": "He went home to his family, the same family that had been told he was dead.",
+   "parrafo": 0,
+   "t0": 5.542,
+   "dur": 3.567
+  },
+  {
+   "texto": "He wrote a book about it.",
+   "parrafo": 0,
+   "t0": 9.559,
+   "dur": 1.308
+  },
+  {
+   "texto": "He called it Dead Lucky.",
+   "parrafo": 0,
+   "t0": 11.317,
+   "dur": 1.88
+  },
+  {
+   "texto": "And the climbers who saved him?",
+   "parrafo": 0,
+   "t0": 13.647,
+   "dur": 1.661
+  },
+  {
+   "texto": "By then, it was too late for them to reach the top.",
+   "parrafo": 0,
+   "t0": 15.808,
+   "dur": 2.712
+  },
+  {
+   "texto": "Dan Mazur said, Lincoln only has one life.",
+   "parrafo": 0,
+   "t0": 18.97,
+   "dur": 3.5
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Lincoln",
+   "inicio": 0.24,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lost",
+   "inicio": 0.5,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.84,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tips",
+   "inicio": 1.04,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.26,
+   "dur": 0.16
+  },
+  {
+   "palabra": "several",
+   "inicio": 1.42,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fingers",
+   "inicio": 1.74,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.06,
+   "dur": 0.22
+  },
+  {
+   "palabra": "frostbite,",
+   "inicio": 2.28,
+   "dur": 0.58
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "one",
+   "inicio": 3.1,
+   "dur": 0.26
+  },
+  {
+   "palabra": "toe.",
+   "inicio": 3.36,
+   "dur": 0.3
+  },
+  {
+   "palabra": "But",
+   "inicio": 4.322,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 4.502,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lived.",
+   "inicio": 4.602,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 5.542,
+   "dur": 0.16
+  },
+  {
+   "palabra": "went",
+   "inicio": 5.702,
+   "dur": 0.2
+  },
+  {
+   "palabra": "home",
+   "inicio": 5.902,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.122,
+   "dur": 0.18
+  },
+  {
+   "palabra": "his",
+   "inicio": 6.302,
+   "dur": 0.12
+  },
+  {
+   "palabra": "family,",
+   "inicio": 6.422,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.022,
+   "dur": 0.1
+  },
+  {
+   "palabra": "same",
+   "inicio": 7.122,
+   "dur": 0.28
+  },
+  {
+   "palabra": "family",
+   "inicio": 7.402,
+   "dur": 0.38
+  },
+  {
+   "palabra": "that",
+   "inicio": 7.782,
+   "dur": 0.16
+  },
+  {
+   "palabra": "had",
+   "inicio": 7.942,
+   "dur": 0.12
+  },
+  {
+   "palabra": "been",
+   "inicio": 8.062,
+   "dur": 0.14
+  },
+  {
+   "palabra": "told",
+   "inicio": 8.202,
+   "dur": 0.2
+  },
+  {
+   "palabra": "he",
+   "inicio": 8.402,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.582,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dead.",
+   "inicio": 8.722,
+   "dur": 0.22
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.559,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wrote",
+   "inicio": 9.679,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.899,
+   "dur": 0.14
+  },
+  {
+   "palabra": "book",
+   "inicio": 10.039,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 10.239,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it.",
+   "inicio": 10.519,
+   "dur": 0.22
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.317,
+   "dur": 0.14
+  },
+  {
+   "palabra": "called",
+   "inicio": 11.457,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it",
+   "inicio": 11.737,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Dead",
+   "inicio": 11.957,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Lucky.",
+   "inicio": 12.417,
+   "dur": 0.4
+  },
+  {
+   "palabra": "And",
+   "inicio": 13.647,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.827,
+   "dur": 0.1
+  },
+  {
+   "palabra": "climbers",
+   "inicio": 13.927,
+   "dur": 0.5
+  },
+  {
+   "palabra": "who",
+   "inicio": 14.427,
+   "dur": 0.14
+  },
+  {
+   "palabra": "saved",
+   "inicio": 14.567,
+   "dur": 0.3
+  },
+  {
+   "palabra": "him?",
+   "inicio": 14.867,
+   "dur": 0.26
+  },
+  {
+   "palabra": "By",
+   "inicio": 15.808,
+   "dur": 0.2
+  },
+  {
+   "palabra": "then,",
+   "inicio": 16.008,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it",
+   "inicio": 16.488,
+   "dur": 0.1
+  },
+  {
+   "palabra": "was",
+   "inicio": 16.588,
+   "dur": 0.18
+  },
+  {
+   "palabra": "too",
+   "inicio": 16.768,
+   "dur": 0.22
+  },
+  {
+   "palabra": "late",
+   "inicio": 16.988,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 17.268,
+   "dur": 0.22
+  },
+  {
+   "palabra": "them",
+   "inicio": 17.488,
+   "dur": 0.16
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.648,
+   "dur": 0.14
+  },
+  {
+   "palabra": "reach",
+   "inicio": 17.788,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.968,
+   "dur": 0.18
+  },
+  {
+   "palabra": "top.",
+   "inicio": 18.148,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Dan",
+   "inicio": 18.97,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Mazur",
+   "inicio": 19.27,
+   "dur": 0.52
+  },
+  {
+   "palabra": "said,",
+   "inicio": 19.79,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Lincoln",
+   "inicio": 20.43,
+   "dur": 0.34
+  },
+  {
+   "palabra": "only",
+   "inicio": 20.77,
+   "dur": 0.52
+  },
+  {
+   "palabra": "has",
+   "inicio": 21.29,
+   "dur": 0.36
+  },
+  {
+   "palabra": "one",
+   "inicio": 21.65,
+   "dur": 0.28
+  },
+  {
+   "palabra": "life.",
+   "inicio": 21.93,
+   "dur": 0.34
+  }
+ ]
+}
