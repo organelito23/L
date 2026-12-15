@@ -1,0 +1,357 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if a tornado picked you up, and threw you across four football fields? One man lived through exactly that. So we know what it does to a human body. We'll go step by step. The wind.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.553
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.003,
+   "dur": 0.54
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 1.992,
+   "dur": 4.896
+  },
+  {
+   "texto": "Today's question: what would happen if a tornado picked you up, and threw you across four football fields?",
+   "parrafo": 0,
+   "t0": 7.338,
+   "dur": 5.899
+  },
+  {
+   "texto": "One man lived through exactly that.",
+   "parrafo": 0,
+   "t0": 13.737,
+   "dur": 1.899
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 16.086,
+   "dur": 2.197
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 18.733,
+   "dur": 1.569
+  },
+  {
+   "texto": "The wind.",
+   "parrafo": 0,
+   "t0": 20.752,
+   "dur": 0.914
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.003,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.243,
+   "dur": 0.24
+  },
+  {
+   "palabra": "On",
+   "inicio": 1.992,
+   "dur": 0.2
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.192,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 2.432,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.112,
+   "dur": 0.12
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.232,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.412,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.532,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 3.692,
+   "dur": 0.64
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 4.332,
+   "dur": 0.78
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.412,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.592,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 5.892,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.052,
+   "dur": 0.16
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.212,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.372,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.512,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 7.338,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 7.738,
+   "dur": 0.34
+  },
+  {
+   "palabra": "what",
+   "inicio": 8.458,
+   "dur": 0.24
+  },
+  {
+   "palabra": "would",
+   "inicio": 8.698,
+   "dur": 0.2
+  },
+  {
+   "palabra": "happen",
+   "inicio": 8.898,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.218,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.398,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tornado",
+   "inicio": 9.478,
+   "dur": 0.4
+  },
+  {
+   "palabra": "picked",
+   "inicio": 9.878,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 10.218,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up,",
+   "inicio": 10.438,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.938,
+   "dur": 0.06
+  },
+  {
+   "palabra": "threw",
+   "inicio": 10.998,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 11.218,
+   "dur": 0.2
+  },
+  {
+   "palabra": "across",
+   "inicio": 11.418,
+   "dur": 0.26
+  },
+  {
+   "palabra": "four",
+   "inicio": 11.678,
+   "dur": 0.44
+  },
+  {
+   "palabra": "football",
+   "inicio": 12.118,
+   "dur": 0.36
+  },
+  {
+   "palabra": "fields?",
+   "inicio": 12.478,
+   "dur": 0.52
+  },
+  {
+   "palabra": "One",
+   "inicio": 13.737,
+   "dur": 0.24
+  },
+  {
+   "palabra": "man",
+   "inicio": 13.977,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lived",
+   "inicio": 14.197,
+   "dur": 0.24
+  },
+  {
+   "palabra": "through",
+   "inicio": 14.437,
+   "dur": 0.22
+  },
+  {
+   "palabra": "exactly",
+   "inicio": 14.657,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that.",
+   "inicio": 14.977,
+   "dur": 0.42
+  },
+  {
+   "palabra": "So",
+   "inicio": 16.086,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 16.306,
+   "dur": 0.16
+  },
+  {
+   "palabra": "know",
+   "inicio": 16.466,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 16.626,
+   "dur": 0.14
+  },
+  {
+   "palabra": "it",
+   "inicio": 16.766,
+   "dur": 0.08
+  },
+  {
+   "palabra": "does",
+   "inicio": 16.846,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.066,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.246,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 17.366,
+   "dur": 0.2
+  },
+  {
+   "palabra": "body.",
+   "inicio": 17.566,
+   "dur": 0.38
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 18.733,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 18.913,
+   "dur": 0.14
+  },
+  {
+   "palabra": "step",
+   "inicio": 19.053,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 19.373,
+   "dur": 0.24
+  },
+  {
+   "palabra": "step.",
+   "inicio": 19.613,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 20.752,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wind.",
+   "inicio": 20.892,
+   "dur": 0.36
+  }
+ ]
+}
