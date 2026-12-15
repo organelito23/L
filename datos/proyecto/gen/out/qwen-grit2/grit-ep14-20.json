@@ -1,0 +1,467 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, it's one green, three yellows, and one red. For me, three greens, one yellow, and one red. But here's the thing. Mauro Prosperi didn't survive because he was strong. Lots of strong people die in the desert. He survived because he saved every drop, found shade, moved only when it was cool, and never stopped looking for signs of life. So if you're ever lost in the desert, protect your water, hide from the sun, and keep going. I'm Grit.",
+ "lineas": [
+  {
+   "texto": "For you, it's one green, three yellows, and one red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.781
+  },
+  {
+   "texto": "For me, three greens, one yellow, and one red.",
+   "parrafo": 0,
+   "t0": 4.231,
+   "dur": 3.088
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 7.769,
+   "dur": 1.018
+  },
+  {
+   "texto": "Mauro Prosperi didn't survive because he was strong.",
+   "parrafo": 0,
+   "t0": 9.237,
+   "dur": 3.045
+  },
+  {
+   "texto": "Lots of strong people die in the desert.",
+   "parrafo": 0,
+   "t0": 12.732,
+   "dur": 2.603
+  },
+  {
+   "texto": "He survived because he saved every drop, found shade, moved only when it was cool, and never stopped looking for signs of life.",
+   "parrafo": 0,
+   "t0": 15.785,
+   "dur": 7.011
+  },
+  {
+   "texto": "So if you're ever lost in the desert, protect your water, hide from the sun, and keep going.",
+   "parrafo": 0,
+   "t0": 23.247,
+   "dur": 5.244
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 28.94,
+   "dur": 0.54
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it's",
+   "inicio": 0.94,
+   "dur": 0.28
+  },
+  {
+   "palabra": "one",
+   "inicio": 1.22,
+   "dur": 0.28
+  },
+  {
+   "palabra": "green,",
+   "inicio": 1.5,
+   "dur": 0.38
+  },
+  {
+   "palabra": "three",
+   "inicio": 2.08,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellows,",
+   "inicio": 2.26,
+   "dur": 0.6
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.92,
+   "dur": 0.06
+  },
+  {
+   "palabra": "one",
+   "inicio": 2.98,
+   "dur": 0.22
+  },
+  {
+   "palabra": "red.",
+   "inicio": 3.2,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 4.231,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me,",
+   "inicio": 4.451,
+   "dur": 0.2
+  },
+  {
+   "palabra": "three",
+   "inicio": 4.851,
+   "dur": 0.22
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 5.071,
+   "dur": 0.5
+  },
+  {
+   "palabra": "one",
+   "inicio": 5.831,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yellow,",
+   "inicio": 5.991,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.551,
+   "dur": 0.06
+  },
+  {
+   "palabra": "one",
+   "inicio": 6.611,
+   "dur": 0.22
+  },
+  {
+   "palabra": "red.",
+   "inicio": 6.831,
+   "dur": 0.28
+  },
+  {
+   "palabra": "But",
+   "inicio": 7.769,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 7.949,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.269,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 8.409,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Mauro",
+   "inicio": 9.237,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Prosperi",
+   "inicio": 9.637,
+   "dur": 0.52
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 10.157,
+   "dur": 0.28
+  },
+  {
+   "palabra": "survive",
+   "inicio": 10.437,
+   "dur": 0.38
+  },
+  {
+   "palabra": "because",
+   "inicio": 10.817,
+   "dur": 0.4
+  },
+  {
+   "palabra": "he",
+   "inicio": 11.217,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.397,
+   "dur": 0.14
+  },
+  {
+   "palabra": "strong.",
+   "inicio": 11.537,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Lots",
+   "inicio": 12.732,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.992,
+   "dur": 0.22
+  },
+  {
+   "palabra": "strong",
+   "inicio": 13.212,
+   "dur": 0.34
+  },
+  {
+   "palabra": "people",
+   "inicio": 13.552,
+   "dur": 0.34
+  },
+  {
+   "palabra": "die",
+   "inicio": 13.892,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.272,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.472,
+   "dur": 0.1
+  },
+  {
+   "palabra": "desert.",
+   "inicio": 14.572,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 15.785,
+   "dur": 0.18
+  },
+  {
+   "palabra": "survived",
+   "inicio": 15.965,
+   "dur": 0.38
+  },
+  {
+   "palabra": "because",
+   "inicio": 16.345,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 16.725,
+   "dur": 0.2
+  },
+  {
+   "palabra": "saved",
+   "inicio": 16.925,
+   "dur": 0.28
+  },
+  {
+   "palabra": "every",
+   "inicio": 17.205,
+   "dur": 0.34
+  },
+  {
+   "palabra": "drop,",
+   "inicio": 17.545,
+   "dur": 0.34
+  },
+  {
+   "palabra": "found",
+   "inicio": 18.165,
+   "dur": 0.28
+  },
+  {
+   "palabra": "shade,",
+   "inicio": 18.445,
+   "dur": 0.36
+  },
+  {
+   "palabra": "moved",
+   "inicio": 19.145,
+   "dur": 0.2
+  },
+  {
+   "palabra": "only",
+   "inicio": 19.345,
+   "dur": 0.38
+  },
+  {
+   "palabra": "when",
+   "inicio": 19.725,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 19.905,
+   "dur": 0.08
+  },
+  {
+   "palabra": "was",
+   "inicio": 19.985,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cool,",
+   "inicio": 20.105,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 20.545,
+   "dur": 0.08
+  },
+  {
+   "palabra": "never",
+   "inicio": 20.625,
+   "dur": 0.28
+  },
+  {
+   "palabra": "stopped",
+   "inicio": 20.905,
+   "dur": 0.26
+  },
+  {
+   "palabra": "looking",
+   "inicio": 21.165,
+   "dur": 0.32
+  },
+  {
+   "palabra": "for",
+   "inicio": 21.485,
+   "dur": 0.2
+  },
+  {
+   "palabra": "signs",
+   "inicio": 21.685,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 21.965,
+   "dur": 0.16
+  },
+  {
+   "palabra": "life.",
+   "inicio": 22.125,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So",
+   "inicio": 23.247,
+   "dur": 0.22
+  },
+  {
+   "palabra": "if",
+   "inicio": 23.467,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you're",
+   "inicio": 23.627,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ever",
+   "inicio": 23.807,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lost",
+   "inicio": 24.047,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 24.447,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 24.607,
+   "dur": 0.08
+  },
+  {
+   "palabra": "desert,",
+   "inicio": 24.687,
+   "dur": 0.34
+  },
+  {
+   "palabra": "protect",
+   "inicio": 25.307,
+   "dur": 0.22
+  },
+  {
+   "palabra": "your",
+   "inicio": 25.527,
+   "dur": 0.26
+  },
+  {
+   "palabra": "water,",
+   "inicio": 25.787,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hide",
+   "inicio": 26.407,
+   "dur": 0.2
+  },
+  {
+   "palabra": "from",
+   "inicio": 26.607,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 26.827,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sun,",
+   "inicio": 26.967,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 27.607,
+   "dur": 0.08
+  },
+  {
+   "palabra": "keep",
+   "inicio": 27.687,
+   "dur": 0.2
+  },
+  {
+   "palabra": "going.",
+   "inicio": 27.887,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 28.94,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 29.18,
+   "dur": 0.24
+  }
+ ]
+}
