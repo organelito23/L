@@ -1,0 +1,173 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The rain was so thick, he had to hold his breath so he wouldn't drown. In the sky. So how did he get out? Watch the full video.",
+ "lineas": [
+  {
+   "texto": "The rain was so thick, he had to hold his breath so he wouldn't drown.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.06
+  },
+  {
+   "texto": "In the sky.",
+   "parrafo": 0,
+   "t0": 4.51,
+   "dur": 0.931
+  },
+  {
+   "texto": "So how did he get out?",
+   "parrafo": 1,
+   "t0": 5.891,
+   "dur": 1.496
+  },
+  {
+   "texto": "Watch the full video.",
+   "parrafo": 1,
+   "t0": 7.888,
+   "dur": 1.377
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rain",
+   "inicio": 0.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.44,
+   "dur": 0.22
+  },
+  {
+   "palabra": "so",
+   "inicio": 0.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thick,",
+   "inicio": 0.96,
+   "dur": 0.32
+  },
+  {
+   "palabra": "he",
+   "inicio": 1.62,
+   "dur": 0.1
+  },
+  {
+   "palabra": "had",
+   "inicio": 1.72,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.92,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hold",
+   "inicio": 2.06,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 2.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "breath",
+   "inicio": 2.44,
+   "dur": 0.28
+  },
+  {
+   "palabra": "so",
+   "inicio": 2.72,
+   "dur": 0.26
+  },
+  {
+   "palabra": "he",
+   "inicio": 2.98,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wouldn't",
+   "inicio": 3.1,
+   "dur": 0.3
+  },
+  {
+   "palabra": "drown.",
+   "inicio": 3.4,
+   "dur": 0.32
+  },
+  {
+   "palabra": "In",
+   "inicio": 4.51,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.71,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sky.",
+   "inicio": 4.85,
+   "dur": 0.24
+  },
+  {
+   "palabra": "So",
+   "inicio": 5.891,
+   "dur": 0.22
+  },
+  {
+   "palabra": "how",
+   "inicio": 6.111,
+   "dur": 0.2
+  },
+  {
+   "palabra": "did",
+   "inicio": 6.311,
+   "dur": 0.2
+  },
+  {
+   "palabra": "he",
+   "inicio": 6.511,
+   "dur": 0.12
+  },
+  {
+   "palabra": "get",
+   "inicio": 6.631,
+   "dur": 0.18
+  },
+  {
+   "palabra": "out?",
+   "inicio": 6.811,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Watch",
+   "inicio": 7.888,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.128,
+   "dur": 0.26
+  },
+  {
+   "palabra": "full",
+   "inicio": 8.388,
+   "dur": 0.22
+  },
+  {
+   "palabra": "video.",
+   "inicio": 8.608,
+   "dur": 0.36
+  }
+ ]
+}
