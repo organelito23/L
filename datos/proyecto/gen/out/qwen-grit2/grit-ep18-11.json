@@ -1,0 +1,357 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Chris passed out, alone on the seabed. Normally, after just a few minutes without oxygen, the brain starts to get damaged. Chris went without breathing gas for close to half an hour. For you, no air is red. It should have killed him. Nobody knows for sure why it didn't. For me? Without oxygen, I puff up and go limp.",
+ "lineas": [
+  {
+   "texto": "Chris passed out, alone on the seabed.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.228
+  },
+  {
+   "texto": "Normally, after just a few minutes without oxygen, the brain starts to get damaged.",
+   "parrafo": 0,
+   "t0": 2.678,
+   "dur": 5.268
+  },
+  {
+   "texto": "Chris went without breathing gas for close to half an hour.",
+   "parrafo": 0,
+   "t0": 8.397,
+   "dur": 2.989
+  },
+  {
+   "texto": "For you, no air is red.",
+   "parrafo": 0,
+   "t0": 11.836,
+   "dur": 2.277
+  },
+  {
+   "texto": "It should have killed him.",
+   "parrafo": 0,
+   "t0": 14.563,
+   "dur": 1.492
+  },
+  {
+   "texto": "Nobody knows for sure why it didn't.",
+   "parrafo": 0,
+   "t0": 16.505,
+   "dur": 2.212
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 19.167,
+   "dur": 0.708
+  },
+  {
+   "texto": "Without oxygen, I puff up and go limp.",
+   "parrafo": 0,
+   "t0": 20.375,
+   "dur": 2.766
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Chris",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "passed",
+   "inicio": 0.24,
+   "dur": 0.36
+  },
+  {
+   "palabra": "out,",
+   "inicio": 0.6,
+   "dur": 0.3
+  },
+  {
+   "palabra": "alone",
+   "inicio": 1.04,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 1.28,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "seabed.",
+   "inicio": 1.64,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Normally,",
+   "inicio": 2.678,
+   "dur": 0.48
+  },
+  {
+   "palabra": "after",
+   "inicio": 3.418,
+   "dur": 0.22
+  },
+  {
+   "palabra": "just",
+   "inicio": 3.638,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.938,
+   "dur": 0.2
+  },
+  {
+   "palabra": "few",
+   "inicio": 4.138,
+   "dur": 0.24
+  },
+  {
+   "palabra": "minutes",
+   "inicio": 4.378,
+   "dur": 0.32
+  },
+  {
+   "palabra": "without",
+   "inicio": 4.698,
+   "dur": 0.3
+  },
+  {
+   "palabra": "oxygen,",
+   "inicio": 4.998,
+   "dur": 0.66
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.058,
+   "dur": 0.08
+  },
+  {
+   "palabra": "brain",
+   "inicio": 6.138,
+   "dur": 0.32
+  },
+  {
+   "palabra": "starts",
+   "inicio": 6.458,
+   "dur": 0.38
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.838,
+   "dur": 0.28
+  },
+  {
+   "palabra": "get",
+   "inicio": 7.118,
+   "dur": 0.12
+  },
+  {
+   "palabra": "damaged.",
+   "inicio": 7.238,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Chris",
+   "inicio": 8.397,
+   "dur": 0.2
+  },
+  {
+   "palabra": "went",
+   "inicio": 8.597,
+   "dur": 0.3
+  },
+  {
+   "palabra": "without",
+   "inicio": 8.897,
+   "dur": 0.28
+  },
+  {
+   "palabra": "breathing",
+   "inicio": 9.177,
+   "dur": 0.32
+  },
+  {
+   "palabra": "gas",
+   "inicio": 9.497,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 9.837,
+   "dur": 0.26
+  },
+  {
+   "palabra": "close",
+   "inicio": 10.097,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.337,
+   "dur": 0.22
+  },
+  {
+   "palabra": "half",
+   "inicio": 10.557,
+   "dur": 0.18
+  },
+  {
+   "palabra": "an",
+   "inicio": 10.737,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 10.917,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 11.836,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 12.016,
+   "dur": 0.28
+  },
+  {
+   "palabra": "no",
+   "inicio": 12.696,
+   "dur": 0.3
+  },
+  {
+   "palabra": "air",
+   "inicio": 12.996,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 13.356,
+   "dur": 0.16
+  },
+  {
+   "palabra": "red.",
+   "inicio": 13.516,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It",
+   "inicio": 14.563,
+   "dur": 0.16
+  },
+  {
+   "palabra": "should",
+   "inicio": 14.723,
+   "dur": 0.24
+  },
+  {
+   "palabra": "have",
+   "inicio": 14.963,
+   "dur": 0.18
+  },
+  {
+   "palabra": "killed",
+   "inicio": 15.143,
+   "dur": 0.32
+  },
+  {
+   "palabra": "him.",
+   "inicio": 15.463,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 16.505,
+   "dur": 0.42
+  },
+  {
+   "palabra": "knows",
+   "inicio": 16.925,
+   "dur": 0.3
+  },
+  {
+   "palabra": "for",
+   "inicio": 17.225,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sure",
+   "inicio": 17.465,
+   "dur": 0.28
+  },
+  {
+   "palabra": "why",
+   "inicio": 17.745,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it",
+   "inicio": 18.025,
+   "dur": 0.18
+  },
+  {
+   "palabra": "didn't.",
+   "inicio": 18.205,
+   "dur": 0.38
+  },
+  {
+   "palabra": "For",
+   "inicio": 19.167,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 19.347,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Without",
+   "inicio": 20.375,
+   "dur": 0.24
+  },
+  {
+   "palabra": "oxygen,",
+   "inicio": 20.615,
+   "dur": 0.56
+  },
+  {
+   "palabra": "I",
+   "inicio": 21.435,
+   "dur": 0.08
+  },
+  {
+   "palabra": "puff",
+   "inicio": 21.515,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up",
+   "inicio": 21.815,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 22.055,
+   "dur": 0.28
+  },
+  {
+   "palabra": "go",
+   "inicio": 22.335,
+   "dur": 0.24
+  },
+  {
+   "palabra": "limp.",
+   "inicio": 22.575,
+   "dur": 0.28
+  }
+ ]
+}
