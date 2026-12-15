@@ -1,0 +1,202 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The pressure. And the rescue. Here's the scoreboard. Green means you're fine. Yellow means you barely make it. Red means you don't. And next to you, me. A tardigrade.",
+ "lineas": [
+  {
+   "texto": "The pressure.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.793
+  },
+  {
+   "texto": "And the rescue.",
+   "parrafo": 0,
+   "t0": 1.243,
+   "dur": 1.047
+  },
+  {
+   "texto": "Here's the scoreboard.",
+   "parrafo": 1,
+   "t0": 2.74,
+   "dur": 1.238
+  },
+  {
+   "texto": "Green means you're fine.",
+   "parrafo": 1,
+   "t0": 4.428,
+   "dur": 1.911
+  },
+  {
+   "texto": "Yellow means you barely make it.",
+   "parrafo": 1,
+   "t0": 6.789,
+   "dur": 2.099
+  },
+  {
+   "texto": "Red means you don't.",
+   "parrafo": 1,
+   "t0": 9.339,
+   "dur": 1.863
+  },
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 1,
+   "t0": 11.651,
+   "dur": 2.057
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 1,
+   "t0": 14.158,
+   "dur": 1.035
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pressure.",
+   "inicio": 0.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "And",
+   "inicio": 1.243,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.503,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 1.643,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Here's",
+   "inicio": 2.74,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 3.26,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Green",
+   "inicio": 4.428,
+   "dur": 0.28
+  },
+  {
+   "palabra": "means",
+   "inicio": 4.708,
+   "dur": 0.36
+  },
+  {
+   "palabra": "you're",
+   "inicio": 5.068,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 5.308,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Yellow",
+   "inicio": 6.789,
+   "dur": 0.3
+  },
+  {
+   "palabra": "means",
+   "inicio": 7.089,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 7.429,
+   "dur": 0.18
+  },
+  {
+   "palabra": "barely",
+   "inicio": 7.609,
+   "dur": 0.44
+  },
+  {
+   "palabra": "make",
+   "inicio": 8.049,
+   "dur": 0.44
+  },
+  {
+   "palabra": "it.",
+   "inicio": 8.489,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Red",
+   "inicio": 9.859,
+   "dur": 0.22
+  },
+  {
+   "palabra": "means",
+   "inicio": 10.079,
+   "dur": 0.3
+  },
+  {
+   "palabra": "you",
+   "inicio": 10.379,
+   "dur": 0.2
+  },
+  {
+   "palabra": "don't.",
+   "inicio": 10.579,
+   "dur": 0.52
+  },
+  {
+   "palabra": "And",
+   "inicio": 11.651,
+   "dur": 0.16
+  },
+  {
+   "palabra": "next",
+   "inicio": 11.811,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.091,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you,",
+   "inicio": 12.331,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me.",
+   "inicio": 12.891,
+   "dur": 0.24
+  },
+  {
+   "palabra": "A",
+   "inicio": 14.158,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 14.318,
+   "dur": 0.48
+  }
+ ]
+}
