@@ -1,0 +1,232 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Red. I'm nearly indestructible. Not completely. Stage five. Everything that came after. News spread fast. By that night, about two hundred reporters and curious people filled her yard. The police chief took the rock away.",
+ "lineas": [
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.912
+  },
+  {
+   "texto": "I'm nearly indestructible.",
+   "parrafo": 0,
+   "t0": 1.362,
+   "dur": 1.629
+  },
+  {
+   "texto": "Not completely.",
+   "parrafo": 0,
+   "t0": 3.441,
+   "dur": 1.024
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 4.915,
+   "dur": 0.905
+  },
+  {
+   "texto": "Everything that came after.",
+   "parrafo": 1,
+   "t0": 6.269,
+   "dur": 1.546
+  },
+  {
+   "texto": "News spread fast.",
+   "parrafo": 1,
+   "t0": 8.266,
+   "dur": 1.572
+  },
+  {
+   "texto": "By that night, about two hundred reporters and curious people filled her yard.",
+   "parrafo": 1,
+   "t0": 10.288,
+   "dur": 4.152
+  },
+  {
+   "texto": "The police chief took the rock away.",
+   "parrafo": 1,
+   "t0": 14.89,
+   "dur": 2.055
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Red.",
+   "inicio": 0.046,
+   "dur": 0.41
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.362,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 1.642,
+   "dur": 0.26
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 1.902,
+   "dur": 0.82
+  },
+  {
+   "palabra": "Not",
+   "inicio": 3.441,
+   "dur": 0.26
+  },
+  {
+   "palabra": "completely.",
+   "inicio": 3.701,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 4.915,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five.",
+   "inicio": 5.235,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Everything",
+   "inicio": 6.269,
+   "dur": 0.48
+  },
+  {
+   "palabra": "that",
+   "inicio": 6.749,
+   "dur": 0.24
+  },
+  {
+   "palabra": "came",
+   "inicio": 6.989,
+   "dur": 0.18
+  },
+  {
+   "palabra": "after.",
+   "inicio": 7.169,
+   "dur": 0.36
+  },
+  {
+   "palabra": "News",
+   "inicio": 8.266,
+   "dur": 0.3
+  },
+  {
+   "palabra": "spread",
+   "inicio": 8.566,
+   "dur": 0.36
+  },
+  {
+   "palabra": "fast.",
+   "inicio": 8.926,
+   "dur": 0.4
+  },
+  {
+   "palabra": "By",
+   "inicio": 10.288,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 10.468,
+   "dur": 0.26
+  },
+  {
+   "palabra": "night,",
+   "inicio": 10.728,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 11.108,
+   "dur": 0.14
+  },
+  {
+   "palabra": "two",
+   "inicio": 11.248,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 11.568,
+   "dur": 0.32
+  },
+  {
+   "palabra": "reporters",
+   "inicio": 11.888,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.368,
+   "dur": 0.22
+  },
+  {
+   "palabra": "curious",
+   "inicio": 12.588,
+   "dur": 0.34
+  },
+  {
+   "palabra": "people",
+   "inicio": 12.928,
+   "dur": 0.36
+  },
+  {
+   "palabra": "filled",
+   "inicio": 13.288,
+   "dur": 0.28
+  },
+  {
+   "palabra": "her",
+   "inicio": 13.568,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yard.",
+   "inicio": 13.728,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.89,
+   "dur": 0.12
+  },
+  {
+   "palabra": "police",
+   "inicio": 15.01,
+   "dur": 0.34
+  },
+  {
+   "palabra": "chief",
+   "inicio": 15.35,
+   "dur": 0.34
+  },
+  {
+   "palabra": "took",
+   "inicio": 15.69,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.97,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rock",
+   "inicio": 16.17,
+   "dur": 0.24
+  },
+  {
+   "palabra": "away.",
+   "inicio": 16.41,
+   "dur": 0.3
+  }
+ ]
+}
