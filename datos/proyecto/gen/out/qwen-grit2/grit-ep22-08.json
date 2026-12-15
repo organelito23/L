@@ -1,0 +1,452 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He passed out. When he woke up, the city around him was being destroyed by fire. By the end of that year, somewhere between ninety thousand and a hundred and sixty six thousand people in Hiroshima had died. Tsutomu found two of his coworkers, Akira Iwanaga and Kuniyoshi Sato. All three were alive. They spent the night together in an air raid shelter. For you, the blast is yellow. It knocks you down and breaks things inside your ears.",
+ "lineas": [
+  {
+   "texto": "He passed out.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.907
+  },
+  {
+   "texto": "When he woke up, the city around him was being destroyed by fire.",
+   "parrafo": 0,
+   "t0": 1.357,
+   "dur": 3.66
+  },
+  {
+   "texto": "By the end of that year, somewhere between ninety thousand and a hundred and sixty six thousand people in Hiroshima had died.",
+   "parrafo": 0,
+   "t0": 5.467,
+   "dur": 6.808
+  },
+  {
+   "texto": "Tsutomu found two of his coworkers, Akira Iwanaga and Kuniyoshi Sato.",
+   "parrafo": 0,
+   "t0": 12.725,
+   "dur": 4.657
+  },
+  {
+   "texto": "All three were alive.",
+   "parrafo": 0,
+   "t0": 17.832,
+   "dur": 1.524
+  },
+  {
+   "texto": "They spent the night together in an air raid shelter.",
+   "parrafo": 0,
+   "t0": 19.806,
+   "dur": 2.679
+  },
+  {
+   "texto": "For you, the blast is yellow.",
+   "parrafo": 0,
+   "t0": 22.935,
+   "dur": 2.438
+  },
+  {
+   "texto": "It knocks you down and breaks things inside your ears.",
+   "parrafo": 0,
+   "t0": 25.823,
+   "dur": 3.257
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "passed",
+   "inicio": 0.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out.",
+   "inicio": 0.44,
+   "dur": 0.32
+  },
+  {
+   "palabra": "When",
+   "inicio": 1.357,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 1.517,
+   "dur": 0.12
+  },
+  {
+   "palabra": "woke",
+   "inicio": 1.637,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up,",
+   "inicio": 1.857,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.337,
+   "dur": 0.14
+  },
+  {
+   "palabra": "city",
+   "inicio": 2.477,
+   "dur": 0.26
+  },
+  {
+   "palabra": "around",
+   "inicio": 2.737,
+   "dur": 0.34
+  },
+  {
+   "palabra": "him",
+   "inicio": 3.077,
+   "dur": 0.2
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.277,
+   "dur": 0.18
+  },
+  {
+   "palabra": "being",
+   "inicio": 3.457,
+   "dur": 0.22
+  },
+  {
+   "palabra": "destroyed",
+   "inicio": 3.677,
+   "dur": 0.4
+  },
+  {
+   "palabra": "by",
+   "inicio": 4.077,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fire.",
+   "inicio": 4.377,
+   "dur": 0.36
+  },
+  {
+   "palabra": "By",
+   "inicio": 5.467,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.627,
+   "dur": 0.14
+  },
+  {
+   "palabra": "end",
+   "inicio": 5.767,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.007,
+   "dur": 0.14
+  },
+  {
+   "palabra": "that",
+   "inicio": 6.147,
+   "dur": 0.18
+  },
+  {
+   "palabra": "year,",
+   "inicio": 6.327,
+   "dur": 0.28
+  },
+  {
+   "palabra": "somewhere",
+   "inicio": 7.087,
+   "dur": 0.24
+  },
+  {
+   "palabra": "between",
+   "inicio": 7.327,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ninety",
+   "inicio": 7.647,
+   "dur": 0.4
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 8.047,
+   "dur": 0.5
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.547,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.847,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 8.967,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.207,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 9.427,
+   "dur": 0.28
+  },
+  {
+   "palabra": "six",
+   "inicio": 9.707,
+   "dur": 0.38
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 10.087,
+   "dur": 0.4
+  },
+  {
+   "palabra": "people",
+   "inicio": 10.487,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.847,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Hiroshima",
+   "inicio": 11.007,
+   "dur": 0.54
+  },
+  {
+   "palabra": "had",
+   "inicio": 11.547,
+   "dur": 0.22
+  },
+  {
+   "palabra": "died.",
+   "inicio": 11.767,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Tsutomu",
+   "inicio": 12.725,
+   "dur": 0.58
+  },
+  {
+   "palabra": "found",
+   "inicio": 13.305,
+   "dur": 0.2
+  },
+  {
+   "palabra": "two",
+   "inicio": 13.505,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.745,
+   "dur": 0.1
+  },
+  {
+   "palabra": "his",
+   "inicio": 13.845,
+   "dur": 0.12
+  },
+  {
+   "palabra": "coworkers,",
+   "inicio": 13.965,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Akira",
+   "inicio": 14.725,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Iwanaga",
+   "inicio": 15.185,
+   "dur": 0.6
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.785,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Kuniyoshi",
+   "inicio": 16.005,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Sato.",
+   "inicio": 16.565,
+   "dur": 0.46
+  },
+  {
+   "palabra": "All",
+   "inicio": 17.832,
+   "dur": 0.24
+  },
+  {
+   "palabra": "three",
+   "inicio": 18.072,
+   "dur": 0.28
+  },
+  {
+   "palabra": "were",
+   "inicio": 18.352,
+   "dur": 0.22
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 18.572,
+   "dur": 0.34
+  },
+  {
+   "palabra": "They",
+   "inicio": 19.806,
+   "dur": 0.12
+  },
+  {
+   "palabra": "spent",
+   "inicio": 19.926,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.166,
+   "dur": 0.2
+  },
+  {
+   "palabra": "night",
+   "inicio": 20.366,
+   "dur": 0.22
+  },
+  {
+   "palabra": "together",
+   "inicio": 20.586,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 20.926,
+   "dur": 0.28
+  },
+  {
+   "palabra": "an",
+   "inicio": 21.206,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air",
+   "inicio": 21.346,
+   "dur": 0.26
+  },
+  {
+   "palabra": "raid",
+   "inicio": 21.606,
+   "dur": 0.2
+  },
+  {
+   "palabra": "shelter.",
+   "inicio": 21.806,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 22.935,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 23.135,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.755,
+   "dur": 0.24
+  },
+  {
+   "palabra": "blast",
+   "inicio": 23.995,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 24.335,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 24.615,
+   "dur": 0.38
+  },
+  {
+   "palabra": "It",
+   "inicio": 25.823,
+   "dur": 0.16
+  },
+  {
+   "palabra": "knocks",
+   "inicio": 25.983,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 26.303,
+   "dur": 0.24
+  },
+  {
+   "palabra": "down",
+   "inicio": 26.543,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 26.803,
+   "dur": 0.2
+  },
+  {
+   "palabra": "breaks",
+   "inicio": 27.003,
+   "dur": 0.32
+  },
+  {
+   "palabra": "things",
+   "inicio": 27.323,
+   "dur": 0.36
+  },
+  {
+   "palabra": "inside",
+   "inicio": 27.683,
+   "dur": 0.44
+  },
+  {
+   "palabra": "your",
+   "inicio": 28.123,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ears.",
+   "inicio": 28.423,
+   "dur": 0.32
+  }
+ ]
+}
