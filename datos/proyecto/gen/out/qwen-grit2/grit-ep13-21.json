@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, it's one green, and four yellows. For me, four greens, and one yellow. But here's the thing. Juliane Koepcke didn't survive just because she was lucky in the fall. She survived the next eleven days because she stayed calm, and she knew what to do. So if you're ever lost in the wild, don't panic. Find water, follow it downhill, and keep going. I'm Grit.",
+ "lineas": [
+  {
+   "texto": "For you, it's one green, and four yellows.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.084
+  },
+  {
+   "texto": "For me, four greens, and one yellow.",
+   "parrafo": 0,
+   "t0": 3.534,
+   "dur": 2.847
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 6.832,
+   "dur": 1.018
+  },
+  {
+   "texto": "Juliane Koepcke didn't survive just because she was lucky in the fall.",
+   "parrafo": 0,
+   "t0": 8.299,
+   "dur": 4.064
+  },
+  {
+   "texto": "She survived the next eleven days because she stayed calm, and she knew what to do.",
+   "parrafo": 0,
+   "t0": 12.813,
+   "dur": 4.136
+  },
+  {
+   "texto": "So if you're ever lost in the wild, don't panic.",
+   "parrafo": 0,
+   "t0": 17.399,
+   "dur": 3.981
+  },
+  {
+   "texto": "Find water, follow it downhill, and keep going.",
+   "parrafo": 0,
+   "t0": 21.83,
+   "dur": 2.825
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 25.105,
+   "dur": 0.631
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it's",
+   "inicio": 0.76,
+   "dur": 0.24
+  },
+  {
+   "palabra": "one",
+   "inicio": 1.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "green,",
+   "inicio": 1.22,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.78,
+   "dur": 0.12
+  },
+  {
+   "palabra": "four",
+   "inicio": 1.9,
+   "dur": 0.34
+  },
+  {
+   "palabra": "yellows.",
+   "inicio": 2.24,
+   "dur": 0.72
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.534,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.714,
+   "dur": 0.28
+  },
+  {
+   "palabra": "four",
+   "inicio": 4.354,
+   "dur": 0.3
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 4.654,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.234,
+   "dur": 0.14
+  },
+  {
+   "palabra": "one",
+   "inicio": 5.374,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 5.654,
+   "dur": 0.36
+  },
+  {
+   "palabra": "But",
+   "inicio": 6.832,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 7.012,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.352,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 7.452,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Juliane",
+   "inicio": 8.299,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Koepcke",
+   "inicio": 8.779,
+   "dur": 0.5
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 9.279,
+   "dur": 0.48
+  },
+  {
+   "palabra": "survive",
+   "inicio": 9.759,
+   "dur": 0.38
+  },
+  {
+   "palabra": "just",
+   "inicio": 10.139,
+   "dur": 0.4
+  },
+  {
+   "palabra": "because",
+   "inicio": 10.539,
+   "dur": 0.3
+  },
+  {
+   "palabra": "she",
+   "inicio": 10.839,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.079,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lucky",
+   "inicio": 11.259,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.599,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.779,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 11.879,
+   "dur": 0.26
+  },
+  {
+   "palabra": "She",
+   "inicio": 12.813,
+   "dur": 0.2
+  },
+  {
+   "palabra": "survived",
+   "inicio": 13.013,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.373,
+   "dur": 0.28
+  },
+  {
+   "palabra": "next",
+   "inicio": 13.653,
+   "dur": 0.18
+  },
+  {
+   "palabra": "eleven",
+   "inicio": 13.833,
+   "dur": 0.34
+  },
+  {
+   "palabra": "days",
+   "inicio": 14.173,
+   "dur": 0.34
+  },
+  {
+   "palabra": "because",
+   "inicio": 14.513,
+   "dur": 0.28
+  },
+  {
+   "palabra": "she",
+   "inicio": 14.793,
+   "dur": 0.2
+  },
+  {
+   "palabra": "stayed",
+   "inicio": 14.993,
+   "dur": 0.26
+  },
+  {
+   "palabra": "calm,",
+   "inicio": 15.253,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.813,
+   "dur": 0.06
+  },
+  {
+   "palabra": "she",
+   "inicio": 15.853,
+   "dur": 0.14
+  },
+  {
+   "palabra": "knew",
+   "inicio": 15.993,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 16.153,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.333,
+   "dur": 0.16
+  },
+  {
+   "palabra": "do.",
+   "inicio": 16.493,
+   "dur": 0.18
+  },
+  {
+   "palabra": "So",
+   "inicio": 17.399,
+   "dur": 0.46
+  },
+  {
+   "palabra": "if",
+   "inicio": 17.859,
+   "dur": 0.44
+  },
+  {
+   "palabra": "you're",
+   "inicio": 18.299,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ever",
+   "inicio": 18.519,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lost",
+   "inicio": 18.739,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 19.139,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.319,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wild,",
+   "inicio": 19.419,
+   "dur": 0.36
+  },
+  {
+   "palabra": "don't",
+   "inicio": 20.079,
+   "dur": 0.48
+  },
+  {
+   "palabra": "panic.",
+   "inicio": 20.559,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Find",
+   "inicio": 21.83,
+   "dur": 0.22
+  },
+  {
+   "palabra": "water,",
+   "inicio": 22.05,
+   "dur": 0.34
+  },
+  {
+   "palabra": "follow",
+   "inicio": 22.71,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it",
+   "inicio": 23.01,
+   "dur": 0.2
+  },
+  {
+   "palabra": "downhill,",
+   "inicio": 23.21,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 23.77,
+   "dur": 0.08
+  },
+  {
+   "palabra": "keep",
+   "inicio": 23.85,
+   "dur": 0.18
+  },
+  {
+   "palabra": "going.",
+   "inicio": 24.03,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 25.105,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 25.345,
+   "dur": 0.28
+  }
+ ]
+}
