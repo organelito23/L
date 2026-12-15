@@ -1,0 +1,277 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For me? I live in water. A single drop is a swimming pool for me. Green. Stage two. The gulp. A humpback whale can grow longer than a school bus. To feed, it opens its mouth wide, and charges into a school of fish.",
+ "lineas": [
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.68
+  },
+  {
+   "texto": "I live in water.",
+   "parrafo": 0,
+   "t0": 1.18,
+   "dur": 1.075
+  },
+  {
+   "texto": "A single drop is a swimming pool for me.",
+   "parrafo": 0,
+   "t0": 2.705,
+   "dur": 2.5
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 5.655,
+   "dur": 0.798
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 6.903,
+   "dur": 0.91
+  },
+  {
+   "texto": "The gulp.",
+   "parrafo": 1,
+   "t0": 8.263,
+   "dur": 0.488
+  },
+  {
+   "texto": "A humpback whale can grow longer than a school bus.",
+   "parrafo": 1,
+   "t0": 9.201,
+   "dur": 3.784
+  },
+  {
+   "texto": "To feed, it opens its mouth wide, and charges into a school of fish.",
+   "parrafo": 1,
+   "t0": 13.435,
+   "dur": 4.219
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 0.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "I",
+   "inicio": 1.18,
+   "dur": 0.16
+  },
+  {
+   "palabra": "live",
+   "inicio": 1.34,
+   "dur": 0.16
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.5,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water.",
+   "inicio": 1.64,
+   "dur": 0.26
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.705,
+   "dur": 0.14
+  },
+  {
+   "palabra": "single",
+   "inicio": 2.845,
+   "dur": 0.4
+  },
+  {
+   "palabra": "drop",
+   "inicio": 3.245,
+   "dur": 0.42
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.665,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.905,
+   "dur": 0.1
+  },
+  {
+   "palabra": "swimming",
+   "inicio": 4.005,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pool",
+   "inicio": 4.305,
+   "dur": 0.3
+  },
+  {
+   "palabra": "for",
+   "inicio": 4.605,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me.",
+   "inicio": 4.825,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 5.655,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 6.903,
+   "dur": 0.34
+  },
+  {
+   "palabra": "two.",
+   "inicio": 7.243,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.263,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gulp.",
+   "inicio": 8.403,
+   "dur": 0.26
+  },
+  {
+   "palabra": "A",
+   "inicio": 9.201,
+   "dur": 0.18
+  },
+  {
+   "palabra": "humpback",
+   "inicio": 9.381,
+   "dur": 0.62
+  },
+  {
+   "palabra": "whale",
+   "inicio": 10.001,
+   "dur": 0.4
+  },
+  {
+   "palabra": "can",
+   "inicio": 10.401,
+   "dur": 0.34
+  },
+  {
+   "palabra": "grow",
+   "inicio": 10.741,
+   "dur": 0.28
+  },
+  {
+   "palabra": "longer",
+   "inicio": 11.021,
+   "dur": 0.48
+  },
+  {
+   "palabra": "than",
+   "inicio": 11.501,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.801,
+   "dur": 0.12
+  },
+  {
+   "palabra": "school",
+   "inicio": 11.921,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bus.",
+   "inicio": 12.181,
+   "dur": 0.36
+  },
+  {
+   "palabra": "To",
+   "inicio": 13.435,
+   "dur": 0.14
+  },
+  {
+   "palabra": "feed,",
+   "inicio": 13.575,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it",
+   "inicio": 14.255,
+   "dur": 0.12
+  },
+  {
+   "palabra": "opens",
+   "inicio": 14.375,
+   "dur": 0.32
+  },
+  {
+   "palabra": "its",
+   "inicio": 14.695,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mouth",
+   "inicio": 14.915,
+   "dur": 0.28
+  },
+  {
+   "palabra": "wide,",
+   "inicio": 15.195,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.775,
+   "dur": 0.06
+  },
+  {
+   "palabra": "charges",
+   "inicio": 15.835,
+   "dur": 0.36
+  },
+  {
+   "palabra": "into",
+   "inicio": 16.195,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.495,
+   "dur": 0.16
+  },
+  {
+   "palabra": "school",
+   "inicio": 16.655,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.895,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fish.",
+   "inicio": 17.035,
+   "dur": 0.28
+  }
+ ]
+}
