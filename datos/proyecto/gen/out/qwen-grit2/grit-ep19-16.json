@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The spit. For you, it's three greens, and two yellows. For me, four greens, and one yellow. But here's the thing. The whale wasn't hunting him. It was hunting fish. And what kept him alive in there was something tiny. The air in his mouth.",
+ "lineas": [
+  {
+   "texto": "The spit.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.772
+  },
+  {
+   "texto": "For you, it's three greens, and two yellows.",
+   "parrafo": 0,
+   "t0": 1.222,
+   "dur": 2.904
+  },
+  {
+   "texto": "For me, four greens, and one yellow.",
+   "parrafo": 0,
+   "t0": 4.576,
+   "dur": 2.363
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 7.389,
+   "dur": 0.917
+  },
+  {
+   "texto": "The whale wasn't hunting him.",
+   "parrafo": 0,
+   "t0": 8.756,
+   "dur": 1.942
+  },
+  {
+   "texto": "It was hunting fish.",
+   "parrafo": 0,
+   "t0": 11.148,
+   "dur": 1.315
+  },
+  {
+   "texto": "And what kept him alive in there was something tiny.",
+   "parrafo": 0,
+   "t0": 12.913,
+   "dur": 2.776
+  },
+  {
+   "texto": "The air in his mouth.",
+   "parrafo": 0,
+   "t0": 16.139,
+   "dur": 1.191
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "spit.",
+   "inicio": 0.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 1.222,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 1.422,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it's",
+   "inicio": 1.942,
+   "dur": 0.3
+  },
+  {
+   "palabra": "three",
+   "inicio": 2.242,
+   "dur": 0.24
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 2.482,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.982,
+   "dur": 0.18
+  },
+  {
+   "palabra": "two",
+   "inicio": 3.162,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellows.",
+   "inicio": 3.382,
+   "dur": 0.62
+  },
+  {
+   "palabra": "For",
+   "inicio": 4.576,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 4.756,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 5.276,
+   "dur": 0.18
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 5.456,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.956,
+   "dur": 0.12
+  },
+  {
+   "palabra": "one",
+   "inicio": 6.076,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 6.296,
+   "dur": 0.34
+  },
+  {
+   "palabra": "But",
+   "inicio": 7.389,
+   "dur": 0.16
+  },
+  {
+   "palabra": "here's",
+   "inicio": 7.549,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.829,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 7.949,
+   "dur": 0.18
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.756,
+   "dur": 0.14
+  },
+  {
+   "palabra": "whale",
+   "inicio": 8.896,
+   "dur": 0.26
+  },
+  {
+   "palabra": "wasn't",
+   "inicio": 9.156,
+   "dur": 0.62
+  },
+  {
+   "palabra": "hunting",
+   "inicio": 9.776,
+   "dur": 0.3
+  },
+  {
+   "palabra": "him.",
+   "inicio": 10.076,
+   "dur": 0.38
+  },
+  {
+   "palabra": "It",
+   "inicio": 11.148,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.308,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hunting",
+   "inicio": 11.488,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fish.",
+   "inicio": 11.768,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.913,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 13.073,
+   "dur": 0.24
+  },
+  {
+   "palabra": "kept",
+   "inicio": 13.313,
+   "dur": 0.24
+  },
+  {
+   "palabra": "him",
+   "inicio": 13.553,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alive",
+   "inicio": 13.733,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.013,
+   "dur": 0.22
+  },
+  {
+   "palabra": "there",
+   "inicio": 14.233,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 14.413,
+   "dur": 0.22
+  },
+  {
+   "palabra": "something",
+   "inicio": 14.633,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tiny.",
+   "inicio": 14.953,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.139,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air",
+   "inicio": 16.259,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 16.619,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 16.779,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mouth.",
+   "inicio": 16.919,
+   "dur": 0.24
+  }
+ ]
+}
