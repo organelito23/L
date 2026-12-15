@@ -1,0 +1,312 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Green. Stage four. The ships. A ship came close enough to see him. He waved, and shouted for help. It sailed away. Later, a patrol plane from the United States Navy spotted him, and dropped a marker in the water. Then a storm hit, and pushed his raft away from it.",
+ "lineas": [
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.905
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 1.355,
+   "dur": 0.876
+  },
+  {
+   "texto": "The ships.",
+   "parrafo": 1,
+   "t0": 2.681,
+   "dur": 0.707
+  },
+  {
+   "texto": "A ship came close enough to see him.",
+   "parrafo": 1,
+   "t0": 3.838,
+   "dur": 1.982
+  },
+  {
+   "texto": "He waved, and shouted for help.",
+   "parrafo": 1,
+   "t0": 6.27,
+   "dur": 1.603
+  },
+  {
+   "texto": "It sailed away.",
+   "parrafo": 1,
+   "t0": 8.324,
+   "dur": 1.178
+  },
+  {
+   "texto": "Later, a patrol plane from the United States Navy spotted him, and dropped a marker in the water.",
+   "parrafo": 1,
+   "t0": 9.952,
+   "dur": 6.081
+  },
+  {
+   "texto": "Then a storm hit, and pushed his raft away from it.",
+   "parrafo": 1,
+   "t0": 16.483,
+   "dur": 2.866
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Green.",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 1.355,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four.",
+   "inicio": 1.655,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.681,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ships.",
+   "inicio": 2.801,
+   "dur": 0.24
+  },
+  {
+   "palabra": "A",
+   "inicio": 3.838,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ship",
+   "inicio": 3.958,
+   "dur": 0.22
+  },
+  {
+   "palabra": "came",
+   "inicio": 4.178,
+   "dur": 0.26
+  },
+  {
+   "palabra": "close",
+   "inicio": 4.438,
+   "dur": 0.3
+  },
+  {
+   "palabra": "enough",
+   "inicio": 4.738,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.978,
+   "dur": 0.2
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.178,
+   "dur": 0.2
+  },
+  {
+   "palabra": "him.",
+   "inicio": 5.378,
+   "dur": 0.24
+  },
+  {
+   "palabra": "He",
+   "inicio": 6.27,
+   "dur": 0.16
+  },
+  {
+   "palabra": "waved,",
+   "inicio": 6.43,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.91,
+   "dur": 0.06
+  },
+  {
+   "palabra": "shouted",
+   "inicio": 6.97,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 7.31,
+   "dur": 0.18
+  },
+  {
+   "palabra": "help.",
+   "inicio": 7.49,
+   "dur": 0.24
+  },
+  {
+   "palabra": "It",
+   "inicio": 8.324,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sailed",
+   "inicio": 8.504,
+   "dur": 0.34
+  },
+  {
+   "palabra": "away.",
+   "inicio": 8.844,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Later,",
+   "inicio": 9.952,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.692,
+   "dur": 0.08
+  },
+  {
+   "palabra": "patrol",
+   "inicio": 10.772,
+   "dur": 0.4
+  },
+  {
+   "palabra": "plane",
+   "inicio": 11.172,
+   "dur": 0.38
+  },
+  {
+   "palabra": "from",
+   "inicio": 11.552,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.792,
+   "dur": 0.14
+  },
+  {
+   "palabra": "United",
+   "inicio": 11.932,
+   "dur": 0.3
+  },
+  {
+   "palabra": "States",
+   "inicio": 12.232,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Navy",
+   "inicio": 12.632,
+   "dur": 0.48
+  },
+  {
+   "palabra": "spotted",
+   "inicio": 13.112,
+   "dur": 0.5
+  },
+  {
+   "palabra": "him,",
+   "inicio": 13.612,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.352,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dropped",
+   "inicio": 14.432,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.692,
+   "dur": 0.18
+  },
+  {
+   "palabra": "marker",
+   "inicio": 14.872,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.152,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.392,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water.",
+   "inicio": 15.492,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Then",
+   "inicio": 16.483,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.703,
+   "dur": 0.12
+  },
+  {
+   "palabra": "storm",
+   "inicio": 16.823,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hit,",
+   "inicio": 17.123,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.703,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pushed",
+   "inicio": 17.763,
+   "dur": 0.34
+  },
+  {
+   "palabra": "his",
+   "inicio": 18.103,
+   "dur": 0.22
+  },
+  {
+   "palabra": "raft",
+   "inicio": 18.323,
+   "dur": 0.28
+  },
+  {
+   "palabra": "away",
+   "inicio": 18.603,
+   "dur": 0.26
+  },
+  {
+   "palabra": "from",
+   "inicio": 18.863,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 19.103,
+   "dur": 0.16
+  }
+ ]
+}
