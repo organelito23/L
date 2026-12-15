@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The rescue. On May eleventh, three men from a nearby village came to look through the ruins. They heard someone shouting from the ruins of the prison. They found Sylbaris in his cell, alive. They carried him out, and doctors treated his burns. For you, the rescue is green. Once they found him, the worst was over. For me?",
+ "lineas": [
+  {
+   "texto": "The rescue.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.057
+  },
+  {
+   "texto": "On May eleventh, three men from a nearby village came to look through the ruins.",
+   "parrafo": 0,
+   "t0": 1.507,
+   "dur": 4.286
+  },
+  {
+   "texto": "They heard someone shouting from the ruins of the prison.",
+   "parrafo": 0,
+   "t0": 6.243,
+   "dur": 2.912
+  },
+  {
+   "texto": "They found Sylbaris in his cell, alive.",
+   "parrafo": 0,
+   "t0": 9.605,
+   "dur": 2.574
+  },
+  {
+   "texto": "They carried him out, and doctors treated his burns.",
+   "parrafo": 0,
+   "t0": 12.629,
+   "dur": 2.832
+  },
+  {
+   "texto": "For you, the rescue is green.",
+   "parrafo": 0,
+   "t0": 15.912,
+   "dur": 2.004
+  },
+  {
+   "texto": "Once they found him, the worst was over.",
+   "parrafo": 0,
+   "t0": 18.366,
+   "dur": 2.584
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 21.4,
+   "dur": 0.677
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 0.12,
+   "dur": 0.44
+  },
+  {
+   "palabra": "On",
+   "inicio": 1.507,
+   "dur": 0.18
+  },
+  {
+   "palabra": "May",
+   "inicio": 1.687,
+   "dur": 0.24
+  },
+  {
+   "palabra": "eleventh,",
+   "inicio": 1.927,
+   "dur": 0.54
+  },
+  {
+   "palabra": "three",
+   "inicio": 2.647,
+   "dur": 0.22
+  },
+  {
+   "palabra": "men",
+   "inicio": 2.867,
+   "dur": 0.3
+  },
+  {
+   "palabra": "from",
+   "inicio": 3.167,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.347,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nearby",
+   "inicio": 3.467,
+   "dur": 0.24
+  },
+  {
+   "palabra": "village",
+   "inicio": 3.707,
+   "dur": 0.52
+  },
+  {
+   "palabra": "came",
+   "inicio": 4.227,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.447,
+   "dur": 0.18
+  },
+  {
+   "palabra": "look",
+   "inicio": 4.627,
+   "dur": 0.2
+  },
+  {
+   "palabra": "through",
+   "inicio": 4.827,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.027,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ruins.",
+   "inicio": 5.147,
+   "dur": 0.26
+  },
+  {
+   "palabra": "They",
+   "inicio": 6.243,
+   "dur": 0.14
+  },
+  {
+   "palabra": "heard",
+   "inicio": 6.383,
+   "dur": 0.26
+  },
+  {
+   "palabra": "someone",
+   "inicio": 6.643,
+   "dur": 0.38
+  },
+  {
+   "palabra": "shouting",
+   "inicio": 7.023,
+   "dur": 0.46
+  },
+  {
+   "palabra": "from",
+   "inicio": 7.483,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.823,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ruins",
+   "inicio": 8.003,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.263,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.443,
+   "dur": 0.12
+  },
+  {
+   "palabra": "prison.",
+   "inicio": 8.563,
+   "dur": 0.28
+  },
+  {
+   "palabra": "They",
+   "inicio": 9.605,
+   "dur": 0.14
+  },
+  {
+   "palabra": "found",
+   "inicio": 9.745,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Sylbaris",
+   "inicio": 10.045,
+   "dur": 0.76
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.805,
+   "dur": 0.14
+  },
+  {
+   "palabra": "his",
+   "inicio": 10.945,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cell,",
+   "inicio": 11.105,
+   "dur": 0.34
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 11.585,
+   "dur": 0.24
+  },
+  {
+   "palabra": "They",
+   "inicio": 12.629,
+   "dur": 0.14
+  },
+  {
+   "palabra": "carried",
+   "inicio": 12.769,
+   "dur": 0.32
+  },
+  {
+   "palabra": "him",
+   "inicio": 13.089,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out,",
+   "inicio": 13.309,
+   "dur": 0.18
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.669,
+   "dur": 0.06
+  },
+  {
+   "palabra": "doctors",
+   "inicio": 13.669,
+   "dur": 0.38
+  },
+  {
+   "palabra": "treated",
+   "inicio": 14.049,
+   "dur": 0.42
+  },
+  {
+   "palabra": "his",
+   "inicio": 14.469,
+   "dur": 0.26
+  },
+  {
+   "palabra": "burns.",
+   "inicio": 14.729,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.912,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 16.092,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.472,
+   "dur": 0.08
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 16.552,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.872,
+   "dur": 0.3
+  },
+  {
+   "palabra": "green.",
+   "inicio": 17.172,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Once",
+   "inicio": 18.366,
+   "dur": 0.22
+  },
+  {
+   "palabra": "they",
+   "inicio": 18.586,
+   "dur": 0.24
+  },
+  {
+   "palabra": "found",
+   "inicio": 18.826,
+   "dur": 0.3
+  },
+  {
+   "palabra": "him,",
+   "inicio": 19.126,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.726,
+   "dur": 0.12
+  },
+  {
+   "palabra": "worst",
+   "inicio": 19.846,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 20.146,
+   "dur": 0.24
+  },
+  {
+   "palabra": "over.",
+   "inicio": 20.386,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 21.4,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 21.6,
+   "dur": 0.2
+  }
+ ]
+}
