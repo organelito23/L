@@ -1,1 +1,1 @@
-qwen-grit2: grit-ep19-14
+qwen-grit2: grit-ep19-14b
