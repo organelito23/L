@@ -1,0 +1,272 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The air catches us. When I hit the ground, it's like a speck of dust landing. Scientists even shot tardigrades out of a gun. They survived crashing at more than eight hundred meters per second. Green. Stage three. The jungle. Juliane was alone.",
+ "lineas": [
+  {
+   "texto": "The air catches us.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.447
+  },
+  {
+   "texto": "When I hit the ground, it's like a speck of dust landing.",
+   "parrafo": 0,
+   "t0": 1.897,
+   "dur": 3.185
+  },
+  {
+   "texto": "Scientists even shot tardigrades out of a gun.",
+   "parrafo": 0,
+   "t0": 5.531,
+   "dur": 2.783
+  },
+  {
+   "texto": "They survived crashing at more than eight hundred meters per second.",
+   "parrafo": 0,
+   "t0": 8.764,
+   "dur": 3.865
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 13.079,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 14.258,
+   "dur": 0.946
+  },
+  {
+   "texto": "The jungle.",
+   "parrafo": 1,
+   "t0": 15.654,
+   "dur": 1.337
+  },
+  {
+   "texto": "Juliane was alone.",
+   "parrafo": 1,
+   "t0": 17.441,
+   "dur": 1.315
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air",
+   "inicio": 0.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "catches",
+   "inicio": 0.44,
+   "dur": 0.44
+  },
+  {
+   "palabra": "us.",
+   "inicio": 0.88,
+   "dur": 0.32
+  },
+  {
+   "palabra": "When",
+   "inicio": 1.897,
+   "dur": 0.14
+  },
+  {
+   "palabra": "I",
+   "inicio": 2.037,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hit",
+   "inicio": 2.177,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.357,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ground,",
+   "inicio": 2.517,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it's",
+   "inicio": 3.137,
+   "dur": 0.18
+  },
+  {
+   "palabra": "like",
+   "inicio": 3.317,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.437,
+   "dur": 0.1
+  },
+  {
+   "palabra": "speck",
+   "inicio": 3.537,
+   "dur": 0.4
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.937,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dust",
+   "inicio": 4.037,
+   "dur": 0.3
+  },
+  {
+   "palabra": "landing.",
+   "inicio": 4.337,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 5.531,
+   "dur": 0.5
+  },
+  {
+   "palabra": "even",
+   "inicio": 6.031,
+   "dur": 0.42
+  },
+  {
+   "palabra": "shot",
+   "inicio": 6.451,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 6.771,
+   "dur": 0.68
+  },
+  {
+   "palabra": "out",
+   "inicio": 7.451,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.651,
+   "dur": 0.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.731,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gun.",
+   "inicio": 7.811,
+   "dur": 0.26
+  },
+  {
+   "palabra": "They",
+   "inicio": 8.764,
+   "dur": 0.14
+  },
+  {
+   "palabra": "survived",
+   "inicio": 8.904,
+   "dur": 0.46
+  },
+  {
+   "palabra": "crashing",
+   "inicio": 9.364,
+   "dur": 0.72
+  },
+  {
+   "palabra": "at",
+   "inicio": 10.084,
+   "dur": 0.22
+  },
+  {
+   "palabra": "more",
+   "inicio": 10.304,
+   "dur": 0.18
+  },
+  {
+   "palabra": "than",
+   "inicio": 10.484,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eight",
+   "inicio": 10.684,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 10.944,
+   "dur": 0.36
+  },
+  {
+   "palabra": "meters",
+   "inicio": 11.304,
+   "dur": 0.32
+  },
+  {
+   "palabra": "per",
+   "inicio": 11.624,
+   "dur": 0.3
+  },
+  {
+   "palabra": "second.",
+   "inicio": 11.924,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 13.079,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 14.258,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 14.598,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.654,
+   "dur": 0.14
+  },
+  {
+   "palabra": "jungle.",
+   "inicio": 15.794,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Juliane",
+   "inicio": 17.441,
+   "dur": 0.52
+  },
+  {
+   "palabra": "was",
+   "inicio": 17.961,
+   "dur": 0.22
+  },
+  {
+   "palabra": "alone.",
+   "inicio": 18.181,
+   "dur": 0.24
+  }
+ ]
+}
