@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Falling into water is basically coming home. Lots of tardigrades live in the ocean. Green. Stage two. Staying afloat. Without something to float on, a person in this water gets exhausted, and goes under, in about seven to twelve hours. John had one idea. His rubber boots.",
+ "lineas": [
+  {
+   "texto": "Falling into water is basically coming home.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.918
+  },
+  {
+   "texto": "Lots of tardigrades live in the ocean.",
+   "parrafo": 0,
+   "t0": 3.368,
+   "dur": 2.081
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 5.898,
+   "dur": 0.798
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 7.146,
+   "dur": 0.91
+  },
+  {
+   "texto": "Staying afloat.",
+   "parrafo": 1,
+   "t0": 8.507,
+   "dur": 1.089
+  },
+  {
+   "texto": "Without something to float on, a person in this water gets exhausted, and goes under, in about seven to twelve hours.",
+   "parrafo": 1,
+   "t0": 10.046,
+   "dur": 6.517
+  },
+  {
+   "texto": "John had one idea.",
+   "parrafo": 1,
+   "t0": 17.012,
+   "dur": 1.529
+  },
+  {
+   "texto": "His rubber boots.",
+   "parrafo": 1,
+   "t0": 18.992,
+   "dur": 1.017
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Falling",
+   "inicio": 0.0,
+   "dur": 0.52
+  },
+  {
+   "palabra": "into",
+   "inicio": 0.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "water",
+   "inicio": 0.7,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.06,
+   "dur": 0.3
+  },
+  {
+   "palabra": "basically",
+   "inicio": 1.36,
+   "dur": 0.54
+  },
+  {
+   "palabra": "coming",
+   "inicio": 1.9,
+   "dur": 0.38
+  },
+  {
+   "palabra": "home.",
+   "inicio": 2.28,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Lots",
+   "inicio": 3.368,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.608,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 3.808,
+   "dur": 0.6
+  },
+  {
+   "palabra": "live",
+   "inicio": 4.408,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.608,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.728,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ocean.",
+   "inicio": 4.828,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 5.898,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 7.146,
+   "dur": 0.34
+  },
+  {
+   "palabra": "two.",
+   "inicio": 7.486,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Staying",
+   "inicio": 8.507,
+   "dur": 0.44
+  },
+  {
+   "palabra": "afloat.",
+   "inicio": 8.947,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Without",
+   "inicio": 10.046,
+   "dur": 0.28
+  },
+  {
+   "palabra": "something",
+   "inicio": 10.326,
+   "dur": 0.52
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.846,
+   "dur": 0.2
+  },
+  {
+   "palabra": "float",
+   "inicio": 11.046,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on,",
+   "inicio": 11.306,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.706,
+   "dur": 0.06
+  },
+  {
+   "palabra": "person",
+   "inicio": 11.726,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.026,
+   "dur": 0.16
+  },
+  {
+   "palabra": "this",
+   "inicio": 12.186,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water",
+   "inicio": 12.326,
+   "dur": 0.3
+  },
+  {
+   "palabra": "gets",
+   "inicio": 12.626,
+   "dur": 0.26
+  },
+  {
+   "palabra": "exhausted,",
+   "inicio": 12.886,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.646,
+   "dur": 0.06
+  },
+  {
+   "palabra": "goes",
+   "inicio": 13.666,
+   "dur": 0.2
+  },
+  {
+   "palabra": "under,",
+   "inicio": 13.866,
+   "dur": 0.46
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.586,
+   "dur": 0.08
+  },
+  {
+   "palabra": "about",
+   "inicio": 14.666,
+   "dur": 0.2
+  },
+  {
+   "palabra": "seven",
+   "inicio": 14.866,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.266,
+   "dur": 0.18
+  },
+  {
+   "palabra": "twelve",
+   "inicio": 15.446,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 15.806,
+   "dur": 0.36
+  },
+  {
+   "palabra": "John",
+   "inicio": 17.012,
+   "dur": 0.3
+  },
+  {
+   "palabra": "had",
+   "inicio": 17.312,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one",
+   "inicio": 17.612,
+   "dur": 0.28
+  },
+  {
+   "palabra": "idea.",
+   "inicio": 17.892,
+   "dur": 0.36
+  },
+  {
+   "palabra": "His",
+   "inicio": 18.992,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rubber",
+   "inicio": 19.132,
+   "dur": 0.26
+  },
+  {
+   "palabra": "boots.",
+   "inicio": 19.392,
+   "dur": 0.28
+  }
+ ]
+}
