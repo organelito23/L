@@ -1,0 +1,232 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "One bad spin, and you're out cold. For me? I'm so light, I'd barely fall. I'd just drift, maybe for days, maybe to another country. Nobody would ever find me. Red. Stage five. The landing.",
+ "lineas": [
+  {
+   "texto": "One bad spin, and you're out cold.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.268
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 2.718,
+   "dur": 0.562
+  },
+  {
+   "texto": "I'm so light, I'd barely fall.",
+   "parrafo": 0,
+   "t0": 3.78,
+   "dur": 2.271
+  },
+  {
+   "texto": "I'd just drift, maybe for days, maybe to another country.",
+   "parrafo": 0,
+   "t0": 6.501,
+   "dur": 3.984
+  },
+  {
+   "texto": "Nobody would ever find me.",
+   "parrafo": 0,
+   "t0": 10.935,
+   "dur": 1.67
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 13.055,
+   "dur": 0.521
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 14.026,
+   "dur": 0.866
+  },
+  {
+   "texto": "The landing.",
+   "parrafo": 1,
+   "t0": 15.342,
+   "dur": 0.838
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "One",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "bad",
+   "inicio": 0.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "spin,",
+   "inicio": 0.5,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.14,
+   "dur": 0.08
+  },
+  {
+   "palabra": "you're",
+   "inicio": 1.22,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out",
+   "inicio": 1.42,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 1.58,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.718,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 2.878,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 3.78,
+   "dur": 0.22
+  },
+  {
+   "palabra": "so",
+   "inicio": 4.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "light,",
+   "inicio": 4.34,
+   "dur": 0.36
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 5.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "barely",
+   "inicio": 5.18,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 5.48,
+   "dur": 0.36
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 6.501,
+   "dur": 0.28
+  },
+  {
+   "palabra": "just",
+   "inicio": 6.781,
+   "dur": 0.22
+  },
+  {
+   "palabra": "drift,",
+   "inicio": 7.001,
+   "dur": 0.42
+  },
+  {
+   "palabra": "maybe",
+   "inicio": 7.761,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.021,
+   "dur": 0.26
+  },
+  {
+   "palabra": "days,",
+   "inicio": 8.281,
+   "dur": 0.36
+  },
+  {
+   "palabra": "maybe",
+   "inicio": 9.021,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.201,
+   "dur": 0.26
+  },
+  {
+   "palabra": "another",
+   "inicio": 9.461,
+   "dur": 0.22
+  },
+  {
+   "palabra": "country.",
+   "inicio": 9.681,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 10.935,
+   "dur": 0.4
+  },
+  {
+   "palabra": "would",
+   "inicio": 11.335,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ever",
+   "inicio": 11.575,
+   "dur": 0.34
+  },
+  {
+   "palabra": "find",
+   "inicio": 11.915,
+   "dur": 0.32
+  },
+  {
+   "palabra": "me.",
+   "inicio": 12.235,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 13.055,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 14.026,
+   "dur": 0.3
+  },
+  {
+   "palabra": "five.",
+   "inicio": 14.326,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.342,
+   "dur": 0.14
+  },
+  {
+   "palabra": "landing.",
+   "inicio": 15.482,
+   "dur": 0.32
+  }
+ ]
+}
