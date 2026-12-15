@@ -1,0 +1,337 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Roger spent three days in the hospital, and then went home. His sister Deanne was safe too. For decades, the family barely talked about that day. Roger grew up, joined the Navy, and later had three sons of his own. And he lived to tell the story. Let's look at the scoreboard. The rapids. The edge.",
+ "lineas": [
+  {
+   "texto": "Roger spent three days in the hospital, and then went home.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.029
+  },
+  {
+   "texto": "His sister Deanne was safe too.",
+   "parrafo": 0,
+   "t0": 3.479,
+   "dur": 2.054
+  },
+  {
+   "texto": "For decades, the family barely talked about that day.",
+   "parrafo": 0,
+   "t0": 5.983,
+   "dur": 3.491
+  },
+  {
+   "texto": "Roger grew up, joined the Navy, and later had three sons of his own.",
+   "parrafo": 0,
+   "t0": 9.923,
+   "dur": 4.014
+  },
+  {
+   "texto": "And he lived to tell the story.",
+   "parrafo": 0,
+   "t0": 14.387,
+   "dur": 1.821
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 16.658,
+   "dur": 1.581
+  },
+  {
+   "texto": "The rapids.",
+   "parrafo": 1,
+   "t0": 18.689,
+   "dur": 1.036
+  },
+  {
+   "texto": "The edge.",
+   "parrafo": 1,
+   "t0": 20.175,
+   "dur": 0.825
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Roger",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "spent",
+   "inicio": 0.26,
+   "dur": 0.4
+  },
+  {
+   "palabra": "three",
+   "inicio": 0.66,
+   "dur": 0.32
+  },
+  {
+   "palabra": "days",
+   "inicio": 0.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.4,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hospital,",
+   "inicio": 1.48,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.14,
+   "dur": 0.08
+  },
+  {
+   "palabra": "then",
+   "inicio": 2.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "went",
+   "inicio": 2.4,
+   "dur": 0.18
+  },
+  {
+   "palabra": "home.",
+   "inicio": 2.58,
+   "dur": 0.24
+  },
+  {
+   "palabra": "His",
+   "inicio": 3.479,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sister",
+   "inicio": 3.659,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Deanne",
+   "inicio": 4.039,
+   "dur": 0.44
+  },
+  {
+   "palabra": "was",
+   "inicio": 4.479,
+   "dur": 0.16
+  },
+  {
+   "palabra": "safe",
+   "inicio": 4.639,
+   "dur": 0.26
+  },
+  {
+   "palabra": "too.",
+   "inicio": 4.899,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.983,
+   "dur": 0.26
+  },
+  {
+   "palabra": "decades,",
+   "inicio": 6.243,
+   "dur": 0.58
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.083,
+   "dur": 0.08
+  },
+  {
+   "palabra": "family",
+   "inicio": 7.163,
+   "dur": 0.32
+  },
+  {
+   "palabra": "barely",
+   "inicio": 7.483,
+   "dur": 0.46
+  },
+  {
+   "palabra": "talked",
+   "inicio": 7.943,
+   "dur": 0.4
+  },
+  {
+   "palabra": "about",
+   "inicio": 8.343,
+   "dur": 0.26
+  },
+  {
+   "palabra": "that",
+   "inicio": 8.603,
+   "dur": 0.2
+  },
+  {
+   "palabra": "day.",
+   "inicio": 8.803,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Roger",
+   "inicio": 9.923,
+   "dur": 0.3
+  },
+  {
+   "palabra": "grew",
+   "inicio": 10.223,
+   "dur": 0.34
+  },
+  {
+   "palabra": "up,",
+   "inicio": 10.563,
+   "dur": 0.24
+  },
+  {
+   "palabra": "joined",
+   "inicio": 11.143,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.363,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Navy,",
+   "inicio": 11.563,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.063,
+   "dur": 0.08
+  },
+  {
+   "palabra": "later",
+   "inicio": 12.143,
+   "dur": 0.22
+  },
+  {
+   "palabra": "had",
+   "inicio": 12.363,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three",
+   "inicio": 12.623,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sons",
+   "inicio": 12.923,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.263,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 13.423,
+   "dur": 0.14
+  },
+  {
+   "palabra": "own.",
+   "inicio": 13.563,
+   "dur": 0.18
+  },
+  {
+   "palabra": "And",
+   "inicio": 14.387,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he",
+   "inicio": 14.527,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lived",
+   "inicio": 14.647,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.047,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tell",
+   "inicio": 15.287,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.447,
+   "dur": 0.16
+  },
+  {
+   "palabra": "story.",
+   "inicio": 15.607,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 16.658,
+   "dur": 0.32
+  },
+  {
+   "palabra": "look",
+   "inicio": 16.978,
+   "dur": 0.16
+  },
+  {
+   "palabra": "at",
+   "inicio": 17.138,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.258,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 17.358,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.689,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rapids.",
+   "inicio": 18.809,
+   "dur": 0.64
+  },
+  {
+   "palabra": "The",
+   "inicio": 20.175,
+   "dur": 0.12
+  },
+  {
+   "palabra": "edge.",
+   "inicio": 20.295,
+   "dur": 0.36
+  }
+ ]
+}
