@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The thirst. The raft had a jug with about forty liters of water, some biscuits, chocolate, flares, and a flashlight. Forty liters sounds like a lot. But he had no idea how long he would be out there. And you can't drink seawater. The salt makes your body lose even more water. Most people last only a few days without water. Weeks later, his water ran out.",
+ "lineas": [
+  {
+   "texto": "The thirst.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.768
+  },
+  {
+   "texto": "The raft had a jug with about forty liters of water, some biscuits, chocolate, flares, and a flashlight.",
+   "parrafo": 0,
+   "t0": 1.218,
+   "dur": 6.568
+  },
+  {
+   "texto": "Forty liters sounds like a lot.",
+   "parrafo": 0,
+   "t0": 8.236,
+   "dur": 2.116
+  },
+  {
+   "texto": "But he had no idea how long he would be out there.",
+   "parrafo": 0,
+   "t0": 10.802,
+   "dur": 2.873
+  },
+  {
+   "texto": "And you can't drink seawater.",
+   "parrafo": 0,
+   "t0": 14.125,
+   "dur": 1.781
+  },
+  {
+   "texto": "The salt makes your body lose even more water.",
+   "parrafo": 0,
+   "t0": 16.357,
+   "dur": 2.726
+  },
+  {
+   "texto": "Most people last only a few days without water.",
+   "parrafo": 0,
+   "t0": 19.533,
+   "dur": 2.945
+  },
+  {
+   "texto": "Weeks later, his water ran out.",
+   "parrafo": 0,
+   "t0": 22.928,
+   "dur": 1.812
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thirst.",
+   "inicio": 0.14,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.218,
+   "dur": 0.14
+  },
+  {
+   "palabra": "raft",
+   "inicio": 1.358,
+   "dur": 0.28
+  },
+  {
+   "palabra": "had",
+   "inicio": 1.638,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.958,
+   "dur": 0.12
+  },
+  {
+   "palabra": "jug",
+   "inicio": 2.078,
+   "dur": 0.24
+  },
+  {
+   "palabra": "with",
+   "inicio": 2.318,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.578,
+   "dur": 0.24
+  },
+  {
+   "palabra": "forty",
+   "inicio": 2.818,
+   "dur": 0.42
+  },
+  {
+   "palabra": "liters",
+   "inicio": 3.238,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.538,
+   "dur": 0.32
+  },
+  {
+   "palabra": "water,",
+   "inicio": 3.858,
+   "dur": 0.32
+  },
+  {
+   "palabra": "some",
+   "inicio": 4.638,
+   "dur": 0.14
+  },
+  {
+   "palabra": "biscuits,",
+   "inicio": 4.778,
+   "dur": 0.5
+  },
+  {
+   "palabra": "chocolate,",
+   "inicio": 5.638,
+   "dur": 0.38
+  },
+  {
+   "palabra": "flares,",
+   "inicio": 6.298,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.898,
+   "dur": 0.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.978,
+   "dur": 0.06
+  },
+  {
+   "palabra": "flashlight.",
+   "inicio": 7.038,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Forty",
+   "inicio": 8.236,
+   "dur": 0.52
+  },
+  {
+   "palabra": "liters",
+   "inicio": 8.756,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sounds",
+   "inicio": 9.016,
+   "dur": 0.4
+  },
+  {
+   "palabra": "like",
+   "inicio": 9.416,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.656,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lot.",
+   "inicio": 9.796,
+   "dur": 0.24
+  },
+  {
+   "palabra": "But",
+   "inicio": 10.802,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 10.982,
+   "dur": 0.14
+  },
+  {
+   "palabra": "had",
+   "inicio": 11.122,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 11.282,
+   "dur": 0.2
+  },
+  {
+   "palabra": "idea",
+   "inicio": 11.482,
+   "dur": 0.4
+  },
+  {
+   "palabra": "how",
+   "inicio": 11.882,
+   "dur": 0.26
+  },
+  {
+   "palabra": "long",
+   "inicio": 12.142,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 12.362,
+   "dur": 0.18
+  },
+  {
+   "palabra": "would",
+   "inicio": 12.542,
+   "dur": 0.14
+  },
+  {
+   "palabra": "be",
+   "inicio": 12.682,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out",
+   "inicio": 12.882,
+   "dur": 0.24
+  },
+  {
+   "palabra": "there.",
+   "inicio": 13.122,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 14.125,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 14.305,
+   "dur": 0.16
+  },
+  {
+   "palabra": "can't",
+   "inicio": 14.465,
+   "dur": 0.4
+  },
+  {
+   "palabra": "drink",
+   "inicio": 14.865,
+   "dur": 0.2
+  },
+  {
+   "palabra": "seawater.",
+   "inicio": 15.065,
+   "dur": 0.62
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.357,
+   "dur": 0.14
+  },
+  {
+   "palabra": "salt",
+   "inicio": 16.497,
+   "dur": 0.34
+  },
+  {
+   "palabra": "makes",
+   "inicio": 16.837,
+   "dur": 0.3
+  },
+  {
+   "palabra": "your",
+   "inicio": 17.137,
+   "dur": 0.18
+  },
+  {
+   "palabra": "body",
+   "inicio": 17.317,
+   "dur": 0.28
+  },
+  {
+   "palabra": "lose",
+   "inicio": 17.597,
+   "dur": 0.34
+  },
+  {
+   "palabra": "even",
+   "inicio": 17.937,
+   "dur": 0.28
+  },
+  {
+   "palabra": "more",
+   "inicio": 18.217,
+   "dur": 0.28
+  },
+  {
+   "palabra": "water.",
+   "inicio": 18.497,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Most",
+   "inicio": 19.533,
+   "dur": 0.3
+  },
+  {
+   "palabra": "people",
+   "inicio": 19.833,
+   "dur": 0.3
+  },
+  {
+   "palabra": "last",
+   "inicio": 20.133,
+   "dur": 0.34
+  },
+  {
+   "palabra": "only",
+   "inicio": 20.473,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.773,
+   "dur": 0.16
+  },
+  {
+   "palabra": "few",
+   "inicio": 20.933,
+   "dur": 0.2
+  },
+  {
+   "palabra": "days",
+   "inicio": 21.133,
+   "dur": 0.3
+  },
+  {
+   "palabra": "without",
+   "inicio": 21.433,
+   "dur": 0.32
+  },
+  {
+   "palabra": "water.",
+   "inicio": 21.753,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Weeks",
+   "inicio": 22.928,
+   "dur": 0.4
+  },
+  {
+   "palabra": "later,",
+   "inicio": 23.328,
+   "dur": 0.18
+  },
+  {
+   "palabra": "his",
+   "inicio": 23.668,
+   "dur": 0.08
+  },
+  {
+   "palabra": "water",
+   "inicio": 23.748,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ran",
+   "inicio": 24.048,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out.",
+   "inicio": 24.328,
+   "dur": 0.2
+  }
+ ]
+}
