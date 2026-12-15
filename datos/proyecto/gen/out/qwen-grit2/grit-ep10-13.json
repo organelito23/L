@@ -1,0 +1,397 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I just curl up and wait, for years if I have to. Green. Stage five. The warm up. There's a saying in emergency medicine. Nobody is dead until they're warm and dead. So the doctors connected her to a machine that pulled out her blood, warmed it, and put it back in. More than a hundred doctors and nurses worked on her, in shifts, for about nine hours.",
+ "lineas": [
+  {
+   "texto": "I just curl up and wait, for years if I have to.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.02
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 3.47,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 4.621,
+   "dur": 0.905
+  },
+  {
+   "texto": "The warm up.",
+   "parrafo": 1,
+   "t0": 5.976,
+   "dur": 0.82
+  },
+  {
+   "texto": "There's a saying in emergency medicine.",
+   "parrafo": 1,
+   "t0": 7.246,
+   "dur": 1.988
+  },
+  {
+   "texto": "Nobody is dead until they're warm and dead.",
+   "parrafo": 1,
+   "t0": 9.684,
+   "dur": 2.419
+  },
+  {
+   "texto": "So the doctors connected her to a machine that pulled out her blood, warmed it, and put it back in.",
+   "parrafo": 1,
+   "t0": 12.553,
+   "dur": 5.372
+  },
+  {
+   "texto": "More than a hundred doctors and nurses worked on her, in shifts, for about nine hours.",
+   "parrafo": 1,
+   "t0": 18.374,
+   "dur": 5.333
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "just",
+   "inicio": 0.14,
+   "dur": 0.22
+  },
+  {
+   "palabra": "curl",
+   "inicio": 0.36,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 0.62,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 0.84,
+   "dur": 0.24
+  },
+  {
+   "palabra": "wait,",
+   "inicio": 1.08,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.48,
+   "dur": 0.2
+  },
+  {
+   "palabra": "years",
+   "inicio": 1.68,
+   "dur": 0.36
+  },
+  {
+   "palabra": "if",
+   "inicio": 2.04,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I",
+   "inicio": 2.3,
+   "dur": 0.12
+  },
+  {
+   "palabra": "have",
+   "inicio": 2.42,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to.",
+   "inicio": 2.6,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 3.47,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 4.621,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five.",
+   "inicio": 4.941,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.976,
+   "dur": 0.12
+  },
+  {
+   "palabra": "warm",
+   "inicio": 6.096,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up.",
+   "inicio": 6.396,
+   "dur": 0.24
+  },
+  {
+   "palabra": "There's",
+   "inicio": 7.246,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.526,
+   "dur": 0.06
+  },
+  {
+   "palabra": "saying",
+   "inicio": 7.586,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.846,
+   "dur": 0.18
+  },
+  {
+   "palabra": "emergency",
+   "inicio": 8.026,
+   "dur": 0.36
+  },
+  {
+   "palabra": "medicine.",
+   "inicio": 8.386,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 9.684,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 10.064,
+   "dur": 0.3
+  },
+  {
+   "palabra": "dead",
+   "inicio": 10.364,
+   "dur": 0.22
+  },
+  {
+   "palabra": "until",
+   "inicio": 10.584,
+   "dur": 0.28
+  },
+  {
+   "palabra": "they're",
+   "inicio": 10.864,
+   "dur": 0.22
+  },
+  {
+   "palabra": "warm",
+   "inicio": 11.084,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.424,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dead.",
+   "inicio": 11.584,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So",
+   "inicio": 12.553,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.753,
+   "dur": 0.14
+  },
+  {
+   "palabra": "doctors",
+   "inicio": 12.893,
+   "dur": 0.3
+  },
+  {
+   "palabra": "connected",
+   "inicio": 13.193,
+   "dur": 0.44
+  },
+  {
+   "palabra": "her",
+   "inicio": 13.633,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.913,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.073,
+   "dur": 0.1
+  },
+  {
+   "palabra": "machine",
+   "inicio": 14.173,
+   "dur": 0.36
+  },
+  {
+   "palabra": "that",
+   "inicio": 14.533,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 14.773,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out",
+   "inicio": 15.013,
+   "dur": 0.2
+  },
+  {
+   "palabra": "her",
+   "inicio": 15.213,
+   "dur": 0.16
+  },
+  {
+   "palabra": "blood,",
+   "inicio": 15.373,
+   "dur": 0.32
+  },
+  {
+   "palabra": "warmed",
+   "inicio": 15.993,
+   "dur": 0.38
+  },
+  {
+   "palabra": "it,",
+   "inicio": 16.373,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.813,
+   "dur": 0.08
+  },
+  {
+   "palabra": "put",
+   "inicio": 16.893,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.073,
+   "dur": 0.12
+  },
+  {
+   "palabra": "back",
+   "inicio": 17.193,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in.",
+   "inicio": 17.393,
+   "dur": 0.3
+  },
+  {
+   "palabra": "More",
+   "inicio": 18.374,
+   "dur": 0.26
+  },
+  {
+   "palabra": "than",
+   "inicio": 18.634,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.874,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 19.014,
+   "dur": 0.3
+  },
+  {
+   "palabra": "doctors",
+   "inicio": 19.314,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.734,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nurses",
+   "inicio": 19.954,
+   "dur": 0.32
+  },
+  {
+   "palabra": "worked",
+   "inicio": 20.274,
+   "dur": 0.34
+  },
+  {
+   "palabra": "on",
+   "inicio": 20.614,
+   "dur": 0.24
+  },
+  {
+   "palabra": "her,",
+   "inicio": 20.854,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 21.154,
+   "dur": 0.1
+  },
+  {
+   "palabra": "shifts,",
+   "inicio": 21.254,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 22.034,
+   "dur": 0.14
+  },
+  {
+   "palabra": "about",
+   "inicio": 22.174,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nine",
+   "inicio": 22.434,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 22.794,
+   "dur": 0.52
+  }
+ ]
+}
