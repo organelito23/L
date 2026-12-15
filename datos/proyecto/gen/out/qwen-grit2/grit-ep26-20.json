@@ -1,0 +1,497 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, two greens and three yellows. For me, four greens and a red. Ann Hodges is the first person on record who was hit by a meteorite and survived. Getting hit is incredibly rare. Rocks from space fall all the time, but most land in the ocean or in empty places. The real danger is the one from Russia. If you ever see a flash in the sky brighter than the Sun, don't run to the window. Get away from the glass, and wait for the boom.",
+ "lineas": [
+  {
+   "texto": "For you, two greens and three yellows.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.128
+  },
+  {
+   "texto": "For me, four greens and a red.",
+   "parrafo": 0,
+   "t0": 2.578,
+   "dur": 2.363
+  },
+  {
+   "texto": "Ann Hodges is the first person on record who was hit by a meteorite and survived.",
+   "parrafo": 0,
+   "t0": 5.391,
+   "dur": 4.626
+  },
+  {
+   "texto": "Getting hit is incredibly rare.",
+   "parrafo": 0,
+   "t0": 10.467,
+   "dur": 2.126
+  },
+  {
+   "texto": "Rocks from space fall all the time, but most land in the ocean or in empty places.",
+   "parrafo": 0,
+   "t0": 13.043,
+   "dur": 5.819
+  },
+  {
+   "texto": "The real danger is the one from Russia.",
+   "parrafo": 0,
+   "t0": 19.312,
+   "dur": 2.125
+  },
+  {
+   "texto": "If you ever see a flash in the sky brighter than the Sun, don't run to the window.",
+   "parrafo": 0,
+   "t0": 21.887,
+   "dur": 4.295
+  },
+  {
+   "texto": "Get away from the glass, and wait for the boom.",
+   "parrafo": 0,
+   "t0": 26.632,
+   "dur": 2.269
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "two",
+   "inicio": 0.52,
+   "dur": 0.14
+  },
+  {
+   "palabra": "greens",
+   "inicio": 0.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 0.96,
+   "dur": 0.28
+  },
+  {
+   "palabra": "three",
+   "inicio": 1.24,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellows.",
+   "inicio": 1.44,
+   "dur": 0.62
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.578,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 2.758,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 3.338,
+   "dur": 0.34
+  },
+  {
+   "palabra": "greens",
+   "inicio": 3.678,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.098,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.418,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 4.518,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Ann",
+   "inicio": 5.391,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Hodges",
+   "inicio": 5.671,
+   "dur": 0.48
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.151,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.331,
+   "dur": 0.12
+  },
+  {
+   "palabra": "first",
+   "inicio": 6.451,
+   "dur": 0.28
+  },
+  {
+   "palabra": "person",
+   "inicio": 6.731,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 7.111,
+   "dur": 0.18
+  },
+  {
+   "palabra": "record",
+   "inicio": 7.291,
+   "dur": 0.26
+  },
+  {
+   "palabra": "who",
+   "inicio": 7.551,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 7.831,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hit",
+   "inicio": 7.951,
+   "dur": 0.14
+  },
+  {
+   "palabra": "by",
+   "inicio": 8.091,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.271,
+   "dur": 0.1
+  },
+  {
+   "palabra": "meteorite",
+   "inicio": 8.371,
+   "dur": 0.6
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.971,
+   "dur": 0.26
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 9.231,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Getting",
+   "inicio": 10.467,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hit",
+   "inicio": 10.727,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.047,
+   "dur": 0.18
+  },
+  {
+   "palabra": "incredibly",
+   "inicio": 11.227,
+   "dur": 0.54
+  },
+  {
+   "palabra": "rare.",
+   "inicio": 11.767,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Rocks",
+   "inicio": 13.043,
+   "dur": 0.6
+  },
+  {
+   "palabra": "from",
+   "inicio": 13.643,
+   "dur": 0.18
+  },
+  {
+   "palabra": "space",
+   "inicio": 13.823,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fall",
+   "inicio": 14.103,
+   "dur": 0.48
+  },
+  {
+   "palabra": "all",
+   "inicio": 14.583,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.903,
+   "dur": 0.14
+  },
+  {
+   "palabra": "time,",
+   "inicio": 15.043,
+   "dur": 0.42
+  },
+  {
+   "palabra": "but",
+   "inicio": 15.743,
+   "dur": 0.1
+  },
+  {
+   "palabra": "most",
+   "inicio": 15.843,
+   "dur": 0.3
+  },
+  {
+   "palabra": "land",
+   "inicio": 16.143,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 16.483,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.683,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ocean",
+   "inicio": 16.823,
+   "dur": 0.36
+  },
+  {
+   "palabra": "or",
+   "inicio": 17.183,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 17.543,
+   "dur": 0.16
+  },
+  {
+   "palabra": "empty",
+   "inicio": 17.703,
+   "dur": 0.32
+  },
+  {
+   "palabra": "places.",
+   "inicio": 18.023,
+   "dur": 0.46
+  },
+  {
+   "palabra": "The",
+   "inicio": 19.312,
+   "dur": 0.12
+  },
+  {
+   "palabra": "real",
+   "inicio": 19.432,
+   "dur": 0.26
+  },
+  {
+   "palabra": "danger",
+   "inicio": 19.692,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 19.972,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.272,
+   "dur": 0.12
+  },
+  {
+   "palabra": "one",
+   "inicio": 20.392,
+   "dur": 0.16
+  },
+  {
+   "palabra": "from",
+   "inicio": 20.552,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Russia.",
+   "inicio": 20.732,
+   "dur": 0.3
+  },
+  {
+   "palabra": "If",
+   "inicio": 21.887,
+   "dur": 0.14
+  },
+  {
+   "palabra": "you",
+   "inicio": 22.027,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ever",
+   "inicio": 22.147,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 22.327,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.567,
+   "dur": 0.08
+  },
+  {
+   "palabra": "flash",
+   "inicio": 22.647,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 22.947,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.107,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sky",
+   "inicio": 23.207,
+   "dur": 0.2
+  },
+  {
+   "palabra": "brighter",
+   "inicio": 23.407,
+   "dur": 0.38
+  },
+  {
+   "palabra": "than",
+   "inicio": 23.787,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 24.087,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Sun,",
+   "inicio": 24.207,
+   "dur": 0.3
+  },
+  {
+   "palabra": "don't",
+   "inicio": 24.907,
+   "dur": 0.28
+  },
+  {
+   "palabra": "run",
+   "inicio": 25.187,
+   "dur": 0.14
+  },
+  {
+   "palabra": "to",
+   "inicio": 25.327,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 25.487,
+   "dur": 0.08
+  },
+  {
+   "palabra": "window.",
+   "inicio": 25.567,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Get",
+   "inicio": 26.632,
+   "dur": 0.14
+  },
+  {
+   "palabra": "away",
+   "inicio": 26.772,
+   "dur": 0.2
+  },
+  {
+   "palabra": "from",
+   "inicio": 26.972,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 27.172,
+   "dur": 0.12
+  },
+  {
+   "palabra": "glass,",
+   "inicio": 27.292,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 27.852,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wait",
+   "inicio": 27.952,
+   "dur": 0.18
+  },
+  {
+   "palabra": "for",
+   "inicio": 28.132,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 28.312,
+   "dur": 0.08
+  },
+  {
+   "palabra": "boom.",
+   "inicio": 28.392,
+   "dur": 0.24
+  }
+ ]
+}
