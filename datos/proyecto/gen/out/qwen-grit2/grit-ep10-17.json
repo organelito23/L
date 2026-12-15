@@ -1,0 +1,397 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And she still lived. For me, four greens, and one yellow. But here's the thing. Anna Bågenholm didn't survive because she was tough. She survived because she cooled down before her heart stopped. And because the people around her refused to give up. So if you ever find someone who is cold and not breathing, call for help, and start pushing on their chest. Don't decide they're gone.",
+ "lineas": [
+  {
+   "texto": "And she still lived.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.395
+  },
+  {
+   "texto": "For me, four greens, and one yellow.",
+   "parrafo": 0,
+   "t0": 1.845,
+   "dur": 2.363
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 4.659,
+   "dur": 0.917
+  },
+  {
+   "texto": "Anna Bågenholm didn't survive because she was tough.",
+   "parrafo": 0,
+   "t0": 6.025,
+   "dur": 2.794
+  },
+  {
+   "texto": "She survived because she cooled down before her heart stopped.",
+   "parrafo": 0,
+   "t0": 9.27,
+   "dur": 3.476
+  },
+  {
+   "texto": "And because the people around her refused to give up.",
+   "parrafo": 0,
+   "t0": 13.196,
+   "dur": 2.603
+  },
+  {
+   "texto": "So if you ever find someone who is cold and not breathing, call for help, and start pushing on their chest.",
+   "parrafo": 0,
+   "t0": 16.249,
+   "dur": 5.848
+  },
+  {
+   "texto": "Don't decide they're gone.",
+   "parrafo": 0,
+   "t0": 22.547,
+   "dur": 1.508
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "she",
+   "inicio": 0.14,
+   "dur": 0.18
+  },
+  {
+   "palabra": "still",
+   "inicio": 0.32,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lived.",
+   "inicio": 0.66,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 1.846,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 2.026,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 2.545,
+   "dur": 0.18
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 2.726,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.226,
+   "dur": 0.12
+  },
+  {
+   "palabra": "one",
+   "inicio": 3.346,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 3.566,
+   "dur": 0.34
+  },
+  {
+   "palabra": "But",
+   "inicio": 4.659,
+   "dur": 0.16
+  },
+  {
+   "palabra": "here's",
+   "inicio": 4.819,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.099,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 5.219,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Anna",
+   "inicio": 6.025,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Bågenholm",
+   "inicio": 6.285,
+   "dur": 0.6
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 6.885,
+   "dur": 0.34
+  },
+  {
+   "palabra": "survive",
+   "inicio": 7.225,
+   "dur": 0.26
+  },
+  {
+   "palabra": "because",
+   "inicio": 7.485,
+   "dur": 0.4
+  },
+  {
+   "palabra": "she",
+   "inicio": 7.885,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.125,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tough.",
+   "inicio": 8.305,
+   "dur": 0.28
+  },
+  {
+   "palabra": "She",
+   "inicio": 9.27,
+   "dur": 0.22
+  },
+  {
+   "palabra": "survived",
+   "inicio": 9.49,
+   "dur": 0.52
+  },
+  {
+   "palabra": "because",
+   "inicio": 10.01,
+   "dur": 0.44
+  },
+  {
+   "palabra": "she",
+   "inicio": 10.45,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cooled",
+   "inicio": 10.67,
+   "dur": 0.4
+  },
+  {
+   "palabra": "down",
+   "inicio": 11.07,
+   "dur": 0.32
+  },
+  {
+   "palabra": "before",
+   "inicio": 11.39,
+   "dur": 0.28
+  },
+  {
+   "palabra": "her",
+   "inicio": 11.67,
+   "dur": 0.22
+  },
+  {
+   "palabra": "heart",
+   "inicio": 11.89,
+   "dur": 0.26
+  },
+  {
+   "palabra": "stopped.",
+   "inicio": 12.15,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 13.196,
+   "dur": 0.18
+  },
+  {
+   "palabra": "because",
+   "inicio": 13.376,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.596,
+   "dur": 0.22
+  },
+  {
+   "palabra": "people",
+   "inicio": 13.816,
+   "dur": 0.26
+  },
+  {
+   "palabra": "around",
+   "inicio": 14.076,
+   "dur": 0.34
+  },
+  {
+   "palabra": "her",
+   "inicio": 14.416,
+   "dur": 0.24
+  },
+  {
+   "palabra": "refused",
+   "inicio": 14.656,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.936,
+   "dur": 0.36
+  },
+  {
+   "palabra": "give",
+   "inicio": 15.296,
+   "dur": 0.12
+  },
+  {
+   "palabra": "up.",
+   "inicio": 15.416,
+   "dur": 0.2
+  },
+  {
+   "palabra": "So",
+   "inicio": 16.249,
+   "dur": 0.28
+  },
+  {
+   "palabra": "if",
+   "inicio": 16.529,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 16.789,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ever",
+   "inicio": 16.909,
+   "dur": 0.24
+  },
+  {
+   "palabra": "find",
+   "inicio": 17.149,
+   "dur": 0.3
+  },
+  {
+   "palabra": "someone",
+   "inicio": 17.449,
+   "dur": 0.26
+  },
+  {
+   "palabra": "who",
+   "inicio": 17.709,
+   "dur": 0.18
+  },
+  {
+   "palabra": "is",
+   "inicio": 17.889,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cold",
+   "inicio": 18.049,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 18.409,
+   "dur": 0.18
+  },
+  {
+   "palabra": "not",
+   "inicio": 18.589,
+   "dur": 0.18
+  },
+  {
+   "palabra": "breathing,",
+   "inicio": 18.769,
+   "dur": 0.4
+  },
+  {
+   "palabra": "call",
+   "inicio": 19.589,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 19.849,
+   "dur": 0.18
+  },
+  {
+   "palabra": "help,",
+   "inicio": 20.029,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 20.509,
+   "dur": 0.08
+  },
+  {
+   "palabra": "start",
+   "inicio": 20.589,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pushing",
+   "inicio": 20.809,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 21.109,
+   "dur": 0.22
+  },
+  {
+   "palabra": "their",
+   "inicio": 21.329,
+   "dur": 0.12
+  },
+  {
+   "palabra": "chest.",
+   "inicio": 21.449,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Don't",
+   "inicio": 22.547,
+   "dur": 0.28
+  },
+  {
+   "palabra": "decide",
+   "inicio": 22.827,
+   "dur": 0.3
+  },
+  {
+   "palabra": "they're",
+   "inicio": 23.127,
+   "dur": 0.28
+  },
+  {
+   "palabra": "gone.",
+   "inicio": 23.407,
+   "dur": 0.26
+  }
+ ]
+}
