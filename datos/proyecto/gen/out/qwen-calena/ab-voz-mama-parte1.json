@@ -1,0 +1,597 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Estaba solo en la cabaña de mi familia, en medio del bosque, cuando escuché a mi mamá llamándome desde afuera. Hijo... vení, ayudame con las bolsas. Era su voz. Exacta. Fui hacia la puerta... y el celular vibró. Era un mensaje de mi mamá: se nos varó el carro, llegamos mañana. No le abrás a nadie. Afuera, la voz volvió a llamar. Más cerca. Hijo... ¿por qué no me abrís? Miré por la ventana. No había ningún carro. Solo los árboles... y algo alto, parado entre ellos. Y la voz dijo mi nombre. ¿Le abro la puerta... o le contesto a mi mamá por teléfono? Comentá A o B, y seguime: la que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Estaba",
+   "inicio": 0.0,
+   "dur": 0.7
+  },
+  {
+   "palabra": "solo",
+   "inicio": 0.7,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.96,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.1,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cabaña",
+   "inicio": 1.2,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.6,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 1.7,
+   "dur": 0.12
+  },
+  {
+   "palabra": "familia,",
+   "inicio": 1.82,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.74,
+   "dur": 0.08
+  },
+  {
+   "palabra": "medio",
+   "inicio": 2.82,
+   "dur": 0.26
+  },
+  {
+   "palabra": "del",
+   "inicio": 3.08,
+   "dur": 0.2
+  },
+  {
+   "palabra": "bosque,",
+   "inicio": 3.28,
+   "dur": 0.5
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 4.18,
+   "dur": 0.18
+  },
+  {
+   "palabra": "escuché",
+   "inicio": 4.36,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.88,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mi",
+   "inicio": 4.94,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mamá",
+   "inicio": 5.04,
+   "dur": 0.38
+  },
+  {
+   "palabra": "llamándome",
+   "inicio": 5.42,
+   "dur": 0.54
+  },
+  {
+   "palabra": "desde",
+   "inicio": 5.96,
+   "dur": 0.18
+  },
+  {
+   "palabra": "afuera.",
+   "inicio": 6.14,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Hijo...",
+   "inicio": 7.202,
+   "dur": 0.42
+  },
+  {
+   "palabra": "vení,",
+   "inicio": 7.862,
+   "dur": 0.4
+  },
+  {
+   "palabra": "ayudame",
+   "inicio": 8.482,
+   "dur": 0.36
+  },
+  {
+   "palabra": "con",
+   "inicio": 8.842,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 8.982,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bolsas.",
+   "inicio": 9.142,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Era",
+   "inicio": 10.183,
+   "dur": 0.22
+  },
+  {
+   "palabra": "su",
+   "inicio": 10.403,
+   "dur": 0.18
+  },
+  {
+   "palabra": "voz.",
+   "inicio": 10.583,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Exacta.",
+   "inicio": 11.472,
+   "dur": 0.68
+  },
+  {
+   "palabra": "Fui",
+   "inicio": 13.028,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 13.288,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.488,
+   "dur": 0.16
+  },
+  {
+   "palabra": "puerta...",
+   "inicio": 13.648,
+   "dur": 0.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.448,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.728,
+   "dur": 0.12
+  },
+  {
+   "palabra": "celular",
+   "inicio": 14.848,
+   "dur": 0.36
+  },
+  {
+   "palabra": "vibró.",
+   "inicio": 15.208,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Era",
+   "inicio": 16.247,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 16.426,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mensaje",
+   "inicio": 16.606,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.086,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mi",
+   "inicio": 17.207,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mamá:",
+   "inicio": 17.347,
+   "dur": 0.42
+  },
+  {
+   "palabra": "se",
+   "inicio": 18.046,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nos",
+   "inicio": 18.386,
+   "dur": 0.16
+  },
+  {
+   "palabra": "varó",
+   "inicio": 18.546,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.806,
+   "dur": 0.1
+  },
+  {
+   "palabra": "carro,",
+   "inicio": 18.906,
+   "dur": 0.32
+  },
+  {
+   "palabra": "llegamos",
+   "inicio": 19.466,
+   "dur": 0.34
+  },
+  {
+   "palabra": "mañana.",
+   "inicio": 19.806,
+   "dur": 0.24
+  },
+  {
+   "palabra": "No",
+   "inicio": 20.808,
+   "dur": 0.22
+  },
+  {
+   "palabra": "le",
+   "inicio": 21.028,
+   "dur": 0.1
+  },
+  {
+   "palabra": "abrás",
+   "inicio": 21.128,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.448,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 21.568,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Afuera,",
+   "inicio": 22.523,
+   "dur": 0.46
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.423,
+   "dur": 0.2
+  },
+  {
+   "palabra": "voz",
+   "inicio": 23.623,
+   "dur": 0.22
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 23.843,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.223,
+   "dur": 0.06
+  },
+  {
+   "palabra": "llamar.",
+   "inicio": 24.283,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Más",
+   "inicio": 25.113,
+   "dur": 0.4
+  },
+  {
+   "palabra": "cerca.",
+   "inicio": 25.513,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Hijo...",
+   "inicio": 26.392,
+   "dur": 0.5
+  },
+  {
+   "palabra": "¿por",
+   "inicio": 27.616,
+   "dur": 0.14
+  },
+  {
+   "palabra": "qué",
+   "inicio": 27.756,
+   "dur": 0.12
+  },
+  {
+   "palabra": "no",
+   "inicio": 27.876,
+   "dur": 0.14
+  },
+  {
+   "palabra": "me",
+   "inicio": 28.016,
+   "dur": 0.1
+  },
+  {
+   "palabra": "abrís?",
+   "inicio": 28.116,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Miré",
+   "inicio": 29.071,
+   "dur": 0.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 29.431,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.551,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ventana.",
+   "inicio": 29.691,
+   "dur": 0.36
+  },
+  {
+   "palabra": "No",
+   "inicio": 30.62,
+   "dur": 0.2
+  },
+  {
+   "palabra": "había",
+   "inicio": 30.82,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ningún",
+   "inicio": 31.02,
+   "dur": 0.28
+  },
+  {
+   "palabra": "carro.",
+   "inicio": 31.3,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 32.302,
+   "dur": 0.32
+  },
+  {
+   "palabra": "los",
+   "inicio": 32.622,
+   "dur": 0.24
+  },
+  {
+   "palabra": "árboles...",
+   "inicio": 32.862,
+   "dur": 0.76
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.622,
+   "dur": 0.66
+  },
+  {
+   "palabra": "algo",
+   "inicio": 34.282,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alto,",
+   "inicio": 34.482,
+   "dur": 0.34
+  },
+  {
+   "palabra": "parado",
+   "inicio": 35.162,
+   "dur": 0.48
+  },
+  {
+   "palabra": "entre",
+   "inicio": 35.642,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ellos.",
+   "inicio": 35.842,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 36.866,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.006,
+   "dur": 0.1
+  },
+  {
+   "palabra": "voz",
+   "inicio": 37.106,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dijo",
+   "inicio": 37.305,
+   "dur": 0.28
+  },
+  {
+   "palabra": "mi",
+   "inicio": 37.585,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nombre.",
+   "inicio": 37.765,
+   "dur": 0.22
+  },
+  {
+   "palabra": "¿Le",
+   "inicio": 38.657,
+   "dur": 0.2
+  },
+  {
+   "palabra": "abro",
+   "inicio": 38.857,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 39.117,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puerta...",
+   "inicio": 39.237,
+   "dur": 0.72
+  },
+  {
+   "palabra": "o",
+   "inicio": 39.957,
+   "dur": 0.32
+  },
+  {
+   "palabra": "le",
+   "inicio": 40.277,
+   "dur": 0.12
+  },
+  {
+   "palabra": "contesto",
+   "inicio": 40.397,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 40.917,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mi",
+   "inicio": 40.997,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mamá",
+   "inicio": 41.097,
+   "dur": 0.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 41.457,
+   "dur": 0.12
+  },
+  {
+   "palabra": "teléfono?",
+   "inicio": 41.577,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 42.714,
+   "dur": 0.46
+  },
+  {
+   "palabra": "A",
+   "inicio": 43.174,
+   "dur": 0.42
+  },
+  {
+   "palabra": "o",
+   "inicio": 43.594,
+   "dur": 0.16
+  },
+  {
+   "palabra": "B,",
+   "inicio": 43.754,
+   "dur": 0.22
+  },
+  {
+   "palabra": "y",
+   "inicio": 44.354,
+   "dur": 0.26
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 44.614,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 45.534,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 45.774,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gane",
+   "inicio": 45.914,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 46.214,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 46.434,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 46.554,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 46.774,
+   "dur": 0.26
+  }
+ ]
+}
