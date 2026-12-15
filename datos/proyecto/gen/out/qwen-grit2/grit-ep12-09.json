@@ -1,0 +1,367 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He pulled them off, emptied them, and flipped them upside down, so they trapped a pocket of air. Then he held one under each arm. Two little life jackets. That trick bought him time. He lay back, and kept his head above the waves. For you, floating is green. Once you know the boot trick, the water holds you up. For me?",
+ "lineas": [
+  {
+   "texto": "He pulled them off, emptied them, and flipped them upside down, so they trapped a pocket of air.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.54
+  },
+  {
+   "texto": "Then he held one under each arm.",
+   "parrafo": 0,
+   "t0": 5.99,
+   "dur": 1.864
+  },
+  {
+   "texto": "Two little life jackets.",
+   "parrafo": 0,
+   "t0": 8.305,
+   "dur": 1.5
+  },
+  {
+   "texto": "That trick bought him time.",
+   "parrafo": 0,
+   "t0": 10.255,
+   "dur": 1.657
+  },
+  {
+   "texto": "He lay back, and kept his head above the waves.",
+   "parrafo": 0,
+   "t0": 12.362,
+   "dur": 2.678
+  },
+  {
+   "texto": "For you, floating is green.",
+   "parrafo": 0,
+   "t0": 15.49,
+   "dur": 2.048
+  },
+  {
+   "texto": "Once you know the boot trick, the water holds you up.",
+   "parrafo": 0,
+   "t0": 17.988,
+   "dur": 3.093
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 21.531,
+   "dur": 0.708
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 0.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "them",
+   "inicio": 0.4,
+   "dur": 0.2
+  },
+  {
+   "palabra": "off,",
+   "inicio": 0.6,
+   "dur": 0.26
+  },
+  {
+   "palabra": "emptied",
+   "inicio": 1.16,
+   "dur": 0.38
+  },
+  {
+   "palabra": "them,",
+   "inicio": 1.54,
+   "dur": 0.18
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.96,
+   "dur": 0.08
+  },
+  {
+   "palabra": "flipped",
+   "inicio": 2.04,
+   "dur": 0.28
+  },
+  {
+   "palabra": "them",
+   "inicio": 2.32,
+   "dur": 0.26
+  },
+  {
+   "palabra": "upside",
+   "inicio": 2.58,
+   "dur": 0.3
+  },
+  {
+   "palabra": "down,",
+   "inicio": 2.88,
+   "dur": 0.52
+  },
+  {
+   "palabra": "so",
+   "inicio": 3.62,
+   "dur": 0.2
+  },
+  {
+   "palabra": "they",
+   "inicio": 3.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "trapped",
+   "inicio": 3.96,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pocket",
+   "inicio": 4.52,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.84,
+   "dur": 0.16
+  },
+  {
+   "palabra": "air.",
+   "inicio": 5.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Then",
+   "inicio": 5.99,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 6.21,
+   "dur": 0.12
+  },
+  {
+   "palabra": "held",
+   "inicio": 6.33,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 6.55,
+   "dur": 0.26
+  },
+  {
+   "palabra": "under",
+   "inicio": 6.81,
+   "dur": 0.28
+  },
+  {
+   "palabra": "each",
+   "inicio": 7.09,
+   "dur": 0.22
+  },
+  {
+   "palabra": "arm.",
+   "inicio": 7.31,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Two",
+   "inicio": 8.305,
+   "dur": 0.2
+  },
+  {
+   "palabra": "little",
+   "inicio": 8.505,
+   "dur": 0.26
+  },
+  {
+   "palabra": "life",
+   "inicio": 8.765,
+   "dur": 0.26
+  },
+  {
+   "palabra": "jackets.",
+   "inicio": 9.025,
+   "dur": 0.38
+  },
+  {
+   "palabra": "That",
+   "inicio": 10.255,
+   "dur": 0.16
+  },
+  {
+   "palabra": "trick",
+   "inicio": 10.415,
+   "dur": 0.28
+  },
+  {
+   "palabra": "bought",
+   "inicio": 10.695,
+   "dur": 0.3
+  },
+  {
+   "palabra": "him",
+   "inicio": 10.995,
+   "dur": 0.22
+  },
+  {
+   "palabra": "time.",
+   "inicio": 11.215,
+   "dur": 0.36
+  },
+  {
+   "palabra": "He",
+   "inicio": 12.362,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lay",
+   "inicio": 12.522,
+   "dur": 0.26
+  },
+  {
+   "palabra": "back,",
+   "inicio": 12.782,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.342,
+   "dur": 0.06
+  },
+  {
+   "palabra": "kept",
+   "inicio": 13.402,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 13.642,
+   "dur": 0.18
+  },
+  {
+   "palabra": "head",
+   "inicio": 13.822,
+   "dur": 0.22
+  },
+  {
+   "palabra": "above",
+   "inicio": 14.042,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.222,
+   "dur": 0.22
+  },
+  {
+   "palabra": "waves.",
+   "inicio": 14.442,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.49,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 15.69,
+   "dur": 0.3
+  },
+  {
+   "palabra": "floating",
+   "inicio": 16.39,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.71,
+   "dur": 0.24
+  },
+  {
+   "palabra": "green.",
+   "inicio": 16.95,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Once",
+   "inicio": 17.988,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 18.188,
+   "dur": 0.24
+  },
+  {
+   "palabra": "know",
+   "inicio": 18.428,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.548,
+   "dur": 0.14
+  },
+  {
+   "palabra": "boot",
+   "inicio": 18.688,
+   "dur": 0.18
+  },
+  {
+   "palabra": "trick,",
+   "inicio": 18.868,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.448,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water",
+   "inicio": 19.548,
+   "dur": 0.4
+  },
+  {
+   "palabra": "holds",
+   "inicio": 19.948,
+   "dur": 0.46
+  },
+  {
+   "palabra": "you",
+   "inicio": 20.408,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up.",
+   "inicio": 20.648,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 21.531,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 21.711,
+   "dur": 0.26
+  }
+ ]
+}
