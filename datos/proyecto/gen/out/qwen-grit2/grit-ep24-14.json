@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He doesn't make it. Lightning hits him, and he hurts his ankle. A strike doesn't just burn. The air around it blows outward so fast, it makes the boom you hear as thunder. Close up, that blast can throw a person a few meters. It can burst your eardrums. And the fall can break bones. For you, the boom is yellow.",
+ "lineas": [
+  {
+   "texto": "He doesn't make it.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.137
+  },
+  {
+   "texto": "Lightning hits him, and he hurts his ankle.",
+   "parrafo": 0,
+   "t0": 1.587,
+   "dur": 2.023
+  },
+  {
+   "texto": "A strike doesn't just burn.",
+   "parrafo": 0,
+   "t0": 4.06,
+   "dur": 1.722
+  },
+  {
+   "texto": "The air around it blows outward so fast, it makes the boom you hear as thunder.",
+   "parrafo": 0,
+   "t0": 6.232,
+   "dur": 5.421
+  },
+  {
+   "texto": "Close up, that blast can throw a person a few meters.",
+   "parrafo": 0,
+   "t0": 12.102,
+   "dur": 3.354
+  },
+  {
+   "texto": "It can burst your eardrums.",
+   "parrafo": 0,
+   "t0": 15.906,
+   "dur": 1.798
+  },
+  {
+   "texto": "And the fall can break bones.",
+   "parrafo": 0,
+   "t0": 18.154,
+   "dur": 1.901
+  },
+  {
+   "texto": "For you, the boom is yellow.",
+   "parrafo": 0,
+   "t0": 20.505,
+   "dur": 2.511
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 0.16,
+   "dur": 0.4
+  },
+  {
+   "palabra": "make",
+   "inicio": 0.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 0.8,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Lightning",
+   "inicio": 1.587,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hits",
+   "inicio": 1.907,
+   "dur": 0.34
+  },
+  {
+   "palabra": "him,",
+   "inicio": 2.247,
+   "dur": 0.2
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.567,
+   "dur": 0.08
+  },
+  {
+   "palabra": "he",
+   "inicio": 2.647,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hurts",
+   "inicio": 2.727,
+   "dur": 0.22
+  },
+  {
+   "palabra": "his",
+   "inicio": 2.947,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ankle.",
+   "inicio": 3.147,
+   "dur": 0.24
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.06,
+   "dur": 0.16
+  },
+  {
+   "palabra": "strike",
+   "inicio": 4.22,
+   "dur": 0.3
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 4.52,
+   "dur": 0.48
+  },
+  {
+   "palabra": "just",
+   "inicio": 5.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "burn.",
+   "inicio": 5.12,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.232,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air",
+   "inicio": 6.372,
+   "dur": 0.34
+  },
+  {
+   "palabra": "around",
+   "inicio": 6.712,
+   "dur": 0.42
+  },
+  {
+   "palabra": "it",
+   "inicio": 7.132,
+   "dur": 0.2
+  },
+  {
+   "palabra": "blows",
+   "inicio": 7.332,
+   "dur": 0.28
+  },
+  {
+   "palabra": "outward",
+   "inicio": 7.612,
+   "dur": 0.54
+  },
+  {
+   "palabra": "so",
+   "inicio": 8.152,
+   "dur": 0.46
+  },
+  {
+   "palabra": "fast,",
+   "inicio": 8.612,
+   "dur": 0.4
+  },
+  {
+   "palabra": "it",
+   "inicio": 9.352,
+   "dur": 0.18
+  },
+  {
+   "palabra": "makes",
+   "inicio": 9.532,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.812,
+   "dur": 0.2
+  },
+  {
+   "palabra": "boom",
+   "inicio": 10.012,
+   "dur": 0.36
+  },
+  {
+   "palabra": "you",
+   "inicio": 10.372,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hear",
+   "inicio": 10.552,
+   "dur": 0.24
+  },
+  {
+   "palabra": "as",
+   "inicio": 10.792,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thunder.",
+   "inicio": 11.012,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Close",
+   "inicio": 12.102,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up,",
+   "inicio": 12.362,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that",
+   "inicio": 13.042,
+   "dur": 0.1
+  },
+  {
+   "palabra": "blast",
+   "inicio": 13.142,
+   "dur": 0.34
+  },
+  {
+   "palabra": "can",
+   "inicio": 13.482,
+   "dur": 0.32
+  },
+  {
+   "palabra": "throw",
+   "inicio": 13.802,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.022,
+   "dur": 0.14
+  },
+  {
+   "palabra": "person",
+   "inicio": 14.162,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.482,
+   "dur": 0.18
+  },
+  {
+   "palabra": "few",
+   "inicio": 14.662,
+   "dur": 0.16
+  },
+  {
+   "palabra": "meters.",
+   "inicio": 14.822,
+   "dur": 0.28
+  },
+  {
+   "palabra": "It",
+   "inicio": 15.906,
+   "dur": 0.12
+  },
+  {
+   "palabra": "can",
+   "inicio": 16.026,
+   "dur": 0.16
+  },
+  {
+   "palabra": "burst",
+   "inicio": 16.186,
+   "dur": 0.3
+  },
+  {
+   "palabra": "your",
+   "inicio": 16.486,
+   "dur": 0.24
+  },
+  {
+   "palabra": "eardrums.",
+   "inicio": 16.726,
+   "dur": 0.86
+  },
+  {
+   "palabra": "And",
+   "inicio": 18.154,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.334,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fall",
+   "inicio": 18.474,
+   "dur": 0.32
+  },
+  {
+   "palabra": "can",
+   "inicio": 18.794,
+   "dur": 0.26
+  },
+  {
+   "palabra": "break",
+   "inicio": 19.054,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bones.",
+   "inicio": 19.314,
+   "dur": 0.38
+  },
+  {
+   "palabra": "For",
+   "inicio": 20.505,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 20.705,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.465,
+   "dur": 0.18
+  },
+  {
+   "palabra": "boom",
+   "inicio": 21.645,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 22.025,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 22.305,
+   "dur": 0.3
+  }
+ ]
+}
