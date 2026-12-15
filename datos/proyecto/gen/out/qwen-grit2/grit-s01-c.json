@@ -1,0 +1,200 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Yes. They shot my relatives out of a gun. For science. Up to about eight hundred and twenty five meters per second, they survived. Faster than that? They didn't make it.",
+ "lineas": [
+  {
+   "texto": "Yes.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.655
+  },
+  {
+   "texto": "They shot my relatives out of a gun.",
+   "parrafo": 0,
+   "t0": 1.105,
+   "dur": 1.86
+  },
+  {
+   "texto": "For science.",
+   "parrafo": 0,
+   "t0": 3.414,
+   "dur": 1.007
+  },
+  {
+   "texto": "Up to about eight hundred and twenty five meters per second, they survived.",
+   "parrafo": 1,
+   "t0": 4.871,
+   "dur": 3.678
+  },
+  {
+   "texto": "Faster than that?",
+   "parrafo": 1,
+   "t0": 8.999,
+   "dur": 1.108
+  },
+  {
+   "texto": "They didn't make it.",
+   "parrafo": 1,
+   "t0": 10.607,
+   "dur": 0.886
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Yes.",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "They",
+   "inicio": 1.105,
+   "dur": 0.14
+  },
+  {
+   "palabra": "shot",
+   "inicio": 1.245,
+   "dur": 0.26
+  },
+  {
+   "palabra": "my",
+   "inicio": 1.505,
+   "dur": 0.18
+  },
+  {
+   "palabra": "relatives",
+   "inicio": 1.685,
+   "dur": 0.38
+  },
+  {
+   "palabra": "out",
+   "inicio": 2.065,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.305,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.405,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gun.",
+   "inicio": 2.485,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.414,
+   "dur": 0.18
+  },
+  {
+   "palabra": "science.",
+   "inicio": 3.594,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Up",
+   "inicio": 4.871,
+   "dur": 0.14
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.011,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 5.211,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eight",
+   "inicio": 5.411,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 5.671,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.971,
+   "dur": 0.16
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 6.131,
+   "dur": 0.22
+  },
+  {
+   "palabra": "five",
+   "inicio": 6.351,
+   "dur": 0.28
+  },
+  {
+   "palabra": "meters",
+   "inicio": 6.631,
+   "dur": 0.24
+  },
+  {
+   "palabra": "per",
+   "inicio": 6.871,
+   "dur": 0.26
+  },
+  {
+   "palabra": "second,",
+   "inicio": 7.131,
+   "dur": 0.36
+  },
+  {
+   "palabra": "they",
+   "inicio": 7.691,
+   "dur": 0.12
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 7.811,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Faster",
+   "inicio": 8.999,
+   "dur": 0.42
+  },
+  {
+   "palabra": "than",
+   "inicio": 9.419,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that?",
+   "inicio": 9.739,
+   "dur": 0.22
+  },
+  {
+   "palabra": "They",
+   "inicio": 10.607,
+   "dur": 0.12
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 10.727,
+   "dur": 0.28
+  },
+  {
+   "palabra": "make",
+   "inicio": 11.007,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it.",
+   "inicio": 11.187,
+   "dur": 0.2
+  }
+ ]
+}
