@@ -1,0 +1,267 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It's far up in the sky. All you see is a light. For me? Scientists once sent tardigrades into open space, with no air at all, for ten days. Many of them came back alive. Space doesn't scare me. Green. Stage two.",
+ "lineas": [
+  {
+   "texto": "It's far up in the sky.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.504
+  },
+  {
+   "texto": "All you see is a light.",
+   "parrafo": 0,
+   "t0": 1.954,
+   "dur": 1.67
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 4.074,
+   "dur": 0.708
+  },
+  {
+   "texto": "Scientists once sent tardigrades into open space, with no air at all, for ten days.",
+   "parrafo": 0,
+   "t0": 5.282,
+   "dur": 5.654
+  },
+  {
+   "texto": "Many of them came back alive.",
+   "parrafo": 0,
+   "t0": 11.386,
+   "dur": 1.816
+  },
+  {
+   "texto": "Space doesn't scare me.",
+   "parrafo": 0,
+   "t0": 13.653,
+   "dur": 1.392
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 15.495,
+   "dur": 0.798
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 16.743,
+   "dur": 0.91
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It's",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "far",
+   "inicio": 0.26,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up",
+   "inicio": 0.5,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 0.72,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.84,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sky.",
+   "inicio": 0.94,
+   "dur": 0.16
+  },
+  {
+   "palabra": "All",
+   "inicio": 1.954,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 2.194,
+   "dur": 0.2
+  },
+  {
+   "palabra": "see",
+   "inicio": 2.394,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.694,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.954,
+   "dur": 0.12
+  },
+  {
+   "palabra": "light.",
+   "inicio": 3.074,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 4.074,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 4.254,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 5.282,
+   "dur": 0.56
+  },
+  {
+   "palabra": "once",
+   "inicio": 5.842,
+   "dur": 0.42
+  },
+  {
+   "palabra": "sent",
+   "inicio": 6.262,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 6.582,
+   "dur": 0.66
+  },
+  {
+   "palabra": "into",
+   "inicio": 7.242,
+   "dur": 0.22
+  },
+  {
+   "palabra": "open",
+   "inicio": 7.462,
+   "dur": 0.28
+  },
+  {
+   "palabra": "space,",
+   "inicio": 7.742,
+   "dur": 0.44
+  },
+  {
+   "palabra": "with",
+   "inicio": 8.542,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.742,
+   "dur": 0.28
+  },
+  {
+   "palabra": "air",
+   "inicio": 9.022,
+   "dur": 0.28
+  },
+  {
+   "palabra": "at",
+   "inicio": 9.302,
+   "dur": 0.12
+  },
+  {
+   "palabra": "all,",
+   "inicio": 9.422,
+   "dur": 0.32
+  },
+  {
+   "palabra": "for",
+   "inicio": 9.882,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ten",
+   "inicio": 10.022,
+   "dur": 0.3
+  },
+  {
+   "palabra": "days.",
+   "inicio": 10.322,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Many",
+   "inicio": 11.386,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.746,
+   "dur": 0.18
+  },
+  {
+   "palabra": "them",
+   "inicio": 11.926,
+   "dur": 0.16
+  },
+  {
+   "palabra": "came",
+   "inicio": 12.086,
+   "dur": 0.24
+  },
+  {
+   "palabra": "back",
+   "inicio": 12.326,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 12.566,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Space",
+   "inicio": 13.653,
+   "dur": 0.28
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 13.933,
+   "dur": 0.42
+  },
+  {
+   "palabra": "scare",
+   "inicio": 14.353,
+   "dur": 0.26
+  },
+  {
+   "palabra": "me.",
+   "inicio": 14.613,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 15.495,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 16.743,
+   "dur": 0.34
+  },
+  {
+   "palabra": "two.",
+   "inicio": 17.083,
+   "dur": 0.36
+  }
+ ]
+}
