@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Then Anthony found a clue. The broken cooler handle. It told them roughly when the fall happened. A computer worked out where the ocean currents could have carried him. The search area was about the size of a whole state. More than twenty fishing boats from Montauk joined the search, along with Coast Guard boats, planes and helicopters. Helicopters flew right over John. They didn't see him.",
+ "lineas": [
+  {
+   "texto": "Then Anthony found a clue.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.666
+  },
+  {
+   "texto": "The broken cooler handle.",
+   "parrafo": 0,
+   "t0": 2.116,
+   "dur": 1.658
+  },
+  {
+   "texto": "It told them roughly when the fall happened.",
+   "parrafo": 0,
+   "t0": 4.224,
+   "dur": 2.269
+  },
+  {
+   "texto": "A computer worked out where the ocean currents could have carried him.",
+   "parrafo": 0,
+   "t0": 6.943,
+   "dur": 3.201
+  },
+  {
+   "texto": "The search area was about the size of a whole state.",
+   "parrafo": 0,
+   "t0": 10.593,
+   "dur": 3.014
+  },
+  {
+   "texto": "More than twenty fishing boats from Montauk joined the search, along with Coast Guard boats, planes and helicopters.",
+   "parrafo": 0,
+   "t0": 14.058,
+   "dur": 6.106
+  },
+  {
+   "texto": "Helicopters flew right over John.",
+   "parrafo": 0,
+   "t0": 20.614,
+   "dur": 2.124
+  },
+  {
+   "texto": "They didn't see him.",
+   "parrafo": 0,
+   "t0": 23.188,
+   "dur": 1.094
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Then",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Anthony",
+   "inicio": 0.22,
+   "dur": 0.4
+  },
+  {
+   "palabra": "found",
+   "inicio": 0.62,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.02,
+   "dur": 0.14
+  },
+  {
+   "palabra": "clue.",
+   "inicio": 1.16,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.116,
+   "dur": 0.12
+  },
+  {
+   "palabra": "broken",
+   "inicio": 2.236,
+   "dur": 0.36
+  },
+  {
+   "palabra": "cooler",
+   "inicio": 2.596,
+   "dur": 0.46
+  },
+  {
+   "palabra": "handle.",
+   "inicio": 3.056,
+   "dur": 0.4
+  },
+  {
+   "palabra": "It",
+   "inicio": 4.224,
+   "dur": 0.14
+  },
+  {
+   "palabra": "told",
+   "inicio": 4.364,
+   "dur": 0.22
+  },
+  {
+   "palabra": "them",
+   "inicio": 4.584,
+   "dur": 0.22
+  },
+  {
+   "palabra": "roughly",
+   "inicio": 4.804,
+   "dur": 0.38
+  },
+  {
+   "palabra": "when",
+   "inicio": 5.184,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.484,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fall",
+   "inicio": 5.584,
+   "dur": 0.24
+  },
+  {
+   "palabra": "happened.",
+   "inicio": 5.824,
+   "dur": 0.44
+  },
+  {
+   "palabra": "A",
+   "inicio": 6.943,
+   "dur": 0.12
+  },
+  {
+   "palabra": "computer",
+   "inicio": 7.063,
+   "dur": 0.4
+  },
+  {
+   "palabra": "worked",
+   "inicio": 7.463,
+   "dur": 0.34
+  },
+  {
+   "palabra": "out",
+   "inicio": 7.803,
+   "dur": 0.24
+  },
+  {
+   "palabra": "where",
+   "inicio": 8.043,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.243,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ocean",
+   "inicio": 8.383,
+   "dur": 0.32
+  },
+  {
+   "palabra": "currents",
+   "inicio": 8.703,
+   "dur": 0.46
+  },
+  {
+   "palabra": "could",
+   "inicio": 9.163,
+   "dur": 0.18
+  },
+  {
+   "palabra": "have",
+   "inicio": 9.343,
+   "dur": 0.1
+  },
+  {
+   "palabra": "carried",
+   "inicio": 9.443,
+   "dur": 0.3
+  },
+  {
+   "palabra": "him.",
+   "inicio": 9.743,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.593,
+   "dur": 0.12
+  },
+  {
+   "palabra": "search",
+   "inicio": 10.713,
+   "dur": 0.34
+  },
+  {
+   "palabra": "area",
+   "inicio": 11.053,
+   "dur": 0.38
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.433,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 11.693,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.913,
+   "dur": 0.2
+  },
+  {
+   "palabra": "size",
+   "inicio": 12.113,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.393,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.593,
+   "dur": 0.08
+  },
+  {
+   "palabra": "whole",
+   "inicio": 12.673,
+   "dur": 0.3
+  },
+  {
+   "palabra": "state.",
+   "inicio": 12.973,
+   "dur": 0.36
+  },
+  {
+   "palabra": "More",
+   "inicio": 14.058,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 14.298,
+   "dur": 0.24
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 14.538,
+   "dur": 0.34
+  },
+  {
+   "palabra": "fishing",
+   "inicio": 14.878,
+   "dur": 0.36
+  },
+  {
+   "palabra": "boats",
+   "inicio": 15.238,
+   "dur": 0.32
+  },
+  {
+   "palabra": "from",
+   "inicio": 15.558,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Montauk",
+   "inicio": 15.738,
+   "dur": 0.66
+  },
+  {
+   "palabra": "joined",
+   "inicio": 16.398,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.598,
+   "dur": 0.22
+  },
+  {
+   "palabra": "search,",
+   "inicio": 16.818,
+   "dur": 0.32
+  },
+  {
+   "palabra": "along",
+   "inicio": 17.298,
+   "dur": 0.22
+  },
+  {
+   "palabra": "with",
+   "inicio": 17.518,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Coast",
+   "inicio": 17.758,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Guard",
+   "inicio": 18.018,
+   "dur": 0.3
+  },
+  {
+   "palabra": "boats,",
+   "inicio": 18.318,
+   "dur": 0.32
+  },
+  {
+   "palabra": "planes",
+   "inicio": 18.858,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.098,
+   "dur": 0.22
+  },
+  {
+   "palabra": "helicopters.",
+   "inicio": 19.318,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Helicopters",
+   "inicio": 20.614,
+   "dur": 0.72
+  },
+  {
+   "palabra": "flew",
+   "inicio": 21.334,
+   "dur": 0.26
+  },
+  {
+   "palabra": "right",
+   "inicio": 21.594,
+   "dur": 0.34
+  },
+  {
+   "palabra": "over",
+   "inicio": 21.934,
+   "dur": 0.24
+  },
+  {
+   "palabra": "John.",
+   "inicio": 22.174,
+   "dur": 0.28
+  },
+  {
+   "palabra": "They",
+   "inicio": 23.188,
+   "dur": 0.12
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 23.308,
+   "dur": 0.34
+  },
+  {
+   "palabra": "see",
+   "inicio": 23.648,
+   "dur": 0.16
+  },
+  {
+   "palabra": "him.",
+   "inicio": 23.808,
+   "dur": 0.24
+  }
+ ]
+}
