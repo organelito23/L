@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm too small to grab. Green. Stage three. The stop. At the end of the track, a scoop under the sled dipped into a line of water pools. The water hit like a wall. In one point four seconds, the sled went from top speed to a full stop. At the peak, Stapp's body felt forty six point two times the force of gravity.",
+ "lineas": [
+  {
+   "texto": "I'm too small to grab.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.662
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 2.112,
+   "dur": 0.798
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 3.36,
+   "dur": 0.97
+  },
+  {
+   "texto": "The stop.",
+   "parrafo": 1,
+   "t0": 4.781,
+   "dur": 0.615
+  },
+  {
+   "texto": "At the end of the track, a scoop under the sled dipped into a line of water pools.",
+   "parrafo": 1,
+   "t0": 5.846,
+   "dur": 4.969
+  },
+  {
+   "texto": "The water hit like a wall.",
+   "parrafo": 1,
+   "t0": 11.265,
+   "dur": 1.769
+  },
+  {
+   "texto": "In one point four seconds, the sled went from top speed to a full stop.",
+   "parrafo": 1,
+   "t0": 13.484,
+   "dur": 4.809
+  },
+  {
+   "texto": "At the peak, Stapp's body felt forty six point two times the force of gravity.",
+   "parrafo": 1,
+   "t0": 18.743,
+   "dur": 4.124
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "too",
+   "inicio": 0.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "small",
+   "inicio": 0.38,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.72,
+   "dur": 0.18
+  },
+  {
+   "palabra": "grab.",
+   "inicio": 0.9,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 2.112,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 3.36,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 3.7,
+   "dur": 0.42
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.781,
+   "dur": 0.16
+  },
+  {
+   "palabra": "stop.",
+   "inicio": 4.941,
+   "dur": 0.24
+  },
+  {
+   "palabra": "At",
+   "inicio": 5.846,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.026,
+   "dur": 0.18
+  },
+  {
+   "palabra": "end",
+   "inicio": 6.206,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.426,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.566,
+   "dur": 0.1
+  },
+  {
+   "palabra": "track,",
+   "inicio": 6.666,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.286,
+   "dur": 0.16
+  },
+  {
+   "palabra": "scoop",
+   "inicio": 7.446,
+   "dur": 0.32
+  },
+  {
+   "palabra": "under",
+   "inicio": 7.766,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.106,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sled",
+   "inicio": 8.266,
+   "dur": 0.36
+  },
+  {
+   "palabra": "dipped",
+   "inicio": 8.626,
+   "dur": 0.32
+  },
+  {
+   "palabra": "into",
+   "inicio": 8.946,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.286,
+   "dur": 0.16
+  },
+  {
+   "palabra": "line",
+   "inicio": 9.446,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.686,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water",
+   "inicio": 9.846,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pools.",
+   "inicio": 10.106,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.265,
+   "dur": 0.12
+  },
+  {
+   "palabra": "water",
+   "inicio": 11.385,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hit",
+   "inicio": 11.765,
+   "dur": 0.28
+  },
+  {
+   "palabra": "like",
+   "inicio": 12.045,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.245,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wall.",
+   "inicio": 12.405,
+   "dur": 0.34
+  },
+  {
+   "palabra": "In",
+   "inicio": 13.484,
+   "dur": 0.14
+  },
+  {
+   "palabra": "one",
+   "inicio": 13.624,
+   "dur": 0.24
+  },
+  {
+   "palabra": "point",
+   "inicio": 13.864,
+   "dur": 0.26
+  },
+  {
+   "palabra": "four",
+   "inicio": 14.124,
+   "dur": 0.34
+  },
+  {
+   "palabra": "seconds,",
+   "inicio": 14.464,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.284,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sled",
+   "inicio": 15.404,
+   "dur": 0.28
+  },
+  {
+   "palabra": "went",
+   "inicio": 15.684,
+   "dur": 0.28
+  },
+  {
+   "palabra": "from",
+   "inicio": 15.964,
+   "dur": 0.22
+  },
+  {
+   "palabra": "top",
+   "inicio": 16.184,
+   "dur": 0.36
+  },
+  {
+   "palabra": "speed",
+   "inicio": 16.544,
+   "dur": 0.38
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.924,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.344,
+   "dur": 0.14
+  },
+  {
+   "palabra": "full",
+   "inicio": 17.484,
+   "dur": 0.26
+  },
+  {
+   "palabra": "stop.",
+   "inicio": 17.744,
+   "dur": 0.32
+  },
+  {
+   "palabra": "At",
+   "inicio": 18.743,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.923,
+   "dur": 0.14
+  },
+  {
+   "palabra": "peak,",
+   "inicio": 19.063,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Stapp's",
+   "inicio": 19.523,
+   "dur": 0.34
+  },
+  {
+   "palabra": "body",
+   "inicio": 19.863,
+   "dur": 0.22
+  },
+  {
+   "palabra": "felt",
+   "inicio": 20.083,
+   "dur": 0.24
+  },
+  {
+   "palabra": "forty",
+   "inicio": 20.323,
+   "dur": 0.3
+  },
+  {
+   "palabra": "six",
+   "inicio": 20.623,
+   "dur": 0.3
+  },
+  {
+   "palabra": "point",
+   "inicio": 20.923,
+   "dur": 0.24
+  },
+  {
+   "palabra": "two",
+   "inicio": 21.163,
+   "dur": 0.26
+  },
+  {
+   "palabra": "times",
+   "inicio": 21.423,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.743,
+   "dur": 0.18
+  },
+  {
+   "palabra": "force",
+   "inicio": 21.923,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 22.143,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gravity.",
+   "inicio": 22.263,
+   "dur": 0.28
+  }
+ ]
+}
