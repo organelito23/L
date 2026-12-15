@@ -1,0 +1,197 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The boom. The roof. The hit. And everything that came after. Here's the scoreboard. Green means you're fine. Yellow means you barely make it. Red means you don't.",
+ "lineas": [
+  {
+   "texto": "The boom.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.854
+  },
+  {
+   "texto": "The roof.",
+   "parrafo": 0,
+   "t0": 1.304,
+   "dur": 0.622
+  },
+  {
+   "texto": "The hit.",
+   "parrafo": 0,
+   "t0": 2.377,
+   "dur": 0.594
+  },
+  {
+   "texto": "And everything that came after.",
+   "parrafo": 0,
+   "t0": 3.42,
+   "dur": 1.821
+  },
+  {
+   "texto": "Here's the scoreboard.",
+   "parrafo": 1,
+   "t0": 5.691,
+   "dur": 1.344
+  },
+  {
+   "texto": "Green means you're fine.",
+   "parrafo": 1,
+   "t0": 7.484,
+   "dur": 1.591
+  },
+  {
+   "texto": "Yellow means you barely make it.",
+   "parrafo": 1,
+   "t0": 9.525,
+   "dur": 2.044
+  },
+  {
+   "texto": "Red means you don't.",
+   "parrafo": 1,
+   "t0": 12.019,
+   "dur": 1.652
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "boom.",
+   "inicio": 0.14,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.304,
+   "dur": 0.14
+  },
+  {
+   "palabra": "roof.",
+   "inicio": 1.444,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.376,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hit.",
+   "inicio": 2.536,
+   "dur": 0.22
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.42,
+   "dur": 0.16
+  },
+  {
+   "palabra": "everything",
+   "inicio": 3.58,
+   "dur": 0.42
+  },
+  {
+   "palabra": "that",
+   "inicio": 4.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "came",
+   "inicio": 4.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "after.",
+   "inicio": 4.54,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Here's",
+   "inicio": 5.691,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.091,
+   "dur": 0.14
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 6.231,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Green",
+   "inicio": 7.484,
+   "dur": 0.26
+  },
+  {
+   "palabra": "means",
+   "inicio": 7.744,
+   "dur": 0.38
+  },
+  {
+   "palabra": "you're",
+   "inicio": 8.124,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 8.404,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Yellow",
+   "inicio": 9.525,
+   "dur": 0.28
+  },
+  {
+   "palabra": "means",
+   "inicio": 9.805,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 10.125,
+   "dur": 0.2
+  },
+  {
+   "palabra": "barely",
+   "inicio": 10.325,
+   "dur": 0.44
+  },
+  {
+   "palabra": "make",
+   "inicio": 10.765,
+   "dur": 0.4
+  },
+  {
+   "palabra": "it.",
+   "inicio": 11.165,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Red",
+   "inicio": 12.299,
+   "dur": 0.24
+  },
+  {
+   "palabra": "means",
+   "inicio": 12.539,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 12.859,
+   "dur": 0.24
+  },
+  {
+   "palabra": "don't.",
+   "inicio": 13.099,
+   "dur": 0.44
+  }
+ ]
+}
