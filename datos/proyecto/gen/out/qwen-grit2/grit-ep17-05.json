@@ -1,0 +1,302 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The oldest was over sixty. Their shift boss was a man named Luis Urzúa. He was fifty four. Down there, he would become the one keeping everyone together. Stage one. The collapse. On the fifth of August, there was a sound like an explosion. The main tunnel caved in.",
+ "lineas": [
+  {
+   "texto": "The oldest was over sixty.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.072
+  },
+  {
+   "texto": "Their shift boss was a man named Luis Urzúa.",
+   "parrafo": 0,
+   "t0": 2.522,
+   "dur": 2.963
+  },
+  {
+   "texto": "He was fifty four.",
+   "parrafo": 0,
+   "t0": 5.934,
+   "dur": 1.04
+  },
+  {
+   "texto": "Down there, he would become the one keeping everyone together.",
+   "parrafo": 0,
+   "t0": 7.424,
+   "dur": 3.255
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 11.129,
+   "dur": 0.829
+  },
+  {
+   "texto": "The collapse.",
+   "parrafo": 1,
+   "t0": 12.408,
+   "dur": 0.857
+  },
+  {
+   "texto": "On the fifth of August, there was a sound like an explosion.",
+   "parrafo": 1,
+   "t0": 13.716,
+   "dur": 3.492
+  },
+  {
+   "texto": "The main tunnel caved in.",
+   "parrafo": 1,
+   "t0": 17.657,
+   "dur": 1.752
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "oldest",
+   "inicio": 0.14,
+   "dur": 0.4
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.54,
+   "dur": 0.34
+  },
+  {
+   "palabra": "over",
+   "inicio": 0.88,
+   "dur": 0.36
+  },
+  {
+   "palabra": "sixty.",
+   "inicio": 1.24,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Their",
+   "inicio": 2.522,
+   "dur": 0.16
+  },
+  {
+   "palabra": "shift",
+   "inicio": 2.682,
+   "dur": 0.32
+  },
+  {
+   "palabra": "boss",
+   "inicio": 3.002,
+   "dur": 0.34
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.342,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.622,
+   "dur": 0.12
+  },
+  {
+   "palabra": "man",
+   "inicio": 3.742,
+   "dur": 0.24
+  },
+  {
+   "palabra": "named",
+   "inicio": 3.982,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Luis",
+   "inicio": 4.242,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Urzúa.",
+   "inicio": 4.602,
+   "dur": 0.66
+  },
+  {
+   "palabra": "He",
+   "inicio": 5.934,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.074,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 6.214,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four.",
+   "inicio": 6.454,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Down",
+   "inicio": 7.424,
+   "dur": 0.28
+  },
+  {
+   "palabra": "there,",
+   "inicio": 7.704,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he",
+   "inicio": 8.244,
+   "dur": 0.1
+  },
+  {
+   "palabra": "would",
+   "inicio": 8.344,
+   "dur": 0.16
+  },
+  {
+   "palabra": "become",
+   "inicio": 8.504,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.824,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one",
+   "inicio": 9.024,
+   "dur": 0.24
+  },
+  {
+   "palabra": "keeping",
+   "inicio": 9.264,
+   "dur": 0.3
+  },
+  {
+   "palabra": "everyone",
+   "inicio": 9.564,
+   "dur": 0.4
+  },
+  {
+   "palabra": "together.",
+   "inicio": 9.964,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 11.129,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 11.429,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.408,
+   "dur": 0.14
+  },
+  {
+   "palabra": "collapse.",
+   "inicio": 12.548,
+   "dur": 0.32
+  },
+  {
+   "palabra": "On",
+   "inicio": 13.716,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.876,
+   "dur": 0.08
+  },
+  {
+   "palabra": "fifth",
+   "inicio": 13.956,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.176,
+   "dur": 0.16
+  },
+  {
+   "palabra": "August,",
+   "inicio": 14.336,
+   "dur": 0.38
+  },
+  {
+   "palabra": "there",
+   "inicio": 14.936,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 15.216,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.356,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sound",
+   "inicio": 15.496,
+   "dur": 0.42
+  },
+  {
+   "palabra": "like",
+   "inicio": 15.916,
+   "dur": 0.32
+  },
+  {
+   "palabra": "an",
+   "inicio": 16.236,
+   "dur": 0.14
+  },
+  {
+   "palabra": "explosion.",
+   "inicio": 16.376,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 17.657,
+   "dur": 0.12
+  },
+  {
+   "palabra": "main",
+   "inicio": 17.777,
+   "dur": 0.34
+  },
+  {
+   "palabra": "tunnel",
+   "inicio": 18.117,
+   "dur": 0.38
+  },
+  {
+   "palabra": "caved",
+   "inicio": 18.497,
+   "dur": 0.46
+  },
+  {
+   "palabra": "in.",
+   "inicio": 18.957,
+   "dur": 0.24
+  }
+ ]
+}
