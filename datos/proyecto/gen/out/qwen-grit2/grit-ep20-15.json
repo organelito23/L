@@ -1,0 +1,527 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Scientists kept tardigrades frozen for thirty years, and some of them woke up. A hundred and thirty three days is nothing. Green. So what happened next? The fishermen took him to the city of Belém, in Brazil, and he was sent to a hospital to recover. King George the sixth awarded him the British Empire Medal. When he heard he had set a record, he said he hoped no one would ever have to break it. He later moved to the United States, became a citizen, and lived to the age of seventy two.",
+ "lineas": [
+  {
+   "texto": "Scientists kept tardigrades frozen for thirty years, and some of them woke up.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.356
+  },
+  {
+   "texto": "A hundred and thirty three days is nothing.",
+   "parrafo": 0,
+   "t0": 5.806,
+   "dur": 2.764
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 9.02,
+   "dur": 0.702
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 10.171,
+   "dur": 1.337
+  },
+  {
+   "texto": "The fishermen took him to the city of Belém, in Brazil, and he was sent to a hospital to recover.",
+   "parrafo": 1,
+   "t0": 12.008,
+   "dur": 5.341
+  },
+  {
+   "texto": "King George the sixth awarded him the British Empire Medal.",
+   "parrafo": 1,
+   "t0": 17.799,
+   "dur": 2.932
+  },
+  {
+   "texto": "When he heard he had set a record, he said he hoped no one would ever have to break it.",
+   "parrafo": 1,
+   "t0": 21.181,
+   "dur": 3.891
+  },
+  {
+   "texto": "He later moved to the United States, became a citizen, and lived to the age of seventy two.",
+   "parrafo": 1,
+   "t0": 25.523,
+   "dur": 4.992
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Scientists",
+   "inicio": 0.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "kept",
+   "inicio": 0.42,
+   "dur": 0.54
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 0.96,
+   "dur": 0.8
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 1.76,
+   "dur": 0.5
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.26,
+   "dur": 0.28
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 2.54,
+   "dur": 0.44
+  },
+  {
+   "palabra": "years,",
+   "inicio": 2.98,
+   "dur": 0.5
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.8,
+   "dur": 0.22
+  },
+  {
+   "palabra": "some",
+   "inicio": 4.02,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.36,
+   "dur": 0.16
+  },
+  {
+   "palabra": "them",
+   "inicio": 4.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "woke",
+   "inicio": 4.7,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up.",
+   "inicio": 4.98,
+   "dur": 0.26
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.806,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 5.986,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.326,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 6.546,
+   "dur": 0.24
+  },
+  {
+   "palabra": "three",
+   "inicio": 6.786,
+   "dur": 0.28
+  },
+  {
+   "palabra": "days",
+   "inicio": 7.066,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 7.366,
+   "dur": 0.46
+  },
+  {
+   "palabra": "nothing.",
+   "inicio": 7.826,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 9.02,
+   "dur": 0.3
+  },
+  {
+   "palabra": "So",
+   "inicio": 10.171,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 10.371,
+   "dur": 0.26
+  },
+  {
+   "palabra": "happened",
+   "inicio": 10.631,
+   "dur": 0.26
+  },
+  {
+   "palabra": "next?",
+   "inicio": 10.891,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.008,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fishermen",
+   "inicio": 12.128,
+   "dur": 0.34
+  },
+  {
+   "palabra": "took",
+   "inicio": 12.468,
+   "dur": 0.36
+  },
+  {
+   "palabra": "him",
+   "inicio": 12.828,
+   "dur": 0.14
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.968,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.088,
+   "dur": 0.1
+  },
+  {
+   "palabra": "city",
+   "inicio": 13.188,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.448,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Belém,",
+   "inicio": 13.628,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.148,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Brazil,",
+   "inicio": 14.308,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.128,
+   "dur": 0.1
+  },
+  {
+   "palabra": "he",
+   "inicio": 15.228,
+   "dur": 0.2
+  },
+  {
+   "palabra": "was",
+   "inicio": 15.428,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sent",
+   "inicio": 15.608,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.828,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.008,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hospital",
+   "inicio": 16.108,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.468,
+   "dur": 0.26
+  },
+  {
+   "palabra": "recover.",
+   "inicio": 16.728,
+   "dur": 0.3
+  },
+  {
+   "palabra": "King",
+   "inicio": 17.799,
+   "dur": 0.24
+  },
+  {
+   "palabra": "George",
+   "inicio": 18.039,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.319,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sixth",
+   "inicio": 18.539,
+   "dur": 0.24
+  },
+  {
+   "palabra": "awarded",
+   "inicio": 18.779,
+   "dur": 0.44
+  },
+  {
+   "palabra": "him",
+   "inicio": 19.219,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.459,
+   "dur": 0.12
+  },
+  {
+   "palabra": "British",
+   "inicio": 19.579,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Empire",
+   "inicio": 19.799,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Medal.",
+   "inicio": 20.179,
+   "dur": 0.34
+  },
+  {
+   "palabra": "When",
+   "inicio": 21.182,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 21.342,
+   "dur": 0.14
+  },
+  {
+   "palabra": "heard",
+   "inicio": 21.482,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 21.702,
+   "dur": 0.12
+  },
+  {
+   "palabra": "had",
+   "inicio": 21.822,
+   "dur": 0.12
+  },
+  {
+   "palabra": "set",
+   "inicio": 21.942,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.162,
+   "dur": 0.12
+  },
+  {
+   "palabra": "record,",
+   "inicio": 22.282,
+   "dur": 0.3
+  },
+  {
+   "palabra": "he",
+   "inicio": 22.822,
+   "dur": 0.08
+  },
+  {
+   "palabra": "said",
+   "inicio": 22.902,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 23.082,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hoped",
+   "inicio": 23.222,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 23.402,
+   "dur": 0.32
+  },
+  {
+   "palabra": "one",
+   "inicio": 23.722,
+   "dur": 0.14
+  },
+  {
+   "palabra": "would",
+   "inicio": 23.862,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ever",
+   "inicio": 23.982,
+   "dur": 0.26
+  },
+  {
+   "palabra": "have",
+   "inicio": 24.242,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 24.462,
+   "dur": 0.16
+  },
+  {
+   "palabra": "break",
+   "inicio": 24.622,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it.",
+   "inicio": 24.842,
+   "dur": 0.2
+  },
+  {
+   "palabra": "He",
+   "inicio": 25.523,
+   "dur": 0.16
+  },
+  {
+   "palabra": "later",
+   "inicio": 25.683,
+   "dur": 0.28
+  },
+  {
+   "palabra": "moved",
+   "inicio": 25.963,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 26.283,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 26.503,
+   "dur": 0.1
+  },
+  {
+   "palabra": "United",
+   "inicio": 26.603,
+   "dur": 0.24
+  },
+  {
+   "palabra": "States,",
+   "inicio": 26.843,
+   "dur": 0.48
+  },
+  {
+   "palabra": "became",
+   "inicio": 27.423,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 27.663,
+   "dur": 0.16
+  },
+  {
+   "palabra": "citizen,",
+   "inicio": 27.823,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 28.523,
+   "dur": 0.06
+  },
+  {
+   "palabra": "lived",
+   "inicio": 28.583,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 28.823,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 29.003,
+   "dur": 0.1
+  },
+  {
+   "palabra": "age",
+   "inicio": 29.103,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 29.343,
+   "dur": 0.14
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 29.483,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 29.803,
+   "dur": 0.38
+  }
+ ]
+}
