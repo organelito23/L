@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A tardigrade. Half a millimeter long. Let's see who does better. First, the diver. Michael Packard was fifty six years old, and a commercial lobster diver. He worked off the tip of Cape Cod, near the town of Provincetown. Every day, he dove to the bottom with a tank on his back, and caught lobsters by hand. A crewmate stayed up on the boat, watching his bubbles.",
+ "lineas": [
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.115
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 1.565,
+   "dur": 1.337
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 3.352,
+   "dur": 1.314
+  },
+  {
+   "texto": "First, the diver.",
+   "parrafo": 1,
+   "t0": 5.116,
+   "dur": 1.267
+  },
+  {
+   "texto": "Michael Packard was fifty six years old, and a commercial lobster diver.",
+   "parrafo": 1,
+   "t0": 6.833,
+   "dur": 4.432
+  },
+  {
+   "texto": "He worked off the tip of Cape Cod, near the town of Provincetown.",
+   "parrafo": 1,
+   "t0": 11.715,
+   "dur": 3.949
+  },
+  {
+   "texto": "Every day, he dove to the bottom with a tank on his back, and caught lobsters by hand.",
+   "parrafo": 1,
+   "t0": 16.114,
+   "dur": 5.262
+  },
+  {
+   "texto": "A crewmate stayed up on the boat, watching his bubbles.",
+   "parrafo": 1,
+   "t0": 21.826,
+   "dur": 2.806
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 0.16,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Half",
+   "inicio": 1.565,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.825,
+   "dur": 0.16
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 1.985,
+   "dur": 0.26
+  },
+  {
+   "palabra": "long.",
+   "inicio": 2.245,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 3.352,
+   "dur": 0.34
+  },
+  {
+   "palabra": "see",
+   "inicio": 3.692,
+   "dur": 0.14
+  },
+  {
+   "palabra": "who",
+   "inicio": 3.832,
+   "dur": 0.14
+  },
+  {
+   "palabra": "does",
+   "inicio": 3.972,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 4.192,
+   "dur": 0.24
+  },
+  {
+   "palabra": "First,",
+   "inicio": 5.116,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.756,
+   "dur": 0.1
+  },
+  {
+   "palabra": "diver.",
+   "inicio": 5.856,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Michael",
+   "inicio": 6.833,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Packard",
+   "inicio": 7.153,
+   "dur": 0.54
+  },
+  {
+   "palabra": "was",
+   "inicio": 7.693,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 7.893,
+   "dur": 0.34
+  },
+  {
+   "palabra": "six",
+   "inicio": 8.233,
+   "dur": 0.36
+  },
+  {
+   "palabra": "years",
+   "inicio": 8.593,
+   "dur": 0.2
+  },
+  {
+   "palabra": "old,",
+   "inicio": 8.793,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.313,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.673,
+   "dur": 0.22
+  },
+  {
+   "palabra": "commercial",
+   "inicio": 9.893,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lobster",
+   "inicio": 10.233,
+   "dur": 0.42
+  },
+  {
+   "palabra": "diver.",
+   "inicio": 10.653,
+   "dur": 0.38
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.715,
+   "dur": 0.16
+  },
+  {
+   "palabra": "worked",
+   "inicio": 11.875,
+   "dur": 0.28
+  },
+  {
+   "palabra": "off",
+   "inicio": 12.155,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.375,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tip",
+   "inicio": 12.555,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.775,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cape",
+   "inicio": 12.915,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Cod,",
+   "inicio": 13.135,
+   "dur": 0.5
+  },
+  {
+   "palabra": "near",
+   "inicio": 13.855,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.075,
+   "dur": 0.18
+  },
+  {
+   "palabra": "town",
+   "inicio": 14.255,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.535,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Provincetown.",
+   "inicio": 14.675,
+   "dur": 0.78
+  },
+  {
+   "palabra": "Every",
+   "inicio": 16.114,
+   "dur": 0.34
+  },
+  {
+   "palabra": "day,",
+   "inicio": 16.454,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 16.834,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dove",
+   "inicio": 17.014,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.294,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.514,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bottom",
+   "inicio": 17.614,
+   "dur": 0.28
+  },
+  {
+   "palabra": "with",
+   "inicio": 17.894,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.094,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tank",
+   "inicio": 18.234,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 18.474,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 18.674,
+   "dur": 0.16
+  },
+  {
+   "palabra": "back,",
+   "inicio": 18.834,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.294,
+   "dur": 0.24
+  },
+  {
+   "palabra": "caught",
+   "inicio": 19.534,
+   "dur": 0.28
+  },
+  {
+   "palabra": "lobsters",
+   "inicio": 19.814,
+   "dur": 0.74
+  },
+  {
+   "palabra": "by",
+   "inicio": 20.554,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hand.",
+   "inicio": 20.814,
+   "dur": 0.34
+  },
+  {
+   "palabra": "A",
+   "inicio": 21.826,
+   "dur": 0.12
+  },
+  {
+   "palabra": "crewmate",
+   "inicio": 21.946,
+   "dur": 0.44
+  },
+  {
+   "palabra": "stayed",
+   "inicio": 22.386,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up",
+   "inicio": 22.606,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 22.806,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.966,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boat,",
+   "inicio": 23.086,
+   "dur": 0.22
+  },
+  {
+   "palabra": "watching",
+   "inicio": 23.466,
+   "dur": 0.34
+  },
+  {
+   "palabra": "his",
+   "inicio": 23.806,
+   "dur": 0.2
+  },
+  {
+   "palabra": "bubbles.",
+   "inicio": 24.006,
+   "dur": 0.26
+  }
+ ]
+}
