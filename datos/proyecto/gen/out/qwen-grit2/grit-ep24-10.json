@@ -1,0 +1,177 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For me? I don't have a heart that can stop. No heart. No blood vessels. Nothing to switch off. Green. Stage three. The fire.",
+ "lineas": [
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.677
+  },
+  {
+   "texto": "I don't have a heart that can stop.",
+   "parrafo": 0,
+   "t0": 1.177,
+   "dur": 1.687
+  },
+  {
+   "texto": "No heart.",
+   "parrafo": 0,
+   "t0": 3.314,
+   "dur": 0.852
+  },
+  {
+   "texto": "No blood vessels.",
+   "parrafo": 0,
+   "t0": 4.616,
+   "dur": 1.337
+  },
+  {
+   "texto": "Nothing to switch off.",
+   "parrafo": 0,
+   "t0": 6.403,
+   "dur": 1.248
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 8.101,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 9.253,
+   "dur": 0.932
+  },
+  {
+   "texto": "The fire.",
+   "parrafo": 1,
+   "t0": 10.635,
+   "dur": 0.708
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 0.2,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I",
+   "inicio": 1.177,
+   "dur": 0.14
+  },
+  {
+   "palabra": "don't",
+   "inicio": 1.317,
+   "dur": 0.28
+  },
+  {
+   "palabra": "have",
+   "inicio": 1.597,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.737,
+   "dur": 0.1
+  },
+  {
+   "palabra": "heart",
+   "inicio": 1.837,
+   "dur": 0.2
+  },
+  {
+   "palabra": "that",
+   "inicio": 2.037,
+   "dur": 0.18
+  },
+  {
+   "palabra": "can",
+   "inicio": 2.217,
+   "dur": 0.18
+  },
+  {
+   "palabra": "stop.",
+   "inicio": 2.397,
+   "dur": 0.26
+  },
+  {
+   "palabra": "No",
+   "inicio": 3.314,
+   "dur": 0.3
+  },
+  {
+   "palabra": "heart.",
+   "inicio": 3.614,
+   "dur": 0.26
+  },
+  {
+   "palabra": "No",
+   "inicio": 4.616,
+   "dur": 0.28
+  },
+  {
+   "palabra": "blood",
+   "inicio": 4.896,
+   "dur": 0.28
+  },
+  {
+   "palabra": "vessels.",
+   "inicio": 5.176,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Nothing",
+   "inicio": 6.403,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.743,
+   "dur": 0.28
+  },
+  {
+   "palabra": "switch",
+   "inicio": 7.023,
+   "dur": 0.16
+  },
+  {
+   "palabra": "off.",
+   "inicio": 7.183,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 8.101,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 9.253,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 9.593,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.635,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fire.",
+   "inicio": 10.775,
+   "dur": 0.3
+  }
+ ]
+}
