@@ -1,0 +1,232 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Here's the scoreboard. Green means you're fine. Yellow means you barely make it. Red means you don't. And next to you, me. A tardigrade. Smaller than a grain of sand. Let's see who does better.",
+ "lineas": [
+  {
+   "texto": "Here's the scoreboard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.304
+  },
+  {
+   "texto": "Green means you're fine.",
+   "parrafo": 0,
+   "t0": 1.754,
+   "dur": 1.591
+  },
+  {
+   "texto": "Yellow means you barely make it.",
+   "parrafo": 0,
+   "t0": 3.795,
+   "dur": 2.044
+  },
+  {
+   "texto": "Red means you don't.",
+   "parrafo": 0,
+   "t0": 6.289,
+   "dur": 1.652
+  },
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 8.391,
+   "dur": 1.785
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 10.626,
+   "dur": 1.025
+  },
+  {
+   "texto": "Smaller than a grain of sand.",
+   "parrafo": 0,
+   "t0": 12.101,
+   "dur": 1.81
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 14.362,
+   "dur": 1.314
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Here's",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 0.46,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Green",
+   "inicio": 1.754,
+   "dur": 0.26
+  },
+  {
+   "palabra": "means",
+   "inicio": 2.014,
+   "dur": 0.38
+  },
+  {
+   "palabra": "you're",
+   "inicio": 2.394,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 2.674,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Yellow",
+   "inicio": 3.795,
+   "dur": 0.28
+  },
+  {
+   "palabra": "means",
+   "inicio": 4.075,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 4.395,
+   "dur": 0.2
+  },
+  {
+   "palabra": "barely",
+   "inicio": 4.595,
+   "dur": 0.44
+  },
+  {
+   "palabra": "make",
+   "inicio": 5.035,
+   "dur": 0.4
+  },
+  {
+   "palabra": "it.",
+   "inicio": 5.435,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Red",
+   "inicio": 6.569,
+   "dur": 0.24
+  },
+  {
+   "palabra": "means",
+   "inicio": 6.809,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 7.129,
+   "dur": 0.24
+  },
+  {
+   "palabra": "don't.",
+   "inicio": 7.369,
+   "dur": 0.44
+  },
+  {
+   "palabra": "And",
+   "inicio": 8.391,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 8.571,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.831,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you,",
+   "inicio": 9.071,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me.",
+   "inicio": 9.551,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 10.626,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 10.786,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Smaller",
+   "inicio": 12.101,
+   "dur": 0.62
+  },
+  {
+   "palabra": "than",
+   "inicio": 12.721,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.861,
+   "dur": 0.1
+  },
+  {
+   "palabra": "grain",
+   "inicio": 12.961,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.161,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 13.301,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 14.362,
+   "dur": 0.34
+  },
+  {
+   "palabra": "see",
+   "inicio": 14.702,
+   "dur": 0.14
+  },
+  {
+   "palabra": "who",
+   "inicio": 14.842,
+   "dur": 0.14
+  },
+  {
+   "palabra": "does",
+   "inicio": 14.982,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 15.202,
+   "dur": 0.24
+  }
+ ]
+}
