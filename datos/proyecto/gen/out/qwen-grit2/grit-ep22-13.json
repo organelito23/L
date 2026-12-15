@@ -1,0 +1,277 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "But somehow, he wasn't badly hurt. Between sixty and eighty thousand people in Nagasaki died by the end of that year. For you, the second bomb is yellow. You're already injured. Surviving once is rare. Twice is almost impossible. For me? Same as before.",
+ "lineas": [
+  {
+   "texto": "But somehow, he wasn't badly hurt.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.477
+  },
+  {
+   "texto": "Between sixty and eighty thousand people in Nagasaki died by the end of that year.",
+   "parrafo": 0,
+   "t0": 2.927,
+   "dur": 4.463
+  },
+  {
+   "texto": "For you, the second bomb is yellow.",
+   "parrafo": 0,
+   "t0": 7.841,
+   "dur": 2.451
+  },
+  {
+   "texto": "You're already injured.",
+   "parrafo": 0,
+   "t0": 10.741,
+   "dur": 1.451
+  },
+  {
+   "texto": "Surviving once is rare.",
+   "parrafo": 0,
+   "t0": 12.642,
+   "dur": 1.698
+  },
+  {
+   "texto": "Twice is almost impossible.",
+   "parrafo": 0,
+   "t0": 14.791,
+   "dur": 2.057
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 17.298,
+   "dur": 0.677
+  },
+  {
+   "texto": "Same as before.",
+   "parrafo": 0,
+   "t0": 18.474,
+   "dur": 1.081
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "But",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "somehow,",
+   "inicio": 0.2,
+   "dur": 0.7
+  },
+  {
+   "palabra": "he",
+   "inicio": 1.12,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wasn't",
+   "inicio": 1.22,
+   "dur": 0.38
+  },
+  {
+   "palabra": "badly",
+   "inicio": 1.6,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hurt.",
+   "inicio": 1.9,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Between",
+   "inicio": 2.927,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 3.167,
+   "dur": 0.52
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.687,
+   "dur": 0.26
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 3.947,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 4.187,
+   "dur": 0.42
+  },
+  {
+   "palabra": "people",
+   "inicio": 4.607,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.947,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Nagasaki",
+   "inicio": 5.127,
+   "dur": 0.48
+  },
+  {
+   "palabra": "died",
+   "inicio": 5.607,
+   "dur": 0.38
+  },
+  {
+   "palabra": "by",
+   "inicio": 5.987,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.247,
+   "dur": 0.14
+  },
+  {
+   "palabra": "end",
+   "inicio": 6.387,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.627,
+   "dur": 0.12
+  },
+  {
+   "palabra": "that",
+   "inicio": 6.747,
+   "dur": 0.18
+  },
+  {
+   "palabra": "year.",
+   "inicio": 6.927,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.841,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.021,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.621,
+   "dur": 0.14
+  },
+  {
+   "palabra": "second",
+   "inicio": 8.761,
+   "dur": 0.3
+  },
+  {
+   "palabra": "bomb",
+   "inicio": 9.061,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.421,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 9.621,
+   "dur": 0.3
+  },
+  {
+   "palabra": "You're",
+   "inicio": 10.741,
+   "dur": 0.22
+  },
+  {
+   "palabra": "already",
+   "inicio": 10.961,
+   "dur": 0.48
+  },
+  {
+   "palabra": "injured.",
+   "inicio": 11.441,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Surviving",
+   "inicio": 12.642,
+   "dur": 0.6
+  },
+  {
+   "palabra": "once",
+   "inicio": 13.242,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 13.482,
+   "dur": 0.28
+  },
+  {
+   "palabra": "rare.",
+   "inicio": 13.762,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Twice",
+   "inicio": 14.791,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 15.051,
+   "dur": 0.4
+  },
+  {
+   "palabra": "almost",
+   "inicio": 15.451,
+   "dur": 0.38
+  },
+  {
+   "palabra": "impossible.",
+   "inicio": 15.831,
+   "dur": 0.68
+  },
+  {
+   "palabra": "For",
+   "inicio": 17.298,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 17.498,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Same",
+   "inicio": 18.474,
+   "dur": 0.28
+  },
+  {
+   "palabra": "as",
+   "inicio": 18.754,
+   "dur": 0.18
+  },
+  {
+   "palabra": "before.",
+   "inicio": 18.934,
+   "dur": 0.3
+  }
+ ]
+}
