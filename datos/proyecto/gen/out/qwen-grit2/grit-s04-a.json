@@ -1,0 +1,235 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Scientists left bacteria outside the space station. For three years. In two thousand fifteen, a team from Japan fixed dried clumps of bacteria to the outside of the International Space Station. No air. No shade. Just the Sun.",
+ "lineas": [
+  {
+   "texto": "Scientists left bacteria outside the space station.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.144
+  },
+  {
+   "texto": "For three years.",
+   "parrafo": 0,
+   "t0": 3.594,
+   "dur": 1.388
+  },
+  {
+   "texto": "In two thousand fifteen, a team from Japan fixed dried clumps of bacteria to the outside of the International Space Station.",
+   "parrafo": 1,
+   "t0": 5.432,
+   "dur": 6.99
+  },
+  {
+   "texto": "No air.",
+   "parrafo": 1,
+   "t0": 12.872,
+   "dur": 1.094
+  },
+  {
+   "texto": "No shade.",
+   "parrafo": 1,
+   "t0": 14.416,
+   "dur": 0.924
+  },
+  {
+   "texto": "Just the Sun.",
+   "parrafo": 1,
+   "t0": 15.79,
+   "dur": 0.991
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Scientists",
+   "inicio": 0.0,
+   "dur": 0.52
+  },
+  {
+   "palabra": "left",
+   "inicio": 0.52,
+   "dur": 0.42
+  },
+  {
+   "palabra": "bacteria",
+   "inicio": 0.94,
+   "dur": 0.54
+  },
+  {
+   "palabra": "outside",
+   "inicio": 1.48,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.94,
+   "dur": 0.3
+  },
+  {
+   "palabra": "space",
+   "inicio": 2.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "station.",
+   "inicio": 2.48,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.594,
+   "dur": 0.16
+  },
+  {
+   "palabra": "three",
+   "inicio": 3.754,
+   "dur": 0.42
+  },
+  {
+   "palabra": "years.",
+   "inicio": 4.174,
+   "dur": 0.4
+  },
+  {
+   "palabra": "In",
+   "inicio": 5.432,
+   "dur": 0.16
+  },
+  {
+   "palabra": "two",
+   "inicio": 5.623,
+   "dur": 0.284
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 5.938,
+   "dur": 0.284
+  },
+  {
+   "palabra": "fifteen,",
+   "inicio": 6.253,
+   "dur": 0.284
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.852,
+   "dur": 0.1
+  },
+  {
+   "palabra": "team",
+   "inicio": 6.952,
+   "dur": 0.26
+  },
+  {
+   "palabra": "from",
+   "inicio": 7.212,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Japan",
+   "inicio": 7.412,
+   "dur": 0.42
+  },
+  {
+   "palabra": "fixed",
+   "inicio": 7.832,
+   "dur": 0.36
+  },
+  {
+   "palabra": "dried",
+   "inicio": 8.192,
+   "dur": 0.34
+  },
+  {
+   "palabra": "clumps",
+   "inicio": 8.532,
+   "dur": 0.4
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.932,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bacteria",
+   "inicio": 9.072,
+   "dur": 0.54
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.612,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.932,
+   "dur": 0.14
+  },
+  {
+   "palabra": "outside",
+   "inicio": 10.072,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.392,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.692,
+   "dur": 0.1
+  },
+  {
+   "palabra": "International",
+   "inicio": 10.792,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Space",
+   "inicio": 11.212,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Station.",
+   "inicio": 11.632,
+   "dur": 0.52
+  },
+  {
+   "palabra": "No",
+   "inicio": 12.872,
+   "dur": 0.36
+  },
+  {
+   "palabra": "air.",
+   "inicio": 13.232,
+   "dur": 0.4
+  },
+  {
+   "palabra": "No",
+   "inicio": 14.416,
+   "dur": 0.28
+  },
+  {
+   "palabra": "shade.",
+   "inicio": 14.696,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Just",
+   "inicio": 15.79,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.07,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Sun.",
+   "inicio": 16.31,
+   "dur": 0.24
+  }
+ ]
+}
