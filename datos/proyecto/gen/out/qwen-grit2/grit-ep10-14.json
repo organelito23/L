@@ -1,0 +1,417 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Her heart had not beaten for two hours and thirty five minutes. Then, at a quarter past ten that night, it started beating again. Slowly, her body temperature climbed back to normal. For you, the warm up is yellow. Warming up too fast, or too late, would have killed her. For me? Even I need time. The tardigrade frozen for thirty years needed about two weeks before it could crawl and eat.",
+ "lineas": [
+  {
+   "texto": "Her heart had not beaten for two hours and thirty five minutes.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.723
+  },
+  {
+   "texto": "Then, at a quarter past ten that night, it started beating again.",
+   "parrafo": 0,
+   "t0": 4.173,
+   "dur": 3.834
+  },
+  {
+   "texto": "Slowly, her body temperature climbed back to normal.",
+   "parrafo": 0,
+   "t0": 8.457,
+   "dur": 3.191
+  },
+  {
+   "texto": "For you, the warm up is yellow.",
+   "parrafo": 0,
+   "t0": 12.097,
+   "dur": 2.202
+  },
+  {
+   "texto": "Warming up too fast, or too late, would have killed her.",
+   "parrafo": 0,
+   "t0": 14.749,
+   "dur": 2.752
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 17.951,
+   "dur": 0.562
+  },
+  {
+   "texto": "Even I need time.",
+   "parrafo": 0,
+   "t0": 19.013,
+   "dur": 1.79
+  },
+  {
+   "texto": "The tardigrade frozen for thirty years needed about two weeks before it could crawl and eat.",
+   "parrafo": 0,
+   "t0": 21.253,
+   "dur": 4.77
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Her",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "heart",
+   "inicio": 0.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "had",
+   "inicio": 0.52,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not",
+   "inicio": 0.74,
+   "dur": 0.24
+  },
+  {
+   "palabra": "beaten",
+   "inicio": 0.98,
+   "dur": 0.4
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.38,
+   "dur": 0.26
+  },
+  {
+   "palabra": "two",
+   "inicio": 1.64,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hours",
+   "inicio": 1.92,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 2.58,
+   "dur": 0.22
+  },
+  {
+   "palabra": "five",
+   "inicio": 2.8,
+   "dur": 0.32
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 3.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Then,",
+   "inicio": 4.173,
+   "dur": 0.2
+  },
+  {
+   "palabra": "at",
+   "inicio": 4.533,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.633,
+   "dur": 0.08
+  },
+  {
+   "palabra": "quarter",
+   "inicio": 4.713,
+   "dur": 0.22
+  },
+  {
+   "palabra": "past",
+   "inicio": 4.933,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ten",
+   "inicio": 5.233,
+   "dur": 0.38
+  },
+  {
+   "palabra": "that",
+   "inicio": 5.613,
+   "dur": 0.24
+  },
+  {
+   "palabra": "night,",
+   "inicio": 5.853,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.333,
+   "dur": 0.1
+  },
+  {
+   "palabra": "started",
+   "inicio": 6.433,
+   "dur": 0.4
+  },
+  {
+   "palabra": "beating",
+   "inicio": 6.833,
+   "dur": 0.42
+  },
+  {
+   "palabra": "again.",
+   "inicio": 7.253,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Slowly,",
+   "inicio": 8.457,
+   "dur": 0.58
+  },
+  {
+   "palabra": "her",
+   "inicio": 9.277,
+   "dur": 0.12
+  },
+  {
+   "palabra": "body",
+   "inicio": 9.397,
+   "dur": 0.28
+  },
+  {
+   "palabra": "temperature",
+   "inicio": 9.677,
+   "dur": 0.48
+  },
+  {
+   "palabra": "climbed",
+   "inicio": 10.157,
+   "dur": 0.38
+  },
+  {
+   "palabra": "back",
+   "inicio": 10.537,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.877,
+   "dur": 0.2
+  },
+  {
+   "palabra": "normal.",
+   "inicio": 11.077,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 12.097,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 12.277,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.857,
+   "dur": 0.14
+  },
+  {
+   "palabra": "warm",
+   "inicio": 12.997,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 13.257,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 13.497,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 13.677,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Warming",
+   "inicio": 14.749,
+   "dur": 0.34
+  },
+  {
+   "palabra": "up",
+   "inicio": 15.089,
+   "dur": 0.16
+  },
+  {
+   "palabra": "too",
+   "inicio": 15.249,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fast,",
+   "inicio": 15.429,
+   "dur": 0.34
+  },
+  {
+   "palabra": "or",
+   "inicio": 15.949,
+   "dur": 0.08
+  },
+  {
+   "palabra": "too",
+   "inicio": 16.029,
+   "dur": 0.22
+  },
+  {
+   "palabra": "late,",
+   "inicio": 16.249,
+   "dur": 0.26
+  },
+  {
+   "palabra": "would",
+   "inicio": 16.569,
+   "dur": 0.14
+  },
+  {
+   "palabra": "have",
+   "inicio": 16.709,
+   "dur": 0.08
+  },
+  {
+   "palabra": "killed",
+   "inicio": 16.789,
+   "dur": 0.28
+  },
+  {
+   "palabra": "her.",
+   "inicio": 17.069,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 17.951,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 18.111,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Even",
+   "inicio": 19.013,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I",
+   "inicio": 19.293,
+   "dur": 0.44
+  },
+  {
+   "palabra": "need",
+   "inicio": 19.733,
+   "dur": 0.26
+  },
+  {
+   "palabra": "time.",
+   "inicio": 19.993,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 21.253,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tardigrade",
+   "inicio": 21.373,
+   "dur": 0.54
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 21.913,
+   "dur": 0.54
+  },
+  {
+   "palabra": "for",
+   "inicio": 22.453,
+   "dur": 0.26
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 22.713,
+   "dur": 0.32
+  },
+  {
+   "palabra": "years",
+   "inicio": 23.033,
+   "dur": 0.28
+  },
+  {
+   "palabra": "needed",
+   "inicio": 23.313,
+   "dur": 0.34
+  },
+  {
+   "palabra": "about",
+   "inicio": 23.653,
+   "dur": 0.24
+  },
+  {
+   "palabra": "two",
+   "inicio": 23.893,
+   "dur": 0.3
+  },
+  {
+   "palabra": "weeks",
+   "inicio": 24.193,
+   "dur": 0.24
+  },
+  {
+   "palabra": "before",
+   "inicio": 24.433,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it",
+   "inicio": 24.733,
+   "dur": 0.18
+  },
+  {
+   "palabra": "could",
+   "inicio": 24.913,
+   "dur": 0.12
+  },
+  {
+   "palabra": "crawl",
+   "inicio": 25.033,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 25.353,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eat.",
+   "inicio": 25.553,
+   "dur": 0.24
+  }
+ ]
+}
