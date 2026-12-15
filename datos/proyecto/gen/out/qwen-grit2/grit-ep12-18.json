@@ -1,0 +1,322 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A helicopter can't see something smaller than a grain of sand. Nobody is ever finding me. Then again, I'm still in the ocean. So I'm fine. Yellow. So what happened next? John was flown to a hospital and treated for hypothermia, dehydration, and sunburn. Two weeks later, he was back on the boat.",
+ "lineas": [
+  {
+   "texto": "A helicopter can't see something smaller than a grain of sand.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.361
+  },
+  {
+   "texto": "Nobody is ever finding me.",
+   "parrafo": 0,
+   "t0": 3.811,
+   "dur": 2.1
+  },
+  {
+   "texto": "Then again, I'm still in the ocean.",
+   "parrafo": 0,
+   "t0": 6.361,
+   "dur": 2.381
+  },
+  {
+   "texto": "So I'm fine.",
+   "parrafo": 0,
+   "t0": 9.192,
+   "dur": 0.892
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 10.534,
+   "dur": 0.807
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 11.792,
+   "dur": 1.337
+  },
+  {
+   "texto": "John was flown to a hospital and treated for hypothermia, dehydration, and sunburn.",
+   "parrafo": 1,
+   "t0": 13.629,
+   "dur": 5.324
+  },
+  {
+   "texto": "Two weeks later, he was back on the boat.",
+   "parrafo": 1,
+   "t0": 19.403,
+   "dur": 1.899
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "helicopter",
+   "inicio": 0.12,
+   "dur": 0.42
+  },
+  {
+   "palabra": "can't",
+   "inicio": 0.54,
+   "dur": 0.58
+  },
+  {
+   "palabra": "see",
+   "inicio": 1.12,
+   "dur": 0.1
+  },
+  {
+   "palabra": "something",
+   "inicio": 1.22,
+   "dur": 0.28
+  },
+  {
+   "palabra": "smaller",
+   "inicio": 1.5,
+   "dur": 0.48
+  },
+  {
+   "palabra": "than",
+   "inicio": 1.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.22,
+   "dur": 0.1
+  },
+  {
+   "palabra": "grain",
+   "inicio": 2.32,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.54,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 2.68,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 3.811,
+   "dur": 0.46
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.271,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ever",
+   "inicio": 4.631,
+   "dur": 0.32
+  },
+  {
+   "palabra": "finding",
+   "inicio": 4.951,
+   "dur": 0.42
+  },
+  {
+   "palabra": "me.",
+   "inicio": 5.371,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Then",
+   "inicio": 6.361,
+   "dur": 0.18
+  },
+  {
+   "palabra": "again,",
+   "inicio": 6.541,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 7.181,
+   "dur": 0.14
+  },
+  {
+   "palabra": "still",
+   "inicio": 7.321,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.661,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.981,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ocean.",
+   "inicio": 8.121,
+   "dur": 0.32
+  },
+  {
+   "palabra": "So",
+   "inicio": 9.192,
+   "dur": 0.22
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 9.412,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 9.592,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 10.534,
+   "dur": 0.4
+  },
+  {
+   "palabra": "So",
+   "inicio": 11.792,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 11.992,
+   "dur": 0.26
+  },
+  {
+   "palabra": "happened",
+   "inicio": 12.252,
+   "dur": 0.26
+  },
+  {
+   "palabra": "next?",
+   "inicio": 12.512,
+   "dur": 0.32
+  },
+  {
+   "palabra": "John",
+   "inicio": 13.629,
+   "dur": 0.22
+  },
+  {
+   "palabra": "was",
+   "inicio": 13.849,
+   "dur": 0.22
+  },
+  {
+   "palabra": "flown",
+   "inicio": 14.069,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.309,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.469,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hospital",
+   "inicio": 14.589,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.009,
+   "dur": 0.3
+  },
+  {
+   "palabra": "treated",
+   "inicio": 15.309,
+   "dur": 0.32
+  },
+  {
+   "palabra": "for",
+   "inicio": 15.629,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hypothermia,",
+   "inicio": 15.829,
+   "dur": 0.86
+  },
+  {
+   "palabra": "dehydration,",
+   "inicio": 16.909,
+   "dur": 0.86
+  },
+  {
+   "palabra": "and",
+   "inicio": 18.009,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sunburn.",
+   "inicio": 18.109,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Two",
+   "inicio": 19.403,
+   "dur": 0.2
+  },
+  {
+   "palabra": "weeks",
+   "inicio": 19.603,
+   "dur": 0.2
+  },
+  {
+   "palabra": "later,",
+   "inicio": 19.803,
+   "dur": 0.32
+  },
+  {
+   "palabra": "he",
+   "inicio": 20.303,
+   "dur": 0.08
+  },
+  {
+   "palabra": "was",
+   "inicio": 20.383,
+   "dur": 0.14
+  },
+  {
+   "palabra": "back",
+   "inicio": 20.523,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 20.743,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.883,
+   "dur": 0.1
+  },
+  {
+   "palabra": "boat.",
+   "inicio": 20.983,
+   "dur": 0.18
+  }
+ ]
+}
