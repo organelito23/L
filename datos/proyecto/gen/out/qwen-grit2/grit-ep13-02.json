@@ -1,0 +1,287 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "She wakes up the next morning. Alone. On the ground. Alive. Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if your plane broke apart, and you fell into the jungle?",
+ "lineas": [
+  {
+   "texto": "She wakes up the next morning.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.736
+  },
+  {
+   "texto": "Alone.",
+   "parrafo": 0,
+   "t0": 2.186,
+   "dur": 0.759
+  },
+  {
+   "texto": "On the ground.",
+   "parrafo": 0,
+   "t0": 3.395,
+   "dur": 0.892
+  },
+  {
+   "texto": "Alive.",
+   "parrafo": 0,
+   "t0": 4.736,
+   "dur": 0.804
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 5.99,
+   "dur": 0.576
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 7.017,
+   "dur": 0.54
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 1,
+   "t0": 8.006,
+   "dur": 4.896
+  },
+  {
+   "texto": "Today's question: what would happen if your plane broke apart, and you fell into the jungle?",
+   "parrafo": 1,
+   "t0": 13.352,
+   "dur": 4.542
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "She",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "wakes",
+   "inicio": 0.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 0.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.68,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.86,
+   "dur": 0.18
+  },
+  {
+   "palabra": "morning.",
+   "inicio": 1.04,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Alone.",
+   "inicio": 2.186,
+   "dur": 0.44
+  },
+  {
+   "palabra": "On",
+   "inicio": 3.395,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.575,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ground.",
+   "inicio": 3.694,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Alive.",
+   "inicio": 4.736,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 5.99,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 7.017,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 7.257,
+   "dur": 0.24
+  },
+  {
+   "palabra": "On",
+   "inicio": 8.006,
+   "dur": 0.2
+  },
+  {
+   "palabra": "this",
+   "inicio": 8.206,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 8.446,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 9.126,
+   "dur": 0.12
+  },
+  {
+   "palabra": "put",
+   "inicio": 9.246,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 9.426,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 9.546,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 9.706,
+   "dur": 0.64
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 10.346,
+   "dur": 0.78
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.426,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 11.606,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 11.906,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 12.066,
+   "dur": 0.16
+  },
+  {
+   "palabra": "make",
+   "inicio": 12.226,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 12.386,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 12.526,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 13.352,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 13.752,
+   "dur": 0.34
+  },
+  {
+   "palabra": "what",
+   "inicio": 14.472,
+   "dur": 0.3
+  },
+  {
+   "palabra": "would",
+   "inicio": 14.772,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happen",
+   "inicio": 14.912,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 15.232,
+   "dur": 0.2
+  },
+  {
+   "palabra": "your",
+   "inicio": 15.432,
+   "dur": 0.1
+  },
+  {
+   "palabra": "plane",
+   "inicio": 15.532,
+   "dur": 0.28
+  },
+  {
+   "palabra": "broke",
+   "inicio": 15.812,
+   "dur": 0.26
+  },
+  {
+   "palabra": "apart,",
+   "inicio": 16.072,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.612,
+   "dur": 0.06
+  },
+  {
+   "palabra": "you",
+   "inicio": 16.672,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fell",
+   "inicio": 16.792,
+   "dur": 0.22
+  },
+  {
+   "palabra": "into",
+   "inicio": 17.012,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.232,
+   "dur": 0.12
+  },
+  {
+   "palabra": "jungle?",
+   "inicio": 17.352,
+   "dur": 0.3
+  }
+ ]
+}
