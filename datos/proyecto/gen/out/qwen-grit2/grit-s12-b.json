@@ -1,0 +1,219 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "His partner is asleep. The boat is on autopilot. In seconds, its lights disappear. He doesn't panic. He pulls off his rubber boots, flips them upside down to trap air, and holds one under each arm.",
+ "lineas": [
+  {
+   "texto": "His partner is asleep.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.669
+  },
+  {
+   "texto": "The boat is on autopilot.",
+   "parrafo": 0,
+   "t0": 2.119,
+   "dur": 1.841
+  },
+  {
+   "texto": "In seconds, its lights disappear.",
+   "parrafo": 0,
+   "t0": 4.41,
+   "dur": 2.219
+  },
+  {
+   "texto": "He doesn't panic.",
+   "parrafo": 1,
+   "t0": 7.079,
+   "dur": 1.026
+  },
+  {
+   "texto": "He pulls off his rubber boots, flips them upside down to trap air, and holds one under each arm.",
+   "parrafo": 1,
+   "t0": 8.555,
+   "dur": 5.764
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "His",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "partner",
+   "inicio": 0.2,
+   "dur": 0.44
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.64,
+   "dur": 0.3
+  },
+  {
+   "palabra": "asleep.",
+   "inicio": 0.94,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.119,
+   "dur": 0.1
+  },
+  {
+   "palabra": "boat",
+   "inicio": 2.219,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.499,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 2.719,
+   "dur": 0.18
+  },
+  {
+   "palabra": "autopilot.",
+   "inicio": 2.899,
+   "dur": 0.78
+  },
+  {
+   "palabra": "In",
+   "inicio": 4.41,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seconds,",
+   "inicio": 4.59,
+   "dur": 0.44
+  },
+  {
+   "palabra": "its",
+   "inicio": 5.31,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lights",
+   "inicio": 5.43,
+   "dur": 0.32
+  },
+  {
+   "palabra": "disappear.",
+   "inicio": 5.75,
+   "dur": 0.48
+  },
+  {
+   "palabra": "He",
+   "inicio": 7.079,
+   "dur": 0.1
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 7.179,
+   "dur": 0.36
+  },
+  {
+   "palabra": "panic.",
+   "inicio": 7.539,
+   "dur": 0.24
+  },
+  {
+   "palabra": "He",
+   "inicio": 8.555,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 8.695,
+   "dur": 0.28
+  },
+  {
+   "palabra": "off",
+   "inicio": 8.975,
+   "dur": 0.22
+  },
+  {
+   "palabra": "his",
+   "inicio": 9.195,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rubber",
+   "inicio": 9.355,
+   "dur": 0.24
+  },
+  {
+   "palabra": "boots,",
+   "inicio": 9.595,
+   "dur": 0.42
+  },
+  {
+   "palabra": "flips",
+   "inicio": 10.355,
+   "dur": 0.18
+  },
+  {
+   "palabra": "them",
+   "inicio": 10.535,
+   "dur": 0.26
+  },
+  {
+   "palabra": "upside",
+   "inicio": 10.795,
+   "dur": 0.2
+  },
+  {
+   "palabra": "down",
+   "inicio": 10.995,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.395,
+   "dur": 0.12
+  },
+  {
+   "palabra": "trap",
+   "inicio": 11.515,
+   "dur": 0.28
+  },
+  {
+   "palabra": "air,",
+   "inicio": 11.795,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.515,
+   "dur": 0.06
+  },
+  {
+   "palabra": "holds",
+   "inicio": 12.575,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one",
+   "inicio": 12.875,
+   "dur": 0.3
+  },
+  {
+   "palabra": "under",
+   "inicio": 13.175,
+   "dur": 0.34
+  },
+  {
+   "palabra": "each",
+   "inicio": 13.515,
+   "dur": 0.22
+  },
+  {
+   "palabra": "arm.",
+   "inicio": 13.735,
+   "dur": 0.38
+  }
+ ]
+}
