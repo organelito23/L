@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "July, nineteen sixty. A seven year old boy is in a small fishing boat on the Niagara River. A couple of kilometers ahead, the river drops off the edge of the world. The motor hits something under the water. The propeller stops pushing. The boat starts to drift toward the falls. Minutes later, the boy goes over Horseshoe Falls. No barrel.",
+ "lineas": [
+  {
+   "texto": "July, nineteen sixty.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.501
+  },
+  {
+   "texto": "A seven year old boy is in a small fishing boat on the Niagara River.",
+   "parrafo": 0,
+   "t0": 1.951,
+   "dur": 4.404
+  },
+  {
+   "texto": "A couple of kilometers ahead, the river drops off the edge of the world.",
+   "parrafo": 0,
+   "t0": 6.805,
+   "dur": 3.748
+  },
+  {
+   "texto": "The motor hits something under the water.",
+   "parrafo": 0,
+   "t0": 11.004,
+   "dur": 2.021
+  },
+  {
+   "texto": "The propeller stops pushing.",
+   "parrafo": 0,
+   "t0": 13.475,
+   "dur": 1.492
+  },
+  {
+   "texto": "The boat starts to drift toward the falls.",
+   "parrafo": 0,
+   "t0": 15.417,
+   "dur": 2.289
+  },
+  {
+   "texto": "Minutes later, the boy goes over Horseshoe Falls.",
+   "parrafo": 0,
+   "t0": 18.156,
+   "dur": 2.871
+  },
+  {
+   "texto": "No barrel.",
+   "parrafo": 0,
+   "t0": 21.477,
+   "dur": 0.847
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "July,",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.52,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sixty.",
+   "inicio": 0.72,
+   "dur": 0.44
+  },
+  {
+   "palabra": "A",
+   "inicio": 1.951,
+   "dur": 0.14
+  },
+  {
+   "palabra": "seven",
+   "inicio": 2.091,
+   "dur": 0.34
+  },
+  {
+   "palabra": "year",
+   "inicio": 2.431,
+   "dur": 0.24
+  },
+  {
+   "palabra": "old",
+   "inicio": 2.671,
+   "dur": 0.2
+  },
+  {
+   "palabra": "boy",
+   "inicio": 2.871,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.231,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.551,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.651,
+   "dur": 0.1
+  },
+  {
+   "palabra": "small",
+   "inicio": 3.751,
+   "dur": 0.4
+  },
+  {
+   "palabra": "fishing",
+   "inicio": 4.151,
+   "dur": 0.38
+  },
+  {
+   "palabra": "boat",
+   "inicio": 4.531,
+   "dur": 0.34
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.871,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.111,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Niagara",
+   "inicio": 5.211,
+   "dur": 0.38
+  },
+  {
+   "palabra": "River.",
+   "inicio": 5.591,
+   "dur": 0.46
+  },
+  {
+   "palabra": "A",
+   "inicio": 6.805,
+   "dur": 0.16
+  },
+  {
+   "palabra": "couple",
+   "inicio": 6.965,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.165,
+   "dur": 0.18
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 7.345,
+   "dur": 0.42
+  },
+  {
+   "palabra": "ahead,",
+   "inicio": 7.765,
+   "dur": 0.48
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.445,
+   "dur": 0.06
+  },
+  {
+   "palabra": "river",
+   "inicio": 8.505,
+   "dur": 0.22
+  },
+  {
+   "palabra": "drops",
+   "inicio": 8.725,
+   "dur": 0.36
+  },
+  {
+   "palabra": "off",
+   "inicio": 9.085,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.365,
+   "dur": 0.18
+  },
+  {
+   "palabra": "edge",
+   "inicio": 9.545,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.785,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.925,
+   "dur": 0.1
+  },
+  {
+   "palabra": "world.",
+   "inicio": 10.025,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.004,
+   "dur": 0.12
+  },
+  {
+   "palabra": "motor",
+   "inicio": 11.124,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hits",
+   "inicio": 11.404,
+   "dur": 0.26
+  },
+  {
+   "palabra": "something",
+   "inicio": 11.664,
+   "dur": 0.32
+  },
+  {
+   "palabra": "under",
+   "inicio": 11.984,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.244,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water.",
+   "inicio": 12.404,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.475,
+   "dur": 0.1
+  },
+  {
+   "palabra": "propeller",
+   "inicio": 13.575,
+   "dur": 0.42
+  },
+  {
+   "palabra": "stops",
+   "inicio": 13.995,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pushing.",
+   "inicio": 14.295,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.417,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boat",
+   "inicio": 15.537,
+   "dur": 0.26
+  },
+  {
+   "palabra": "starts",
+   "inicio": 15.797,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.097,
+   "dur": 0.26
+  },
+  {
+   "palabra": "drift",
+   "inicio": 16.357,
+   "dur": 0.32
+  },
+  {
+   "palabra": "toward",
+   "inicio": 16.677,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.957,
+   "dur": 0.18
+  },
+  {
+   "palabra": "falls.",
+   "inicio": 17.137,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Minutes",
+   "inicio": 18.156,
+   "dur": 0.42
+  },
+  {
+   "palabra": "later,",
+   "inicio": 18.576,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.996,
+   "dur": 0.06
+  },
+  {
+   "palabra": "boy",
+   "inicio": 19.056,
+   "dur": 0.26
+  },
+  {
+   "palabra": "goes",
+   "inicio": 19.316,
+   "dur": 0.22
+  },
+  {
+   "palabra": "over",
+   "inicio": 19.536,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Horseshoe",
+   "inicio": 19.836,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Falls.",
+   "inicio": 20.356,
+   "dur": 0.3
+  },
+  {
+   "palabra": "No",
+   "inicio": 21.477,
+   "dur": 0.26
+  },
+  {
+   "palabra": "barrel.",
+   "inicio": 21.737,
+   "dur": 0.28
+  }
+ ]
+}
