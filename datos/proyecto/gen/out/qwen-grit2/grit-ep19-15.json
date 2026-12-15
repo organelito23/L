@@ -1,0 +1,257 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It was most likely a young whale, chasing fish. And this wasn't his first close call. Twenty years earlier, he survived a plane crash in Costa Rica. Let's look at the scoreboard. The dive. The gulp. The throat. The air.",
+ "lineas": [
+  {
+   "texto": "It was most likely a young whale, chasing fish.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.696
+  },
+  {
+   "texto": "And this wasn't his first close call.",
+   "parrafo": 0,
+   "t0": 3.146,
+   "dur": 2.216
+  },
+  {
+   "texto": "Twenty years earlier, he survived a plane crash in Costa Rica.",
+   "parrafo": 0,
+   "t0": 5.811,
+   "dur": 3.39
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 9.652,
+   "dur": 1.385
+  },
+  {
+   "texto": "The dive.",
+   "parrafo": 1,
+   "t0": 11.487,
+   "dur": 0.793
+  },
+  {
+   "texto": "The gulp.",
+   "parrafo": 1,
+   "t0": 12.73,
+   "dur": 0.482
+  },
+  {
+   "texto": "The throat.",
+   "parrafo": 1,
+   "t0": 13.662,
+   "dur": 0.773
+  },
+  {
+   "texto": "The air.",
+   "parrafo": 1,
+   "t0": 14.886,
+   "dur": 0.886
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.16,
+   "dur": 0.16
+  },
+  {
+   "palabra": "most",
+   "inicio": 0.32,
+   "dur": 0.22
+  },
+  {
+   "palabra": "likely",
+   "inicio": 0.54,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.88,
+   "dur": 0.24
+  },
+  {
+   "palabra": "young",
+   "inicio": 1.12,
+   "dur": 0.18
+  },
+  {
+   "palabra": "whale,",
+   "inicio": 1.3,
+   "dur": 0.3
+  },
+  {
+   "palabra": "chasing",
+   "inicio": 1.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fish.",
+   "inicio": 2.04,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.146,
+   "dur": 0.18
+  },
+  {
+   "palabra": "this",
+   "inicio": 3.326,
+   "dur": 0.24
+  },
+  {
+   "palabra": "wasn't",
+   "inicio": 3.566,
+   "dur": 0.4
+  },
+  {
+   "palabra": "his",
+   "inicio": 3.966,
+   "dur": 0.14
+  },
+  {
+   "palabra": "first",
+   "inicio": 4.106,
+   "dur": 0.3
+  },
+  {
+   "palabra": "close",
+   "inicio": 4.406,
+   "dur": 0.34
+  },
+  {
+   "palabra": "call.",
+   "inicio": 4.746,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Twenty",
+   "inicio": 5.811,
+   "dur": 0.26
+  },
+  {
+   "palabra": "years",
+   "inicio": 6.071,
+   "dur": 0.3
+  },
+  {
+   "palabra": "earlier,",
+   "inicio": 6.371,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 6.871,
+   "dur": 0.06
+  },
+  {
+   "palabra": "survived",
+   "inicio": 6.931,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.251,
+   "dur": 0.24
+  },
+  {
+   "palabra": "plane",
+   "inicio": 7.491,
+   "dur": 0.3
+  },
+  {
+   "palabra": "crash",
+   "inicio": 7.791,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.131,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Costa",
+   "inicio": 8.351,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Rica.",
+   "inicio": 8.611,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 9.652,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 9.932,
+   "dur": 0.14
+  },
+  {
+   "palabra": "at",
+   "inicio": 10.072,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.192,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 10.292,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.487,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dive.",
+   "inicio": 11.627,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.73,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gulp.",
+   "inicio": 12.87,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.662,
+   "dur": 0.12
+  },
+  {
+   "palabra": "throat.",
+   "inicio": 13.782,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.886,
+   "dur": 0.16
+  },
+  {
+   "palabra": "air.",
+   "inicio": 15.046,
+   "dur": 0.36
+  }
+ ]
+}
