@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Vesna fell more than ten kilometers. Higher than Mount Everest. Higher than anyone else has ever fallen and survived. She was pinned inside the wreck, probably by a food trolley, so she stayed with the piece of the plane she was in. For you, the fall is yellow. The falling isn't what gets you. It's the stopping. For me?",
+ "lineas": [
+  {
+   "texto": "Vesna fell more than ten kilometers.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.296
+  },
+  {
+   "texto": "Higher than Mount Everest.",
+   "parrafo": 0,
+   "t0": 2.747,
+   "dur": 1.739
+  },
+  {
+   "texto": "Higher than anyone else has ever fallen and survived.",
+   "parrafo": 0,
+   "t0": 4.935,
+   "dur": 3.113
+  },
+  {
+   "texto": "She was pinned inside the wreck, probably by a food trolley, so she stayed with the piece of the plane she was in.",
+   "parrafo": 0,
+   "t0": 8.498,
+   "dur": 5.975
+  },
+  {
+   "texto": "For you, the fall is yellow.",
+   "parrafo": 0,
+   "t0": 14.924,
+   "dur": 1.89
+  },
+  {
+   "texto": "The falling isn't what gets you.",
+   "parrafo": 0,
+   "t0": 17.264,
+   "dur": 2.048
+  },
+  {
+   "texto": "It's the stopping.",
+   "parrafo": 0,
+   "t0": 19.761,
+   "dur": 1.213
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 21.424,
+   "dur": 0.677
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Vesna",
+   "inicio": 0.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "fell",
+   "inicio": 0.42,
+   "dur": 0.26
+  },
+  {
+   "palabra": "more",
+   "inicio": 0.68,
+   "dur": 0.26
+  },
+  {
+   "palabra": "than",
+   "inicio": 0.94,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ten",
+   "inicio": 1.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "kilometers.",
+   "inicio": 1.42,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Higher",
+   "inicio": 2.746,
+   "dur": 0.28
+  },
+  {
+   "palabra": "than",
+   "inicio": 3.027,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Mount",
+   "inicio": 3.306,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Everest.",
+   "inicio": 3.506,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Higher",
+   "inicio": 4.935,
+   "dur": 0.3
+  },
+  {
+   "palabra": "than",
+   "inicio": 5.235,
+   "dur": 0.26
+  },
+  {
+   "palabra": "anyone",
+   "inicio": 5.495,
+   "dur": 0.46
+  },
+  {
+   "palabra": "else",
+   "inicio": 5.955,
+   "dur": 0.28
+  },
+  {
+   "palabra": "has",
+   "inicio": 6.235,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ever",
+   "inicio": 6.415,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fallen",
+   "inicio": 6.675,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.095,
+   "dur": 0.18
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 7.275,
+   "dur": 0.28
+  },
+  {
+   "palabra": "She",
+   "inicio": 8.498,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.738,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pinned",
+   "inicio": 8.958,
+   "dur": 0.22
+  },
+  {
+   "palabra": "inside",
+   "inicio": 9.178,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.558,
+   "dur": 0.2
+  },
+  {
+   "palabra": "wreck,",
+   "inicio": 9.758,
+   "dur": 0.26
+  },
+  {
+   "palabra": "probably",
+   "inicio": 10.238,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 10.558,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.898,
+   "dur": 0.1
+  },
+  {
+   "palabra": "food",
+   "inicio": 10.998,
+   "dur": 0.24
+  },
+  {
+   "palabra": "trolley,",
+   "inicio": 11.238,
+   "dur": 0.54
+  },
+  {
+   "palabra": "so",
+   "inicio": 11.958,
+   "dur": 0.18
+  },
+  {
+   "palabra": "she",
+   "inicio": 12.138,
+   "dur": 0.18
+  },
+  {
+   "palabra": "stayed",
+   "inicio": 12.318,
+   "dur": 0.3
+  },
+  {
+   "palabra": "with",
+   "inicio": 12.618,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.818,
+   "dur": 0.14
+  },
+  {
+   "palabra": "piece",
+   "inicio": 12.958,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.158,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.298,
+   "dur": 0.14
+  },
+  {
+   "palabra": "plane",
+   "inicio": 13.438,
+   "dur": 0.18
+  },
+  {
+   "palabra": "she",
+   "inicio": 13.618,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 13.858,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in.",
+   "inicio": 14.058,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 14.924,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 15.104,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.604,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fall",
+   "inicio": 15.704,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 15.964,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 16.124,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 17.264,
+   "dur": 0.12
+  },
+  {
+   "palabra": "falling",
+   "inicio": 17.384,
+   "dur": 0.4
+  },
+  {
+   "palabra": "isn't",
+   "inicio": 17.784,
+   "dur": 0.58
+  },
+  {
+   "palabra": "what",
+   "inicio": 18.364,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gets",
+   "inicio": 18.504,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you.",
+   "inicio": 18.784,
+   "dur": 0.3
+  },
+  {
+   "palabra": "It's",
+   "inicio": 19.761,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.021,
+   "dur": 0.16
+  },
+  {
+   "palabra": "stopping.",
+   "inicio": 20.181,
+   "dur": 0.5
+  },
+  {
+   "palabra": "For",
+   "inicio": 21.424,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 21.624,
+   "dur": 0.2
+  }
+ ]
+}
