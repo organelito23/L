@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "You can't stay up there for long. For you, the death zone is yellow. You can survive it, but only for a short time. For me? When there isn't enough oxygen, I can shut down and wait. Thin air doesn't scare me. Green. Stage two.",
+ "lineas": [
+  {
+   "texto": "You can't stay up there for long.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.848
+  },
+  {
+   "texto": "For you, the death zone is yellow.",
+   "parrafo": 0,
+   "t0": 2.298,
+   "dur": 2.239
+  },
+  {
+   "texto": "You can survive it, but only for a short time.",
+   "parrafo": 0,
+   "t0": 4.987,
+   "dur": 2.766
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 8.203,
+   "dur": 0.562
+  },
+  {
+   "texto": "When there isn't enough oxygen, I can shut down and wait.",
+   "parrafo": 0,
+   "t0": 9.264,
+   "dur": 3.247
+  },
+  {
+   "texto": "Thin air doesn't scare me.",
+   "parrafo": 0,
+   "t0": 12.962,
+   "dur": 1.435
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 14.846,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 16.025,
+   "dur": 0.795
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "You",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "can't",
+   "inicio": 0.16,
+   "dur": 0.34
+  },
+  {
+   "palabra": "stay",
+   "inicio": 0.5,
+   "dur": 0.14
+  },
+  {
+   "palabra": "up",
+   "inicio": 0.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "there",
+   "inicio": 0.84,
+   "dur": 0.18
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.02,
+   "dur": 0.2
+  },
+  {
+   "palabra": "long.",
+   "inicio": 1.22,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.298,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 2.478,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.058,
+   "dur": 0.14
+  },
+  {
+   "palabra": "death",
+   "inicio": 3.198,
+   "dur": 0.24
+  },
+  {
+   "palabra": "zone",
+   "inicio": 3.438,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.698,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 3.918,
+   "dur": 0.26
+  },
+  {
+   "palabra": "You",
+   "inicio": 4.987,
+   "dur": 0.16
+  },
+  {
+   "palabra": "can",
+   "inicio": 5.147,
+   "dur": 0.22
+  },
+  {
+   "palabra": "survive",
+   "inicio": 5.367,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it,",
+   "inicio": 5.707,
+   "dur": 0.36
+  },
+  {
+   "palabra": "but",
+   "inicio": 6.147,
+   "dur": 0.1
+  },
+  {
+   "palabra": "only",
+   "inicio": 6.247,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 6.587,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.827,
+   "dur": 0.12
+  },
+  {
+   "palabra": "short",
+   "inicio": 6.947,
+   "dur": 0.18
+  },
+  {
+   "palabra": "time.",
+   "inicio": 7.127,
+   "dur": 0.38
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.203,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 8.363,
+   "dur": 0.16
+  },
+  {
+   "palabra": "When",
+   "inicio": 9.264,
+   "dur": 0.18
+  },
+  {
+   "palabra": "there",
+   "inicio": 9.444,
+   "dur": 0.18
+  },
+  {
+   "palabra": "isn't",
+   "inicio": 9.624,
+   "dur": 0.44
+  },
+  {
+   "palabra": "enough",
+   "inicio": 10.064,
+   "dur": 0.2
+  },
+  {
+   "palabra": "oxygen,",
+   "inicio": 10.264,
+   "dur": 0.58
+  },
+  {
+   "palabra": "I",
+   "inicio": 11.144,
+   "dur": 0.12
+  },
+  {
+   "palabra": "can",
+   "inicio": 11.264,
+   "dur": 0.16
+  },
+  {
+   "palabra": "shut",
+   "inicio": 11.424,
+   "dur": 0.18
+  },
+  {
+   "palabra": "down",
+   "inicio": 11.604,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.864,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 12.024,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Thin",
+   "inicio": 12.962,
+   "dur": 0.22
+  },
+  {
+   "palabra": "air",
+   "inicio": 13.182,
+   "dur": 0.14
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 13.322,
+   "dur": 0.34
+  },
+  {
+   "palabra": "scare",
+   "inicio": 13.662,
+   "dur": 0.28
+  },
+  {
+   "palabra": "me.",
+   "inicio": 13.942,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 14.846,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 16.025,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 16.345,
+   "dur": 0.3
+  }
+ ]
+}
