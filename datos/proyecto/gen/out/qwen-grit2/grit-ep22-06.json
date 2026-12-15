@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Even at that distance, the heat burned him. His face, his arms, the whole left side of his upper body. For a while, he couldn't see at all. For you, the flash is yellow. Closer in, almost no one survived. Three kilometers out, it burns you, but you can live. For me? I'm not good with heat.",
+ "lineas": [
+  {
+   "texto": "Even at that distance, the heat burned him.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.022
+  },
+  {
+   "texto": "His face, his arms, the whole left side of his upper body.",
+   "parrafo": 0,
+   "t0": 3.472,
+   "dur": 3.757
+  },
+  {
+   "texto": "For a while, he couldn't see at all.",
+   "parrafo": 0,
+   "t0": 7.679,
+   "dur": 1.807
+  },
+  {
+   "texto": "For you, the flash is yellow.",
+   "parrafo": 0,
+   "t0": 9.936,
+   "dur": 2.215
+  },
+  {
+   "texto": "Closer in, almost no one survived.",
+   "parrafo": 0,
+   "t0": 12.601,
+   "dur": 2.794
+  },
+  {
+   "texto": "Three kilometers out, it burns you, but you can live.",
+   "parrafo": 0,
+   "t0": 15.845,
+   "dur": 3.108
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 19.404,
+   "dur": 0.677
+  },
+  {
+   "texto": "I'm not good with heat.",
+   "parrafo": 0,
+   "t0": 20.58,
+   "dur": 1.286
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Even",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.28,
+   "dur": 0.2
+  },
+  {
+   "palabra": "that",
+   "inicio": 0.48,
+   "dur": 0.18
+  },
+  {
+   "palabra": "distance,",
+   "inicio": 0.66,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.3,
+   "dur": 0.14
+  },
+  {
+   "palabra": "heat",
+   "inicio": 1.44,
+   "dur": 0.22
+  },
+  {
+   "palabra": "burned",
+   "inicio": 1.66,
+   "dur": 0.48
+  },
+  {
+   "palabra": "him.",
+   "inicio": 2.14,
+   "dur": 0.34
+  },
+  {
+   "palabra": "His",
+   "inicio": 3.472,
+   "dur": 0.18
+  },
+  {
+   "palabra": "face,",
+   "inicio": 3.652,
+   "dur": 0.36
+  },
+  {
+   "palabra": "his",
+   "inicio": 4.372,
+   "dur": 0.08
+  },
+  {
+   "palabra": "arms,",
+   "inicio": 4.452,
+   "dur": 0.44
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.072,
+   "dur": 0.08
+  },
+  {
+   "palabra": "whole",
+   "inicio": 5.152,
+   "dur": 0.2
+  },
+  {
+   "palabra": "left",
+   "inicio": 5.352,
+   "dur": 0.22
+  },
+  {
+   "palabra": "side",
+   "inicio": 5.572,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.852,
+   "dur": 0.12
+  },
+  {
+   "palabra": "his",
+   "inicio": 5.972,
+   "dur": 0.12
+  },
+  {
+   "palabra": "upper",
+   "inicio": 6.092,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body.",
+   "inicio": 6.312,
+   "dur": 0.42
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.679,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.879,
+   "dur": 0.16
+  },
+  {
+   "palabra": "while,",
+   "inicio": 8.039,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 8.339,
+   "dur": 0.12
+  },
+  {
+   "palabra": "couldn't",
+   "inicio": 8.459,
+   "dur": 0.38
+  },
+  {
+   "palabra": "see",
+   "inicio": 8.839,
+   "dur": 0.12
+  },
+  {
+   "palabra": "at",
+   "inicio": 8.959,
+   "dur": 0.12
+  },
+  {
+   "palabra": "all.",
+   "inicio": 9.079,
+   "dur": 0.2
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.936,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 10.136,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.816,
+   "dur": 0.1
+  },
+  {
+   "palabra": "flash",
+   "inicio": 10.916,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.236,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 11.496,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Closer",
+   "inicio": 12.601,
+   "dur": 0.46
+  },
+  {
+   "palabra": "in,",
+   "inicio": 13.061,
+   "dur": 0.28
+  },
+  {
+   "palabra": "almost",
+   "inicio": 13.661,
+   "dur": 0.34
+  },
+  {
+   "palabra": "no",
+   "inicio": 14.001,
+   "dur": 0.44
+  },
+  {
+   "palabra": "one",
+   "inicio": 14.441,
+   "dur": 0.18
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 14.621,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Three",
+   "inicio": 15.845,
+   "dur": 0.3
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 16.145,
+   "dur": 0.44
+  },
+  {
+   "palabra": "out,",
+   "inicio": 16.585,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it",
+   "inicio": 16.965,
+   "dur": 0.06
+  },
+  {
+   "palabra": "burns",
+   "inicio": 17.025,
+   "dur": 0.38
+  },
+  {
+   "palabra": "you,",
+   "inicio": 17.405,
+   "dur": 0.32
+  },
+  {
+   "palabra": "but",
+   "inicio": 17.805,
+   "dur": 0.1
+  },
+  {
+   "palabra": "you",
+   "inicio": 17.905,
+   "dur": 0.12
+  },
+  {
+   "palabra": "can",
+   "inicio": 18.025,
+   "dur": 0.18
+  },
+  {
+   "palabra": "live.",
+   "inicio": 18.205,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 19.404,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 19.604,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 20.58,
+   "dur": 0.24
+  },
+  {
+   "palabra": "not",
+   "inicio": 20.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "good",
+   "inicio": 20.96,
+   "dur": 0.2
+  },
+  {
+   "palabra": "with",
+   "inicio": 21.16,
+   "dur": 0.18
+  },
+  {
+   "palabra": "heat.",
+   "inicio": 21.34,
+   "dur": 0.28
+  }
+ ]
+}
