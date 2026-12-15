@@ -1,0 +1,447 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Down at camp, his team announces that he is dead. Back home in Australia, his family gets the news. The next morning, another team of climbers comes up the same ridge. And the dead man is sitting in the snow, waiting for them. Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you were left for dead on top of Mount Everest?",
+ "lineas": [
+  {
+   "texto": "Down at camp, his team announces that he is dead.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.861
+  },
+  {
+   "texto": "Back home in Australia, his family gets the news.",
+   "parrafo": 0,
+   "t0": 3.311,
+   "dur": 2.878
+  },
+  {
+   "texto": "The next morning, another team of climbers comes up the same ridge.",
+   "parrafo": 0,
+   "t0": 6.639,
+   "dur": 3.796
+  },
+  {
+   "texto": "And the dead man is sitting in the snow, waiting for them.",
+   "parrafo": 0,
+   "t0": 10.884,
+   "dur": 2.647
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 13.981,
+   "dur": 0.745
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 15.176,
+   "dur": 0.619
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 1,
+   "t0": 16.245,
+   "dur": 5.021
+  },
+  {
+   "texto": "Today's question: what would happen if you were left for dead on top of Mount Everest?",
+   "parrafo": 1,
+   "t0": 21.716,
+   "dur": 4.541
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Down",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.18,
+   "dur": 0.18
+  },
+  {
+   "palabra": "camp,",
+   "inicio": 0.36,
+   "dur": 0.28
+  },
+  {
+   "palabra": "his",
+   "inicio": 0.98,
+   "dur": 0.18
+  },
+  {
+   "palabra": "team",
+   "inicio": 1.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "announces",
+   "inicio": 1.42,
+   "dur": 0.52
+  },
+  {
+   "palabra": "that",
+   "inicio": 1.94,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he",
+   "inicio": 2.08,
+   "dur": 0.14
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dead.",
+   "inicio": 2.38,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Back",
+   "inicio": 3.311,
+   "dur": 0.18
+  },
+  {
+   "palabra": "home",
+   "inicio": 3.491,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.751,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Australia,",
+   "inicio": 3.871,
+   "dur": 0.5
+  },
+  {
+   "palabra": "his",
+   "inicio": 4.651,
+   "dur": 0.1
+  },
+  {
+   "palabra": "family",
+   "inicio": 4.751,
+   "dur": 0.36
+  },
+  {
+   "palabra": "gets",
+   "inicio": 5.111,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.371,
+   "dur": 0.22
+  },
+  {
+   "palabra": "news.",
+   "inicio": 5.591,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.639,
+   "dur": 0.12
+  },
+  {
+   "palabra": "next",
+   "inicio": 6.759,
+   "dur": 0.24
+  },
+  {
+   "palabra": "morning,",
+   "inicio": 6.999,
+   "dur": 0.44
+  },
+  {
+   "palabra": "another",
+   "inicio": 7.759,
+   "dur": 0.34
+  },
+  {
+   "palabra": "team",
+   "inicio": 8.099,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.439,
+   "dur": 0.12
+  },
+  {
+   "palabra": "climbers",
+   "inicio": 8.559,
+   "dur": 0.48
+  },
+  {
+   "palabra": "comes",
+   "inicio": 9.039,
+   "dur": 0.2
+  },
+  {
+   "palabra": "up",
+   "inicio": 9.239,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.439,
+   "dur": 0.14
+  },
+  {
+   "palabra": "same",
+   "inicio": 9.579,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ridge.",
+   "inicio": 9.859,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 10.884,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.044,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dead",
+   "inicio": 11.164,
+   "dur": 0.22
+  },
+  {
+   "palabra": "man",
+   "inicio": 11.384,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.604,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sitting",
+   "inicio": 11.764,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.984,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.164,
+   "dur": 0.12
+  },
+  {
+   "palabra": "snow,",
+   "inicio": 12.284,
+   "dur": 0.24
+  },
+  {
+   "palabra": "waiting",
+   "inicio": 12.664,
+   "dur": 0.2
+  },
+  {
+   "palabra": "for",
+   "inicio": 12.864,
+   "dur": 0.24
+  },
+  {
+   "palabra": "them.",
+   "inicio": 13.104,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 13.981,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 15.176,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 15.376,
+   "dur": 0.3
+  },
+  {
+   "palabra": "On",
+   "inicio": 16.245,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 16.465,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 16.705,
+   "dur": 0.44
+  },
+  {
+   "palabra": "we",
+   "inicio": 17.425,
+   "dur": 0.22
+  },
+  {
+   "palabra": "put",
+   "inicio": 17.645,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 17.905,
+   "dur": 0.14
+  },
+  {
+   "palabra": "into",
+   "inicio": 18.045,
+   "dur": 0.22
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 18.265,
+   "dur": 0.6
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 18.865,
+   "dur": 0.82
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.885,
+   "dur": 0.16
+  },
+  {
+   "palabra": "see",
+   "inicio": 20.045,
+   "dur": 0.2
+  },
+  {
+   "palabra": "if",
+   "inicio": 20.245,
+   "dur": 0.14
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 20.385,
+   "dur": 0.14
+  },
+  {
+   "palabra": "make",
+   "inicio": 20.525,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 20.705,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 20.825,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 21.716,
+   "dur": 0.42
+  },
+  {
+   "palabra": "question:",
+   "inicio": 22.136,
+   "dur": 0.36
+  },
+  {
+   "palabra": "what",
+   "inicio": 22.936,
+   "dur": 0.18
+  },
+  {
+   "palabra": "would",
+   "inicio": 23.116,
+   "dur": 0.16
+  },
+  {
+   "palabra": "happen",
+   "inicio": 23.276,
+   "dur": 0.28
+  },
+  {
+   "palabra": "if",
+   "inicio": 23.556,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 23.756,
+   "dur": 0.12
+  },
+  {
+   "palabra": "were",
+   "inicio": 23.876,
+   "dur": 0.1
+  },
+  {
+   "palabra": "left",
+   "inicio": 23.976,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 24.236,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dead",
+   "inicio": 24.416,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 24.676,
+   "dur": 0.26
+  },
+  {
+   "palabra": "top",
+   "inicio": 24.936,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 25.216,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Mount",
+   "inicio": 25.376,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Everest?",
+   "inicio": 25.576,
+   "dur": 0.34
+  }
+ ]
+}
