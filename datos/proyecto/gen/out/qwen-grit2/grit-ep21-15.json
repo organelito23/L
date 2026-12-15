@@ -1,0 +1,232 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "She lived in Belgrade, and died in two thousand sixteen, at the age of sixty six. Her record still stands. Let's look at the scoreboard. The blast. The air. The fall. The landing. The recovery.",
+ "lineas": [
+  {
+   "texto": "She lived in Belgrade, and died in two thousand sixteen, at the age of sixty six.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.295
+  },
+  {
+   "texto": "Her record still stands.",
+   "parrafo": 0,
+   "t0": 4.745,
+   "dur": 1.803
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 6.997,
+   "dur": 1.385
+  },
+  {
+   "texto": "The blast.",
+   "parrafo": 1,
+   "t0": 8.833,
+   "dur": 0.774
+  },
+  {
+   "texto": "The air.",
+   "parrafo": 1,
+   "t0": 10.057,
+   "dur": 0.886
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 1,
+   "t0": 11.393,
+   "dur": 0.885
+  },
+  {
+   "texto": "The landing.",
+   "parrafo": 1,
+   "t0": 12.728,
+   "dur": 0.979
+  },
+  {
+   "texto": "The recovery.",
+   "parrafo": 1,
+   "t0": 14.157,
+   "dur": 0.812
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "She",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lived",
+   "inicio": 0.22,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 0.48,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Belgrade,",
+   "inicio": 0.68,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.32,
+   "dur": 0.08
+  },
+  {
+   "palabra": "died",
+   "inicio": 1.4,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.64,
+   "dur": 0.16
+  },
+  {
+   "palabra": "two",
+   "inicio": 1.8,
+   "dur": 0.18
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 1.98,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sixteen,",
+   "inicio": 2.28,
+   "dur": 0.4
+  },
+  {
+   "palabra": "at",
+   "inicio": 2.94,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.04,
+   "dur": 0.1
+  },
+  {
+   "palabra": "age",
+   "inicio": 3.14,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.3,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 3.4,
+   "dur": 0.24
+  },
+  {
+   "palabra": "six.",
+   "inicio": 3.64,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Her",
+   "inicio": 4.744,
+   "dur": 0.18
+  },
+  {
+   "palabra": "record",
+   "inicio": 4.924,
+   "dur": 0.36
+  },
+  {
+   "palabra": "still",
+   "inicio": 5.284,
+   "dur": 0.4
+  },
+  {
+   "palabra": "stands.",
+   "inicio": 5.684,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 6.997,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 7.277,
+   "dur": 0.14
+  },
+  {
+   "palabra": "at",
+   "inicio": 7.417,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.537,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 7.637,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.833,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blast.",
+   "inicio": 8.973,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.057,
+   "dur": 0.16
+  },
+  {
+   "palabra": "air.",
+   "inicio": 10.217,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.393,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 11.553,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.728,
+   "dur": 0.14
+  },
+  {
+   "palabra": "landing.",
+   "inicio": 12.868,
+   "dur": 0.44
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.157,
+   "dur": 0.1
+  },
+  {
+   "palabra": "recovery.",
+   "inicio": 14.257,
+   "dur": 0.22
+  }
+ ]
+}
