@@ -1,0 +1,208 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Of the ninety two people on board, she was the only one who survived. And she still had to get out of the jungle. So how did she make it out? Watch the full video.",
+ "lineas": [
+  {
+   "texto": "Of the ninety two people on board, she was the only one who survived.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.131
+  },
+  {
+   "texto": "And she still had to get out of the jungle.",
+   "parrafo": 0,
+   "t0": 4.582,
+   "dur": 2.03
+  },
+  {
+   "texto": "So how did she make it out?",
+   "parrafo": 1,
+   "t0": 7.061,
+   "dur": 1.718
+  },
+  {
+   "texto": "Watch the full video.",
+   "parrafo": 1,
+   "t0": 9.279,
+   "dur": 1.472
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Of",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.2,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ninety",
+   "inicio": 0.34,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two",
+   "inicio": 0.66,
+   "dur": 0.32
+  },
+  {
+   "palabra": "people",
+   "inicio": 0.98,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 1.3,
+   "dur": 0.26
+  },
+  {
+   "palabra": "board,",
+   "inicio": 1.56,
+   "dur": 0.36
+  },
+  {
+   "palabra": "she",
+   "inicio": 2.22,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 2.34,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.48,
+   "dur": 0.18
+  },
+  {
+   "palabra": "only",
+   "inicio": 2.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one",
+   "inicio": 2.96,
+   "dur": 0.28
+  },
+  {
+   "palabra": "who",
+   "inicio": 3.24,
+   "dur": 0.14
+  },
+  {
+   "palabra": "survived.",
+   "inicio": 3.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 4.582,
+   "dur": 0.14
+  },
+  {
+   "palabra": "she",
+   "inicio": 4.722,
+   "dur": 0.16
+  },
+  {
+   "palabra": "still",
+   "inicio": 4.882,
+   "dur": 0.32
+  },
+  {
+   "palabra": "had",
+   "inicio": 5.202,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.402,
+   "dur": 0.1
+  },
+  {
+   "palabra": "get",
+   "inicio": 5.502,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out",
+   "inicio": 5.622,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.802,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.922,
+   "dur": 0.1
+  },
+  {
+   "palabra": "jungle.",
+   "inicio": 6.022,
+   "dur": 0.3
+  },
+  {
+   "palabra": "So",
+   "inicio": 7.061,
+   "dur": 0.24
+  },
+  {
+   "palabra": "how",
+   "inicio": 7.301,
+   "dur": 0.22
+  },
+  {
+   "palabra": "did",
+   "inicio": 7.521,
+   "dur": 0.14
+  },
+  {
+   "palabra": "she",
+   "inicio": 7.661,
+   "dur": 0.2
+  },
+  {
+   "palabra": "make",
+   "inicio": 7.861,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it",
+   "inicio": 8.101,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out?",
+   "inicio": 8.241,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Watch",
+   "inicio": 9.279,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.519,
+   "dur": 0.26
+  },
+  {
+   "palabra": "full",
+   "inicio": 9.779,
+   "dur": 0.24
+  },
+  {
+   "palabra": "video.",
+   "inicio": 10.019,
+   "dur": 0.38
+  }
+ ]
+}
