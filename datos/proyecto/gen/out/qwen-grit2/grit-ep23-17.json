@@ -1,0 +1,277 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The wind. The cold. The thin air. The landing. For you, one red, three yellows, and a green. For me, four greens, and a yellow. But here's the thing. That red only turned into a story because a few people refused to let go.",
+ "lineas": [
+  {
+   "texto": "The wind.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.617
+  },
+  {
+   "texto": "The cold.",
+   "parrafo": 0,
+   "t0": 1.067,
+   "dur": 0.722
+  },
+  {
+   "texto": "The thin air.",
+   "parrafo": 0,
+   "t0": 2.239,
+   "dur": 1.105
+  },
+  {
+   "texto": "The landing.",
+   "parrafo": 0,
+   "t0": 3.794,
+   "dur": 0.838
+  },
+  {
+   "texto": "For you, one red, three yellows, and a green.",
+   "parrafo": 0,
+   "t0": 5.082,
+   "dur": 3.262
+  },
+  {
+   "texto": "For me, four greens, and a yellow.",
+   "parrafo": 0,
+   "t0": 8.794,
+   "dur": 2.51
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 11.754,
+   "dur": 1.018
+  },
+  {
+   "texto": "That red only turned into a story because a few people refused to let go.",
+   "parrafo": 0,
+   "t0": 13.222,
+   "dur": 3.931
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wind.",
+   "inicio": 0.14,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.067,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 1.207,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.239,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thin",
+   "inicio": 2.359,
+   "dur": 0.32
+  },
+  {
+   "palabra": "air.",
+   "inicio": 2.679,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.794,
+   "dur": 0.14
+  },
+  {
+   "palabra": "landing.",
+   "inicio": 3.934,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.082,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 5.262,
+   "dur": 0.24
+  },
+  {
+   "palabra": "one",
+   "inicio": 5.922,
+   "dur": 0.26
+  },
+  {
+   "palabra": "red,",
+   "inicio": 6.182,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three",
+   "inicio": 6.742,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellows,",
+   "inicio": 6.962,
+   "dur": 0.6
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.602,
+   "dur": 0.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.682,
+   "dur": 0.08
+  },
+  {
+   "palabra": "green.",
+   "inicio": 7.762,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.794,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 8.974,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 9.534,
+   "dur": 0.24
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 9.774,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.294,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.574,
+   "dur": 0.12
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 10.694,
+   "dur": 0.26
+  },
+  {
+   "palabra": "But",
+   "inicio": 11.754,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 11.934,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.274,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 12.374,
+   "dur": 0.22
+  },
+  {
+   "palabra": "That",
+   "inicio": 13.222,
+   "dur": 0.2
+  },
+  {
+   "palabra": "red",
+   "inicio": 13.422,
+   "dur": 0.18
+  },
+  {
+   "palabra": "only",
+   "inicio": 13.602,
+   "dur": 0.28
+  },
+  {
+   "palabra": "turned",
+   "inicio": 13.882,
+   "dur": 0.26
+  },
+  {
+   "palabra": "into",
+   "inicio": 14.142,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.382,
+   "dur": 0.12
+  },
+  {
+   "palabra": "story",
+   "inicio": 14.502,
+   "dur": 0.36
+  },
+  {
+   "palabra": "because",
+   "inicio": 14.862,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.162,
+   "dur": 0.18
+  },
+  {
+   "palabra": "few",
+   "inicio": 15.342,
+   "dur": 0.16
+  },
+  {
+   "palabra": "people",
+   "inicio": 15.502,
+   "dur": 0.32
+  },
+  {
+   "palabra": "refused",
+   "inicio": 15.822,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.142,
+   "dur": 0.38
+  },
+  {
+   "palabra": "let",
+   "inicio": 16.522,
+   "dur": 0.14
+  },
+  {
+   "palabra": "go.",
+   "inicio": 16.662,
+   "dur": 0.24
+  }
+ ]
+}
