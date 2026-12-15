@@ -1,0 +1,232 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the jungle is yellow. Hurt and alone, but you know what to do. For me? The jungle is wet, warm, and covered in moss. That's my dream home. Green. Stage four. The river.",
+ "lineas": [
+  {
+   "texto": "For you, the jungle is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.131
+  },
+  {
+   "texto": "Hurt and alone, but you know what to do.",
+   "parrafo": 0,
+   "t0": 2.581,
+   "dur": 2.652
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 5.683,
+   "dur": 0.677
+  },
+  {
+   "texto": "The jungle is wet, warm, and covered in moss.",
+   "parrafo": 0,
+   "t0": 6.859,
+   "dur": 3.021
+  },
+  {
+   "texto": "That's my dream home.",
+   "parrafo": 0,
+   "t0": 10.331,
+   "dur": 1.238
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 12.019,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 13.17,
+   "dur": 0.869
+  },
+  {
+   "texto": "The river.",
+   "parrafo": 1,
+   "t0": 14.489,
+   "dur": 0.762
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.58,
+   "dur": 0.08
+  },
+  {
+   "palabra": "jungle",
+   "inicio": 0.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.96,
+   "dur": 0.3
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.26,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Hurt",
+   "inicio": 2.581,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.901,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alone,",
+   "inicio": 3.101,
+   "dur": 0.38
+  },
+  {
+   "palabra": "but",
+   "inicio": 4.041,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you",
+   "inicio": 4.201,
+   "dur": 0.2
+  },
+  {
+   "palabra": "know",
+   "inicio": 4.401,
+   "dur": 0.14
+  },
+  {
+   "palabra": "what",
+   "inicio": 4.541,
+   "dur": 0.16
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.701,
+   "dur": 0.12
+  },
+  {
+   "palabra": "do.",
+   "inicio": 4.821,
+   "dur": 0.18
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.683,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 5.883,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.859,
+   "dur": 0.14
+  },
+  {
+   "palabra": "jungle",
+   "inicio": 6.999,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 7.319,
+   "dur": 0.3
+  },
+  {
+   "palabra": "wet,",
+   "inicio": 7.619,
+   "dur": 0.32
+  },
+  {
+   "palabra": "warm,",
+   "inicio": 8.139,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.619,
+   "dur": 0.06
+  },
+  {
+   "palabra": "covered",
+   "inicio": 8.679,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.019,
+   "dur": 0.24
+  },
+  {
+   "palabra": "moss.",
+   "inicio": 9.259,
+   "dur": 0.3
+  },
+  {
+   "palabra": "That's",
+   "inicio": 10.331,
+   "dur": 0.28
+  },
+  {
+   "palabra": "my",
+   "inicio": 10.611,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dream",
+   "inicio": 10.751,
+   "dur": 0.24
+  },
+  {
+   "palabra": "home.",
+   "inicio": 10.991,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 12.019,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 13.17,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four.",
+   "inicio": 13.47,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.489,
+   "dur": 0.14
+  },
+  {
+   "palabra": "river.",
+   "inicio": 14.629,
+   "dur": 0.26
+  }
+ ]
+}
