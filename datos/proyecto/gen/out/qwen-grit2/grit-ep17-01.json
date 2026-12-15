@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "August, twenty ten. The Atacama Desert, in Chile. Thirty three men are working deep inside a gold and copper mine. Then the roof comes down. Tons of rock crash through the tunnel and seal it shut. The men are seven hundred meters underground. Five kilometers from the way out. They have a small room, a little food, and no way to call for help.",
+ "lineas": [
+  {
+   "texto": "August, twenty ten.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.554
+  },
+  {
+   "texto": "The Atacama Desert, in Chile.",
+   "parrafo": 0,
+   "t0": 2.004,
+   "dur": 2.369
+  },
+  {
+   "texto": "Thirty three men are working deep inside a gold and copper mine.",
+   "parrafo": 0,
+   "t0": 4.823,
+   "dur": 3.757
+  },
+  {
+   "texto": "Then the roof comes down.",
+   "parrafo": 0,
+   "t0": 9.03,
+   "dur": 1.581
+  },
+  {
+   "texto": "Tons of rock crash through the tunnel and seal it shut.",
+   "parrafo": 0,
+   "t0": 11.062,
+   "dur": 3.179
+  },
+  {
+   "texto": "The men are seven hundred meters underground.",
+   "parrafo": 0,
+   "t0": 14.691,
+   "dur": 2.907
+  },
+  {
+   "texto": "Five kilometers from the way out.",
+   "parrafo": 0,
+   "t0": 18.049,
+   "dur": 2.305
+  },
+  {
+   "texto": "They have a small room, a little food, and no way to call for help.",
+   "parrafo": 0,
+   "t0": 20.804,
+   "dur": 3.863
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "August,",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 0.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ten.",
+   "inicio": 0.84,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.004,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Atacama",
+   "inicio": 2.124,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Desert,",
+   "inicio": 2.784,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.444,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Chile.",
+   "inicio": 3.564,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Thirty",
+   "inicio": 4.823,
+   "dur": 0.28
+  },
+  {
+   "palabra": "three",
+   "inicio": 5.103,
+   "dur": 0.32
+  },
+  {
+   "palabra": "men",
+   "inicio": 5.423,
+   "dur": 0.28
+  },
+  {
+   "palabra": "are",
+   "inicio": 5.703,
+   "dur": 0.2
+  },
+  {
+   "palabra": "working",
+   "inicio": 5.903,
+   "dur": 0.26
+  },
+  {
+   "palabra": "deep",
+   "inicio": 6.163,
+   "dur": 0.42
+  },
+  {
+   "palabra": "inside",
+   "inicio": 6.583,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.003,
+   "dur": 0.18
+  },
+  {
+   "palabra": "gold",
+   "inicio": 7.183,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.483,
+   "dur": 0.18
+  },
+  {
+   "palabra": "copper",
+   "inicio": 7.663,
+   "dur": 0.28
+  },
+  {
+   "palabra": "mine.",
+   "inicio": 7.943,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Then",
+   "inicio": 9.03,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.23,
+   "dur": 0.16
+  },
+  {
+   "palabra": "roof",
+   "inicio": 9.39,
+   "dur": 0.28
+  },
+  {
+   "palabra": "comes",
+   "inicio": 9.67,
+   "dur": 0.34
+  },
+  {
+   "palabra": "down.",
+   "inicio": 10.01,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Tons",
+   "inicio": 11.062,
+   "dur": 0.48
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.542,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rock",
+   "inicio": 11.682,
+   "dur": 0.26
+  },
+  {
+   "palabra": "crash",
+   "inicio": 11.942,
+   "dur": 0.4
+  },
+  {
+   "palabra": "through",
+   "inicio": 12.342,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.682,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tunnel",
+   "inicio": 12.822,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.122,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seal",
+   "inicio": 13.302,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it",
+   "inicio": 13.602,
+   "dur": 0.14
+  },
+  {
+   "palabra": "shut.",
+   "inicio": 13.742,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.691,
+   "dur": 0.12
+  },
+  {
+   "palabra": "men",
+   "inicio": 14.811,
+   "dur": 0.36
+  },
+  {
+   "palabra": "are",
+   "inicio": 15.171,
+   "dur": 0.26
+  },
+  {
+   "palabra": "seven",
+   "inicio": 15.431,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 15.811,
+   "dur": 0.4
+  },
+  {
+   "palabra": "meters",
+   "inicio": 16.211,
+   "dur": 0.28
+  },
+  {
+   "palabra": "underground.",
+   "inicio": 16.491,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Five",
+   "inicio": 18.049,
+   "dur": 0.42
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 18.469,
+   "dur": 0.6
+  },
+  {
+   "palabra": "from",
+   "inicio": 19.069,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.409,
+   "dur": 0.12
+  },
+  {
+   "palabra": "way",
+   "inicio": 19.529,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out.",
+   "inicio": 19.749,
+   "dur": 0.32
+  },
+  {
+   "palabra": "They",
+   "inicio": 20.804,
+   "dur": 0.14
+  },
+  {
+   "palabra": "have",
+   "inicio": 20.944,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.164,
+   "dur": 0.1
+  },
+  {
+   "palabra": "small",
+   "inicio": 21.264,
+   "dur": 0.28
+  },
+  {
+   "palabra": "room,",
+   "inicio": 21.544,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.344,
+   "dur": 0.1
+  },
+  {
+   "palabra": "little",
+   "inicio": 22.444,
+   "dur": 0.18
+  },
+  {
+   "palabra": "food,",
+   "inicio": 22.624,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 23.404,
+   "dur": 0.08
+  },
+  {
+   "palabra": "no",
+   "inicio": 23.484,
+   "dur": 0.22
+  },
+  {
+   "palabra": "way",
+   "inicio": 23.704,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 23.884,
+   "dur": 0.1
+  },
+  {
+   "palabra": "call",
+   "inicio": 23.984,
+   "dur": 0.22
+  },
+  {
+   "palabra": "for",
+   "inicio": 24.204,
+   "dur": 0.18
+  },
+  {
+   "palabra": "help.",
+   "inicio": 24.384,
+   "dur": 0.18
+  }
+ ]
+}
