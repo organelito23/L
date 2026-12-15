@@ -1,0 +1,187 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Up there, the sunlight smashes DNA. The thin clumps mostly died. But in the thick clumps, the bacteria on the outside died, and their bodies became a shield for the ones inside.",
+ "lineas": [
+  {
+   "texto": "Up there, the sunlight smashes DNA.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.919
+  },
+  {
+   "texto": "The thin clumps mostly died.",
+   "parrafo": 0,
+   "t0": 3.369,
+   "dur": 1.699
+  },
+  {
+   "texto": "But in the thick clumps, the bacteria on the outside died, and their bodies became a shield for the ones inside.",
+   "parrafo": 1,
+   "t0": 5.518,
+   "dur": 6.611
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Up",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "there,",
+   "inicio": 0.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.86,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sunlight",
+   "inicio": 0.96,
+   "dur": 0.46
+  },
+  {
+   "palabra": "smashes",
+   "inicio": 1.42,
+   "dur": 0.7
+  },
+  {
+   "palabra": "DNA.",
+   "inicio": 2.12,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.369,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thin",
+   "inicio": 3.489,
+   "dur": 0.24
+  },
+  {
+   "palabra": "clumps",
+   "inicio": 3.729,
+   "dur": 0.48
+  },
+  {
+   "palabra": "mostly",
+   "inicio": 4.209,
+   "dur": 0.32
+  },
+  {
+   "palabra": "died.",
+   "inicio": 4.529,
+   "dur": 0.3
+  },
+  {
+   "palabra": "But",
+   "inicio": 5.518,
+   "dur": 0.06
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.518,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.518,
+   "dur": 0.06
+  },
+  {
+   "palabra": "thick",
+   "inicio": 5.518,
+   "dur": 0.06
+  },
+  {
+   "palabra": "clumps,",
+   "inicio": 5.518,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.518,
+   "dur": 0.36
+  },
+  {
+   "palabra": "bacteria",
+   "inicio": 5.878,
+   "dur": 1.48
+  },
+  {
+   "palabra": "on",
+   "inicio": 7.358,
+   "dur": 0.54
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.898,
+   "dur": 0.1
+  },
+  {
+   "palabra": "outside",
+   "inicio": 7.998,
+   "dur": 0.3
+  },
+  {
+   "palabra": "died,",
+   "inicio": 8.298,
+   "dur": 0.54
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.078,
+   "dur": 0.28
+  },
+  {
+   "palabra": "their",
+   "inicio": 9.358,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bodies",
+   "inicio": 9.498,
+   "dur": 0.48
+  },
+  {
+   "palabra": "became",
+   "inicio": 9.978,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.318,
+   "dur": 0.18
+  },
+  {
+   "palabra": "shield",
+   "inicio": 10.498,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 10.838,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.058,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ones",
+   "inicio": 11.158,
+   "dur": 0.18
+  },
+  {
+   "palabra": "inside.",
+   "inicio": 11.338,
+   "dur": 0.46
+  }
+ ]
+}
