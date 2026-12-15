@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So he used the canvas cover of his life jacket to catch rain. Every storm became a drink. For you, the thirst is yellow. Catch the rain, and you live. Miss it, and you don't. For me? I need a thin film of water to stay active. When it's gone, I dry up into a little ball and wait for rain.",
+ "lineas": [
+  {
+   "texto": "So he used the canvas cover of his life jacket to catch rain.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.413
+  },
+  {
+   "texto": "Every storm became a drink.",
+   "parrafo": 0,
+   "t0": 3.863,
+   "dur": 1.854
+  },
+  {
+   "texto": "For you, the thirst is yellow.",
+   "parrafo": 0,
+   "t0": 6.167,
+   "dur": 2.083
+  },
+  {
+   "texto": "Catch the rain, and you live.",
+   "parrafo": 0,
+   "t0": 8.7,
+   "dur": 2.154
+  },
+  {
+   "texto": "Miss it, and you don't.",
+   "parrafo": 0,
+   "t0": 11.304,
+   "dur": 1.808
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 13.563,
+   "dur": 0.708
+  },
+  {
+   "texto": "I need a thin film of water to stay active.",
+   "parrafo": 0,
+   "t0": 14.77,
+   "dur": 2.38
+  },
+  {
+   "texto": "When it's gone, I dry up into a little ball and wait for rain.",
+   "parrafo": 0,
+   "t0": 17.601,
+   "dur": 3.595
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 0.22,
+   "dur": 0.2
+  },
+  {
+   "palabra": "used",
+   "inicio": 0.42,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.68,
+   "dur": 0.16
+  },
+  {
+   "palabra": "canvas",
+   "inicio": 0.84,
+   "dur": 0.36
+  },
+  {
+   "palabra": "cover",
+   "inicio": 1.2,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.56,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 1.76,
+   "dur": 0.1
+  },
+  {
+   "palabra": "life",
+   "inicio": 1.86,
+   "dur": 0.24
+  },
+  {
+   "palabra": "jacket",
+   "inicio": 2.1,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.5,
+   "dur": 0.16
+  },
+  {
+   "palabra": "catch",
+   "inicio": 2.66,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rain.",
+   "inicio": 2.86,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Every",
+   "inicio": 3.863,
+   "dur": 0.34
+  },
+  {
+   "palabra": "storm",
+   "inicio": 4.203,
+   "dur": 0.42
+  },
+  {
+   "palabra": "became",
+   "inicio": 4.623,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.983,
+   "dur": 0.2
+  },
+  {
+   "palabra": "drink.",
+   "inicio": 5.183,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 6.167,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 6.347,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.927,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thirst",
+   "inicio": 7.087,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 7.367,
+   "dur": 0.24
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 7.607,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Catch",
+   "inicio": 8.7,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.92,
+   "dur": 0.26
+  },
+  {
+   "palabra": "rain,",
+   "inicio": 9.18,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.9,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you",
+   "inicio": 10.02,
+   "dur": 0.18
+  },
+  {
+   "palabra": "live.",
+   "inicio": 10.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Miss",
+   "inicio": 11.304,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it,",
+   "inicio": 11.584,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.084,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you",
+   "inicio": 12.204,
+   "dur": 0.14
+  },
+  {
+   "palabra": "don't.",
+   "inicio": 12.344,
+   "dur": 0.6
+  },
+  {
+   "palabra": "For",
+   "inicio": 13.563,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 13.743,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I",
+   "inicio": 14.77,
+   "dur": 0.16
+  },
+  {
+   "palabra": "need",
+   "inicio": 14.93,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.11,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thin",
+   "inicio": 15.27,
+   "dur": 0.2
+  },
+  {
+   "palabra": "film",
+   "inicio": 15.47,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.77,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water",
+   "inicio": 15.93,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.19,
+   "dur": 0.2
+  },
+  {
+   "palabra": "stay",
+   "inicio": 16.39,
+   "dur": 0.16
+  },
+  {
+   "palabra": "active.",
+   "inicio": 16.55,
+   "dur": 0.42
+  },
+  {
+   "palabra": "When",
+   "inicio": 17.601,
+   "dur": 0.14
+  },
+  {
+   "palabra": "it's",
+   "inicio": 17.741,
+   "dur": 0.22
+  },
+  {
+   "palabra": "gone,",
+   "inicio": 17.961,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I",
+   "inicio": 18.541,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dry",
+   "inicio": 18.621,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 18.881,
+   "dur": 0.24
+  },
+  {
+   "palabra": "into",
+   "inicio": 19.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.321,
+   "dur": 0.18
+  },
+  {
+   "palabra": "little",
+   "inicio": 19.501,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ball",
+   "inicio": 19.621,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.981,
+   "dur": 0.22
+  },
+  {
+   "palabra": "wait",
+   "inicio": 20.201,
+   "dur": 0.2
+  },
+  {
+   "palabra": "for",
+   "inicio": 20.401,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rain.",
+   "inicio": 20.581,
+   "dur": 0.32
+  }
+ ]
+}
