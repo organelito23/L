@@ -1,0 +1,367 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "His Sherpa guides pulled him, pushed him, and tried for hours to get him down. But he could barely move. Their own oxygen was running out, and their eyes were burning from the snow. For you, the confusion is red. Your own brain stops helping you. For me? To get confused, you need something to think with. I mostly think about moss.",
+ "lineas": [
+  {
+   "texto": "His Sherpa guides pulled him, pushed him, and tried for hours to get him down.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.586
+  },
+  {
+   "texto": "But he could barely move.",
+   "parrafo": 0,
+   "t0": 5.036,
+   "dur": 1.531
+  },
+  {
+   "texto": "Their own oxygen was running out, and their eyes were burning from the snow.",
+   "parrafo": 0,
+   "t0": 7.017,
+   "dur": 4.237
+  },
+  {
+   "texto": "For you, the confusion is red.",
+   "parrafo": 0,
+   "t0": 11.704,
+   "dur": 2.267
+  },
+  {
+   "texto": "Your own brain stops helping you.",
+   "parrafo": 0,
+   "t0": 14.421,
+   "dur": 2.054
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 16.926,
+   "dur": 0.708
+  },
+  {
+   "texto": "To get confused, you need something to think with.",
+   "parrafo": 0,
+   "t0": 18.133,
+   "dur": 2.438
+  },
+  {
+   "texto": "I mostly think about moss.",
+   "parrafo": 0,
+   "t0": 21.021,
+   "dur": 1.857
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "His",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Sherpa",
+   "inicio": 0.16,
+   "dur": 0.4
+  },
+  {
+   "palabra": "guides",
+   "inicio": 0.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 0.82,
+   "dur": 0.34
+  },
+  {
+   "palabra": "him,",
+   "inicio": 1.16,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pushed",
+   "inicio": 1.72,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him,",
+   "inicio": 2.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.46,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tried",
+   "inicio": 2.48,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.74,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hours",
+   "inicio": 2.94,
+   "dur": 0.52
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.46,
+   "dur": 0.3
+  },
+  {
+   "palabra": "get",
+   "inicio": 3.76,
+   "dur": 0.14
+  },
+  {
+   "palabra": "him",
+   "inicio": 3.9,
+   "dur": 0.12
+  },
+  {
+   "palabra": "down.",
+   "inicio": 4.02,
+   "dur": 0.28
+  },
+  {
+   "palabra": "But",
+   "inicio": 5.036,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 5.216,
+   "dur": 0.14
+  },
+  {
+   "palabra": "could",
+   "inicio": 5.356,
+   "dur": 0.18
+  },
+  {
+   "palabra": "barely",
+   "inicio": 5.536,
+   "dur": 0.42
+  },
+  {
+   "palabra": "move.",
+   "inicio": 5.956,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Their",
+   "inicio": 7.017,
+   "dur": 0.18
+  },
+  {
+   "palabra": "own",
+   "inicio": 7.197,
+   "dur": 0.28
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 7.477,
+   "dur": 0.52
+  },
+  {
+   "palabra": "was",
+   "inicio": 7.997,
+   "dur": 0.3
+  },
+  {
+   "palabra": "running",
+   "inicio": 8.297,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out,",
+   "inicio": 8.597,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.077,
+   "dur": 0.08
+  },
+  {
+   "palabra": "their",
+   "inicio": 9.157,
+   "dur": 0.14
+  },
+  {
+   "palabra": "eyes",
+   "inicio": 9.297,
+   "dur": 0.28
+  },
+  {
+   "palabra": "were",
+   "inicio": 9.577,
+   "dur": 0.22
+  },
+  {
+   "palabra": "burning",
+   "inicio": 9.797,
+   "dur": 0.44
+  },
+  {
+   "palabra": "from",
+   "inicio": 10.237,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.497,
+   "dur": 0.16
+  },
+  {
+   "palabra": "snow.",
+   "inicio": 10.657,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 11.704,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 11.924,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.624,
+   "dur": 0.1
+  },
+  {
+   "palabra": "confusion",
+   "inicio": 12.724,
+   "dur": 0.5
+  },
+  {
+   "palabra": "is",
+   "inicio": 13.224,
+   "dur": 0.26
+  },
+  {
+   "palabra": "red.",
+   "inicio": 13.484,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Your",
+   "inicio": 14.421,
+   "dur": 0.16
+  },
+  {
+   "palabra": "own",
+   "inicio": 14.581,
+   "dur": 0.34
+  },
+  {
+   "palabra": "brain",
+   "inicio": 14.921,
+   "dur": 0.32
+  },
+  {
+   "palabra": "stops",
+   "inicio": 15.241,
+   "dur": 0.32
+  },
+  {
+   "palabra": "helping",
+   "inicio": 15.561,
+   "dur": 0.42
+  },
+  {
+   "palabra": "you.",
+   "inicio": 15.981,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 16.926,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 17.106,
+   "dur": 0.26
+  },
+  {
+   "palabra": "To",
+   "inicio": 18.133,
+   "dur": 0.12
+  },
+  {
+   "palabra": "get",
+   "inicio": 18.253,
+   "dur": 0.16
+  },
+  {
+   "palabra": "confused,",
+   "inicio": 18.413,
+   "dur": 0.48
+  },
+  {
+   "palabra": "you",
+   "inicio": 19.153,
+   "dur": 0.14
+  },
+  {
+   "palabra": "need",
+   "inicio": 19.293,
+   "dur": 0.18
+  },
+  {
+   "palabra": "something",
+   "inicio": 19.473,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 19.773,
+   "dur": 0.22
+  },
+  {
+   "palabra": "think",
+   "inicio": 19.993,
+   "dur": 0.18
+  },
+  {
+   "palabra": "with.",
+   "inicio": 20.173,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I",
+   "inicio": 21.022,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mostly",
+   "inicio": 21.182,
+   "dur": 0.38
+  },
+  {
+   "palabra": "think",
+   "inicio": 21.562,
+   "dur": 0.4
+  },
+  {
+   "palabra": "about",
+   "inicio": 21.962,
+   "dur": 0.2
+  },
+  {
+   "palabra": "moss.",
+   "inicio": 22.162,
+   "dur": 0.34
+  }
+ ]
+}
