@@ -1,0 +1,367 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "January, nineteen seventy two. Ten kilometers above Czechoslovakia. A passenger jet is flying through clear, freezing sky. Then a bomb goes off in the baggage hold, and the plane breaks apart. Twenty eight people are on board. Only one of them is still alive when the pieces hit the ground. And she fell more than ten thousand meters to get there. Hi.",
+ "lineas": [
+  {
+   "texto": "January, nineteen seventy two.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.981
+  },
+  {
+   "texto": "Ten kilometers above Czechoslovakia.",
+   "parrafo": 0,
+   "t0": 2.431,
+   "dur": 2.163
+  },
+  {
+   "texto": "A passenger jet is flying through clear, freezing sky.",
+   "parrafo": 0,
+   "t0": 5.044,
+   "dur": 3.539
+  },
+  {
+   "texto": "Then a bomb goes off in the baggage hold, and the plane breaks apart.",
+   "parrafo": 0,
+   "t0": 9.033,
+   "dur": 3.209
+  },
+  {
+   "texto": "Twenty eight people are on board.",
+   "parrafo": 0,
+   "t0": 12.691,
+   "dur": 1.832
+  },
+  {
+   "texto": "Only one of them is still alive when the pieces hit the ground.",
+   "parrafo": 0,
+   "t0": 14.974,
+   "dur": 3.603
+  },
+  {
+   "texto": "And she fell more than ten thousand meters to get there.",
+   "parrafo": 0,
+   "t0": 19.027,
+   "dur": 3.15
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 22.627,
+   "dur": 0.576
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "January,",
+   "inicio": 0.0,
+   "dur": 0.44
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.68,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 0.86,
+   "dur": 0.46
+  },
+  {
+   "palabra": "two.",
+   "inicio": 1.32,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Ten",
+   "inicio": 2.431,
+   "dur": 0.22
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 2.651,
+   "dur": 0.44
+  },
+  {
+   "palabra": "above",
+   "inicio": 3.091,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Czechoslovakia.",
+   "inicio": 3.491,
+   "dur": 0.92
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.044,
+   "dur": 0.14
+  },
+  {
+   "palabra": "passenger",
+   "inicio": 5.184,
+   "dur": 0.5
+  },
+  {
+   "palabra": "jet",
+   "inicio": 5.684,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.004,
+   "dur": 0.22
+  },
+  {
+   "palabra": "flying",
+   "inicio": 6.224,
+   "dur": 0.42
+  },
+  {
+   "palabra": "through",
+   "inicio": 6.644,
+   "dur": 0.3
+  },
+  {
+   "palabra": "clear,",
+   "inicio": 6.944,
+   "dur": 0.44
+  },
+  {
+   "palabra": "freezing",
+   "inicio": 7.404,
+   "dur": 0.44
+  },
+  {
+   "palabra": "sky.",
+   "inicio": 7.844,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Then",
+   "inicio": 9.033,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.213,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bomb",
+   "inicio": 9.333,
+   "dur": 0.2
+  },
+  {
+   "palabra": "goes",
+   "inicio": 9.533,
+   "dur": 0.22
+  },
+  {
+   "palabra": "off",
+   "inicio": 9.753,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.033,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.153,
+   "dur": 0.08
+  },
+  {
+   "palabra": "baggage",
+   "inicio": 10.233,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hold,",
+   "inicio": 10.533,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.873,
+   "dur": 0.08
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.953,
+   "dur": 0.12
+  },
+  {
+   "palabra": "plane",
+   "inicio": 11.073,
+   "dur": 0.22
+  },
+  {
+   "palabra": "breaks",
+   "inicio": 11.293,
+   "dur": 0.32
+  },
+  {
+   "palabra": "apart.",
+   "inicio": 11.613,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Twenty",
+   "inicio": 12.691,
+   "dur": 0.3
+  },
+  {
+   "palabra": "eight",
+   "inicio": 12.991,
+   "dur": 0.28
+  },
+  {
+   "palabra": "people",
+   "inicio": 13.271,
+   "dur": 0.3
+  },
+  {
+   "palabra": "are",
+   "inicio": 13.571,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 13.791,
+   "dur": 0.18
+  },
+  {
+   "palabra": "board.",
+   "inicio": 13.971,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Only",
+   "inicio": 14.974,
+   "dur": 0.32
+  },
+  {
+   "palabra": "one",
+   "inicio": 15.294,
+   "dur": 0.4
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.694,
+   "dur": 0.14
+  },
+  {
+   "palabra": "them",
+   "inicio": 15.834,
+   "dur": 0.16
+  },
+  {
+   "palabra": "is",
+   "inicio": 15.994,
+   "dur": 0.16
+  },
+  {
+   "palabra": "still",
+   "inicio": 16.154,
+   "dur": 0.22
+  },
+  {
+   "palabra": "alive",
+   "inicio": 16.374,
+   "dur": 0.38
+  },
+  {
+   "palabra": "when",
+   "inicio": 16.754,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.974,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pieces",
+   "inicio": 17.094,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hit",
+   "inicio": 17.454,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.714,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ground.",
+   "inicio": 17.834,
+   "dur": 0.36
+  },
+  {
+   "palabra": "And",
+   "inicio": 19.027,
+   "dur": 0.14
+  },
+  {
+   "palabra": "she",
+   "inicio": 19.167,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fell",
+   "inicio": 19.347,
+   "dur": 0.36
+  },
+  {
+   "palabra": "more",
+   "inicio": 19.707,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 19.947,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ten",
+   "inicio": 20.147,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 20.447,
+   "dur": 0.4
+  },
+  {
+   "palabra": "meters",
+   "inicio": 20.847,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 21.207,
+   "dur": 0.3
+  },
+  {
+   "palabra": "get",
+   "inicio": 21.507,
+   "dur": 0.2
+  },
+  {
+   "palabra": "there.",
+   "inicio": 21.707,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 22.627,
+   "dur": 0.3
+  }
+ ]
+}
