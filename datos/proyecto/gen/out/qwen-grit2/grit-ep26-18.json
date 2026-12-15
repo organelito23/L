@@ -1,0 +1,397 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And the next day, there was a second surprise. A farmer named Julius McKinney found another piece of the same meteorite, nearby. That piece went to the Smithsonian museum. Ann's piece went to the Alabama Museum of Natural History, where you can still see it today. For you, all of this is green. A lot of people and a lot of fuss. But nothing that hurts. For me?",
+ "lineas": [
+  {
+   "texto": "And the next day, there was a second surprise.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.674
+  },
+  {
+   "texto": "A farmer named Julius McKinney found another piece of the same meteorite, nearby.",
+   "parrafo": 0,
+   "t0": 3.124,
+   "dur": 4.495
+  },
+  {
+   "texto": "That piece went to the Smithsonian museum.",
+   "parrafo": 0,
+   "t0": 8.069,
+   "dur": 2.431
+  },
+  {
+   "texto": "Ann's piece went to the Alabama Museum of Natural History, where you can still see it today.",
+   "parrafo": 0,
+   "t0": 10.95,
+   "dur": 4.767
+  },
+  {
+   "texto": "For you, all of this is green.",
+   "parrafo": 0,
+   "t0": 16.167,
+   "dur": 2.112
+  },
+  {
+   "texto": "A lot of people and a lot of fuss.",
+   "parrafo": 0,
+   "t0": 18.729,
+   "dur": 2.288
+  },
+  {
+   "texto": "But nothing that hurts.",
+   "parrafo": 0,
+   "t0": 21.467,
+   "dur": 1.619
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 23.535,
+   "dur": 0.677
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "day,",
+   "inicio": 0.56,
+   "dur": 0.34
+  },
+  {
+   "palabra": "there",
+   "inicio": 0.98,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 1.1,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.28,
+   "dur": 0.12
+  },
+  {
+   "palabra": "second",
+   "inicio": 1.4,
+   "dur": 0.4
+  },
+  {
+   "palabra": "surprise.",
+   "inicio": 1.8,
+   "dur": 0.38
+  },
+  {
+   "palabra": "A",
+   "inicio": 3.124,
+   "dur": 0.14
+  },
+  {
+   "palabra": "farmer",
+   "inicio": 3.264,
+   "dur": 0.36
+  },
+  {
+   "palabra": "named",
+   "inicio": 3.624,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Julius",
+   "inicio": 3.924,
+   "dur": 0.38
+  },
+  {
+   "palabra": "McKinney",
+   "inicio": 4.304,
+   "dur": 0.62
+  },
+  {
+   "palabra": "found",
+   "inicio": 4.924,
+   "dur": 0.22
+  },
+  {
+   "palabra": "another",
+   "inicio": 5.144,
+   "dur": 0.32
+  },
+  {
+   "palabra": "piece",
+   "inicio": 5.464,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.744,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.924,
+   "dur": 0.14
+  },
+  {
+   "palabra": "same",
+   "inicio": 6.064,
+   "dur": 0.2
+  },
+  {
+   "palabra": "meteorite,",
+   "inicio": 6.264,
+   "dur": 0.6
+  },
+  {
+   "palabra": "nearby.",
+   "inicio": 6.864,
+   "dur": 0.26
+  },
+  {
+   "palabra": "That",
+   "inicio": 8.069,
+   "dur": 0.2
+  },
+  {
+   "palabra": "piece",
+   "inicio": 8.269,
+   "dur": 0.28
+  },
+  {
+   "palabra": "went",
+   "inicio": 8.549,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.789,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.929,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Smithsonian",
+   "inicio": 9.009,
+   "dur": 0.46
+  },
+  {
+   "palabra": "museum.",
+   "inicio": 9.469,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Ann's",
+   "inicio": 10.95,
+   "dur": 0.4
+  },
+  {
+   "palabra": "piece",
+   "inicio": 11.35,
+   "dur": 0.14
+  },
+  {
+   "palabra": "went",
+   "inicio": 11.49,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.75,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.91,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Alabama",
+   "inicio": 12.03,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Museum",
+   "inicio": 12.47,
+   "dur": 0.46
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.93,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Natural",
+   "inicio": 13.15,
+   "dur": 0.34
+  },
+  {
+   "palabra": "History,",
+   "inicio": 13.49,
+   "dur": 0.44
+  },
+  {
+   "palabra": "where",
+   "inicio": 14.25,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you",
+   "inicio": 14.41,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can",
+   "inicio": 14.55,
+   "dur": 0.12
+  },
+  {
+   "palabra": "still",
+   "inicio": 14.67,
+   "dur": 0.24
+  },
+  {
+   "palabra": "see",
+   "inicio": 14.91,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 15.13,
+   "dur": 0.1
+  },
+  {
+   "palabra": "today.",
+   "inicio": 15.23,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 16.167,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 16.347,
+   "dur": 0.22
+  },
+  {
+   "palabra": "all",
+   "inicio": 16.807,
+   "dur": 0.14
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.947,
+   "dur": 0.12
+  },
+  {
+   "palabra": "this",
+   "inicio": 17.067,
+   "dur": 0.18
+  },
+  {
+   "palabra": "is",
+   "inicio": 17.247,
+   "dur": 0.14
+  },
+  {
+   "palabra": "green.",
+   "inicio": 17.387,
+   "dur": 0.4
+  },
+  {
+   "palabra": "A",
+   "inicio": 18.729,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lot",
+   "inicio": 18.889,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 19.089,
+   "dur": 0.16
+  },
+  {
+   "palabra": "people",
+   "inicio": 19.249,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.529,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.889,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lot",
+   "inicio": 20.029,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 20.289,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fuss.",
+   "inicio": 20.409,
+   "dur": 0.26
+  },
+  {
+   "palabra": "But",
+   "inicio": 21.467,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nothing",
+   "inicio": 21.627,
+   "dur": 0.36
+  },
+  {
+   "palabra": "that",
+   "inicio": 21.987,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hurts.",
+   "inicio": 22.307,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 23.535,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 23.735,
+   "dur": 0.2
+  }
+ ]
+}
