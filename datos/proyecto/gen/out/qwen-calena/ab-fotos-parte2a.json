@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Abrí el clóset. Adentro solo estaba mi ropa. Nada más. Respiré... y me reí de mí mismo. Hasta que vi el piso del clóset. Había una almohada. Una cobija doblada. Y un cargador de celular conectado a la pared. Alguien había estado viviendo ahí. Durmiendo a un metro de mí. Entonces el celular vibró. Una foto nueva. Era yo, de espaldas, parado frente al clóset abierto. Tomada desde la cama. FIN. Seguime para la próxima historia.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.5,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Abrí",
+   "inicio": 1.323,
+   "dur": 0.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.643,
+   "dur": 0.1
+  },
+  {
+   "palabra": "clóset.",
+   "inicio": 1.743,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Adentro",
+   "inicio": 2.791,
+   "dur": 0.44
+  },
+  {
+   "palabra": "solo",
+   "inicio": 3.231,
+   "dur": 0.18
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 3.411,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mi",
+   "inicio": 3.671,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ropa.",
+   "inicio": 3.911,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Nada",
+   "inicio": 4.762,
+   "dur": 0.24
+  },
+  {
+   "palabra": "más.",
+   "inicio": 5.002,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Respiré...",
+   "inicio": 6.713,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.153,
+   "dur": 0.44
+  },
+  {
+   "palabra": "me",
+   "inicio": 7.593,
+   "dur": 0.12
+  },
+  {
+   "palabra": "reí",
+   "inicio": 7.713,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.053,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mí",
+   "inicio": 8.133,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mismo.",
+   "inicio": 8.253,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Hasta",
+   "inicio": 9.177,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.437,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vi",
+   "inicio": 9.637,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.817,
+   "dur": 0.14
+  },
+  {
+   "palabra": "piso",
+   "inicio": 9.957,
+   "dur": 0.32
+  },
+  {
+   "palabra": "del",
+   "inicio": 10.277,
+   "dur": 0.14
+  },
+  {
+   "palabra": "clóset.",
+   "inicio": 10.417,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Había",
+   "inicio": 11.546,
+   "dur": 0.32
+  },
+  {
+   "palabra": "una",
+   "inicio": 11.866,
+   "dur": 0.16
+  },
+  {
+   "palabra": "almohada.",
+   "inicio": 12.026,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Una",
+   "inicio": 13.067,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cobija",
+   "inicio": 13.267,
+   "dur": 0.42
+  },
+  {
+   "palabra": "doblada.",
+   "inicio": 13.687,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.787,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 14.947,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cargador",
+   "inicio": 15.087,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.547,
+   "dur": 0.16
+  },
+  {
+   "palabra": "celular",
+   "inicio": 15.707,
+   "dur": 0.36
+  },
+  {
+   "palabra": "conectado",
+   "inicio": 16.067,
+   "dur": 0.7
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.767,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.887,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pared.",
+   "inicio": 16.947,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Alguien",
+   "inicio": 17.782,
+   "dur": 0.44
+  },
+  {
+   "palabra": "había",
+   "inicio": 18.222,
+   "dur": 0.22
+  },
+  {
+   "palabra": "estado",
+   "inicio": 18.442,
+   "dur": 0.3
+  },
+  {
+   "palabra": "viviendo",
+   "inicio": 18.742,
+   "dur": 0.46
+  },
+  {
+   "palabra": "ahí.",
+   "inicio": 19.202,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Durmiendo",
+   "inicio": 20.214,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.494,
+   "dur": 0.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 20.614,
+   "dur": 0.08
+  },
+  {
+   "palabra": "metro",
+   "inicio": 20.694,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.954,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mí.",
+   "inicio": 21.134,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Entonces",
+   "inicio": 21.865,
+   "dur": 0.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.385,
+   "dur": 0.42
+  },
+  {
+   "palabra": "celular",
+   "inicio": 22.805,
+   "dur": 0.38
+  },
+  {
+   "palabra": "vibró.",
+   "inicio": 23.185,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Una",
+   "inicio": 24.205,
+   "dur": 0.2
+  },
+  {
+   "palabra": "foto",
+   "inicio": 24.405,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nueva.",
+   "inicio": 24.645,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Era",
+   "inicio": 25.658,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yo,",
+   "inicio": 25.858,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.338,
+   "dur": 0.08
+  },
+  {
+   "palabra": "espaldas,",
+   "inicio": 26.418,
+   "dur": 0.62
+  },
+  {
+   "palabra": "parado",
+   "inicio": 27.318,
+   "dur": 0.38
+  },
+  {
+   "palabra": "frente",
+   "inicio": 27.698,
+   "dur": 0.2
+  },
+  {
+   "palabra": "al",
+   "inicio": 27.898,
+   "dur": 0.2
+  },
+  {
+   "palabra": "clóset",
+   "inicio": 28.098,
+   "dur": 0.42
+  },
+  {
+   "palabra": "abierto.",
+   "inicio": 28.518,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Tomada",
+   "inicio": 29.547,
+   "dur": 0.42
+  },
+  {
+   "palabra": "desde",
+   "inicio": 29.967,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.187,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cama.",
+   "inicio": 30.407,
+   "dur": 0.22
+  },
+  {
+   "palabra": "FIN.",
+   "inicio": 31.274,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Seguime",
+   "inicio": 32.258,
+   "dur": 0.42
+  },
+  {
+   "palabra": "para",
+   "inicio": 32.678,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.858,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 32.978,
+   "dur": 0.26
+  },
+  {
+   "palabra": "historia.",
+   "inicio": 33.238,
+   "dur": 0.34
+  }
+ ]
+}
