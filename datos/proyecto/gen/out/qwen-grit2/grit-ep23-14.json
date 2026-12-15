@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage five. The landing. Nigel's arms gave out. He had a dislocated shoulder and frostbite. Two other crew members, John and Simon, took over and held on to the captain. Alastair couldn't hear the radio well over the roar of the wind. But he found the closest airport, Southampton. He slowed the plane right down, and touched down on the runway.",
+ "lineas": [
+  {
+   "texto": "Stage five.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.866
+  },
+  {
+   "texto": "The landing.",
+   "parrafo": 0,
+   "t0": 1.316,
+   "dur": 0.838
+  },
+  {
+   "texto": "Nigel's arms gave out.",
+   "parrafo": 0,
+   "t0": 2.603,
+   "dur": 1.734
+  },
+  {
+   "texto": "He had a dislocated shoulder and frostbite.",
+   "parrafo": 0,
+   "t0": 4.787,
+   "dur": 2.554
+  },
+  {
+   "texto": "Two other crew members, John and Simon, took over and held on to the captain.",
+   "parrafo": 0,
+   "t0": 7.792,
+   "dur": 4.027
+  },
+  {
+   "texto": "Alastair couldn't hear the radio well over the roar of the wind.",
+   "parrafo": 0,
+   "t0": 12.268,
+   "dur": 3.21
+  },
+  {
+   "texto": "But he found the closest airport, Southampton.",
+   "parrafo": 0,
+   "t0": 15.928,
+   "dur": 2.908
+  },
+  {
+   "texto": "He slowed the plane right down, and touched down on the runway.",
+   "parrafo": 0,
+   "t0": 19.285,
+   "dur": 3.754
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "five.",
+   "inicio": 0.3,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.316,
+   "dur": 0.14
+  },
+  {
+   "palabra": "landing.",
+   "inicio": 1.456,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Nigel's",
+   "inicio": 2.863,
+   "dur": 0.54
+  },
+  {
+   "palabra": "arms",
+   "inicio": 3.403,
+   "dur": 0.24
+  },
+  {
+   "palabra": "gave",
+   "inicio": 3.643,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out.",
+   "inicio": 3.903,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 4.787,
+   "dur": 0.14
+  },
+  {
+   "palabra": "had",
+   "inicio": 4.927,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.127,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dislocated",
+   "inicio": 5.227,
+   "dur": 0.66
+  },
+  {
+   "palabra": "shoulder",
+   "inicio": 5.887,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.187,
+   "dur": 0.3
+  },
+  {
+   "palabra": "frostbite.",
+   "inicio": 6.487,
+   "dur": 0.7
+  },
+  {
+   "palabra": "Two",
+   "inicio": 7.792,
+   "dur": 0.18
+  },
+  {
+   "palabra": "other",
+   "inicio": 7.972,
+   "dur": 0.26
+  },
+  {
+   "palabra": "crew",
+   "inicio": 8.232,
+   "dur": 0.26
+  },
+  {
+   "palabra": "members,",
+   "inicio": 8.492,
+   "dur": 0.34
+  },
+  {
+   "palabra": "John",
+   "inicio": 9.072,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.292,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Simon,",
+   "inicio": 9.452,
+   "dur": 0.32
+  },
+  {
+   "palabra": "took",
+   "inicio": 9.932,
+   "dur": 0.14
+  },
+  {
+   "palabra": "over",
+   "inicio": 10.072,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.372,
+   "dur": 0.26
+  },
+  {
+   "palabra": "held",
+   "inicio": 10.631,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.832,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.032,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.131,
+   "dur": 0.1
+  },
+  {
+   "palabra": "captain.",
+   "inicio": 11.232,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Alastair",
+   "inicio": 12.268,
+   "dur": 0.6
+  },
+  {
+   "palabra": "couldn't",
+   "inicio": 12.868,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hear",
+   "inicio": 13.248,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.348,
+   "dur": 0.16
+  },
+  {
+   "palabra": "radio",
+   "inicio": 13.508,
+   "dur": 0.38
+  },
+  {
+   "palabra": "well",
+   "inicio": 13.888,
+   "dur": 0.22
+  },
+  {
+   "palabra": "over",
+   "inicio": 14.108,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.368,
+   "dur": 0.14
+  },
+  {
+   "palabra": "roar",
+   "inicio": 14.508,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.748,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.908,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wind.",
+   "inicio": 15.008,
+   "dur": 0.24
+  },
+  {
+   "palabra": "But",
+   "inicio": 15.928,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 16.088,
+   "dur": 0.16
+  },
+  {
+   "palabra": "found",
+   "inicio": 16.248,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.528,
+   "dur": 0.18
+  },
+  {
+   "palabra": "closest",
+   "inicio": 16.708,
+   "dur": 0.42
+  },
+  {
+   "palabra": "airport,",
+   "inicio": 17.128,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Southampton.",
+   "inicio": 17.968,
+   "dur": 0.66
+  },
+  {
+   "palabra": "He",
+   "inicio": 19.285,
+   "dur": 0.14
+  },
+  {
+   "palabra": "slowed",
+   "inicio": 19.425,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.745,
+   "dur": 0.24
+  },
+  {
+   "palabra": "plane",
+   "inicio": 19.985,
+   "dur": 0.26
+  },
+  {
+   "palabra": "right",
+   "inicio": 20.245,
+   "dur": 0.3
+  },
+  {
+   "palabra": "down,",
+   "inicio": 20.545,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 21.185,
+   "dur": 0.22
+  },
+  {
+   "palabra": "touched",
+   "inicio": 21.405,
+   "dur": 0.4
+  },
+  {
+   "palabra": "down",
+   "inicio": 21.805,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on",
+   "inicio": 22.165,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.365,
+   "dur": 0.12
+  },
+  {
+   "palabra": "runway.",
+   "inicio": 22.485,
+   "dur": 0.26
+  }
+ ]
+}
