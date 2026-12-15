@@ -1,0 +1,327 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The wing caught fire, and the plane started breaking apart. Her mother said, that's the end. It's all over. Then everything went quiet. Juliane later said, I didn't leave the plane. The plane left me. For you, the storm is yellow. The plane is gone, but you're still in your seat, and still breathing.",
+ "lineas": [
+  {
+   "texto": "The wing caught fire, and the plane started breaking apart.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.122
+  },
+  {
+   "texto": "Her mother said, that's the end.",
+   "parrafo": 0,
+   "t0": 3.572,
+   "dur": 2.286
+  },
+  {
+   "texto": "It's all over.",
+   "parrafo": 0,
+   "t0": 6.308,
+   "dur": 1.528
+  },
+  {
+   "texto": "Then everything went quiet.",
+   "parrafo": 0,
+   "t0": 8.287,
+   "dur": 1.493
+  },
+  {
+   "texto": "Juliane later said, I didn't leave the plane.",
+   "parrafo": 0,
+   "t0": 10.23,
+   "dur": 2.946
+  },
+  {
+   "texto": "The plane left me.",
+   "parrafo": 0,
+   "t0": 13.626,
+   "dur": 1.017
+  },
+  {
+   "texto": "For you, the storm is yellow.",
+   "parrafo": 0,
+   "t0": 15.093,
+   "dur": 1.808
+  },
+  {
+   "texto": "The plane is gone, but you're still in your seat, and still breathing.",
+   "parrafo": 0,
+   "t0": 17.351,
+   "dur": 3.443
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wing",
+   "inicio": 0.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "caught",
+   "inicio": 0.4,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fire,",
+   "inicio": 0.7,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.32,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "plane",
+   "inicio": 1.46,
+   "dur": 0.26
+  },
+  {
+   "palabra": "started",
+   "inicio": 1.72,
+   "dur": 0.34
+  },
+  {
+   "palabra": "breaking",
+   "inicio": 2.06,
+   "dur": 0.36
+  },
+  {
+   "palabra": "apart.",
+   "inicio": 2.42,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Her",
+   "inicio": 3.572,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mother",
+   "inicio": 3.692,
+   "dur": 0.26
+  },
+  {
+   "palabra": "said,",
+   "inicio": 3.952,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that's",
+   "inicio": 4.632,
+   "dur": 0.52
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.152,
+   "dur": 0.16
+  },
+  {
+   "palabra": "end.",
+   "inicio": 5.312,
+   "dur": 0.34
+  },
+  {
+   "palabra": "It's",
+   "inicio": 6.308,
+   "dur": 0.28
+  },
+  {
+   "palabra": "all",
+   "inicio": 6.588,
+   "dur": 0.4
+  },
+  {
+   "palabra": "over.",
+   "inicio": 6.988,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Then",
+   "inicio": 8.287,
+   "dur": 0.16
+  },
+  {
+   "palabra": "everything",
+   "inicio": 8.447,
+   "dur": 0.38
+  },
+  {
+   "palabra": "went",
+   "inicio": 8.827,
+   "dur": 0.34
+  },
+  {
+   "palabra": "quiet.",
+   "inicio": 9.167,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Juliane",
+   "inicio": 10.23,
+   "dur": 0.52
+  },
+  {
+   "palabra": "later",
+   "inicio": 10.75,
+   "dur": 0.28
+  },
+  {
+   "palabra": "said,",
+   "inicio": 11.03,
+   "dur": 0.36
+  },
+  {
+   "palabra": "I",
+   "inicio": 11.81,
+   "dur": 0.2
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 12.01,
+   "dur": 0.3
+  },
+  {
+   "palabra": "leave",
+   "inicio": 12.31,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.47,
+   "dur": 0.16
+  },
+  {
+   "palabra": "plane.",
+   "inicio": 12.63,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.626,
+   "dur": 0.12
+  },
+  {
+   "palabra": "plane",
+   "inicio": 13.746,
+   "dur": 0.22
+  },
+  {
+   "palabra": "left",
+   "inicio": 13.966,
+   "dur": 0.26
+  },
+  {
+   "palabra": "me.",
+   "inicio": 14.226,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.093,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 15.273,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.713,
+   "dur": 0.1
+  },
+  {
+   "palabra": "storm",
+   "inicio": 15.813,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.113,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 16.293,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 17.351,
+   "dur": 0.14
+  },
+  {
+   "palabra": "plane",
+   "inicio": 17.491,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 17.791,
+   "dur": 0.22
+  },
+  {
+   "palabra": "gone,",
+   "inicio": 18.011,
+   "dur": 0.26
+  },
+  {
+   "palabra": "but",
+   "inicio": 18.411,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you're",
+   "inicio": 18.531,
+   "dur": 0.2
+  },
+  {
+   "palabra": "still",
+   "inicio": 18.731,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 18.951,
+   "dur": 0.22
+  },
+  {
+   "palabra": "your",
+   "inicio": 19.171,
+   "dur": 0.1
+  },
+  {
+   "palabra": "seat,",
+   "inicio": 19.271,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.731,
+   "dur": 0.08
+  },
+  {
+   "palabra": "still",
+   "inicio": 19.811,
+   "dur": 0.26
+  },
+  {
+   "palabra": "breathing.",
+   "inicio": 20.071,
+   "dur": 0.4
+  }
+ ]
+}
