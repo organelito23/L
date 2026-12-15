@@ -1,0 +1,204 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "There were thousands of them. Great great grandkids of the worms that flew. Some were probably born in space. So how did a worm survive what no human could? Watch the full video.",
+ "lineas": [
+  {
+   "texto": "There were thousands of them.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.701
+  },
+  {
+   "texto": "Great great grandkids of the worms that flew.",
+   "parrafo": 0,
+   "t0": 2.151,
+   "dur": 3.253
+  },
+  {
+   "texto": "Some were probably born in space.",
+   "parrafo": 0,
+   "t0": 5.854,
+   "dur": 2.364
+  },
+  {
+   "texto": "So how did a worm survive what no human could?",
+   "parrafo": 1,
+   "t0": 8.668,
+   "dur": 3.501
+  },
+  {
+   "texto": "Watch the full video.",
+   "parrafo": 1,
+   "t0": 12.669,
+   "dur": 1.472
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "There",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "were",
+   "inicio": 0.14,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thousands",
+   "inicio": 0.3,
+   "dur": 0.54
+  },
+  {
+   "palabra": "of",
+   "inicio": 0.84,
+   "dur": 0.36
+  },
+  {
+   "palabra": "them.",
+   "inicio": 1.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Great",
+   "inicio": 2.151,
+   "dur": 0.48
+  },
+  {
+   "palabra": "great",
+   "inicio": 2.631,
+   "dur": 0.48
+  },
+  {
+   "palabra": "grandkids",
+   "inicio": 3.111,
+   "dur": 0.7
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.811,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.051,
+   "dur": 0.12
+  },
+  {
+   "palabra": "worms",
+   "inicio": 4.171,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that",
+   "inicio": 4.511,
+   "dur": 0.3
+  },
+  {
+   "palabra": "flew.",
+   "inicio": 4.811,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Some",
+   "inicio": 5.854,
+   "dur": 0.44
+  },
+  {
+   "palabra": "were",
+   "inicio": 6.294,
+   "dur": 0.2
+  },
+  {
+   "palabra": "probably",
+   "inicio": 6.494,
+   "dur": 0.42
+  },
+  {
+   "palabra": "born",
+   "inicio": 6.914,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.234,
+   "dur": 0.2
+  },
+  {
+   "palabra": "space.",
+   "inicio": 7.434,
+   "dur": 0.28
+  },
+  {
+   "palabra": "So",
+   "inicio": 8.668,
+   "dur": 0.24
+  },
+  {
+   "palabra": "how",
+   "inicio": 8.908,
+   "dur": 0.26
+  },
+  {
+   "palabra": "did",
+   "inicio": 9.168,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.368,
+   "dur": 0.1
+  },
+  {
+   "palabra": "worm",
+   "inicio": 9.468,
+   "dur": 0.26
+  },
+  {
+   "palabra": "survive",
+   "inicio": 9.728,
+   "dur": 0.44
+  },
+  {
+   "palabra": "what",
+   "inicio": 10.168,
+   "dur": 0.46
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.628,
+   "dur": 0.3
+  },
+  {
+   "palabra": "human",
+   "inicio": 10.928,
+   "dur": 0.36
+  },
+  {
+   "palabra": "could?",
+   "inicio": 11.288,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Watch",
+   "inicio": 12.669,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.909,
+   "dur": 0.26
+  },
+  {
+   "palabra": "full",
+   "inicio": 13.169,
+   "dur": 0.24
+  },
+  {
+   "palabra": "video.",
+   "inicio": 13.409,
+   "dur": 0.38
+  }
+ ]
+}
