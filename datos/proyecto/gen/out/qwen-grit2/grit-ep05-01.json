@@ -1,0 +1,332 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "July 1959. A fighter pilot is flying fourteen kilometers up, over the east coast of the United States. Right on top of a thunderstorm. Then his engine dies. He has no pressure suit. Below him is the storm. He pulls the handle anyway. He was supposed to fall through that cloud in a few minutes.",
+ "lineas": [
+  {
+   "texto": "July 1959.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.521
+  },
+  {
+   "texto": "A fighter pilot is flying fourteen kilometers up, over the east coast of the United States.",
+   "parrafo": 0,
+   "t0": 1.971,
+   "dur": 5.09
+  },
+  {
+   "texto": "Right on top of a thunderstorm.",
+   "parrafo": 0,
+   "t0": 7.511,
+   "dur": 1.707
+  },
+  {
+   "texto": "Then his engine dies.",
+   "parrafo": 0,
+   "t0": 9.668,
+   "dur": 1.413
+  },
+  {
+   "texto": "He has no pressure suit.",
+   "parrafo": 0,
+   "t0": 11.531,
+   "dur": 1.525
+  },
+  {
+   "texto": "Below him is the storm.",
+   "parrafo": 0,
+   "t0": 13.507,
+   "dur": 1.368
+  },
+  {
+   "texto": "He pulls the handle anyway.",
+   "parrafo": 0,
+   "t0": 15.325,
+   "dur": 1.717
+  },
+  {
+   "texto": "He was supposed to fall through that cloud in a few minutes.",
+   "parrafo": 0,
+   "t0": 17.492,
+   "dur": 3.204
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "July",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "1959.",
+   "inicio": 0.28,
+   "dur": 0.52
+  },
+  {
+   "palabra": "A",
+   "inicio": 1.971,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fighter",
+   "inicio": 2.091,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pilot",
+   "inicio": 2.371,
+   "dur": 0.44
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.811,
+   "dur": 0.22
+  },
+  {
+   "palabra": "flying",
+   "inicio": 3.031,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fourteen",
+   "inicio": 3.311,
+   "dur": 0.5
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 3.811,
+   "dur": 0.46
+  },
+  {
+   "palabra": "up,",
+   "inicio": 4.271,
+   "dur": 0.42
+  },
+  {
+   "palabra": "over",
+   "inicio": 4.971,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.131,
+   "dur": 0.16
+  },
+  {
+   "palabra": "east",
+   "inicio": 5.291,
+   "dur": 0.24
+  },
+  {
+   "palabra": "coast",
+   "inicio": 5.531,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.791,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.031,
+   "dur": 0.1
+  },
+  {
+   "palabra": "United",
+   "inicio": 6.131,
+   "dur": 0.22
+  },
+  {
+   "palabra": "States.",
+   "inicio": 6.351,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Right",
+   "inicio": 7.511,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 7.731,
+   "dur": 0.2
+  },
+  {
+   "palabra": "top",
+   "inicio": 7.931,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.091,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.271,
+   "dur": 0.08
+  },
+  {
+   "palabra": "thunderstorm.",
+   "inicio": 8.351,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Then",
+   "inicio": 9.668,
+   "dur": 0.14
+  },
+  {
+   "palabra": "his",
+   "inicio": 9.808,
+   "dur": 0.16
+  },
+  {
+   "palabra": "engine",
+   "inicio": 9.968,
+   "dur": 0.34
+  },
+  {
+   "palabra": "dies.",
+   "inicio": 10.308,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.531,
+   "dur": 0.16
+  },
+  {
+   "palabra": "has",
+   "inicio": 11.691,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 11.911,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 12.171,
+   "dur": 0.26
+  },
+  {
+   "palabra": "suit.",
+   "inicio": 12.431,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Below",
+   "inicio": 13.507,
+   "dur": 0.2
+  },
+  {
+   "palabra": "him",
+   "inicio": 13.707,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 13.987,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.107,
+   "dur": 0.14
+  },
+  {
+   "palabra": "storm.",
+   "inicio": 14.247,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He",
+   "inicio": 15.325,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 15.465,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.745,
+   "dur": 0.2
+  },
+  {
+   "palabra": "handle",
+   "inicio": 15.945,
+   "dur": 0.28
+  },
+  {
+   "palabra": "anyway.",
+   "inicio": 16.225,
+   "dur": 0.4
+  },
+  {
+   "palabra": "He",
+   "inicio": 17.492,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 17.672,
+   "dur": 0.16
+  },
+  {
+   "palabra": "supposed",
+   "inicio": 17.832,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.172,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fall",
+   "inicio": 18.492,
+   "dur": 0.26
+  },
+  {
+   "palabra": "through",
+   "inicio": 18.752,
+   "dur": 0.22
+  },
+  {
+   "palabra": "that",
+   "inicio": 18.972,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cloud",
+   "inicio": 19.192,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 19.552,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.732,
+   "dur": 0.1
+  },
+  {
+   "palabra": "few",
+   "inicio": 19.832,
+   "dur": 0.18
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 20.012,
+   "dur": 0.3
+  }
+ ]
+}
