@@ -1,0 +1,192 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The flash. The blast. The journey. The second bomb. The sickness. For you, it's five yellows. For me, three greens, and two yellows. But here's the thing.",
+ "lineas": [
+  {
+   "texto": "The flash.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.938
+  },
+  {
+   "texto": "The blast.",
+   "parrafo": 0,
+   "t0": 1.388,
+   "dur": 0.833
+  },
+  {
+   "texto": "The journey.",
+   "parrafo": 0,
+   "t0": 2.671,
+   "dur": 0.8
+  },
+  {
+   "texto": "The second bomb.",
+   "parrafo": 0,
+   "t0": 3.921,
+   "dur": 1.266
+  },
+  {
+   "texto": "The sickness.",
+   "parrafo": 0,
+   "t0": 5.637,
+   "dur": 1.026
+  },
+  {
+   "texto": "For you, it's five yellows.",
+   "parrafo": 0,
+   "t0": 7.113,
+   "dur": 1.884
+  },
+  {
+   "texto": "For me, three greens, and two yellows.",
+   "parrafo": 0,
+   "t0": 9.447,
+   "dur": 2.842
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 12.739,
+   "dur": 1.018
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "flash.",
+   "inicio": 0.12,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.388,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blast.",
+   "inicio": 1.528,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.671,
+   "dur": 0.12
+  },
+  {
+   "palabra": "journey.",
+   "inicio": 2.791,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.921,
+   "dur": 0.14
+  },
+  {
+   "palabra": "second",
+   "inicio": 4.061,
+   "dur": 0.42
+  },
+  {
+   "palabra": "bomb.",
+   "inicio": 4.481,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.637,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sickness.",
+   "inicio": 5.777,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.113,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 7.293,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it's",
+   "inicio": 7.693,
+   "dur": 0.2
+  },
+  {
+   "palabra": "five",
+   "inicio": 7.893,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellows.",
+   "inicio": 8.113,
+   "dur": 0.78
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.447,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 9.627,
+   "dur": 0.24
+  },
+  {
+   "palabra": "three",
+   "inicio": 10.207,
+   "dur": 0.28
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 10.487,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.127,
+   "dur": 0.08
+  },
+  {
+   "palabra": "two",
+   "inicio": 11.207,
+   "dur": 0.3
+  },
+  {
+   "palabra": "yellows.",
+   "inicio": 11.507,
+   "dur": 0.66
+  },
+  {
+   "palabra": "But",
+   "inicio": 12.739,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 12.919,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.259,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 13.359,
+   "dur": 0.22
+  }
+ ]
+}
