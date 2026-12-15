@@ -1,0 +1,154 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And if you fall in, don't fight the water. Float, stay calm, and wait for help. I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "And if you fall in, don't fight the water.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.297
+  },
+  {
+   "texto": "Float, stay calm, and wait for help.",
+   "parrafo": 0,
+   "t0": 2.747,
+   "dur": 2.622
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 5.819,
+   "dur": 0.631
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 1,
+   "t0": 6.899,
+   "dur": 1.383
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 1,
+   "t0": 8.733,
+   "dur": 0.875
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "if",
+   "inicio": 0.2,
+   "dur": 0.14
+  },
+  {
+   "palabra": "you",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fall",
+   "inicio": 0.46,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in,",
+   "inicio": 0.74,
+   "dur": 0.22
+  },
+  {
+   "palabra": "don't",
+   "inicio": 1.22,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fight",
+   "inicio": 1.5,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.64,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water.",
+   "inicio": 1.8,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Float,",
+   "inicio": 2.747,
+   "dur": 0.58
+  },
+  {
+   "palabra": "stay",
+   "inicio": 3.687,
+   "dur": 0.3
+  },
+  {
+   "palabra": "calm,",
+   "inicio": 3.987,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.567,
+   "dur": 0.08
+  },
+  {
+   "palabra": "wait",
+   "inicio": 4.647,
+   "dur": 0.2
+  },
+  {
+   "palabra": "for",
+   "inicio": 4.847,
+   "dur": 0.2
+  },
+  {
+   "palabra": "help.",
+   "inicio": 5.047,
+   "dur": 0.22
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 5.819,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 6.059,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 6.9,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not",
+   "inicio": 7.119,
+   "dur": 0.2
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 7.32,
+   "dur": 0.8
+  },
+  {
+   "palabra": "Just",
+   "inicio": 8.733,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 8.973,
+   "dur": 0.3
+  }
+ ]
+}
