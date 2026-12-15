@@ -1,0 +1,317 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So wet that their skin started to break out in sores and infections. And there was no daylight. Not for a single minute. For you, the heat is yellow. It's miserable, and it slowly wears you down. But you can live through it. For me? Warm and wet is my favorite weather.",
+ "lineas": [
+  {
+   "texto": "So wet that their skin started to break out in sores and infections.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.307
+  },
+  {
+   "texto": "And there was no daylight.",
+   "parrafo": 0,
+   "t0": 4.757,
+   "dur": 1.577
+  },
+  {
+   "texto": "Not for a single minute.",
+   "parrafo": 0,
+   "t0": 6.784,
+   "dur": 1.549
+  },
+  {
+   "texto": "For you, the heat is yellow.",
+   "parrafo": 0,
+   "t0": 8.783,
+   "dur": 1.874
+  },
+  {
+   "texto": "It's miserable, and it slowly wears you down.",
+   "parrafo": 0,
+   "t0": 11.107,
+   "dur": 2.867
+  },
+  {
+   "texto": "But you can live through it.",
+   "parrafo": 0,
+   "t0": 14.424,
+   "dur": 1.558
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 16.432,
+   "dur": 0.562
+  },
+  {
+   "texto": "Warm and wet is my favorite weather.",
+   "parrafo": 0,
+   "t0": 17.494,
+   "dur": 2.167
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.46
+  },
+  {
+   "palabra": "wet",
+   "inicio": 0.46,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that",
+   "inicio": 0.78,
+   "dur": 0.24
+  },
+  {
+   "palabra": "their",
+   "inicio": 1.02,
+   "dur": 0.18
+  },
+  {
+   "palabra": "skin",
+   "inicio": 1.2,
+   "dur": 0.36
+  },
+  {
+   "palabra": "started",
+   "inicio": 1.56,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.92,
+   "dur": 0.16
+  },
+  {
+   "palabra": "break",
+   "inicio": 2.08,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out",
+   "inicio": 2.28,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.5,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sores",
+   "inicio": 2.66,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.1,
+   "dur": 0.12
+  },
+  {
+   "palabra": "infections.",
+   "inicio": 3.22,
+   "dur": 0.38
+  },
+  {
+   "palabra": "And",
+   "inicio": 4.757,
+   "dur": 0.2
+  },
+  {
+   "palabra": "there",
+   "inicio": 4.957,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 5.097,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.257,
+   "dur": 0.2
+  },
+  {
+   "palabra": "daylight.",
+   "inicio": 5.457,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Not",
+   "inicio": 6.784,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 7.044,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.244,
+   "dur": 0.14
+  },
+  {
+   "palabra": "single",
+   "inicio": 7.384,
+   "dur": 0.38
+  },
+  {
+   "palabra": "minute.",
+   "inicio": 7.764,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.783,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.963,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.383,
+   "dur": 0.1
+  },
+  {
+   "palabra": "heat",
+   "inicio": 9.483,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.723,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 9.923,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It's",
+   "inicio": 11.107,
+   "dur": 0.26
+  },
+  {
+   "palabra": "miserable,",
+   "inicio": 11.367,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.187,
+   "dur": 0.1
+  },
+  {
+   "palabra": "it",
+   "inicio": 12.287,
+   "dur": 0.12
+  },
+  {
+   "palabra": "slowly",
+   "inicio": 12.407,
+   "dur": 0.42
+  },
+  {
+   "palabra": "wears",
+   "inicio": 12.827,
+   "dur": 0.36
+  },
+  {
+   "palabra": "you",
+   "inicio": 13.187,
+   "dur": 0.22
+  },
+  {
+   "palabra": "down.",
+   "inicio": 13.407,
+   "dur": 0.28
+  },
+  {
+   "palabra": "But",
+   "inicio": 14.424,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 14.604,
+   "dur": 0.26
+  },
+  {
+   "palabra": "can",
+   "inicio": 14.864,
+   "dur": 0.2
+  },
+  {
+   "palabra": "live",
+   "inicio": 15.064,
+   "dur": 0.22
+  },
+  {
+   "palabra": "through",
+   "inicio": 15.284,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it.",
+   "inicio": 15.584,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 16.432,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 16.592,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Warm",
+   "inicio": 17.494,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.734,
+   "dur": 0.2
+  },
+  {
+   "palabra": "wet",
+   "inicio": 17.934,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 18.174,
+   "dur": 0.22
+  },
+  {
+   "palabra": "my",
+   "inicio": 18.394,
+   "dur": 0.14
+  },
+  {
+   "palabra": "favorite",
+   "inicio": 18.534,
+   "dur": 0.5
+  },
+  {
+   "palabra": "weather.",
+   "inicio": 19.034,
+   "dur": 0.36
+  }
+ ]
+}
