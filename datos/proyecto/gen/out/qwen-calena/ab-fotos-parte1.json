@@ -1,0 +1,557 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Anoche revisé la galería de mi celular... y había fotos mías durmiendo. Vivo solo. Nadie más tiene llave. La primera era de hace un mes. Yo, dormido, de lado. La segunda, de hace una semana. Más cerca. La tercera era de anoche... tan cerca que se me veían las pestañas. Y en todas, al fondo, la puerta del clóset estaba entreabierta. Levanté la cabeza. La puerta del clóset estaba entreabierta. Justo como en las fotos. Y en ese momento, el celular hizo clic... y tomó otra foto solito. ¿Abro el clóset... o salgo corriendo de la casa? Comentá A o B, y seguime: la que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Anoche",
+   "inicio": 0.0,
+   "dur": 0.44
+  },
+  {
+   "palabra": "revisé",
+   "inicio": 0.44,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.84,
+   "dur": 0.08
+  },
+  {
+   "palabra": "galería",
+   "inicio": 0.92,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.34,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 1.44,
+   "dur": 0.12
+  },
+  {
+   "palabra": "celular...",
+   "inicio": 1.56,
+   "dur": 0.76
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.32,
+   "dur": 0.32
+  },
+  {
+   "palabra": "había",
+   "inicio": 2.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fotos",
+   "inicio": 2.84,
+   "dur": 0.28
+  },
+  {
+   "palabra": "mías",
+   "inicio": 3.12,
+   "dur": 0.46
+  },
+  {
+   "palabra": "durmiendo.",
+   "inicio": 3.58,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Vivo",
+   "inicio": 4.669,
+   "dur": 0.38
+  },
+  {
+   "palabra": "solo.",
+   "inicio": 5.049,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Nadie",
+   "inicio": 6.015,
+   "dur": 0.4
+  },
+  {
+   "palabra": "más",
+   "inicio": 6.415,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 6.555,
+   "dur": 0.2
+  },
+  {
+   "palabra": "llave.",
+   "inicio": 6.755,
+   "dur": 0.32
+  },
+  {
+   "palabra": "La",
+   "inicio": 7.619,
+   "dur": 0.14
+  },
+  {
+   "palabra": "primera",
+   "inicio": 7.759,
+   "dur": 0.28
+  },
+  {
+   "palabra": "era",
+   "inicio": 8.039,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.319,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hace",
+   "inicio": 8.479,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 8.639,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mes.",
+   "inicio": 8.779,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Yo,",
+   "inicio": 9.687,
+   "dur": 0.34
+  },
+  {
+   "palabra": "dormido,",
+   "inicio": 10.227,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.927,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lado.",
+   "inicio": 11.007,
+   "dur": 0.2
+  },
+  {
+   "palabra": "La",
+   "inicio": 11.906,
+   "dur": 0.16
+  },
+  {
+   "palabra": "segunda,",
+   "inicio": 12.066,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.746,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hace",
+   "inicio": 12.846,
+   "dur": 0.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 13.006,
+   "dur": 0.2
+  },
+  {
+   "palabra": "semana.",
+   "inicio": 13.206,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Más",
+   "inicio": 14.182,
+   "dur": 0.4
+  },
+  {
+   "palabra": "cerca.",
+   "inicio": 14.582,
+   "dur": 0.18
+  },
+  {
+   "palabra": "La",
+   "inicio": 15.461,
+   "dur": 0.44
+  },
+  {
+   "palabra": "tercera",
+   "inicio": 15.901,
+   "dur": 0.42
+  },
+  {
+   "palabra": "era",
+   "inicio": 16.321,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.501,
+   "dur": 0.16
+  },
+  {
+   "palabra": "anoche...",
+   "inicio": 16.661,
+   "dur": 0.82
+  },
+  {
+   "palabra": "tan",
+   "inicio": 17.481,
+   "dur": 0.36
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 17.841,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.141,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 18.341,
+   "dur": 0.14
+  },
+  {
+   "palabra": "me",
+   "inicio": 18.481,
+   "dur": 0.12
+  },
+  {
+   "palabra": "veían",
+   "inicio": 18.601,
+   "dur": 0.32
+  },
+  {
+   "palabra": "las",
+   "inicio": 18.921,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pestañas.",
+   "inicio": 19.061,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20.113,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.293,
+   "dur": 0.14
+  },
+  {
+   "palabra": "todas,",
+   "inicio": 20.433,
+   "dur": 0.2
+  },
+  {
+   "palabra": "al",
+   "inicio": 21.273,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fondo,",
+   "inicio": 21.373,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.213,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 22.313,
+   "dur": 0.3
+  },
+  {
+   "palabra": "del",
+   "inicio": 22.613,
+   "dur": 0.22
+  },
+  {
+   "palabra": "clóset",
+   "inicio": 22.833,
+   "dur": 0.52
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 23.353,
+   "dur": 0.4
+  },
+  {
+   "palabra": "entreabierta.",
+   "inicio": 23.753,
+   "dur": 0.8
+  },
+  {
+   "palabra": "Levanté",
+   "inicio": 25.134,
+   "dur": 0.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.634,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cabeza.",
+   "inicio": 25.734,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 26.802,
+   "dur": 0.16
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 26.962,
+   "dur": 0.26
+  },
+  {
+   "palabra": "del",
+   "inicio": 27.222,
+   "dur": 0.22
+  },
+  {
+   "palabra": "clóset",
+   "inicio": 27.442,
+   "dur": 0.44
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 27.882,
+   "dur": 0.32
+  },
+  {
+   "palabra": "entreabierta.",
+   "inicio": 28.202,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Justo",
+   "inicio": 29.402,
+   "dur": 0.218
+  },
+  {
+   "palabra": "como",
+   "inicio": 29.644,
+   "dur": 0.218
+  },
+  {
+   "palabra": "en",
+   "inicio": 29.886,
+   "dur": 0.218
+  },
+  {
+   "palabra": "las",
+   "inicio": 30.129,
+   "dur": 0.218
+  },
+  {
+   "palabra": "fotos.",
+   "inicio": 30.371,
+   "dur": 0.218
+  },
+  {
+   "palabra": "Y",
+   "inicio": 31.281,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 31.461,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ese",
+   "inicio": 31.581,
+   "dur": 0.18
+  },
+  {
+   "palabra": "momento,",
+   "inicio": 31.761,
+   "dur": 0.42
+  },
+  {
+   "palabra": "el",
+   "inicio": 32.341,
+   "dur": 0.18
+  },
+  {
+   "palabra": "celular",
+   "inicio": 32.521,
+   "dur": 0.42
+  },
+  {
+   "palabra": "hizo",
+   "inicio": 32.941,
+   "dur": 0.26
+  },
+  {
+   "palabra": "clic...",
+   "inicio": 33.201,
+   "dur": 0.82
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.021,
+   "dur": 0.28
+  },
+  {
+   "palabra": "tomó",
+   "inicio": 34.301,
+   "dur": 0.28
+  },
+  {
+   "palabra": "otra",
+   "inicio": 34.581,
+   "dur": 0.2
+  },
+  {
+   "palabra": "foto",
+   "inicio": 34.781,
+   "dur": 0.26
+  },
+  {
+   "palabra": "solito.",
+   "inicio": 35.041,
+   "dur": 0.5
+  },
+  {
+   "palabra": "¿Abro",
+   "inicio": 36.113,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 36.333,
+   "dur": 0.14
+  },
+  {
+   "palabra": "clóset...",
+   "inicio": 36.473,
+   "dur": 0.82
+  },
+  {
+   "palabra": "o",
+   "inicio": 37.293,
+   "dur": 0.4
+  },
+  {
+   "palabra": "salgo",
+   "inicio": 37.693,
+   "dur": 0.36
+  },
+  {
+   "palabra": "corriendo",
+   "inicio": 38.053,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 38.513,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.633,
+   "dur": 0.12
+  },
+  {
+   "palabra": "casa?",
+   "inicio": 38.753,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 39.737,
+   "dur": 0.46
+  },
+  {
+   "palabra": "A",
+   "inicio": 40.197,
+   "dur": 0.42
+  },
+  {
+   "palabra": "o",
+   "inicio": 40.617,
+   "dur": 0.16
+  },
+  {
+   "palabra": "B,",
+   "inicio": 40.777,
+   "dur": 0.22
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.377,
+   "dur": 0.26
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 41.637,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 42.557,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 42.797,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gane",
+   "inicio": 42.937,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 43.237,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 43.457,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 43.577,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 43.797,
+   "dur": 0.26
+  }
+ ]
+}
