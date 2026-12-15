@@ -1,0 +1,262 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The drop. The impact. The deep water. For you, two reds and three yellows. For me, four greens and a yellow. But here's the thing. Roger wasn't made of anything special. He was a seven year old in a life jacket.",
+ "lineas": [
+  {
+   "texto": "The drop.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.564
+  },
+  {
+   "texto": "The impact.",
+   "parrafo": 0,
+   "t0": 1.014,
+   "dur": 1.177
+  },
+  {
+   "texto": "The deep water.",
+   "parrafo": 0,
+   "t0": 2.641,
+   "dur": 1.004
+  },
+  {
+   "texto": "For you, two reds and three yellows.",
+   "parrafo": 0,
+   "t0": 4.095,
+   "dur": 2.771
+  },
+  {
+   "texto": "For me, four greens and a yellow.",
+   "parrafo": 0,
+   "t0": 7.316,
+   "dur": 2.597
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 10.363,
+   "dur": 0.917
+  },
+  {
+   "texto": "Roger wasn't made of anything special.",
+   "parrafo": 0,
+   "t0": 11.73,
+   "dur": 2.297
+  },
+  {
+   "texto": "He was a seven year old in a life jacket.",
+   "parrafo": 0,
+   "t0": 14.477,
+   "dur": 2.372
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "drop.",
+   "inicio": 0.12,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.014,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impact.",
+   "inicio": 1.174,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.641,
+   "dur": 0.12
+  },
+  {
+   "palabra": "deep",
+   "inicio": 2.761,
+   "dur": 0.22
+  },
+  {
+   "palabra": "water.",
+   "inicio": 2.981,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 4.095,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 4.295,
+   "dur": 0.3
+  },
+  {
+   "palabra": "two",
+   "inicio": 4.955,
+   "dur": 0.34
+  },
+  {
+   "palabra": "reds",
+   "inicio": 5.295,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.715,
+   "dur": 0.08
+  },
+  {
+   "palabra": "three",
+   "inicio": 5.795,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellows.",
+   "inicio": 6.075,
+   "dur": 0.76
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.316,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me,",
+   "inicio": 7.516,
+   "dur": 0.26
+  },
+  {
+   "palabra": "four",
+   "inicio": 8.116,
+   "dur": 0.32
+  },
+  {
+   "palabra": "greens",
+   "inicio": 8.436,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.816,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.136,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 9.296,
+   "dur": 0.28
+  },
+  {
+   "palabra": "But",
+   "inicio": 10.363,
+   "dur": 0.16
+  },
+  {
+   "palabra": "here's",
+   "inicio": 10.523,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.803,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 10.923,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Roger",
+   "inicio": 11.73,
+   "dur": 0.3
+  },
+  {
+   "palabra": "wasn't",
+   "inicio": 12.03,
+   "dur": 0.48
+  },
+  {
+   "palabra": "made",
+   "inicio": 12.51,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.69,
+   "dur": 0.16
+  },
+  {
+   "palabra": "anything",
+   "inicio": 12.85,
+   "dur": 0.3
+  },
+  {
+   "palabra": "special.",
+   "inicio": 13.15,
+   "dur": 0.44
+  },
+  {
+   "palabra": "He",
+   "inicio": 14.477,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 14.657,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.837,
+   "dur": 0.12
+  },
+  {
+   "palabra": "seven",
+   "inicio": 14.957,
+   "dur": 0.28
+  },
+  {
+   "palabra": "year",
+   "inicio": 15.237,
+   "dur": 0.24
+  },
+  {
+   "palabra": "old",
+   "inicio": 15.477,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.717,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.837,
+   "dur": 0.08
+  },
+  {
+   "palabra": "life",
+   "inicio": 15.917,
+   "dur": 0.2
+  },
+  {
+   "palabra": "jacket.",
+   "inicio": 16.117,
+   "dur": 0.4
+  }
+ ]
+}
