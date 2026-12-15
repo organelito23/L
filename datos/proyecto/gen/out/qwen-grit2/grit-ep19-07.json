@@ -1,0 +1,372 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Its mouth balloons out like a giant net, and scoops up tons of water and fish in one gulp. Experts think the whale was feeding, and simply didn't see him. Michael felt a huge bump. Then everything went dark. At first he thought a shark had got him. But he felt no teeth. Then it hit him. He was inside a whale's mouth.",
+ "lineas": [
+  {
+   "texto": "Its mouth balloons out like a giant net, and scoops up tons of water and fish in one gulp.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.936
+  },
+  {
+   "texto": "Experts think the whale was feeding, and simply didn't see him.",
+   "parrafo": 0,
+   "t0": 5.386,
+   "dur": 4.109
+  },
+  {
+   "texto": "Michael felt a huge bump.",
+   "parrafo": 0,
+   "t0": 9.945,
+   "dur": 2.013
+  },
+  {
+   "texto": "Then everything went dark.",
+   "parrafo": 0,
+   "t0": 12.407,
+   "dur": 1.821
+  },
+  {
+   "texto": "At first he thought a shark had got him.",
+   "parrafo": 0,
+   "t0": 14.678,
+   "dur": 2.044
+  },
+  {
+   "texto": "But he felt no teeth.",
+   "parrafo": 0,
+   "t0": 17.173,
+   "dur": 1.332
+  },
+  {
+   "texto": "Then it hit him.",
+   "parrafo": 0,
+   "t0": 18.954,
+   "dur": 0.911
+  },
+  {
+   "texto": "He was inside a whale's mouth.",
+   "parrafo": 0,
+   "t0": 20.315,
+   "dur": 1.75
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Its",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mouth",
+   "inicio": 0.16,
+   "dur": 0.28
+  },
+  {
+   "palabra": "balloons",
+   "inicio": 0.44,
+   "dur": 0.34
+  },
+  {
+   "palabra": "out",
+   "inicio": 0.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "like",
+   "inicio": 1.04,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.22,
+   "dur": 0.12
+  },
+  {
+   "palabra": "giant",
+   "inicio": 1.34,
+   "dur": 0.3
+  },
+  {
+   "palabra": "net,",
+   "inicio": 1.64,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.22,
+   "dur": 0.24
+  },
+  {
+   "palabra": "scoops",
+   "inicio": 2.46,
+   "dur": 0.38
+  },
+  {
+   "palabra": "up",
+   "inicio": 2.84,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tons",
+   "inicio": 2.96,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "water",
+   "inicio": 3.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fish",
+   "inicio": 3.84,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.1,
+   "dur": 0.16
+  },
+  {
+   "palabra": "one",
+   "inicio": 4.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "gulp.",
+   "inicio": 4.44,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Experts",
+   "inicio": 5.386,
+   "dur": 0.62
+  },
+  {
+   "palabra": "think",
+   "inicio": 6.006,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.166,
+   "dur": 0.22
+  },
+  {
+   "palabra": "whale",
+   "inicio": 6.386,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.626,
+   "dur": 0.34
+  },
+  {
+   "palabra": "feeding,",
+   "inicio": 6.966,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.806,
+   "dur": 0.12
+  },
+  {
+   "palabra": "simply",
+   "inicio": 7.926,
+   "dur": 0.4
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 8.326,
+   "dur": 0.46
+  },
+  {
+   "palabra": "see",
+   "inicio": 8.786,
+   "dur": 0.18
+  },
+  {
+   "palabra": "him.",
+   "inicio": 8.966,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Michael",
+   "inicio": 9.945,
+   "dur": 0.36
+  },
+  {
+   "palabra": "felt",
+   "inicio": 10.304,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.685,
+   "dur": 0.24
+  },
+  {
+   "palabra": "huge",
+   "inicio": 10.925,
+   "dur": 0.36
+  },
+  {
+   "palabra": "bump.",
+   "inicio": 11.285,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Then",
+   "inicio": 12.407,
+   "dur": 0.2
+  },
+  {
+   "palabra": "everything",
+   "inicio": 12.607,
+   "dur": 0.46
+  },
+  {
+   "palabra": "went",
+   "inicio": 13.067,
+   "dur": 0.4
+  },
+  {
+   "palabra": "dark.",
+   "inicio": 13.467,
+   "dur": 0.3
+  },
+  {
+   "palabra": "At",
+   "inicio": 14.678,
+   "dur": 0.18
+  },
+  {
+   "palabra": "first",
+   "inicio": 14.858,
+   "dur": 0.32
+  },
+  {
+   "palabra": "he",
+   "inicio": 15.178,
+   "dur": 0.28
+  },
+  {
+   "palabra": "thought",
+   "inicio": 15.458,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.658,
+   "dur": 0.14
+  },
+  {
+   "palabra": "shark",
+   "inicio": 15.798,
+   "dur": 0.24
+  },
+  {
+   "palabra": "had",
+   "inicio": 16.038,
+   "dur": 0.16
+  },
+  {
+   "palabra": "got",
+   "inicio": 16.198,
+   "dur": 0.2
+  },
+  {
+   "palabra": "him.",
+   "inicio": 16.398,
+   "dur": 0.2
+  },
+  {
+   "palabra": "But",
+   "inicio": 17.173,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he",
+   "inicio": 17.313,
+   "dur": 0.12
+  },
+  {
+   "palabra": "felt",
+   "inicio": 17.433,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 17.653,
+   "dur": 0.3
+  },
+  {
+   "palabra": "teeth.",
+   "inicio": 17.953,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Then",
+   "inicio": 18.954,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 19.134,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hit",
+   "inicio": 19.274,
+   "dur": 0.22
+  },
+  {
+   "palabra": "him.",
+   "inicio": 19.494,
+   "dur": 0.24
+  },
+  {
+   "palabra": "He",
+   "inicio": 20.315,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 20.455,
+   "dur": 0.16
+  },
+  {
+   "palabra": "inside",
+   "inicio": 20.615,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.035,
+   "dur": 0.16
+  },
+  {
+   "palabra": "whale's",
+   "inicio": 21.195,
+   "dur": 0.4
+  },
+  {
+   "palabra": "mouth.",
+   "inicio": 21.595,
+   "dur": 0.22
+  }
+ ]
+}
