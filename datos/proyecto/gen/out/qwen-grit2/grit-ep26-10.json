@@ -1,0 +1,257 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Away from the windows, you'd be fine. Right next to one, you could get hurt. For me? Broken glass needs something to cut. I'm smaller than a grain of sand. The shock wave just rolls over me. Green. Stage three.",
+ "lineas": [
+  {
+   "texto": "Away from the windows, you'd be fine.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.212
+  },
+  {
+   "texto": "Right next to one, you could get hurt.",
+   "parrafo": 0,
+   "t0": 2.662,
+   "dur": 2.118
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 5.23,
+   "dur": 0.562
+  },
+  {
+   "texto": "Broken glass needs something to cut.",
+   "parrafo": 0,
+   "t0": 6.292,
+   "dur": 1.864
+  },
+  {
+   "texto": "I'm smaller than a grain of sand.",
+   "parrafo": 0,
+   "t0": 8.606,
+   "dur": 1.838
+  },
+  {
+   "texto": "The shock wave just rolls over me.",
+   "parrafo": 0,
+   "t0": 10.894,
+   "dur": 2.05
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 13.394,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 14.573,
+   "dur": 0.946
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Away",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "from",
+   "inicio": 0.28,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.54,
+   "dur": 0.14
+  },
+  {
+   "palabra": "windows,",
+   "inicio": 0.68,
+   "dur": 0.4
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 1.2,
+   "dur": 0.16
+  },
+  {
+   "palabra": "be",
+   "inicio": 1.36,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 1.48,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Right",
+   "inicio": 2.662,
+   "dur": 0.22
+  },
+  {
+   "palabra": "next",
+   "inicio": 2.882,
+   "dur": 0.38
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.262,
+   "dur": 0.24
+  },
+  {
+   "palabra": "one,",
+   "inicio": 3.502,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.802,
+   "dur": 0.1
+  },
+  {
+   "palabra": "could",
+   "inicio": 3.902,
+   "dur": 0.24
+  },
+  {
+   "palabra": "get",
+   "inicio": 4.142,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hurt.",
+   "inicio": 4.322,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.23,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 5.39,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Broken",
+   "inicio": 6.292,
+   "dur": 0.32
+  },
+  {
+   "palabra": "glass",
+   "inicio": 6.612,
+   "dur": 0.3
+  },
+  {
+   "palabra": "needs",
+   "inicio": 6.912,
+   "dur": 0.34
+  },
+  {
+   "palabra": "something",
+   "inicio": 7.252,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.552,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cut.",
+   "inicio": 7.792,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 8.606,
+   "dur": 0.22
+  },
+  {
+   "palabra": "smaller",
+   "inicio": 8.826,
+   "dur": 0.42
+  },
+  {
+   "palabra": "than",
+   "inicio": 9.246,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.486,
+   "dur": 0.1
+  },
+  {
+   "palabra": "grain",
+   "inicio": 9.586,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.766,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 9.906,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.894,
+   "dur": 0.1
+  },
+  {
+   "palabra": "shock",
+   "inicio": 10.994,
+   "dur": 0.3
+  },
+  {
+   "palabra": "wave",
+   "inicio": 11.294,
+   "dur": 0.26
+  },
+  {
+   "palabra": "just",
+   "inicio": 11.554,
+   "dur": 0.24
+  },
+  {
+   "palabra": "rolls",
+   "inicio": 11.794,
+   "dur": 0.36
+  },
+  {
+   "palabra": "over",
+   "inicio": 12.154,
+   "dur": 0.34
+  },
+  {
+   "palabra": "me.",
+   "inicio": 12.494,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 13.394,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 14.573,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 14.913,
+   "dur": 0.36
+  }
+ ]
+}
