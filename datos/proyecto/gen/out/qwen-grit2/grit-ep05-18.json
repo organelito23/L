@@ -1,0 +1,502 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "His parachute caught in a tree, and he slammed into the trunk. His helmet saved him. Then he found his way out of the woods, and got help. He spent weeks in the hospital with frostbite and injuries from the low pressure. And he lived another fifty years. He even wrote a book about it, called The Man Who Rode the Thunder. Wisnierska woke up still flying, covered in ice, as the paraglider slowly came down. She landed more than three hours after taking off, about sixty kilometers away.",
+ "lineas": [
+  {
+   "texto": "His parachute caught in a tree, and he slammed into the trunk.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.79
+  },
+  {
+   "texto": "His helmet saved him.",
+   "parrafo": 0,
+   "t0": 4.24,
+   "dur": 1.678
+  },
+  {
+   "texto": "Then he found his way out of the woods, and got help.",
+   "parrafo": 0,
+   "t0": 6.368,
+   "dur": 2.344
+  },
+  {
+   "texto": "He spent weeks in the hospital with frostbite and injuries from the low pressure.",
+   "parrafo": 0,
+   "t0": 9.162,
+   "dur": 4.282
+  },
+  {
+   "texto": "And he lived another fifty years.",
+   "parrafo": 0,
+   "t0": 13.895,
+   "dur": 2.126
+  },
+  {
+   "texto": "He even wrote a book about it, called The Man Who Rode the Thunder.",
+   "parrafo": 0,
+   "t0": 16.47,
+   "dur": 3.84
+  },
+  {
+   "texto": "Wisnierska woke up still flying, covered in ice, as the paraglider slowly came down.",
+   "parrafo": 0,
+   "t0": 20.761,
+   "dur": 5.219
+  },
+  {
+   "texto": "She landed more than three hours after taking off, about sixty kilometers away.",
+   "parrafo": 0,
+   "t0": 26.43,
+   "dur": 4.37
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "His",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "parachute",
+   "inicio": 0.18,
+   "dur": 0.48
+  },
+  {
+   "palabra": "caught",
+   "inicio": 0.66,
+   "dur": 0.42
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.08,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.32,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tree,",
+   "inicio": 1.42,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.06,
+   "dur": 0.08
+  },
+  {
+   "palabra": "he",
+   "inicio": 2.14,
+   "dur": 0.1
+  },
+  {
+   "palabra": "slammed",
+   "inicio": 2.24,
+   "dur": 0.46
+  },
+  {
+   "palabra": "into",
+   "inicio": 2.7,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.1,
+   "dur": 0.14
+  },
+  {
+   "palabra": "trunk.",
+   "inicio": 3.24,
+   "dur": 0.28
+  },
+  {
+   "palabra": "His",
+   "inicio": 4.24,
+   "dur": 0.18
+  },
+  {
+   "palabra": "helmet",
+   "inicio": 4.42,
+   "dur": 0.42
+  },
+  {
+   "palabra": "saved",
+   "inicio": 4.84,
+   "dur": 0.4
+  },
+  {
+   "palabra": "him.",
+   "inicio": 5.24,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Then",
+   "inicio": 6.368,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 6.548,
+   "dur": 0.1
+  },
+  {
+   "palabra": "found",
+   "inicio": 6.648,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 6.888,
+   "dur": 0.18
+  },
+  {
+   "palabra": "way",
+   "inicio": 7.068,
+   "dur": 0.16
+  },
+  {
+   "palabra": "out",
+   "inicio": 7.228,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.408,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.528,
+   "dur": 0.1
+  },
+  {
+   "palabra": "woods,",
+   "inicio": 7.628,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.028,
+   "dur": 0.06
+  },
+  {
+   "palabra": "got",
+   "inicio": 8.048,
+   "dur": 0.18
+  },
+  {
+   "palabra": "help.",
+   "inicio": 8.228,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.162,
+   "dur": 0.16
+  },
+  {
+   "palabra": "spent",
+   "inicio": 9.322,
+   "dur": 0.24
+  },
+  {
+   "palabra": "weeks",
+   "inicio": 9.562,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.902,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.142,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hospital",
+   "inicio": 10.242,
+   "dur": 0.38
+  },
+  {
+   "palabra": "with",
+   "inicio": 10.622,
+   "dur": 0.26
+  },
+  {
+   "palabra": "frostbite",
+   "inicio": 10.882,
+   "dur": 0.7
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.582,
+   "dur": 0.12
+  },
+  {
+   "palabra": "injuries",
+   "inicio": 11.702,
+   "dur": 0.4
+  },
+  {
+   "palabra": "from",
+   "inicio": 12.102,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.402,
+   "dur": 0.12
+  },
+  {
+   "palabra": "low",
+   "inicio": 12.522,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pressure.",
+   "inicio": 12.722,
+   "dur": 0.36
+  },
+  {
+   "palabra": "And",
+   "inicio": 13.894,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 14.054,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lived",
+   "inicio": 14.154,
+   "dur": 0.2
+  },
+  {
+   "palabra": "another",
+   "inicio": 14.355,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 14.635,
+   "dur": 0.46
+  },
+  {
+   "palabra": "years.",
+   "inicio": 15.094,
+   "dur": 0.5
+  },
+  {
+   "palabra": "He",
+   "inicio": 16.47,
+   "dur": 0.16
+  },
+  {
+   "palabra": "even",
+   "inicio": 16.63,
+   "dur": 0.26
+  },
+  {
+   "palabra": "wrote",
+   "inicio": 16.89,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.13,
+   "dur": 0.14
+  },
+  {
+   "palabra": "book",
+   "inicio": 17.27,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 17.47,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it,",
+   "inicio": 17.71,
+   "dur": 0.22
+  },
+  {
+   "palabra": "called",
+   "inicio": 18.03,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.37,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Man",
+   "inicio": 18.59,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Who",
+   "inicio": 18.87,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Rode",
+   "inicio": 19.11,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.53,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Thunder.",
+   "inicio": 19.71,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Wisnierska",
+   "inicio": 20.796,
+   "dur": 0.313
+  },
+  {
+   "palabra": "woke",
+   "inicio": 21.143,
+   "dur": 0.313
+  },
+  {
+   "palabra": "up",
+   "inicio": 21.491,
+   "dur": 0.313
+  },
+  {
+   "palabra": "still",
+   "inicio": 21.839,
+   "dur": 0.313
+  },
+  {
+   "palabra": "flying,",
+   "inicio": 22.187,
+   "dur": 0.313
+  },
+  {
+   "palabra": "covered",
+   "inicio": 22.535,
+   "dur": 0.313
+  },
+  {
+   "palabra": "in",
+   "inicio": 22.883,
+   "dur": 0.313
+  },
+  {
+   "palabra": "ice,",
+   "inicio": 23.231,
+   "dur": 0.313
+  },
+  {
+   "palabra": "as",
+   "inicio": 23.579,
+   "dur": 0.313
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.927,
+   "dur": 0.313
+  },
+  {
+   "palabra": "paraglider",
+   "inicio": 24.275,
+   "dur": 0.313
+  },
+  {
+   "palabra": "slowly",
+   "inicio": 24.623,
+   "dur": 0.313
+  },
+  {
+   "palabra": "came",
+   "inicio": 24.971,
+   "dur": 0.313
+  },
+  {
+   "palabra": "down.",
+   "inicio": 25.319,
+   "dur": 0.313
+  },
+  {
+   "palabra": "She",
+   "inicio": 26.43,
+   "dur": 0.24
+  },
+  {
+   "palabra": "landed",
+   "inicio": 26.67,
+   "dur": 0.34
+  },
+  {
+   "palabra": "more",
+   "inicio": 27.01,
+   "dur": 0.26
+  },
+  {
+   "palabra": "than",
+   "inicio": 27.27,
+   "dur": 0.22
+  },
+  {
+   "palabra": "three",
+   "inicio": 27.49,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hours",
+   "inicio": 27.79,
+   "dur": 0.36
+  },
+  {
+   "palabra": "after",
+   "inicio": 28.15,
+   "dur": 0.36
+  },
+  {
+   "palabra": "taking",
+   "inicio": 28.51,
+   "dur": 0.32
+  },
+  {
+   "palabra": "off,",
+   "inicio": 28.83,
+   "dur": 0.32
+  },
+  {
+   "palabra": "about",
+   "inicio": 29.23,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 29.37,
+   "dur": 0.38
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 29.75,
+   "dur": 0.44
+  },
+  {
+   "palabra": "away.",
+   "inicio": 30.19,
+   "dur": 0.36
+  }
+ ]
+}
