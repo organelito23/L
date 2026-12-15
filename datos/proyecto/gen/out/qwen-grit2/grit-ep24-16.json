@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "June, nineteen seventy seven. Roy is fishing for trout. Lightning hits him on the top of his head. His hair catches fire, one more time. It burns his chest and his stomach. And then a bear shows up and goes for his fish. In the United States, the chance of being hit by lightning in your whole life is about one in fifteen thousand. Roy was hit seven times.",
+ "lineas": [
+  {
+   "texto": "June, nineteen seventy seven.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.63
+  },
+  {
+   "texto": "Roy is fishing for trout.",
+   "parrafo": 0,
+   "t0": 2.08,
+   "dur": 2.016
+  },
+  {
+   "texto": "Lightning hits him on the top of his head.",
+   "parrafo": 0,
+   "t0": 4.546,
+   "dur": 2.138
+  },
+  {
+   "texto": "His hair catches fire, one more time.",
+   "parrafo": 0,
+   "t0": 7.134,
+   "dur": 2.381
+  },
+  {
+   "texto": "It burns his chest and his stomach.",
+   "parrafo": 0,
+   "t0": 9.965,
+   "dur": 1.867
+  },
+  {
+   "texto": "And then a bear shows up and goes for his fish.",
+   "parrafo": 0,
+   "t0": 12.282,
+   "dur": 2.273
+  },
+  {
+   "texto": "In the United States, the chance of being hit by lightning in your whole life is about one in fifteen thousand.",
+   "parrafo": 0,
+   "t0": 15.005,
+   "dur": 6.753
+  },
+  {
+   "texto": "Roy was hit seven times.",
+   "parrafo": 0,
+   "t0": 22.209,
+   "dur": 2.218
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "June,",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.46,
+   "dur": 0.16
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 0.62,
+   "dur": 0.38
+  },
+  {
+   "palabra": "seven.",
+   "inicio": 1.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Roy",
+   "inicio": 2.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.68,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fishing",
+   "inicio": 3.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 3.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "trout.",
+   "inicio": 3.52,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Lightning",
+   "inicio": 4.546,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hits",
+   "inicio": 4.886,
+   "dur": 0.34
+  },
+  {
+   "palabra": "him",
+   "inicio": 5.226,
+   "dur": 0.16
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.386,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.506,
+   "dur": 0.08
+  },
+  {
+   "palabra": "top",
+   "inicio": 5.586,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.826,
+   "dur": 0.12
+  },
+  {
+   "palabra": "his",
+   "inicio": 5.946,
+   "dur": 0.12
+  },
+  {
+   "palabra": "head.",
+   "inicio": 6.066,
+   "dur": 0.22
+  },
+  {
+   "palabra": "His",
+   "inicio": 7.134,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hair",
+   "inicio": 7.294,
+   "dur": 0.24
+  },
+  {
+   "palabra": "catches",
+   "inicio": 7.534,
+   "dur": 0.34
+  },
+  {
+   "palabra": "fire,",
+   "inicio": 7.874,
+   "dur": 0.42
+  },
+  {
+   "palabra": "one",
+   "inicio": 8.494,
+   "dur": 0.24
+  },
+  {
+   "palabra": "more",
+   "inicio": 8.734,
+   "dur": 0.24
+  },
+  {
+   "palabra": "time.",
+   "inicio": 8.974,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It",
+   "inicio": 9.965,
+   "dur": 0.14
+  },
+  {
+   "palabra": "burns",
+   "inicio": 10.105,
+   "dur": 0.26
+  },
+  {
+   "palabra": "his",
+   "inicio": 10.365,
+   "dur": 0.24
+  },
+  {
+   "palabra": "chest",
+   "inicio": 10.605,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.005,
+   "dur": 0.18
+  },
+  {
+   "palabra": "his",
+   "inicio": 11.185,
+   "dur": 0.12
+  },
+  {
+   "palabra": "stomach.",
+   "inicio": 11.305,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.282,
+   "dur": 0.18
+  },
+  {
+   "palabra": "then",
+   "inicio": 12.462,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.602,
+   "dur": 0.08
+  },
+  {
+   "palabra": "bear",
+   "inicio": 12.682,
+   "dur": 0.16
+  },
+  {
+   "palabra": "shows",
+   "inicio": 12.842,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up",
+   "inicio": 13.122,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.382,
+   "dur": 0.18
+  },
+  {
+   "palabra": "goes",
+   "inicio": 13.562,
+   "dur": 0.18
+  },
+  {
+   "palabra": "for",
+   "inicio": 13.742,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 13.942,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fish.",
+   "inicio": 14.062,
+   "dur": 0.2
+  },
+  {
+   "palabra": "In",
+   "inicio": 15.005,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.165,
+   "dur": 0.12
+  },
+  {
+   "palabra": "United",
+   "inicio": 15.285,
+   "dur": 0.28
+  },
+  {
+   "palabra": "States,",
+   "inicio": 15.565,
+   "dur": 0.58
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.465,
+   "dur": 0.1
+  },
+  {
+   "palabra": "chance",
+   "inicio": 16.565,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.865,
+   "dur": 0.16
+  },
+  {
+   "palabra": "being",
+   "inicio": 17.025,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hit",
+   "inicio": 17.225,
+   "dur": 0.24
+  },
+  {
+   "palabra": "by",
+   "inicio": 17.465,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lightning",
+   "inicio": 17.645,
+   "dur": 0.42
+  },
+  {
+   "palabra": "in",
+   "inicio": 18.065,
+   "dur": 0.28
+  },
+  {
+   "palabra": "your",
+   "inicio": 18.345,
+   "dur": 0.14
+  },
+  {
+   "palabra": "whole",
+   "inicio": 18.485,
+   "dur": 0.3
+  },
+  {
+   "palabra": "life",
+   "inicio": 18.785,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 19.165,
+   "dur": 0.36
+  },
+  {
+   "palabra": "about",
+   "inicio": 19.525,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one",
+   "inicio": 19.725,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 20.105,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fifteen",
+   "inicio": 20.245,
+   "dur": 0.38
+  },
+  {
+   "palabra": "thousand.",
+   "inicio": 20.625,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Roy",
+   "inicio": 22.209,
+   "dur": 0.36
+  },
+  {
+   "palabra": "was",
+   "inicio": 22.569,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hit",
+   "inicio": 22.889,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seven",
+   "inicio": 23.069,
+   "dur": 0.34
+  },
+  {
+   "palabra": "times.",
+   "inicio": 23.409,
+   "dur": 0.46
+  }
+ ]
+}
