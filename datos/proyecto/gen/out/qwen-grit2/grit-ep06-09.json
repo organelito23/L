@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It's not like the movies, where you explode. But the water in your mouth, your eyes and your lungs would start to boil, and you'd pass out in seconds. Weaver was wearing a full pressure suit, like a spacesuit. When the plane broke apart, it inflated automatically, fed by an emergency oxygen bottle. That suit is the only reason he lived. Without it, red. With it, yellow. For me?",
+ "lineas": [
+  {
+   "texto": "It's not like the movies, where you explode.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.981
+  },
+  {
+   "texto": "But the water in your mouth, your eyes and your lungs would start to boil, and you'd pass out in seconds.",
+   "parrafo": 0,
+   "t0": 2.431,
+   "dur": 5.976
+  },
+  {
+   "texto": "Weaver was wearing a full pressure suit, like a spacesuit.",
+   "parrafo": 0,
+   "t0": 8.857,
+   "dur": 3.15
+  },
+  {
+   "texto": "When the plane broke apart, it inflated automatically, fed by an emergency oxygen bottle.",
+   "parrafo": 0,
+   "t0": 12.457,
+   "dur": 5.123
+  },
+  {
+   "texto": "That suit is the only reason he lived.",
+   "parrafo": 0,
+   "t0": 18.03,
+   "dur": 2.216
+  },
+  {
+   "texto": "Without it, red.",
+   "parrafo": 0,
+   "t0": 20.697,
+   "dur": 1.412
+  },
+  {
+   "texto": "With it, yellow.",
+   "parrafo": 0,
+   "t0": 22.558,
+   "dur": 1.398
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 24.407,
+   "dur": 0.562
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It's",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not",
+   "inicio": 0.22,
+   "dur": 0.14
+  },
+  {
+   "palabra": "like",
+   "inicio": 0.36,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.5,
+   "dur": 0.12
+  },
+  {
+   "palabra": "movies,",
+   "inicio": 0.62,
+   "dur": 0.26
+  },
+  {
+   "palabra": "where",
+   "inicio": 0.96,
+   "dur": 0.14
+  },
+  {
+   "palabra": "you",
+   "inicio": 1.1,
+   "dur": 0.12
+  },
+  {
+   "palabra": "explode.",
+   "inicio": 1.22,
+   "dur": 0.36
+  },
+  {
+   "palabra": "But",
+   "inicio": 2.431,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.611,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water",
+   "inicio": 2.771,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.111,
+   "dur": 0.26
+  },
+  {
+   "palabra": "your",
+   "inicio": 3.371,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mouth,",
+   "inicio": 3.491,
+   "dur": 0.4
+  },
+  {
+   "palabra": "your",
+   "inicio": 4.231,
+   "dur": 0.08
+  },
+  {
+   "palabra": "eyes",
+   "inicio": 4.311,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.691,
+   "dur": 0.2
+  },
+  {
+   "palabra": "your",
+   "inicio": 4.891,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lungs",
+   "inicio": 5.011,
+   "dur": 0.34
+  },
+  {
+   "palabra": "would",
+   "inicio": 5.351,
+   "dur": 0.22
+  },
+  {
+   "palabra": "start",
+   "inicio": 5.571,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.811,
+   "dur": 0.2
+  },
+  {
+   "palabra": "boil,",
+   "inicio": 6.011,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.471,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.591,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pass",
+   "inicio": 6.751,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out",
+   "inicio": 7.011,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.271,
+   "dur": 0.14
+  },
+  {
+   "palabra": "seconds.",
+   "inicio": 7.411,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Weaver",
+   "inicio": 8.857,
+   "dur": 0.32
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.177,
+   "dur": 0.18
+  },
+  {
+   "palabra": "wearing",
+   "inicio": 9.357,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.597,
+   "dur": 0.2
+  },
+  {
+   "palabra": "full",
+   "inicio": 9.797,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 9.997,
+   "dur": 0.36
+  },
+  {
+   "palabra": "suit,",
+   "inicio": 10.357,
+   "dur": 0.46
+  },
+  {
+   "palabra": "like",
+   "inicio": 11.057,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.217,
+   "dur": 0.12
+  },
+  {
+   "palabra": "spacesuit.",
+   "inicio": 11.337,
+   "dur": 0.54
+  },
+  {
+   "palabra": "When",
+   "inicio": 12.457,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.597,
+   "dur": 0.12
+  },
+  {
+   "palabra": "plane",
+   "inicio": 12.717,
+   "dur": 0.28
+  },
+  {
+   "palabra": "broke",
+   "inicio": 12.997,
+   "dur": 0.24
+  },
+  {
+   "palabra": "apart,",
+   "inicio": 13.237,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it",
+   "inicio": 13.757,
+   "dur": 0.1
+  },
+  {
+   "palabra": "inflated",
+   "inicio": 13.857,
+   "dur": 0.52
+  },
+  {
+   "palabra": "automatically,",
+   "inicio": 14.377,
+   "dur": 0.72
+  },
+  {
+   "palabra": "fed",
+   "inicio": 15.497,
+   "dur": 0.16
+  },
+  {
+   "palabra": "by",
+   "inicio": 15.657,
+   "dur": 0.24
+  },
+  {
+   "palabra": "an",
+   "inicio": 15.897,
+   "dur": 0.12
+  },
+  {
+   "palabra": "emergency",
+   "inicio": 16.017,
+   "dur": 0.42
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 16.437,
+   "dur": 0.56
+  },
+  {
+   "palabra": "bottle.",
+   "inicio": 16.997,
+   "dur": 0.36
+  },
+  {
+   "palabra": "That",
+   "inicio": 18.03,
+   "dur": 0.18
+  },
+  {
+   "palabra": "suit",
+   "inicio": 18.21,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 18.53,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.71,
+   "dur": 0.14
+  },
+  {
+   "palabra": "only",
+   "inicio": 18.85,
+   "dur": 0.28
+  },
+  {
+   "palabra": "reason",
+   "inicio": 19.13,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 19.51,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lived.",
+   "inicio": 19.73,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Without",
+   "inicio": 20.697,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it,",
+   "inicio": 20.997,
+   "dur": 0.3
+  },
+  {
+   "palabra": "red.",
+   "inicio": 21.557,
+   "dur": 0.28
+  },
+  {
+   "palabra": "With",
+   "inicio": 22.558,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it,",
+   "inicio": 22.758,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 23.278,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 24.407,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 24.567,
+   "dur": 0.16
+  }
+ ]
+}
