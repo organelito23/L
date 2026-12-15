@@ -1,0 +1,307 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So hour by hour, he got colder. Then, in the dark, he saw fins. Sharks. Circling about ten feet away. John stayed as still and calm as he could. After a while, they swam off. Later, a giant sunfish, bigger than him, bumped into his legs. He kicked it away.",
+ "lineas": [
+  {
+   "texto": "So hour by hour, he got colder.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.284
+  },
+  {
+   "texto": "Then, in the dark, he saw fins.",
+   "parrafo": 0,
+   "t0": 2.734,
+   "dur": 2.241
+  },
+  {
+   "texto": "Sharks.",
+   "parrafo": 0,
+   "t0": 5.425,
+   "dur": 0.777
+  },
+  {
+   "texto": "Circling about ten feet away.",
+   "parrafo": 0,
+   "t0": 6.652,
+   "dur": 2.161
+  },
+  {
+   "texto": "John stayed as still and calm as he could.",
+   "parrafo": 0,
+   "t0": 9.263,
+   "dur": 2.343
+  },
+  {
+   "texto": "After a while, they swam off.",
+   "parrafo": 0,
+   "t0": 12.056,
+   "dur": 1.769
+  },
+  {
+   "texto": "Later, a giant sunfish, bigger than him, bumped into his legs.",
+   "parrafo": 0,
+   "t0": 14.275,
+   "dur": 4.279
+  },
+  {
+   "texto": "He kicked it away.",
+   "parrafo": 0,
+   "t0": 19.004,
+   "dur": 1.066
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hour",
+   "inicio": 0.22,
+   "dur": 0.36
+  },
+  {
+   "palabra": "by",
+   "inicio": 0.58,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hour,",
+   "inicio": 0.82,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 1.3,
+   "dur": 0.08
+  },
+  {
+   "palabra": "got",
+   "inicio": 1.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "colder.",
+   "inicio": 1.56,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Then,",
+   "inicio": 2.734,
+   "dur": 0.16
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.994,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.034,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dark,",
+   "inicio": 3.134,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 3.714,
+   "dur": 0.06
+  },
+  {
+   "palabra": "saw",
+   "inicio": 3.774,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fins.",
+   "inicio": 4.054,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Sharks.",
+   "inicio": 5.425,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Circling",
+   "inicio": 6.652,
+   "dur": 0.58
+  },
+  {
+   "palabra": "about",
+   "inicio": 7.232,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ten",
+   "inicio": 7.472,
+   "dur": 0.38
+  },
+  {
+   "palabra": "feet",
+   "inicio": 7.852,
+   "dur": 0.3
+  },
+  {
+   "palabra": "away.",
+   "inicio": 8.152,
+   "dur": 0.32
+  },
+  {
+   "palabra": "John",
+   "inicio": 9.263,
+   "dur": 0.28
+  },
+  {
+   "palabra": "stayed",
+   "inicio": 9.543,
+   "dur": 0.36
+  },
+  {
+   "palabra": "as",
+   "inicio": 9.903,
+   "dur": 0.22
+  },
+  {
+   "palabra": "still",
+   "inicio": 10.123,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.423,
+   "dur": 0.2
+  },
+  {
+   "palabra": "calm",
+   "inicio": 10.623,
+   "dur": 0.28
+  },
+  {
+   "palabra": "as",
+   "inicio": 10.903,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he",
+   "inicio": 11.043,
+   "dur": 0.1
+  },
+  {
+   "palabra": "could.",
+   "inicio": 11.143,
+   "dur": 0.22
+  },
+  {
+   "palabra": "After",
+   "inicio": 12.056,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.376,
+   "dur": 0.18
+  },
+  {
+   "palabra": "while,",
+   "inicio": 12.556,
+   "dur": 0.26
+  },
+  {
+   "palabra": "they",
+   "inicio": 12.976,
+   "dur": 0.14
+  },
+  {
+   "palabra": "swam",
+   "inicio": 13.116,
+   "dur": 0.38
+  },
+  {
+   "palabra": "off.",
+   "inicio": 13.496,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Later,",
+   "inicio": 14.31,
+   "dur": 0.315
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.975,
+   "dur": 0.06
+  },
+  {
+   "palabra": "giant",
+   "inicio": 15.011,
+   "dur": 0.322
+  },
+  {
+   "palabra": "sunfish,",
+   "inicio": 15.369,
+   "dur": 0.322
+  },
+  {
+   "palabra": "bigger",
+   "inicio": 15.727,
+   "dur": 0.322
+  },
+  {
+   "palabra": "than",
+   "inicio": 16.085,
+   "dur": 0.322
+  },
+  {
+   "palabra": "him,",
+   "inicio": 16.443,
+   "dur": 0.322
+  },
+  {
+   "palabra": "bumped",
+   "inicio": 16.801,
+   "dur": 0.322
+  },
+  {
+   "palabra": "into",
+   "inicio": 17.158,
+   "dur": 0.322
+  },
+  {
+   "palabra": "his",
+   "inicio": 17.516,
+   "dur": 0.322
+  },
+  {
+   "palabra": "legs.",
+   "inicio": 17.874,
+   "dur": 0.322
+  },
+  {
+   "palabra": "He",
+   "inicio": 19.004,
+   "dur": 0.1
+  },
+  {
+   "palabra": "kicked",
+   "inicio": 19.104,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 19.364,
+   "dur": 0.2
+  },
+  {
+   "palabra": "away.",
+   "inicio": 19.564,
+   "dur": 0.26
+  }
+ ]
+}
