@@ -1,0 +1,358 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For me? Getting spat out is the easy part. I'm already back in the water. Green. So what happened next? He was taken to a hospital on Cape Cod. He had bruises and a dislocated knee, but no broken bones. He walked out that same afternoon with a limp. Experts said the whale didn't want him in its mouth.",
+ "lineas": [
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.562
+  },
+  {
+   "texto": "Getting spat out is the easy part.",
+   "parrafo": 0,
+   "t0": 1.062,
+   "dur": 1.939
+  },
+  {
+   "texto": "I'm already back in the water.",
+   "parrafo": 0,
+   "t0": 3.451,
+   "dur": 1.829
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 5.73,
+   "dur": 0.729
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 6.909,
+   "dur": 1.346
+  },
+  {
+   "texto": "He was taken to a hospital on Cape Cod.",
+   "parrafo": 1,
+   "t0": 8.755,
+   "dur": 2.368
+  },
+  {
+   "texto": "He had bruises and a dislocated knee, but no broken bones.",
+   "parrafo": 1,
+   "t0": 11.572,
+   "dur": 3.336
+  },
+  {
+   "texto": "He walked out that same afternoon with a limp.",
+   "parrafo": 1,
+   "t0": 15.358,
+   "dur": 2.526
+  },
+  {
+   "texto": "Experts said the whale didn't want him in its mouth.",
+   "parrafo": 1,
+   "t0": 18.334,
+   "dur": 2.623
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 0.16,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Getting",
+   "inicio": 1.062,
+   "dur": 0.2
+  },
+  {
+   "palabra": "spat",
+   "inicio": 1.262,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out",
+   "inicio": 1.562,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.842,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.042,
+   "dur": 0.16
+  },
+  {
+   "palabra": "easy",
+   "inicio": 2.202,
+   "dur": 0.26
+  },
+  {
+   "palabra": "part.",
+   "inicio": 2.462,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 3.451,
+   "dur": 0.24
+  },
+  {
+   "palabra": "already",
+   "inicio": 3.691,
+   "dur": 0.44
+  },
+  {
+   "palabra": "back",
+   "inicio": 4.131,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.451,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.651,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water.",
+   "inicio": 4.751,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 5.73,
+   "dur": 0.34
+  },
+  {
+   "palabra": "So",
+   "inicio": 6.909,
+   "dur": 0.22
+  },
+  {
+   "palabra": "what",
+   "inicio": 7.129,
+   "dur": 0.2
+  },
+  {
+   "palabra": "happened",
+   "inicio": 7.329,
+   "dur": 0.24
+  },
+  {
+   "palabra": "next?",
+   "inicio": 7.569,
+   "dur": 0.36
+  },
+  {
+   "palabra": "He",
+   "inicio": 8.755,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.895,
+   "dur": 0.14
+  },
+  {
+   "palabra": "taken",
+   "inicio": 9.035,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.295,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.535,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hospital",
+   "inicio": 9.675,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.055,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Cape",
+   "inicio": 10.335,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Cod.",
+   "inicio": 10.555,
+   "dur": 0.38
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.572,
+   "dur": 0.16
+  },
+  {
+   "palabra": "had",
+   "inicio": 11.732,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bruises",
+   "inicio": 11.912,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.352,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.532,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dislocated",
+   "inicio": 12.652,
+   "dur": 0.62
+  },
+  {
+   "palabra": "knee,",
+   "inicio": 13.272,
+   "dur": 0.28
+  },
+  {
+   "palabra": "but",
+   "inicio": 13.672,
+   "dur": 0.1
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.772,
+   "dur": 0.24
+  },
+  {
+   "palabra": "broken",
+   "inicio": 14.012,
+   "dur": 0.32
+  },
+  {
+   "palabra": "bones.",
+   "inicio": 14.332,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 15.358,
+   "dur": 0.16
+  },
+  {
+   "palabra": "walked",
+   "inicio": 15.518,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out",
+   "inicio": 15.838,
+   "dur": 0.22
+  },
+  {
+   "palabra": "that",
+   "inicio": 16.058,
+   "dur": 0.22
+  },
+  {
+   "palabra": "same",
+   "inicio": 16.278,
+   "dur": 0.32
+  },
+  {
+   "palabra": "afternoon",
+   "inicio": 16.598,
+   "dur": 0.56
+  },
+  {
+   "palabra": "with",
+   "inicio": 17.158,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.418,
+   "dur": 0.14
+  },
+  {
+   "palabra": "limp.",
+   "inicio": 17.558,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Experts",
+   "inicio": 18.334,
+   "dur": 0.6
+  },
+  {
+   "palabra": "said",
+   "inicio": 18.934,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.094,
+   "dur": 0.16
+  },
+  {
+   "palabra": "whale",
+   "inicio": 19.254,
+   "dur": 0.2
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 19.454,
+   "dur": 0.38
+  },
+  {
+   "palabra": "want",
+   "inicio": 19.834,
+   "dur": 0.18
+  },
+  {
+   "palabra": "him",
+   "inicio": 20.014,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 20.194,
+   "dur": 0.12
+  },
+  {
+   "palabra": "its",
+   "inicio": 20.314,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mouth.",
+   "inicio": 20.454,
+   "dur": 0.34
+  }
+ ]
+}
