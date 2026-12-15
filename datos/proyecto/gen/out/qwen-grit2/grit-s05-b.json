@@ -1,0 +1,265 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It's around minus fifty degrees up there, and he has no pressure suit. His belly swells up like a balloon. Then his parachute opens way too high. The storm throws him up and down, again and again. Hail. And lightning in huge blue sheets.",
+ "lineas": [
+  {
+   "texto": "It's around minus fifty degrees up there, and he has no pressure suit.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.952
+  },
+  {
+   "texto": "His belly swells up like a balloon.",
+   "parrafo": 0,
+   "t0": 4.402,
+   "dur": 2.056
+  },
+  {
+   "texto": "Then his parachute opens way too high.",
+   "parrafo": 1,
+   "t0": 6.909,
+   "dur": 2.34
+  },
+  {
+   "texto": "The storm throws him up and down, again and again.",
+   "parrafo": 1,
+   "t0": 9.698,
+   "dur": 3.309
+  },
+  {
+   "texto": "Hail.",
+   "parrafo": 1,
+   "t0": 13.458,
+   "dur": 0.612
+  },
+  {
+   "texto": "And lightning in huge blue sheets.",
+   "parrafo": 1,
+   "t0": 14.52,
+   "dur": 2.541
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It's",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "around",
+   "inicio": 0.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "minus",
+   "inicio": 0.44,
+   "dur": 0.38
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 0.82,
+   "dur": 0.34
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 1.16,
+   "dur": 0.34
+  },
+  {
+   "palabra": "up",
+   "inicio": 1.5,
+   "dur": 0.28
+  },
+  {
+   "palabra": "there,",
+   "inicio": 1.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.22,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 2.56,
+   "dur": 0.1
+  },
+  {
+   "palabra": "has",
+   "inicio": 2.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 2.84,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 3.06,
+   "dur": 0.3
+  },
+  {
+   "palabra": "suit.",
+   "inicio": 3.36,
+   "dur": 0.38
+  },
+  {
+   "palabra": "His",
+   "inicio": 4.402,
+   "dur": 0.18
+  },
+  {
+   "palabra": "belly",
+   "inicio": 4.582,
+   "dur": 0.3
+  },
+  {
+   "palabra": "swells",
+   "inicio": 4.882,
+   "dur": 0.54
+  },
+  {
+   "palabra": "up",
+   "inicio": 5.422,
+   "dur": 0.1
+  },
+  {
+   "palabra": "like",
+   "inicio": 5.522,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.702,
+   "dur": 0.1
+  },
+  {
+   "palabra": "balloon.",
+   "inicio": 5.802,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Then",
+   "inicio": 6.908,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.148,
+   "dur": 0.26
+  },
+  {
+   "palabra": "parachute",
+   "inicio": 7.408,
+   "dur": 0.42
+  },
+  {
+   "palabra": "opens",
+   "inicio": 7.828,
+   "dur": 0.42
+  },
+  {
+   "palabra": "way",
+   "inicio": 8.248,
+   "dur": 0.26
+  },
+  {
+   "palabra": "too",
+   "inicio": 8.508,
+   "dur": 0.2
+  },
+  {
+   "palabra": "high.",
+   "inicio": 8.708,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.698,
+   "dur": 0.12
+  },
+  {
+   "palabra": "storm",
+   "inicio": 9.818,
+   "dur": 0.38
+  },
+  {
+   "palabra": "throws",
+   "inicio": 10.198,
+   "dur": 0.34
+  },
+  {
+   "palabra": "him",
+   "inicio": 10.538,
+   "dur": 0.2
+  },
+  {
+   "palabra": "up",
+   "inicio": 10.738,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.958,
+   "dur": 0.12
+  },
+  {
+   "palabra": "down,",
+   "inicio": 11.078,
+   "dur": 0.3
+  },
+  {
+   "palabra": "again",
+   "inicio": 11.698,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.098,
+   "dur": 0.28
+  },
+  {
+   "palabra": "again.",
+   "inicio": 12.378,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Hail.",
+   "inicio": 13.458,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 14.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lightning",
+   "inicio": 14.7,
+   "dur": 0.44
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "huge",
+   "inicio": 15.42,
+   "dur": 0.46
+  },
+  {
+   "palabra": "blue",
+   "inicio": 15.88,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sheets.",
+   "inicio": 16.26,
+   "dur": 0.38
+  }
+ ]
+}
