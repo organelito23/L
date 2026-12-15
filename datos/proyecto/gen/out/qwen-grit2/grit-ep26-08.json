@@ -1,0 +1,417 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The boom. People on the ground heard loud booms that afternoon. That's the sound of a rock moving faster than sound. In Alabama, the booms didn't hurt anyone. But in two thousand thirteen, over Chelyabinsk in Russia, a much bigger rock showed what a boom can do. It was about twenty meters wide. It exploded about thirty kilometers up in the sky. For a moment, the flash was brighter than the Sun.",
+ "lineas": [
+  {
+   "texto": "The boom.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.916
+  },
+  {
+   "texto": "People on the ground heard loud booms that afternoon.",
+   "parrafo": 0,
+   "t0": 1.366,
+   "dur": 3.632
+  },
+  {
+   "texto": "That's the sound of a rock moving faster than sound.",
+   "parrafo": 0,
+   "t0": 5.449,
+   "dur": 3.094
+  },
+  {
+   "texto": "In Alabama, the booms didn't hurt anyone.",
+   "parrafo": 0,
+   "t0": 8.993,
+   "dur": 2.896
+  },
+  {
+   "texto": "But in two thousand thirteen, over Chelyabinsk in Russia, a much bigger rock showed what a boom can do.",
+   "parrafo": 0,
+   "t0": 12.339,
+   "dur": 6.415
+  },
+  {
+   "texto": "It was about twenty meters wide.",
+   "parrafo": 0,
+   "t0": 19.204,
+   "dur": 2.217
+  },
+  {
+   "texto": "It exploded about thirty kilometers up in the sky.",
+   "parrafo": 0,
+   "t0": 21.872,
+   "dur": 3.577
+  },
+  {
+   "texto": "For a moment, the flash was brighter than the Sun.",
+   "parrafo": 0,
+   "t0": 25.899,
+   "dur": 3.041
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "boom.",
+   "inicio": 0.14,
+   "dur": 0.4
+  },
+  {
+   "palabra": "People",
+   "inicio": 1.366,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 1.666,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.906,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ground",
+   "inicio": 2.026,
+   "dur": 0.38
+  },
+  {
+   "palabra": "heard",
+   "inicio": 2.406,
+   "dur": 0.42
+  },
+  {
+   "palabra": "loud",
+   "inicio": 2.826,
+   "dur": 0.46
+  },
+  {
+   "palabra": "booms",
+   "inicio": 3.286,
+   "dur": 0.62
+  },
+  {
+   "palabra": "that",
+   "inicio": 3.906,
+   "dur": 0.2
+  },
+  {
+   "palabra": "afternoon.",
+   "inicio": 4.106,
+   "dur": 0.52
+  },
+  {
+   "palabra": "That's",
+   "inicio": 5.449,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.749,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sound",
+   "inicio": 5.849,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.089,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.229,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rock",
+   "inicio": 6.349,
+   "dur": 0.28
+  },
+  {
+   "palabra": "moving",
+   "inicio": 6.629,
+   "dur": 0.32
+  },
+  {
+   "palabra": "faster",
+   "inicio": 6.949,
+   "dur": 0.48
+  },
+  {
+   "palabra": "than",
+   "inicio": 7.429,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sound.",
+   "inicio": 7.709,
+   "dur": 0.34
+  },
+  {
+   "palabra": "In",
+   "inicio": 8.993,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Alabama,",
+   "inicio": 9.173,
+   "dur": 0.52
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.153,
+   "dur": 0.1
+  },
+  {
+   "palabra": "booms",
+   "inicio": 10.253,
+   "dur": 0.36
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 10.613,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hurt",
+   "inicio": 10.913,
+   "dur": 0.14
+  },
+  {
+   "palabra": "anyone.",
+   "inicio": 11.053,
+   "dur": 0.44
+  },
+  {
+   "palabra": "But",
+   "inicio": 12.339,
+   "dur": 0.16
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.499,
+   "dur": 0.16
+  },
+  {
+   "palabra": "two",
+   "inicio": 12.659,
+   "dur": 0.18
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 12.839,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thirteen,",
+   "inicio": 13.159,
+   "dur": 0.54
+  },
+  {
+   "palabra": "over",
+   "inicio": 14.019,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Chelyabinsk",
+   "inicio": 14.219,
+   "dur": 0.92
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.139,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Russia,",
+   "inicio": 15.299,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.139,
+   "dur": 0.16
+  },
+  {
+   "palabra": "much",
+   "inicio": 16.299,
+   "dur": 0.28
+  },
+  {
+   "palabra": "bigger",
+   "inicio": 16.579,
+   "dur": 0.24
+  },
+  {
+   "palabra": "rock",
+   "inicio": 16.819,
+   "dur": 0.4
+  },
+  {
+   "palabra": "showed",
+   "inicio": 17.219,
+   "dur": 0.26
+  },
+  {
+   "palabra": "what",
+   "inicio": 17.479,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.699,
+   "dur": 0.08
+  },
+  {
+   "palabra": "boom",
+   "inicio": 17.779,
+   "dur": 0.22
+  },
+  {
+   "palabra": "can",
+   "inicio": 17.999,
+   "dur": 0.28
+  },
+  {
+   "palabra": "do.",
+   "inicio": 18.279,
+   "dur": 0.22
+  },
+  {
+   "palabra": "It",
+   "inicio": 19.204,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 19.364,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 19.564,
+   "dur": 0.26
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 19.824,
+   "dur": 0.48
+  },
+  {
+   "palabra": "meters",
+   "inicio": 20.304,
+   "dur": 0.34
+  },
+  {
+   "palabra": "wide.",
+   "inicio": 20.644,
+   "dur": 0.44
+  },
+  {
+   "palabra": "It",
+   "inicio": 21.872,
+   "dur": 0.16
+  },
+  {
+   "palabra": "exploded",
+   "inicio": 22.032,
+   "dur": 0.7
+  },
+  {
+   "palabra": "about",
+   "inicio": 22.732,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 23.052,
+   "dur": 0.44
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 23.492,
+   "dur": 0.56
+  },
+  {
+   "palabra": "up",
+   "inicio": 24.052,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 24.432,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 24.572,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sky.",
+   "inicio": 24.712,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 25.899,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.179,
+   "dur": 0.16
+  },
+  {
+   "palabra": "moment,",
+   "inicio": 26.339,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 26.939,
+   "dur": 0.06
+  },
+  {
+   "palabra": "flash",
+   "inicio": 26.999,
+   "dur": 0.32
+  },
+  {
+   "palabra": "was",
+   "inicio": 27.319,
+   "dur": 0.22
+  },
+  {
+   "palabra": "brighter",
+   "inicio": 27.539,
+   "dur": 0.36
+  },
+  {
+   "palabra": "than",
+   "inicio": 27.899,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 28.179,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Sun.",
+   "inicio": 28.339,
+   "dur": 0.3
+  }
+ ]
+}
