@@ -1,0 +1,322 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A tardigrade. Smaller than a grain of sand. Let's see who does better. First, the woman. Her name is Anna Bågenholm. She was twenty nine, from Sweden, and she was training to be a surgeon at a hospital in Narvik. She was an expert skier. She had taken this route many times before.",
+ "lineas": [
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.115
+  },
+  {
+   "texto": "Smaller than a grain of sand.",
+   "parrafo": 0,
+   "t0": 1.565,
+   "dur": 1.81
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 3.825,
+   "dur": 1.314
+  },
+  {
+   "texto": "First, the woman.",
+   "parrafo": 1,
+   "t0": 5.59,
+   "dur": 1.643
+  },
+  {
+   "texto": "Her name is Anna Bågenholm.",
+   "parrafo": 1,
+   "t0": 7.682,
+   "dur": 1.588
+  },
+  {
+   "texto": "She was twenty nine, from Sweden, and she was training to be a surgeon at a hospital in Narvik.",
+   "parrafo": 1,
+   "t0": 9.72,
+   "dur": 5.443
+  },
+  {
+   "texto": "She was an expert skier.",
+   "parrafo": 1,
+   "t0": 15.613,
+   "dur": 1.833
+  },
+  {
+   "texto": "She had taken this route many times before.",
+   "parrafo": 1,
+   "t0": 17.896,
+   "dur": 2.526
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 0.16,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Smaller",
+   "inicio": 1.565,
+   "dur": 0.62
+  },
+  {
+   "palabra": "than",
+   "inicio": 2.185,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.325,
+   "dur": 0.1
+  },
+  {
+   "palabra": "grain",
+   "inicio": 2.425,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.625,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 2.765,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 3.825,
+   "dur": 0.34
+  },
+  {
+   "palabra": "see",
+   "inicio": 4.165,
+   "dur": 0.14
+  },
+  {
+   "palabra": "who",
+   "inicio": 4.305,
+   "dur": 0.14
+  },
+  {
+   "palabra": "does",
+   "inicio": 4.445,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 4.665,
+   "dur": 0.24
+  },
+  {
+   "palabra": "First,",
+   "inicio": 5.59,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.43,
+   "dur": 0.24
+  },
+  {
+   "palabra": "woman.",
+   "inicio": 6.67,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Her",
+   "inicio": 7.682,
+   "dur": 0.14
+  },
+  {
+   "palabra": "name",
+   "inicio": 7.822,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.022,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Anna",
+   "inicio": 8.182,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Bågenholm.",
+   "inicio": 8.442,
+   "dur": 0.6
+  },
+  {
+   "palabra": "She",
+   "inicio": 9.72,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.96,
+   "dur": 0.2
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 10.16,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nine,",
+   "inicio": 10.44,
+   "dur": 0.32
+  },
+  {
+   "palabra": "from",
+   "inicio": 10.94,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Sweden,",
+   "inicio": 11.04,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.62,
+   "dur": 0.34
+  },
+  {
+   "palabra": "she",
+   "inicio": 11.96,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 12.14,
+   "dur": 0.16
+  },
+  {
+   "palabra": "training",
+   "inicio": 12.3,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "be",
+   "inicio": 12.84,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.96,
+   "dur": 0.12
+  },
+  {
+   "palabra": "surgeon",
+   "inicio": 13.08,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 13.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.66,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hospital",
+   "inicio": 13.76,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.16,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Narvik.",
+   "inicio": 14.46,
+   "dur": 0.44
+  },
+  {
+   "palabra": "She",
+   "inicio": 15.613,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 15.853,
+   "dur": 0.18
+  },
+  {
+   "palabra": "an",
+   "inicio": 16.033,
+   "dur": 0.14
+  },
+  {
+   "palabra": "expert",
+   "inicio": 16.173,
+   "dur": 0.42
+  },
+  {
+   "palabra": "skier.",
+   "inicio": 16.593,
+   "dur": 0.64
+  },
+  {
+   "palabra": "She",
+   "inicio": 17.896,
+   "dur": 0.24
+  },
+  {
+   "palabra": "had",
+   "inicio": 18.136,
+   "dur": 0.16
+  },
+  {
+   "palabra": "taken",
+   "inicio": 18.296,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 18.516,
+   "dur": 0.22
+  },
+  {
+   "palabra": "route",
+   "inicio": 18.736,
+   "dur": 0.26
+  },
+  {
+   "palabra": "many",
+   "inicio": 18.996,
+   "dur": 0.28
+  },
+  {
+   "palabra": "times",
+   "inicio": 19.276,
+   "dur": 0.34
+  },
+  {
+   "palabra": "before.",
+   "inicio": 19.616,
+   "dur": 0.36
+  }
+ ]
+}
