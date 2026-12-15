@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. No abrí. La llamé. Contestó al primer timbre. ¿Hijo? ¿Qué pasó? Le conté lo de la voz. Se quedó callada un rato largo. Y después me dijo, muy bajito: Hijo... yo nunca te conté por qué tu abuela no volvió a quedarse sola en esa cabaña. Detrás de mí, en la puerta, alguien tocó tres veces. Y con la voz de mi mamá, dijo: hijo, colgá. Esa no soy yo. FIN. Seguime para la próxima historia.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.36,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.48,
+   "dur": 0.16
+  },
+  {
+   "palabra": "No",
+   "inicio": 1.126,
+   "dur": 0.16
+  },
+  {
+   "palabra": "abrí.",
+   "inicio": 1.286,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 2.134,
+   "dur": 0.18
+  },
+  {
+   "palabra": "llamé.",
+   "inicio": 2.314,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Contestó",
+   "inicio": 3.197,
+   "dur": 0.62
+  },
+  {
+   "palabra": "al",
+   "inicio": 3.817,
+   "dur": 0.1
+  },
+  {
+   "palabra": "primer",
+   "inicio": 3.917,
+   "dur": 0.28
+  },
+  {
+   "palabra": "timbre.",
+   "inicio": 4.197,
+   "dur": 0.54
+  },
+  {
+   "palabra": "¿Hijo?",
+   "inicio": 5.207,
+   "dur": 0.28
+  },
+  {
+   "palabra": "¿Qué",
+   "inicio": 6.186,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pasó?",
+   "inicio": 6.326,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Le",
+   "inicio": 7.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "conté",
+   "inicio": 7.46,
+   "dur": 0.42
+  },
+  {
+   "palabra": "lo",
+   "inicio": 7.88,
+   "dur": 0.06
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.9,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.06,
+   "dur": 0.08
+  },
+  {
+   "palabra": "voz.",
+   "inicio": 8.14,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Se",
+   "inicio": 8.937,
+   "dur": 0.18
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 9.117,
+   "dur": 0.28
+  },
+  {
+   "palabra": "callada",
+   "inicio": 9.397,
+   "dur": 0.38
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.777,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rato",
+   "inicio": 9.937,
+   "dur": 0.26
+  },
+  {
+   "palabra": "largo.",
+   "inicio": 10.197,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 11.116,
+   "dur": 0.14
+  },
+  {
+   "palabra": "después",
+   "inicio": 11.256,
+   "dur": 0.34
+  },
+  {
+   "palabra": "me",
+   "inicio": 11.596,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dijo,",
+   "inicio": 11.876,
+   "dur": 0.24
+  },
+  {
+   "palabra": "muy",
+   "inicio": 12.356,
+   "dur": 0.22
+  },
+  {
+   "palabra": "bajito:",
+   "inicio": 12.576,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Hijo...",
+   "inicio": 14.01,
+   "dur": 0.48
+  },
+  {
+   "palabra": "yo",
+   "inicio": 14.49,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 14.73,
+   "dur": 0.18
+  },
+  {
+   "palabra": "te",
+   "inicio": 14.91,
+   "dur": 0.2
+  },
+  {
+   "palabra": "conté",
+   "inicio": 15.11,
+   "dur": 0.38
+  },
+  {
+   "palabra": "por",
+   "inicio": 15.49,
+   "dur": 0.16
+  },
+  {
+   "palabra": "qué",
+   "inicio": 15.65,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tu",
+   "inicio": 15.79,
+   "dur": 0.14
+  },
+  {
+   "palabra": "abuela",
+   "inicio": 15.93,
+   "dur": 0.3
+  },
+  {
+   "palabra": "no",
+   "inicio": 16.23,
+   "dur": 0.18
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 16.41,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.81,
+   "dur": 0.06
+  },
+  {
+   "palabra": "quedarse",
+   "inicio": 16.85,
+   "dur": 0.42
+  },
+  {
+   "palabra": "sola",
+   "inicio": 17.27,
+   "dur": 0.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.59,
+   "dur": 0.24
+  },
+  {
+   "palabra": "esa",
+   "inicio": 17.83,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cabaña.",
+   "inicio": 17.99,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Detrás",
+   "inicio": 18.904,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.364,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mí,",
+   "inicio": 19.504,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.164,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.364,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puerta,",
+   "inicio": 20.484,
+   "dur": 0.36
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 21.504,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tocó",
+   "inicio": 21.824,
+   "dur": 0.4
+  },
+  {
+   "palabra": "tres",
+   "inicio": 22.224,
+   "dur": 0.24
+  },
+  {
+   "palabra": "veces.",
+   "inicio": 22.464,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Y",
+   "inicio": 23.616,
+   "dur": 0.14
+  },
+  {
+   "palabra": "con",
+   "inicio": 23.756,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.916,
+   "dur": 0.1
+  },
+  {
+   "palabra": "voz",
+   "inicio": 24.016,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.196,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 24.296,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mamá,",
+   "inicio": 24.396,
+   "dur": 0.54
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 24.976,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hijo,",
+   "inicio": 25.756,
+   "dur": 0.3
+  },
+  {
+   "palabra": "colgá.",
+   "inicio": 26.596,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Esa",
+   "inicio": 27.572,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 27.832,
+   "dur": 0.18
+  },
+  {
+   "palabra": "soy",
+   "inicio": 28.012,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yo.",
+   "inicio": 28.272,
+   "dur": 0.22
+  },
+  {
+   "palabra": "FIN.",
+   "inicio": 29.139,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Seguime",
+   "inicio": 30.043,
+   "dur": 0.44
+  },
+  {
+   "palabra": "para",
+   "inicio": 30.483,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.703,
+   "dur": 0.16
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 30.863,
+   "dur": 0.26
+  },
+  {
+   "palabra": "historia.",
+   "inicio": 31.123,
+   "dur": 0.34
+  }
+ ]
+}
