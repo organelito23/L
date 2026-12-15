@@ -1,0 +1,372 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Nobody else on record has survived that many strikes. For you, getting hit seven times is red. Every strike is another roll of the dice, and you only have to lose once. For me? Lightning likes to hit the tallest thing around. I'm half a millimeter tall, and I live down in the moss. I would never be the tallest thing around. Green.",
+ "lineas": [
+  {
+   "texto": "Nobody else on record has survived that many strikes.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.01
+  },
+  {
+   "texto": "For you, getting hit seven times is red.",
+   "parrafo": 0,
+   "t0": 3.46,
+   "dur": 2.281
+  },
+  {
+   "texto": "Every strike is another roll of the dice, and you only have to lose once.",
+   "parrafo": 0,
+   "t0": 6.192,
+   "dur": 4.295
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 10.937,
+   "dur": 0.562
+  },
+  {
+   "texto": "Lightning likes to hit the tallest thing around.",
+   "parrafo": 0,
+   "t0": 11.999,
+   "dur": 2.44
+  },
+  {
+   "texto": "I'm half a millimeter tall, and I live down in the moss.",
+   "parrafo": 0,
+   "t0": 14.889,
+   "dur": 3.344
+  },
+  {
+   "texto": "I would never be the tallest thing around.",
+   "parrafo": 0,
+   "t0": 18.683,
+   "dur": 2.224
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 21.357,
+   "dur": 0.729
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Nobody",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "else",
+   "inicio": 0.36,
+   "dur": 0.28
+  },
+  {
+   "palabra": "on",
+   "inicio": 0.64,
+   "dur": 0.22
+  },
+  {
+   "palabra": "record",
+   "inicio": 0.86,
+   "dur": 0.22
+  },
+  {
+   "palabra": "has",
+   "inicio": 1.08,
+   "dur": 0.22
+  },
+  {
+   "palabra": "survived",
+   "inicio": 1.3,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that",
+   "inicio": 1.64,
+   "dur": 0.3
+  },
+  {
+   "palabra": "many",
+   "inicio": 1.94,
+   "dur": 0.22
+  },
+  {
+   "palabra": "strikes.",
+   "inicio": 2.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.46,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 3.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "getting",
+   "inicio": 3.96,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hit",
+   "inicio": 4.1,
+   "dur": 0.22
+  },
+  {
+   "palabra": "seven",
+   "inicio": 4.32,
+   "dur": 0.32
+  },
+  {
+   "palabra": "times",
+   "inicio": 4.64,
+   "dur": 0.46
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.1,
+   "dur": 0.14
+  },
+  {
+   "palabra": "red.",
+   "inicio": 5.24,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Every",
+   "inicio": 6.192,
+   "dur": 0.32
+  },
+  {
+   "palabra": "strike",
+   "inicio": 6.512,
+   "dur": 0.42
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.932,
+   "dur": 0.3
+  },
+  {
+   "palabra": "another",
+   "inicio": 7.232,
+   "dur": 0.34
+  },
+  {
+   "palabra": "roll",
+   "inicio": 7.572,
+   "dur": 0.42
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.992,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.112,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dice,",
+   "inicio": 8.232,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.672,
+   "dur": 0.08
+  },
+  {
+   "palabra": "you",
+   "inicio": 8.752,
+   "dur": 0.14
+  },
+  {
+   "palabra": "only",
+   "inicio": 8.892,
+   "dur": 0.32
+  },
+  {
+   "palabra": "have",
+   "inicio": 9.212,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.452,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lose",
+   "inicio": 9.592,
+   "dur": 0.2
+  },
+  {
+   "palabra": "once.",
+   "inicio": 9.792,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 10.937,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 11.097,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Lightning",
+   "inicio": 11.999,
+   "dur": 0.34
+  },
+  {
+   "palabra": "likes",
+   "inicio": 12.339,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.639,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hit",
+   "inicio": 12.859,
+   "dur": 0.08
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.939,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tallest",
+   "inicio": 13.079,
+   "dur": 0.4
+  },
+  {
+   "palabra": "thing",
+   "inicio": 13.479,
+   "dur": 0.26
+  },
+  {
+   "palabra": "around.",
+   "inicio": 13.739,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 14.889,
+   "dur": 0.22
+  },
+  {
+   "palabra": "half",
+   "inicio": 15.109,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.369,
+   "dur": 0.12
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 15.489,
+   "dur": 0.28
+  },
+  {
+   "palabra": "tall,",
+   "inicio": 15.769,
+   "dur": 0.52
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.709,
+   "dur": 0.08
+  },
+  {
+   "palabra": "I",
+   "inicio": 16.789,
+   "dur": 0.14
+  },
+  {
+   "palabra": "live",
+   "inicio": 16.929,
+   "dur": 0.22
+  },
+  {
+   "palabra": "down",
+   "inicio": 17.149,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 17.409,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.589,
+   "dur": 0.08
+  },
+  {
+   "palabra": "moss.",
+   "inicio": 17.669,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I",
+   "inicio": 18.683,
+   "dur": 0.16
+  },
+  {
+   "palabra": "would",
+   "inicio": 18.843,
+   "dur": 0.16
+  },
+  {
+   "palabra": "never",
+   "inicio": 19.003,
+   "dur": 0.26
+  },
+  {
+   "palabra": "be",
+   "inicio": 19.263,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.483,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tallest",
+   "inicio": 19.643,
+   "dur": 0.42
+  },
+  {
+   "palabra": "thing",
+   "inicio": 20.063,
+   "dur": 0.26
+  },
+  {
+   "palabra": "around.",
+   "inicio": 20.323,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 21.357,
+   "dur": 0.34
+  }
+ ]
+}
