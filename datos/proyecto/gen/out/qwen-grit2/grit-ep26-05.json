@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Her mother was in the house too. Ann lay down on the couch, under her quilts, for a nap. Next to her stood a big wooden radio, the kind that sat on the floor like a piece of furniture. Stage one. The fireball. Up in space, a rock is flying through the dark. It's been out there for a very, very long time. Then it runs into the Earth.",
+ "lineas": [
+  {
+   "texto": "Her mother was in the house too.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.853
+  },
+  {
+   "texto": "Ann lay down on the couch, under her quilts, for a nap.",
+   "parrafo": 0,
+   "t0": 2.303,
+   "dur": 3.167
+  },
+  {
+   "texto": "Next to her stood a big wooden radio, the kind that sat on the floor like a piece of furniture.",
+   "parrafo": 0,
+   "t0": 5.92,
+   "dur": 5.298
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 11.667,
+   "dur": 0.89
+  },
+  {
+   "texto": "The fireball.",
+   "parrafo": 1,
+   "t0": 13.007,
+   "dur": 1.258
+  },
+  {
+   "texto": "Up in space, a rock is flying through the dark.",
+   "parrafo": 1,
+   "t0": 14.715,
+   "dur": 3.024
+  },
+  {
+   "texto": "It's been out there for a very, very long time.",
+   "parrafo": 1,
+   "t0": 18.189,
+   "dur": 3.452
+  },
+  {
+   "texto": "Then it runs into the Earth.",
+   "parrafo": 1,
+   "t0": 22.091,
+   "dur": 1.298
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Her",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mother",
+   "inicio": 0.16,
+   "dur": 0.34
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.5,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 0.74,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.88,
+   "dur": 0.12
+  },
+  {
+   "palabra": "house",
+   "inicio": 1.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "too.",
+   "inicio": 1.22,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Ann",
+   "inicio": 2.303,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lay",
+   "inicio": 2.563,
+   "dur": 0.34
+  },
+  {
+   "palabra": "down",
+   "inicio": 2.903,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 3.143,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.283,
+   "dur": 0.12
+  },
+  {
+   "palabra": "couch,",
+   "inicio": 3.403,
+   "dur": 0.34
+  },
+  {
+   "palabra": "under",
+   "inicio": 3.963,
+   "dur": 0.18
+  },
+  {
+   "palabra": "her",
+   "inicio": 4.143,
+   "dur": 0.16
+  },
+  {
+   "palabra": "quilts,",
+   "inicio": 4.303,
+   "dur": 0.5
+  },
+  {
+   "palabra": "for",
+   "inicio": 4.883,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.983,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nap.",
+   "inicio": 5.123,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Next",
+   "inicio": 5.92,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.2,
+   "dur": 0.24
+  },
+  {
+   "palabra": "her",
+   "inicio": 6.44,
+   "dur": 0.12
+  },
+  {
+   "palabra": "stood",
+   "inicio": 6.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "big",
+   "inicio": 6.96,
+   "dur": 0.3
+  },
+  {
+   "palabra": "wooden",
+   "inicio": 7.26,
+   "dur": 0.32
+  },
+  {
+   "palabra": "radio,",
+   "inicio": 7.58,
+   "dur": 0.56
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.44,
+   "dur": 0.12
+  },
+  {
+   "palabra": "kind",
+   "inicio": 8.56,
+   "dur": 0.22
+  },
+  {
+   "palabra": "that",
+   "inicio": 8.78,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sat",
+   "inicio": 8.96,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 9.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.38,
+   "dur": 0.1
+  },
+  {
+   "palabra": "floor",
+   "inicio": 9.48,
+   "dur": 0.26
+  },
+  {
+   "palabra": "like",
+   "inicio": 9.74,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.98,
+   "dur": 0.14
+  },
+  {
+   "palabra": "piece",
+   "inicio": 10.12,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.3,
+   "dur": 0.18
+  },
+  {
+   "palabra": "furniture.",
+   "inicio": 10.48,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 11.667,
+   "dur": 0.34
+  },
+  {
+   "palabra": "one.",
+   "inicio": 12.007,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.007,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fireball.",
+   "inicio": 13.147,
+   "dur": 0.76
+  },
+  {
+   "palabra": "Up",
+   "inicio": 14.715,
+   "dur": 0.14
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.855,
+   "dur": 0.16
+  },
+  {
+   "palabra": "space,",
+   "inicio": 15.015,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.835,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rock",
+   "inicio": 15.975,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.255,
+   "dur": 0.16
+  },
+  {
+   "palabra": "flying",
+   "inicio": 16.415,
+   "dur": 0.36
+  },
+  {
+   "palabra": "through",
+   "inicio": 16.775,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.035,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dark.",
+   "inicio": 17.175,
+   "dur": 0.3
+  },
+  {
+   "palabra": "It's",
+   "inicio": 18.189,
+   "dur": 0.26
+  },
+  {
+   "palabra": "been",
+   "inicio": 18.449,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out",
+   "inicio": 18.649,
+   "dur": 0.24
+  },
+  {
+   "palabra": "there",
+   "inicio": 18.889,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 19.129,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.369,
+   "dur": 0.18
+  },
+  {
+   "palabra": "very,",
+   "inicio": 19.549,
+   "dur": 0.46
+  },
+  {
+   "palabra": "very",
+   "inicio": 20.069,
+   "dur": 0.42
+  },
+  {
+   "palabra": "long",
+   "inicio": 20.489,
+   "dur": 0.32
+  },
+  {
+   "palabra": "time.",
+   "inicio": 20.809,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Then",
+   "inicio": 22.091,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 22.291,
+   "dur": 0.12
+  },
+  {
+   "palabra": "runs",
+   "inicio": 22.411,
+   "dur": 0.22
+  },
+  {
+   "palabra": "into",
+   "inicio": 22.631,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.871,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Earth.",
+   "inicio": 23.031,
+   "dur": 0.18
+  }
+ ]
+}
