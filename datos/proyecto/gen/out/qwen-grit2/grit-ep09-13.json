@@ -1,0 +1,367 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The divers had expected only bodies. The diver called up to his team. He's alive. They gave him a mask, a diving suit and a helmet, and brought him to the surface. He had been under the sea for more than sixty hours. For you, the rescue is yellow. Without the right equipment, the trip up could have killed him. For me?",
+ "lineas": [
+  {
+   "texto": "The divers had expected only bodies.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.689
+  },
+  {
+   "texto": "The diver called up to his team.",
+   "parrafo": 0,
+   "t0": 3.139,
+   "dur": 1.881
+  },
+  {
+   "texto": "He's alive.",
+   "parrafo": 0,
+   "t0": 5.471,
+   "dur": 0.788
+  },
+  {
+   "texto": "They gave him a mask, a diving suit and a helmet, and brought him to the surface.",
+   "parrafo": 0,
+   "t0": 6.709,
+   "dur": 4.461
+  },
+  {
+   "texto": "He had been under the sea for more than sixty hours.",
+   "parrafo": 0,
+   "t0": 11.62,
+   "dur": 3.085
+  },
+  {
+   "texto": "For you, the rescue is yellow.",
+   "parrafo": 0,
+   "t0": 15.155,
+   "dur": 1.872
+  },
+  {
+   "texto": "Without the right equipment, the trip up could have killed him.",
+   "parrafo": 0,
+   "t0": 17.477,
+   "dur": 2.779
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 20.706,
+   "dur": 0.562
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "divers",
+   "inicio": 0.14,
+   "dur": 0.38
+  },
+  {
+   "palabra": "had",
+   "inicio": 0.52,
+   "dur": 0.28
+  },
+  {
+   "palabra": "expected",
+   "inicio": 0.8,
+   "dur": 0.4
+  },
+  {
+   "palabra": "only",
+   "inicio": 1.2,
+   "dur": 0.64
+  },
+  {
+   "palabra": "bodies.",
+   "inicio": 1.84,
+   "dur": 0.44
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.139,
+   "dur": 0.14
+  },
+  {
+   "palabra": "diver",
+   "inicio": 3.279,
+   "dur": 0.36
+  },
+  {
+   "palabra": "called",
+   "inicio": 3.639,
+   "dur": 0.32
+  },
+  {
+   "palabra": "up",
+   "inicio": 3.959,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.139,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 4.299,
+   "dur": 0.16
+  },
+  {
+   "palabra": "team.",
+   "inicio": 4.459,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He's",
+   "inicio": 5.471,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 5.711,
+   "dur": 0.28
+  },
+  {
+   "palabra": "They",
+   "inicio": 6.709,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gave",
+   "inicio": 6.849,
+   "dur": 0.2
+  },
+  {
+   "palabra": "him",
+   "inicio": 7.049,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.249,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mask,",
+   "inicio": 7.349,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.109,
+   "dur": 0.06
+  },
+  {
+   "palabra": "diving",
+   "inicio": 8.149,
+   "dur": 0.3
+  },
+  {
+   "palabra": "suit",
+   "inicio": 8.449,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.809,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.029,
+   "dur": 0.1
+  },
+  {
+   "palabra": "helmet,",
+   "inicio": 9.129,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.729,
+   "dur": 0.06
+  },
+  {
+   "palabra": "brought",
+   "inicio": 9.789,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 10.049,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.229,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.349,
+   "dur": 0.1
+  },
+  {
+   "palabra": "surface.",
+   "inicio": 10.449,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.62,
+   "dur": 0.2
+  },
+  {
+   "palabra": "had",
+   "inicio": 11.82,
+   "dur": 0.18
+  },
+  {
+   "palabra": "been",
+   "inicio": 12.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "under",
+   "inicio": 12.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.42,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sea",
+   "inicio": 12.6,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 12.84,
+   "dur": 0.2
+  },
+  {
+   "palabra": "more",
+   "inicio": 13.04,
+   "dur": 0.18
+  },
+  {
+   "palabra": "than",
+   "inicio": 13.22,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 13.42,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 13.8,
+   "dur": 0.48
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.155,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 15.335,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.655,
+   "dur": 0.08
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 15.735,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.095,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 16.355,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Without",
+   "inicio": 17.477,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.777,
+   "dur": 0.26
+  },
+  {
+   "palabra": "right",
+   "inicio": 18.037,
+   "dur": 0.18
+  },
+  {
+   "palabra": "equipment,",
+   "inicio": 18.217,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.877,
+   "dur": 0.06
+  },
+  {
+   "palabra": "trip",
+   "inicio": 18.917,
+   "dur": 0.2
+  },
+  {
+   "palabra": "up",
+   "inicio": 19.117,
+   "dur": 0.16
+  },
+  {
+   "palabra": "could",
+   "inicio": 19.277,
+   "dur": 0.24
+  },
+  {
+   "palabra": "have",
+   "inicio": 19.517,
+   "dur": 0.1
+  },
+  {
+   "palabra": "killed",
+   "inicio": 19.617,
+   "dur": 0.22
+  },
+  {
+   "palabra": "him.",
+   "inicio": 19.837,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 20.706,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 20.866,
+   "dur": 0.16
+  }
+ ]
+}
