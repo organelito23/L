@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Roger Woodward was seven. His sister Deanne was seventeen. A family friend, Jim Honeycutt, took them out for a boat ride, on a Saturday in July. The boat was small and made of aluminum, with a little outboard motor. And they were on the stretch of river just above the falls. Stage one. The rapids. With no propeller, the boat can't fight the current.",
+ "lineas": [
+  {
+   "texto": "Roger Woodward was seven.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.508
+  },
+  {
+   "texto": "His sister Deanne was seventeen.",
+   "parrafo": 0,
+   "t0": 1.958,
+   "dur": 2.096
+  },
+  {
+   "texto": "A family friend, Jim Honeycutt, took them out for a boat ride, on a Saturday in July.",
+   "parrafo": 0,
+   "t0": 4.504,
+   "dur": 4.886
+  },
+  {
+   "texto": "The boat was small and made of aluminum, with a little outboard motor.",
+   "parrafo": 0,
+   "t0": 9.84,
+   "dur": 4.173
+  },
+  {
+   "texto": "And they were on the stretch of river just above the falls.",
+   "parrafo": 0,
+   "t0": 14.463,
+   "dur": 2.677
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 17.589,
+   "dur": 0.848
+  },
+  {
+   "texto": "The rapids.",
+   "parrafo": 1,
+   "t0": 18.888,
+   "dur": 1.036
+  },
+  {
+   "texto": "With no propeller, the boat can't fight the current.",
+   "parrafo": 1,
+   "t0": 20.374,
+   "dur": 3.21
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Roger",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Woodward",
+   "inicio": 0.32,
+   "dur": 0.44
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.76,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seven.",
+   "inicio": 0.94,
+   "dur": 0.3
+  },
+  {
+   "palabra": "His",
+   "inicio": 1.958,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sister",
+   "inicio": 2.118,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Deanne",
+   "inicio": 2.518,
+   "dur": 0.46
+  },
+  {
+   "palabra": "was",
+   "inicio": 2.978,
+   "dur": 0.16
+  },
+  {
+   "palabra": "seventeen.",
+   "inicio": 3.138,
+   "dur": 0.42
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.504,
+   "dur": 0.12
+  },
+  {
+   "palabra": "family",
+   "inicio": 4.624,
+   "dur": 0.36
+  },
+  {
+   "palabra": "friend,",
+   "inicio": 4.984,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Jim",
+   "inicio": 5.564,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Honeycutt,",
+   "inicio": 5.724,
+   "dur": 0.74
+  },
+  {
+   "palabra": "took",
+   "inicio": 6.464,
+   "dur": 0.14
+  },
+  {
+   "palabra": "them",
+   "inicio": 6.604,
+   "dur": 0.18
+  },
+  {
+   "palabra": "out",
+   "inicio": 6.784,
+   "dur": 0.14
+  },
+  {
+   "palabra": "for",
+   "inicio": 6.924,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.084,
+   "dur": 0.1
+  },
+  {
+   "palabra": "boat",
+   "inicio": 7.184,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ride,",
+   "inicio": 7.344,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 7.744,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.864,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Saturday",
+   "inicio": 7.944,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.324,
+   "dur": 0.34
+  },
+  {
+   "palabra": "July.",
+   "inicio": 8.664,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.84,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boat",
+   "inicio": 9.96,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 10.26,
+   "dur": 0.2
+  },
+  {
+   "palabra": "small",
+   "inicio": 10.46,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.92,
+   "dur": 0.26
+  },
+  {
+   "palabra": "made",
+   "inicio": 11.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.4,
+   "dur": 0.12
+  },
+  {
+   "palabra": "aluminum,",
+   "inicio": 11.52,
+   "dur": 0.48
+  },
+  {
+   "palabra": "with",
+   "inicio": 12.3,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.4,
+   "dur": 0.16
+  },
+  {
+   "palabra": "little",
+   "inicio": 12.56,
+   "dur": 0.14
+  },
+  {
+   "palabra": "outboard",
+   "inicio": 12.7,
+   "dur": 0.6
+  },
+  {
+   "palabra": "motor.",
+   "inicio": 13.3,
+   "dur": 0.4
+  },
+  {
+   "palabra": "And",
+   "inicio": 14.463,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they",
+   "inicio": 14.623,
+   "dur": 0.12
+  },
+  {
+   "palabra": "were",
+   "inicio": 14.743,
+   "dur": 0.12
+  },
+  {
+   "palabra": "on",
+   "inicio": 14.863,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.043,
+   "dur": 0.12
+  },
+  {
+   "palabra": "stretch",
+   "inicio": 15.163,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.403,
+   "dur": 0.2
+  },
+  {
+   "palabra": "river",
+   "inicio": 15.603,
+   "dur": 0.2
+  },
+  {
+   "palabra": "just",
+   "inicio": 15.803,
+   "dur": 0.32
+  },
+  {
+   "palabra": "above",
+   "inicio": 16.123,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.383,
+   "dur": 0.2
+  },
+  {
+   "palabra": "falls.",
+   "inicio": 16.583,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 17.589,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 17.889,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.888,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rapids.",
+   "inicio": 19.008,
+   "dur": 0.64
+  },
+  {
+   "palabra": "With",
+   "inicio": 20.374,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 20.574,
+   "dur": 0.34
+  },
+  {
+   "palabra": "propeller,",
+   "inicio": 20.914,
+   "dur": 0.62
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.834,
+   "dur": 0.1
+  },
+  {
+   "palabra": "boat",
+   "inicio": 21.934,
+   "dur": 0.26
+  },
+  {
+   "palabra": "can't",
+   "inicio": 22.194,
+   "dur": 0.44
+  },
+  {
+   "palabra": "fight",
+   "inicio": 22.634,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.794,
+   "dur": 0.18
+  },
+  {
+   "palabra": "current.",
+   "inicio": 22.974,
+   "dur": 0.3
+  }
+ ]
+}
