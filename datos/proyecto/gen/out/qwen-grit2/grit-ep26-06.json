@@ -1,0 +1,367 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It hits the air at tens of kilometers per second. The air in front of it gets squeezed so hard that it glows. That's the light people saw. A fireball, over Alabama, Georgia and Mississippi. Most rocks like this burn up completely, high in the sky. This one doesn't. It breaks apart, and pieces keep falling. For you, the fireball is green.",
+ "lineas": [
+  {
+   "texto": "It hits the air at tens of kilometers per second.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.835
+  },
+  {
+   "texto": "The air in front of it gets squeezed so hard that it glows.",
+   "parrafo": 0,
+   "t0": 3.285,
+   "dur": 3.966
+  },
+  {
+   "texto": "That's the light people saw.",
+   "parrafo": 0,
+   "t0": 7.701,
+   "dur": 1.577
+  },
+  {
+   "texto": "A fireball, over Alabama, Georgia and Mississippi.",
+   "parrafo": 0,
+   "t0": 9.728,
+   "dur": 3.3
+  },
+  {
+   "texto": "Most rocks like this burn up completely, high in the sky.",
+   "parrafo": 0,
+   "t0": 13.478,
+   "dur": 3.166
+  },
+  {
+   "texto": "This one doesn't.",
+   "parrafo": 0,
+   "t0": 17.094,
+   "dur": 1.116
+  },
+  {
+   "texto": "It breaks apart, and pieces keep falling.",
+   "parrafo": 0,
+   "t0": 18.661,
+   "dur": 2.576
+  },
+  {
+   "texto": "For you, the fireball is green.",
+   "parrafo": 0,
+   "t0": 21.687,
+   "dur": 2.069
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hits",
+   "inicio": 0.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "air",
+   "inicio": 0.64,
+   "dur": 0.24
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.88,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tens",
+   "inicio": 1.06,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.28,
+   "dur": 0.2
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 1.48,
+   "dur": 0.4
+  },
+  {
+   "palabra": "per",
+   "inicio": 1.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "second.",
+   "inicio": 2.22,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.285,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air",
+   "inicio": 3.425,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.745,
+   "dur": 0.18
+  },
+  {
+   "palabra": "front",
+   "inicio": 3.925,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.185,
+   "dur": 0.1
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.285,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gets",
+   "inicio": 4.425,
+   "dur": 0.2
+  },
+  {
+   "palabra": "squeezed",
+   "inicio": 4.625,
+   "dur": 0.4
+  },
+  {
+   "palabra": "so",
+   "inicio": 5.025,
+   "dur": 0.56
+  },
+  {
+   "palabra": "hard",
+   "inicio": 5.585,
+   "dur": 0.46
+  },
+  {
+   "palabra": "that",
+   "inicio": 6.045,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.265,
+   "dur": 0.1
+  },
+  {
+   "palabra": "glows.",
+   "inicio": 6.365,
+   "dur": 0.54
+  },
+  {
+   "palabra": "That's",
+   "inicio": 7.701,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.001,
+   "dur": 0.14
+  },
+  {
+   "palabra": "light",
+   "inicio": 8.141,
+   "dur": 0.24
+  },
+  {
+   "palabra": "people",
+   "inicio": 8.381,
+   "dur": 0.36
+  },
+  {
+   "palabra": "saw.",
+   "inicio": 8.741,
+   "dur": 0.34
+  },
+  {
+   "palabra": "A",
+   "inicio": 9.728,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fireball,",
+   "inicio": 9.868,
+   "dur": 0.58
+  },
+  {
+   "palabra": "over",
+   "inicio": 10.608,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Alabama,",
+   "inicio": 10.788,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Georgia",
+   "inicio": 11.668,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.968,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Mississippi.",
+   "inicio": 12.248,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Most",
+   "inicio": 13.478,
+   "dur": 0.3
+  },
+  {
+   "palabra": "rocks",
+   "inicio": 13.778,
+   "dur": 0.34
+  },
+  {
+   "palabra": "like",
+   "inicio": 14.118,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 14.338,
+   "dur": 0.2
+  },
+  {
+   "palabra": "burn",
+   "inicio": 14.538,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up",
+   "inicio": 14.778,
+   "dur": 0.16
+  },
+  {
+   "palabra": "completely,",
+   "inicio": 14.938,
+   "dur": 0.48
+  },
+  {
+   "palabra": "high",
+   "inicio": 15.778,
+   "dur": 0.1
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.878,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.018,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sky.",
+   "inicio": 16.138,
+   "dur": 0.18
+  },
+  {
+   "palabra": "This",
+   "inicio": 17.094,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one",
+   "inicio": 17.294,
+   "dur": 0.22
+  },
+  {
+   "palabra": "doesn't.",
+   "inicio": 17.514,
+   "dur": 0.56
+  },
+  {
+   "palabra": "It",
+   "inicio": 18.661,
+   "dur": 0.14
+  },
+  {
+   "palabra": "breaks",
+   "inicio": 18.801,
+   "dur": 0.26
+  },
+  {
+   "palabra": "apart,",
+   "inicio": 19.061,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.721,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pieces",
+   "inicio": 19.821,
+   "dur": 0.38
+  },
+  {
+   "palabra": "keep",
+   "inicio": 20.201,
+   "dur": 0.3
+  },
+  {
+   "palabra": "falling.",
+   "inicio": 20.501,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 21.687,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 21.867,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.367,
+   "dur": 0.08
+  },
+  {
+   "palabra": "fireball",
+   "inicio": 22.447,
+   "dur": 0.5
+  },
+  {
+   "palabra": "is",
+   "inicio": 22.947,
+   "dur": 0.2
+  },
+  {
+   "palabra": "green.",
+   "inicio": 23.147,
+   "dur": 0.28
+  }
+ ]
+}
