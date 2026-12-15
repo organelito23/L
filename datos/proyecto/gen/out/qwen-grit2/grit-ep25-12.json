@@ -1,0 +1,332 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For me? Something as small as me barely speeds up at all. The air pushes back against me so much that I just float down. Almost a hundred years ago, a scientist named J. B. S. Haldane wrote about this. Drop a mouse down a very deep mine shaft, he said, and it walks away.",
+ "lineas": [
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.562
+  },
+  {
+   "texto": "Something as small as me barely speeds up at all.",
+   "parrafo": 0,
+   "t0": 1.062,
+   "dur": 2.852
+  },
+  {
+   "texto": "The air pushes back against me so much that I just float down.",
+   "parrafo": 0,
+   "t0": 4.363,
+   "dur": 3.849
+  },
+  {
+   "texto": "Almost a hundred years ago, a scientist named J.",
+   "parrafo": 0,
+   "t0": 8.662,
+   "dur": 3.375
+  },
+  {
+   "texto": "B.",
+   "parrafo": 0,
+   "t0": 12.487,
+   "dur": 0.597
+  },
+  {
+   "texto": "S.",
+   "parrafo": 0,
+   "t0": 13.534,
+   "dur": 0.631
+  },
+  {
+   "texto": "Haldane wrote about this.",
+   "parrafo": 0,
+   "t0": 14.615,
+   "dur": 1.533
+  },
+  {
+   "texto": "Drop a mouse down a very deep mine shaft, he said, and it walks away.",
+   "parrafo": 0,
+   "t0": 16.598,
+   "dur": 4.222
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 0.16,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Something",
+   "inicio": 1.062,
+   "dur": 0.32
+  },
+  {
+   "palabra": "as",
+   "inicio": 1.382,
+   "dur": 0.24
+  },
+  {
+   "palabra": "small",
+   "inicio": 1.622,
+   "dur": 0.28
+  },
+  {
+   "palabra": "as",
+   "inicio": 1.902,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me",
+   "inicio": 2.122,
+   "dur": 0.2
+  },
+  {
+   "palabra": "barely",
+   "inicio": 2.322,
+   "dur": 0.4
+  },
+  {
+   "palabra": "speeds",
+   "inicio": 2.722,
+   "dur": 0.38
+  },
+  {
+   "palabra": "up",
+   "inicio": 3.102,
+   "dur": 0.26
+  },
+  {
+   "palabra": "at",
+   "inicio": 3.362,
+   "dur": 0.14
+  },
+  {
+   "palabra": "all.",
+   "inicio": 3.502,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.363,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air",
+   "inicio": 4.483,
+   "dur": 0.34
+  },
+  {
+   "palabra": "pushes",
+   "inicio": 4.823,
+   "dur": 0.34
+  },
+  {
+   "palabra": "back",
+   "inicio": 5.163,
+   "dur": 0.32
+  },
+  {
+   "palabra": "against",
+   "inicio": 5.483,
+   "dur": 0.3
+  },
+  {
+   "palabra": "me",
+   "inicio": 5.783,
+   "dur": 0.26
+  },
+  {
+   "palabra": "so",
+   "inicio": 6.043,
+   "dur": 0.28
+  },
+  {
+   "palabra": "much",
+   "inicio": 6.323,
+   "dur": 0.36
+  },
+  {
+   "palabra": "that",
+   "inicio": 6.683,
+   "dur": 0.18
+  },
+  {
+   "palabra": "I",
+   "inicio": 6.863,
+   "dur": 0.14
+  },
+  {
+   "palabra": "just",
+   "inicio": 7.003,
+   "dur": 0.2
+  },
+  {
+   "palabra": "float",
+   "inicio": 7.203,
+   "dur": 0.24
+  },
+  {
+   "palabra": "down.",
+   "inicio": 7.443,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Almost",
+   "inicio": 8.662,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.962,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 9.182,
+   "dur": 0.26
+  },
+  {
+   "palabra": "years",
+   "inicio": 9.442,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ago,",
+   "inicio": 9.722,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.382,
+   "dur": 0.14
+  },
+  {
+   "palabra": "scientist",
+   "inicio": 10.522,
+   "dur": 0.44
+  },
+  {
+   "palabra": "named",
+   "inicio": 10.962,
+   "dur": 0.36
+  },
+  {
+   "palabra": "J.",
+   "inicio": 11.322,
+   "dur": 0.4
+  },
+  {
+   "palabra": "B.",
+   "inicio": 12.487,
+   "dur": 0.2
+  },
+  {
+   "palabra": "S.",
+   "inicio": 13.565,
+   "dur": 0.284
+  },
+  {
+   "palabra": "Haldane",
+   "inicio": 14.615,
+   "dur": 0.52
+  },
+  {
+   "palabra": "wrote",
+   "inicio": 15.135,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 15.335,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this.",
+   "inicio": 15.555,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Drop",
+   "inicio": 16.598,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.778,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mouse",
+   "inicio": 16.978,
+   "dur": 0.26
+  },
+  {
+   "palabra": "down",
+   "inicio": 17.238,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.498,
+   "dur": 0.18
+  },
+  {
+   "palabra": "very",
+   "inicio": 17.678,
+   "dur": 0.32
+  },
+  {
+   "palabra": "deep",
+   "inicio": 17.998,
+   "dur": 0.3
+  },
+  {
+   "palabra": "mine",
+   "inicio": 18.298,
+   "dur": 0.28
+  },
+  {
+   "palabra": "shaft,",
+   "inicio": 18.578,
+   "dur": 0.44
+  },
+  {
+   "palabra": "he",
+   "inicio": 19.178,
+   "dur": 0.1
+  },
+  {
+   "palabra": "said,",
+   "inicio": 19.278,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 19.718,
+   "dur": 0.1
+  },
+  {
+   "palabra": "it",
+   "inicio": 19.818,
+   "dur": 0.1
+  },
+  {
+   "palabra": "walks",
+   "inicio": 19.918,
+   "dur": 0.24
+  },
+  {
+   "palabra": "away.",
+   "inicio": 20.158,
+   "dur": 0.38
+  }
+ ]
+}
