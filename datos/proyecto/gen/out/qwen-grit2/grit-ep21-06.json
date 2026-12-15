@@ -1,0 +1,252 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the blast is red. Out of twenty eight people, only one lived. For me? Tardigrades have survived shock pressures of about a gigapascal. That's ten thousand times the air pressure around you. Green. Stage two. The air.",
+ "lineas": [
+  {
+   "texto": "For you, the blast is red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.82
+  },
+  {
+   "texto": "Out of twenty eight people, only one lived.",
+   "parrafo": 0,
+   "t0": 2.27,
+   "dur": 2.864
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 5.584,
+   "dur": 0.562
+  },
+  {
+   "texto": "Tardigrades have survived shock pressures of about a gigapascal.",
+   "parrafo": 0,
+   "t0": 6.646,
+   "dur": 3.891
+  },
+  {
+   "texto": "That's ten thousand times the air pressure around you.",
+   "parrafo": 0,
+   "t0": 10.987,
+   "dur": 2.918
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 14.355,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 15.534,
+   "dur": 0.795
+  },
+  {
+   "texto": "The air.",
+   "parrafo": 1,
+   "t0": 16.78,
+   "dur": 0.851
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "blast",
+   "inicio": 0.64,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.96,
+   "dur": 0.28
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.24,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Out",
+   "inicio": 2.27,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.47,
+   "dur": 0.16
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 2.63,
+   "dur": 0.32
+  },
+  {
+   "palabra": "eight",
+   "inicio": 2.95,
+   "dur": 0.22
+  },
+  {
+   "palabra": "people,",
+   "inicio": 3.17,
+   "dur": 0.38
+  },
+  {
+   "palabra": "only",
+   "inicio": 3.87,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one",
+   "inicio": 4.17,
+   "dur": 0.36
+  },
+  {
+   "palabra": "lived.",
+   "inicio": 4.53,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.584,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 5.744,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Tardigrades",
+   "inicio": 6.646,
+   "dur": 0.62
+  },
+  {
+   "palabra": "have",
+   "inicio": 7.266,
+   "dur": 0.14
+  },
+  {
+   "palabra": "survived",
+   "inicio": 7.406,
+   "dur": 0.4
+  },
+  {
+   "palabra": "shock",
+   "inicio": 7.806,
+   "dur": 0.44
+  },
+  {
+   "palabra": "pressures",
+   "inicio": 8.246,
+   "dur": 0.48
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.726,
+   "dur": 0.32
+  },
+  {
+   "palabra": "about",
+   "inicio": 9.046,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.266,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gigapascal.",
+   "inicio": 9.406,
+   "dur": 0.76
+  },
+  {
+   "palabra": "That's",
+   "inicio": 10.987,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ten",
+   "inicio": 11.347,
+   "dur": 0.26
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 11.607,
+   "dur": 0.38
+  },
+  {
+   "palabra": "times",
+   "inicio": 11.987,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.367,
+   "dur": 0.2
+  },
+  {
+   "palabra": "air",
+   "inicio": 12.567,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 12.767,
+   "dur": 0.3
+  },
+  {
+   "palabra": "around",
+   "inicio": 13.067,
+   "dur": 0.38
+  },
+  {
+   "palabra": "you.",
+   "inicio": 13.447,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 14.355,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 15.534,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 15.854,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.78,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air.",
+   "inicio": 16.92,
+   "dur": 0.34
+  }
+ ]
+}
