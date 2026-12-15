@@ -1,0 +1,337 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Green. Stage four. The hail. Hail is made by those same updrafts. A drop of water goes up, freezes, falls, gets wet, goes up again, and gets another layer. Like an onion made of ice. Rankin was hit by hail again and again while he hung there. Wisnierska said the hailstones were the size of oranges.",
+ "lineas": [
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 1.179,
+   "dur": 0.869
+  },
+  {
+   "texto": "The hail.",
+   "parrafo": 1,
+   "t0": 2.498,
+   "dur": 0.735
+  },
+  {
+   "texto": "Hail is made by those same updrafts.",
+   "parrafo": 1,
+   "t0": 3.684,
+   "dur": 2.302
+  },
+  {
+   "texto": "A drop of water goes up, freezes, falls, gets wet, goes up again, and gets another layer.",
+   "parrafo": 1,
+   "t0": 6.436,
+   "dur": 5.814
+  },
+  {
+   "texto": "Like an onion made of ice.",
+   "parrafo": 1,
+   "t0": 12.7,
+   "dur": 1.892
+  },
+  {
+   "texto": "Rankin was hit by hail again and again while he hung there.",
+   "parrafo": 1,
+   "t0": 15.042,
+   "dur": 3.537
+  },
+  {
+   "texto": "Wisnierska said the hailstones were the size of oranges.",
+   "parrafo": 1,
+   "t0": 19.029,
+   "dur": 3.332
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Green.",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 1.179,
+   "dur": 0.34
+  },
+  {
+   "palabra": "four.",
+   "inicio": 1.519,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.498,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hail.",
+   "inicio": 2.658,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Hail",
+   "inicio": 3.684,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.924,
+   "dur": 0.24
+  },
+  {
+   "palabra": "made",
+   "inicio": 4.164,
+   "dur": 0.2
+  },
+  {
+   "palabra": "by",
+   "inicio": 4.364,
+   "dur": 0.2
+  },
+  {
+   "palabra": "those",
+   "inicio": 4.564,
+   "dur": 0.18
+  },
+  {
+   "palabra": "same",
+   "inicio": 4.744,
+   "dur": 0.32
+  },
+  {
+   "palabra": "updrafts.",
+   "inicio": 5.064,
+   "dur": 0.9
+  },
+  {
+   "palabra": "A",
+   "inicio": 6.436,
+   "dur": 0.14
+  },
+  {
+   "palabra": "drop",
+   "inicio": 6.576,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.896,
+   "dur": 0.26
+  },
+  {
+   "palabra": "water",
+   "inicio": 7.156,
+   "dur": 0.24
+  },
+  {
+   "palabra": "goes",
+   "inicio": 7.396,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up,",
+   "inicio": 7.676,
+   "dur": 0.32
+  },
+  {
+   "palabra": "freezes,",
+   "inicio": 8.176,
+   "dur": 0.54
+  },
+  {
+   "palabra": "falls,",
+   "inicio": 8.896,
+   "dur": 0.26
+  },
+  {
+   "palabra": "gets",
+   "inicio": 9.356,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wet,",
+   "inicio": 9.456,
+   "dur": 0.28
+  },
+  {
+   "palabra": "goes",
+   "inicio": 10.056,
+   "dur": 0.16
+  },
+  {
+   "palabra": "up",
+   "inicio": 10.216,
+   "dur": 0.2
+  },
+  {
+   "palabra": "again,",
+   "inicio": 10.416,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.996,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gets",
+   "inicio": 11.076,
+   "dur": 0.18
+  },
+  {
+   "palabra": "another",
+   "inicio": 11.256,
+   "dur": 0.38
+  },
+  {
+   "palabra": "layer.",
+   "inicio": 11.636,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Like",
+   "inicio": 12.7,
+   "dur": 0.16
+  },
+  {
+   "palabra": "an",
+   "inicio": 12.86,
+   "dur": 0.16
+  },
+  {
+   "palabra": "onion",
+   "inicio": 13.02,
+   "dur": 0.42
+  },
+  {
+   "palabra": "made",
+   "inicio": 13.44,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.78,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ice.",
+   "inicio": 13.92,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Rankin",
+   "inicio": 15.042,
+   "dur": 0.44
+  },
+  {
+   "palabra": "was",
+   "inicio": 15.482,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hit",
+   "inicio": 15.682,
+   "dur": 0.2
+  },
+  {
+   "palabra": "by",
+   "inicio": 15.882,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hail",
+   "inicio": 16.102,
+   "dur": 0.24
+  },
+  {
+   "palabra": "again",
+   "inicio": 16.342,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.802,
+   "dur": 0.26
+  },
+  {
+   "palabra": "again",
+   "inicio": 17.062,
+   "dur": 0.32
+  },
+  {
+   "palabra": "while",
+   "inicio": 17.382,
+   "dur": 0.26
+  },
+  {
+   "palabra": "he",
+   "inicio": 17.642,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hung",
+   "inicio": 17.802,
+   "dur": 0.2
+  },
+  {
+   "palabra": "there.",
+   "inicio": 18.002,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Wisnierska",
+   "inicio": 19.029,
+   "dur": 0.72
+  },
+  {
+   "palabra": "said",
+   "inicio": 19.749,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.949,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hailstones",
+   "inicio": 20.129,
+   "dur": 0.66
+  },
+  {
+   "palabra": "were",
+   "inicio": 20.789,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.949,
+   "dur": 0.12
+  },
+  {
+   "palabra": "size",
+   "inicio": 21.088,
+   "dur": 0.171
+  },
+  {
+   "palabra": "of",
+   "inicio": 21.449,
+   "dur": 0.12
+  },
+  {
+   "palabra": "oranges.",
+   "inicio": 21.569,
+   "dur": 0.36
+  }
+ ]
+}
