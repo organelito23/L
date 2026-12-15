@@ -1,0 +1,252 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Unless you're very lucky. For me? Low pressure is fine. I just dry out into a little ball, called a tun, and wait. Green. Stage two. The cold. Where Rankin jumped, the air was around minus fifty degrees Celsius.",
+ "lineas": [
+  {
+   "texto": "Unless you're very lucky.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.607
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 2.057,
+   "dur": 0.562
+  },
+  {
+   "texto": "Low pressure is fine.",
+   "parrafo": 0,
+   "t0": 3.119,
+   "dur": 1.535
+  },
+  {
+   "texto": "I just dry out into a little ball, called a tun, and wait.",
+   "parrafo": 0,
+   "t0": 5.104,
+   "dur": 3.66
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 9.213,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 10.393,
+   "dur": 0.795
+  },
+  {
+   "texto": "The cold.",
+   "parrafo": 1,
+   "t0": 11.638,
+   "dur": 0.722
+  },
+  {
+   "texto": "Where Rankin jumped, the air was around minus fifty degrees Celsius.",
+   "parrafo": 1,
+   "t0": 12.81,
+   "dur": 4.051
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Unless",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you're",
+   "inicio": 0.28,
+   "dur": 0.3
+  },
+  {
+   "palabra": "very",
+   "inicio": 0.58,
+   "dur": 0.36
+  },
+  {
+   "palabra": "lucky.",
+   "inicio": 0.94,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.057,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 2.217,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Low",
+   "inicio": 3.119,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 3.359,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.719,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 4.039,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I",
+   "inicio": 5.104,
+   "dur": 0.14
+  },
+  {
+   "palabra": "just",
+   "inicio": 5.244,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dry",
+   "inicio": 5.464,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out",
+   "inicio": 5.784,
+   "dur": 0.24
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.024,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.204,
+   "dur": 0.2
+  },
+  {
+   "palabra": "little",
+   "inicio": 6.404,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ball,",
+   "inicio": 6.524,
+   "dur": 0.38
+  },
+  {
+   "palabra": "called",
+   "inicio": 7.104,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.324,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tun,",
+   "inicio": 7.484,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.084,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 8.204,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 9.213,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 10.393,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 10.713,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.638,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 11.778,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Where",
+   "inicio": 12.81,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Rankin",
+   "inicio": 12.99,
+   "dur": 0.52
+  },
+  {
+   "palabra": "jumped,",
+   "inicio": 13.51,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.09,
+   "dur": 0.08
+  },
+  {
+   "palabra": "air",
+   "inicio": 14.17,
+   "dur": 0.26
+  },
+  {
+   "palabra": "was",
+   "inicio": 14.43,
+   "dur": 0.22
+  },
+  {
+   "palabra": "around",
+   "inicio": 14.65,
+   "dur": 0.3
+  },
+  {
+   "palabra": "minus",
+   "inicio": 14.95,
+   "dur": 0.36
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 15.31,
+   "dur": 0.38
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 15.69,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Celsius.",
+   "inicio": 16.09,
+   "dur": 0.32
+  }
+ ]
+}
