@@ -1,0 +1,447 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The lift. As the walls collapsed, the tornado pulled Matt up, out of the home. He was unconscious, so he remembers none of it. Once you're lifted, you become debris yourself, flying along with glass, wood and metal. His doctor later said his injuries showed he'd been lifted through the air, not rolled along the ground. For you, the lift is red. A tornado expert said he knew of nobody else carried that far who lived. For me?",
+ "lineas": [
+  {
+   "texto": "The lift.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.672
+  },
+  {
+   "texto": "As the walls collapsed, the tornado pulled Matt up, out of the home.",
+   "parrafo": 0,
+   "t0": 1.122,
+   "dur": 4.101
+  },
+  {
+   "texto": "He was unconscious, so he remembers none of it.",
+   "parrafo": 0,
+   "t0": 5.672,
+   "dur": 2.604
+  },
+  {
+   "texto": "Once you're lifted, you become debris yourself, flying along with glass, wood and metal.",
+   "parrafo": 0,
+   "t0": 8.726,
+   "dur": 4.518
+  },
+  {
+   "texto": "His doctor later said his injuries showed he'd been lifted through the air, not rolled along the ground.",
+   "parrafo": 0,
+   "t0": 13.694,
+   "dur": 5.338
+  },
+  {
+   "texto": "For you, the lift is red.",
+   "parrafo": 0,
+   "t0": 19.482,
+   "dur": 1.811
+  },
+  {
+   "texto": "A tornado expert said he knew of nobody else carried that far who lived.",
+   "parrafo": 0,
+   "t0": 21.743,
+   "dur": 4.176
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 26.368,
+   "dur": 0.677
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lift.",
+   "inicio": 0.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "As",
+   "inicio": 1.122,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.342,
+   "dur": 0.16
+  },
+  {
+   "palabra": "walls",
+   "inicio": 1.502,
+   "dur": 0.3
+  },
+  {
+   "palabra": "collapsed,",
+   "inicio": 1.802,
+   "dur": 0.6
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.642,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tornado",
+   "inicio": 2.722,
+   "dur": 0.4
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 3.122,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Matt",
+   "inicio": 3.562,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up,",
+   "inicio": 3.842,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out",
+   "inicio": 4.342,
+   "dur": 0.14
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.482,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.622,
+   "dur": 0.1
+  },
+  {
+   "palabra": "home.",
+   "inicio": 4.722,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 5.672,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 5.792,
+   "dur": 0.14
+  },
+  {
+   "palabra": "unconscious,",
+   "inicio": 5.932,
+   "dur": 0.54
+  },
+  {
+   "palabra": "so",
+   "inicio": 6.832,
+   "dur": 0.1
+  },
+  {
+   "palabra": "he",
+   "inicio": 6.932,
+   "dur": 0.14
+  },
+  {
+   "palabra": "remembers",
+   "inicio": 7.072,
+   "dur": 0.36
+  },
+  {
+   "palabra": "none",
+   "inicio": 7.432,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.792,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it.",
+   "inicio": 7.972,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Once",
+   "inicio": 8.726,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you're",
+   "inicio": 8.926,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lifted,",
+   "inicio": 9.146,
+   "dur": 0.3
+  },
+  {
+   "palabra": "you",
+   "inicio": 9.646,
+   "dur": 0.06
+  },
+  {
+   "palabra": "become",
+   "inicio": 9.686,
+   "dur": 0.26
+  },
+  {
+   "palabra": "debris",
+   "inicio": 9.946,
+   "dur": 0.36
+  },
+  {
+   "palabra": "yourself,",
+   "inicio": 10.306,
+   "dur": 0.44
+  },
+  {
+   "palabra": "flying",
+   "inicio": 11.046,
+   "dur": 0.34
+  },
+  {
+   "palabra": "along",
+   "inicio": 11.386,
+   "dur": 0.3
+  },
+  {
+   "palabra": "with",
+   "inicio": 11.686,
+   "dur": 0.2
+  },
+  {
+   "palabra": "glass,",
+   "inicio": 11.886,
+   "dur": 0.32
+  },
+  {
+   "palabra": "wood",
+   "inicio": 12.426,
+   "dur": 0.18
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.606,
+   "dur": 0.16
+  },
+  {
+   "palabra": "metal.",
+   "inicio": 12.766,
+   "dur": 0.26
+  },
+  {
+   "palabra": "His",
+   "inicio": 13.694,
+   "dur": 0.16
+  },
+  {
+   "palabra": "doctor",
+   "inicio": 13.854,
+   "dur": 0.4
+  },
+  {
+   "palabra": "later",
+   "inicio": 14.254,
+   "dur": 0.28
+  },
+  {
+   "palabra": "said",
+   "inicio": 14.534,
+   "dur": 0.34
+  },
+  {
+   "palabra": "his",
+   "inicio": 14.874,
+   "dur": 0.18
+  },
+  {
+   "palabra": "injuries",
+   "inicio": 15.054,
+   "dur": 0.5
+  },
+  {
+   "palabra": "showed",
+   "inicio": 15.554,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he'd",
+   "inicio": 15.914,
+   "dur": 0.24
+  },
+  {
+   "palabra": "been",
+   "inicio": 16.154,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lifted",
+   "inicio": 16.274,
+   "dur": 0.38
+  },
+  {
+   "palabra": "through",
+   "inicio": 16.654,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.914,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air,",
+   "inicio": 17.054,
+   "dur": 0.32
+  },
+  {
+   "palabra": "not",
+   "inicio": 17.534,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rolled",
+   "inicio": 17.674,
+   "dur": 0.3
+  },
+  {
+   "palabra": "along",
+   "inicio": 17.974,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.194,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ground.",
+   "inicio": 18.434,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 19.482,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 19.662,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.262,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lift",
+   "inicio": 20.422,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.622,
+   "dur": 0.18
+  },
+  {
+   "palabra": "red.",
+   "inicio": 20.802,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 21.743,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tornado",
+   "inicio": 21.863,
+   "dur": 0.38
+  },
+  {
+   "palabra": "expert",
+   "inicio": 22.243,
+   "dur": 0.42
+  },
+  {
+   "palabra": "said",
+   "inicio": 22.663,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 23.043,
+   "dur": 0.3
+  },
+  {
+   "palabra": "knew",
+   "inicio": 23.343,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 23.523,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 23.683,
+   "dur": 0.46
+  },
+  {
+   "palabra": "else",
+   "inicio": 24.143,
+   "dur": 0.24
+  },
+  {
+   "palabra": "carried",
+   "inicio": 24.383,
+   "dur": 0.36
+  },
+  {
+   "palabra": "that",
+   "inicio": 24.743,
+   "dur": 0.24
+  },
+  {
+   "palabra": "far",
+   "inicio": 24.983,
+   "dur": 0.26
+  },
+  {
+   "palabra": "who",
+   "inicio": 25.243,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lived.",
+   "inicio": 25.423,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 26.368,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 26.568,
+   "dur": 0.2
+  }
+ ]
+}
