@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The rescue. On about his eighth day, Mauro saw footprints in the sand. Goat tracks. Goats mean people. He followed them, and found a little girl looking after a herd of goats. She saw a skinny, burned stranger walking out of the desert, and she ran. She came back with her family. They were Tuareg, nomads who live in the Sahara.",
+ "lineas": [
+  {
+   "texto": "The rescue.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.945
+  },
+  {
+   "texto": "On about his eighth day, Mauro saw footprints in the sand.",
+   "parrafo": 0,
+   "t0": 1.395,
+   "dur": 3.348
+  },
+  {
+   "texto": "Goat tracks.",
+   "parrafo": 0,
+   "t0": 5.192,
+   "dur": 0.888
+  },
+  {
+   "texto": "Goats mean people.",
+   "parrafo": 0,
+   "t0": 6.531,
+   "dur": 0.997
+  },
+  {
+   "texto": "He followed them, and found a little girl looking after a herd of goats.",
+   "parrafo": 0,
+   "t0": 7.977,
+   "dur": 4.057
+  },
+  {
+   "texto": "She saw a skinny, burned stranger walking out of the desert, and she ran.",
+   "parrafo": 0,
+   "t0": 12.484,
+   "dur": 3.986
+  },
+  {
+   "texto": "She came back with her family.",
+   "parrafo": 0,
+   "t0": 16.921,
+   "dur": 1.748
+  },
+  {
+   "texto": "They were Tuareg, nomads who live in the Sahara.",
+   "parrafo": 0,
+   "t0": 19.119,
+   "dur": 2.852
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 0.14,
+   "dur": 0.38
+  },
+  {
+   "palabra": "On",
+   "inicio": 1.395,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 1.595,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 1.755,
+   "dur": 0.22
+  },
+  {
+   "palabra": "eighth",
+   "inicio": 1.975,
+   "dur": 0.32
+  },
+  {
+   "palabra": "day,",
+   "inicio": 2.295,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Mauro",
+   "inicio": 2.915,
+   "dur": 0.34
+  },
+  {
+   "palabra": "saw",
+   "inicio": 3.255,
+   "dur": 0.22
+  },
+  {
+   "palabra": "footprints",
+   "inicio": 3.475,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.835,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.135,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 4.255,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Goat",
+   "inicio": 5.192,
+   "dur": 0.34
+  },
+  {
+   "palabra": "tracks.",
+   "inicio": 5.532,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Goats",
+   "inicio": 6.531,
+   "dur": 0.32
+  },
+  {
+   "palabra": "mean",
+   "inicio": 6.851,
+   "dur": 0.16
+  },
+  {
+   "palabra": "people.",
+   "inicio": 7.011,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 7.977,
+   "dur": 0.16
+  },
+  {
+   "palabra": "followed",
+   "inicio": 8.137,
+   "dur": 0.4
+  },
+  {
+   "palabra": "them,",
+   "inicio": 8.537,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.197,
+   "dur": 0.12
+  },
+  {
+   "palabra": "found",
+   "inicio": 9.317,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.597,
+   "dur": 0.18
+  },
+  {
+   "palabra": "little",
+   "inicio": 9.777,
+   "dur": 0.16
+  },
+  {
+   "palabra": "girl",
+   "inicio": 9.937,
+   "dur": 0.32
+  },
+  {
+   "palabra": "looking",
+   "inicio": 10.257,
+   "dur": 0.26
+  },
+  {
+   "palabra": "after",
+   "inicio": 10.517,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.877,
+   "dur": 0.22
+  },
+  {
+   "palabra": "herd",
+   "inicio": 11.097,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.257,
+   "dur": 0.16
+  },
+  {
+   "palabra": "goats.",
+   "inicio": 11.417,
+   "dur": 0.24
+  },
+  {
+   "palabra": "She",
+   "inicio": 12.484,
+   "dur": 0.2
+  },
+  {
+   "palabra": "saw",
+   "inicio": 12.684,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.964,
+   "dur": 0.18
+  },
+  {
+   "palabra": "skinny,",
+   "inicio": 13.144,
+   "dur": 0.28
+  },
+  {
+   "palabra": "burned",
+   "inicio": 13.444,
+   "dur": 0.36
+  },
+  {
+   "palabra": "stranger",
+   "inicio": 13.804,
+   "dur": 0.46
+  },
+  {
+   "palabra": "walking",
+   "inicio": 14.264,
+   "dur": 0.36
+  },
+  {
+   "palabra": "out",
+   "inicio": 14.624,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.904,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.004,
+   "dur": 0.1
+  },
+  {
+   "palabra": "desert,",
+   "inicio": 15.104,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.644,
+   "dur": 0.08
+  },
+  {
+   "palabra": "she",
+   "inicio": 15.724,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ran.",
+   "inicio": 15.904,
+   "dur": 0.28
+  },
+  {
+   "palabra": "She",
+   "inicio": 16.921,
+   "dur": 0.2
+  },
+  {
+   "palabra": "came",
+   "inicio": 17.121,
+   "dur": 0.28
+  },
+  {
+   "palabra": "back",
+   "inicio": 17.401,
+   "dur": 0.26
+  },
+  {
+   "palabra": "with",
+   "inicio": 17.661,
+   "dur": 0.2
+  },
+  {
+   "palabra": "her",
+   "inicio": 17.861,
+   "dur": 0.12
+  },
+  {
+   "palabra": "family.",
+   "inicio": 17.981,
+   "dur": 0.36
+  },
+  {
+   "palabra": "They",
+   "inicio": 19.119,
+   "dur": 0.16
+  },
+  {
+   "palabra": "were",
+   "inicio": 19.279,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Tuareg,",
+   "inicio": 19.499,
+   "dur": 0.64
+  },
+  {
+   "palabra": "nomads",
+   "inicio": 20.199,
+   "dur": 0.52
+  },
+  {
+   "palabra": "who",
+   "inicio": 20.719,
+   "dur": 0.14
+  },
+  {
+   "palabra": "live",
+   "inicio": 20.859,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in",
+   "inicio": 21.059,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.179,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Sahara.",
+   "inicio": 21.279,
+   "dur": 0.42
+  }
+ ]
+}
