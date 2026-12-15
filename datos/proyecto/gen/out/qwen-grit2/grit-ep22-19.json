@@ -1,0 +1,261 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Every single stage, he barely made it. And hundreds of thousands of people didn't make it at all. He spent the end of his life telling the world one thing. This should never happen again. I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "Every single stage, he barely made it.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.165
+  },
+  {
+   "texto": "And hundreds of thousands of people didn't make it at all.",
+   "parrafo": 0,
+   "t0": 2.615,
+   "dur": 3.214
+  },
+  {
+   "texto": "He spent the end of his life telling the world one thing.",
+   "parrafo": 0,
+   "t0": 6.279,
+   "dur": 2.941
+  },
+  {
+   "texto": "This should never happen again.",
+   "parrafo": 0,
+   "t0": 9.67,
+   "dur": 1.697
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 11.817,
+   "dur": 0.619
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 1,
+   "t0": 12.886,
+   "dur": 1.58
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 1,
+   "t0": 14.916,
+   "dur": 1.081
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Every",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "single",
+   "inicio": 0.36,
+   "dur": 0.34
+  },
+  {
+   "palabra": "stage,",
+   "inicio": 0.7,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 1.22,
+   "dur": 0.06
+  },
+  {
+   "palabra": "barely",
+   "inicio": 1.28,
+   "dur": 0.3
+  },
+  {
+   "palabra": "made",
+   "inicio": 1.58,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it.",
+   "inicio": 1.9,
+   "dur": 0.16
+  },
+  {
+   "palabra": "And",
+   "inicio": 2.615,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hundreds",
+   "inicio": 2.815,
+   "dur": 0.42
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.235,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thousands",
+   "inicio": 3.475,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.775,
+   "dur": 0.26
+  },
+  {
+   "palabra": "people",
+   "inicio": 4.035,
+   "dur": 0.32
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 4.355,
+   "dur": 0.52
+  },
+  {
+   "palabra": "make",
+   "inicio": 4.875,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.075,
+   "dur": 0.12
+  },
+  {
+   "palabra": "at",
+   "inicio": 5.195,
+   "dur": 0.14
+  },
+  {
+   "palabra": "all.",
+   "inicio": 5.335,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 6.279,
+   "dur": 0.18
+  },
+  {
+   "palabra": "spent",
+   "inicio": 6.459,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.679,
+   "dur": 0.2
+  },
+  {
+   "palabra": "end",
+   "inicio": 6.879,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.079,
+   "dur": 0.12
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.199,
+   "dur": 0.1
+  },
+  {
+   "palabra": "life",
+   "inicio": 7.299,
+   "dur": 0.24
+  },
+  {
+   "palabra": "telling",
+   "inicio": 7.539,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.819,
+   "dur": 0.18
+  },
+  {
+   "palabra": "world",
+   "inicio": 7.999,
+   "dur": 0.24
+  },
+  {
+   "palabra": "one",
+   "inicio": 8.239,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 8.539,
+   "dur": 0.36
+  },
+  {
+   "palabra": "This",
+   "inicio": 9.67,
+   "dur": 0.18
+  },
+  {
+   "palabra": "should",
+   "inicio": 9.85,
+   "dur": 0.24
+  },
+  {
+   "palabra": "never",
+   "inicio": 10.09,
+   "dur": 0.32
+  },
+  {
+   "palabra": "happen",
+   "inicio": 10.41,
+   "dur": 0.36
+  },
+  {
+   "palabra": "again.",
+   "inicio": 10.77,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 11.817,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 12.017,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 12.886,
+   "dur": 0.24
+  },
+  {
+   "palabra": "not",
+   "inicio": 13.126,
+   "dur": 0.16
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 13.286,
+   "dur": 0.78
+  },
+  {
+   "palabra": "Just",
+   "inicio": 14.916,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 15.156,
+   "dur": 0.4
+  }
+ ]
+}
