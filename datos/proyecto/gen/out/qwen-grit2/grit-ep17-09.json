@@ -1,0 +1,312 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And then, muscle. You get weak, slow, and cold, even in the heat. For you, the hunger is red. On your own, the food runs out. Without help from above, you don't make it. For me? When food runs out, I dry up, and wait. For years, if I have to.",
+ "lineas": [
+  {
+   "texto": "And then, muscle.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.623
+  },
+  {
+   "texto": "You get weak, slow, and cold, even in the heat.",
+   "parrafo": 0,
+   "t0": 2.073,
+   "dur": 3.391
+  },
+  {
+   "texto": "For you, the hunger is red.",
+   "parrafo": 0,
+   "t0": 5.914,
+   "dur": 2.541
+  },
+  {
+   "texto": "On your own, the food runs out.",
+   "parrafo": 0,
+   "t0": 8.905,
+   "dur": 2.13
+  },
+  {
+   "texto": "Without help from above, you don't make it.",
+   "parrafo": 0,
+   "t0": 11.485,
+   "dur": 2.314
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 14.249,
+   "dur": 0.677
+  },
+  {
+   "texto": "When food runs out, I dry up, and wait.",
+   "parrafo": 0,
+   "t0": 15.426,
+   "dur": 2.786
+  },
+  {
+   "texto": "For years, if I have to.",
+   "parrafo": 0,
+   "t0": 18.662,
+   "dur": 1.883
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "then,",
+   "inicio": 0.2,
+   "dur": 0.28
+  },
+  {
+   "palabra": "muscle.",
+   "inicio": 0.72,
+   "dur": 0.48
+  },
+  {
+   "palabra": "You",
+   "inicio": 2.073,
+   "dur": 0.16
+  },
+  {
+   "palabra": "get",
+   "inicio": 2.233,
+   "dur": 0.18
+  },
+  {
+   "palabra": "weak,",
+   "inicio": 2.413,
+   "dur": 0.32
+  },
+  {
+   "palabra": "slow,",
+   "inicio": 3.113,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.793,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cold,",
+   "inicio": 3.793,
+   "dur": 0.42
+  },
+  {
+   "palabra": "even",
+   "inicio": 4.413,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.613,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.813,
+   "dur": 0.12
+  },
+  {
+   "palabra": "heat.",
+   "inicio": 4.933,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.914,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 6.094,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.894,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hunger",
+   "inicio": 7.134,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 7.454,
+   "dur": 0.3
+  },
+  {
+   "palabra": "red.",
+   "inicio": 7.754,
+   "dur": 0.4
+  },
+  {
+   "palabra": "On",
+   "inicio": 8.905,
+   "dur": 0.22
+  },
+  {
+   "palabra": "your",
+   "inicio": 9.125,
+   "dur": 0.16
+  },
+  {
+   "palabra": "own,",
+   "inicio": 9.285,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.785,
+   "dur": 0.08
+  },
+  {
+   "palabra": "food",
+   "inicio": 9.865,
+   "dur": 0.3
+  },
+  {
+   "palabra": "runs",
+   "inicio": 10.165,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out.",
+   "inicio": 10.465,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Without",
+   "inicio": 11.485,
+   "dur": 0.28
+  },
+  {
+   "palabra": "help",
+   "inicio": 11.765,
+   "dur": 0.3
+  },
+  {
+   "palabra": "from",
+   "inicio": 12.065,
+   "dur": 0.24
+  },
+  {
+   "palabra": "above,",
+   "inicio": 12.305,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 12.945,
+   "dur": 0.1
+  },
+  {
+   "palabra": "don't",
+   "inicio": 13.045,
+   "dur": 0.26
+  },
+  {
+   "palabra": "make",
+   "inicio": 13.305,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it.",
+   "inicio": 13.465,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 14.249,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 14.449,
+   "dur": 0.2
+  },
+  {
+   "palabra": "When",
+   "inicio": 15.426,
+   "dur": 0.14
+  },
+  {
+   "palabra": "food",
+   "inicio": 15.566,
+   "dur": 0.32
+  },
+  {
+   "palabra": "runs",
+   "inicio": 15.886,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out,",
+   "inicio": 16.146,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I",
+   "inicio": 16.666,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dry",
+   "inicio": 16.746,
+   "dur": 0.4
+  },
+  {
+   "palabra": "up,",
+   "inicio": 17.146,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.586,
+   "dur": 0.08
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 17.666,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 18.662,
+   "dur": 0.18
+  },
+  {
+   "palabra": "years,",
+   "inicio": 18.842,
+   "dur": 0.52
+  },
+  {
+   "palabra": "if",
+   "inicio": 19.542,
+   "dur": 0.08
+  },
+  {
+   "palabra": "I",
+   "inicio": 19.622,
+   "dur": 0.14
+  },
+  {
+   "palabra": "have",
+   "inicio": 19.762,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to.",
+   "inicio": 19.982,
+   "dur": 0.24
+  }
+ ]
+}
