@@ -1,0 +1,287 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The last one out was the shift boss, Luis Urzúa. For you, the ride up is green. Tight and scary, but it takes you home. For me? Nobody drills a six hundred meter hole for a tardigrade. I'm staying down there. Red. So what happened next?",
+ "lineas": [
+  {
+   "texto": "The last one out was the shift boss, Luis Urzúa.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.698
+  },
+  {
+   "texto": "For you, the ride up is green.",
+   "parrafo": 0,
+   "t0": 4.148,
+   "dur": 1.981
+  },
+  {
+   "texto": "Tight and scary, but it takes you home.",
+   "parrafo": 0,
+   "t0": 6.579,
+   "dur": 2.487
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 9.516,
+   "dur": 0.677
+  },
+  {
+   "texto": "Nobody drills a six hundred meter hole for a tardigrade.",
+   "parrafo": 0,
+   "t0": 10.693,
+   "dur": 3.201
+  },
+  {
+   "texto": "I'm staying down there.",
+   "parrafo": 0,
+   "t0": 14.344,
+   "dur": 1.195
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 15.988,
+   "dur": 0.912
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 17.35,
+   "dur": 1.337
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "last",
+   "inicio": 0.12,
+   "dur": 0.36
+  },
+  {
+   "palabra": "one",
+   "inicio": 0.48,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out",
+   "inicio": 0.68,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.96,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.18,
+   "dur": 0.16
+  },
+  {
+   "palabra": "shift",
+   "inicio": 1.34,
+   "dur": 0.3
+  },
+  {
+   "palabra": "boss,",
+   "inicio": 1.64,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Luis",
+   "inicio": 2.34,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Urzúa.",
+   "inicio": 2.68,
+   "dur": 0.8
+  },
+  {
+   "palabra": "For",
+   "inicio": 4.148,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 4.328,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.748,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ride",
+   "inicio": 4.828,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up",
+   "inicio": 5.068,
+   "dur": 0.18
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.248,
+   "dur": 0.16
+  },
+  {
+   "palabra": "green.",
+   "inicio": 5.408,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Tight",
+   "inicio": 6.579,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.839,
+   "dur": 0.26
+  },
+  {
+   "palabra": "scary,",
+   "inicio": 7.099,
+   "dur": 0.44
+  },
+  {
+   "palabra": "but",
+   "inicio": 7.739,
+   "dur": 0.1
+  },
+  {
+   "palabra": "it",
+   "inicio": 7.839,
+   "dur": 0.14
+  },
+  {
+   "palabra": "takes",
+   "inicio": 7.979,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 8.219,
+   "dur": 0.18
+  },
+  {
+   "palabra": "home.",
+   "inicio": 8.399,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.516,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 9.716,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 10.693,
+   "dur": 0.44
+  },
+  {
+   "palabra": "drills",
+   "inicio": 11.133,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.573,
+   "dur": 0.22
+  },
+  {
+   "palabra": "six",
+   "inicio": 11.793,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 11.993,
+   "dur": 0.3
+  },
+  {
+   "palabra": "meter",
+   "inicio": 12.293,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hole",
+   "inicio": 12.493,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 12.833,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.033,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 13.153,
+   "dur": 0.42
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 14.344,
+   "dur": 0.18
+  },
+  {
+   "palabra": "staying",
+   "inicio": 14.524,
+   "dur": 0.32
+  },
+  {
+   "palabra": "down",
+   "inicio": 14.844,
+   "dur": 0.28
+  },
+  {
+   "palabra": "there.",
+   "inicio": 15.124,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 16.034,
+   "dur": 0.41
+  },
+  {
+   "palabra": "So",
+   "inicio": 17.35,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 17.55,
+   "dur": 0.26
+  },
+  {
+   "palabra": "happened",
+   "inicio": 17.81,
+   "dur": 0.26
+  },
+  {
+   "palabra": "next?",
+   "inicio": 18.07,
+   "dur": 0.32
+  }
+ ]
+}
