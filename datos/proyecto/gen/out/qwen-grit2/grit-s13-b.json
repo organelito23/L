@@ -1,0 +1,179 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "She falls about three kilometers, spinning, toward the rainforest. Then she blacks out. She wakes up the next morning on the jungle floor. Alone. With a broken collarbone.",
+ "lineas": [
+  {
+   "texto": "She falls about three kilometers, spinning, toward the rainforest.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.816
+  },
+  {
+   "texto": "Then she blacks out.",
+   "parrafo": 0,
+   "t0": 4.266,
+   "dur": 0.924
+  },
+  {
+   "texto": "She wakes up the next morning on the jungle floor.",
+   "parrafo": 1,
+   "t0": 5.639,
+   "dur": 2.44
+  },
+  {
+   "texto": "Alone.",
+   "parrafo": 1,
+   "t0": 8.529,
+   "dur": 0.783
+  },
+  {
+   "texto": "With a broken collarbone.",
+   "parrafo": 1,
+   "t0": 9.762,
+   "dur": 1.57
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "She",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "falls",
+   "inicio": 0.22,
+   "dur": 0.32
+  },
+  {
+   "palabra": "about",
+   "inicio": 0.54,
+   "dur": 0.28
+  },
+  {
+   "palabra": "three",
+   "inicio": 0.82,
+   "dur": 0.3
+  },
+  {
+   "palabra": "kilometers,",
+   "inicio": 1.12,
+   "dur": 0.58
+  },
+  {
+   "palabra": "spinning,",
+   "inicio": 2.04,
+   "dur": 0.36
+  },
+  {
+   "palabra": "toward",
+   "inicio": 2.48,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.7,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rainforest.",
+   "inicio": 2.88,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Then",
+   "inicio": 4.266,
+   "dur": 0.16
+  },
+  {
+   "palabra": "she",
+   "inicio": 4.426,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blacks",
+   "inicio": 4.566,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out.",
+   "inicio": 4.786,
+   "dur": 0.28
+  },
+  {
+   "palabra": "She",
+   "inicio": 5.639,
+   "dur": 0.2
+  },
+  {
+   "palabra": "wakes",
+   "inicio": 5.839,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 6.099,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.299,
+   "dur": 0.16
+  },
+  {
+   "palabra": "next",
+   "inicio": 6.459,
+   "dur": 0.2
+  },
+  {
+   "palabra": "morning",
+   "inicio": 6.659,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 6.979,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.159,
+   "dur": 0.1
+  },
+  {
+   "palabra": "jungle",
+   "inicio": 7.259,
+   "dur": 0.24
+  },
+  {
+   "palabra": "floor.",
+   "inicio": 7.499,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Alone.",
+   "inicio": 8.529,
+   "dur": 0.48
+  },
+  {
+   "palabra": "With",
+   "inicio": 9.762,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.922,
+   "dur": 0.12
+  },
+  {
+   "palabra": "broken",
+   "inicio": 10.042,
+   "dur": 0.28
+  },
+  {
+   "palabra": "collarbone.",
+   "inicio": 10.322,
+   "dur": 0.76
+  }
+ ]
+}
