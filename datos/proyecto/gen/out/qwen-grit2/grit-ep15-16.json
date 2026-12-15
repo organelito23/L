@@ -1,0 +1,312 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "They finally got him to a camp lower down, where a doctor was waiting. For you, the way down is yellow. You're hurt, but you're moving. For me? Getting down from up there, on legs this size? I'd still be walking when the mountain wears away. Red. So what happened next?",
+ "lineas": [
+  {
+   "texto": "They finally got him to a camp lower down, where a doctor was waiting.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.814
+  },
+  {
+   "texto": "For you, the way down is yellow.",
+   "parrafo": 0,
+   "t0": 4.264,
+   "dur": 2.636
+  },
+  {
+   "texto": "You're hurt, but you're moving.",
+   "parrafo": 0,
+   "t0": 7.349,
+   "dur": 1.63
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 9.429,
+   "dur": 0.677
+  },
+  {
+   "texto": "Getting down from up there, on legs this size?",
+   "parrafo": 0,
+   "t0": 10.606,
+   "dur": 2.555
+  },
+  {
+   "texto": "I'd still be walking when the mountain wears away.",
+   "parrafo": 0,
+   "t0": 13.661,
+   "dur": 2.374
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 16.485,
+   "dur": 0.912
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 17.847,
+   "dur": 1.337
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "They",
+   "inicio": 0.025,
+   "dur": 0.229
+  },
+  {
+   "palabra": "finally",
+   "inicio": 0.28,
+   "dur": 0.229
+  },
+  {
+   "palabra": "got",
+   "inicio": 0.534,
+   "dur": 0.229
+  },
+  {
+   "palabra": "him",
+   "inicio": 0.788,
+   "dur": 0.229
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.042,
+   "dur": 0.229
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.297,
+   "dur": 0.229
+  },
+  {
+   "palabra": "camp",
+   "inicio": 1.551,
+   "dur": 0.229
+  },
+  {
+   "palabra": "lower",
+   "inicio": 1.805,
+   "dur": 0.229
+  },
+  {
+   "palabra": "down,",
+   "inicio": 2.059,
+   "dur": 0.229
+  },
+  {
+   "palabra": "where",
+   "inicio": 2.314,
+   "dur": 0.229
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.568,
+   "dur": 0.229
+  },
+  {
+   "palabra": "doctor",
+   "inicio": 2.822,
+   "dur": 0.229
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.076,
+   "dur": 0.229
+  },
+  {
+   "palabra": "waiting.",
+   "inicio": 3.331,
+   "dur": 0.229
+  },
+  {
+   "palabra": "For",
+   "inicio": 4.264,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 4.444,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.124,
+   "dur": 0.14
+  },
+  {
+   "palabra": "way",
+   "inicio": 5.264,
+   "dur": 0.22
+  },
+  {
+   "palabra": "down",
+   "inicio": 5.484,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.824,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 6.084,
+   "dur": 0.38
+  },
+  {
+   "palabra": "You're",
+   "inicio": 7.349,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hurt,",
+   "inicio": 7.589,
+   "dur": 0.26
+  },
+  {
+   "palabra": "but",
+   "inicio": 7.969,
+   "dur": 0.1
+  },
+  {
+   "palabra": "you're",
+   "inicio": 8.069,
+   "dur": 0.16
+  },
+  {
+   "palabra": "moving.",
+   "inicio": 8.229,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.429,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 9.629,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Getting",
+   "inicio": 10.606,
+   "dur": 0.2
+  },
+  {
+   "palabra": "down",
+   "inicio": 10.806,
+   "dur": 0.36
+  },
+  {
+   "palabra": "from",
+   "inicio": 11.166,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up",
+   "inicio": 11.386,
+   "dur": 0.22
+  },
+  {
+   "palabra": "there,",
+   "inicio": 11.606,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 11.866,
+   "dur": 0.16
+  },
+  {
+   "palabra": "legs",
+   "inicio": 12.026,
+   "dur": 0.3
+  },
+  {
+   "palabra": "this",
+   "inicio": 12.326,
+   "dur": 0.28
+  },
+  {
+   "palabra": "size?",
+   "inicio": 12.606,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 13.661,
+   "dur": 0.22
+  },
+  {
+   "palabra": "still",
+   "inicio": 13.881,
+   "dur": 0.22
+  },
+  {
+   "palabra": "be",
+   "inicio": 14.101,
+   "dur": 0.16
+  },
+  {
+   "palabra": "walking",
+   "inicio": 14.261,
+   "dur": 0.28
+  },
+  {
+   "palabra": "when",
+   "inicio": 14.541,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.781,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mountain",
+   "inicio": 14.861,
+   "dur": 0.28
+  },
+  {
+   "palabra": "wears",
+   "inicio": 15.141,
+   "dur": 0.28
+  },
+  {
+   "palabra": "away.",
+   "inicio": 15.421,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 16.53,
+   "dur": 0.41
+  },
+  {
+   "palabra": "So",
+   "inicio": 17.847,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 18.047,
+   "dur": 0.26
+  },
+  {
+   "palabra": "happened",
+   "inicio": 18.307,
+   "dur": 0.26
+  },
+  {
+   "palabra": "next?",
+   "inicio": 18.567,
+   "dur": 0.32
+  }
+ ]
+}
