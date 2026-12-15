@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "May eighth, nineteen oh two. The island of Martinique, in the Caribbean. It's just before eight in the morning, in the city of Saint-Pierre. Almost thirty thousand people live here. Above them, a volcano has been rumbling for weeks. At seven fifty two, the mountain explodes. A black, burning cloud rolls down toward the city. In less than a minute, the city is gone.",
+ "lineas": [
+  {
+   "texto": "May eighth, nineteen oh two.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.751
+  },
+  {
+   "texto": "The island of Martinique, in the Caribbean.",
+   "parrafo": 0,
+   "t0": 2.201,
+   "dur": 2.374
+  },
+  {
+   "texto": "It's just before eight in the morning, in the city of Saint-Pierre.",
+   "parrafo": 0,
+   "t0": 5.026,
+   "dur": 3.263
+  },
+  {
+   "texto": "Almost thirty thousand people live here.",
+   "parrafo": 0,
+   "t0": 8.739,
+   "dur": 2.319
+  },
+  {
+   "texto": "Above them, a volcano has been rumbling for weeks.",
+   "parrafo": 0,
+   "t0": 11.508,
+   "dur": 3.676
+  },
+  {
+   "texto": "At seven fifty two, the mountain explodes.",
+   "parrafo": 0,
+   "t0": 15.634,
+   "dur": 2.761
+  },
+  {
+   "texto": "A black, burning cloud rolls down toward the city.",
+   "parrafo": 0,
+   "t0": 18.845,
+   "dur": 3.059
+  },
+  {
+   "texto": "In less than a minute, the city is gone.",
+   "parrafo": 0,
+   "t0": 22.354,
+   "dur": 2.12
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "May",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "eighth,",
+   "inicio": 0.22,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.72,
+   "dur": 0.3
+  },
+  {
+   "palabra": "oh",
+   "inicio": 1.02,
+   "dur": 0.28
+  },
+  {
+   "palabra": "two.",
+   "inicio": 1.3,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.201,
+   "dur": 0.12
+  },
+  {
+   "palabra": "island",
+   "inicio": 2.321,
+   "dur": 0.38
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.701,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Martinique,",
+   "inicio": 2.921,
+   "dur": 0.62
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.701,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.801,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Caribbean.",
+   "inicio": 3.901,
+   "dur": 0.26
+  },
+  {
+   "palabra": "It's",
+   "inicio": 5.026,
+   "dur": 0.28
+  },
+  {
+   "palabra": "just",
+   "inicio": 5.306,
+   "dur": 0.18
+  },
+  {
+   "palabra": "before",
+   "inicio": 5.486,
+   "dur": 0.32
+  },
+  {
+   "palabra": "eight",
+   "inicio": 5.806,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.126,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.266,
+   "dur": 0.06
+  },
+  {
+   "palabra": "morning,",
+   "inicio": 6.326,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.846,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.986,
+   "dur": 0.1
+  },
+  {
+   "palabra": "city",
+   "inicio": 7.086,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.306,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Saint-Pierre.",
+   "inicio": 7.507,
+   "dur": 0.37
+  },
+  {
+   "palabra": "Almost",
+   "inicio": 8.739,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 9.059,
+   "dur": 0.4
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 9.459,
+   "dur": 0.48
+  },
+  {
+   "palabra": "people",
+   "inicio": 9.939,
+   "dur": 0.4
+  },
+  {
+   "palabra": "live",
+   "inicio": 10.339,
+   "dur": 0.26
+  },
+  {
+   "palabra": "here.",
+   "inicio": 10.599,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Above",
+   "inicio": 11.508,
+   "dur": 0.06
+  },
+  {
+   "palabra": "them,",
+   "inicio": 11.508,
+   "dur": 0.06
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.508,
+   "dur": 0.16
+  },
+  {
+   "palabra": "volcano",
+   "inicio": 11.668,
+   "dur": 1.36
+  },
+  {
+   "palabra": "has",
+   "inicio": 13.028,
+   "dur": 0.48
+  },
+  {
+   "palabra": "been",
+   "inicio": 13.508,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rumbling",
+   "inicio": 13.688,
+   "dur": 0.46
+  },
+  {
+   "palabra": "for",
+   "inicio": 14.148,
+   "dur": 0.3
+  },
+  {
+   "palabra": "weeks.",
+   "inicio": 14.448,
+   "dur": 0.34
+  },
+  {
+   "palabra": "At",
+   "inicio": 15.634,
+   "dur": 0.2
+  },
+  {
+   "palabra": "seven",
+   "inicio": 15.834,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 16.154,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two,",
+   "inicio": 16.474,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.834,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mountain",
+   "inicio": 16.914,
+   "dur": 0.38
+  },
+  {
+   "palabra": "explodes.",
+   "inicio": 17.294,
+   "dur": 0.52
+  },
+  {
+   "palabra": "A",
+   "inicio": 18.845,
+   "dur": 0.12
+  },
+  {
+   "palabra": "black,",
+   "inicio": 18.965,
+   "dur": 0.36
+  },
+  {
+   "palabra": "burning",
+   "inicio": 19.465,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cloud",
+   "inicio": 19.765,
+   "dur": 0.46
+  },
+  {
+   "palabra": "rolls",
+   "inicio": 20.225,
+   "dur": 0.42
+  },
+  {
+   "palabra": "down",
+   "inicio": 20.645,
+   "dur": 0.34
+  },
+  {
+   "palabra": "toward",
+   "inicio": 20.985,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.225,
+   "dur": 0.2
+  },
+  {
+   "palabra": "city.",
+   "inicio": 21.425,
+   "dur": 0.24
+  },
+  {
+   "palabra": "In",
+   "inicio": 22.354,
+   "dur": 0.18
+  },
+  {
+   "palabra": "less",
+   "inicio": 22.534,
+   "dur": 0.2
+  },
+  {
+   "palabra": "than",
+   "inicio": 22.734,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.954,
+   "dur": 0.08
+  },
+  {
+   "palabra": "minute,",
+   "inicio": 23.034,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.434,
+   "dur": 0.08
+  },
+  {
+   "palabra": "city",
+   "inicio": 23.514,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 23.754,
+   "dur": 0.2
+  },
+  {
+   "palabra": "gone.",
+   "inicio": 23.954,
+   "dur": 0.22
+  }
+ ]
+}
