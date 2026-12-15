@@ -1,0 +1,427 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Stage one. The capsize. Before dawn, a big swell hit the boat and it flipped over. Harrison was in the toilet, wearing only his underwear, when the room turned upside down. The water rushed in and pushed him through a narrow passage, into another small room, near an officer's cabin. There, the water stopped rising. Above it was a bubble of trapped air, just over a meter high. For you, the capsize is red.",
+ "lineas": [
+  {
+   "texto": "Stage one.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.89
+  },
+  {
+   "texto": "The capsize.",
+   "parrafo": 0,
+   "t0": 1.34,
+   "dur": 1.134
+  },
+  {
+   "texto": "Before dawn, a big swell hit the boat and it flipped over.",
+   "parrafo": 0,
+   "t0": 2.924,
+   "dur": 3.386
+  },
+  {
+   "texto": "Harrison was in the toilet, wearing only his underwear, when the room turned upside down.",
+   "parrafo": 0,
+   "t0": 6.759,
+   "dur": 4.786
+  },
+  {
+   "texto": "The water rushed in and pushed him through a narrow passage, into another small room, near an officer's cabin.",
+   "parrafo": 0,
+   "t0": 11.995,
+   "dur": 6.398
+  },
+  {
+   "texto": "There, the water stopped rising.",
+   "parrafo": 0,
+   "t0": 18.843,
+   "dur": 2.071
+  },
+  {
+   "texto": "Above it was a bubble of trapped air, just over a meter high.",
+   "parrafo": 0,
+   "t0": 21.365,
+   "dur": 3.704
+  },
+  {
+   "texto": "For you, the capsize is red.",
+   "parrafo": 0,
+   "t0": 25.519,
+   "dur": 1.891
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Stage",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "one.",
+   "inicio": 0.34,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.34,
+   "dur": 0.14
+  },
+  {
+   "palabra": "capsize.",
+   "inicio": 1.48,
+   "dur": 0.7
+  },
+  {
+   "palabra": "Before",
+   "inicio": 2.924,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dawn,",
+   "inicio": 3.184,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.804,
+   "dur": 0.08
+  },
+  {
+   "palabra": "big",
+   "inicio": 3.884,
+   "dur": 0.36
+  },
+  {
+   "palabra": "swell",
+   "inicio": 4.244,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hit",
+   "inicio": 4.584,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.884,
+   "dur": 0.14
+  },
+  {
+   "palabra": "boat",
+   "inicio": 5.024,
+   "dur": 0.2
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.224,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.384,
+   "dur": 0.1
+  },
+  {
+   "palabra": "flipped",
+   "inicio": 5.484,
+   "dur": 0.22
+  },
+  {
+   "palabra": "over.",
+   "inicio": 5.704,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Harrison",
+   "inicio": 6.759,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 7.059,
+   "dur": 0.44
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.499,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.639,
+   "dur": 0.1
+  },
+  {
+   "palabra": "toilet,",
+   "inicio": 7.739,
+   "dur": 0.42
+  },
+  {
+   "palabra": "wearing",
+   "inicio": 8.339,
+   "dur": 0.16
+  },
+  {
+   "palabra": "only",
+   "inicio": 8.499,
+   "dur": 0.44
+  },
+  {
+   "palabra": "his",
+   "inicio": 8.939,
+   "dur": 0.2
+  },
+  {
+   "palabra": "underwear,",
+   "inicio": 9.139,
+   "dur": 0.46
+  },
+  {
+   "palabra": "when",
+   "inicio": 9.779,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.899,
+   "dur": 0.1
+  },
+  {
+   "palabra": "room",
+   "inicio": 9.999,
+   "dur": 0.26
+  },
+  {
+   "palabra": "turned",
+   "inicio": 10.259,
+   "dur": 0.3
+  },
+  {
+   "palabra": "upside",
+   "inicio": 10.559,
+   "dur": 0.34
+  },
+  {
+   "palabra": "down.",
+   "inicio": 10.899,
+   "dur": 0.44
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.995,
+   "dur": 0.12
+  },
+  {
+   "palabra": "water",
+   "inicio": 12.115,
+   "dur": 0.3
+  },
+  {
+   "palabra": "rushed",
+   "inicio": 12.415,
+   "dur": 0.42
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.835,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.075,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pushed",
+   "inicio": 13.295,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him",
+   "inicio": 13.575,
+   "dur": 0.2
+  },
+  {
+   "palabra": "through",
+   "inicio": 13.775,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.955,
+   "dur": 0.16
+  },
+  {
+   "palabra": "narrow",
+   "inicio": 14.115,
+   "dur": 0.32
+  },
+  {
+   "palabra": "passage,",
+   "inicio": 14.435,
+   "dur": 0.52
+  },
+  {
+   "palabra": "into",
+   "inicio": 15.155,
+   "dur": 0.16
+  },
+  {
+   "palabra": "another",
+   "inicio": 15.315,
+   "dur": 0.38
+  },
+  {
+   "palabra": "small",
+   "inicio": 15.695,
+   "dur": 0.36
+  },
+  {
+   "palabra": "room,",
+   "inicio": 16.055,
+   "dur": 0.46
+  },
+  {
+   "palabra": "near",
+   "inicio": 16.815,
+   "dur": 0.16
+  },
+  {
+   "palabra": "an",
+   "inicio": 16.975,
+   "dur": 0.16
+  },
+  {
+   "palabra": "officer's",
+   "inicio": 17.135,
+   "dur": 0.62
+  },
+  {
+   "palabra": "cabin.",
+   "inicio": 17.755,
+   "dur": 0.28
+  },
+  {
+   "palabra": "There,",
+   "inicio": 18.843,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.343,
+   "dur": 0.12
+  },
+  {
+   "palabra": "water",
+   "inicio": 19.463,
+   "dur": 0.26
+  },
+  {
+   "palabra": "stopped",
+   "inicio": 19.723,
+   "dur": 0.4
+  },
+  {
+   "palabra": "rising.",
+   "inicio": 20.123,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Above",
+   "inicio": 21.365,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it",
+   "inicio": 21.665,
+   "dur": 0.26
+  },
+  {
+   "palabra": "was",
+   "inicio": 21.925,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.105,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bubble",
+   "inicio": 22.245,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 22.565,
+   "dur": 0.24
+  },
+  {
+   "palabra": "trapped",
+   "inicio": 22.805,
+   "dur": 0.32
+  },
+  {
+   "palabra": "air,",
+   "inicio": 23.125,
+   "dur": 0.36
+  },
+  {
+   "palabra": "just",
+   "inicio": 23.605,
+   "dur": 0.18
+  },
+  {
+   "palabra": "over",
+   "inicio": 23.785,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.085,
+   "dur": 0.16
+  },
+  {
+   "palabra": "meter",
+   "inicio": 24.245,
+   "dur": 0.18
+  },
+  {
+   "palabra": "high.",
+   "inicio": 24.425,
+   "dur": 0.38
+  },
+  {
+   "palabra": "For",
+   "inicio": 25.519,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 25.699,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 26.099,
+   "dur": 0.08
+  },
+  {
+   "palabra": "capsize",
+   "inicio": 26.179,
+   "dur": 0.56
+  },
+  {
+   "palabra": "is",
+   "inicio": 26.739,
+   "dur": 0.18
+  },
+  {
+   "palabra": "red.",
+   "inicio": 26.919,
+   "dur": 0.26
+  }
+ ]
+}
