@@ -1,0 +1,327 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Juliane found a little stream and followed it. Day after day. She walked, she waded, and when the water got deep, she swam. She drank the river water. The candy ran out. Her wound got worse. Flies laid eggs in the cut on her arm, and it filled with maggots. She kept going anyway.",
+ "lineas": [
+  {
+   "texto": "Juliane found a little stream and followed it.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.423
+  },
+  {
+   "texto": "Day after day.",
+   "parrafo": 0,
+   "t0": 2.873,
+   "dur": 1.178
+  },
+  {
+   "texto": "She walked, she waded, and when the water got deep, she swam.",
+   "parrafo": 0,
+   "t0": 4.501,
+   "dur": 4.195
+  },
+  {
+   "texto": "She drank the river water.",
+   "parrafo": 0,
+   "t0": 9.146,
+   "dur": 1.372
+  },
+  {
+   "texto": "The candy ran out.",
+   "parrafo": 0,
+   "t0": 10.968,
+   "dur": 1.297
+  },
+  {
+   "texto": "Her wound got worse.",
+   "parrafo": 0,
+   "t0": 12.715,
+   "dur": 1.529
+  },
+  {
+   "texto": "Flies laid eggs in the cut on her arm, and it filled with maggots.",
+   "parrafo": 0,
+   "t0": 14.694,
+   "dur": 3.97
+  },
+  {
+   "texto": "She kept going anyway.",
+   "parrafo": 0,
+   "t0": 19.114,
+   "dur": 1.347
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Juliane",
+   "inicio": 0.0,
+   "dur": 0.54
+  },
+  {
+   "palabra": "found",
+   "inicio": 0.54,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.82,
+   "dur": 0.2
+  },
+  {
+   "palabra": "little",
+   "inicio": 1.02,
+   "dur": 0.14
+  },
+  {
+   "palabra": "stream",
+   "inicio": 1.16,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.54,
+   "dur": 0.24
+  },
+  {
+   "palabra": "followed",
+   "inicio": 1.78,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it.",
+   "inicio": 2.1,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Day",
+   "inicio": 2.873,
+   "dur": 0.26
+  },
+  {
+   "palabra": "after",
+   "inicio": 3.133,
+   "dur": 0.34
+  },
+  {
+   "palabra": "day.",
+   "inicio": 3.473,
+   "dur": 0.34
+  },
+  {
+   "palabra": "She",
+   "inicio": 4.501,
+   "dur": 0.24
+  },
+  {
+   "palabra": "walked,",
+   "inicio": 4.741,
+   "dur": 0.4
+  },
+  {
+   "palabra": "she",
+   "inicio": 5.401,
+   "dur": 0.12
+  },
+  {
+   "palabra": "waded,",
+   "inicio": 5.521,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.181,
+   "dur": 0.08
+  },
+  {
+   "palabra": "when",
+   "inicio": 6.261,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.401,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water",
+   "inicio": 6.561,
+   "dur": 0.3
+  },
+  {
+   "palabra": "got",
+   "inicio": 6.861,
+   "dur": 0.3
+  },
+  {
+   "palabra": "deep,",
+   "inicio": 7.161,
+   "dur": 0.36
+  },
+  {
+   "palabra": "she",
+   "inicio": 7.801,
+   "dur": 0.12
+  },
+  {
+   "palabra": "swam.",
+   "inicio": 7.921,
+   "dur": 0.56
+  },
+  {
+   "palabra": "She",
+   "inicio": 9.146,
+   "dur": 0.2
+  },
+  {
+   "palabra": "drank",
+   "inicio": 9.346,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.586,
+   "dur": 0.18
+  },
+  {
+   "palabra": "river",
+   "inicio": 9.766,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water.",
+   "inicio": 9.926,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.968,
+   "dur": 0.1
+  },
+  {
+   "palabra": "candy",
+   "inicio": 11.068,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ran",
+   "inicio": 11.408,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out.",
+   "inicio": 11.708,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Her",
+   "inicio": 12.715,
+   "dur": 0.18
+  },
+  {
+   "palabra": "wound",
+   "inicio": 12.895,
+   "dur": 0.32
+  },
+  {
+   "palabra": "got",
+   "inicio": 13.215,
+   "dur": 0.24
+  },
+  {
+   "palabra": "worse.",
+   "inicio": 13.455,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Flies",
+   "inicio": 14.694,
+   "dur": 0.48
+  },
+  {
+   "palabra": "laid",
+   "inicio": 15.174,
+   "dur": 0.24
+  },
+  {
+   "palabra": "eggs",
+   "inicio": 15.414,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.754,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.894,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cut",
+   "inicio": 16.014,
+   "dur": 0.18
+  },
+  {
+   "palabra": "on",
+   "inicio": 16.194,
+   "dur": 0.14
+  },
+  {
+   "palabra": "her",
+   "inicio": 16.334,
+   "dur": 0.12
+  },
+  {
+   "palabra": "arm,",
+   "inicio": 16.454,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.054,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.294,
+   "dur": 0.12
+  },
+  {
+   "palabra": "filled",
+   "inicio": 17.414,
+   "dur": 0.28
+  },
+  {
+   "palabra": "with",
+   "inicio": 17.694,
+   "dur": 0.22
+  },
+  {
+   "palabra": "maggots.",
+   "inicio": 17.914,
+   "dur": 0.56
+  },
+  {
+   "palabra": "She",
+   "inicio": 19.114,
+   "dur": 0.2
+  },
+  {
+   "palabra": "kept",
+   "inicio": 19.314,
+   "dur": 0.26
+  },
+  {
+   "palabra": "going",
+   "inicio": 19.574,
+   "dur": 0.28
+  },
+  {
+   "palabra": "anyway.",
+   "inicio": 19.854,
+   "dur": 0.3
+  }
+ ]
+}
