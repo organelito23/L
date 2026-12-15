@@ -1,0 +1,197 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Nobody has ever tried to take a rock away from a tardigrade. Green. Let's look at the scoreboard. The fireball. The boom. The roof. The hit. The aftermath.",
+ "lineas": [
+  {
+   "texto": "Nobody has ever tried to take a rock away from a tardigrade.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.171
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 3.621,
+   "dur": 0.798
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 4.869,
+   "dur": 1.581
+  },
+  {
+   "texto": "The fireball.",
+   "parrafo": 1,
+   "t0": 6.9,
+   "dur": 1.037
+  },
+  {
+   "texto": "The boom.",
+   "parrafo": 1,
+   "t0": 8.387,
+   "dur": 0.595
+  },
+  {
+   "texto": "The roof.",
+   "parrafo": 1,
+   "t0": 9.432,
+   "dur": 0.622
+  },
+  {
+   "texto": "The hit.",
+   "parrafo": 1,
+   "t0": 10.504,
+   "dur": 0.594
+  },
+  {
+   "texto": "The aftermath.",
+   "parrafo": 1,
+   "t0": 11.548,
+   "dur": 0.761
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Nobody",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "has",
+   "inicio": 0.4,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ever",
+   "inicio": 0.66,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tried",
+   "inicio": 0.98,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.24,
+   "dur": 0.14
+  },
+  {
+   "palabra": "take",
+   "inicio": 1.38,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "rock",
+   "inicio": 1.64,
+   "dur": 0.24
+  },
+  {
+   "palabra": "away",
+   "inicio": 1.88,
+   "dur": 0.28
+  },
+  {
+   "palabra": "from",
+   "inicio": 2.16,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.44,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 3.621,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 4.869,
+   "dur": 0.32
+  },
+  {
+   "palabra": "look",
+   "inicio": 5.189,
+   "dur": 0.16
+  },
+  {
+   "palabra": "at",
+   "inicio": 5.349,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.469,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 5.569,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.9,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fireball.",
+   "inicio": 7.04,
+   "dur": 0.64
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.387,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boom.",
+   "inicio": 8.507,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.432,
+   "dur": 0.14
+  },
+  {
+   "palabra": "roof.",
+   "inicio": 9.572,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.504,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hit.",
+   "inicio": 10.664,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.548,
+   "dur": 0.12
+  },
+  {
+   "palabra": "aftermath.",
+   "inicio": 11.668,
+   "dur": 0.28
+  }
+ ]
+}
