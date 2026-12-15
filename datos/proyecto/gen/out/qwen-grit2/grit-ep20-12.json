@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Nobody found him. Even a German submarine came up near him. And left him there. Each time, he had to start hoping all over again. For you, the ships are yellow. Being seen is not the same as being saved. For me? Nobody would ever see me.",
+ "lineas": [
+  {
+   "texto": "Nobody found him.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.228
+  },
+  {
+   "texto": "Even a German submarine came up near him.",
+   "parrafo": 0,
+   "t0": 1.678,
+   "dur": 2.381
+  },
+  {
+   "texto": "And left him there.",
+   "parrafo": 0,
+   "t0": 4.51,
+   "dur": 1.003
+  },
+  {
+   "texto": "Each time, he had to start hoping all over again.",
+   "parrafo": 0,
+   "t0": 5.963,
+   "dur": 3.059
+  },
+  {
+   "texto": "For you, the ships are yellow.",
+   "parrafo": 0,
+   "t0": 9.472,
+   "dur": 2.017
+  },
+  {
+   "texto": "Being seen is not the same as being saved.",
+   "parrafo": 0,
+   "t0": 11.939,
+   "dur": 2.767
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 15.156,
+   "dur": 0.677
+  },
+  {
+   "texto": "Nobody would ever see me.",
+   "parrafo": 0,
+   "t0": 16.333,
+   "dur": 1.625
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Nobody",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "found",
+   "inicio": 0.36,
+   "dur": 0.36
+  },
+  {
+   "palabra": "him.",
+   "inicio": 0.72,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Even",
+   "inicio": 1.678,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.938,
+   "dur": 0.22
+  },
+  {
+   "palabra": "German",
+   "inicio": 2.158,
+   "dur": 0.26
+  },
+  {
+   "palabra": "submarine",
+   "inicio": 2.418,
+   "dur": 0.56
+  },
+  {
+   "palabra": "came",
+   "inicio": 2.978,
+   "dur": 0.32
+  },
+  {
+   "palabra": "up",
+   "inicio": 3.298,
+   "dur": 0.16
+  },
+  {
+   "palabra": "near",
+   "inicio": 3.458,
+   "dur": 0.2
+  },
+  {
+   "palabra": "him.",
+   "inicio": 3.658,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 4.51,
+   "dur": 0.18
+  },
+  {
+   "palabra": "left",
+   "inicio": 4.69,
+   "dur": 0.22
+  },
+  {
+   "palabra": "him",
+   "inicio": 4.91,
+   "dur": 0.18
+  },
+  {
+   "palabra": "there.",
+   "inicio": 5.09,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Each",
+   "inicio": 5.963,
+   "dur": 0.3
+  },
+  {
+   "palabra": "time,",
+   "inicio": 6.263,
+   "dur": 0.4
+  },
+  {
+   "palabra": "he",
+   "inicio": 6.803,
+   "dur": 0.1
+  },
+  {
+   "palabra": "had",
+   "inicio": 6.903,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.103,
+   "dur": 0.14
+  },
+  {
+   "palabra": "start",
+   "inicio": 7.243,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hoping",
+   "inicio": 7.403,
+   "dur": 0.4
+  },
+  {
+   "palabra": "all",
+   "inicio": 7.803,
+   "dur": 0.32
+  },
+  {
+   "palabra": "over",
+   "inicio": 8.123,
+   "dur": 0.32
+  },
+  {
+   "palabra": "again.",
+   "inicio": 8.443,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.472,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 9.652,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.112,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ships",
+   "inicio": 10.212,
+   "dur": 0.2
+  },
+  {
+   "palabra": "are",
+   "inicio": 10.412,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 10.632,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Being",
+   "inicio": 11.939,
+   "dur": 0.26
+  },
+  {
+   "palabra": "seen",
+   "inicio": 12.199,
+   "dur": 0.46
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.659,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not",
+   "inicio": 12.879,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.119,
+   "dur": 0.24
+  },
+  {
+   "palabra": "same",
+   "inicio": 13.359,
+   "dur": 0.3
+  },
+  {
+   "palabra": "as",
+   "inicio": 13.659,
+   "dur": 0.16
+  },
+  {
+   "palabra": "being",
+   "inicio": 13.819,
+   "dur": 0.2
+  },
+  {
+   "palabra": "saved.",
+   "inicio": 14.019,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.156,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 15.356,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 16.333,
+   "dur": 0.4
+  },
+  {
+   "palabra": "would",
+   "inicio": 16.733,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ever",
+   "inicio": 16.973,
+   "dur": 0.32
+  },
+  {
+   "palabra": "see",
+   "inicio": 17.293,
+   "dur": 0.32
+  },
+  {
+   "palabra": "me.",
+   "inicio": 17.613,
+   "dur": 0.18
+  }
+ ]
+}
