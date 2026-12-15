@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And by the bottom, you're going around a hundred kilometers an hour. Here's the weird part. The falling itself doesn't hurt. Gravity just pulls everything down, the water and you together. What hurts is where it ends. For you, the drop is yellow. Three seconds of falling won't hurt you. But it sets up the next part.",
+ "lineas": [
+  {
+   "texto": "And by the bottom, you're going around a hundred kilometers an hour.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.453
+  },
+  {
+   "texto": "Here's the weird part.",
+   "parrafo": 0,
+   "t0": 3.903,
+   "dur": 1.258
+  },
+  {
+   "texto": "The falling itself doesn't hurt.",
+   "parrafo": 0,
+   "t0": 5.611,
+   "dur": 2.357
+  },
+  {
+   "texto": "Gravity just pulls everything down, the water and you together.",
+   "parrafo": 0,
+   "t0": 8.418,
+   "dur": 4.472
+  },
+  {
+   "texto": "What hurts is where it ends.",
+   "parrafo": 0,
+   "t0": 13.34,
+   "dur": 1.772
+  },
+  {
+   "texto": "For you, the drop is yellow.",
+   "parrafo": 0,
+   "t0": 15.562,
+   "dur": 1.752
+  },
+  {
+   "texto": "Three seconds of falling won't hurt you.",
+   "parrafo": 0,
+   "t0": 17.764,
+   "dur": 2.238
+  },
+  {
+   "texto": "But it sets up the next part.",
+   "parrafo": 0,
+   "t0": 20.452,
+   "dur": 1.573
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "by",
+   "inicio": 0.16,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bottom,",
+   "inicio": 0.46,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you're",
+   "inicio": 1.02,
+   "dur": 0.18
+  },
+  {
+   "palabra": "going",
+   "inicio": 1.2,
+   "dur": 0.18
+  },
+  {
+   "palabra": "around",
+   "inicio": 1.38,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.76,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 1.94,
+   "dur": 0.26
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 2.2,
+   "dur": 0.48
+  },
+  {
+   "palabra": "an",
+   "inicio": 2.68,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 2.96,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Here's",
+   "inicio": 3.903,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.243,
+   "dur": 0.12
+  },
+  {
+   "palabra": "weird",
+   "inicio": 4.363,
+   "dur": 0.18
+  },
+  {
+   "palabra": "part.",
+   "inicio": 4.543,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.611,
+   "dur": 0.14
+  },
+  {
+   "palabra": "falling",
+   "inicio": 5.751,
+   "dur": 0.42
+  },
+  {
+   "palabra": "itself",
+   "inicio": 6.171,
+   "dur": 0.58
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 6.751,
+   "dur": 0.56
+  },
+  {
+   "palabra": "hurt.",
+   "inicio": 7.311,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Gravity",
+   "inicio": 8.418,
+   "dur": 0.42
+  },
+  {
+   "palabra": "just",
+   "inicio": 8.838,
+   "dur": 0.34
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 9.178,
+   "dur": 0.3
+  },
+  {
+   "palabra": "everything",
+   "inicio": 9.478,
+   "dur": 0.46
+  },
+  {
+   "palabra": "down,",
+   "inicio": 9.938,
+   "dur": 0.52
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.898,
+   "dur": 0.12
+  },
+  {
+   "palabra": "water",
+   "inicio": 11.018,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.338,
+   "dur": 0.46
+  },
+  {
+   "palabra": "you",
+   "inicio": 11.798,
+   "dur": 0.24
+  },
+  {
+   "palabra": "together.",
+   "inicio": 12.038,
+   "dur": 0.44
+  },
+  {
+   "palabra": "What",
+   "inicio": 13.34,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hurts",
+   "inicio": 13.48,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 13.76,
+   "dur": 0.26
+  },
+  {
+   "palabra": "where",
+   "inicio": 14.02,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 14.28,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ends.",
+   "inicio": 14.48,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.562,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 15.742,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.182,
+   "dur": 0.06
+  },
+  {
+   "palabra": "drop",
+   "inicio": 16.242,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.482,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 16.682,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Three",
+   "inicio": 17.764,
+   "dur": 0.36
+  },
+  {
+   "palabra": "seconds",
+   "inicio": 18.124,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 18.484,
+   "dur": 0.22
+  },
+  {
+   "palabra": "falling",
+   "inicio": 18.704,
+   "dur": 0.3
+  },
+  {
+   "palabra": "won't",
+   "inicio": 19.004,
+   "dur": 0.44
+  },
+  {
+   "palabra": "hurt",
+   "inicio": 19.444,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you.",
+   "inicio": 19.564,
+   "dur": 0.26
+  },
+  {
+   "palabra": "But",
+   "inicio": 20.452,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 20.632,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sets",
+   "inicio": 20.792,
+   "dur": 0.18
+  },
+  {
+   "palabra": "up",
+   "inicio": 20.972,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.192,
+   "dur": 0.14
+  },
+  {
+   "palabra": "next",
+   "inicio": 21.332,
+   "dur": 0.2
+  },
+  {
+   "palabra": "part.",
+   "inicio": 21.532,
+   "dur": 0.32
+  }
+ ]
+}
