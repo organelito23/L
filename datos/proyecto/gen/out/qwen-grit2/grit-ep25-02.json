@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "No boat. Just a life jacket. He survives. Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you went over Niagara Falls? A boy named Roger Woodward really went through it.",
+ "lineas": [
+  {
+   "texto": "No boat.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.817
+  },
+  {
+   "texto": "Just a life jacket.",
+   "parrafo": 0,
+   "t0": 1.267,
+   "dur": 1.211
+  },
+  {
+   "texto": "He survives.",
+   "parrafo": 0,
+   "t0": 2.928,
+   "dur": 0.856
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 4.234,
+   "dur": 0.608
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 5.292,
+   "dur": 0.631
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 1,
+   "t0": 6.372,
+   "dur": 5.073
+  },
+  {
+   "texto": "Today's question: what would happen if you went over Niagara Falls?",
+   "parrafo": 1,
+   "t0": 11.895,
+   "dur": 3.689
+  },
+  {
+   "texto": "A boy named Roger Woodward really went through it.",
+   "parrafo": 1,
+   "t0": 16.085,
+   "dur": 2.753
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "No",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "boat.",
+   "inicio": 0.3,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Just",
+   "inicio": 1.267,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.467,
+   "dur": 0.16
+  },
+  {
+   "palabra": "life",
+   "inicio": 1.627,
+   "dur": 0.24
+  },
+  {
+   "palabra": "jacket.",
+   "inicio": 1.867,
+   "dur": 0.36
+  },
+  {
+   "palabra": "He",
+   "inicio": 2.928,
+   "dur": 0.14
+  },
+  {
+   "palabra": "survives.",
+   "inicio": 3.068,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 4.234,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 5.292,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 5.532,
+   "dur": 0.28
+  },
+  {
+   "palabra": "On",
+   "inicio": 6.372,
+   "dur": 0.18
+  },
+  {
+   "palabra": "this",
+   "inicio": 6.552,
+   "dur": 0.22
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 6.772,
+   "dur": 0.5
+  },
+  {
+   "palabra": "we",
+   "inicio": 7.572,
+   "dur": 0.24
+  },
+  {
+   "palabra": "put",
+   "inicio": 7.812,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 8.052,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 8.172,
+   "dur": 0.18
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 8.352,
+   "dur": 0.54
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 8.892,
+   "dur": 0.8
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.932,
+   "dur": 0.28
+  },
+  {
+   "palabra": "see",
+   "inicio": 10.212,
+   "dur": 0.24
+  },
+  {
+   "palabra": "if",
+   "inicio": 10.452,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 10.572,
+   "dur": 0.14
+  },
+  {
+   "palabra": "make",
+   "inicio": 10.712,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 10.892,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 11.012,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 11.895,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 12.295,
+   "dur": 0.3
+  },
+  {
+   "palabra": "what",
+   "inicio": 12.995,
+   "dur": 0.3
+  },
+  {
+   "palabra": "would",
+   "inicio": 13.295,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happen",
+   "inicio": 13.435,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 13.755,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 13.935,
+   "dur": 0.1
+  },
+  {
+   "palabra": "went",
+   "inicio": 14.035,
+   "dur": 0.16
+  },
+  {
+   "palabra": "over",
+   "inicio": 14.195,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Niagara",
+   "inicio": 14.435,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Falls?",
+   "inicio": 14.755,
+   "dur": 0.48
+  },
+  {
+   "palabra": "A",
+   "inicio": 16.085,
+   "dur": 0.14
+  },
+  {
+   "palabra": "boy",
+   "inicio": 16.225,
+   "dur": 0.28
+  },
+  {
+   "palabra": "named",
+   "inicio": 16.505,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Roger",
+   "inicio": 16.725,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Woodward",
+   "inicio": 17.125,
+   "dur": 0.48
+  },
+  {
+   "palabra": "really",
+   "inicio": 17.605,
+   "dur": 0.32
+  },
+  {
+   "palabra": "went",
+   "inicio": 17.925,
+   "dur": 0.26
+  },
+  {
+   "palabra": "through",
+   "inicio": 18.185,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it.",
+   "inicio": 18.405,
+   "dur": 0.26
+  }
+ ]
+}
