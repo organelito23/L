@@ -1,0 +1,242 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For me? No hair. Nothing to set on fire. Green. Stage four. The boom. June, nineteen seventy six. Roy is out on a trail when he sees a storm cloud and tries to get away from it.",
+ "lineas": [
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.677
+  },
+  {
+   "texto": "No hair.",
+   "parrafo": 0,
+   "t0": 1.177,
+   "dur": 0.793
+  },
+  {
+   "texto": "Nothing to set on fire.",
+   "parrafo": 0,
+   "t0": 2.42,
+   "dur": 1.486
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 4.356,
+   "dur": 0.702
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 5.507,
+   "dur": 0.869
+  },
+  {
+   "texto": "The boom.",
+   "parrafo": 1,
+   "t0": 6.826,
+   "dur": 0.916
+  },
+  {
+   "texto": "June, nineteen seventy six.",
+   "parrafo": 1,
+   "t0": 8.193,
+   "dur": 1.975
+  },
+  {
+   "texto": "Roy is out on a trail when he sees a storm cloud and tries to get away from it.",
+   "parrafo": 1,
+   "t0": 10.618,
+   "dur": 4.092
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 0.2,
+   "dur": 0.2
+  },
+  {
+   "palabra": "No",
+   "inicio": 1.177,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hair.",
+   "inicio": 1.477,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Nothing",
+   "inicio": 2.42,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.78,
+   "dur": 0.22
+  },
+  {
+   "palabra": "set",
+   "inicio": 3.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "on",
+   "inicio": 3.16,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fire.",
+   "inicio": 3.34,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 4.356,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 5.507,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four.",
+   "inicio": 5.807,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.826,
+   "dur": 0.14
+  },
+  {
+   "palabra": "boom.",
+   "inicio": 6.966,
+   "dur": 0.4
+  },
+  {
+   "palabra": "June,",
+   "inicio": 8.193,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 8.753,
+   "dur": 0.24
+  },
+  {
+   "palabra": "seventy",
+   "inicio": 8.993,
+   "dur": 0.44
+  },
+  {
+   "palabra": "six.",
+   "inicio": 9.433,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Roy",
+   "inicio": 10.618,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 10.858,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out",
+   "inicio": 11.118,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 11.318,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.478,
+   "dur": 0.1
+  },
+  {
+   "palabra": "trail",
+   "inicio": 11.578,
+   "dur": 0.3
+  },
+  {
+   "palabra": "when",
+   "inicio": 11.878,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 12.098,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sees",
+   "inicio": 12.218,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.438,
+   "dur": 0.16
+  },
+  {
+   "palabra": "storm",
+   "inicio": 12.598,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cloud",
+   "inicio": 12.878,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.218,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tries",
+   "inicio": 13.418,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.638,
+   "dur": 0.16
+  },
+  {
+   "palabra": "get",
+   "inicio": 13.798,
+   "dur": 0.12
+  },
+  {
+   "palabra": "away",
+   "inicio": 13.918,
+   "dur": 0.18
+  },
+  {
+   "palabra": "from",
+   "inicio": 14.098,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it.",
+   "inicio": 14.398,
+   "dur": 0.2
+  }
+ ]
+}
