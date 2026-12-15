@@ -1,0 +1,184 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Thousands of my cousins crashed into the Moon. April 2019. A spacecraft called Beresheet was coming in to land. Then its main engine cut out. Seconds later, it hit.",
+ "lineas": [
+  {
+   "texto": "Thousands of my cousins crashed into the Moon.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.79
+  },
+  {
+   "texto": "April 2019.",
+   "parrafo": 1,
+   "t0": 3.24,
+   "dur": 1.498
+  },
+  {
+   "texto": "A spacecraft called Beresheet was coming in to land.",
+   "parrafo": 1,
+   "t0": 5.189,
+   "dur": 3.03
+  },
+  {
+   "texto": "Then its main engine cut out.",
+   "parrafo": 1,
+   "t0": 8.668,
+   "dur": 1.648
+  },
+  {
+   "texto": "Seconds later, it hit.",
+   "parrafo": 1,
+   "t0": 10.766,
+   "dur": 1.531
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Thousands",
+   "inicio": 0.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "of",
+   "inicio": 0.42,
+   "dur": 0.26
+  },
+  {
+   "palabra": "my",
+   "inicio": 0.68,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cousins",
+   "inicio": 0.84,
+   "dur": 0.38
+  },
+  {
+   "palabra": "crashed",
+   "inicio": 1.22,
+   "dur": 0.5
+  },
+  {
+   "palabra": "into",
+   "inicio": 1.72,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.06,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Moon.",
+   "inicio": 2.22,
+   "dur": 0.26
+  },
+  {
+   "palabra": "April",
+   "inicio": 3.24,
+   "dur": 0.32
+  },
+  {
+   "palabra": "2019.",
+   "inicio": 3.56,
+   "dur": 0.48
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.189,
+   "dur": 0.12
+  },
+  {
+   "palabra": "spacecraft",
+   "inicio": 5.309,
+   "dur": 0.54
+  },
+  {
+   "palabra": "called",
+   "inicio": 5.849,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Beresheet",
+   "inicio": 6.269,
+   "dur": 0.58
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.849,
+   "dur": 0.18
+  },
+  {
+   "palabra": "coming",
+   "inicio": 7.029,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.289,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.529,
+   "dur": 0.16
+  },
+  {
+   "palabra": "land.",
+   "inicio": 7.689,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Then",
+   "inicio": 8.668,
+   "dur": 0.22
+  },
+  {
+   "palabra": "its",
+   "inicio": 8.888,
+   "dur": 0.2
+  },
+  {
+   "palabra": "main",
+   "inicio": 9.088,
+   "dur": 0.24
+  },
+  {
+   "palabra": "engine",
+   "inicio": 9.328,
+   "dur": 0.4
+  },
+  {
+   "palabra": "cut",
+   "inicio": 9.728,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out.",
+   "inicio": 10.008,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Seconds",
+   "inicio": 10.766,
+   "dur": 0.58
+  },
+  {
+   "palabra": "later,",
+   "inicio": 11.346,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 11.726,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hit.",
+   "inicio": 11.826,
+   "dur": 0.2
+  }
+ ]
+}
