@@ -1,0 +1,372 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, it's three reds, and two yellows. For me, four greens, and one yellow. But here's the thing. She didn't do anything special to survive. She was unconscious the whole time. What saved her was the snow, the trees, a food trolley, and a man who heard her scream. And then, she did the hard part herself. She learned to walk again.",
+ "lineas": [
+  {
+   "texto": "For you, it's three reds, and two yellows.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.002
+  },
+  {
+   "texto": "For me, four greens, and one yellow.",
+   "parrafo": 0,
+   "t0": 3.452,
+   "dur": 2.363
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 6.265,
+   "dur": 0.917
+  },
+  {
+   "texto": "She didn't do anything special to survive.",
+   "parrafo": 0,
+   "t0": 7.632,
+   "dur": 2.33
+  },
+  {
+   "texto": "She was unconscious the whole time.",
+   "parrafo": 0,
+   "t0": 10.412,
+   "dur": 2.17
+  },
+  {
+   "texto": "What saved her was the snow, the trees, a food trolley, and a man who heard her scream.",
+   "parrafo": 0,
+   "t0": 13.033,
+   "dur": 5.013
+  },
+  {
+   "texto": "And then, she did the hard part herself.",
+   "parrafo": 0,
+   "t0": 18.495,
+   "dur": 2.157
+  },
+  {
+   "texto": "She learned to walk again.",
+   "parrafo": 0,
+   "t0": 21.103,
+   "dur": 1.545
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it's",
+   "inicio": 0.86,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three",
+   "inicio": 1.12,
+   "dur": 0.24
+  },
+  {
+   "palabra": "reds,",
+   "inicio": 1.36,
+   "dur": 0.52
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.88,
+   "dur": 0.1
+  },
+  {
+   "palabra": "two",
+   "inicio": 1.98,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellows.",
+   "inicio": 2.2,
+   "dur": 0.68
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.452,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.632,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 4.152,
+   "dur": 0.18
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 4.332,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.832,
+   "dur": 0.12
+  },
+  {
+   "palabra": "one",
+   "inicio": 4.952,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 5.172,
+   "dur": 0.34
+  },
+  {
+   "palabra": "But",
+   "inicio": 6.265,
+   "dur": 0.16
+  },
+  {
+   "palabra": "here's",
+   "inicio": 6.425,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.705,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 6.825,
+   "dur": 0.18
+  },
+  {
+   "palabra": "She",
+   "inicio": 7.632,
+   "dur": 0.24
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 7.872,
+   "dur": 0.38
+  },
+  {
+   "palabra": "do",
+   "inicio": 8.252,
+   "dur": 0.14
+  },
+  {
+   "palabra": "anything",
+   "inicio": 8.392,
+   "dur": 0.22
+  },
+  {
+   "palabra": "special",
+   "inicio": 8.612,
+   "dur": 0.42
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.032,
+   "dur": 0.2
+  },
+  {
+   "palabra": "survive.",
+   "inicio": 9.232,
+   "dur": 0.32
+  },
+  {
+   "palabra": "She",
+   "inicio": 10.412,
+   "dur": 0.2
+  },
+  {
+   "palabra": "was",
+   "inicio": 10.612,
+   "dur": 0.18
+  },
+  {
+   "palabra": "unconscious",
+   "inicio": 10.792,
+   "dur": 0.58
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.372,
+   "dur": 0.36
+  },
+  {
+   "palabra": "whole",
+   "inicio": 11.732,
+   "dur": 0.2
+  },
+  {
+   "palabra": "time.",
+   "inicio": 11.932,
+   "dur": 0.36
+  },
+  {
+   "palabra": "What",
+   "inicio": 13.033,
+   "dur": 0.14
+  },
+  {
+   "palabra": "saved",
+   "inicio": 13.173,
+   "dur": 0.4
+  },
+  {
+   "palabra": "her",
+   "inicio": 13.573,
+   "dur": 0.22
+  },
+  {
+   "palabra": "was",
+   "inicio": 13.793,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.973,
+   "dur": 0.16
+  },
+  {
+   "palabra": "snow,",
+   "inicio": 14.133,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.733,
+   "dur": 0.06
+  },
+  {
+   "palabra": "trees,",
+   "inicio": 14.793,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.493,
+   "dur": 0.08
+  },
+  {
+   "palabra": "food",
+   "inicio": 15.573,
+   "dur": 0.24
+  },
+  {
+   "palabra": "trolley,",
+   "inicio": 15.813,
+   "dur": 0.54
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.413,
+   "dur": 0.06
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.473,
+   "dur": 0.08
+  },
+  {
+   "palabra": "man",
+   "inicio": 16.553,
+   "dur": 0.22
+  },
+  {
+   "palabra": "who",
+   "inicio": 16.773,
+   "dur": 0.22
+  },
+  {
+   "palabra": "heard",
+   "inicio": 16.993,
+   "dur": 0.22
+  },
+  {
+   "palabra": "her",
+   "inicio": 17.213,
+   "dur": 0.12
+  },
+  {
+   "palabra": "scream.",
+   "inicio": 17.333,
+   "dur": 0.3
+  },
+  {
+   "palabra": "And",
+   "inicio": 18.495,
+   "dur": 0.2
+  },
+  {
+   "palabra": "then,",
+   "inicio": 18.695,
+   "dur": 0.24
+  },
+  {
+   "palabra": "she",
+   "inicio": 19.055,
+   "dur": 0.18
+  },
+  {
+   "palabra": "did",
+   "inicio": 19.235,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.415,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hard",
+   "inicio": 19.555,
+   "dur": 0.26
+  },
+  {
+   "palabra": "part",
+   "inicio": 19.815,
+   "dur": 0.26
+  },
+  {
+   "palabra": "herself.",
+   "inicio": 20.075,
+   "dur": 0.24
+  },
+  {
+   "palabra": "She",
+   "inicio": 21.103,
+   "dur": 0.24
+  },
+  {
+   "palabra": "learned",
+   "inicio": 21.343,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 21.603,
+   "dur": 0.22
+  },
+  {
+   "palabra": "walk",
+   "inicio": 21.823,
+   "dur": 0.2
+  },
+  {
+   "palabra": "again.",
+   "inicio": 22.023,
+   "dur": 0.34
+  }
+ ]
+}
