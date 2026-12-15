@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "In about five seconds, the sled hit one thousand and seventeen kilometers per hour. Faster than a pistol bullet. Faster than any car on Earth at the time. The force pushed him straight back into his seat. And that's the direction your body handles best. Your heart and your blood stay where they are. So, for you, the launch is green. It's hard, but you'd hold on.",
+ "lineas": [
+  {
+   "texto": "In about five seconds, the sled hit one thousand and seventeen kilometers per hour.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.776
+  },
+  {
+   "texto": "Faster than a pistol bullet.",
+   "parrafo": 0,
+   "t0": 5.226,
+   "dur": 2.005
+  },
+  {
+   "texto": "Faster than any car on Earth at the time.",
+   "parrafo": 0,
+   "t0": 7.68,
+   "dur": 2.459
+  },
+  {
+   "texto": "The force pushed him straight back into his seat.",
+   "parrafo": 0,
+   "t0": 10.59,
+   "dur": 2.377
+  },
+  {
+   "texto": "And that's the direction your body handles best.",
+   "parrafo": 0,
+   "t0": 13.416,
+   "dur": 2.331
+  },
+  {
+   "texto": "Your heart and your blood stay where they are.",
+   "parrafo": 0,
+   "t0": 16.198,
+   "dur": 2.524
+  },
+  {
+   "texto": "So, for you, the launch is green.",
+   "parrafo": 0,
+   "t0": 19.172,
+   "dur": 3.083
+  },
+  {
+   "texto": "It's hard, but you'd hold on.",
+   "parrafo": 0,
+   "t0": 22.705,
+   "dur": 2.222
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "In",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 0.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "five",
+   "inicio": 0.36,
+   "dur": 0.34
+  },
+  {
+   "palabra": "seconds,",
+   "inicio": 0.7,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.44,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sled",
+   "inicio": 1.52,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hit",
+   "inicio": 1.8,
+   "dur": 0.24
+  },
+  {
+   "palabra": "one",
+   "inicio": 2.04,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 2.36,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.76,
+   "dur": 0.24
+  },
+  {
+   "palabra": "seventeen",
+   "inicio": 3.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 3.36,
+   "dur": 0.58
+  },
+  {
+   "palabra": "per",
+   "inicio": 3.94,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 4.3,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Faster",
+   "inicio": 5.226,
+   "dur": 0.46
+  },
+  {
+   "palabra": "than",
+   "inicio": 5.686,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.066,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pistol",
+   "inicio": 6.206,
+   "dur": 0.34
+  },
+  {
+   "palabra": "bullet.",
+   "inicio": 6.546,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Faster",
+   "inicio": 7.68,
+   "dur": 0.38
+  },
+  {
+   "palabra": "than",
+   "inicio": 8.06,
+   "dur": 0.28
+  },
+  {
+   "palabra": "any",
+   "inicio": 8.34,
+   "dur": 0.32
+  },
+  {
+   "palabra": "car",
+   "inicio": 8.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.96,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Earth",
+   "inicio": 9.12,
+   "dur": 0.26
+  },
+  {
+   "palabra": "at",
+   "inicio": 9.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.56,
+   "dur": 0.1
+  },
+  {
+   "palabra": "time.",
+   "inicio": 9.66,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.59,
+   "dur": 0.12
+  },
+  {
+   "palabra": "force",
+   "inicio": 10.71,
+   "dur": 0.32
+  },
+  {
+   "palabra": "pushed",
+   "inicio": 11.03,
+   "dur": 0.36
+  },
+  {
+   "palabra": "him",
+   "inicio": 11.39,
+   "dur": 0.16
+  },
+  {
+   "palabra": "straight",
+   "inicio": 11.55,
+   "dur": 0.32
+  },
+  {
+   "palabra": "back",
+   "inicio": 11.87,
+   "dur": 0.26
+  },
+  {
+   "palabra": "into",
+   "inicio": 12.13,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 12.37,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seat.",
+   "inicio": 12.55,
+   "dur": 0.22
+  },
+  {
+   "palabra": "And",
+   "inicio": 13.416,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that's",
+   "inicio": 13.596,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.876,
+   "dur": 0.1
+  },
+  {
+   "palabra": "direction",
+   "inicio": 13.976,
+   "dur": 0.3
+  },
+  {
+   "palabra": "your",
+   "inicio": 14.276,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body",
+   "inicio": 14.496,
+   "dur": 0.26
+  },
+  {
+   "palabra": "handles",
+   "inicio": 14.756,
+   "dur": 0.32
+  },
+  {
+   "palabra": "best.",
+   "inicio": 15.076,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Your",
+   "inicio": 16.198,
+   "dur": 0.18
+  },
+  {
+   "palabra": "heart",
+   "inicio": 16.378,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.778,
+   "dur": 0.24
+  },
+  {
+   "palabra": "your",
+   "inicio": 17.018,
+   "dur": 0.12
+  },
+  {
+   "palabra": "blood",
+   "inicio": 17.138,
+   "dur": 0.26
+  },
+  {
+   "palabra": "stay",
+   "inicio": 17.398,
+   "dur": 0.36
+  },
+  {
+   "palabra": "where",
+   "inicio": 17.758,
+   "dur": 0.22
+  },
+  {
+   "palabra": "they",
+   "inicio": 17.978,
+   "dur": 0.22
+  },
+  {
+   "palabra": "are.",
+   "inicio": 18.198,
+   "dur": 0.28
+  },
+  {
+   "palabra": "So,",
+   "inicio": 19.172,
+   "dur": 0.48
+  },
+  {
+   "palabra": "for",
+   "inicio": 20.012,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you,",
+   "inicio": 20.292,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.912,
+   "dur": 0.1
+  },
+  {
+   "palabra": "launch",
+   "inicio": 21.012,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 21.332,
+   "dur": 0.18
+  },
+  {
+   "palabra": "green.",
+   "inicio": 21.512,
+   "dur": 0.36
+  },
+  {
+   "palabra": "It's",
+   "inicio": 22.705,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hard,",
+   "inicio": 23.005,
+   "dur": 0.42
+  },
+  {
+   "palabra": "but",
+   "inicio": 23.645,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 23.805,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hold",
+   "inicio": 24.165,
+   "dur": 0.16
+  },
+  {
+   "palabra": "on.",
+   "inicio": 24.325,
+   "dur": 0.32
+  }
+ ]
+}
