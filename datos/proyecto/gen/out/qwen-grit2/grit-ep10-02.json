@@ -1,0 +1,337 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you fell through the ice, and froze? One woman lived through exactly that. So we know what it does to a human body. We'll go step by step. The fall. The water.",
+ "lineas": [
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.852
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 1.302,
+   "dur": 4.896
+  },
+  {
+   "texto": "Today's question: what would happen if you fell through the ice, and froze?",
+   "parrafo": 0,
+   "t0": 6.648,
+   "dur": 4.198
+  },
+  {
+   "texto": "One woman lived through exactly that.",
+   "parrafo": 0,
+   "t0": 11.346,
+   "dur": 2.005
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 13.802,
+   "dur": 2.197
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 16.449,
+   "dur": 1.569
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 0,
+   "t0": 18.468,
+   "dur": 0.667
+  },
+  {
+   "texto": "The water.",
+   "parrafo": 0,
+   "t0": 19.586,
+   "dur": 0.89
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 0.26,
+   "dur": 0.42
+  },
+  {
+   "palabra": "On",
+   "inicio": 1.302,
+   "dur": 0.2
+  },
+  {
+   "palabra": "this",
+   "inicio": 1.502,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 1.742,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 2.422,
+   "dur": 0.12
+  },
+  {
+   "palabra": "put",
+   "inicio": 2.542,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 2.722,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 2.842,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 3.002,
+   "dur": 0.64
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 3.642,
+   "dur": 0.78
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.722,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 4.902,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 5.202,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 5.362,
+   "dur": 0.16
+  },
+  {
+   "palabra": "make",
+   "inicio": 5.522,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.682,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 5.822,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 6.648,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 7.048,
+   "dur": 0.38
+  },
+  {
+   "palabra": "what",
+   "inicio": 7.828,
+   "dur": 0.3
+  },
+  {
+   "palabra": "would",
+   "inicio": 8.128,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happen",
+   "inicio": 8.308,
+   "dur": 0.28
+  },
+  {
+   "palabra": "if",
+   "inicio": 8.588,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 8.788,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fell",
+   "inicio": 8.888,
+   "dur": 0.24
+  },
+  {
+   "palabra": "through",
+   "inicio": 9.128,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.368,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ice,",
+   "inicio": 9.528,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.028,
+   "dur": 0.08
+  },
+  {
+   "palabra": "froze?",
+   "inicio": 10.108,
+   "dur": 0.28
+  },
+  {
+   "palabra": "One",
+   "inicio": 11.346,
+   "dur": 0.26
+  },
+  {
+   "palabra": "woman",
+   "inicio": 11.606,
+   "dur": 0.28
+  },
+  {
+   "palabra": "lived",
+   "inicio": 11.886,
+   "dur": 0.24
+  },
+  {
+   "palabra": "through",
+   "inicio": 12.126,
+   "dur": 0.2
+  },
+  {
+   "palabra": "exactly",
+   "inicio": 12.326,
+   "dur": 0.38
+  },
+  {
+   "palabra": "that.",
+   "inicio": 12.706,
+   "dur": 0.38
+  },
+  {
+   "palabra": "So",
+   "inicio": 13.802,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 14.022,
+   "dur": 0.16
+  },
+  {
+   "palabra": "know",
+   "inicio": 14.182,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 14.342,
+   "dur": 0.14
+  },
+  {
+   "palabra": "it",
+   "inicio": 14.482,
+   "dur": 0.08
+  },
+  {
+   "palabra": "does",
+   "inicio": 14.562,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.782,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.962,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 15.082,
+   "dur": 0.2
+  },
+  {
+   "palabra": "body.",
+   "inicio": 15.282,
+   "dur": 0.38
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 16.449,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 16.629,
+   "dur": 0.14
+  },
+  {
+   "palabra": "step",
+   "inicio": 16.769,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 17.089,
+   "dur": 0.24
+  },
+  {
+   "palabra": "step.",
+   "inicio": 17.329,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.468,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 18.608,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 19.586,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water.",
+   "inicio": 19.726,
+   "dur": 0.36
+  }
+ ]
+}
