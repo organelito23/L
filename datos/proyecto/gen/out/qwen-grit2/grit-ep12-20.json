@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, it's two greens, and three yellows. For me, four greens, and one yellow. But here's the thing. John Aldridge survived because he didn't panic. He thought. And a pair of rubber boots became his life jacket. Most people who fall overboard aren't that lucky. So if you're ever on a boat, wear a life jacket.",
+ "lineas": [
+  {
+   "texto": "For you, it's two greens, and three yellows.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.15
+  },
+  {
+   "texto": "For me, four greens, and one yellow.",
+   "parrafo": 0,
+   "t0": 3.6,
+   "dur": 2.847
+  },
+  {
+   "texto": "But here's the thing.",
+   "parrafo": 0,
+   "t0": 6.897,
+   "dur": 1.018
+  },
+  {
+   "texto": "John Aldridge survived because he didn't panic.",
+   "parrafo": 0,
+   "t0": 8.365,
+   "dur": 3.022
+  },
+  {
+   "texto": "He thought.",
+   "parrafo": 0,
+   "t0": 11.837,
+   "dur": 0.544
+  },
+  {
+   "texto": "And a pair of rubber boots became his life jacket.",
+   "parrafo": 0,
+   "t0": 12.831,
+   "dur": 2.635
+  },
+  {
+   "texto": "Most people who fall overboard aren't that lucky.",
+   "parrafo": 0,
+   "t0": 15.915,
+   "dur": 2.832
+  },
+  {
+   "texto": "So if you're ever on a boat, wear a life jacket.",
+   "parrafo": 0,
+   "t0": 19.197,
+   "dur": 3.546
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it's",
+   "inicio": 0.76,
+   "dur": 0.3
+  },
+  {
+   "palabra": "two",
+   "inicio": 1.06,
+   "dur": 0.24
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 1.3,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.9,
+   "dur": 0.14
+  },
+  {
+   "palabra": "three",
+   "inicio": 2.04,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellows.",
+   "inicio": 2.3,
+   "dur": 0.72
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.6,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.78,
+   "dur": 0.28
+  },
+  {
+   "palabra": "four",
+   "inicio": 4.42,
+   "dur": 0.3
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 4.72,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.3,
+   "dur": 0.14
+  },
+  {
+   "palabra": "one",
+   "inicio": 5.44,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 5.72,
+   "dur": 0.36
+  },
+  {
+   "palabra": "But",
+   "inicio": 6.897,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 7.077,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.417,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 7.517,
+   "dur": 0.22
+  },
+  {
+   "palabra": "John",
+   "inicio": 8.365,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Aldridge",
+   "inicio": 8.625,
+   "dur": 0.58
+  },
+  {
+   "palabra": "survived",
+   "inicio": 9.205,
+   "dur": 0.44
+  },
+  {
+   "palabra": "because",
+   "inicio": 9.645,
+   "dur": 0.44
+  },
+  {
+   "palabra": "he",
+   "inicio": 10.085,
+   "dur": 0.2
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 10.285,
+   "dur": 0.28
+  },
+  {
+   "palabra": "panic.",
+   "inicio": 10.565,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.837,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thought.",
+   "inicio": 11.957,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.831,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.011,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pair",
+   "inicio": 13.131,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.331,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rubber",
+   "inicio": 13.471,
+   "dur": 0.18
+  },
+  {
+   "palabra": "boots",
+   "inicio": 13.651,
+   "dur": 0.36
+  },
+  {
+   "palabra": "became",
+   "inicio": 14.011,
+   "dur": 0.36
+  },
+  {
+   "palabra": "his",
+   "inicio": 14.371,
+   "dur": 0.26
+  },
+  {
+   "palabra": "life",
+   "inicio": 14.631,
+   "dur": 0.26
+  },
+  {
+   "palabra": "jacket.",
+   "inicio": 14.891,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Most",
+   "inicio": 15.916,
+   "dur": 0.3
+  },
+  {
+   "palabra": "people",
+   "inicio": 16.215,
+   "dur": 0.34
+  },
+  {
+   "palabra": "who",
+   "inicio": 16.556,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fall",
+   "inicio": 16.756,
+   "dur": 0.24
+  },
+  {
+   "palabra": "overboard",
+   "inicio": 16.996,
+   "dur": 0.4
+  },
+  {
+   "palabra": "aren't",
+   "inicio": 17.396,
+   "dur": 0.58
+  },
+  {
+   "palabra": "that",
+   "inicio": 17.976,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lucky.",
+   "inicio": 18.096,
+   "dur": 0.32
+  },
+  {
+   "palabra": "So",
+   "inicio": 19.197,
+   "dur": 0.44
+  },
+  {
+   "palabra": "if",
+   "inicio": 19.637,
+   "dur": 0.38
+  },
+  {
+   "palabra": "you're",
+   "inicio": 20.017,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ever",
+   "inicio": 20.237,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 20.477,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.717,
+   "dur": 0.1
+  },
+  {
+   "palabra": "boat,",
+   "inicio": 20.817,
+   "dur": 0.32
+  },
+  {
+   "palabra": "wear",
+   "inicio": 21.437,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.737,
+   "dur": 0.16
+  },
+  {
+   "palabra": "life",
+   "inicio": 21.897,
+   "dur": 0.24
+  },
+  {
+   "palabra": "jacket.",
+   "inicio": 22.137,
+   "dur": 0.4
+  }
+ ]
+}
