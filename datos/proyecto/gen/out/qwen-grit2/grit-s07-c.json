@@ -1,0 +1,209 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "No person had ever chosen to take a hit that hard. He tested it on himself. So why would anyone do that? And how is it keeping you alive today? Watch the full video.",
+ "lineas": [
+  {
+   "texto": "No person had ever chosen to take a hit that hard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.891
+  },
+  {
+   "texto": "He tested it on himself.",
+   "parrafo": 0,
+   "t0": 3.341,
+   "dur": 1.589
+  },
+  {
+   "texto": "So why would anyone do that?",
+   "parrafo": 1,
+   "t0": 5.38,
+   "dur": 1.977
+  },
+  {
+   "texto": "And how is it keeping you alive today?",
+   "parrafo": 1,
+   "t0": 7.857,
+   "dur": 1.928
+  },
+  {
+   "texto": "Watch the full video.",
+   "parrafo": 1,
+   "t0": 10.285,
+   "dur": 1.5
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "No",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "person",
+   "inicio": 0.26,
+   "dur": 0.4
+  },
+  {
+   "palabra": "had",
+   "inicio": 0.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ever",
+   "inicio": 0.84,
+   "dur": 0.26
+  },
+  {
+   "palabra": "chosen",
+   "inicio": 1.1,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.44,
+   "dur": 0.2
+  },
+  {
+   "palabra": "take",
+   "inicio": 1.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.82,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hit",
+   "inicio": 1.94,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 2.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hard.",
+   "inicio": 2.32,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 3.341,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tested",
+   "inicio": 3.461,
+   "dur": 0.4
+  },
+  {
+   "palabra": "it",
+   "inicio": 3.861,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.101,
+   "dur": 0.14
+  },
+  {
+   "palabra": "himself.",
+   "inicio": 4.241,
+   "dur": 0.24
+  },
+  {
+   "palabra": "So",
+   "inicio": 5.38,
+   "dur": 0.22
+  },
+  {
+   "palabra": "why",
+   "inicio": 5.6,
+   "dur": 0.24
+  },
+  {
+   "palabra": "would",
+   "inicio": 5.84,
+   "dur": 0.16
+  },
+  {
+   "palabra": "anyone",
+   "inicio": 6.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "do",
+   "inicio": 6.22,
+   "dur": 0.4
+  },
+  {
+   "palabra": "that?",
+   "inicio": 6.62,
+   "dur": 0.36
+  },
+  {
+   "palabra": "And",
+   "inicio": 7.857,
+   "dur": 0.16
+  },
+  {
+   "palabra": "how",
+   "inicio": 8.017,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.257,
+   "dur": 0.12
+  },
+  {
+   "palabra": "it",
+   "inicio": 8.377,
+   "dur": 0.08
+  },
+  {
+   "palabra": "keeping",
+   "inicio": 8.457,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 8.657,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alive",
+   "inicio": 8.857,
+   "dur": 0.28
+  },
+  {
+   "palabra": "today?",
+   "inicio": 9.137,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Watch",
+   "inicio": 10.285,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.525,
+   "dur": 0.24
+  },
+  {
+   "palabra": "full",
+   "inicio": 10.765,
+   "dur": 0.2
+  },
+  {
+   "palabra": "video.",
+   "inicio": 10.965,
+   "dur": 0.34
+  }
+ ]
+}
