@@ -1,0 +1,250 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The cook, Harrison Okene, is pushed into a tiny room. Above the water, there's a bubble of air, just over a meter high. Pitch black. Freezing water. His flashlights die. He builds a little platform from the wall panels, and waits.",
+ "lineas": [
+  {
+   "texto": "The cook, Harrison Okene, is pushed into a tiny room.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.845
+  },
+  {
+   "texto": "Above the water, there's a bubble of air, just over a meter high.",
+   "parrafo": 0,
+   "t0": 4.295,
+   "dur": 4.841
+  },
+  {
+   "texto": "Pitch black.",
+   "parrafo": 1,
+   "t0": 9.586,
+   "dur": 0.791
+  },
+  {
+   "texto": "Freezing water.",
+   "parrafo": 1,
+   "t0": 10.827,
+   "dur": 1.269
+  },
+  {
+   "texto": "His flashlights die.",
+   "parrafo": 1,
+   "t0": 12.546,
+   "dur": 1.509
+  },
+  {
+   "texto": "He builds a little platform from the wall panels, and waits.",
+   "parrafo": 1,
+   "t0": 14.506,
+   "dur": 3.01
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cook,",
+   "inicio": 0.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Harrison",
+   "inicio": 0.74,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Okene,",
+   "inicio": 1.14,
+   "dur": 0.58
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.9,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pushed",
+   "inicio": 2.02,
+   "dur": 0.26
+  },
+  {
+   "palabra": "into",
+   "inicio": 2.28,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.6,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 2.8,
+   "dur": 0.32
+  },
+  {
+   "palabra": "room.",
+   "inicio": 3.12,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Above",
+   "inicio": 4.295,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.555,
+   "dur": 0.32
+  },
+  {
+   "palabra": "water,",
+   "inicio": 4.875,
+   "dur": 0.3
+  },
+  {
+   "palabra": "there's",
+   "inicio": 5.635,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.895,
+   "dur": 0.08
+  },
+  {
+   "palabra": "bubble",
+   "inicio": 5.975,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.255,
+   "dur": 0.32
+  },
+  {
+   "palabra": "air,",
+   "inicio": 6.575,
+   "dur": 0.38
+  },
+  {
+   "palabra": "just",
+   "inicio": 7.315,
+   "dur": 0.28
+  },
+  {
+   "palabra": "over",
+   "inicio": 7.595,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.995,
+   "dur": 0.26
+  },
+  {
+   "palabra": "meter",
+   "inicio": 8.255,
+   "dur": 0.2
+  },
+  {
+   "palabra": "high.",
+   "inicio": 8.455,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Pitch",
+   "inicio": 9.586,
+   "dur": 0.28
+  },
+  {
+   "palabra": "black.",
+   "inicio": 9.866,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Freezing",
+   "inicio": 10.827,
+   "dur": 0.6
+  },
+  {
+   "palabra": "water.",
+   "inicio": 11.427,
+   "dur": 0.34
+  },
+  {
+   "palabra": "His",
+   "inicio": 12.546,
+   "dur": 0.2
+  },
+  {
+   "palabra": "flashlights",
+   "inicio": 12.746,
+   "dur": 0.64
+  },
+  {
+   "palabra": "die.",
+   "inicio": 13.386,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 14.506,
+   "dur": 0.18
+  },
+  {
+   "palabra": "builds",
+   "inicio": 14.686,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.926,
+   "dur": 0.18
+  },
+  {
+   "palabra": "little",
+   "inicio": 15.106,
+   "dur": 0.12
+  },
+  {
+   "palabra": "platform",
+   "inicio": 15.226,
+   "dur": 0.5
+  },
+  {
+   "palabra": "from",
+   "inicio": 15.726,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.966,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wall",
+   "inicio": 16.086,
+   "dur": 0.2
+  },
+  {
+   "palabra": "panels,",
+   "inicio": 16.286,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.826,
+   "dur": 0.12
+  },
+  {
+   "palabra": "waits.",
+   "inicio": 16.946,
+   "dur": 0.24
+  }
+ ]
+}
