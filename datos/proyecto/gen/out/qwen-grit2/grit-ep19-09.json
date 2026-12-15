@@ -1,0 +1,442 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Michael thought the whale was trying to swallow him. But a humpback's throat is only about as wide as your fist. It's made for small fish and tiny shrimp-like animals called krill. Not for people. After a gulp, the whale pushes the water out through the fringe of plates in its mouth, called baleen, and swallows only the food. So a humpback can scoop you up. It just can't swallow you. For you, the throat is green.",
+ "lineas": [
+  {
+   "texto": "Michael thought the whale was trying to swallow him.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.388
+  },
+  {
+   "texto": "But a humpback's throat is only about as wide as your fist.",
+   "parrafo": 0,
+   "t0": 2.838,
+   "dur": 3.336
+  },
+  {
+   "texto": "It's made for small fish and tiny shrimp-like animals called krill.",
+   "parrafo": 0,
+   "t0": 6.624,
+   "dur": 4.121
+  },
+  {
+   "texto": "Not for people.",
+   "parrafo": 0,
+   "t0": 11.194,
+   "dur": 0.931
+  },
+  {
+   "texto": "After a gulp, the whale pushes the water out through the fringe of plates in its mouth, called baleen, and swallows only the food.",
+   "parrafo": 0,
+   "t0": 12.575,
+   "dur": 7.021
+  },
+  {
+   "texto": "So a humpback can scoop you up.",
+   "parrafo": 0,
+   "t0": 20.046,
+   "dur": 1.961
+  },
+  {
+   "texto": "It just can't swallow you.",
+   "parrafo": 0,
+   "t0": 22.457,
+   "dur": 1.854
+  },
+  {
+   "texto": "For you, the throat is green.",
+   "parrafo": 0,
+   "t0": 24.761,
+   "dur": 1.721
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Michael",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thought",
+   "inicio": 0.32,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "whale",
+   "inicio": 0.74,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.9,
+   "dur": 0.22
+  },
+  {
+   "palabra": "trying",
+   "inicio": 1.12,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.34,
+   "dur": 0.14
+  },
+  {
+   "palabra": "swallow",
+   "inicio": 1.48,
+   "dur": 0.24
+  },
+  {
+   "palabra": "him.",
+   "inicio": 1.72,
+   "dur": 0.42
+  },
+  {
+   "palabra": "But",
+   "inicio": 2.838,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.998,
+   "dur": 0.2
+  },
+  {
+   "palabra": "humpback's",
+   "inicio": 3.198,
+   "dur": 0.6
+  },
+  {
+   "palabra": "throat",
+   "inicio": 3.798,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.998,
+   "dur": 0.22
+  },
+  {
+   "palabra": "only",
+   "inicio": 4.218,
+   "dur": 0.34
+  },
+  {
+   "palabra": "about",
+   "inicio": 4.558,
+   "dur": 0.26
+  },
+  {
+   "palabra": "as",
+   "inicio": 4.818,
+   "dur": 0.2
+  },
+  {
+   "palabra": "wide",
+   "inicio": 5.018,
+   "dur": 0.24
+  },
+  {
+   "palabra": "as",
+   "inicio": 5.258,
+   "dur": 0.18
+  },
+  {
+   "palabra": "your",
+   "inicio": 5.438,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fist.",
+   "inicio": 5.558,
+   "dur": 0.28
+  },
+  {
+   "palabra": "It's",
+   "inicio": 6.624,
+   "dur": 0.24
+  },
+  {
+   "palabra": "made",
+   "inicio": 6.864,
+   "dur": 0.18
+  },
+  {
+   "palabra": "for",
+   "inicio": 7.044,
+   "dur": 0.22
+  },
+  {
+   "palabra": "small",
+   "inicio": 7.264,
+   "dur": 0.34
+  },
+  {
+   "palabra": "fish",
+   "inicio": 7.604,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.964,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 8.224,
+   "dur": 0.38
+  },
+  {
+   "palabra": "shrimp-like",
+   "inicio": 8.63,
+   "dur": 0.234
+  },
+  {
+   "palabra": "animals",
+   "inicio": 9.124,
+   "dur": 0.42
+  },
+  {
+   "palabra": "called",
+   "inicio": 9.544,
+   "dur": 0.42
+  },
+  {
+   "palabra": "krill.",
+   "inicio": 9.964,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Not",
+   "inicio": 11.194,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 11.474,
+   "dur": 0.18
+  },
+  {
+   "palabra": "people.",
+   "inicio": 11.654,
+   "dur": 0.26
+  },
+  {
+   "palabra": "After",
+   "inicio": 12.575,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.875,
+   "dur": 0.2
+  },
+  {
+   "palabra": "gulp,",
+   "inicio": 13.075,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.615,
+   "dur": 0.1
+  },
+  {
+   "palabra": "whale",
+   "inicio": 13.715,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pushes",
+   "inicio": 13.895,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.315,
+   "dur": 0.24
+  },
+  {
+   "palabra": "water",
+   "inicio": 14.555,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out",
+   "inicio": 14.815,
+   "dur": 0.34
+  },
+  {
+   "palabra": "through",
+   "inicio": 15.155,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.355,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fringe",
+   "inicio": 15.475,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.715,
+   "dur": 0.16
+  },
+  {
+   "palabra": "plates",
+   "inicio": 15.875,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 16.135,
+   "dur": 0.2
+  },
+  {
+   "palabra": "its",
+   "inicio": 16.335,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mouth,",
+   "inicio": 16.475,
+   "dur": 0.36
+  },
+  {
+   "palabra": "called",
+   "inicio": 17.015,
+   "dur": 0.32
+  },
+  {
+   "palabra": "baleen,",
+   "inicio": 17.335,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.915,
+   "dur": 0.16
+  },
+  {
+   "palabra": "swallows",
+   "inicio": 18.075,
+   "dur": 0.5
+  },
+  {
+   "palabra": "only",
+   "inicio": 18.575,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.995,
+   "dur": 0.2
+  },
+  {
+   "palabra": "food.",
+   "inicio": 19.195,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So",
+   "inicio": 20.046,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.366,
+   "dur": 0.2
+  },
+  {
+   "palabra": "humpback",
+   "inicio": 20.566,
+   "dur": 0.36
+  },
+  {
+   "palabra": "can",
+   "inicio": 20.926,
+   "dur": 0.22
+  },
+  {
+   "palabra": "scoop",
+   "inicio": 21.146,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 21.406,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up.",
+   "inicio": 21.646,
+   "dur": 0.2
+  },
+  {
+   "palabra": "It",
+   "inicio": 22.457,
+   "dur": 0.16
+  },
+  {
+   "palabra": "just",
+   "inicio": 22.617,
+   "dur": 0.28
+  },
+  {
+   "palabra": "can't",
+   "inicio": 22.897,
+   "dur": 0.36
+  },
+  {
+   "palabra": "swallow",
+   "inicio": 23.257,
+   "dur": 0.38
+  },
+  {
+   "palabra": "you.",
+   "inicio": 23.637,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 24.761,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 24.941,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 25.301,
+   "dur": 0.08
+  },
+  {
+   "palabra": "throat",
+   "inicio": 25.381,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 25.641,
+   "dur": 0.2
+  },
+  {
+   "palabra": "green.",
+   "inicio": 25.841,
+   "dur": 0.3
+  }
+ ]
+}
