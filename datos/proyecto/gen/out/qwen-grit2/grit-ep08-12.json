@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Matt came down in a field of soft grass. Apart from the cut on his head, his worst injuries were badly scratched feet. For you, the landing is yellow. Grass instead of a wall, a tree or a road made all the difference. For me? Scientists fired tardigrades out of a gun, into sand. Some survived hitting at about eight hundred meters per second. Green.",
+ "lineas": [
+  {
+   "texto": "Matt came down in a field of soft grass.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.462
+  },
+  {
+   "texto": "Apart from the cut on his head, his worst injuries were badly scratched feet.",
+   "parrafo": 0,
+   "t0": 2.913,
+   "dur": 4.963
+  },
+  {
+   "texto": "For you, the landing is yellow.",
+   "parrafo": 0,
+   "t0": 8.325,
+   "dur": 2.368
+  },
+  {
+   "texto": "Grass instead of a wall, a tree or a road made all the difference.",
+   "parrafo": 0,
+   "t0": 11.143,
+   "dur": 4.146
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 15.739,
+   "dur": 0.562
+  },
+  {
+   "texto": "Scientists fired tardigrades out of a gun, into sand.",
+   "parrafo": 0,
+   "t0": 16.801,
+   "dur": 3.633
+  },
+  {
+   "texto": "Some survived hitting at about eight hundred meters per second.",
+   "parrafo": 0,
+   "t0": 20.884,
+   "dur": 3.602
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 24.936,
+   "dur": 0.729
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Matt",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "came",
+   "inicio": 0.26,
+   "dur": 0.26
+  },
+  {
+   "palabra": "down",
+   "inicio": 0.52,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 0.8,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.96,
+   "dur": 0.1
+  },
+  {
+   "palabra": "field",
+   "inicio": 1.06,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.28,
+   "dur": 0.16
+  },
+  {
+   "palabra": "soft",
+   "inicio": 1.44,
+   "dur": 0.26
+  },
+  {
+   "palabra": "grass.",
+   "inicio": 1.7,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Apart",
+   "inicio": 2.912,
+   "dur": 0.32
+  },
+  {
+   "palabra": "from",
+   "inicio": 3.232,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.593,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cut",
+   "inicio": 3.752,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 3.952,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 4.152,
+   "dur": 0.16
+  },
+  {
+   "palabra": "head,",
+   "inicio": 4.312,
+   "dur": 0.28
+  },
+  {
+   "palabra": "his",
+   "inicio": 5.012,
+   "dur": 0.14
+  },
+  {
+   "palabra": "worst",
+   "inicio": 5.152,
+   "dur": 0.42
+  },
+  {
+   "palabra": "injuries",
+   "inicio": 5.572,
+   "dur": 0.54
+  },
+  {
+   "palabra": "were",
+   "inicio": 6.113,
+   "dur": 0.28
+  },
+  {
+   "palabra": "badly",
+   "inicio": 6.392,
+   "dur": 0.44
+  },
+  {
+   "palabra": "scratched",
+   "inicio": 6.832,
+   "dur": 0.42
+  },
+  {
+   "palabra": "feet.",
+   "inicio": 7.252,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.325,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.505,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.085,
+   "dur": 0.18
+  },
+  {
+   "palabra": "landing",
+   "inicio": 9.265,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.585,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 9.865,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Grass",
+   "inicio": 11.143,
+   "dur": 0.32
+  },
+  {
+   "palabra": "instead",
+   "inicio": 11.463,
+   "dur": 0.4
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.863,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.083,
+   "dur": 0.06
+  },
+  {
+   "palabra": "wall,",
+   "inicio": 12.143,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.803,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tree",
+   "inicio": 12.803,
+   "dur": 0.38
+  },
+  {
+   "palabra": "or",
+   "inicio": 13.183,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.423,
+   "dur": 0.1
+  },
+  {
+   "palabra": "road",
+   "inicio": 13.523,
+   "dur": 0.3
+  },
+  {
+   "palabra": "made",
+   "inicio": 13.823,
+   "dur": 0.26
+  },
+  {
+   "palabra": "all",
+   "inicio": 14.083,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.483,
+   "dur": 0.16
+  },
+  {
+   "palabra": "difference.",
+   "inicio": 14.643,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.739,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 15.899,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 16.801,
+   "dur": 0.46
+  },
+  {
+   "palabra": "fired",
+   "inicio": 17.261,
+   "dur": 0.66
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 17.921,
+   "dur": 0.8
+  },
+  {
+   "palabra": "out",
+   "inicio": 18.721,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 18.881,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.981,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gun,",
+   "inicio": 19.081,
+   "dur": 0.32
+  },
+  {
+   "palabra": "into",
+   "inicio": 19.501,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 19.801,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Some",
+   "inicio": 20.884,
+   "dur": 0.38
+  },
+  {
+   "palabra": "survived",
+   "inicio": 21.264,
+   "dur": 0.5
+  },
+  {
+   "palabra": "hitting",
+   "inicio": 21.764,
+   "dur": 0.4
+  },
+  {
+   "palabra": "at",
+   "inicio": 22.164,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 22.384,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eight",
+   "inicio": 22.584,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 22.864,
+   "dur": 0.34
+  },
+  {
+   "palabra": "meters",
+   "inicio": 23.204,
+   "dur": 0.28
+  },
+  {
+   "palabra": "per",
+   "inicio": 23.484,
+   "dur": 0.32
+  },
+  {
+   "palabra": "second.",
+   "inicio": 23.804,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 24.936,
+   "dur": 0.34
+  }
+ ]
+}
