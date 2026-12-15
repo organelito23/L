@@ -1,0 +1,159 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A huge search begins. Helicopters fly right over him. They don't see him. So did anyone find him in time? Watch the full video.",
+ "lineas": [
+  {
+   "texto": "A huge search begins.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.856
+  },
+  {
+   "texto": "Helicopters fly right over him.",
+   "parrafo": 0,
+   "t0": 2.306,
+   "dur": 2.062
+  },
+  {
+   "texto": "They don't see him.",
+   "parrafo": 0,
+   "t0": 4.818,
+   "dur": 1.262
+  },
+  {
+   "texto": "So did anyone find him in time?",
+   "parrafo": 1,
+   "t0": 6.53,
+   "dur": 2.001
+  },
+  {
+   "texto": "Watch the full video.",
+   "parrafo": 1,
+   "t0": 9.031,
+   "dur": 1.472
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "huge",
+   "inicio": 0.14,
+   "dur": 0.36
+  },
+  {
+   "palabra": "search",
+   "inicio": 0.5,
+   "dur": 0.4
+  },
+  {
+   "palabra": "begins.",
+   "inicio": 0.9,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Helicopters",
+   "inicio": 2.306,
+   "dur": 0.74
+  },
+  {
+   "palabra": "fly",
+   "inicio": 3.046,
+   "dur": 0.3
+  },
+  {
+   "palabra": "right",
+   "inicio": 3.346,
+   "dur": 0.32
+  },
+  {
+   "palabra": "over",
+   "inicio": 3.666,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him.",
+   "inicio": 3.946,
+   "dur": 0.28
+  },
+  {
+   "palabra": "They",
+   "inicio": 4.818,
+   "dur": 0.14
+  },
+  {
+   "palabra": "don't",
+   "inicio": 4.958,
+   "dur": 0.38
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.338,
+   "dur": 0.18
+  },
+  {
+   "palabra": "him.",
+   "inicio": 5.518,
+   "dur": 0.28
+  },
+  {
+   "palabra": "So",
+   "inicio": 6.53,
+   "dur": 0.3
+  },
+  {
+   "palabra": "did",
+   "inicio": 6.83,
+   "dur": 0.2
+  },
+  {
+   "palabra": "anyone",
+   "inicio": 7.03,
+   "dur": 0.26
+  },
+  {
+   "palabra": "find",
+   "inicio": 7.29,
+   "dur": 0.32
+  },
+  {
+   "palabra": "him",
+   "inicio": 7.61,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.81,
+   "dur": 0.1
+  },
+  {
+   "palabra": "time?",
+   "inicio": 7.91,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Watch",
+   "inicio": 9.031,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.271,
+   "dur": 0.26
+  },
+  {
+   "palabra": "full",
+   "inicio": 9.531,
+   "dur": 0.24
+  },
+  {
+   "palabra": "video.",
+   "inicio": 9.771,
+   "dur": 0.38
+  }
+ ]
+}
