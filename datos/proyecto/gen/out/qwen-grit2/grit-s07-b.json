@@ -1,0 +1,239 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Nine rockets fire at once. In about five seconds, he's going faster than a bullet. Then he slams into a wall of water. His body takes forty six times the force of gravity. The blood vessels in his eyes burst.",
+ "lineas": [
+  {
+   "texto": "Nine rockets fire at once.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.292
+  },
+  {
+   "texto": "In about five seconds, he's going faster than a bullet.",
+   "parrafo": 0,
+   "t0": 2.742,
+   "dur": 3.107
+  },
+  {
+   "texto": "Then he slams into a wall of water.",
+   "parrafo": 1,
+   "t0": 6.299,
+   "dur": 2.314
+  },
+  {
+   "texto": "His body takes forty six times the force of gravity.",
+   "parrafo": 1,
+   "t0": 9.063,
+   "dur": 3.167
+  },
+  {
+   "texto": "The blood vessels in his eyes burst.",
+   "parrafo": 1,
+   "t0": 12.681,
+   "dur": 2.421
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Nine",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "rockets",
+   "inicio": 0.4,
+   "dur": 0.48
+  },
+  {
+   "palabra": "fire",
+   "inicio": 0.88,
+   "dur": 0.46
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.34,
+   "dur": 0.3
+  },
+  {
+   "palabra": "once.",
+   "inicio": 1.64,
+   "dur": 0.3
+  },
+  {
+   "palabra": "In",
+   "inicio": 2.742,
+   "dur": 0.14
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.882,
+   "dur": 0.2
+  },
+  {
+   "palabra": "five",
+   "inicio": 3.082,
+   "dur": 0.36
+  },
+  {
+   "palabra": "seconds,",
+   "inicio": 3.442,
+   "dur": 0.5
+  },
+  {
+   "palabra": "he's",
+   "inicio": 4.242,
+   "dur": 0.16
+  },
+  {
+   "palabra": "going",
+   "inicio": 4.402,
+   "dur": 0.12
+  },
+  {
+   "palabra": "faster",
+   "inicio": 4.522,
+   "dur": 0.42
+  },
+  {
+   "palabra": "than",
+   "inicio": 4.942,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.182,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bullet.",
+   "inicio": 5.282,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Then",
+   "inicio": 6.299,
+   "dur": 0.2
+  },
+  {
+   "palabra": "he",
+   "inicio": 6.499,
+   "dur": 0.14
+  },
+  {
+   "palabra": "slams",
+   "inicio": 6.639,
+   "dur": 0.52
+  },
+  {
+   "palabra": "into",
+   "inicio": 7.159,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.459,
+   "dur": 0.18
+  },
+  {
+   "palabra": "wall",
+   "inicio": 7.639,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.899,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water.",
+   "inicio": 8.059,
+   "dur": 0.28
+  },
+  {
+   "palabra": "His",
+   "inicio": 9.063,
+   "dur": 0.2
+  },
+  {
+   "palabra": "body",
+   "inicio": 9.263,
+   "dur": 0.32
+  },
+  {
+   "palabra": "takes",
+   "inicio": 9.583,
+   "dur": 0.32
+  },
+  {
+   "palabra": "forty",
+   "inicio": 9.903,
+   "dur": 0.38
+  },
+  {
+   "palabra": "six",
+   "inicio": 10.283,
+   "dur": 0.36
+  },
+  {
+   "palabra": "times",
+   "inicio": 10.643,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.043,
+   "dur": 0.22
+  },
+  {
+   "palabra": "force",
+   "inicio": 11.263,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.503,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gravity.",
+   "inicio": 11.623,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.681,
+   "dur": 0.1
+  },
+  {
+   "palabra": "blood",
+   "inicio": 12.781,
+   "dur": 0.26
+  },
+  {
+   "palabra": "vessels",
+   "inicio": 13.041,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.441,
+   "dur": 0.34
+  },
+  {
+   "palabra": "his",
+   "inicio": 13.781,
+   "dur": 0.14
+  },
+  {
+   "palabra": "eyes",
+   "inicio": 13.921,
+   "dur": 0.4
+  },
+  {
+   "palabra": "burst.",
+   "inicio": 14.321,
+   "dur": 0.44
+  }
+ ]
+}
