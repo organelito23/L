@@ -1,0 +1,392 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And every breath adds carbon dioxide. Once it reaches about five percent, it becomes deadly. A physicist later calculated that his pocket held enough air for about sixty hours. Just about exactly how long he needed. The sea water also helped, by soaking up some of the carbon dioxide. For you, the air is yellow. He lived on a countdown he didn't even know about. For me?",
+ "lineas": [
+  {
+   "texto": "And every breath adds carbon dioxide.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.569
+  },
+  {
+   "texto": "Once it reaches about five percent, it becomes deadly.",
+   "parrafo": 0,
+   "t0": 3.019,
+   "dur": 3.44
+  },
+  {
+   "texto": "A physicist later calculated that his pocket held enough air for about sixty hours.",
+   "parrafo": 0,
+   "t0": 6.909,
+   "dur": 4.518
+  },
+  {
+   "texto": "Just about exactly how long he needed.",
+   "parrafo": 0,
+   "t0": 11.877,
+   "dur": 2.769
+  },
+  {
+   "texto": "The sea water also helped, by soaking up some of the carbon dioxide.",
+   "parrafo": 0,
+   "t0": 15.097,
+   "dur": 4.001
+  },
+  {
+   "texto": "For you, the air is yellow.",
+   "parrafo": 0,
+   "t0": 19.548,
+   "dur": 1.789
+  },
+  {
+   "texto": "He lived on a countdown he didn't even know about.",
+   "parrafo": 0,
+   "t0": 21.787,
+   "dur": 2.753
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 24.99,
+   "dur": 0.677
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "every",
+   "inicio": 0.16,
+   "dur": 0.44
+  },
+  {
+   "palabra": "breath",
+   "inicio": 0.6,
+   "dur": 0.34
+  },
+  {
+   "palabra": "adds",
+   "inicio": 0.94,
+   "dur": 0.34
+  },
+  {
+   "palabra": "carbon",
+   "inicio": 1.28,
+   "dur": 0.36
+  },
+  {
+   "palabra": "dioxide.",
+   "inicio": 1.64,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Once",
+   "inicio": 3.019,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it",
+   "inicio": 3.259,
+   "dur": 0.18
+  },
+  {
+   "palabra": "reaches",
+   "inicio": 3.439,
+   "dur": 0.32
+  },
+  {
+   "palabra": "about",
+   "inicio": 3.759,
+   "dur": 0.28
+  },
+  {
+   "palabra": "five",
+   "inicio": 4.039,
+   "dur": 0.4
+  },
+  {
+   "palabra": "percent,",
+   "inicio": 4.439,
+   "dur": 0.52
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.319,
+   "dur": 0.1
+  },
+  {
+   "palabra": "becomes",
+   "inicio": 5.419,
+   "dur": 0.36
+  },
+  {
+   "palabra": "deadly.",
+   "inicio": 5.779,
+   "dur": 0.36
+  },
+  {
+   "palabra": "A",
+   "inicio": 6.909,
+   "dur": 0.16
+  },
+  {
+   "palabra": "physicist",
+   "inicio": 7.069,
+   "dur": 0.32
+  },
+  {
+   "palabra": "later",
+   "inicio": 7.389,
+   "dur": 0.44
+  },
+  {
+   "palabra": "calculated",
+   "inicio": 7.829,
+   "dur": 0.62
+  },
+  {
+   "palabra": "that",
+   "inicio": 8.449,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 8.689,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pocket",
+   "inicio": 8.829,
+   "dur": 0.32
+  },
+  {
+   "palabra": "held",
+   "inicio": 9.149,
+   "dur": 0.24
+  },
+  {
+   "palabra": "enough",
+   "inicio": 9.389,
+   "dur": 0.28
+  },
+  {
+   "palabra": "air",
+   "inicio": 9.669,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 9.929,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 10.149,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 10.349,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 10.689,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Just",
+   "inicio": 11.877,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 12.097,
+   "dur": 0.28
+  },
+  {
+   "palabra": "exactly",
+   "inicio": 12.377,
+   "dur": 0.58
+  },
+  {
+   "palabra": "how",
+   "inicio": 12.957,
+   "dur": 0.36
+  },
+  {
+   "palabra": "long",
+   "inicio": 13.317,
+   "dur": 0.32
+  },
+  {
+   "palabra": "he",
+   "inicio": 13.637,
+   "dur": 0.32
+  },
+  {
+   "palabra": "needed.",
+   "inicio": 13.957,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.097,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sea",
+   "inicio": 15.237,
+   "dur": 0.26
+  },
+  {
+   "palabra": "water",
+   "inicio": 15.497,
+   "dur": 0.3
+  },
+  {
+   "palabra": "also",
+   "inicio": 15.797,
+   "dur": 0.46
+  },
+  {
+   "palabra": "helped,",
+   "inicio": 16.257,
+   "dur": 0.34
+  },
+  {
+   "palabra": "by",
+   "inicio": 16.737,
+   "dur": 0.12
+  },
+  {
+   "palabra": "soaking",
+   "inicio": 16.857,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up",
+   "inicio": 17.157,
+   "dur": 0.26
+  },
+  {
+   "palabra": "some",
+   "inicio": 17.417,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 17.597,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.737,
+   "dur": 0.1
+  },
+  {
+   "palabra": "carbon",
+   "inicio": 17.837,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dioxide.",
+   "inicio": 18.117,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 19.548,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 19.728,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.128,
+   "dur": 0.08
+  },
+  {
+   "palabra": "air",
+   "inicio": 20.208,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.488,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 20.648,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He",
+   "inicio": 21.787,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lived",
+   "inicio": 21.947,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 22.207,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.407,
+   "dur": 0.1
+  },
+  {
+   "palabra": "countdown",
+   "inicio": 22.507,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 22.847,
+   "dur": 0.34
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 23.187,
+   "dur": 0.44
+  },
+  {
+   "palabra": "even",
+   "inicio": 23.627,
+   "dur": 0.08
+  },
+  {
+   "palabra": "know",
+   "inicio": 23.707,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about.",
+   "inicio": 23.987,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 24.99,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 25.19,
+   "dur": 0.2
+  }
+ ]
+}
