@@ -1,0 +1,240 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He was supposed to fall through a thunderstorm in a few minutes. He was inside it for forty. July, nineteen fifty nine. Marine pilot William Rankin is fourteen kilometers up, right over a thunderstorm. His engine dies. He ejects.",
+ "lineas": [
+  {
+   "texto": "He was supposed to fall through a thunderstorm in a few minutes.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.912
+  },
+  {
+   "texto": "He was inside it for forty.",
+   "parrafo": 0,
+   "t0": 3.362,
+   "dur": 1.723
+  },
+  {
+   "texto": "July, nineteen fifty nine.",
+   "parrafo": 1,
+   "t0": 5.535,
+   "dur": 1.736
+  },
+  {
+   "texto": "Marine pilot William Rankin is fourteen kilometers up, right over a thunderstorm.",
+   "parrafo": 1,
+   "t0": 7.721,
+   "dur": 5.185
+  },
+  {
+   "texto": "His engine dies.",
+   "parrafo": 1,
+   "t0": 13.356,
+   "dur": 1.306
+  },
+  {
+   "texto": "He ejects.",
+   "parrafo": 1,
+   "t0": 15.113,
+   "dur": 0.846
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "supposed",
+   "inicio": 0.32,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.52,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fall",
+   "inicio": 0.78,
+   "dur": 0.22
+  },
+  {
+   "palabra": "through",
+   "inicio": 1.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thunderstorm",
+   "inicio": 1.32,
+   "dur": 0.44
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.76,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.08,
+   "dur": 0.1
+  },
+  {
+   "palabra": "few",
+   "inicio": 2.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 2.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "He",
+   "inicio": 3.362,
+   "dur": 0.1
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.462,
+   "dur": 0.16
+  },
+  {
+   "palabra": "inside",
+   "inicio": 3.622,
+   "dur": 0.48
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.102,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 4.342,
+   "dur": 0.14
+  },
+  {
+   "palabra": "forty.",
+   "inicio": 4.482,
+   "dur": 0.32
+  },
+  {
+   "palabra": "July,",
+   "inicio": 5.535,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 6.075,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 6.255,
+   "dur": 0.38
+  },
+  {
+   "palabra": "nine.",
+   "inicio": 6.635,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Marine",
+   "inicio": 7.721,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pilot",
+   "inicio": 8.021,
+   "dur": 0.46
+  },
+  {
+   "palabra": "William",
+   "inicio": 8.481,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Rankin",
+   "inicio": 8.841,
+   "dur": 0.58
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.421,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fourteen",
+   "inicio": 9.641,
+   "dur": 0.38
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 10.021,
+   "dur": 0.48
+  },
+  {
+   "palabra": "up,",
+   "inicio": 10.501,
+   "dur": 0.44
+  },
+  {
+   "palabra": "right",
+   "inicio": 11.321,
+   "dur": 0.18
+  },
+  {
+   "palabra": "over",
+   "inicio": 11.501,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.821,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thunderstorm.",
+   "inicio": 12.041,
+   "dur": 0.26
+  },
+  {
+   "palabra": "His",
+   "inicio": 13.356,
+   "dur": 0.2
+  },
+  {
+   "palabra": "engine",
+   "inicio": 13.556,
+   "dur": 0.38
+  },
+  {
+   "palabra": "dies.",
+   "inicio": 13.936,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 15.113,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ejects.",
+   "inicio": 15.253,
+   "dur": 0.62
+  }
+ ]
+}
