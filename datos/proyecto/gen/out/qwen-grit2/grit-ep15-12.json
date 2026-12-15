@@ -1,0 +1,287 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Almost nobody survives a night like that. For me? Cold is my thing. I curl up into a tiny dry ball, and I can survive temperatures close to absolute zero. Green. Stage four. The morning. About twelve hours later, four climbers were heading for the top.",
+ "lineas": [
+  {
+   "texto": "Almost nobody survives a night like that.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.352
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 2.802,
+   "dur": 0.562
+  },
+  {
+   "texto": "Cold is my thing.",
+   "parrafo": 0,
+   "t0": 3.864,
+   "dur": 1.419
+  },
+  {
+   "texto": "I curl up into a tiny dry ball, and I can survive temperatures close to absolute zero.",
+   "parrafo": 0,
+   "t0": 5.733,
+   "dur": 5.624
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 11.807,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 12.986,
+   "dur": 0.869
+  },
+  {
+   "texto": "The morning.",
+   "parrafo": 1,
+   "t0": 14.305,
+   "dur": 0.658
+  },
+  {
+   "texto": "About twelve hours later, four climbers were heading for the top.",
+   "parrafo": 1,
+   "t0": 15.413,
+   "dur": 3.806
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Almost",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 0.38,
+   "dur": 0.4
+  },
+  {
+   "palabra": "survives",
+   "inicio": 0.78,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.16,
+   "dur": 0.34
+  },
+  {
+   "palabra": "night",
+   "inicio": 1.5,
+   "dur": 0.16
+  },
+  {
+   "palabra": "like",
+   "inicio": 1.66,
+   "dur": 0.2
+  },
+  {
+   "palabra": "that.",
+   "inicio": 1.86,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.802,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 2.962,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Cold",
+   "inicio": 3.864,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.144,
+   "dur": 0.2
+  },
+  {
+   "palabra": "my",
+   "inicio": 4.344,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 4.504,
+   "dur": 0.4
+  },
+  {
+   "palabra": "I",
+   "inicio": 5.733,
+   "dur": 0.14
+  },
+  {
+   "palabra": "curl",
+   "inicio": 5.873,
+   "dur": 0.32
+  },
+  {
+   "palabra": "up",
+   "inicio": 6.193,
+   "dur": 0.26
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.453,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.633,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 6.813,
+   "dur": 0.3
+  },
+  {
+   "palabra": "dry",
+   "inicio": 7.113,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ball,",
+   "inicio": 7.433,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.073,
+   "dur": 0.14
+  },
+  {
+   "palabra": "I",
+   "inicio": 8.213,
+   "dur": 0.22
+  },
+  {
+   "palabra": "can",
+   "inicio": 8.433,
+   "dur": 0.16
+  },
+  {
+   "palabra": "survive",
+   "inicio": 8.593,
+   "dur": 0.3
+  },
+  {
+   "palabra": "temperatures",
+   "inicio": 8.893,
+   "dur": 0.6
+  },
+  {
+   "palabra": "close",
+   "inicio": 9.493,
+   "dur": 0.46
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.953,
+   "dur": 0.26
+  },
+  {
+   "palabra": "absolute",
+   "inicio": 10.213,
+   "dur": 0.46
+  },
+  {
+   "palabra": "zero.",
+   "inicio": 10.673,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 11.807,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 12.986,
+   "dur": 0.34
+  },
+  {
+   "palabra": "four.",
+   "inicio": 13.326,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.305,
+   "dur": 0.12
+  },
+  {
+   "palabra": "morning.",
+   "inicio": 14.425,
+   "dur": 0.22
+  },
+  {
+   "palabra": "About",
+   "inicio": 15.413,
+   "dur": 0.28
+  },
+  {
+   "palabra": "twelve",
+   "inicio": 15.693,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hours",
+   "inicio": 16.093,
+   "dur": 0.4
+  },
+  {
+   "palabra": "later,",
+   "inicio": 16.493,
+   "dur": 0.44
+  },
+  {
+   "palabra": "four",
+   "inicio": 17.253,
+   "dur": 0.3
+  },
+  {
+   "palabra": "climbers",
+   "inicio": 17.553,
+   "dur": 0.6
+  },
+  {
+   "palabra": "were",
+   "inicio": 18.153,
+   "dur": 0.12
+  },
+  {
+   "palabra": "heading",
+   "inicio": 18.273,
+   "dur": 0.2
+  },
+  {
+   "palabra": "for",
+   "inicio": 18.473,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.713,
+   "dur": 0.1
+  },
+  {
+   "palabra": "top.",
+   "inicio": 18.813,
+   "dur": 0.26
+  }
+ ]
+}
