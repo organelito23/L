@@ -1,0 +1,91 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So, did my cousins survive the Moon? The answer is in the full video.",
+ "lineas": [
+  {
+   "texto": "So, did my cousins survive the Moon?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.706
+  },
+  {
+   "texto": "The answer is in the full video.",
+   "parrafo": 0,
+   "t0": 3.206,
+   "dur": 2.187
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So,",
+   "inicio": 0.0,
+   "dur": 0.48
+  },
+  {
+   "palabra": "did",
+   "inicio": 0.74,
+   "dur": 0.18
+  },
+  {
+   "palabra": "my",
+   "inicio": 0.92,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cousins",
+   "inicio": 1.08,
+   "dur": 0.34
+  },
+  {
+   "palabra": "survive",
+   "inicio": 1.42,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.88,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Moon?",
+   "inicio": 2.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.206,
+   "dur": 0.12
+  },
+  {
+   "palabra": "answer",
+   "inicio": 3.326,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.706,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.026,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.206,
+   "dur": 0.1
+  },
+  {
+   "palabra": "full",
+   "inicio": 4.306,
+   "dur": 0.32
+  },
+  {
+   "palabra": "video.",
+   "inicio": 4.626,
+   "dur": 0.42
+  }
+ ]
+}
