@@ -1,0 +1,612 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "That night, Chris went down with his partner, Dave Yuasa, to repair equipment on the bottom. Stage one. The depth. A hundred meters down, the water pushes on you with about eleven times the pressure you feel right now. Go that deep, come straight back up, and the gas dissolved in your body can fizz out, like a shaken soda. That's why saturation divers stay under pressure for weeks, and take days to come back up. They breathe a special mix of helium and oxygen, sent down through a cable called an umbilical. The same cable pumps hot water into their suits, and carries power for their lights and their radios.",
+ "lineas": [
+  {
+   "texto": "That night, Chris went down with his partner, Dave Yuasa, to repair equipment on the bottom.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.443
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 5.893,
+   "dur": 0.829
+  },
+  {
+   "texto": "The depth.",
+   "parrafo": 1,
+   "t0": 7.172,
+   "dur": 0.65
+  },
+  {
+   "texto": "A hundred meters down, the water pushes on you with about eleven times the pressure you feel right now.",
+   "parrafo": 1,
+   "t0": 8.272,
+   "dur": 5.664
+  },
+  {
+   "texto": "Go that deep, come straight back up, and the gas dissolved in your body can fizz out, like a shaken soda.",
+   "parrafo": 1,
+   "t0": 14.386,
+   "dur": 6.187
+  },
+  {
+   "texto": "That's why saturation divers stay under pressure for weeks, and take days to come back up.",
+   "parrafo": 1,
+   "t0": 21.023,
+   "dur": 4.799
+  },
+  {
+   "texto": "They breathe a special mix of helium and oxygen, sent down through a cable called an umbilical.",
+   "parrafo": 1,
+   "t0": 26.272,
+   "dur": 5.821
+  },
+  {
+   "texto": "The same cable pumps hot water into their suits, and carries power for their lights and their radios.",
+   "parrafo": 1,
+   "t0": 32.543,
+   "dur": 6.021
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "That",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "night,",
+   "inicio": 0.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Chris",
+   "inicio": 0.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "went",
+   "inicio": 1.04,
+   "dur": 0.3
+  },
+  {
+   "palabra": "down",
+   "inicio": 1.34,
+   "dur": 0.24
+  },
+  {
+   "palabra": "with",
+   "inicio": 1.58,
+   "dur": 0.18
+  },
+  {
+   "palabra": "his",
+   "inicio": 1.76,
+   "dur": 0.12
+  },
+  {
+   "palabra": "partner,",
+   "inicio": 1.88,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Dave",
+   "inicio": 2.44,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Yuasa,",
+   "inicio": 2.74,
+   "dur": 0.62
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.72,
+   "dur": 0.14
+  },
+  {
+   "palabra": "repair",
+   "inicio": 3.86,
+   "dur": 0.32
+  },
+  {
+   "palabra": "equipment",
+   "inicio": 4.18,
+   "dur": 0.44
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.62,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.82,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bottom.",
+   "inicio": 4.92,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 5.893,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 6.193,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.172,
+   "dur": 0.14
+  },
+  {
+   "palabra": "depth.",
+   "inicio": 7.312,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 8.272,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 8.452,
+   "dur": 0.26
+  },
+  {
+   "palabra": "meters",
+   "inicio": 8.712,
+   "dur": 0.28
+  },
+  {
+   "palabra": "down,",
+   "inicio": 8.992,
+   "dur": 0.48
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.612,
+   "dur": 0.06
+  },
+  {
+   "palabra": "water",
+   "inicio": 9.652,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pushes",
+   "inicio": 9.952,
+   "dur": 0.42
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.372,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 10.632,
+   "dur": 0.14
+  },
+  {
+   "palabra": "with",
+   "inicio": 10.772,
+   "dur": 0.14
+  },
+  {
+   "palabra": "about",
+   "inicio": 10.912,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eleven",
+   "inicio": 11.112,
+   "dur": 0.4
+  },
+  {
+   "palabra": "times",
+   "inicio": 11.512,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.892,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 12.072,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 12.412,
+   "dur": 0.2
+  },
+  {
+   "palabra": "feel",
+   "inicio": 12.612,
+   "dur": 0.28
+  },
+  {
+   "palabra": "right",
+   "inicio": 12.892,
+   "dur": 0.3
+  },
+  {
+   "palabra": "now.",
+   "inicio": 13.192,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Go",
+   "inicio": 14.386,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 14.566,
+   "dur": 0.22
+  },
+  {
+   "palabra": "deep,",
+   "inicio": 14.786,
+   "dur": 0.3
+  },
+  {
+   "palabra": "come",
+   "inicio": 15.426,
+   "dur": 0.2
+  },
+  {
+   "palabra": "straight",
+   "inicio": 15.626,
+   "dur": 0.34
+  },
+  {
+   "palabra": "back",
+   "inicio": 15.966,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up,",
+   "inicio": 16.206,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.766,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.866,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gas",
+   "inicio": 16.986,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dissolved",
+   "inicio": 17.266,
+   "dur": 0.48
+  },
+  {
+   "palabra": "in",
+   "inicio": 17.746,
+   "dur": 0.22
+  },
+  {
+   "palabra": "your",
+   "inicio": 17.966,
+   "dur": 0.12
+  },
+  {
+   "palabra": "body",
+   "inicio": 18.086,
+   "dur": 0.3
+  },
+  {
+   "palabra": "can",
+   "inicio": 18.386,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fizz",
+   "inicio": 18.566,
+   "dur": 0.4
+  },
+  {
+   "palabra": "out,",
+   "inicio": 18.966,
+   "dur": 0.2
+  },
+  {
+   "palabra": "like",
+   "inicio": 19.386,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.526,
+   "dur": 0.12
+  },
+  {
+   "palabra": "shaken",
+   "inicio": 19.646,
+   "dur": 0.3
+  },
+  {
+   "palabra": "soda.",
+   "inicio": 19.946,
+   "dur": 0.34
+  },
+  {
+   "palabra": "That's",
+   "inicio": 21.023,
+   "dur": 0.32
+  },
+  {
+   "palabra": "why",
+   "inicio": 21.343,
+   "dur": 0.14
+  },
+  {
+   "palabra": "saturation",
+   "inicio": 21.483,
+   "dur": 0.44
+  },
+  {
+   "palabra": "divers",
+   "inicio": 21.923,
+   "dur": 0.46
+  },
+  {
+   "palabra": "stay",
+   "inicio": 22.383,
+   "dur": 0.34
+  },
+  {
+   "palabra": "under",
+   "inicio": 22.723,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 22.883,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 23.223,
+   "dur": 0.24
+  },
+  {
+   "palabra": "weeks,",
+   "inicio": 23.463,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 24.123,
+   "dur": 0.24
+  },
+  {
+   "palabra": "take",
+   "inicio": 24.363,
+   "dur": 0.2
+  },
+  {
+   "palabra": "days",
+   "inicio": 24.563,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 24.883,
+   "dur": 0.26
+  },
+  {
+   "palabra": "come",
+   "inicio": 25.143,
+   "dur": 0.18
+  },
+  {
+   "palabra": "back",
+   "inicio": 25.323,
+   "dur": 0.16
+  },
+  {
+   "palabra": "up.",
+   "inicio": 25.483,
+   "dur": 0.24
+  },
+  {
+   "palabra": "They",
+   "inicio": 26.272,
+   "dur": 0.16
+  },
+  {
+   "palabra": "breathe",
+   "inicio": 26.432,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.712,
+   "dur": 0.2
+  },
+  {
+   "palabra": "special",
+   "inicio": 26.912,
+   "dur": 0.44
+  },
+  {
+   "palabra": "mix",
+   "inicio": 27.352,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 27.692,
+   "dur": 0.18
+  },
+  {
+   "palabra": "helium",
+   "inicio": 27.872,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 28.252,
+   "dur": 0.26
+  },
+  {
+   "palabra": "oxygen,",
+   "inicio": 28.512,
+   "dur": 0.56
+  },
+  {
+   "palabra": "sent",
+   "inicio": 29.392,
+   "dur": 0.3
+  },
+  {
+   "palabra": "down",
+   "inicio": 29.692,
+   "dur": 0.32
+  },
+  {
+   "palabra": "through",
+   "inicio": 30.012,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.232,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cable",
+   "inicio": 30.352,
+   "dur": 0.3
+  },
+  {
+   "palabra": "called",
+   "inicio": 30.652,
+   "dur": 0.3
+  },
+  {
+   "palabra": "an",
+   "inicio": 30.952,
+   "dur": 0.18
+  },
+  {
+   "palabra": "umbilical.",
+   "inicio": 31.132,
+   "dur": 0.56
+  },
+  {
+   "palabra": "The",
+   "inicio": 32.543,
+   "dur": 0.14
+  },
+  {
+   "palabra": "same",
+   "inicio": 32.683,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cable",
+   "inicio": 33.023,
+   "dur": 0.4
+  },
+  {
+   "palabra": "pumps",
+   "inicio": 33.423,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hot",
+   "inicio": 33.763,
+   "dur": 0.34
+  },
+  {
+   "palabra": "water",
+   "inicio": 34.103,
+   "dur": 0.36
+  },
+  {
+   "palabra": "into",
+   "inicio": 34.463,
+   "dur": 0.26
+  },
+  {
+   "palabra": "their",
+   "inicio": 34.723,
+   "dur": 0.2
+  },
+  {
+   "palabra": "suits,",
+   "inicio": 34.923,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 35.623,
+   "dur": 0.16
+  },
+  {
+   "palabra": "carries",
+   "inicio": 35.783,
+   "dur": 0.32
+  },
+  {
+   "palabra": "power",
+   "inicio": 36.103,
+   "dur": 0.46
+  },
+  {
+   "palabra": "for",
+   "inicio": 36.563,
+   "dur": 0.24
+  },
+  {
+   "palabra": "their",
+   "inicio": 36.803,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lights",
+   "inicio": 36.983,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 37.343,
+   "dur": 0.18
+  },
+  {
+   "palabra": "their",
+   "inicio": 37.523,
+   "dur": 0.14
+  },
+  {
+   "palabra": "radios.",
+   "inicio": 37.663,
+   "dur": 0.56
+  }
+ ]
+}
