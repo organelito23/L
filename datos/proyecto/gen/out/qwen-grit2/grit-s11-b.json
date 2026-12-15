@@ -1,0 +1,274 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The night before, a prisoner named Ludger Sylbaris tries to escape. As punishment, he's locked in a stone cell, with no windows. At seven fifty two in the morning, the mountain explodes. A black, burning cloud rolls down. In less than a minute, the city is gone.",
+ "lineas": [
+  {
+   "texto": "The night before, a prisoner named Ludger Sylbaris tries to escape.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.045
+  },
+  {
+   "texto": "As punishment, he's locked in a stone cell, with no windows.",
+   "parrafo": 0,
+   "t0": 4.495,
+   "dur": 4.286
+  },
+  {
+   "texto": "At seven fifty two in the morning, the mountain explodes.",
+   "parrafo": 1,
+   "t0": 9.231,
+   "dur": 3.831
+  },
+  {
+   "texto": "A black, burning cloud rolls down.",
+   "parrafo": 1,
+   "t0": 13.512,
+   "dur": 2.37
+  },
+  {
+   "texto": "In less than a minute, the city is gone.",
+   "parrafo": 1,
+   "t0": 16.331,
+   "dur": 2.12
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "night",
+   "inicio": 0.14,
+   "dur": 0.2
+  },
+  {
+   "palabra": "before,",
+   "inicio": 0.34,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.1,
+   "dur": 0.16
+  },
+  {
+   "palabra": "prisoner",
+   "inicio": 1.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "named",
+   "inicio": 1.56,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Ludger",
+   "inicio": 1.9,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Sylbaris",
+   "inicio": 2.42,
+   "dur": 0.64
+  },
+  {
+   "palabra": "tries",
+   "inicio": 3.06,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "escape.",
+   "inicio": 3.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "As",
+   "inicio": 4.495,
+   "dur": 0.22
+  },
+  {
+   "palabra": "punishment,",
+   "inicio": 4.715,
+   "dur": 0.56
+  },
+  {
+   "palabra": "he's",
+   "inicio": 5.715,
+   "dur": 0.26
+  },
+  {
+   "palabra": "locked",
+   "inicio": 5.975,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.215,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.435,
+   "dur": 0.1
+  },
+  {
+   "palabra": "stone",
+   "inicio": 6.535,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cell,",
+   "inicio": 6.755,
+   "dur": 0.44
+  },
+  {
+   "palabra": "with",
+   "inicio": 7.575,
+   "dur": 0.12
+  },
+  {
+   "palabra": "no",
+   "inicio": 7.695,
+   "dur": 0.26
+  },
+  {
+   "palabra": "windows.",
+   "inicio": 7.955,
+   "dur": 0.4
+  },
+  {
+   "palabra": "At",
+   "inicio": 9.231,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seven",
+   "inicio": 9.411,
+   "dur": 0.34
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 9.751,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two",
+   "inicio": 10.071,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.271,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.391,
+   "dur": 0.06
+  },
+  {
+   "palabra": "morning,",
+   "inicio": 10.451,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.071,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mountain",
+   "inicio": 11.171,
+   "dur": 0.46
+  },
+  {
+   "palabra": "explodes.",
+   "inicio": 11.631,
+   "dur": 0.7
+  },
+  {
+   "palabra": "A",
+   "inicio": 13.512,
+   "dur": 0.12
+  },
+  {
+   "palabra": "black,",
+   "inicio": 13.632,
+   "dur": 0.36
+  },
+  {
+   "palabra": "burning",
+   "inicio": 14.152,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cloud",
+   "inicio": 14.452,
+   "dur": 0.42
+  },
+  {
+   "palabra": "rolls",
+   "inicio": 14.872,
+   "dur": 0.36
+  },
+  {
+   "palabra": "down.",
+   "inicio": 15.232,
+   "dur": 0.38
+  },
+  {
+   "palabra": "In",
+   "inicio": 16.331,
+   "dur": 0.18
+  },
+  {
+   "palabra": "less",
+   "inicio": 16.511,
+   "dur": 0.2
+  },
+  {
+   "palabra": "than",
+   "inicio": 16.711,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.931,
+   "dur": 0.08
+  },
+  {
+   "palabra": "minute,",
+   "inicio": 17.011,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.411,
+   "dur": 0.08
+  },
+  {
+   "palabra": "city",
+   "inicio": 17.491,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 17.731,
+   "dur": 0.2
+  },
+  {
+   "palabra": "gone.",
+   "inicio": 17.931,
+   "dur": 0.22
+  }
+ ]
+}
