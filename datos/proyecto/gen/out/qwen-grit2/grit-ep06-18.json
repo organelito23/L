@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A Mach three breakup isn't a crash you survive by being tough. Two men were on that plane. One came home. Bill Weaver didn't survive because he was stronger. He survived because his suit and his parachute did exactly what they were built to do. This video is dedicated to Jim Zwayer. I'm Grit. I'm not indestructible.",
+ "lineas": [
+  {
+   "texto": "A Mach three breakup isn't a crash you survive by being tough.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.665
+  },
+  {
+   "texto": "Two men were on that plane.",
+   "parrafo": 0,
+   "t0": 4.115,
+   "dur": 1.593
+  },
+  {
+   "texto": "One came home.",
+   "parrafo": 0,
+   "t0": 6.158,
+   "dur": 0.961
+  },
+  {
+   "texto": "Bill Weaver didn't survive because he was stronger.",
+   "parrafo": 0,
+   "t0": 7.569,
+   "dur": 2.749
+  },
+  {
+   "texto": "He survived because his suit and his parachute did exactly what they were built to do.",
+   "parrafo": 0,
+   "t0": 10.768,
+   "dur": 4.35
+  },
+  {
+   "texto": "This video is dedicated to Jim Zwayer.",
+   "parrafo": 0,
+   "t0": 15.569,
+   "dur": 2.49
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 18.509,
+   "dur": 0.631
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 1,
+   "t0": 19.59,
+   "dur": 1.383
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Mach",
+   "inicio": 0.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "three",
+   "inicio": 0.44,
+   "dur": 0.32
+  },
+  {
+   "palabra": "breakup",
+   "inicio": 0.76,
+   "dur": 0.44
+  },
+  {
+   "palabra": "isn't",
+   "inicio": 1.2,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.66,
+   "dur": 0.06
+  },
+  {
+   "palabra": "crash",
+   "inicio": 1.68,
+   "dur": 0.3
+  },
+  {
+   "palabra": "you",
+   "inicio": 1.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "survive",
+   "inicio": 2.22,
+   "dur": 0.3
+  },
+  {
+   "palabra": "by",
+   "inicio": 2.52,
+   "dur": 0.38
+  },
+  {
+   "palabra": "being",
+   "inicio": 2.9,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tough.",
+   "inicio": 3.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Two",
+   "inicio": 4.115,
+   "dur": 0.2
+  },
+  {
+   "palabra": "men",
+   "inicio": 4.315,
+   "dur": 0.26
+  },
+  {
+   "palabra": "were",
+   "inicio": 4.575,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.775,
+   "dur": 0.16
+  },
+  {
+   "palabra": "that",
+   "inicio": 4.935,
+   "dur": 0.16
+  },
+  {
+   "palabra": "plane.",
+   "inicio": 5.095,
+   "dur": 0.32
+  },
+  {
+   "palabra": "One",
+   "inicio": 6.158,
+   "dur": 0.2
+  },
+  {
+   "palabra": "came",
+   "inicio": 6.358,
+   "dur": 0.22
+  },
+  {
+   "palabra": "home.",
+   "inicio": 6.578,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Bill",
+   "inicio": 7.569,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Weaver",
+   "inicio": 7.769,
+   "dur": 0.34
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 8.109,
+   "dur": 0.32
+  },
+  {
+   "palabra": "survive",
+   "inicio": 8.429,
+   "dur": 0.36
+  },
+  {
+   "palabra": "because",
+   "inicio": 8.789,
+   "dur": 0.42
+  },
+  {
+   "palabra": "he",
+   "inicio": 9.209,
+   "dur": 0.22
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.429,
+   "dur": 0.14
+  },
+  {
+   "palabra": "stronger.",
+   "inicio": 9.569,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 10.768,
+   "dur": 0.14
+  },
+  {
+   "palabra": "survived",
+   "inicio": 10.908,
+   "dur": 0.42
+  },
+  {
+   "palabra": "because",
+   "inicio": 11.328,
+   "dur": 0.46
+  },
+  {
+   "palabra": "his",
+   "inicio": 11.788,
+   "dur": 0.2
+  },
+  {
+   "palabra": "suit",
+   "inicio": 11.988,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.248,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 12.408,
+   "dur": 0.1
+  },
+  {
+   "palabra": "parachute",
+   "inicio": 12.508,
+   "dur": 0.46
+  },
+  {
+   "palabra": "did",
+   "inicio": 12.968,
+   "dur": 0.26
+  },
+  {
+   "palabra": "exactly",
+   "inicio": 13.228,
+   "dur": 0.58
+  },
+  {
+   "palabra": "what",
+   "inicio": 13.808,
+   "dur": 0.36
+  },
+  {
+   "palabra": "they",
+   "inicio": 14.168,
+   "dur": 0.12
+  },
+  {
+   "palabra": "were",
+   "inicio": 14.288,
+   "dur": 0.12
+  },
+  {
+   "palabra": "built",
+   "inicio": 14.408,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.588,
+   "dur": 0.18
+  },
+  {
+   "palabra": "do.",
+   "inicio": 14.768,
+   "dur": 0.16
+  },
+  {
+   "palabra": "This",
+   "inicio": 15.568,
+   "dur": 0.22
+  },
+  {
+   "palabra": "video",
+   "inicio": 15.788,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.148,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dedicated",
+   "inicio": 16.369,
+   "dur": 0.38
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.748,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Jim",
+   "inicio": 17.088,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Zwayer.",
+   "inicio": 17.368,
+   "dur": 0.54
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 18.509,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 18.749,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 19.59,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not",
+   "inicio": 19.81,
+   "dur": 0.2
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 20.01,
+   "dur": 0.8
+  }
+ ]
+}
