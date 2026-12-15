@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And next to you, me. A tardigrade. Half a millimeter long. Let's see who does better. First, the pilot. Tim Lancaster was forty two years old, and he'd been flying for more than eleven thousand hours. On the tenth of June, nineteen ninety, he was the captain of British Airways flight fifty three ninety, from Birmingham to Malaga. Eighty seven people were on board.",
+ "lineas": [
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.057
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 2.507,
+   "dur": 1.035
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 3.992,
+   "dur": 1.514
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 5.956,
+   "dur": 1.524
+  },
+  {
+   "texto": "First, the pilot.",
+   "parrafo": 1,
+   "t0": 7.93,
+   "dur": 1.325
+  },
+  {
+   "texto": "Tim Lancaster was forty two years old, and he'd been flying for more than eleven thousand hours.",
+   "parrafo": 1,
+   "t0": 9.706,
+   "dur": 5.278
+  },
+  {
+   "texto": "On the tenth of June, nineteen ninety, he was the captain of British Airways flight fifty three ninety, from Birmingham to Malaga.",
+   "parrafo": 1,
+   "t0": 15.434,
+   "dur": 6.907
+  },
+  {
+   "texto": "Eighty seven people were on board.",
+   "parrafo": 1,
+   "t0": 22.79,
+   "dur": 2.119
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.16,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.68,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me.",
+   "inicio": 1.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.507,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.667,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Half",
+   "inicio": 3.992,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.272,
+   "dur": 0.2
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 4.472,
+   "dur": 0.34
+  },
+  {
+   "palabra": "long.",
+   "inicio": 4.812,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 5.956,
+   "dur": 0.38
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.336,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.496,
+   "dur": 0.16
+  },
+  {
+   "palabra": "does",
+   "inicio": 6.656,
+   "dur": 0.24
+  },
+  {
+   "palabra": "better.",
+   "inicio": 6.896,
+   "dur": 0.3
+  },
+  {
+   "palabra": "First,",
+   "inicio": 7.93,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.53,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pilot.",
+   "inicio": 8.67,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Tim",
+   "inicio": 9.706,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Lancaster",
+   "inicio": 9.966,
+   "dur": 0.7
+  },
+  {
+   "palabra": "was",
+   "inicio": 10.666,
+   "dur": 0.26
+  },
+  {
+   "palabra": "forty",
+   "inicio": 10.926,
+   "dur": 0.38
+  },
+  {
+   "palabra": "two",
+   "inicio": 11.306,
+   "dur": 0.3
+  },
+  {
+   "palabra": "years",
+   "inicio": 11.606,
+   "dur": 0.26
+  },
+  {
+   "palabra": "old,",
+   "inicio": 11.866,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.226,
+   "dur": 0.1
+  },
+  {
+   "palabra": "he'd",
+   "inicio": 12.326,
+   "dur": 0.18
+  },
+  {
+   "palabra": "been",
+   "inicio": 12.506,
+   "dur": 0.12
+  },
+  {
+   "palabra": "flying",
+   "inicio": 12.626,
+   "dur": 0.3
+  },
+  {
+   "palabra": "for",
+   "inicio": 12.926,
+   "dur": 0.24
+  },
+  {
+   "palabra": "more",
+   "inicio": 13.166,
+   "dur": 0.16
+  },
+  {
+   "palabra": "than",
+   "inicio": 13.326,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eleven",
+   "inicio": 13.526,
+   "dur": 0.28
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 13.806,
+   "dur": 0.42
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 14.226,
+   "dur": 0.4
+  },
+  {
+   "palabra": "On",
+   "inicio": 15.434,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.614,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tenth",
+   "inicio": 15.734,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.934,
+   "dur": 0.22
+  },
+  {
+   "palabra": "June,",
+   "inicio": 16.154,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 16.654,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ninety,",
+   "inicio": 16.754,
+   "dur": 0.44
+  },
+  {
+   "palabra": "he",
+   "inicio": 17.634,
+   "dur": 0.1
+  },
+  {
+   "palabra": "was",
+   "inicio": 17.734,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.874,
+   "dur": 0.14
+  },
+  {
+   "palabra": "captain",
+   "inicio": 18.014,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 18.314,
+   "dur": 0.22
+  },
+  {
+   "palabra": "British",
+   "inicio": 18.534,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Airways",
+   "inicio": 18.774,
+   "dur": 0.52
+  },
+  {
+   "palabra": "flight",
+   "inicio": 19.294,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 19.534,
+   "dur": 0.36
+  },
+  {
+   "palabra": "three",
+   "inicio": 19.894,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ninety,",
+   "inicio": 20.154,
+   "dur": 0.36
+  },
+  {
+   "palabra": "from",
+   "inicio": 20.694,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Birmingham",
+   "inicio": 20.834,
+   "dur": 0.42
+  },
+  {
+   "palabra": "to",
+   "inicio": 21.254,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Malaga.",
+   "inicio": 21.674,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Eighty",
+   "inicio": 22.79,
+   "dur": 0.32
+  },
+  {
+   "palabra": "seven",
+   "inicio": 23.11,
+   "dur": 0.36
+  },
+  {
+   "palabra": "people",
+   "inicio": 23.47,
+   "dur": 0.4
+  },
+  {
+   "palabra": "were",
+   "inicio": 23.87,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 24.09,
+   "dur": 0.18
+  },
+  {
+   "palabra": "board.",
+   "inicio": 24.27,
+   "dur": 0.32
+  }
+ ]
+}
