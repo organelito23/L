@@ -1,0 +1,312 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "June, twenty twenty one. Cape Cod, in the United States. A diver named Michael Packard is looking for lobsters on the sea floor, about fourteen meters down. Out of nowhere, something hits him like a truck. Everything goes black. He's not in the water anymore. He's inside a whale's mouth. Hi.",
+ "lineas": [
+  {
+   "texto": "June, twenty twenty one.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.581
+  },
+  {
+   "texto": "Cape Cod, in the United States.",
+   "parrafo": 0,
+   "t0": 2.031,
+   "dur": 2.126
+  },
+  {
+   "texto": "A diver named Michael Packard is looking for lobsters on the sea floor, about fourteen meters down.",
+   "parrafo": 0,
+   "t0": 4.608,
+   "dur": 5.914
+  },
+  {
+   "texto": "Out of nowhere, something hits him like a truck.",
+   "parrafo": 0,
+   "t0": 10.972,
+   "dur": 2.299
+  },
+  {
+   "texto": "Everything goes black.",
+   "parrafo": 0,
+   "t0": 13.721,
+   "dur": 1.577
+  },
+  {
+   "texto": "He's not in the water anymore.",
+   "parrafo": 0,
+   "t0": 15.748,
+   "dur": 1.702
+  },
+  {
+   "texto": "He's inside a whale's mouth.",
+   "parrafo": 0,
+   "t0": 17.901,
+   "dur": 1.615
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 19.965,
+   "dur": 0.576
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "June,",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 0.28,
+   "dur": 0.4
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 0.68,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one.",
+   "inicio": 0.88,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Cape",
+   "inicio": 2.031,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Cod,",
+   "inicio": 2.291,
+   "dur": 0.52
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.911,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.971,
+   "dur": 0.1
+  },
+  {
+   "palabra": "United",
+   "inicio": 3.071,
+   "dur": 0.28
+  },
+  {
+   "palabra": "States.",
+   "inicio": 3.351,
+   "dur": 0.42
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.608,
+   "dur": 0.14
+  },
+  {
+   "palabra": "diver",
+   "inicio": 4.748,
+   "dur": 0.4
+  },
+  {
+   "palabra": "named",
+   "inicio": 5.148,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Michael",
+   "inicio": 5.468,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Packard",
+   "inicio": 5.888,
+   "dur": 0.56
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.448,
+   "dur": 0.1
+  },
+  {
+   "palabra": "looking",
+   "inicio": 6.548,
+   "dur": 0.2
+  },
+  {
+   "palabra": "for",
+   "inicio": 6.748,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lobsters",
+   "inicio": 6.968,
+   "dur": 0.56
+  },
+  {
+   "palabra": "on",
+   "inicio": 7.528,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.648,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sea",
+   "inicio": 7.768,
+   "dur": 0.2
+  },
+  {
+   "palabra": "floor,",
+   "inicio": 7.968,
+   "dur": 0.34
+  },
+  {
+   "palabra": "about",
+   "inicio": 8.648,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fourteen",
+   "inicio": 8.868,
+   "dur": 0.52
+  },
+  {
+   "palabra": "meters",
+   "inicio": 9.388,
+   "dur": 0.38
+  },
+  {
+   "palabra": "down.",
+   "inicio": 9.768,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Out",
+   "inicio": 10.972,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.152,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nowhere,",
+   "inicio": 11.332,
+   "dur": 0.32
+  },
+  {
+   "palabra": "something",
+   "inicio": 11.812,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hits",
+   "inicio": 12.032,
+   "dur": 0.32
+  },
+  {
+   "palabra": "him",
+   "inicio": 12.352,
+   "dur": 0.18
+  },
+  {
+   "palabra": "like",
+   "inicio": 12.532,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.672,
+   "dur": 0.1
+  },
+  {
+   "palabra": "truck.",
+   "inicio": 12.772,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Everything",
+   "inicio": 13.721,
+   "dur": 0.46
+  },
+  {
+   "palabra": "goes",
+   "inicio": 14.181,
+   "dur": 0.38
+  },
+  {
+   "palabra": "black.",
+   "inicio": 14.561,
+   "dur": 0.4
+  },
+  {
+   "palabra": "He's",
+   "inicio": 15.748,
+   "dur": 0.2
+  },
+  {
+   "palabra": "not",
+   "inicio": 15.948,
+   "dur": 0.16
+  },
+  {
+   "palabra": "in",
+   "inicio": 16.108,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.268,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water",
+   "inicio": 16.368,
+   "dur": 0.26
+  },
+  {
+   "palabra": "anymore.",
+   "inicio": 16.628,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He's",
+   "inicio": 17.901,
+   "dur": 0.22
+  },
+  {
+   "palabra": "inside",
+   "inicio": 18.121,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.481,
+   "dur": 0.16
+  },
+  {
+   "palabra": "whale's",
+   "inicio": 18.641,
+   "dur": 0.44
+  },
+  {
+   "palabra": "mouth.",
+   "inicio": 19.081,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 19.965,
+   "dur": 0.3
+  }
+ ]
+}
