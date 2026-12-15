@@ -1,0 +1,219 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "That life jacket is what brought him back up to the surface. If you're ever on fast water, wear a life jacket, and stay far back from the edge. I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "That life jacket is what brought him back up to the surface.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.333
+  },
+  {
+   "texto": "If you're ever on fast water, wear a life jacket, and stay far back from the edge.",
+   "parrafo": 0,
+   "t0": 3.783,
+   "dur": 5.37
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 9.603,
+   "dur": 0.619
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 1,
+   "t0": 10.672,
+   "dur": 1.58
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 1,
+   "t0": 12.702,
+   "dur": 1.081
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "That",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "life",
+   "inicio": 0.2,
+   "dur": 0.36
+  },
+  {
+   "palabra": "jacket",
+   "inicio": 0.56,
+   "dur": 0.46
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.02,
+   "dur": 0.3
+  },
+  {
+   "palabra": "what",
+   "inicio": 1.32,
+   "dur": 0.16
+  },
+  {
+   "palabra": "brought",
+   "inicio": 1.48,
+   "dur": 0.24
+  },
+  {
+   "palabra": "him",
+   "inicio": 1.72,
+   "dur": 0.18
+  },
+  {
+   "palabra": "back",
+   "inicio": 1.9,
+   "dur": 0.2
+  },
+  {
+   "palabra": "up",
+   "inicio": 2.1,
+   "dur": 0.16
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.44,
+   "dur": 0.12
+  },
+  {
+   "palabra": "surface.",
+   "inicio": 2.56,
+   "dur": 0.34
+  },
+  {
+   "palabra": "If",
+   "inicio": 3.783,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you're",
+   "inicio": 3.943,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ever",
+   "inicio": 4.183,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.483,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fast",
+   "inicio": 4.803,
+   "dur": 0.44
+  },
+  {
+   "palabra": "water,",
+   "inicio": 5.243,
+   "dur": 0.42
+  },
+  {
+   "palabra": "wear",
+   "inicio": 6.043,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.183,
+   "dur": 0.2
+  },
+  {
+   "palabra": "life",
+   "inicio": 6.383,
+   "dur": 0.24
+  },
+  {
+   "palabra": "jacket,",
+   "inicio": 6.623,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.283,
+   "dur": 0.08
+  },
+  {
+   "palabra": "stay",
+   "inicio": 7.363,
+   "dur": 0.28
+  },
+  {
+   "palabra": "far",
+   "inicio": 7.643,
+   "dur": 0.38
+  },
+  {
+   "palabra": "back",
+   "inicio": 8.023,
+   "dur": 0.22
+  },
+  {
+   "palabra": "from",
+   "inicio": 8.243,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.463,
+   "dur": 0.14
+  },
+  {
+   "palabra": "edge.",
+   "inicio": 8.603,
+   "dur": 0.22
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 9.603,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 9.803,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 10.672,
+   "dur": 0.24
+  },
+  {
+   "palabra": "not",
+   "inicio": 10.912,
+   "dur": 0.16
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 11.072,
+   "dur": 0.78
+  },
+  {
+   "palabra": "Just",
+   "inicio": 12.702,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 12.942,
+   "dur": 0.4
+  }
+ ]
+}
