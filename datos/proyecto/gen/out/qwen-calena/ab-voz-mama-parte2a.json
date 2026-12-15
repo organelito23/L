@@ -1,0 +1,327 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Pensé: el mensaje tiene que ser una broma. Abrí. Afuera no había nadie. Solo silencio y niebla. Cerré, y me di la vuelta. Mi mamá estaba sentada en el sofá. Sonriendo. Hijo, qué bueno que me abriste. Y el celular vibró otra vez. Un mensaje de mi mamá: ya casi llegamos. ¿Con quién estás hablando? FIN. Seguime para la próxima historia.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.5,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Pensé:",
+   "inicio": 1.323,
+   "dur": 0.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.083,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mensaje",
+   "inicio": 2.203,
+   "dur": 0.42
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 2.623,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.823,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ser",
+   "inicio": 2.943,
+   "dur": 0.2
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.143,
+   "dur": 0.16
+  },
+  {
+   "palabra": "broma.",
+   "inicio": 3.303,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Abrí.",
+   "inicio": 4.18,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Afuera",
+   "inicio": 5.076,
+   "dur": 0.42
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.496,
+   "dur": 0.14
+  },
+  {
+   "palabra": "había",
+   "inicio": 5.636,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 5.856,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 6.894,
+   "dur": 0.36
+  },
+  {
+   "palabra": "silencio",
+   "inicio": 7.254,
+   "dur": 0.68
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.934,
+   "dur": 0.2
+  },
+  {
+   "palabra": "niebla.",
+   "inicio": 8.134,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Cerré,",
+   "inicio": 9.08,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.02,
+   "dur": 0.06
+  },
+  {
+   "palabra": "me",
+   "inicio": 10.04,
+   "dur": 0.12
+  },
+  {
+   "palabra": "di",
+   "inicio": 10.16,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.26,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vuelta.",
+   "inicio": 10.36,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Mi",
+   "inicio": 11.216,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mamá",
+   "inicio": 11.376,
+   "dur": 0.3
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 11.676,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sentada",
+   "inicio": 11.896,
+   "dur": 0.5
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.396,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.576,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sofá.",
+   "inicio": 12.676,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Sonriendo.",
+   "inicio": 13.566,
+   "dur": 0.74
+  },
+  {
+   "palabra": "Hijo,",
+   "inicio": 14.976,
+   "dur": 0.38
+  },
+  {
+   "palabra": "qué",
+   "inicio": 15.736,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bueno",
+   "inicio": 15.856,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.076,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me",
+   "inicio": 16.236,
+   "dur": 0.1
+  },
+  {
+   "palabra": "abriste.",
+   "inicio": 16.336,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Y",
+   "inicio": 17.264,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.424,
+   "dur": 0.1
+  },
+  {
+   "palabra": "celular",
+   "inicio": 17.524,
+   "dur": 0.36
+  },
+  {
+   "palabra": "vibró",
+   "inicio": 17.884,
+   "dur": 0.42
+  },
+  {
+   "palabra": "otra",
+   "inicio": 18.304,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vez.",
+   "inicio": 18.484,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Un",
+   "inicio": 19.362,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mensaje",
+   "inicio": 19.522,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.982,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mi",
+   "inicio": 20.122,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mamá:",
+   "inicio": 20.262,
+   "dur": 0.7
+  },
+  {
+   "palabra": "ya",
+   "inicio": 20.962,
+   "dur": 0.32
+  },
+  {
+   "palabra": "casi",
+   "inicio": 21.282,
+   "dur": 0.28
+  },
+  {
+   "palabra": "llegamos.",
+   "inicio": 21.562,
+   "dur": 0.5
+  },
+  {
+   "palabra": "¿Con",
+   "inicio": 22.722,
+   "dur": 0.16
+  },
+  {
+   "palabra": "quién",
+   "inicio": 22.882,
+   "dur": 0.16
+  },
+  {
+   "palabra": "estás",
+   "inicio": 23.042,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hablando?",
+   "inicio": 23.262,
+   "dur": 0.28
+  },
+  {
+   "palabra": "FIN.",
+   "inicio": 24.346,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Seguime",
+   "inicio": 25.33,
+   "dur": 0.42
+  },
+  {
+   "palabra": "para",
+   "inicio": 25.75,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.93,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 26.05,
+   "dur": 0.26
+  },
+  {
+   "palabra": "historia.",
+   "inicio": 26.31,
+   "dur": 0.34
+  }
+ ]
+}
