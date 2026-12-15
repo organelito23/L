@@ -1,0 +1,108 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Nobody is dead until they're warm and dead. I'm Grit. I'm not indestructible. Just nearly.",
+ "lineas": [
+  {
+   "texto": "Nobody is dead until they're warm and dead.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.258
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 1,
+   "t0": 2.708,
+   "dur": 0.631
+  },
+  {
+   "texto": "I'm not indestructible.",
+   "parrafo": 1,
+   "t0": 3.789,
+   "dur": 1.383
+  },
+  {
+   "texto": "Just nearly.",
+   "parrafo": 1,
+   "t0": 5.622,
+   "dur": 0.875
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Nobody",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.36,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dead",
+   "inicio": 0.64,
+   "dur": 0.22
+  },
+  {
+   "palabra": "until",
+   "inicio": 0.86,
+   "dur": 0.26
+  },
+  {
+   "palabra": "they're",
+   "inicio": 1.12,
+   "dur": 0.24
+  },
+  {
+   "palabra": "warm",
+   "inicio": 1.36,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.68,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dead.",
+   "inicio": 1.84,
+   "dur": 0.22
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 2.708,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 2.948,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 3.789,
+   "dur": 0.22
+  },
+  {
+   "palabra": "not",
+   "inicio": 4.009,
+   "dur": 0.2
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 4.209,
+   "dur": 0.8
+  },
+  {
+   "palabra": "Just",
+   "inicio": 5.622,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nearly.",
+   "inicio": 5.862,
+   "dur": 0.3
+  }
+ ]
+}
