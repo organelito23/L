@@ -1,0 +1,357 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "First, the man. His name is John Aldridge. He was forty five, a lobster fisherman from Montauk, New York. He and his best friend Anthony Sosinski had known each other since second grade. Together, they ran a boat called the Anna Mary. That night, Anthony was taking a nap below deck. John was getting the boat ready, alone. Stage one.",
+ "lineas": [
+  {
+   "texto": "First, the man.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.015
+  },
+  {
+   "texto": "His name is John Aldridge.",
+   "parrafo": 0,
+   "t0": 1.465,
+   "dur": 1.67
+  },
+  {
+   "texto": "He was forty five, a lobster fisherman from Montauk, New York.",
+   "parrafo": 0,
+   "t0": 3.585,
+   "dur": 3.757
+  },
+  {
+   "texto": "He and his best friend Anthony Sosinski had known each other since second grade.",
+   "parrafo": 0,
+   "t0": 7.792,
+   "dur": 4.086
+  },
+  {
+   "texto": "Together, they ran a boat called the Anna Mary.",
+   "parrafo": 0,
+   "t0": 12.328,
+   "dur": 3.021
+  },
+  {
+   "texto": "That night, Anthony was taking a nap below deck.",
+   "parrafo": 0,
+   "t0": 15.799,
+   "dur": 2.697
+  },
+  {
+   "texto": "John was getting the boat ready, alone.",
+   "parrafo": 0,
+   "t0": 18.945,
+   "dur": 2.364
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 21.759,
+   "dur": 0.89
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "First,",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.48,
+   "dur": 0.08
+  },
+  {
+   "palabra": "man.",
+   "inicio": 0.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "His",
+   "inicio": 1.465,
+   "dur": 0.16
+  },
+  {
+   "palabra": "name",
+   "inicio": 1.625,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.865,
+   "dur": 0.2
+  },
+  {
+   "palabra": "John",
+   "inicio": 2.065,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Aldridge.",
+   "inicio": 2.325,
+   "dur": 0.52
+  },
+  {
+   "palabra": "He",
+   "inicio": 3.585,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.725,
+   "dur": 0.14
+  },
+  {
+   "palabra": "forty",
+   "inicio": 3.865,
+   "dur": 0.24
+  },
+  {
+   "palabra": "five,",
+   "inicio": 4.105,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.845,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lobster",
+   "inicio": 4.945,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fisherman",
+   "inicio": 5.245,
+   "dur": 0.5
+  },
+  {
+   "palabra": "from",
+   "inicio": 5.745,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Montauk,",
+   "inicio": 6.065,
+   "dur": 0.62
+  },
+  {
+   "palabra": "New",
+   "inicio": 6.685,
+   "dur": 0.16
+  },
+  {
+   "palabra": "York.",
+   "inicio": 6.845,
+   "dur": 0.24
+  },
+  {
+   "palabra": "He",
+   "inicio": 7.792,
+   "dur": 0.2
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.992,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 8.152,
+   "dur": 0.14
+  },
+  {
+   "palabra": "best",
+   "inicio": 8.292,
+   "dur": 0.2
+  },
+  {
+   "palabra": "friend",
+   "inicio": 8.492,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Anthony",
+   "inicio": 8.812,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Sosinski",
+   "inicio": 9.172,
+   "dur": 0.64
+  },
+  {
+   "palabra": "had",
+   "inicio": 9.812,
+   "dur": 0.24
+  },
+  {
+   "palabra": "known",
+   "inicio": 10.052,
+   "dur": 0.18
+  },
+  {
+   "palabra": "each",
+   "inicio": 10.232,
+   "dur": 0.22
+  },
+  {
+   "palabra": "other",
+   "inicio": 10.452,
+   "dur": 0.2
+  },
+  {
+   "palabra": "since",
+   "inicio": 10.652,
+   "dur": 0.26
+  },
+  {
+   "palabra": "second",
+   "inicio": 10.912,
+   "dur": 0.4
+  },
+  {
+   "palabra": "grade.",
+   "inicio": 11.312,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Together,",
+   "inicio": 12.328,
+   "dur": 0.36
+  },
+  {
+   "palabra": "they",
+   "inicio": 12.948,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ran",
+   "inicio": 13.068,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.308,
+   "dur": 0.14
+  },
+  {
+   "palabra": "boat",
+   "inicio": 13.448,
+   "dur": 0.2
+  },
+  {
+   "palabra": "called",
+   "inicio": 13.648,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.908,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Anna",
+   "inicio": 14.108,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Mary.",
+   "inicio": 14.428,
+   "dur": 0.42
+  },
+  {
+   "palabra": "That",
+   "inicio": 15.799,
+   "dur": 0.2
+  },
+  {
+   "palabra": "night,",
+   "inicio": 15.999,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Anthony",
+   "inicio": 16.379,
+   "dur": 0.26
+  },
+  {
+   "palabra": "was",
+   "inicio": 16.639,
+   "dur": 0.24
+  },
+  {
+   "palabra": "taking",
+   "inicio": 16.879,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.139,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nap",
+   "inicio": 17.379,
+   "dur": 0.24
+  },
+  {
+   "palabra": "below",
+   "inicio": 17.619,
+   "dur": 0.26
+  },
+  {
+   "palabra": "deck.",
+   "inicio": 17.879,
+   "dur": 0.32
+  },
+  {
+   "palabra": "John",
+   "inicio": 18.945,
+   "dur": 0.22
+  },
+  {
+   "palabra": "was",
+   "inicio": 19.165,
+   "dur": 0.22
+  },
+  {
+   "palabra": "getting",
+   "inicio": 19.385,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.585,
+   "dur": 0.18
+  },
+  {
+   "palabra": "boat",
+   "inicio": 19.765,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ready,",
+   "inicio": 19.965,
+   "dur": 0.3
+  },
+  {
+   "palabra": "alone.",
+   "inicio": 20.565,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 21.759,
+   "dur": 0.34
+  },
+  {
+   "palabra": "one.",
+   "inicio": 22.099,
+   "dur": 0.32
+  }
+ ]
+}
