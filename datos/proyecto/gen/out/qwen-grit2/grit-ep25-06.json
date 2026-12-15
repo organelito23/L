@@ -1,0 +1,447 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It drifts into the rapids above the falls, where the water runs at around sixty kilometers an hour. A wave flips the boat over. All three of them are thrown into the water. Roger later said the water threw him against the rocks. Rapids like these are some of the most dangerous water in the world. You can't swim against them. You can barely keep your head up. And every rock is something to hit at full speed.",
+ "lineas": [
+  {
+   "texto": "It drifts into the rapids above the falls, where the water runs at around sixty kilometers an hour.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.918
+  },
+  {
+   "texto": "A wave flips the boat over.",
+   "parrafo": 0,
+   "t0": 5.368,
+   "dur": 1.498
+  },
+  {
+   "texto": "All three of them are thrown into the water.",
+   "parrafo": 0,
+   "t0": 7.316,
+   "dur": 2.073
+  },
+  {
+   "texto": "Roger later said the water threw him against the rocks.",
+   "parrafo": 0,
+   "t0": 9.839,
+   "dur": 2.894
+  },
+  {
+   "texto": "Rapids like these are some of the most dangerous water in the world.",
+   "parrafo": 0,
+   "t0": 13.183,
+   "dur": 3.889
+  },
+  {
+   "texto": "You can't swim against them.",
+   "parrafo": 0,
+   "t0": 17.522,
+   "dur": 1.514
+  },
+  {
+   "texto": "You can barely keep your head up.",
+   "parrafo": 0,
+   "t0": 19.486,
+   "dur": 1.438
+  },
+  {
+   "texto": "And every rock is something to hit at full speed.",
+   "parrafo": 0,
+   "t0": 21.374,
+   "dur": 3.117
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "drifts",
+   "inicio": 0.14,
+   "dur": 0.42
+  },
+  {
+   "palabra": "into",
+   "inicio": 0.56,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.74,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rapids",
+   "inicio": 0.9,
+   "dur": 0.44
+  },
+  {
+   "palabra": "above",
+   "inicio": 1.34,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.58,
+   "dur": 0.22
+  },
+  {
+   "palabra": "falls,",
+   "inicio": 1.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "where",
+   "inicio": 2.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.3,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water",
+   "inicio": 2.4,
+   "dur": 0.28
+  },
+  {
+   "palabra": "runs",
+   "inicio": 2.68,
+   "dur": 0.36
+  },
+  {
+   "palabra": "at",
+   "inicio": 3.04,
+   "dur": 0.12
+  },
+  {
+   "palabra": "around",
+   "inicio": 3.16,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 3.34,
+   "dur": 0.42
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 3.76,
+   "dur": 0.48
+  },
+  {
+   "palabra": "an",
+   "inicio": 4.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 4.48,
+   "dur": 0.22
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.368,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wave",
+   "inicio": 5.508,
+   "dur": 0.26
+  },
+  {
+   "palabra": "flips",
+   "inicio": 5.768,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.008,
+   "dur": 0.22
+  },
+  {
+   "palabra": "boat",
+   "inicio": 6.228,
+   "dur": 0.16
+  },
+  {
+   "palabra": "over.",
+   "inicio": 6.388,
+   "dur": 0.24
+  },
+  {
+   "palabra": "All",
+   "inicio": 7.316,
+   "dur": 0.2
+  },
+  {
+   "palabra": "three",
+   "inicio": 7.516,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.776,
+   "dur": 0.16
+  },
+  {
+   "palabra": "them",
+   "inicio": 7.936,
+   "dur": 0.16
+  },
+  {
+   "palabra": "are",
+   "inicio": 8.096,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thrown",
+   "inicio": 8.236,
+   "dur": 0.26
+  },
+  {
+   "palabra": "into",
+   "inicio": 8.496,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.756,
+   "dur": 0.12
+  },
+  {
+   "palabra": "water.",
+   "inicio": 8.876,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Roger",
+   "inicio": 9.839,
+   "dur": 0.32
+  },
+  {
+   "palabra": "later",
+   "inicio": 10.159,
+   "dur": 0.32
+  },
+  {
+   "palabra": "said",
+   "inicio": 10.479,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.759,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water",
+   "inicio": 10.919,
+   "dur": 0.3
+  },
+  {
+   "palabra": "threw",
+   "inicio": 11.219,
+   "dur": 0.34
+  },
+  {
+   "palabra": "him",
+   "inicio": 11.559,
+   "dur": 0.18
+  },
+  {
+   "palabra": "against",
+   "inicio": 11.739,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.999,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rocks.",
+   "inicio": 12.199,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Rapids",
+   "inicio": 13.563,
+   "dur": 0.36
+  },
+  {
+   "palabra": "like",
+   "inicio": 13.923,
+   "dur": 0.18
+  },
+  {
+   "palabra": "these",
+   "inicio": 14.103,
+   "dur": 0.32
+  },
+  {
+   "palabra": "are",
+   "inicio": 14.423,
+   "dur": 0.22
+  },
+  {
+   "palabra": "some",
+   "inicio": 14.643,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.823,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.983,
+   "dur": 0.08
+  },
+  {
+   "palabra": "most",
+   "inicio": 15.063,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dangerous",
+   "inicio": 15.243,
+   "dur": 0.54
+  },
+  {
+   "palabra": "water",
+   "inicio": 15.783,
+   "dur": 0.48
+  },
+  {
+   "palabra": "in",
+   "inicio": 16.263,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.483,
+   "dur": 0.1
+  },
+  {
+   "palabra": "world.",
+   "inicio": 16.583,
+   "dur": 0.26
+  },
+  {
+   "palabra": "You",
+   "inicio": 17.522,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can't",
+   "inicio": 17.662,
+   "dur": 0.36
+  },
+  {
+   "palabra": "swim",
+   "inicio": 18.022,
+   "dur": 0.16
+  },
+  {
+   "palabra": "against",
+   "inicio": 18.182,
+   "dur": 0.3
+  },
+  {
+   "palabra": "them.",
+   "inicio": 18.482,
+   "dur": 0.3
+  },
+  {
+   "palabra": "You",
+   "inicio": 19.486,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can",
+   "inicio": 19.626,
+   "dur": 0.18
+  },
+  {
+   "palabra": "barely",
+   "inicio": 19.806,
+   "dur": 0.28
+  },
+  {
+   "palabra": "keep",
+   "inicio": 20.086,
+   "dur": 0.28
+  },
+  {
+   "palabra": "your",
+   "inicio": 20.366,
+   "dur": 0.16
+  },
+  {
+   "palabra": "head",
+   "inicio": 20.526,
+   "dur": 0.18
+  },
+  {
+   "palabra": "up.",
+   "inicio": 20.706,
+   "dur": 0.12
+  },
+  {
+   "palabra": "And",
+   "inicio": 21.374,
+   "dur": 0.16
+  },
+  {
+   "palabra": "every",
+   "inicio": 21.534,
+   "dur": 0.46
+  },
+  {
+   "palabra": "rock",
+   "inicio": 21.994,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 22.334,
+   "dur": 0.22
+  },
+  {
+   "palabra": "something",
+   "inicio": 22.554,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 22.854,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hit",
+   "inicio": 23.094,
+   "dur": 0.2
+  },
+  {
+   "palabra": "at",
+   "inicio": 23.294,
+   "dur": 0.22
+  },
+  {
+   "palabra": "full",
+   "inicio": 23.514,
+   "dur": 0.32
+  },
+  {
+   "palabra": "speed.",
+   "inicio": 23.834,
+   "dur": 0.36
+  }
+ ]
+}
