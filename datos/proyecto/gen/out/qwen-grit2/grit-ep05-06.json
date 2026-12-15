@@ -1,0 +1,287 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A storm was growing nearby. It pulled her in. Same enemy, fifty years apart. A giant thunderstorm cloud, called a cumulonimbus. These clouds can be taller than Mount Everest. Inside, it's basically a machine that throws air, water and ice around. Stage one. The thin air.",
+ "lineas": [
+  {
+   "texto": "A storm was growing nearby.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.808
+  },
+  {
+   "texto": "It pulled her in.",
+   "parrafo": 0,
+   "t0": 2.258,
+   "dur": 1.016
+  },
+  {
+   "texto": "Same enemy, fifty years apart.",
+   "parrafo": 0,
+   "t0": 3.724,
+   "dur": 2.101
+  },
+  {
+   "texto": "A giant thunderstorm cloud, called a cumulonimbus.",
+   "parrafo": 0,
+   "t0": 6.275,
+   "dur": 3.338
+  },
+  {
+   "texto": "These clouds can be taller than Mount Everest.",
+   "parrafo": 0,
+   "t0": 10.064,
+   "dur": 2.603
+  },
+  {
+   "texto": "Inside, it's basically a machine that throws air, water and ice around.",
+   "parrafo": 0,
+   "t0": 13.116,
+   "dur": 4.616
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 18.182,
+   "dur": 0.89
+  },
+  {
+   "texto": "The thin air.",
+   "parrafo": 1,
+   "t0": 19.522,
+   "dur": 1.093
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "storm",
+   "inicio": 0.12,
+   "dur": 0.36
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.48,
+   "dur": 0.22
+  },
+  {
+   "palabra": "growing",
+   "inicio": 0.7,
+   "dur": 0.32
+  },
+  {
+   "palabra": "nearby.",
+   "inicio": 1.02,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It",
+   "inicio": 2.258,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 2.398,
+   "dur": 0.26
+  },
+  {
+   "palabra": "her",
+   "inicio": 2.658,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in.",
+   "inicio": 2.878,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Same",
+   "inicio": 3.724,
+   "dur": 0.32
+  },
+  {
+   "palabra": "enemy,",
+   "inicio": 4.044,
+   "dur": 0.32
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 4.664,
+   "dur": 0.24
+  },
+  {
+   "palabra": "years",
+   "inicio": 4.904,
+   "dur": 0.32
+  },
+  {
+   "palabra": "apart.",
+   "inicio": 5.224,
+   "dur": 0.24
+  },
+  {
+   "palabra": "A",
+   "inicio": 6.275,
+   "dur": 0.1
+  },
+  {
+   "palabra": "giant",
+   "inicio": 6.375,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thunderstorm",
+   "inicio": 6.695,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cloud,",
+   "inicio": 7.035,
+   "dur": 0.72
+  },
+  {
+   "palabra": "called",
+   "inicio": 8.015,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.215,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cumulonimbus.",
+   "inicio": 8.375,
+   "dur": 1.04
+  },
+  {
+   "palabra": "These",
+   "inicio": 10.064,
+   "dur": 0.18
+  },
+  {
+   "palabra": "clouds",
+   "inicio": 10.244,
+   "dur": 0.4
+  },
+  {
+   "palabra": "can",
+   "inicio": 10.644,
+   "dur": 0.28
+  },
+  {
+   "palabra": "be",
+   "inicio": 10.924,
+   "dur": 0.14
+  },
+  {
+   "palabra": "taller",
+   "inicio": 11.064,
+   "dur": 0.32
+  },
+  {
+   "palabra": "than",
+   "inicio": 11.384,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Mount",
+   "inicio": 11.644,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Everest.",
+   "inicio": 11.824,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Inside,",
+   "inicio": 13.116,
+   "dur": 0.58
+  },
+  {
+   "palabra": "it's",
+   "inicio": 14.016,
+   "dur": 0.2
+  },
+  {
+   "palabra": "basically",
+   "inicio": 14.216,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.736,
+   "dur": 0.2
+  },
+  {
+   "palabra": "machine",
+   "inicio": 14.936,
+   "dur": 0.38
+  },
+  {
+   "palabra": "that",
+   "inicio": 15.316,
+   "dur": 0.22
+  },
+  {
+   "palabra": "throws",
+   "inicio": 15.536,
+   "dur": 0.28
+  },
+  {
+   "palabra": "air,",
+   "inicio": 15.816,
+   "dur": 0.38
+  },
+  {
+   "palabra": "water",
+   "inicio": 16.396,
+   "dur": 0.16
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.556,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ice",
+   "inicio": 16.776,
+   "dur": 0.3
+  },
+  {
+   "palabra": "around.",
+   "inicio": 17.076,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 18.182,
+   "dur": 0.34
+  },
+  {
+   "palabra": "one.",
+   "inicio": 18.522,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 19.522,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thin",
+   "inicio": 19.662,
+   "dur": 0.3
+  },
+  {
+   "palabra": "air.",
+   "inicio": 19.962,
+   "dur": 0.32
+  }
+ ]
+}
