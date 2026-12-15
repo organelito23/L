@@ -1,0 +1,312 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "August, nineteen forty five. A man is walking through a city in Japan, on his way to work. He's about three kilometers from the city center. Then the sky turns white. He survives. He goes home to his own city, three hundred kilometers away. Three days later, it happens again. Hi.",
+ "lineas": [
+  {
+   "texto": "August, nineteen forty five.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.13
+  },
+  {
+   "texto": "A man is walking through a city in Japan, on his way to work.",
+   "parrafo": 0,
+   "t0": 2.58,
+   "dur": 3.578
+  },
+  {
+   "texto": "He's about three kilometers from the city center.",
+   "parrafo": 0,
+   "t0": 6.608,
+   "dur": 2.515
+  },
+  {
+   "texto": "Then the sky turns white.",
+   "parrafo": 0,
+   "t0": 9.573,
+   "dur": 1.364
+  },
+  {
+   "texto": "He survives.",
+   "parrafo": 0,
+   "t0": 11.387,
+   "dur": 0.856
+  },
+  {
+   "texto": "He goes home to his own city, three hundred kilometers away.",
+   "parrafo": 0,
+   "t0": 12.693,
+   "dur": 3.826
+  },
+  {
+   "texto": "Three days later, it happens again.",
+   "parrafo": 0,
+   "t0": 16.969,
+   "dur": 2.183
+  },
+  {
+   "texto": "Hi.",
+   "parrafo": 1,
+   "t0": 19.602,
+   "dur": 0.608
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "August,",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.74,
+   "dur": 0.28
+  },
+  {
+   "palabra": "forty",
+   "inicio": 1.02,
+   "dur": 0.46
+  },
+  {
+   "palabra": "five.",
+   "inicio": 1.48,
+   "dur": 0.34
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "man",
+   "inicio": 2.74,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.04,
+   "dur": 0.22
+  },
+  {
+   "palabra": "walking",
+   "inicio": 3.26,
+   "dur": 0.32
+  },
+  {
+   "palabra": "through",
+   "inicio": 3.58,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.88,
+   "dur": 0.14
+  },
+  {
+   "palabra": "city",
+   "inicio": 4.02,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Japan,",
+   "inicio": 4.46,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.1,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 5.3,
+   "dur": 0.16
+  },
+  {
+   "palabra": "way",
+   "inicio": 5.46,
+   "dur": 0.16
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.62,
+   "dur": 0.12
+  },
+  {
+   "palabra": "work.",
+   "inicio": 5.74,
+   "dur": 0.18
+  },
+  {
+   "palabra": "He's",
+   "inicio": 6.608,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 6.868,
+   "dur": 0.16
+  },
+  {
+   "palabra": "three",
+   "inicio": 7.028,
+   "dur": 0.34
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 7.368,
+   "dur": 0.44
+  },
+  {
+   "palabra": "from",
+   "inicio": 7.808,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.188,
+   "dur": 0.12
+  },
+  {
+   "palabra": "city",
+   "inicio": 8.308,
+   "dur": 0.2
+  },
+  {
+   "palabra": "center.",
+   "inicio": 8.508,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Then",
+   "inicio": 9.573,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.713,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sky",
+   "inicio": 9.853,
+   "dur": 0.2
+  },
+  {
+   "palabra": "turns",
+   "inicio": 10.053,
+   "dur": 0.36
+  },
+  {
+   "palabra": "white.",
+   "inicio": 10.413,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.387,
+   "dur": 0.14
+  },
+  {
+   "palabra": "survives.",
+   "inicio": 11.527,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 12.693,
+   "dur": 0.14
+  },
+  {
+   "palabra": "goes",
+   "inicio": 12.833,
+   "dur": 0.22
+  },
+  {
+   "palabra": "home",
+   "inicio": 13.053,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.353,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 13.513,
+   "dur": 0.14
+  },
+  {
+   "palabra": "own",
+   "inicio": 13.653,
+   "dur": 0.24
+  },
+  {
+   "palabra": "city,",
+   "inicio": 13.893,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three",
+   "inicio": 14.593,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 14.893,
+   "dur": 0.42
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 15.313,
+   "dur": 0.52
+  },
+  {
+   "palabra": "away.",
+   "inicio": 15.833,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Three",
+   "inicio": 16.969,
+   "dur": 0.22
+  },
+  {
+   "palabra": "days",
+   "inicio": 17.189,
+   "dur": 0.26
+  },
+  {
+   "palabra": "later,",
+   "inicio": 17.449,
+   "dur": 0.36
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.949,
+   "dur": 0.08
+  },
+  {
+   "palabra": "happens",
+   "inicio": 18.029,
+   "dur": 0.36
+  },
+  {
+   "palabra": "again.",
+   "inicio": 18.389,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Hi.",
+   "inicio": 19.602,
+   "dur": 0.32
+  }
+ ]
+}
