@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It kept him falling feet first, instead of spinning. His main parachute was set to open by itself at about four and a half kilometers. As he reached up to clear his faceplate, he felt it open. He floated down over a ranch in New Mexico. Wide open, flat land. Good luck again. So, for you, the fall is green. The parachute did its job.",
+ "lineas": [
+  {
+   "texto": "It kept him falling feet first, instead of spinning.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.598
+  },
+  {
+   "texto": "His main parachute was set to open by itself at about four and a half kilometers.",
+   "parrafo": 0,
+   "t0": 3.048,
+   "dur": 4.48
+  },
+  {
+   "texto": "As he reached up to clear his faceplate, he felt it open.",
+   "parrafo": 0,
+   "t0": 7.977,
+   "dur": 3.219
+  },
+  {
+   "texto": "He floated down over a ranch in New Mexico.",
+   "parrafo": 0,
+   "t0": 11.646,
+   "dur": 2.722
+  },
+  {
+   "texto": "Wide open, flat land.",
+   "parrafo": 0,
+   "t0": 14.818,
+   "dur": 1.797
+  },
+  {
+   "texto": "Good luck again.",
+   "parrafo": 0,
+   "t0": 17.065,
+   "dur": 1.254
+  },
+  {
+   "texto": "So, for you, the fall is green.",
+   "parrafo": 0,
+   "t0": 18.769,
+   "dur": 2.377
+  },
+  {
+   "texto": "The parachute did its job.",
+   "parrafo": 0,
+   "t0": 21.596,
+   "dur": 1.647
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "kept",
+   "inicio": 0.14,
+   "dur": 0.24
+  },
+  {
+   "palabra": "him",
+   "inicio": 0.38,
+   "dur": 0.16
+  },
+  {
+   "palabra": "falling",
+   "inicio": 0.54,
+   "dur": 0.34
+  },
+  {
+   "palabra": "feet",
+   "inicio": 0.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "first,",
+   "inicio": 1.22,
+   "dur": 0.34
+  },
+  {
+   "palabra": "instead",
+   "inicio": 1.7,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.92,
+   "dur": 0.16
+  },
+  {
+   "palabra": "spinning.",
+   "inicio": 2.08,
+   "dur": 0.24
+  },
+  {
+   "palabra": "His",
+   "inicio": 3.048,
+   "dur": 0.18
+  },
+  {
+   "palabra": "main",
+   "inicio": 3.228,
+   "dur": 0.24
+  },
+  {
+   "palabra": "parachute",
+   "inicio": 3.468,
+   "dur": 0.44
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.908,
+   "dur": 0.3
+  },
+  {
+   "palabra": "set",
+   "inicio": 4.208,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.408,
+   "dur": 0.14
+  },
+  {
+   "palabra": "open",
+   "inicio": 4.548,
+   "dur": 0.26
+  },
+  {
+   "palabra": "by",
+   "inicio": 4.808,
+   "dur": 0.26
+  },
+  {
+   "palabra": "itself",
+   "inicio": 5.068,
+   "dur": 0.36
+  },
+  {
+   "palabra": "at",
+   "inicio": 5.428,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 5.708,
+   "dur": 0.2
+  },
+  {
+   "palabra": "four",
+   "inicio": 5.908,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.208,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.348,
+   "dur": 0.08
+  },
+  {
+   "palabra": "half",
+   "inicio": 6.428,
+   "dur": 0.18
+  },
+  {
+   "palabra": "kilometers.",
+   "inicio": 6.608,
+   "dur": 0.24
+  },
+  {
+   "palabra": "As",
+   "inicio": 7.977,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 8.197,
+   "dur": 0.16
+  },
+  {
+   "palabra": "reached",
+   "inicio": 8.357,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up",
+   "inicio": 8.657,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.857,
+   "dur": 0.12
+  },
+  {
+   "palabra": "clear",
+   "inicio": 8.977,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 9.217,
+   "dur": 0.22
+  },
+  {
+   "palabra": "faceplate,",
+   "inicio": 9.437,
+   "dur": 0.52
+  },
+  {
+   "palabra": "he",
+   "inicio": 10.117,
+   "dur": 0.06
+  },
+  {
+   "palabra": "felt",
+   "inicio": 10.177,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it",
+   "inicio": 10.457,
+   "dur": 0.16
+  },
+  {
+   "palabra": "open.",
+   "inicio": 10.617,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He",
+   "inicio": 11.646,
+   "dur": 0.16
+  },
+  {
+   "palabra": "floated",
+   "inicio": 11.806,
+   "dur": 0.4
+  },
+  {
+   "palabra": "down",
+   "inicio": 12.206,
+   "dur": 0.28
+  },
+  {
+   "palabra": "over",
+   "inicio": 12.486,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.786,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ranch",
+   "inicio": 12.986,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.226,
+   "dur": 0.28
+  },
+  {
+   "palabra": "New",
+   "inicio": 13.506,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Mexico.",
+   "inicio": 13.646,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Wide",
+   "inicio": 14.818,
+   "dur": 0.28
+  },
+  {
+   "palabra": "open,",
+   "inicio": 15.098,
+   "dur": 0.34
+  },
+  {
+   "palabra": "flat",
+   "inicio": 15.718,
+   "dur": 0.24
+  },
+  {
+   "palabra": "land.",
+   "inicio": 15.958,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Good",
+   "inicio": 17.065,
+   "dur": 0.2
+  },
+  {
+   "palabra": "luck",
+   "inicio": 17.265,
+   "dur": 0.2
+  },
+  {
+   "palabra": "again.",
+   "inicio": 17.465,
+   "dur": 0.46
+  },
+  {
+   "palabra": "So,",
+   "inicio": 18.769,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 19.109,
+   "dur": 0.1
+  },
+  {
+   "palabra": "you,",
+   "inicio": 19.209,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.829,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fall",
+   "inicio": 19.929,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.189,
+   "dur": 0.18
+  },
+  {
+   "palabra": "green.",
+   "inicio": 20.369,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 21.596,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parachute",
+   "inicio": 21.716,
+   "dur": 0.42
+  },
+  {
+   "palabra": "did",
+   "inicio": 22.136,
+   "dur": 0.34
+  },
+  {
+   "palabra": "its",
+   "inicio": 22.476,
+   "dur": 0.2
+  },
+  {
+   "palabra": "job.",
+   "inicio": 22.676,
+   "dur": 0.34
+  }
+ ]
+}
