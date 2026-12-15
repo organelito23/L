@@ -1,0 +1,472 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "July, nineteen sixty nine. Roy is driving a park truck on a mountain road, with the windows down. Lightning hits the trees beside the road and jumps in through the open window. Roy is knocked out cold. His eyebrows and eyelashes are burned off. The truck rolls on with nobody awake at the wheel, and stops near the edge of a cliff. This is the part of lightning that kills. The current that does get inside goes through your heart and your nerves.",
+ "lineas": [
+  {
+   "texto": "July, nineteen sixty nine.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.815
+  },
+  {
+   "texto": "Roy is driving a park truck on a mountain road, with the windows down.",
+   "parrafo": 0,
+   "t0": 2.265,
+   "dur": 3.837
+  },
+  {
+   "texto": "Lightning hits the trees beside the road and jumps in through the open window.",
+   "parrafo": 0,
+   "t0": 6.552,
+   "dur": 3.785
+  },
+  {
+   "texto": "Roy is knocked out cold.",
+   "parrafo": 0,
+   "t0": 10.788,
+   "dur": 1.965
+  },
+  {
+   "texto": "His eyebrows and eyelashes are burned off.",
+   "parrafo": 0,
+   "t0": 13.202,
+   "dur": 2.55
+  },
+  {
+   "texto": "The truck rolls on with nobody awake at the wheel, and stops near the edge of a cliff.",
+   "parrafo": 0,
+   "t0": 16.203,
+   "dur": 4.612
+  },
+  {
+   "texto": "This is the part of lightning that kills.",
+   "parrafo": 0,
+   "t0": 21.264,
+   "dur": 2.303
+  },
+  {
+   "texto": "The current that does get inside goes through your heart and your nerves.",
+   "parrafo": 0,
+   "t0": 24.017,
+   "dur": 3.5
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "July,",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.56,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 0.76,
+   "dur": 0.46
+  },
+  {
+   "palabra": "nine.",
+   "inicio": 1.22,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Roy",
+   "inicio": 2.265,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.505,
+   "dur": 0.32
+  },
+  {
+   "palabra": "driving",
+   "inicio": 2.825,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.085,
+   "dur": 0.16
+  },
+  {
+   "palabra": "park",
+   "inicio": 3.245,
+   "dur": 0.22
+  },
+  {
+   "palabra": "truck",
+   "inicio": 3.465,
+   "dur": 0.28
+  },
+  {
+   "palabra": "on",
+   "inicio": 3.745,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.985,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mountain",
+   "inicio": 4.085,
+   "dur": 0.28
+  },
+  {
+   "palabra": "road,",
+   "inicio": 4.365,
+   "dur": 0.38
+  },
+  {
+   "palabra": "with",
+   "inicio": 4.765,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.945,
+   "dur": 0.12
+  },
+  {
+   "palabra": "windows",
+   "inicio": 5.065,
+   "dur": 0.28
+  },
+  {
+   "palabra": "down.",
+   "inicio": 5.345,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Lightning",
+   "inicio": 6.552,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hits",
+   "inicio": 6.872,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.192,
+   "dur": 0.22
+  },
+  {
+   "palabra": "trees",
+   "inicio": 7.412,
+   "dur": 0.28
+  },
+  {
+   "palabra": "beside",
+   "inicio": 7.692,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.032,
+   "dur": 0.22
+  },
+  {
+   "palabra": "road",
+   "inicio": 8.252,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.512,
+   "dur": 0.16
+  },
+  {
+   "palabra": "jumps",
+   "inicio": 8.672,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.932,
+   "dur": 0.28
+  },
+  {
+   "palabra": "through",
+   "inicio": 9.212,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.412,
+   "dur": 0.12
+  },
+  {
+   "palabra": "open",
+   "inicio": 9.532,
+   "dur": 0.2
+  },
+  {
+   "palabra": "window.",
+   "inicio": 9.732,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Roy",
+   "inicio": 10.788,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.148,
+   "dur": 0.42
+  },
+  {
+   "palabra": "knocked",
+   "inicio": 11.568,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out",
+   "inicio": 11.828,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 12.068,
+   "dur": 0.34
+  },
+  {
+   "palabra": "His",
+   "inicio": 13.202,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eyebrows",
+   "inicio": 13.362,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.822,
+   "dur": 0.28
+  },
+  {
+   "palabra": "eyelashes",
+   "inicio": 14.102,
+   "dur": 0.52
+  },
+  {
+   "palabra": "are",
+   "inicio": 14.622,
+   "dur": 0.26
+  },
+  {
+   "palabra": "burned",
+   "inicio": 14.882,
+   "dur": 0.38
+  },
+  {
+   "palabra": "off.",
+   "inicio": 15.262,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.203,
+   "dur": 0.1
+  },
+  {
+   "palabra": "truck",
+   "inicio": 16.303,
+   "dur": 0.3
+  },
+  {
+   "palabra": "rolls",
+   "inicio": 16.603,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 16.983,
+   "dur": 0.24
+  },
+  {
+   "palabra": "with",
+   "inicio": 17.223,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 17.423,
+   "dur": 0.4
+  },
+  {
+   "palabra": "awake",
+   "inicio": 17.823,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 18.143,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.303,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wheel,",
+   "inicio": 18.403,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 18.903,
+   "dur": 0.22
+  },
+  {
+   "palabra": "stops",
+   "inicio": 19.123,
+   "dur": 0.36
+  },
+  {
+   "palabra": "near",
+   "inicio": 19.483,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.803,
+   "dur": 0.18
+  },
+  {
+   "palabra": "edge",
+   "inicio": 19.983,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 20.163,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.263,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cliff.",
+   "inicio": 20.323,
+   "dur": 0.22
+  },
+  {
+   "palabra": "This",
+   "inicio": 21.264,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 21.484,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.624,
+   "dur": 0.16
+  },
+  {
+   "palabra": "part",
+   "inicio": 21.784,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 22.004,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lightning",
+   "inicio": 22.124,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 22.404,
+   "dur": 0.32
+  },
+  {
+   "palabra": "kills.",
+   "inicio": 22.724,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 24.017,
+   "dur": 0.12
+  },
+  {
+   "palabra": "current",
+   "inicio": 24.137,
+   "dur": 0.36
+  },
+  {
+   "palabra": "that",
+   "inicio": 24.497,
+   "dur": 0.2
+  },
+  {
+   "palabra": "does",
+   "inicio": 24.697,
+   "dur": 0.24
+  },
+  {
+   "palabra": "get",
+   "inicio": 24.937,
+   "dur": 0.2
+  },
+  {
+   "palabra": "inside",
+   "inicio": 25.137,
+   "dur": 0.36
+  },
+  {
+   "palabra": "goes",
+   "inicio": 25.497,
+   "dur": 0.36
+  },
+  {
+   "palabra": "through",
+   "inicio": 25.857,
+   "dur": 0.26
+  },
+  {
+   "palabra": "your",
+   "inicio": 26.117,
+   "dur": 0.14
+  },
+  {
+   "palabra": "heart",
+   "inicio": 26.257,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 26.537,
+   "dur": 0.2
+  },
+  {
+   "palabra": "your",
+   "inicio": 26.737,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nerves.",
+   "inicio": 26.857,
+   "dur": 0.38
+  }
+ ]
+}
