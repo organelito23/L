@@ -1,0 +1,477 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Inside a plane, the air is pumped in to keep the pressure high, so you can breathe. Outside, the air is much thinner. All that pressure was pushing on the windscreen, and the thin bolts gave way. The windscreen blew out. In an instant, the air inside rushed out through the hole, and it took the captain with it. His seat belt was loose. He was pulled up out of his seat, and headfirst through the window. His knees got caught on the controls.",
+ "lineas": [
+  {
+   "texto": "Inside a plane, the air is pumped in to keep the pressure high, so you can breathe.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.662
+  },
+  {
+   "texto": "Outside, the air is much thinner.",
+   "parrafo": 0,
+   "t0": 5.112,
+   "dur": 2.155
+  },
+  {
+   "texto": "All that pressure was pushing on the windscreen, and the thin bolts gave way.",
+   "parrafo": 0,
+   "t0": 7.718,
+   "dur": 4.289
+  },
+  {
+   "texto": "The windscreen blew out.",
+   "parrafo": 0,
+   "t0": 12.456,
+   "dur": 1.41
+  },
+  {
+   "texto": "In an instant, the air inside rushed out through the hole, and it took the captain with it.",
+   "parrafo": 0,
+   "t0": 14.316,
+   "dur": 4.633
+  },
+  {
+   "texto": "His seat belt was loose.",
+   "parrafo": 0,
+   "t0": 19.399,
+   "dur": 1.508
+  },
+  {
+   "texto": "He was pulled up out of his seat, and headfirst through the window.",
+   "parrafo": 0,
+   "t0": 21.358,
+   "dur": 3.087
+  },
+  {
+   "texto": "His knees got caught on the controls.",
+   "parrafo": 0,
+   "t0": 24.895,
+   "dur": 2.056
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Inside",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.36,
+   "dur": 0.26
+  },
+  {
+   "palabra": "plane,",
+   "inicio": 0.62,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.1,
+   "dur": 0.08
+  },
+  {
+   "palabra": "air",
+   "inicio": 1.18,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.46,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pumped",
+   "inicio": 1.62,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.02,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.26,
+   "dur": 0.2
+  },
+  {
+   "palabra": "keep",
+   "inicio": 2.46,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 2.82,
+   "dur": 0.36
+  },
+  {
+   "palabra": "high,",
+   "inicio": 3.18,
+   "dur": 0.42
+  },
+  {
+   "palabra": "so",
+   "inicio": 3.72,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.88,
+   "dur": 0.16
+  },
+  {
+   "palabra": "can",
+   "inicio": 4.04,
+   "dur": 0.12
+  },
+  {
+   "palabra": "breathe.",
+   "inicio": 4.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Outside,",
+   "inicio": 5.112,
+   "dur": 0.48
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.792,
+   "dur": 0.1
+  },
+  {
+   "palabra": "air",
+   "inicio": 5.892,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.112,
+   "dur": 0.18
+  },
+  {
+   "palabra": "much",
+   "inicio": 6.292,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thinner.",
+   "inicio": 6.532,
+   "dur": 0.4
+  },
+  {
+   "palabra": "All",
+   "inicio": 7.718,
+   "dur": 0.22
+  },
+  {
+   "palabra": "that",
+   "inicio": 7.938,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 8.118,
+   "dur": 0.32
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.438,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pushing",
+   "inicio": 8.638,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.958,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.158,
+   "dur": 0.1
+  },
+  {
+   "palabra": "windscreen,",
+   "inicio": 9.258,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.958,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.198,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thin",
+   "inicio": 10.338,
+   "dur": 0.3
+  },
+  {
+   "palabra": "bolts",
+   "inicio": 10.638,
+   "dur": 0.42
+  },
+  {
+   "palabra": "gave",
+   "inicio": 11.058,
+   "dur": 0.3
+  },
+  {
+   "palabra": "way.",
+   "inicio": 11.358,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.456,
+   "dur": 0.12
+  },
+  {
+   "palabra": "windscreen",
+   "inicio": 12.576,
+   "dur": 0.48
+  },
+  {
+   "palabra": "blew",
+   "inicio": 13.056,
+   "dur": 0.34
+  },
+  {
+   "palabra": "out.",
+   "inicio": 13.396,
+   "dur": 0.3
+  },
+  {
+   "palabra": "In",
+   "inicio": 14.316,
+   "dur": 0.16
+  },
+  {
+   "palabra": "an",
+   "inicio": 14.476,
+   "dur": 0.12
+  },
+  {
+   "palabra": "instant,",
+   "inicio": 14.596,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.316,
+   "dur": 0.1
+  },
+  {
+   "palabra": "air",
+   "inicio": 15.416,
+   "dur": 0.28
+  },
+  {
+   "palabra": "inside",
+   "inicio": 15.696,
+   "dur": 0.4
+  },
+  {
+   "palabra": "rushed",
+   "inicio": 16.096,
+   "dur": 0.46
+  },
+  {
+   "palabra": "out",
+   "inicio": 16.556,
+   "dur": 0.2
+  },
+  {
+   "palabra": "through",
+   "inicio": 16.756,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.976,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hole,",
+   "inicio": 17.096,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.596,
+   "dur": 0.06
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.636,
+   "dur": 0.1
+  },
+  {
+   "palabra": "took",
+   "inicio": 17.736,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.896,
+   "dur": 0.16
+  },
+  {
+   "palabra": "captain",
+   "inicio": 18.056,
+   "dur": 0.3
+  },
+  {
+   "palabra": "with",
+   "inicio": 18.356,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it.",
+   "inicio": 18.676,
+   "dur": 0.14
+  },
+  {
+   "palabra": "His",
+   "inicio": 19.399,
+   "dur": 0.16
+  },
+  {
+   "palabra": "seat",
+   "inicio": 19.559,
+   "dur": 0.26
+  },
+  {
+   "palabra": "belt",
+   "inicio": 19.819,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 20.059,
+   "dur": 0.2
+  },
+  {
+   "palabra": "loose.",
+   "inicio": 20.259,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 21.358,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 21.498,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 21.658,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 21.918,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out",
+   "inicio": 22.138,
+   "dur": 0.14
+  },
+  {
+   "palabra": "of",
+   "inicio": 22.278,
+   "dur": 0.12
+  },
+  {
+   "palabra": "his",
+   "inicio": 22.398,
+   "dur": 0.1
+  },
+  {
+   "palabra": "seat,",
+   "inicio": 22.498,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 22.918,
+   "dur": 0.06
+  },
+  {
+   "palabra": "headfirst",
+   "inicio": 22.978,
+   "dur": 0.5
+  },
+  {
+   "palabra": "through",
+   "inicio": 23.478,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.758,
+   "dur": 0.12
+  },
+  {
+   "palabra": "window.",
+   "inicio": 23.878,
+   "dur": 0.24
+  },
+  {
+   "palabra": "His",
+   "inicio": 24.895,
+   "dur": 0.16
+  },
+  {
+   "palabra": "knees",
+   "inicio": 25.055,
+   "dur": 0.28
+  },
+  {
+   "palabra": "got",
+   "inicio": 25.335,
+   "dur": 0.24
+  },
+  {
+   "palabra": "caught",
+   "inicio": 25.575,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 25.895,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 26.055,
+   "dur": 0.08
+  },
+  {
+   "palabra": "controls.",
+   "inicio": 26.135,
+   "dur": 0.4
+  }
+ ]
+}
