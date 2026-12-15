@@ -1,0 +1,307 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "April, nineteen ninety four. The Sahara desert, in Morocco. A man is running a race across the sand. It's forty six degrees in the shade, and there is no shade. Then the wind picks up. The sky turns orange. A sandstorm swallows everything. When it stops, the trail is gone.",
+ "lineas": [
+  {
+   "texto": "April, nineteen ninety four.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.841
+  },
+  {
+   "texto": "The Sahara desert, in Morocco.",
+   "parrafo": 0,
+   "t0": 2.292,
+   "dur": 2.192
+  },
+  {
+   "texto": "A man is running a race across the sand.",
+   "parrafo": 0,
+   "t0": 4.934,
+   "dur": 2.593
+  },
+  {
+   "texto": "It's forty six degrees in the shade, and there is no shade.",
+   "parrafo": 0,
+   "t0": 7.977,
+   "dur": 3.479
+  },
+  {
+   "texto": "Then the wind picks up.",
+   "parrafo": 0,
+   "t0": 11.906,
+   "dur": 1.045
+  },
+  {
+   "texto": "The sky turns orange.",
+   "parrafo": 0,
+   "t0": 13.402,
+   "dur": 2.008
+  },
+  {
+   "texto": "A sandstorm swallows everything.",
+   "parrafo": 0,
+   "t0": 15.86,
+   "dur": 2.726
+  },
+  {
+   "texto": "When it stops, the trail is gone.",
+   "parrafo": 0,
+   "t0": 19.037,
+   "dur": 1.912
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "April,",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.52,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ninety",
+   "inicio": 0.76,
+   "dur": 0.42
+  },
+  {
+   "palabra": "four.",
+   "inicio": 1.18,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.292,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Sahara",
+   "inicio": 2.412,
+   "dur": 0.52
+  },
+  {
+   "palabra": "desert,",
+   "inicio": 2.932,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.612,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Morocco.",
+   "inicio": 3.712,
+   "dur": 0.24
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.934,
+   "dur": 0.16
+  },
+  {
+   "palabra": "man",
+   "inicio": 5.094,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.374,
+   "dur": 0.26
+  },
+  {
+   "palabra": "running",
+   "inicio": 5.634,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.834,
+   "dur": 0.2
+  },
+  {
+   "palabra": "race",
+   "inicio": 6.034,
+   "dur": 0.3
+  },
+  {
+   "palabra": "across",
+   "inicio": 6.334,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.614,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sand.",
+   "inicio": 6.894,
+   "dur": 0.3
+  },
+  {
+   "palabra": "It's",
+   "inicio": 7.977,
+   "dur": 0.28
+  },
+  {
+   "palabra": "forty",
+   "inicio": 8.257,
+   "dur": 0.28
+  },
+  {
+   "palabra": "six",
+   "inicio": 8.537,
+   "dur": 0.32
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 8.857,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.197,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.477,
+   "dur": 0.1
+  },
+  {
+   "palabra": "shade,",
+   "inicio": 9.577,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.137,
+   "dur": 0.16
+  },
+  {
+   "palabra": "there",
+   "inicio": 10.297,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 10.497,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.657,
+   "dur": 0.24
+  },
+  {
+   "palabra": "shade.",
+   "inicio": 10.897,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Then",
+   "inicio": 11.906,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.046,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wind",
+   "inicio": 12.166,
+   "dur": 0.2
+  },
+  {
+   "palabra": "picks",
+   "inicio": 12.366,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up.",
+   "inicio": 12.666,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.402,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sky",
+   "inicio": 13.522,
+   "dur": 0.38
+  },
+  {
+   "palabra": "turns",
+   "inicio": 13.902,
+   "dur": 0.46
+  },
+  {
+   "palabra": "orange.",
+   "inicio": 14.362,
+   "dur": 0.54
+  },
+  {
+   "palabra": "A",
+   "inicio": 15.86,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sandstorm",
+   "inicio": 16.02,
+   "dur": 0.64
+  },
+  {
+   "palabra": "swallows",
+   "inicio": 16.66,
+   "dur": 0.62
+  },
+  {
+   "palabra": "everything.",
+   "inicio": 17.28,
+   "dur": 0.66
+  },
+  {
+   "palabra": "When",
+   "inicio": 19.037,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 19.197,
+   "dur": 0.14
+  },
+  {
+   "palabra": "stops,",
+   "inicio": 19.337,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.897,
+   "dur": 0.08
+  },
+  {
+   "palabra": "trail",
+   "inicio": 19.977,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.237,
+   "dur": 0.22
+  },
+  {
+   "palabra": "gone.",
+   "inicio": 20.457,
+   "dur": 0.22
+  }
+ ]
+}
