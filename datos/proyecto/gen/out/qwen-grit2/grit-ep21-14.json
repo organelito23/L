@@ -1,0 +1,517 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "When I'm damaged, I just dry up, wait, and try again later. Green. So what happened next? She walked with a limp for the rest of her life, but she wanted to go back to flying. The airline gave her a desk job instead. In nineteen eighty five, Guinness gave her the record for the highest fall ever survived without a parachute. In two thousand nine, two journalists claimed the plane was really shot down much lower. Aviation officials rejected that, and Vesna said she couldn't confirm it, because she remembered nothing.",
+ "lineas": [
+  {
+   "texto": "When I'm damaged, I just dry up, wait, and try again later.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.506
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 4.957,
+   "dur": 0.702
+  },
+  {
+   "texto": "So what happened next?",
+   "parrafo": 1,
+   "t0": 6.108,
+   "dur": 1.337
+  },
+  {
+   "texto": "She walked with a limp for the rest of her life, but she wanted to go back to flying.",
+   "parrafo": 1,
+   "t0": 7.945,
+   "dur": 4.286
+  },
+  {
+   "texto": "The airline gave her a desk job instead.",
+   "parrafo": 1,
+   "t0": 12.681,
+   "dur": 2.637
+  },
+  {
+   "texto": "In nineteen eighty five, Guinness gave her the record for the highest fall ever survived without a parachute.",
+   "parrafo": 1,
+   "t0": 15.767,
+   "dur": 5.777
+  },
+  {
+   "texto": "In two thousand nine, two journalists claimed the plane was really shot down much lower.",
+   "parrafo": 1,
+   "t0": 21.994,
+   "dur": 5.524
+  },
+  {
+   "texto": "Aviation officials rejected that, and Vesna said she couldn't confirm it, because she remembered nothing.",
+   "parrafo": 1,
+   "t0": 27.968,
+   "dur": 6.438
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "When",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 0.16,
+   "dur": 0.24
+  },
+  {
+   "palabra": "damaged,",
+   "inicio": 0.4,
+   "dur": 0.42
+  },
+  {
+   "palabra": "I",
+   "inicio": 1.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "just",
+   "inicio": 1.3,
+   "dur": 0.3
+  },
+  {
+   "palabra": "dry",
+   "inicio": 1.6,
+   "dur": 0.38
+  },
+  {
+   "palabra": "up,",
+   "inicio": 1.98,
+   "dur": 0.32
+  },
+  {
+   "palabra": "wait,",
+   "inicio": 2.48,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.12,
+   "dur": 0.26
+  },
+  {
+   "palabra": "try",
+   "inicio": 3.38,
+   "dur": 0.24
+  },
+  {
+   "palabra": "again",
+   "inicio": 3.62,
+   "dur": 0.28
+  },
+  {
+   "palabra": "later.",
+   "inicio": 3.9,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 4.956,
+   "dur": 0.3
+  },
+  {
+   "palabra": "So",
+   "inicio": 6.108,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 6.308,
+   "dur": 0.26
+  },
+  {
+   "palabra": "happened",
+   "inicio": 6.568,
+   "dur": 0.26
+  },
+  {
+   "palabra": "next?",
+   "inicio": 6.828,
+   "dur": 0.32
+  },
+  {
+   "palabra": "She",
+   "inicio": 7.945,
+   "dur": 0.22
+  },
+  {
+   "palabra": "walked",
+   "inicio": 8.165,
+   "dur": 0.26
+  },
+  {
+   "palabra": "with",
+   "inicio": 8.425,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.605,
+   "dur": 0.14
+  },
+  {
+   "palabra": "limp",
+   "inicio": 8.745,
+   "dur": 0.16
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.905,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.105,
+   "dur": 0.1
+  },
+  {
+   "palabra": "rest",
+   "inicio": 9.205,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.445,
+   "dur": 0.14
+  },
+  {
+   "palabra": "her",
+   "inicio": 9.585,
+   "dur": 0.12
+  },
+  {
+   "palabra": "life,",
+   "inicio": 9.705,
+   "dur": 0.34
+  },
+  {
+   "palabra": "but",
+   "inicio": 10.325,
+   "dur": 0.14
+  },
+  {
+   "palabra": "she",
+   "inicio": 10.465,
+   "dur": 0.18
+  },
+  {
+   "palabra": "wanted",
+   "inicio": 10.645,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.885,
+   "dur": 0.16
+  },
+  {
+   "palabra": "go",
+   "inicio": 11.045,
+   "dur": 0.12
+  },
+  {
+   "palabra": "back",
+   "inicio": 11.165,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.365,
+   "dur": 0.18
+  },
+  {
+   "palabra": "flying.",
+   "inicio": 11.545,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.68,
+   "dur": 0.12
+  },
+  {
+   "palabra": "airline",
+   "inicio": 12.8,
+   "dur": 0.4
+  },
+  {
+   "palabra": "gave",
+   "inicio": 13.2,
+   "dur": 0.38
+  },
+  {
+   "palabra": "her",
+   "inicio": 13.58,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.76,
+   "dur": 0.12
+  },
+  {
+   "palabra": "desk",
+   "inicio": 13.88,
+   "dur": 0.3
+  },
+  {
+   "palabra": "job",
+   "inicio": 14.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "instead.",
+   "inicio": 14.54,
+   "dur": 0.38
+  },
+  {
+   "palabra": "In",
+   "inicio": 15.767,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 15.927,
+   "dur": 0.28
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 16.207,
+   "dur": 0.34
+  },
+  {
+   "palabra": "five,",
+   "inicio": 16.547,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Guinness",
+   "inicio": 17.107,
+   "dur": 0.46
+  },
+  {
+   "palabra": "gave",
+   "inicio": 17.567,
+   "dur": 0.18
+  },
+  {
+   "palabra": "her",
+   "inicio": 17.747,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.927,
+   "dur": 0.12
+  },
+  {
+   "palabra": "record",
+   "inicio": 18.047,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 18.307,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.547,
+   "dur": 0.14
+  },
+  {
+   "palabra": "highest",
+   "inicio": 18.687,
+   "dur": 0.44
+  },
+  {
+   "palabra": "fall",
+   "inicio": 19.127,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ever",
+   "inicio": 19.487,
+   "dur": 0.32
+  },
+  {
+   "palabra": "survived",
+   "inicio": 19.807,
+   "dur": 0.46
+  },
+  {
+   "palabra": "without",
+   "inicio": 20.267,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.687,
+   "dur": 0.16
+  },
+  {
+   "palabra": "parachute.",
+   "inicio": 20.847,
+   "dur": 0.32
+  },
+  {
+   "palabra": "In",
+   "inicio": 21.994,
+   "dur": 0.16
+  },
+  {
+   "palabra": "two",
+   "inicio": 22.154,
+   "dur": 0.26
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 22.414,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nine,",
+   "inicio": 22.674,
+   "dur": 0.44
+  },
+  {
+   "palabra": "two",
+   "inicio": 23.554,
+   "dur": 0.22
+  },
+  {
+   "palabra": "journalists",
+   "inicio": 23.774,
+   "dur": 0.5
+  },
+  {
+   "palabra": "claimed",
+   "inicio": 24.274,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 24.614,
+   "dur": 0.2
+  },
+  {
+   "palabra": "plane",
+   "inicio": 24.814,
+   "dur": 0.26
+  },
+  {
+   "palabra": "was",
+   "inicio": 25.074,
+   "dur": 0.22
+  },
+  {
+   "palabra": "really",
+   "inicio": 25.294,
+   "dur": 0.38
+  },
+  {
+   "palabra": "shot",
+   "inicio": 25.674,
+   "dur": 0.36
+  },
+  {
+   "palabra": "down",
+   "inicio": 26.034,
+   "dur": 0.28
+  },
+  {
+   "palabra": "much",
+   "inicio": 26.314,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lower.",
+   "inicio": 26.654,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Aviation",
+   "inicio": 28.008,
+   "dur": 0.362
+  },
+  {
+   "palabra": "officials",
+   "inicio": 28.411,
+   "dur": 0.362
+  },
+  {
+   "palabra": "rejected",
+   "inicio": 28.813,
+   "dur": 0.362
+  },
+  {
+   "palabra": "that,",
+   "inicio": 29.215,
+   "dur": 0.362
+  },
+  {
+   "palabra": "and",
+   "inicio": 29.618,
+   "dur": 0.362
+  },
+  {
+   "palabra": "Vesna",
+   "inicio": 30.02,
+   "dur": 0.362
+  },
+  {
+   "palabra": "said",
+   "inicio": 30.423,
+   "dur": 0.362
+  },
+  {
+   "palabra": "she",
+   "inicio": 30.825,
+   "dur": 0.362
+  },
+  {
+   "palabra": "couldn't",
+   "inicio": 31.227,
+   "dur": 0.362
+  },
+  {
+   "palabra": "confirm",
+   "inicio": 31.63,
+   "dur": 0.362
+  },
+  {
+   "palabra": "it,",
+   "inicio": 32.032,
+   "dur": 0.362
+  },
+  {
+   "palabra": "because",
+   "inicio": 32.434,
+   "dur": 0.362
+  },
+  {
+   "palabra": "she",
+   "inicio": 32.837,
+   "dur": 0.362
+  },
+  {
+   "palabra": "remembered",
+   "inicio": 33.239,
+   "dur": 0.362
+  },
+  {
+   "palabra": "nothing.",
+   "inicio": 33.642,
+   "dur": 0.362
+  }
+ ]
+}
