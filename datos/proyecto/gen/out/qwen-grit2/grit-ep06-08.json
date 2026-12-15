@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Faster than that, none did. The Blackbird was going faster. So, if I'd hit something at that speed, yellow. Stage two. The thin air. At twenty four kilometers, the air pressure is about three percent of what you feel right now. Above about nineteen kilometers, the pressure is so low that water boils at body temperature. Including the water in you.",
+ "lineas": [
+  {
+   "texto": "Faster than that, none did.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.728
+  },
+  {
+   "texto": "The Blackbird was going faster.",
+   "parrafo": 0,
+   "t0": 2.178,
+   "dur": 1.899
+  },
+  {
+   "texto": "So, if I'd hit something at that speed, yellow.",
+   "parrafo": 0,
+   "t0": 4.527,
+   "dur": 2.821
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 7.798,
+   "dur": 0.91
+  },
+  {
+   "texto": "The thin air.",
+   "parrafo": 1,
+   "t0": 9.158,
+   "dur": 1.085
+  },
+  {
+   "texto": "At twenty four kilometers, the air pressure is about three percent of what you feel right now.",
+   "parrafo": 1,
+   "t0": 10.693,
+   "dur": 5.351
+  },
+  {
+   "texto": "Above about nineteen kilometers, the pressure is so low that water boils at body temperature.",
+   "parrafo": 1,
+   "t0": 16.494,
+   "dur": 5.77
+  },
+  {
+   "texto": "Including the water in you.",
+   "parrafo": 1,
+   "t0": 22.714,
+   "dur": 1.671
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Faster",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "than",
+   "inicio": 0.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that,",
+   "inicio": 0.66,
+   "dur": 0.22
+  },
+  {
+   "palabra": "none",
+   "inicio": 1.06,
+   "dur": 0.14
+  },
+  {
+   "palabra": "did.",
+   "inicio": 1.2,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.178,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Blackbird",
+   "inicio": 2.278,
+   "dur": 0.46
+  },
+  {
+   "palabra": "was",
+   "inicio": 2.738,
+   "dur": 0.22
+  },
+  {
+   "palabra": "going",
+   "inicio": 2.958,
+   "dur": 0.22
+  },
+  {
+   "palabra": "faster.",
+   "inicio": 3.178,
+   "dur": 0.44
+  },
+  {
+   "palabra": "So,",
+   "inicio": 4.527,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 5.067,
+   "dur": 0.12
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 5.187,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hit",
+   "inicio": 5.447,
+   "dur": 0.16
+  },
+  {
+   "palabra": "something",
+   "inicio": 5.607,
+   "dur": 0.28
+  },
+  {
+   "palabra": "at",
+   "inicio": 5.887,
+   "dur": 0.24
+  },
+  {
+   "palabra": "that",
+   "inicio": 6.127,
+   "dur": 0.12
+  },
+  {
+   "palabra": "speed,",
+   "inicio": 6.247,
+   "dur": 0.32
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 6.847,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 7.798,
+   "dur": 0.34
+  },
+  {
+   "palabra": "two.",
+   "inicio": 8.138,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.158,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thin",
+   "inicio": 9.298,
+   "dur": 0.3
+  },
+  {
+   "palabra": "air.",
+   "inicio": 9.598,
+   "dur": 0.36
+  },
+  {
+   "palabra": "At",
+   "inicio": 10.693,
+   "dur": 0.18
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 10.873,
+   "dur": 0.28
+  },
+  {
+   "palabra": "four",
+   "inicio": 11.153,
+   "dur": 0.3
+  },
+  {
+   "palabra": "kilometers,",
+   "inicio": 11.453,
+   "dur": 0.6
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.433,
+   "dur": 0.1
+  },
+  {
+   "palabra": "air",
+   "inicio": 12.533,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 12.813,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 13.173,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 13.433,
+   "dur": 0.2
+  },
+  {
+   "palabra": "three",
+   "inicio": 13.633,
+   "dur": 0.36
+  },
+  {
+   "palabra": "percent",
+   "inicio": 13.993,
+   "dur": 0.48
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.473,
+   "dur": 0.28
+  },
+  {
+   "palabra": "what",
+   "inicio": 14.753,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you",
+   "inicio": 14.873,
+   "dur": 0.16
+  },
+  {
+   "palabra": "feel",
+   "inicio": 15.033,
+   "dur": 0.24
+  },
+  {
+   "palabra": "right",
+   "inicio": 15.273,
+   "dur": 0.24
+  },
+  {
+   "palabra": "now.",
+   "inicio": 15.513,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Above",
+   "inicio": 16.494,
+   "dur": 0.06
+  },
+  {
+   "palabra": "about",
+   "inicio": 16.494,
+   "dur": 0.06
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 16.494,
+   "dur": 0.06
+  },
+  {
+   "palabra": "kilometers,",
+   "inicio": 16.494,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.494,
+   "dur": 1.04
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 17.534,
+   "dur": 1.72
+  },
+  {
+   "palabra": "is",
+   "inicio": 19.254,
+   "dur": 0.28
+  },
+  {
+   "palabra": "so",
+   "inicio": 19.534,
+   "dur": 0.26
+  },
+  {
+   "palabra": "low",
+   "inicio": 19.794,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that",
+   "inicio": 20.134,
+   "dur": 0.22
+  },
+  {
+   "palabra": "water",
+   "inicio": 20.354,
+   "dur": 0.3
+  },
+  {
+   "palabra": "boils",
+   "inicio": 20.654,
+   "dur": 0.48
+  },
+  {
+   "palabra": "at",
+   "inicio": 21.134,
+   "dur": 0.2
+  },
+  {
+   "palabra": "body",
+   "inicio": 21.334,
+   "dur": 0.26
+  },
+  {
+   "palabra": "temperature.",
+   "inicio": 21.594,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Including",
+   "inicio": 22.714,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.094,
+   "dur": 0.26
+  },
+  {
+   "palabra": "water",
+   "inicio": 23.354,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 23.594,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you.",
+   "inicio": 23.854,
+   "dur": 0.22
+  }
+ ]
+}
