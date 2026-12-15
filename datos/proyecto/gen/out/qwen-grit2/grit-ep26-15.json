@@ -1,0 +1,422 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A straight hit on the head would be a different story. For me? Scientists once fired tardigrades out of a gun. Some survived hitting at about three thousand kilometers an hour. In two thousand nineteen, a spacecraft called Beresheet crashed on the Moon, with tardigrades on board. Scientists think those ones probably didn't make it. And a four kilo rock landing right on top of me? That's a lot more than a gun.",
+ "lineas": [
+  {
+   "texto": "A straight hit on the head would be a different story.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.657
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 3.107,
+   "dur": 0.562
+  },
+  {
+   "texto": "Scientists once fired tardigrades out of a gun.",
+   "parrafo": 0,
+   "t0": 4.169,
+   "dur": 3.098
+  },
+  {
+   "texto": "Some survived hitting at about three thousand kilometers an hour.",
+   "parrafo": 0,
+   "t0": 7.717,
+   "dur": 3.618
+  },
+  {
+   "texto": "In two thousand nineteen, a spacecraft called Beresheet crashed on the Moon, with tardigrades on board.",
+   "parrafo": 0,
+   "t0": 11.785,
+   "dur": 6.115
+  },
+  {
+   "texto": "Scientists think those ones probably didn't make it.",
+   "parrafo": 0,
+   "t0": 18.351,
+   "dur": 2.657
+  },
+  {
+   "texto": "And a four kilo rock landing right on top of me?",
+   "parrafo": 0,
+   "t0": 21.457,
+   "dur": 2.811
+  },
+  {
+   "texto": "That's a lot more than a gun.",
+   "parrafo": 0,
+   "t0": 24.769,
+   "dur": 1.697
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "straight",
+   "inicio": 0.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hit",
+   "inicio": 0.48,
+   "dur": 0.28
+  },
+  {
+   "palabra": "on",
+   "inicio": 0.76,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.9,
+   "dur": 0.14
+  },
+  {
+   "palabra": "head",
+   "inicio": 1.04,
+   "dur": 0.22
+  },
+  {
+   "palabra": "would",
+   "inicio": 1.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "be",
+   "inicio": 1.44,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.6,
+   "dur": 0.1
+  },
+  {
+   "palabra": "different",
+   "inicio": 1.7,
+   "dur": 0.22
+  },
+  {
+   "palabra": "story.",
+   "inicio": 1.92,
+   "dur": 0.44
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.107,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 3.267,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 4.169,
+   "dur": 0.48
+  },
+  {
+   "palabra": "once",
+   "inicio": 4.649,
+   "dur": 0.52
+  },
+  {
+   "palabra": "fired",
+   "inicio": 5.169,
+   "dur": 0.38
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 5.549,
+   "dur": 0.66
+  },
+  {
+   "palabra": "out",
+   "inicio": 6.209,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.389,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.489,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gun.",
+   "inicio": 6.569,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Some",
+   "inicio": 7.717,
+   "dur": 0.38
+  },
+  {
+   "palabra": "survived",
+   "inicio": 8.097,
+   "dur": 0.5
+  },
+  {
+   "palabra": "hitting",
+   "inicio": 8.597,
+   "dur": 0.36
+  },
+  {
+   "palabra": "at",
+   "inicio": 8.957,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 9.177,
+   "dur": 0.18
+  },
+  {
+   "palabra": "three",
+   "inicio": 9.357,
+   "dur": 0.36
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 9.717,
+   "dur": 0.44
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 10.157,
+   "dur": 0.48
+  },
+  {
+   "palabra": "an",
+   "inicio": 10.637,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 10.937,
+   "dur": 0.2
+  },
+  {
+   "palabra": "In",
+   "inicio": 11.785,
+   "dur": 0.16
+  },
+  {
+   "palabra": "two",
+   "inicio": 11.945,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 12.165,
+   "dur": 0.32
+  },
+  {
+   "palabra": "nineteen,",
+   "inicio": 12.485,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.405,
+   "dur": 0.16
+  },
+  {
+   "palabra": "spacecraft",
+   "inicio": 13.565,
+   "dur": 0.5
+  },
+  {
+   "palabra": "called",
+   "inicio": 14.065,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Beresheet",
+   "inicio": 14.525,
+   "dur": 0.6
+  },
+  {
+   "palabra": "crashed",
+   "inicio": 15.125,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 15.445,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.745,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Moon,",
+   "inicio": 15.845,
+   "dur": 0.28
+  },
+  {
+   "palabra": "with",
+   "inicio": 16.445,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 16.605,
+   "dur": 0.62
+  },
+  {
+   "palabra": "on",
+   "inicio": 17.225,
+   "dur": 0.2
+  },
+  {
+   "palabra": "board.",
+   "inicio": 17.425,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Scientists",
+   "inicio": 18.351,
+   "dur": 0.48
+  },
+  {
+   "palabra": "think",
+   "inicio": 18.831,
+   "dur": 0.46
+  },
+  {
+   "palabra": "those",
+   "inicio": 19.291,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ones",
+   "inicio": 19.531,
+   "dur": 0.26
+  },
+  {
+   "palabra": "probably",
+   "inicio": 19.791,
+   "dur": 0.36
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 20.151,
+   "dur": 0.38
+  },
+  {
+   "palabra": "make",
+   "inicio": 20.531,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it.",
+   "inicio": 20.711,
+   "dur": 0.2
+  },
+  {
+   "palabra": "And",
+   "inicio": 21.457,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.657,
+   "dur": 0.1
+  },
+  {
+   "palabra": "four",
+   "inicio": 21.757,
+   "dur": 0.22
+  },
+  {
+   "palabra": "kilo",
+   "inicio": 21.977,
+   "dur": 0.26
+  },
+  {
+   "palabra": "rock",
+   "inicio": 22.237,
+   "dur": 0.38
+  },
+  {
+   "palabra": "landing",
+   "inicio": 22.617,
+   "dur": 0.34
+  },
+  {
+   "palabra": "right",
+   "inicio": 22.957,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 23.217,
+   "dur": 0.28
+  },
+  {
+   "palabra": "top",
+   "inicio": 23.497,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 23.757,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 23.937,
+   "dur": 0.14
+  },
+  {
+   "palabra": "That's",
+   "inicio": 24.769,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.069,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lot",
+   "inicio": 25.209,
+   "dur": 0.18
+  },
+  {
+   "palabra": "more",
+   "inicio": 25.389,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 25.629,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.829,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gun.",
+   "inicio": 25.949,
+   "dur": 0.2
+  }
+ ]
+}
