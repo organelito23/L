@@ -1,0 +1,397 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "There was blood, and his eyes were wide open. Everyone thought he was dead. But the co-pilot told them to hold on. If they let go, the body could hit the wing or the engine, and that could bring the whole plane down. For you, the wind is red. On your own, it rips you away in a second. He only stayed because someone held on. For me?",
+ "lineas": [
+  {
+   "texto": "There was blood, and his eyes were wide open.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.765
+  },
+  {
+   "texto": "Everyone thought he was dead.",
+   "parrafo": 0,
+   "t0": 3.215,
+   "dur": 1.817
+  },
+  {
+   "texto": "But the co-pilot told them to hold on.",
+   "parrafo": 0,
+   "t0": 5.482,
+   "dur": 2.329
+  },
+  {
+   "texto": "If they let go, the body could hit the wing or the engine, and that could bring the whole plane down.",
+   "parrafo": 0,
+   "t0": 8.261,
+   "dur": 5.25
+  },
+  {
+   "texto": "For you, the wind is red.",
+   "parrafo": 0,
+   "t0": 13.96,
+   "dur": 2.128
+  },
+  {
+   "texto": "On your own, it rips you away in a second.",
+   "parrafo": 0,
+   "t0": 16.538,
+   "dur": 2.611
+  },
+  {
+   "texto": "He only stayed because someone held on.",
+   "parrafo": 0,
+   "t0": 19.599,
+   "dur": 2.537
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 22.587,
+   "dur": 0.708
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "There",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.12,
+   "dur": 0.18
+  },
+  {
+   "palabra": "blood,",
+   "inicio": 0.3,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 0.86,
+   "dur": 0.08
+  },
+  {
+   "palabra": "his",
+   "inicio": 0.94,
+   "dur": 0.14
+  },
+  {
+   "palabra": "eyes",
+   "inicio": 1.08,
+   "dur": 0.34
+  },
+  {
+   "palabra": "were",
+   "inicio": 1.42,
+   "dur": 0.24
+  },
+  {
+   "palabra": "wide",
+   "inicio": 1.66,
+   "dur": 0.36
+  },
+  {
+   "palabra": "open.",
+   "inicio": 2.02,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Everyone",
+   "inicio": 3.215,
+   "dur": 0.46
+  },
+  {
+   "palabra": "thought",
+   "inicio": 3.675,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 4.055,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 4.295,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dead.",
+   "inicio": 4.495,
+   "dur": 0.3
+  },
+  {
+   "palabra": "But",
+   "inicio": 5.482,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.662,
+   "dur": 0.18
+  },
+  {
+   "palabra": "co-pilot",
+   "inicio": 5.872,
+   "dur": 0.27
+  },
+  {
+   "palabra": "told",
+   "inicio": 6.442,
+   "dur": 0.26
+  },
+  {
+   "palabra": "them",
+   "inicio": 6.702,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.942,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hold",
+   "inicio": 7.082,
+   "dur": 0.18
+  },
+  {
+   "palabra": "on.",
+   "inicio": 7.262,
+   "dur": 0.28
+  },
+  {
+   "palabra": "If",
+   "inicio": 8.261,
+   "dur": 0.18
+  },
+  {
+   "palabra": "they",
+   "inicio": 8.441,
+   "dur": 0.2
+  },
+  {
+   "palabra": "let",
+   "inicio": 8.641,
+   "dur": 0.28
+  },
+  {
+   "palabra": "go,",
+   "inicio": 8.921,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.381,
+   "dur": 0.08
+  },
+  {
+   "palabra": "body",
+   "inicio": 9.461,
+   "dur": 0.24
+  },
+  {
+   "palabra": "could",
+   "inicio": 9.701,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hit",
+   "inicio": 9.901,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.061,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wing",
+   "inicio": 10.221,
+   "dur": 0.24
+  },
+  {
+   "palabra": "or",
+   "inicio": 10.461,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.761,
+   "dur": 0.16
+  },
+  {
+   "palabra": "engine,",
+   "inicio": 10.921,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.541,
+   "dur": 0.14
+  },
+  {
+   "palabra": "that",
+   "inicio": 11.681,
+   "dur": 0.18
+  },
+  {
+   "palabra": "could",
+   "inicio": 11.861,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bring",
+   "inicio": 12.001,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.221,
+   "dur": 0.16
+  },
+  {
+   "palabra": "whole",
+   "inicio": 12.381,
+   "dur": 0.18
+  },
+  {
+   "palabra": "plane",
+   "inicio": 12.561,
+   "dur": 0.32
+  },
+  {
+   "palabra": "down.",
+   "inicio": 12.881,
+   "dur": 0.38
+  },
+  {
+   "palabra": "For",
+   "inicio": 13.96,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 14.16,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.72,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wind",
+   "inicio": 14.82,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 15.14,
+   "dur": 0.2
+  },
+  {
+   "palabra": "red.",
+   "inicio": 15.34,
+   "dur": 0.32
+  },
+  {
+   "palabra": "On",
+   "inicio": 16.538,
+   "dur": 0.22
+  },
+  {
+   "palabra": "your",
+   "inicio": 16.758,
+   "dur": 0.16
+  },
+  {
+   "palabra": "own,",
+   "inicio": 16.918,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.458,
+   "dur": 0.06
+  },
+  {
+   "palabra": "rips",
+   "inicio": 17.518,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 17.838,
+   "dur": 0.12
+  },
+  {
+   "palabra": "away",
+   "inicio": 17.958,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 18.238,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.398,
+   "dur": 0.1
+  },
+  {
+   "palabra": "second.",
+   "inicio": 18.498,
+   "dur": 0.3
+  },
+  {
+   "palabra": "He",
+   "inicio": 19.6,
+   "dur": 0.2
+  },
+  {
+   "palabra": "only",
+   "inicio": 19.8,
+   "dur": 0.32
+  },
+  {
+   "palabra": "stayed",
+   "inicio": 20.12,
+   "dur": 0.38
+  },
+  {
+   "palabra": "because",
+   "inicio": 20.499,
+   "dur": 0.34
+  },
+  {
+   "palabra": "someone",
+   "inicio": 20.839,
+   "dur": 0.38
+  },
+  {
+   "palabra": "held",
+   "inicio": 21.22,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on.",
+   "inicio": 21.52,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 22.586,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 22.766,
+   "dur": 0.26
+  }
+ ]
+}
