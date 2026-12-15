@@ -1,0 +1,272 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Thin air. Wind blast. Cold. The fall. For you, it's one red, three yellows, and one green. And the yellows only turn yellow because of one thing. A pressure suit, built to save your life. For me, it's mostly green, with one yellow.",
+ "lineas": [
+  {
+   "texto": "Thin air.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.031
+  },
+  {
+   "texto": "Wind blast.",
+   "parrafo": 0,
+   "t0": 1.481,
+   "dur": 1.065
+  },
+  {
+   "texto": "Cold.",
+   "parrafo": 0,
+   "t0": 2.996,
+   "dur": 0.643
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 0,
+   "t0": 4.09,
+   "dur": 0.885
+  },
+  {
+   "texto": "For you, it's one red, three yellows, and one green.",
+   "parrafo": 0,
+   "t0": 5.425,
+   "dur": 3.665
+  },
+  {
+   "texto": "And the yellows only turn yellow because of one thing.",
+   "parrafo": 0,
+   "t0": 9.54,
+   "dur": 3.026
+  },
+  {
+   "texto": "A pressure suit, built to save your life.",
+   "parrafo": 0,
+   "t0": 13.015,
+   "dur": 2.291
+  },
+  {
+   "texto": "For me, it's mostly green, with one yellow.",
+   "parrafo": 0,
+   "t0": 15.757,
+   "dur": 2.799
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Thin",
+   "inicio": 0.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "air.",
+   "inicio": 0.42,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Wind",
+   "inicio": 1.481,
+   "dur": 0.26
+  },
+  {
+   "palabra": "blast.",
+   "inicio": 1.741,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Cold.",
+   "inicio": 2.996,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.09,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 4.25,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.424,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 5.604,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it's",
+   "inicio": 6.204,
+   "dur": 0.24
+  },
+  {
+   "palabra": "one",
+   "inicio": 6.444,
+   "dur": 0.22
+  },
+  {
+   "palabra": "red,",
+   "inicio": 6.664,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three",
+   "inicio": 7.244,
+   "dur": 0.24
+  },
+  {
+   "palabra": "yellows,",
+   "inicio": 7.485,
+   "dur": 0.6
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.125,
+   "dur": 0.1
+  },
+  {
+   "palabra": "one",
+   "inicio": 8.224,
+   "dur": 0.22
+  },
+  {
+   "palabra": "green.",
+   "inicio": 8.444,
+   "dur": 0.3
+  },
+  {
+   "palabra": "And",
+   "inicio": 9.54,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.68,
+   "dur": 0.14
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 9.82,
+   "dur": 0.52
+  },
+  {
+   "palabra": "only",
+   "inicio": 10.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "turn",
+   "inicio": 10.54,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow",
+   "inicio": 10.82,
+   "dur": 0.36
+  },
+  {
+   "palabra": "because",
+   "inicio": 11.18,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 11.68,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 11.92,
+   "dur": 0.36
+  },
+  {
+   "palabra": "A",
+   "inicio": 13.015,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pressure",
+   "inicio": 13.135,
+   "dur": 0.34
+  },
+  {
+   "palabra": "suit,",
+   "inicio": 13.475,
+   "dur": 0.36
+  },
+  {
+   "palabra": "built",
+   "inicio": 13.975,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.155,
+   "dur": 0.24
+  },
+  {
+   "palabra": "save",
+   "inicio": 14.395,
+   "dur": 0.22
+  },
+  {
+   "palabra": "your",
+   "inicio": 14.615,
+   "dur": 0.16
+  },
+  {
+   "palabra": "life.",
+   "inicio": 14.775,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.757,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 15.937,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it's",
+   "inicio": 16.317,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mostly",
+   "inicio": 16.437,
+   "dur": 0.34
+  },
+  {
+   "palabra": "green,",
+   "inicio": 16.777,
+   "dur": 0.38
+  },
+  {
+   "palabra": "with",
+   "inicio": 17.317,
+   "dur": 0.12
+  },
+  {
+   "palabra": "one",
+   "inicio": 17.437,
+   "dur": 0.24
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 17.677,
+   "dur": 0.3
+  }
+ ]
+}
