@@ -1,0 +1,407 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "She called for her mother. No one answered. She had lost her glasses, and one of her sandals. She was hurt, half blind, and in the middle of one of the biggest rainforests on Earth. Then she found a small bag of candy from the plane. That was all the food she had. She could hear search planes above her. But the trees were so thick, nobody could see her.",
+ "lineas": [
+  {
+   "texto": "She called for her mother.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.406
+  },
+  {
+   "texto": "No one answered.",
+   "parrafo": 0,
+   "t0": 1.856,
+   "dur": 1.131
+  },
+  {
+   "texto": "She had lost her glasses, and one of her sandals.",
+   "parrafo": 0,
+   "t0": 3.437,
+   "dur": 2.775
+  },
+  {
+   "texto": "She was hurt, half blind, and in the middle of one of the biggest rainforests on Earth.",
+   "parrafo": 0,
+   "t0": 6.662,
+   "dur": 4.535
+  },
+  {
+   "texto": "Then she found a small bag of candy from the plane.",
+   "parrafo": 0,
+   "t0": 11.648,
+   "dur": 2.581
+  },
+  {
+   "texto": "That was all the food she had.",
+   "parrafo": 0,
+   "t0": 14.678,
+   "dur": 1.774
+  },
+  {
+   "texto": "She could hear search planes above her.",
+   "parrafo": 0,
+   "t0": 16.903,
+   "dur": 2.02
+  },
+  {
+   "texto": "But the trees were so thick, nobody could see her.",
+   "parrafo": 0,
+   "t0": 19.372,
+   "dur": 2.967
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "She",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "called",
+   "inicio": 0.2,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 0.48,
+   "dur": 0.22
+  },
+  {
+   "palabra": "her",
+   "inicio": 0.7,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mother.",
+   "inicio": 0.84,
+   "dur": 0.28
+  },
+  {
+   "palabra": "No",
+   "inicio": 1.856,
+   "dur": 0.26
+  },
+  {
+   "palabra": "one",
+   "inicio": 2.116,
+   "dur": 0.18
+  },
+  {
+   "palabra": "answered.",
+   "inicio": 2.296,
+   "dur": 0.34
+  },
+  {
+   "palabra": "She",
+   "inicio": 3.437,
+   "dur": 0.24
+  },
+  {
+   "palabra": "had",
+   "inicio": 3.677,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lost",
+   "inicio": 3.837,
+   "dur": 0.3
+  },
+  {
+   "palabra": "her",
+   "inicio": 4.137,
+   "dur": 0.12
+  },
+  {
+   "palabra": "glasses,",
+   "inicio": 4.257,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.857,
+   "dur": 0.26
+  },
+  {
+   "palabra": "one",
+   "inicio": 5.117,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.317,
+   "dur": 0.12
+  },
+  {
+   "palabra": "her",
+   "inicio": 5.437,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sandals.",
+   "inicio": 5.557,
+   "dur": 0.5
+  },
+  {
+   "palabra": "She",
+   "inicio": 6.662,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 6.902,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hurt,",
+   "inicio": 7.102,
+   "dur": 0.3
+  },
+  {
+   "palabra": "half",
+   "inicio": 7.702,
+   "dur": 0.24
+  },
+  {
+   "palabra": "blind,",
+   "inicio": 7.942,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.542,
+   "dur": 0.1
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.642,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.742,
+   "dur": 0.1
+  },
+  {
+   "palabra": "middle",
+   "inicio": 8.842,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.102,
+   "dur": 0.18
+  },
+  {
+   "palabra": "one",
+   "inicio": 9.282,
+   "dur": 0.12
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.402,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.542,
+   "dur": 0.08
+  },
+  {
+   "palabra": "biggest",
+   "inicio": 9.622,
+   "dur": 0.26
+  },
+  {
+   "palabra": "rainforests",
+   "inicio": 9.882,
+   "dur": 0.78
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.662,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Earth.",
+   "inicio": 10.762,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Then",
+   "inicio": 11.648,
+   "dur": 0.18
+  },
+  {
+   "palabra": "she",
+   "inicio": 11.828,
+   "dur": 0.16
+  },
+  {
+   "palabra": "found",
+   "inicio": 11.988,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.248,
+   "dur": 0.12
+  },
+  {
+   "palabra": "small",
+   "inicio": 12.368,
+   "dur": 0.24
+  },
+  {
+   "palabra": "bag",
+   "inicio": 12.608,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.888,
+   "dur": 0.18
+  },
+  {
+   "palabra": "candy",
+   "inicio": 13.068,
+   "dur": 0.34
+  },
+  {
+   "palabra": "from",
+   "inicio": 13.408,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.608,
+   "dur": 0.12
+  },
+  {
+   "palabra": "plane.",
+   "inicio": 13.728,
+   "dur": 0.24
+  },
+  {
+   "palabra": "That",
+   "inicio": 14.678,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 14.838,
+   "dur": 0.18
+  },
+  {
+   "palabra": "all",
+   "inicio": 15.018,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.338,
+   "dur": 0.2
+  },
+  {
+   "palabra": "food",
+   "inicio": 15.538,
+   "dur": 0.22
+  },
+  {
+   "palabra": "she",
+   "inicio": 15.758,
+   "dur": 0.24
+  },
+  {
+   "palabra": "had.",
+   "inicio": 15.998,
+   "dur": 0.24
+  },
+  {
+   "palabra": "She",
+   "inicio": 16.903,
+   "dur": 0.22
+  },
+  {
+   "palabra": "could",
+   "inicio": 17.123,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hear",
+   "inicio": 17.363,
+   "dur": 0.24
+  },
+  {
+   "palabra": "search",
+   "inicio": 17.603,
+   "dur": 0.26
+  },
+  {
+   "palabra": "planes",
+   "inicio": 17.863,
+   "dur": 0.32
+  },
+  {
+   "palabra": "above",
+   "inicio": 18.183,
+   "dur": 0.28
+  },
+  {
+   "palabra": "her.",
+   "inicio": 18.463,
+   "dur": 0.28
+  },
+  {
+   "palabra": "But",
+   "inicio": 19.372,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.552,
+   "dur": 0.16
+  },
+  {
+   "palabra": "trees",
+   "inicio": 19.712,
+   "dur": 0.32
+  },
+  {
+   "palabra": "were",
+   "inicio": 20.032,
+   "dur": 0.24
+  },
+  {
+   "palabra": "so",
+   "inicio": 20.272,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thick,",
+   "inicio": 20.512,
+   "dur": 0.32
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 21.012,
+   "dur": 0.24
+  },
+  {
+   "palabra": "could",
+   "inicio": 21.252,
+   "dur": 0.28
+  },
+  {
+   "palabra": "see",
+   "inicio": 21.532,
+   "dur": 0.26
+  },
+  {
+   "palabra": "her.",
+   "inicio": 21.792,
+   "dur": 0.3
+  }
+ ]
+}
