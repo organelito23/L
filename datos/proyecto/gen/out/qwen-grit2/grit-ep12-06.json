@@ -1,0 +1,317 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The fall. The cooler weighed about a hundred and twenty five pounds. When the handle broke, John went straight off the back. He hit the water and came up shouting. Nobody heard him. The boat kept going, on autopilot. Within seconds, it disappeared into the dark. Most people who fall overboard panic.",
+ "lineas": [
+  {
+   "texto": "The fall.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.885
+  },
+  {
+   "texto": "The cooler weighed about a hundred and twenty five pounds.",
+   "parrafo": 0,
+   "t0": 1.335,
+   "dur": 2.873
+  },
+  {
+   "texto": "When the handle broke, John went straight off the back.",
+   "parrafo": 0,
+   "t0": 4.658,
+   "dur": 2.67
+  },
+  {
+   "texto": "He hit the water and came up shouting.",
+   "parrafo": 0,
+   "t0": 7.778,
+   "dur": 2.193
+  },
+  {
+   "texto": "Nobody heard him.",
+   "parrafo": 0,
+   "t0": 10.421,
+   "dur": 1.119
+  },
+  {
+   "texto": "The boat kept going, on autopilot.",
+   "parrafo": 0,
+   "t0": 11.989,
+   "dur": 2.195
+  },
+  {
+   "texto": "Within seconds, it disappeared into the dark.",
+   "parrafo": 0,
+   "t0": 14.634,
+   "dur": 2.717
+  },
+  {
+   "texto": "Most people who fall overboard panic.",
+   "parrafo": 0,
+   "t0": 17.802,
+   "dur": 2.64
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 0.16,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.335,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cooler",
+   "inicio": 1.455,
+   "dur": 0.38
+  },
+  {
+   "palabra": "weighed",
+   "inicio": 1.835,
+   "dur": 0.38
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.215,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.515,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 2.675,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.915,
+   "dur": 0.18
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 3.095,
+   "dur": 0.18
+  },
+  {
+   "palabra": "five",
+   "inicio": 3.275,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pounds.",
+   "inicio": 3.575,
+   "dur": 0.3
+  },
+  {
+   "palabra": "When",
+   "inicio": 4.658,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.798,
+   "dur": 0.14
+  },
+  {
+   "palabra": "handle",
+   "inicio": 4.938,
+   "dur": 0.28
+  },
+  {
+   "palabra": "broke,",
+   "inicio": 5.218,
+   "dur": 0.4
+  },
+  {
+   "palabra": "John",
+   "inicio": 5.938,
+   "dur": 0.18
+  },
+  {
+   "palabra": "went",
+   "inicio": 6.118,
+   "dur": 0.22
+  },
+  {
+   "palabra": "straight",
+   "inicio": 6.338,
+   "dur": 0.3
+  },
+  {
+   "palabra": "off",
+   "inicio": 6.638,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.858,
+   "dur": 0.12
+  },
+  {
+   "palabra": "back.",
+   "inicio": 6.978,
+   "dur": 0.22
+  },
+  {
+   "palabra": "He",
+   "inicio": 7.778,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hit",
+   "inicio": 7.938,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.198,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water",
+   "inicio": 8.338,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.558,
+   "dur": 0.26
+  },
+  {
+   "palabra": "came",
+   "inicio": 8.818,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 9.078,
+   "dur": 0.16
+  },
+  {
+   "palabra": "shouting.",
+   "inicio": 9.238,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 10.421,
+   "dur": 0.38
+  },
+  {
+   "palabra": "heard",
+   "inicio": 10.801,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him.",
+   "inicio": 11.081,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.989,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boat",
+   "inicio": 12.109,
+   "dur": 0.28
+  },
+  {
+   "palabra": "kept",
+   "inicio": 12.389,
+   "dur": 0.24
+  },
+  {
+   "palabra": "going,",
+   "inicio": 12.629,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 13.129,
+   "dur": 0.14
+  },
+  {
+   "palabra": "autopilot.",
+   "inicio": 13.269,
+   "dur": 0.74
+  },
+  {
+   "palabra": "Within",
+   "inicio": 14.634,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seconds,",
+   "inicio": 14.914,
+   "dur": 0.6
+  },
+  {
+   "palabra": "it",
+   "inicio": 15.754,
+   "dur": 0.1
+  },
+  {
+   "palabra": "disappeared",
+   "inicio": 15.854,
+   "dur": 0.44
+  },
+  {
+   "palabra": "into",
+   "inicio": 16.294,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.614,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dark.",
+   "inicio": 16.774,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Most",
+   "inicio": 17.802,
+   "dur": 0.34
+  },
+  {
+   "palabra": "people",
+   "inicio": 18.142,
+   "dur": 0.42
+  },
+  {
+   "palabra": "who",
+   "inicio": 18.562,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fall",
+   "inicio": 18.782,
+   "dur": 0.24
+  },
+  {
+   "palabra": "overboard",
+   "inicio": 19.022,
+   "dur": 0.52
+  },
+  {
+   "palabra": "panic.",
+   "inicio": 19.542,
+   "dur": 0.58
+  }
+ ]
+}
