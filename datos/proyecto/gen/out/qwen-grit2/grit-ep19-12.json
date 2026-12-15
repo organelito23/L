@@ -1,0 +1,217 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Keep your air supply, and you can breathe. Lose it, and you're in real trouble. For me? Thirty seconds without air is nothing. I can go hours. Green. Stage five. The spit.",
+ "lineas": [
+  {
+   "texto": "Keep your air supply, and you can breathe.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.296
+  },
+  {
+   "texto": "Lose it, and you're in real trouble.",
+   "parrafo": 0,
+   "t0": 2.746,
+   "dur": 2.209
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 5.405,
+   "dur": 0.708
+  },
+  {
+   "texto": "Thirty seconds without air is nothing.",
+   "parrafo": 0,
+   "t0": 6.613,
+   "dur": 2.75
+  },
+  {
+   "texto": "I can go hours.",
+   "parrafo": 0,
+   "t0": 9.813,
+   "dur": 1.344
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 11.606,
+   "dur": 0.798
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 12.854,
+   "dur": 0.886
+  },
+  {
+   "texto": "The spit.",
+   "parrafo": 1,
+   "t0": 14.19,
+   "dur": 0.782
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Keep",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "your",
+   "inicio": 0.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "air",
+   "inicio": 0.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "supply,",
+   "inicio": 0.56,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.24,
+   "dur": 0.08
+  },
+  {
+   "palabra": "you",
+   "inicio": 1.32,
+   "dur": 0.16
+  },
+  {
+   "palabra": "can",
+   "inicio": 1.48,
+   "dur": 0.2
+  },
+  {
+   "palabra": "breathe.",
+   "inicio": 1.68,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Lose",
+   "inicio": 2.773,
+   "dur": 0.243
+  },
+  {
+   "palabra": "it,",
+   "inicio": 3.286,
+   "dur": 0.16
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.726,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you're",
+   "inicio": 3.846,
+   "dur": 0.2
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.046,
+   "dur": 0.08
+  },
+  {
+   "palabra": "real",
+   "inicio": 4.126,
+   "dur": 0.22
+  },
+  {
+   "palabra": "trouble.",
+   "inicio": 4.346,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.405,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 5.585,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Thirty",
+   "inicio": 6.613,
+   "dur": 0.4
+  },
+  {
+   "palabra": "seconds",
+   "inicio": 7.013,
+   "dur": 0.44
+  },
+  {
+   "palabra": "without",
+   "inicio": 7.453,
+   "dur": 0.3
+  },
+  {
+   "palabra": "air",
+   "inicio": 7.753,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.133,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nothing.",
+   "inicio": 8.473,
+   "dur": 0.5
+  },
+  {
+   "palabra": "I",
+   "inicio": 9.813,
+   "dur": 0.18
+  },
+  {
+   "palabra": "can",
+   "inicio": 9.993,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 10.173,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 10.353,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 11.606,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 12.854,
+   "dur": 0.3
+  },
+  {
+   "palabra": "five.",
+   "inicio": 13.154,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.19,
+   "dur": 0.16
+  },
+  {
+   "palabra": "spit.",
+   "inicio": 14.35,
+   "dur": 0.32
+  }
+ ]
+}
