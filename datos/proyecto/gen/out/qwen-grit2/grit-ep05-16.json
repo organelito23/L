@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The lightning. Rankin said lightning came in huge blue sheets. One flash lit up his parachute so brightly, he thought he was dead. Wisnierska heard lightning all around her. A lightning bolt is about five times hotter than the surface of the Sun. In the same storm, another paraglider pilot from China, named He Zhongpin, was killed by lightning. So this one is red. Neither survivor was hit directly.",
+ "lineas": [
+  {
+   "texto": "The lightning.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.761
+  },
+  {
+   "texto": "Rankin said lightning came in huge blue sheets.",
+   "parrafo": 0,
+   "t0": 1.211,
+   "dur": 2.773
+  },
+  {
+   "texto": "One flash lit up his parachute so brightly, he thought he was dead.",
+   "parrafo": 0,
+   "t0": 4.434,
+   "dur": 3.974
+  },
+  {
+   "texto": "Wisnierska heard lightning all around her.",
+   "parrafo": 0,
+   "t0": 8.858,
+   "dur": 2.447
+  },
+  {
+   "texto": "A lightning bolt is about five times hotter than the surface of the Sun.",
+   "parrafo": 0,
+   "t0": 11.755,
+   "dur": 3.841
+  },
+  {
+   "texto": "In the same storm, another paraglider pilot from China, named He Zhongpin, was killed by lightning.",
+   "parrafo": 0,
+   "t0": 16.046,
+   "dur": 6.159
+  },
+  {
+   "texto": "So this one is red.",
+   "parrafo": 0,
+   "t0": 22.655,
+   "dur": 1.417
+  },
+  {
+   "texto": "Neither survivor was hit directly.",
+   "parrafo": 0,
+   "t0": 24.522,
+   "dur": 2.167
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lightning.",
+   "inicio": 0.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Rankin",
+   "inicio": 1.211,
+   "dur": 0.38
+  },
+  {
+   "palabra": "said",
+   "inicio": 1.591,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lightning",
+   "inicio": 1.791,
+   "dur": 0.36
+  },
+  {
+   "palabra": "came",
+   "inicio": 2.151,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.431,
+   "dur": 0.14
+  },
+  {
+   "palabra": "huge",
+   "inicio": 2.571,
+   "dur": 0.4
+  },
+  {
+   "palabra": "blue",
+   "inicio": 2.971,
+   "dur": 0.36
+  },
+  {
+   "palabra": "sheets.",
+   "inicio": 3.331,
+   "dur": 0.36
+  },
+  {
+   "palabra": "One",
+   "inicio": 4.434,
+   "dur": 0.3
+  },
+  {
+   "palabra": "flash",
+   "inicio": 4.734,
+   "dur": 0.36
+  },
+  {
+   "palabra": "lit",
+   "inicio": 5.094,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 5.354,
+   "dur": 0.12
+  },
+  {
+   "palabra": "his",
+   "inicio": 5.474,
+   "dur": 0.16
+  },
+  {
+   "palabra": "parachute",
+   "inicio": 5.634,
+   "dur": 0.4
+  },
+  {
+   "palabra": "so",
+   "inicio": 6.034,
+   "dur": 0.36
+  },
+  {
+   "palabra": "brightly,",
+   "inicio": 6.394,
+   "dur": 0.44
+  },
+  {
+   "palabra": "he",
+   "inicio": 7.214,
+   "dur": 0.18
+  },
+  {
+   "palabra": "thought",
+   "inicio": 7.394,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 7.614,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 7.774,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dead.",
+   "inicio": 7.934,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Wisnierska",
+   "inicio": 8.858,
+   "dur": 0.7
+  },
+  {
+   "palabra": "heard",
+   "inicio": 9.558,
+   "dur": 0.3
+  },
+  {
+   "palabra": "lightning",
+   "inicio": 9.858,
+   "dur": 0.5
+  },
+  {
+   "palabra": "all",
+   "inicio": 10.358,
+   "dur": 0.28
+  },
+  {
+   "palabra": "around",
+   "inicio": 10.638,
+   "dur": 0.38
+  },
+  {
+   "palabra": "her.",
+   "inicio": 11.018,
+   "dur": 0.14
+  },
+  {
+   "palabra": "A",
+   "inicio": 11.755,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lightning",
+   "inicio": 11.875,
+   "dur": 0.3
+  },
+  {
+   "palabra": "bolt",
+   "inicio": 12.175,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.535,
+   "dur": 0.24
+  },
+  {
+   "palabra": "about",
+   "inicio": 12.775,
+   "dur": 0.18
+  },
+  {
+   "palabra": "five",
+   "inicio": 12.955,
+   "dur": 0.42
+  },
+  {
+   "palabra": "times",
+   "inicio": 13.375,
+   "dur": 0.46
+  },
+  {
+   "palabra": "hotter",
+   "inicio": 13.835,
+   "dur": 0.36
+  },
+  {
+   "palabra": "than",
+   "inicio": 14.195,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.415,
+   "dur": 0.12
+  },
+  {
+   "palabra": "surface",
+   "inicio": 14.535,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.815,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.035,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Sun.",
+   "inicio": 15.135,
+   "dur": 0.26
+  },
+  {
+   "palabra": "In",
+   "inicio": 16.046,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.206,
+   "dur": 0.12
+  },
+  {
+   "palabra": "same",
+   "inicio": 16.326,
+   "dur": 0.28
+  },
+  {
+   "palabra": "storm,",
+   "inicio": 16.606,
+   "dur": 0.44
+  },
+  {
+   "palabra": "another",
+   "inicio": 17.246,
+   "dur": 0.22
+  },
+  {
+   "palabra": "paraglider",
+   "inicio": 17.466,
+   "dur": 0.8
+  },
+  {
+   "palabra": "pilot",
+   "inicio": 18.266,
+   "dur": 0.38
+  },
+  {
+   "palabra": "from",
+   "inicio": 18.646,
+   "dur": 0.22
+  },
+  {
+   "palabra": "China,",
+   "inicio": 18.866,
+   "dur": 0.42
+  },
+  {
+   "palabra": "named",
+   "inicio": 19.666,
+   "dur": 0.06
+  },
+  {
+   "palabra": "He",
+   "inicio": 19.686,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Zhongpin,",
+   "inicio": 19.966,
+   "dur": 0.62
+  },
+  {
+   "palabra": "was",
+   "inicio": 20.906,
+   "dur": 0.14
+  },
+  {
+   "palabra": "killed",
+   "inicio": 21.046,
+   "dur": 0.26
+  },
+  {
+   "palabra": "by",
+   "inicio": 21.306,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lightning.",
+   "inicio": 21.546,
+   "dur": 0.36
+  },
+  {
+   "palabra": "So",
+   "inicio": 22.655,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 22.875,
+   "dur": 0.28
+  },
+  {
+   "palabra": "one",
+   "inicio": 23.155,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 23.355,
+   "dur": 0.18
+  },
+  {
+   "palabra": "red.",
+   "inicio": 23.535,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Neither",
+   "inicio": 24.522,
+   "dur": 0.36
+  },
+  {
+   "palabra": "survivor",
+   "inicio": 24.882,
+   "dur": 0.48
+  },
+  {
+   "palabra": "was",
+   "inicio": 25.362,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hit",
+   "inicio": 25.762,
+   "dur": 0.18
+  },
+  {
+   "palabra": "directly.",
+   "inicio": 25.942,
+   "dur": 0.36
+  }
+ ]
+}
