@@ -1,0 +1,183 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A tornado threw him four hundred meters. And he lived. March, two thousand six, in Missouri. Nineteen year old Matt Suter is inside a mobile home when a tornado hits.",
+ "lineas": [
+  {
+   "texto": "A tornado threw him four hundred meters.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.559
+  },
+  {
+   "texto": "And he lived.",
+   "parrafo": 0,
+   "t0": 3.009,
+   "dur": 0.939
+  },
+  {
+   "texto": "March, two thousand six, in Missouri.",
+   "parrafo": 1,
+   "t0": 4.398,
+   "dur": 2.536
+  },
+  {
+   "texto": "Nineteen year old Matt Suter is inside a mobile home when a tornado hits.",
+   "parrafo": 1,
+   "t0": 7.384,
+   "dur": 5.039
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tornado",
+   "inicio": 0.12,
+   "dur": 0.42
+  },
+  {
+   "palabra": "threw",
+   "inicio": 0.54,
+   "dur": 0.34
+  },
+  {
+   "palabra": "him",
+   "inicio": 0.88,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 1.1,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 1.42,
+   "dur": 0.38
+  },
+  {
+   "palabra": "meters.",
+   "inicio": 1.8,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.009,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 3.189,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lived.",
+   "inicio": 3.349,
+   "dur": 0.3
+  },
+  {
+   "palabra": "March,",
+   "inicio": 4.398,
+   "dur": 0.38
+  },
+  {
+   "palabra": "two",
+   "inicio": 5.078,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 5.238,
+   "dur": 0.34
+  },
+  {
+   "palabra": "six,",
+   "inicio": 5.578,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.198,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Missouri.",
+   "inicio": 6.318,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Nineteen",
+   "inicio": 8.064,
+   "dur": 0.56
+  },
+  {
+   "palabra": "year",
+   "inicio": 8.624,
+   "dur": 0.1
+  },
+  {
+   "palabra": "old",
+   "inicio": 8.724,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Matt",
+   "inicio": 8.904,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Suter",
+   "inicio": 9.184,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.564,
+   "dur": 0.24
+  },
+  {
+   "palabra": "inside",
+   "inicio": 9.804,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.184,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mobile",
+   "inicio": 10.384,
+   "dur": 0.24
+  },
+  {
+   "palabra": "home",
+   "inicio": 10.624,
+   "dur": 0.38
+  },
+  {
+   "palabra": "when",
+   "inicio": 11.004,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.204,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tornado",
+   "inicio": 11.304,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hits.",
+   "inicio": 11.684,
+   "dur": 0.44
+  }
+ ]
+}
