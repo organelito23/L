@@ -1,0 +1,472 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Seventeen days after the collapse, a drill broke through into their tunnel. They taped notes to it. One of them said, in red ink: Estamos bien en el refugio los treinta y tres. We are fine in the refuge, the thirty three. When the drill came back up, all of Chile went crazy. Through that small hole, they now got food, water, medicine, and letters from their families. But the rescue shaft still had to be drilled. That took almost two more months.",
+ "lineas": [
+  {
+   "texto": "Seventeen days after the collapse, a drill broke through into their tunnel.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.954
+  },
+  {
+   "texto": "They taped notes to it.",
+   "parrafo": 0,
+   "t0": 4.404,
+   "dur": 1.385
+  },
+  {
+   "texto": "One of them said, in red ink: Estamos bien en el refugio los treinta y tres.",
+   "parrafo": 0,
+   "t0": 6.239,
+   "dur": 5.559
+  },
+  {
+   "texto": "We are fine in the refuge, the thirty three.",
+   "parrafo": 0,
+   "t0": 12.249,
+   "dur": 2.877
+  },
+  {
+   "texto": "When the drill came back up, all of Chile went crazy.",
+   "parrafo": 0,
+   "t0": 15.575,
+   "dur": 3.258
+  },
+  {
+   "texto": "Through that small hole, they now got food, water, medicine, and letters from their families.",
+   "parrafo": 0,
+   "t0": 19.283,
+   "dur": 5.12
+  },
+  {
+   "texto": "But the rescue shaft still had to be drilled.",
+   "parrafo": 0,
+   "t0": 24.853,
+   "dur": 2.654
+  },
+  {
+   "texto": "That took almost two more months.",
+   "parrafo": 0,
+   "t0": 27.957,
+   "dur": 2.306
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Seventeen",
+   "inicio": 0.0,
+   "dur": 0.7
+  },
+  {
+   "palabra": "days",
+   "inicio": 0.7,
+   "dur": 0.32
+  },
+  {
+   "palabra": "after",
+   "inicio": 1.02,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.36,
+   "dur": 0.14
+  },
+  {
+   "palabra": "collapse,",
+   "inicio": 1.5,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.08,
+   "dur": 0.08
+  },
+  {
+   "palabra": "drill",
+   "inicio": 2.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "broke",
+   "inicio": 2.36,
+   "dur": 0.34
+  },
+  {
+   "palabra": "through",
+   "inicio": 2.7,
+   "dur": 0.32
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.02,
+   "dur": 0.22
+  },
+  {
+   "palabra": "their",
+   "inicio": 3.24,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tunnel.",
+   "inicio": 3.44,
+   "dur": 0.28
+  },
+  {
+   "palabra": "They",
+   "inicio": 4.404,
+   "dur": 0.12
+  },
+  {
+   "palabra": "taped",
+   "inicio": 4.524,
+   "dur": 0.38
+  },
+  {
+   "palabra": "notes",
+   "inicio": 4.904,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.224,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it.",
+   "inicio": 5.524,
+   "dur": 0.14
+  },
+  {
+   "palabra": "One",
+   "inicio": 6.24,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.52,
+   "dur": 0.14
+  },
+  {
+   "palabra": "them",
+   "inicio": 6.659,
+   "dur": 0.14
+  },
+  {
+   "palabra": "said,",
+   "inicio": 6.8,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.259,
+   "dur": 0.12
+  },
+  {
+   "palabra": "red",
+   "inicio": 7.379,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ink:",
+   "inicio": 7.619,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Estamos",
+   "inicio": 8.38,
+   "dur": 0.34
+  },
+  {
+   "palabra": "bien",
+   "inicio": 8.72,
+   "dur": 0.5
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.22,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.56,
+   "dur": 0.22
+  },
+  {
+   "palabra": "refugio",
+   "inicio": 9.779,
+   "dur": 0.64
+  },
+  {
+   "palabra": "los",
+   "inicio": 10.42,
+   "dur": 0.18
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 10.599,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.02,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tres.",
+   "inicio": 11.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "We",
+   "inicio": 12.249,
+   "dur": 0.18
+  },
+  {
+   "palabra": "are",
+   "inicio": 12.429,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fine",
+   "inicio": 12.549,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.929,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.149,
+   "dur": 0.08
+  },
+  {
+   "palabra": "refuge,",
+   "inicio": 13.229,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.989,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 14.209,
+   "dur": 0.28
+  },
+  {
+   "palabra": "three.",
+   "inicio": 14.489,
+   "dur": 0.3
+  },
+  {
+   "palabra": "When",
+   "inicio": 15.575,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.715,
+   "dur": 0.12
+  },
+  {
+   "palabra": "drill",
+   "inicio": 15.835,
+   "dur": 0.22
+  },
+  {
+   "palabra": "came",
+   "inicio": 16.055,
+   "dur": 0.24
+  },
+  {
+   "palabra": "back",
+   "inicio": 16.295,
+   "dur": 0.2
+  },
+  {
+   "palabra": "up,",
+   "inicio": 16.495,
+   "dur": 0.3
+  },
+  {
+   "palabra": "all",
+   "inicio": 17.215,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 17.395,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Chile",
+   "inicio": 17.515,
+   "dur": 0.32
+  },
+  {
+   "palabra": "went",
+   "inicio": 17.835,
+   "dur": 0.28
+  },
+  {
+   "palabra": "crazy.",
+   "inicio": 18.115,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Through",
+   "inicio": 19.283,
+   "dur": 0.3
+  },
+  {
+   "palabra": "that",
+   "inicio": 19.583,
+   "dur": 0.3
+  },
+  {
+   "palabra": "small",
+   "inicio": 19.883,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hole,",
+   "inicio": 20.223,
+   "dur": 0.42
+  },
+  {
+   "palabra": "they",
+   "inicio": 20.763,
+   "dur": 0.1
+  },
+  {
+   "palabra": "now",
+   "inicio": 20.863,
+   "dur": 0.2
+  },
+  {
+   "palabra": "got",
+   "inicio": 21.063,
+   "dur": 0.24
+  },
+  {
+   "palabra": "food,",
+   "inicio": 21.303,
+   "dur": 0.32
+  },
+  {
+   "palabra": "water,",
+   "inicio": 21.823,
+   "dur": 0.32
+  },
+  {
+   "palabra": "medicine,",
+   "inicio": 22.363,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 22.863,
+   "dur": 0.06
+  },
+  {
+   "palabra": "letters",
+   "inicio": 22.923,
+   "dur": 0.24
+  },
+  {
+   "palabra": "from",
+   "inicio": 23.163,
+   "dur": 0.3
+  },
+  {
+   "palabra": "their",
+   "inicio": 23.463,
+   "dur": 0.16
+  },
+  {
+   "palabra": "families.",
+   "inicio": 23.623,
+   "dur": 0.42
+  },
+  {
+   "palabra": "But",
+   "inicio": 24.853,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 25.033,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 25.193,
+   "dur": 0.36
+  },
+  {
+   "palabra": "shaft",
+   "inicio": 25.553,
+   "dur": 0.46
+  },
+  {
+   "palabra": "still",
+   "inicio": 26.013,
+   "dur": 0.42
+  },
+  {
+   "palabra": "had",
+   "inicio": 26.433,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 26.613,
+   "dur": 0.14
+  },
+  {
+   "palabra": "be",
+   "inicio": 26.753,
+   "dur": 0.12
+  },
+  {
+   "palabra": "drilled.",
+   "inicio": 26.873,
+   "dur": 0.28
+  },
+  {
+   "palabra": "That",
+   "inicio": 27.957,
+   "dur": 0.2
+  },
+  {
+   "palabra": "took",
+   "inicio": 28.157,
+   "dur": 0.22
+  },
+  {
+   "palabra": "almost",
+   "inicio": 28.377,
+   "dur": 0.36
+  },
+  {
+   "palabra": "two",
+   "inicio": 28.737,
+   "dur": 0.48
+  },
+  {
+   "palabra": "more",
+   "inicio": 29.217,
+   "dur": 0.42
+  },
+  {
+   "palabra": "months.",
+   "inicio": 29.637,
+   "dur": 0.34
+  }
+ ]
+}
