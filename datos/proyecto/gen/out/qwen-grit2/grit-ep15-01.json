@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "May, two thousand six. Mount Everest. The highest place on Earth. A man is lying in the snow, just below the top. His guides have tried for hours to get him moving. Their oxygen is running out. Night is coming. So they leave him there.",
+ "lineas": [
+  {
+   "texto": "May, two thousand six.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.719
+  },
+  {
+   "texto": "Mount Everest.",
+   "parrafo": 0,
+   "t0": 2.169,
+   "dur": 1.255
+  },
+  {
+   "texto": "The highest place on Earth.",
+   "parrafo": 0,
+   "t0": 3.874,
+   "dur": 1.274
+  },
+  {
+   "texto": "A man is lying in the snow, just below the top.",
+   "parrafo": 0,
+   "t0": 5.598,
+   "dur": 2.787
+  },
+  {
+   "texto": "His guides have tried for hours to get him moving.",
+   "parrafo": 0,
+   "t0": 8.835,
+   "dur": 2.647
+  },
+  {
+   "texto": "Their oxygen is running out.",
+   "parrafo": 0,
+   "t0": 11.932,
+   "dur": 1.774
+  },
+  {
+   "texto": "Night is coming.",
+   "parrafo": 0,
+   "t0": 14.155,
+   "dur": 1.362
+  },
+  {
+   "texto": "So they leave him there.",
+   "parrafo": 0,
+   "t0": 15.967,
+   "dur": 1.175
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "May,",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two",
+   "inicio": 0.62,
+   "dur": 0.18
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 0.8,
+   "dur": 0.24
+  },
+  {
+   "palabra": "six.",
+   "inicio": 1.04,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Mount",
+   "inicio": 2.169,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Everest.",
+   "inicio": 2.489,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.874,
+   "dur": 0.14
+  },
+  {
+   "palabra": "highest",
+   "inicio": 4.014,
+   "dur": 0.34
+  },
+  {
+   "palabra": "place",
+   "inicio": 4.354,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.614,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Earth.",
+   "inicio": 4.874,
+   "dur": 0.14
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.598,
+   "dur": 0.16
+  },
+  {
+   "palabra": "man",
+   "inicio": 5.758,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.038,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lying",
+   "inicio": 6.278,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.578,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.798,
+   "dur": 0.12
+  },
+  {
+   "palabra": "snow,",
+   "inicio": 6.918,
+   "dur": 0.26
+  },
+  {
+   "palabra": "just",
+   "inicio": 7.278,
+   "dur": 0.22
+  },
+  {
+   "palabra": "below",
+   "inicio": 7.498,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.798,
+   "dur": 0.22
+  },
+  {
+   "palabra": "top.",
+   "inicio": 8.018,
+   "dur": 0.24
+  },
+  {
+   "palabra": "His",
+   "inicio": 8.835,
+   "dur": 0.18
+  },
+  {
+   "palabra": "guides",
+   "inicio": 9.015,
+   "dur": 0.32
+  },
+  {
+   "palabra": "have",
+   "inicio": 9.335,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tried",
+   "inicio": 9.535,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 9.775,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hours",
+   "inicio": 9.955,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.355,
+   "dur": 0.26
+  },
+  {
+   "palabra": "get",
+   "inicio": 10.615,
+   "dur": 0.14
+  },
+  {
+   "palabra": "him",
+   "inicio": 10.755,
+   "dur": 0.12
+  },
+  {
+   "palabra": "moving.",
+   "inicio": 10.875,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Their",
+   "inicio": 11.937,
+   "dur": 0.06
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 12.032,
+   "dur": 0.56
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.592,
+   "dur": 0.26
+  },
+  {
+   "palabra": "running",
+   "inicio": 12.852,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out.",
+   "inicio": 13.052,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Night",
+   "inicio": 14.155,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.495,
+   "dur": 0.32
+  },
+  {
+   "palabra": "coming.",
+   "inicio": 14.815,
+   "dur": 0.32
+  },
+  {
+   "palabra": "So",
+   "inicio": 15.967,
+   "dur": 0.2
+  },
+  {
+   "palabra": "they",
+   "inicio": 16.167,
+   "dur": 0.14
+  },
+  {
+   "palabra": "leave",
+   "inicio": 16.307,
+   "dur": 0.22
+  },
+  {
+   "palabra": "him",
+   "inicio": 16.527,
+   "dur": 0.18
+  },
+  {
+   "palabra": "there.",
+   "inicio": 16.707,
+   "dur": 0.22
+  }
+ ]
+}
