@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "On January twenty fifth, nineteen sixty six, they were testing how the plane handled at full speed. They were going about Mach three point two, roughly three thousand four hundred kilometers per hour. That's about one kilometer every second. Faster than a rifle bullet. Stage one. The breakup. In a hard right turn, the air going into the right engine got knocked out of place. The engine lost power.",
+ "lineas": [
+  {
+   "texto": "On January twenty fifth, nineteen sixty six, they were testing how the plane handled at full speed.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.829
+  },
+  {
+   "texto": "They were going about Mach three point two, roughly three thousand four hundred kilometers per hour.",
+   "parrafo": 0,
+   "t0": 6.279,
+   "dur": 5.545
+  },
+  {
+   "texto": "That's about one kilometer every second.",
+   "parrafo": 0,
+   "t0": 12.274,
+   "dur": 2.514
+  },
+  {
+   "texto": "Faster than a rifle bullet.",
+   "parrafo": 0,
+   "t0": 15.238,
+   "dur": 2.068
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 17.756,
+   "dur": 0.829
+  },
+  {
+   "texto": "The breakup.",
+   "parrafo": 1,
+   "t0": 19.035,
+   "dur": 0.875
+  },
+  {
+   "texto": "In a hard right turn, the air going into the right engine got knocked out of place.",
+   "parrafo": 1,
+   "t0": 20.36,
+   "dur": 4.517
+  },
+  {
+   "texto": "The engine lost power.",
+   "parrafo": 1,
+   "t0": 25.327,
+   "dur": 1.701
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "On",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "January",
+   "inicio": 0.18,
+   "dur": 0.38
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 0.56,
+   "dur": 0.36
+  },
+  {
+   "palabra": "fifth,",
+   "inicio": 0.92,
+   "dur": 0.38
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 1.54,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 1.7,
+   "dur": 0.56
+  },
+  {
+   "palabra": "six,",
+   "inicio": 2.26,
+   "dur": 0.36
+  },
+  {
+   "palabra": "they",
+   "inicio": 2.96,
+   "dur": 0.12
+  },
+  {
+   "palabra": "were",
+   "inicio": 3.08,
+   "dur": 0.1
+  },
+  {
+   "palabra": "testing",
+   "inicio": 3.18,
+   "dur": 0.32
+  },
+  {
+   "palabra": "how",
+   "inicio": 3.5,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.76,
+   "dur": 0.12
+  },
+  {
+   "palabra": "plane",
+   "inicio": 3.88,
+   "dur": 0.28
+  },
+  {
+   "palabra": "handled",
+   "inicio": 4.16,
+   "dur": 0.44
+  },
+  {
+   "palabra": "at",
+   "inicio": 4.6,
+   "dur": 0.26
+  },
+  {
+   "palabra": "full",
+   "inicio": 4.86,
+   "dur": 0.34
+  },
+  {
+   "palabra": "speed.",
+   "inicio": 5.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "They",
+   "inicio": 6.279,
+   "dur": 0.14
+  },
+  {
+   "palabra": "were",
+   "inicio": 6.419,
+   "dur": 0.14
+  },
+  {
+   "palabra": "going",
+   "inicio": 6.559,
+   "dur": 0.3
+  },
+  {
+   "palabra": "about",
+   "inicio": 6.859,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Mach",
+   "inicio": 7.139,
+   "dur": 0.3
+  },
+  {
+   "palabra": "three",
+   "inicio": 7.439,
+   "dur": 0.28
+  },
+  {
+   "palabra": "point",
+   "inicio": 7.719,
+   "dur": 0.26
+  },
+  {
+   "palabra": "two,",
+   "inicio": 7.979,
+   "dur": 0.4
+  },
+  {
+   "palabra": "roughly",
+   "inicio": 8.659,
+   "dur": 0.36
+  },
+  {
+   "palabra": "three",
+   "inicio": 9.019,
+   "dur": 0.4
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 9.419,
+   "dur": 0.4
+  },
+  {
+   "palabra": "four",
+   "inicio": 9.819,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 10.139,
+   "dur": 0.26
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 10.399,
+   "dur": 0.52
+  },
+  {
+   "palabra": "per",
+   "inicio": 10.919,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 11.279,
+   "dur": 0.28
+  },
+  {
+   "palabra": "That's",
+   "inicio": 12.274,
+   "dur": 0.3
+  },
+  {
+   "palabra": "about",
+   "inicio": 12.574,
+   "dur": 0.16
+  },
+  {
+   "palabra": "one",
+   "inicio": 12.734,
+   "dur": 0.32
+  },
+  {
+   "palabra": "kilometer",
+   "inicio": 13.054,
+   "dur": 0.46
+  },
+  {
+   "palabra": "every",
+   "inicio": 13.514,
+   "dur": 0.5
+  },
+  {
+   "palabra": "second.",
+   "inicio": 14.014,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Faster",
+   "inicio": 15.238,
+   "dur": 0.44
+  },
+  {
+   "palabra": "than",
+   "inicio": 15.678,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.078,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rifle",
+   "inicio": 16.198,
+   "dur": 0.36
+  },
+  {
+   "palabra": "bullet.",
+   "inicio": 16.558,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 17.756,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 18.056,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 19.035,
+   "dur": 0.14
+  },
+  {
+   "palabra": "breakup.",
+   "inicio": 19.175,
+   "dur": 0.42
+  },
+  {
+   "palabra": "In",
+   "inicio": 20.36,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.52,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hard",
+   "inicio": 20.66,
+   "dur": 0.28
+  },
+  {
+   "palabra": "right",
+   "inicio": 20.94,
+   "dur": 0.2
+  },
+  {
+   "palabra": "turn,",
+   "inicio": 21.14,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 21.78,
+   "dur": 0.08
+  },
+  {
+   "palabra": "air",
+   "inicio": 21.86,
+   "dur": 0.3
+  },
+  {
+   "palabra": "going",
+   "inicio": 22.16,
+   "dur": 0.24
+  },
+  {
+   "palabra": "into",
+   "inicio": 22.4,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.68,
+   "dur": 0.14
+  },
+  {
+   "palabra": "right",
+   "inicio": 22.82,
+   "dur": 0.2
+  },
+  {
+   "palabra": "engine",
+   "inicio": 23.02,
+   "dur": 0.38
+  },
+  {
+   "palabra": "got",
+   "inicio": 23.4,
+   "dur": 0.24
+  },
+  {
+   "palabra": "knocked",
+   "inicio": 23.64,
+   "dur": 0.34
+  },
+  {
+   "palabra": "out",
+   "inicio": 23.98,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 24.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "place.",
+   "inicio": 24.32,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 25.327,
+   "dur": 0.12
+  },
+  {
+   "palabra": "engine",
+   "inicio": 25.447,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lost",
+   "inicio": 25.827,
+   "dur": 0.4
+  },
+  {
+   "palabra": "power.",
+   "inicio": 26.227,
+   "dur": 0.44
+  }
+ ]
+}
