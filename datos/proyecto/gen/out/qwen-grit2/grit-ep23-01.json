@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "June, nineteen ninety. A passenger jet is climbing over England, on its way to Spain. Thirteen minutes after takeoff, there's a loud bang. The window in front of the captain is gone. And the captain goes with it. His legs are still inside. The rest of him is outside the plane. And the plane is still flying.",
+ "lineas": [
+  {
+   "texto": "June, nineteen ninety.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.378
+  },
+  {
+   "texto": "A passenger jet is climbing over England, on its way to Spain.",
+   "parrafo": 0,
+   "t0": 1.828,
+   "dur": 3.871
+  },
+  {
+   "texto": "Thirteen minutes after takeoff, there's a loud bang.",
+   "parrafo": 0,
+   "t0": 6.149,
+   "dur": 2.994
+  },
+  {
+   "texto": "The window in front of the captain is gone.",
+   "parrafo": 0,
+   "t0": 9.594,
+   "dur": 2.065
+  },
+  {
+   "texto": "And the captain goes with it.",
+   "parrafo": 0,
+   "t0": 12.109,
+   "dur": 1.581
+  },
+  {
+   "texto": "His legs are still inside.",
+   "parrafo": 0,
+   "t0": 14.139,
+   "dur": 1.832
+  },
+  {
+   "texto": "The rest of him is outside the plane.",
+   "parrafo": 0,
+   "t0": 16.421,
+   "dur": 1.969
+  },
+  {
+   "texto": "And the plane is still flying.",
+   "parrafo": 0,
+   "t0": 18.84,
+   "dur": 1.964
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "June,",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.56,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ninety.",
+   "inicio": 0.78,
+   "dur": 0.32
+  },
+  {
+   "palabra": "A",
+   "inicio": 1.828,
+   "dur": 0.16
+  },
+  {
+   "palabra": "passenger",
+   "inicio": 1.988,
+   "dur": 0.56
+  },
+  {
+   "palabra": "jet",
+   "inicio": 2.548,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.928,
+   "dur": 0.22
+  },
+  {
+   "palabra": "climbing",
+   "inicio": 3.148,
+   "dur": 0.34
+  },
+  {
+   "palabra": "over",
+   "inicio": 3.488,
+   "dur": 0.3
+  },
+  {
+   "palabra": "England,",
+   "inicio": 3.788,
+   "dur": 0.4
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.448,
+   "dur": 0.1
+  },
+  {
+   "palabra": "its",
+   "inicio": 4.548,
+   "dur": 0.14
+  },
+  {
+   "palabra": "way",
+   "inicio": 4.688,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.868,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Spain.",
+   "inicio": 5.008,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Thirteen",
+   "inicio": 6.149,
+   "dur": 0.5
+  },
+  {
+   "palabra": "minutes",
+   "inicio": 6.649,
+   "dur": 0.2
+  },
+  {
+   "palabra": "after",
+   "inicio": 6.849,
+   "dur": 0.32
+  },
+  {
+   "palabra": "takeoff,",
+   "inicio": 7.169,
+   "dur": 0.48
+  },
+  {
+   "palabra": "there's",
+   "inicio": 7.849,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.029,
+   "dur": 0.1
+  },
+  {
+   "palabra": "loud",
+   "inicio": 8.129,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bang.",
+   "inicio": 8.389,
+   "dur": 0.44
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.594,
+   "dur": 0.12
+  },
+  {
+   "palabra": "window",
+   "inicio": 9.714,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.974,
+   "dur": 0.24
+  },
+  {
+   "palabra": "front",
+   "inicio": 10.214,
+   "dur": 0.12
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.334,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.474,
+   "dur": 0.1
+  },
+  {
+   "palabra": "captain",
+   "inicio": 10.574,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 10.834,
+   "dur": 0.26
+  },
+  {
+   "palabra": "gone.",
+   "inicio": 11.094,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.109,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.269,
+   "dur": 0.12
+  },
+  {
+   "palabra": "captain",
+   "inicio": 12.389,
+   "dur": 0.3
+  },
+  {
+   "palabra": "goes",
+   "inicio": 12.689,
+   "dur": 0.3
+  },
+  {
+   "palabra": "with",
+   "inicio": 12.989,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it.",
+   "inicio": 13.289,
+   "dur": 0.18
+  },
+  {
+   "palabra": "His",
+   "inicio": 14.14,
+   "dur": 0.18
+  },
+  {
+   "palabra": "legs",
+   "inicio": 14.32,
+   "dur": 0.4
+  },
+  {
+   "palabra": "are",
+   "inicio": 14.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "still",
+   "inicio": 14.94,
+   "dur": 0.22
+  },
+  {
+   "palabra": "inside.",
+   "inicio": 15.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.421,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rest",
+   "inicio": 16.541,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.741,
+   "dur": 0.16
+  },
+  {
+   "palabra": "him",
+   "inicio": 16.901,
+   "dur": 0.14
+  },
+  {
+   "palabra": "is",
+   "inicio": 17.041,
+   "dur": 0.2
+  },
+  {
+   "palabra": "outside",
+   "inicio": 17.241,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.581,
+   "dur": 0.3
+  },
+  {
+   "palabra": "plane.",
+   "inicio": 17.881,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 18.84,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 19.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "plane",
+   "inicio": 19.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 19.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "still",
+   "inicio": 19.64,
+   "dur": 0.28
+  },
+  {
+   "palabra": "flying.",
+   "inicio": 19.92,
+   "dur": 0.52
+  }
+ ]
+}
