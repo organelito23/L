@@ -1,0 +1,257 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And next to you, me. A tardigrade. Half a millimeter long. Let's see who does better. First, the woman. Ann Hodges lived in Sylacauga, a small town in Alabama. She rented a little house there. It was a quiet afternoon.",
+ "lineas": [
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.057
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 2.507,
+   "dur": 1.035
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 3.992,
+   "dur": 1.514
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 5.956,
+   "dur": 1.524
+  },
+  {
+   "texto": "First, the woman.",
+   "parrafo": 1,
+   "t0": 7.93,
+   "dur": 1.23
+  },
+  {
+   "texto": "Ann Hodges lived in Sylacauga, a small town in Alabama.",
+   "parrafo": 1,
+   "t0": 9.61,
+   "dur": 3.827
+  },
+  {
+   "texto": "She rented a little house there.",
+   "parrafo": 1,
+   "t0": 13.888,
+   "dur": 1.697
+  },
+  {
+   "texto": "It was a quiet afternoon.",
+   "parrafo": 1,
+   "t0": 16.035,
+   "dur": 1.889
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.16,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.68,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me.",
+   "inicio": 1.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.507,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.667,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Half",
+   "inicio": 3.992,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.272,
+   "dur": 0.2
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 4.472,
+   "dur": 0.34
+  },
+  {
+   "palabra": "long.",
+   "inicio": 4.812,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 5.956,
+   "dur": 0.38
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.336,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.496,
+   "dur": 0.16
+  },
+  {
+   "palabra": "does",
+   "inicio": 6.656,
+   "dur": 0.24
+  },
+  {
+   "palabra": "better.",
+   "inicio": 6.896,
+   "dur": 0.3
+  },
+  {
+   "palabra": "First,",
+   "inicio": 7.93,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.55,
+   "dur": 0.14
+  },
+  {
+   "palabra": "woman.",
+   "inicio": 8.69,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Ann",
+   "inicio": 9.61,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Hodges",
+   "inicio": 9.89,
+   "dur": 0.5
+  },
+  {
+   "palabra": "lived",
+   "inicio": 10.39,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.61,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Sylacauga,",
+   "inicio": 10.79,
+   "dur": 0.78
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.79,
+   "dur": 0.1
+  },
+  {
+   "palabra": "small",
+   "inicio": 11.89,
+   "dur": 0.28
+  },
+  {
+   "palabra": "town",
+   "inicio": 12.17,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.49,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Alabama.",
+   "inicio": 12.67,
+   "dur": 0.3
+  },
+  {
+   "palabra": "She",
+   "inicio": 13.888,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rented",
+   "inicio": 14.088,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.328,
+   "dur": 0.22
+  },
+  {
+   "palabra": "little",
+   "inicio": 14.548,
+   "dur": 0.16
+  },
+  {
+   "palabra": "house",
+   "inicio": 14.708,
+   "dur": 0.34
+  },
+  {
+   "palabra": "there.",
+   "inicio": 15.048,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It",
+   "inicio": 16.035,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 16.195,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.335,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quiet",
+   "inicio": 16.475,
+   "dur": 0.44
+  },
+  {
+   "palabra": "afternoon.",
+   "inicio": 16.915,
+   "dur": 0.56
+  }
+ ]
+}
