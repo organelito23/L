@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Slowly, her legs started to move again. First the left. Then the right. Ten months after the crash, she was walking again. For you, the recovery is yellow. You can come back. But it takes a very long time, and it leaves marks. For me?",
+ "lineas": [
+  {
+   "texto": "Slowly, her legs started to move again.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.374
+  },
+  {
+   "texto": "First the left.",
+   "parrafo": 0,
+   "t0": 2.825,
+   "dur": 1.144
+  },
+  {
+   "texto": "Then the right.",
+   "parrafo": 0,
+   "t0": 4.418,
+   "dur": 0.853
+  },
+  {
+   "texto": "Ten months after the crash, she was walking again.",
+   "parrafo": 0,
+   "t0": 5.721,
+   "dur": 2.803
+  },
+  {
+   "texto": "For you, the recovery is yellow.",
+   "parrafo": 0,
+   "t0": 8.975,
+   "dur": 2.462
+  },
+  {
+   "texto": "You can come back.",
+   "parrafo": 0,
+   "t0": 11.887,
+   "dur": 1.011
+  },
+  {
+   "texto": "But it takes a very long time, and it leaves marks.",
+   "parrafo": 0,
+   "t0": 13.348,
+   "dur": 2.773
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 16.571,
+   "dur": 0.677
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Slowly,",
+   "inicio": 0.0,
+   "dur": 0.58
+  },
+  {
+   "palabra": "her",
+   "inicio": 0.78,
+   "dur": 0.1
+  },
+  {
+   "palabra": "legs",
+   "inicio": 0.88,
+   "dur": 0.22
+  },
+  {
+   "palabra": "started",
+   "inicio": 1.1,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.42,
+   "dur": 0.2
+  },
+  {
+   "palabra": "move",
+   "inicio": 1.62,
+   "dur": 0.22
+  },
+  {
+   "palabra": "again.",
+   "inicio": 1.84,
+   "dur": 0.3
+  },
+  {
+   "palabra": "First",
+   "inicio": 2.824,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.164,
+   "dur": 0.24
+  },
+  {
+   "palabra": "left.",
+   "inicio": 3.404,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Then",
+   "inicio": 4.418,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.598,
+   "dur": 0.16
+  },
+  {
+   "palabra": "right.",
+   "inicio": 4.758,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Ten",
+   "inicio": 5.721,
+   "dur": 0.24
+  },
+  {
+   "palabra": "months",
+   "inicio": 5.961,
+   "dur": 0.22
+  },
+  {
+   "palabra": "after",
+   "inicio": 6.181,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.461,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crash,",
+   "inicio": 6.601,
+   "dur": 0.28
+  },
+  {
+   "palabra": "she",
+   "inicio": 7.141,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 7.281,
+   "dur": 0.18
+  },
+  {
+   "palabra": "walking",
+   "inicio": 7.461,
+   "dur": 0.36
+  },
+  {
+   "palabra": "again.",
+   "inicio": 7.821,
+   "dur": 0.42
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.975,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 9.155,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.815,
+   "dur": 0.16
+  },
+  {
+   "palabra": "recovery",
+   "inicio": 9.975,
+   "dur": 0.42
+  },
+  {
+   "palabra": "is",
+   "inicio": 10.395,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 10.675,
+   "dur": 0.32
+  },
+  {
+   "palabra": "You",
+   "inicio": 11.887,
+   "dur": 0.16
+  },
+  {
+   "palabra": "can",
+   "inicio": 12.047,
+   "dur": 0.2
+  },
+  {
+   "palabra": "come",
+   "inicio": 12.247,
+   "dur": 0.2
+  },
+  {
+   "palabra": "back.",
+   "inicio": 12.447,
+   "dur": 0.24
+  },
+  {
+   "palabra": "But",
+   "inicio": 13.348,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 13.528,
+   "dur": 0.14
+  },
+  {
+   "palabra": "takes",
+   "inicio": 13.668,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.908,
+   "dur": 0.2
+  },
+  {
+   "palabra": "very",
+   "inicio": 14.108,
+   "dur": 0.22
+  },
+  {
+   "palabra": "long",
+   "inicio": 14.328,
+   "dur": 0.24
+  },
+  {
+   "palabra": "time,",
+   "inicio": 14.568,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.008,
+   "dur": 0.12
+  },
+  {
+   "palabra": "it",
+   "inicio": 15.128,
+   "dur": 0.12
+  },
+  {
+   "palabra": "leaves",
+   "inicio": 15.248,
+   "dur": 0.22
+  },
+  {
+   "palabra": "marks.",
+   "inicio": 15.468,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 16.571,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 16.771,
+   "dur": 0.2
+  }
+ ]
+}
