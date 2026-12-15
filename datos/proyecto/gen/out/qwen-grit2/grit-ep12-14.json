@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "By the time help came, his body temperature had dropped to about thirty four degrees. Normal is thirty seven. That's hypothermia, in the middle of summer. For you, the sun is yellow. Thirsty, burned, and cold, all at once. That's barely survivable. For me? If I dry out, I curl up into a little ball and wait.",
+ "lineas": [
+  {
+   "texto": "By the time help came, his body temperature had dropped to about thirty four degrees.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.383
+  },
+  {
+   "texto": "Normal is thirty seven.",
+   "parrafo": 0,
+   "t0": 4.833,
+   "dur": 1.807
+  },
+  {
+   "texto": "That's hypothermia, in the middle of summer.",
+   "parrafo": 0,
+   "t0": 7.09,
+   "dur": 2.558
+  },
+  {
+   "texto": "For you, the sun is yellow.",
+   "parrafo": 0,
+   "t0": 10.098,
+   "dur": 1.867
+  },
+  {
+   "texto": "Thirsty, burned, and cold, all at once.",
+   "parrafo": 0,
+   "t0": 12.414,
+   "dur": 3.122
+  },
+  {
+   "texto": "That's barely survivable.",
+   "parrafo": 0,
+   "t0": 15.986,
+   "dur": 1.656
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 18.092,
+   "dur": 0.677
+  },
+  {
+   "texto": "If I dry out, I curl up into a little ball and wait.",
+   "parrafo": 0,
+   "t0": 19.269,
+   "dur": 2.943
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "By",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "time",
+   "inicio": 0.26,
+   "dur": 0.28
+  },
+  {
+   "palabra": "help",
+   "inicio": 0.54,
+   "dur": 0.2
+  },
+  {
+   "palabra": "came,",
+   "inicio": 0.74,
+   "dur": 0.3
+  },
+  {
+   "palabra": "his",
+   "inicio": 1.36,
+   "dur": 0.1
+  },
+  {
+   "palabra": "body",
+   "inicio": 1.46,
+   "dur": 0.24
+  },
+  {
+   "palabra": "temperature",
+   "inicio": 1.7,
+   "dur": 0.4
+  },
+  {
+   "palabra": "had",
+   "inicio": 2.1,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dropped",
+   "inicio": 2.32,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.62,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.82,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 3.02,
+   "dur": 0.32
+  },
+  {
+   "palabra": "four",
+   "inicio": 3.34,
+   "dur": 0.34
+  },
+  {
+   "palabra": "degrees.",
+   "inicio": 3.68,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Normal",
+   "inicio": 4.833,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.193,
+   "dur": 0.38
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 5.573,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seven.",
+   "inicio": 5.853,
+   "dur": 0.5
+  },
+  {
+   "palabra": "That's",
+   "inicio": 7.09,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hypothermia,",
+   "inicio": 7.43,
+   "dur": 0.94
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.49,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.63,
+   "dur": 0.08
+  },
+  {
+   "palabra": "middle",
+   "inicio": 8.71,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.97,
+   "dur": 0.16
+  },
+  {
+   "palabra": "summer.",
+   "inicio": 9.13,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 10.098,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 10.278,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.698,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sun",
+   "inicio": 10.798,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.078,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 11.258,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Thirsty,",
+   "inicio": 12.414,
+   "dur": 0.52
+  },
+  {
+   "palabra": "burned,",
+   "inicio": 13.094,
+   "dur": 0.54
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.894,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cold,",
+   "inicio": 13.914,
+   "dur": 0.46
+  },
+  {
+   "palabra": "all",
+   "inicio": 14.574,
+   "dur": 0.18
+  },
+  {
+   "palabra": "at",
+   "inicio": 14.754,
+   "dur": 0.14
+  },
+  {
+   "palabra": "once.",
+   "inicio": 14.894,
+   "dur": 0.3
+  },
+  {
+   "palabra": "That's",
+   "inicio": 15.986,
+   "dur": 0.3
+  },
+  {
+   "palabra": "barely",
+   "inicio": 16.286,
+   "dur": 0.36
+  },
+  {
+   "palabra": "survivable.",
+   "inicio": 16.646,
+   "dur": 0.76
+  },
+  {
+   "palabra": "For",
+   "inicio": 18.092,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me?",
+   "inicio": 18.292,
+   "dur": 0.2
+  },
+  {
+   "palabra": "If",
+   "inicio": 19.269,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 19.429,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dry",
+   "inicio": 19.569,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out,",
+   "inicio": 19.809,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I",
+   "inicio": 20.249,
+   "dur": 0.06
+  },
+  {
+   "palabra": "curl",
+   "inicio": 20.289,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 20.549,
+   "dur": 0.2
+  },
+  {
+   "palabra": "into",
+   "inicio": 20.749,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.929,
+   "dur": 0.18
+  },
+  {
+   "palabra": "little",
+   "inicio": 21.109,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ball",
+   "inicio": 21.249,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 21.589,
+   "dur": 0.18
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 21.769,
+   "dur": 0.24
+  }
+ ]
+}
