@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The confusion. On the way down, Lincoln started acting strangely. He sat down and wouldn't get up. He said things that made no sense. Doctors think his brain was swelling. It's called cerebral edema, and high altitude can cause it. When your brain swells inside your skull, you get confused. You can see and hear things that aren't there.",
+ "lineas": [
+  {
+   "texto": "The confusion.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.996
+  },
+  {
+   "texto": "On the way down, Lincoln started acting strangely.",
+   "parrafo": 0,
+   "t0": 1.446,
+   "dur": 3.778
+  },
+  {
+   "texto": "He sat down and wouldn't get up.",
+   "parrafo": 0,
+   "t0": 5.675,
+   "dur": 1.898
+  },
+  {
+   "texto": "He said things that made no sense.",
+   "parrafo": 0,
+   "t0": 8.023,
+   "dur": 2.179
+  },
+  {
+   "texto": "Doctors think his brain was swelling.",
+   "parrafo": 0,
+   "t0": 10.653,
+   "dur": 2.094
+  },
+  {
+   "texto": "It's called cerebral edema, and high altitude can cause it.",
+   "parrafo": 0,
+   "t0": 13.197,
+   "dur": 3.167
+  },
+  {
+   "texto": "When your brain swells inside your skull, you get confused.",
+   "parrafo": 0,
+   "t0": 16.814,
+   "dur": 3.769
+  },
+  {
+   "texto": "You can see and hear things that aren't there.",
+   "parrafo": 0,
+   "t0": 21.033,
+   "dur": 2.359
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "confusion.",
+   "inicio": 0.12,
+   "dur": 0.42
+  },
+  {
+   "palabra": "On",
+   "inicio": 1.446,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.666,
+   "dur": 0.14
+  },
+  {
+   "palabra": "way",
+   "inicio": 1.806,
+   "dur": 0.22
+  },
+  {
+   "palabra": "down,",
+   "inicio": 2.026,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Lincoln",
+   "inicio": 2.906,
+   "dur": 0.36
+  },
+  {
+   "palabra": "started",
+   "inicio": 3.266,
+   "dur": 0.48
+  },
+  {
+   "palabra": "acting",
+   "inicio": 3.746,
+   "dur": 0.48
+  },
+  {
+   "palabra": "strangely.",
+   "inicio": 4.226,
+   "dur": 0.52
+  },
+  {
+   "palabra": "He",
+   "inicio": 5.675,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sat",
+   "inicio": 5.815,
+   "dur": 0.34
+  },
+  {
+   "palabra": "down",
+   "inicio": 6.155,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.455,
+   "dur": 0.28
+  },
+  {
+   "palabra": "wouldn't",
+   "inicio": 6.735,
+   "dur": 0.36
+  },
+  {
+   "palabra": "get",
+   "inicio": 7.095,
+   "dur": 0.14
+  },
+  {
+   "palabra": "up.",
+   "inicio": 7.235,
+   "dur": 0.16
+  },
+  {
+   "palabra": "He",
+   "inicio": 8.023,
+   "dur": 0.18
+  },
+  {
+   "palabra": "said",
+   "inicio": 8.203,
+   "dur": 0.22
+  },
+  {
+   "palabra": "things",
+   "inicio": 8.423,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 8.703,
+   "dur": 0.18
+  },
+  {
+   "palabra": "made",
+   "inicio": 8.883,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 9.103,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sense.",
+   "inicio": 9.443,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Doctors",
+   "inicio": 10.653,
+   "dur": 0.32
+  },
+  {
+   "palabra": "think",
+   "inicio": 10.973,
+   "dur": 0.36
+  },
+  {
+   "palabra": "his",
+   "inicio": 11.333,
+   "dur": 0.22
+  },
+  {
+   "palabra": "brain",
+   "inicio": 11.553,
+   "dur": 0.28
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.833,
+   "dur": 0.2
+  },
+  {
+   "palabra": "swelling.",
+   "inicio": 12.033,
+   "dur": 0.34
+  },
+  {
+   "palabra": "It's",
+   "inicio": 13.197,
+   "dur": 0.24
+  },
+  {
+   "palabra": "called",
+   "inicio": 13.437,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cerebral",
+   "inicio": 13.637,
+   "dur": 0.46
+  },
+  {
+   "palabra": "edema,",
+   "inicio": 14.097,
+   "dur": 0.58
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.817,
+   "dur": 0.06
+  },
+  {
+   "palabra": "high",
+   "inicio": 14.877,
+   "dur": 0.26
+  },
+  {
+   "palabra": "altitude",
+   "inicio": 15.137,
+   "dur": 0.38
+  },
+  {
+   "palabra": "can",
+   "inicio": 15.517,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cause",
+   "inicio": 15.817,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it.",
+   "inicio": 16.117,
+   "dur": 0.16
+  },
+  {
+   "palabra": "When",
+   "inicio": 16.814,
+   "dur": 0.18
+  },
+  {
+   "palabra": "your",
+   "inicio": 16.994,
+   "dur": 0.18
+  },
+  {
+   "palabra": "brain",
+   "inicio": 17.174,
+   "dur": 0.44
+  },
+  {
+   "palabra": "swells",
+   "inicio": 17.614,
+   "dur": 0.62
+  },
+  {
+   "palabra": "inside",
+   "inicio": 18.234,
+   "dur": 0.32
+  },
+  {
+   "palabra": "your",
+   "inicio": 18.554,
+   "dur": 0.26
+  },
+  {
+   "palabra": "skull,",
+   "inicio": 18.814,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 19.374,
+   "dur": 0.06
+  },
+  {
+   "palabra": "get",
+   "inicio": 19.434,
+   "dur": 0.2
+  },
+  {
+   "palabra": "confused.",
+   "inicio": 19.634,
+   "dur": 0.5
+  },
+  {
+   "palabra": "You",
+   "inicio": 21.033,
+   "dur": 0.16
+  },
+  {
+   "palabra": "can",
+   "inicio": 21.193,
+   "dur": 0.2
+  },
+  {
+   "palabra": "see",
+   "inicio": 21.393,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 21.673,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hear",
+   "inicio": 21.833,
+   "dur": 0.2
+  },
+  {
+   "palabra": "things",
+   "inicio": 22.033,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 22.313,
+   "dur": 0.24
+  },
+  {
+   "palabra": "aren't",
+   "inicio": 22.553,
+   "dur": 0.24
+  },
+  {
+   "palabra": "there.",
+   "inicio": 22.793,
+   "dur": 0.28
+  }
+ ]
+}
