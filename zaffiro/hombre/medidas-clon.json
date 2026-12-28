@@ -1,0 +1,66 @@
+{
+ "lectores": [
+  [
+   124.2,
+   "/tmp/a_ti_silva_64kb.wav",
+   "a_ti_silva_64kb.mp3"
+  ],
+  [
+   137.0,
+   "/tmp/ars_silva_64kb.wav",
+   "ars_silva_64kb.mp3"
+  ]
+ ],
+ "clon-a-11": {
+  "f0_mediana": 133.9,
+  "f0_p90": 146.3,
+  "volumen_desv_db": 8.87,
+  "pico": 0.277,
+  "genero": {
+   "male": 0.998,
+   "female": 0.002
+  },
+  "dur": 7.6,
+  "ref": "a_ti_silva_64kb.mp3",
+  "ref_texto": "Tú no sabes, mas yo he soñado entre mis sueños color de armiño, horas de dicha con tus amores, besos ardientes, quedo suspiros, cuando la tarde se tiñe..."
+ },
+ "clon-a-23": {
+  "f0_mediana": 127.9,
+  "f0_p90": 155.8,
+  "volumen_desv_db": 9.62,
+  "pico": 0.272,
+  "genero": {
+   "male": 0.999,
+   "female": 0.001
+  },
+  "dur": 7.44,
+  "ref": "a_ti_silva_64kb.mp3",
+  "ref_texto": "Tú no sabes, mas yo he soñado entre mis sueños color de armiño, horas de dicha con tus amores, besos ardientes, quedo suspiros, cuando la tarde se tiñe..."
+ },
+ "clon-ars-11": {
+  "f0_mediana": 133.1,
+  "f0_p90": 164.1,
+  "volumen_desv_db": 8.37,
+  "pico": 0.174,
+  "genero": {
+   "male": 0.998,
+   "female": 0.002
+  },
+  "dur": 8.32,
+  "ref": "ars_silva_64kb.mp3",
+  "ref_texto": "El verso es un beso santo, pone de él tan solo un pensamiento puro, en cuyo fondo buscan irlientes las imágenes."
+ },
+ "clon-ars-23": {
+  "f0_mediana": 139.4,
+  "f0_p90": 166.6,
+  "volumen_desv_db": 6.92,
+  "pico": 0.218,
+  "genero": {
+   "male": 0.991,
+   "female": 0.009
+  },
+  "dur": 8.48,
+  "ref": "ars_silva_64kb.mp3",
+  "ref_texto": "El verso es un beso santo, pone de él tan solo un pensamiento puro, en cuyo fondo buscan irlientes las imágenes."
+ }
+}
