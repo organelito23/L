@@ -1,0 +1,58 @@
+name: Voz neutra colombiana Zaffiro
+
+on:
+  push:
+    branches: ["claude/zaffiro-voz"]
+    paths:
+      - "zaffiro/voz_neutra.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  INSTALAR: |
+    sudo apt-get install -y -q sox ffmpeg unzip >/dev/null
+    python -m venv /tmp/q && /tmp/q/bin/pip install -q torch torchaudio --extra-index-url https://download.pytorch.org/whl/cpu
+    /tmp/q/bin/pip install -q -U qwen-tts openai-whisper soundfile librosa transformers
+
+jobs:
+  elegir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: eval "$INSTALAR"
+      - run: /tmp/q/bin/python zaffiro/voz_neutra.py elegir
+      - name: Guardar
+        run: |
+          mkdir -p zaffiro/neutra && cp /tmp/salida/* zaffiro/neutra/
+          test -f zaffiro/neutra/elegida.wav
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add zaffiro/neutra && git commit -m "Voz neutra elegida [skip ci]"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+  frase:
+    needs: elegir
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        linea: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "claude/zaffiro-voz" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: eval "$INSTALAR"
+      - run: git pull origin claude/zaffiro-voz && /tmp/q/bin/python zaffiro/voz_neutra.py frase ${{ matrix.linea }}
+      - name: Guardar
+        run: |
+          mkdir -p zaffiro/neutra && cp /tmp/salida/* zaffiro/neutra/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add zaffiro/neutra && git commit -m "Frase neutra ${{ matrix.linea }} [skip ci]"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((RANDOM % 10 + 3)); done
