@@ -1,0 +1,84 @@
+{
+ "a-seductor": [
+  {
+   "i": 0,
+   "texto": "La gente olvida lo que le dijiste...",
+   "oido": " La gente olvida lo que le dijiste.",
+   "sim": 1.0,
+   "seed": 11,
+   "dur": 2.24
+  },
+  {
+   "i": 1,
+   "texto": "pero nunca olvida cómo olías.",
+   "oido": " pero nunca olvida cómo olías.",
+   "sim": 1.0,
+   "seed": 11,
+   "dur": 2.4
+  },
+  {
+   "i": 2,
+   "texto": "El olfato tiene un camino directo a la memoria... y a la emoción.",
+   "oido": " El olfato tiene un camino directo a la memoria y a la emoción.",
+   "sim": 1.0,
+   "seed": 11,
+   "dur": 4.56
+  },
+  {
+   "i": 3,
+   "texto": "Por eso un aroma hace que alguien piense en ti... aunque ya te hayas ido.",
+   "oido": " Por eso un aroma hace que alguien piense en ti, aunque ya te haya sido.",
+   "sim": 0.867,
+   "seed": 11,
+   "dur": 4.48
+  },
+  {
+   "i": 4,
+   "texto": "Y esta noche de Año Nuevo vas a abrazar a mucha gente.",
+   "oido": " Y esta noche de año nuevo vas a abrazar a mucha gente.",
+   "sim": 1.0,
+   "seed": 11,
+   "dur": 3.6
+  },
+  {
+   "i": 5,
+   "texto": "A las doce, en la fiesta... en ese abrazo que dura un segundo de más.",
+   "oido": " a las 12 en la fiesta en ese abrazo que dura un segundo de más.",
+   "sim": 0.966,
+   "seed": 11,
+   "dur": 4.88
+  },
+  {
+   "i": 6,
+   "texto": "Ese segundo... es tuyo.",
+   "oido": " Ese segundo es tuyo.",
+   "sim": 1.0,
+   "seed": 11,
+   "dur": 2.32
+  },
+  {
+   "i": 7,
+   "texto": "En Zafiro encuentras fragancias de calidad premium, de larga duración, para él y para ella.",
+   "oido": " En Saphiru encuentras franquicias de calidad premium, de larga duración, para él y para ella.",
+   "sim": 0.867,
+   "seed": 11,
+   "dur": 6.24
+  },
+  {
+   "i": 8,
+   "texto": "Y en diciembre, llevando dos perfumes, tienes diez por ciento de descuento en los dos.",
+   "oido": " Y en diciembre, llevando dos perfumes, tienes 10% de descuento en los dos.",
+   "sim": 0.889,
+   "seed": 11,
+   "dur": 6.56
+  },
+  {
+   "i": 9,
+   "texto": "Escríbenos por WhatsApp... y empieza el año siendo inolvidable.",
+   "oido": " Escríbenos por WhatsApp y empiece el año siendo inolvidable.",
+   "sim": 0.889,
+   "seed": 11,
+   "dur": 4.48
+  }
+ ]
+}
