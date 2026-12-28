@@ -1,0 +1,41 @@
+name: Voz Zaffiro (video de prueba)
+
+on:
+  push:
+    branches: ["claude/zaffiro-voz"]
+    paths:
+      - "zaffiro/guion.txt"
+      - "zaffiro/generar.py"
+      - ".github/workflows/zaffiro.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar
+        run: |
+          sudo apt-get install -y -q sox ffmpeg >/dev/null
+          python -m venv /tmp/q && /tmp/q/bin/pip install -q torch torchaudio --extra-index-url https://download.pytorch.org/whl/cpu
+          /tmp/q/bin/pip install -q -U qwen-tts openai-whisper soundfile edge-tts
+      - name: Generar
+        run: /tmp/q/bin/python zaffiro/generar.py
+      - name: Guardar los audios
+        if: always()
+        run: |
+          ls /tmp/salida/ || exit 0
+          mkdir -p zaffiro/salida && cp /tmp/salida/* zaffiro/salida/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add zaffiro/salida
+          if git diff --cached --quiet; then echo "nada nuevo"; exit 0; fi
+          git commit -m "Voz Zaffiro generada [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
