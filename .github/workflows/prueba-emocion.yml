@@ -1,0 +1,49 @@
+name: Prueba voces con emocion
+
+on:
+  push:
+    branches: ["claude/prueba-voz-1228"]
+    paths: ["datos/proyecto/gen/prueba/emocion.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    working-directory: datos/proyecto/gen
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        motor: [qwen-design, chatterbox]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar
+        run: |
+          sudo apt-get install -y -q sox ffmpeg >/dev/null
+          python -m venv /tmp/q
+          if [ "${{ matrix.motor }}" = "chatterbox" ]; then
+            /tmp/q/bin/pip install -q chatterbox-tts soundfile
+          else
+            /tmp/q/bin/pip install -q torch torchaudio --extra-index-url https://download.pytorch.org/whl/cpu
+            /tmp/q/bin/pip install -q -U qwen-tts soundfile
+          fi
+      - name: Narrar
+        run: /tmp/q/bin/python prueba/emocion.py "${{ matrix.motor }}"
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out/prueba 2>/dev/null || true
+          if git diff --cached --quiet; then echo "nada nuevo"; exit 0; fi
+          git commit -m "Prueba ${{ matrix.motor }} [skip ci]"
+          for i in 1 2 3 4 5 6; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((RANDOM % 20 + 5)); done
