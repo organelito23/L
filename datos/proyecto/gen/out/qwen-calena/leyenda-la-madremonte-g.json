@@ -1,0 +1,657 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si estás en el monte y de pronto los animales se callan... pedí permiso. Puede ser la Madremonte. Es una leyenda de Antioquia, Santander y los Llanos. Dicen que es mitad mujer y mitad monte: vestida de musgo y hojas, con el pelo de bejucos tapándole la cara. Cuida los ríos, los árboles y los animales. Y castiga a los cazadores, a los que tumban el monte... y a los hombres infieles. Te borra el camino, todo se llena de niebla, y das vueltas y vueltas sin poder salir. Y dicen que cuando se baña en los nacimientos de los ríos, el agua se enturbia y vienen las crecientes. Así que si en el monte todo se queda callado... pedí permiso. Seguime, que la próxima leyenda es el Hombre Caimán.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "estás",
+   "inicio": 0.32,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.6,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.78,
+   "dur": 0.1
+  },
+  {
+   "palabra": "monte",
+   "inicio": 0.88,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.52,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pronto",
+   "inicio": 1.64,
+   "dur": 0.26
+  },
+  {
+   "palabra": "los",
+   "inicio": 1.9,
+   "dur": 0.2
+  },
+  {
+   "palabra": "animales",
+   "inicio": 2.1,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.48,
+   "dur": 0.24
+  },
+  {
+   "palabra": "callan...",
+   "inicio": 2.72,
+   "dur": 0.92
+  },
+  {
+   "palabra": "pedí",
+   "inicio": 3.64,
+   "dur": 0.28
+  },
+  {
+   "palabra": "permiso.",
+   "inicio": 3.92,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Puede",
+   "inicio": 4.985,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ser",
+   "inicio": 5.225,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.465,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Madremonte.",
+   "inicio": 5.605,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Es",
+   "inicio": 6.772,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 6.952,
+   "dur": 0.16
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 7.112,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.512,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Antioquia,",
+   "inicio": 7.652,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Santander",
+   "inicio": 8.512,
+   "dur": 0.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.072,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 9.252,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Llanos.",
+   "inicio": 9.392,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 10.504,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.964,
+   "dur": 0.12
+  },
+  {
+   "palabra": "es",
+   "inicio": 11.084,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mitad",
+   "inicio": 11.204,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 11.464,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.964,
+   "dur": 0.28
+  },
+  {
+   "palabra": "mitad",
+   "inicio": 12.244,
+   "dur": 0.28
+  },
+  {
+   "palabra": "monte:",
+   "inicio": 12.524,
+   "dur": 0.4
+  },
+  {
+   "palabra": "vestida",
+   "inicio": 13.544,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.024,
+   "dur": 0.1
+  },
+  {
+   "palabra": "musgo",
+   "inicio": 14.124,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.484,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hojas,",
+   "inicio": 14.644,
+   "dur": 0.4
+  },
+  {
+   "palabra": "con",
+   "inicio": 15.404,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.504,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pelo",
+   "inicio": 15.644,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.844,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bejucos",
+   "inicio": 16.024,
+   "dur": 0.5
+  },
+  {
+   "palabra": "tapándole",
+   "inicio": 16.524,
+   "dur": 0.54
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.064,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cara.",
+   "inicio": 17.204,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cuida",
+   "inicio": 18.011,
+   "dur": 0.28
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.291,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ríos,",
+   "inicio": 18.431,
+   "dur": 0.52
+  },
+  {
+   "palabra": "los",
+   "inicio": 19.471,
+   "dur": 0.06
+  },
+  {
+   "palabra": "árboles",
+   "inicio": 19.531,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.031,
+   "dur": 0.22
+  },
+  {
+   "palabra": "los",
+   "inicio": 20.251,
+   "dur": 0.12
+  },
+  {
+   "palabra": "animales.",
+   "inicio": 20.371,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Y",
+   "inicio": 21.497,
+   "dur": 0.14
+  },
+  {
+   "palabra": "castiga",
+   "inicio": 21.637,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.137,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 22.217,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cazadores,",
+   "inicio": 22.337,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.217,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 23.257,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.417,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tumban",
+   "inicio": 23.537,
+   "dur": 0.42
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.957,
+   "dur": 0.12
+  },
+  {
+   "palabra": "monte...",
+   "inicio": 24.077,
+   "dur": 0.62
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.697,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.997,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 25.057,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hombres",
+   "inicio": 25.197,
+   "dur": 0.28
+  },
+  {
+   "palabra": "infieles.",
+   "inicio": 25.477,
+   "dur": 0.7
+  },
+  {
+   "palabra": "Te",
+   "inicio": 26.812,
+   "dur": 0.14
+  },
+  {
+   "palabra": "borra",
+   "inicio": 26.952,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 27.232,
+   "dur": 0.08
+  },
+  {
+   "palabra": "camino,",
+   "inicio": 27.312,
+   "dur": 0.38
+  },
+  {
+   "palabra": "todo",
+   "inicio": 28.232,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 28.412,
+   "dur": 0.2
+  },
+  {
+   "palabra": "llena",
+   "inicio": 28.612,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.872,
+   "dur": 0.12
+  },
+  {
+   "palabra": "niebla,",
+   "inicio": 28.992,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.732,
+   "dur": 0.26
+  },
+  {
+   "palabra": "das",
+   "inicio": 29.992,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vueltas",
+   "inicio": 30.152,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.672,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vueltas",
+   "inicio": 30.772,
+   "dur": 0.42
+  },
+  {
+   "palabra": "sin",
+   "inicio": 31.192,
+   "dur": 0.12
+  },
+  {
+   "palabra": "poder",
+   "inicio": 31.312,
+   "dur": 0.26
+  },
+  {
+   "palabra": "salir.",
+   "inicio": 31.572,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Y",
+   "inicio": 32.535,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 32.715,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 32.955,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 33.135,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 33.375,
+   "dur": 0.22
+  },
+  {
+   "palabra": "baña",
+   "inicio": 33.595,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 33.895,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 33.955,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nacimientos",
+   "inicio": 34.055,
+   "dur": 0.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 34.575,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 34.735,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ríos,",
+   "inicio": 34.855,
+   "dur": 0.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 35.575,
+   "dur": 0.26
+  },
+  {
+   "palabra": "agua",
+   "inicio": 35.835,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 36.035,
+   "dur": 0.16
+  },
+  {
+   "palabra": "enturbia",
+   "inicio": 36.195,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.735,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vienen",
+   "inicio": 36.915,
+   "dur": 0.22
+  },
+  {
+   "palabra": "las",
+   "inicio": 37.135,
+   "dur": 0.16
+  },
+  {
+   "palabra": "crecientes.",
+   "inicio": 37.295,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Así",
+   "inicio": 38.44,
+   "dur": 0.165
+  },
+  {
+   "palabra": "que",
+   "inicio": 38.623,
+   "dur": 0.165
+  },
+  {
+   "palabra": "si",
+   "inicio": 38.807,
+   "dur": 0.165
+  },
+  {
+   "palabra": "en",
+   "inicio": 38.991,
+   "dur": 0.165
+  },
+  {
+   "palabra": "el",
+   "inicio": 39.174,
+   "dur": 0.165
+  },
+  {
+   "palabra": "monte",
+   "inicio": 39.358,
+   "dur": 0.165
+  },
+  {
+   "palabra": "todo",
+   "inicio": 39.542,
+   "dur": 0.165
+  },
+  {
+   "palabra": "se",
+   "inicio": 39.725,
+   "dur": 0.165
+  },
+  {
+   "palabra": "queda",
+   "inicio": 39.909,
+   "dur": 0.165
+  },
+  {
+   "palabra": "callado...",
+   "inicio": 40.092,
+   "dur": 0.165
+  },
+  {
+   "palabra": "pedí",
+   "inicio": 40.441,
+   "dur": 1.4
+  },
+  {
+   "palabra": "permiso.",
+   "inicio": 41.841,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 42.851,
+   "dur": 0.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 43.831,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 44.011,
+   "dur": 0.1
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 44.111,
+   "dur": 0.26
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 44.371,
+   "dur": 0.56
+  },
+  {
+   "palabra": "es",
+   "inicio": 44.931,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 45.131,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Hombre",
+   "inicio": 45.291,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Caimán.",
+   "inicio": 45.611,
+   "dur": 0.38
+  }
+ ]
+}
