@@ -1,0 +1,877 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "¿Vos te levantás de noche al baño? Pues antes de bajar los pies de la cama... mirá bien debajo. Es la Mano Peluda. Una mano llena de pelo, el doble de grande que la de un adulto, con unas uñas largas y afiladas. La cuentan sobre todo en Boyacá, cerca de Ráquira y Villa de Leyva, y dicen que su escondite favorito son los conventos. Se mete debajo de las camas, detrás de las puertas, en las ventanas y en los baños... y por donde pasa deja un rastro de agua. Va por los niños que se levantan de noche, y por los que no le hacen caso a los papás. Te agarra con una mano helada... y te arrastra. Dicen que es rapidísima y muy fuerte, y que lo único que la espanta es el agua bendita. Muchos creen que la inventaron pa' que los niños fueran al baño antes de acostarse. Pero por si acaso... no bajés los pies de la cama. Seguime, que la próxima leyenda es la Madre de Agua.",
+ "palabras": [
+  {
+   "palabra": "¿Vos",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "te",
+   "inicio": 0.32,
+   "dur": 0.1
+  },
+  {
+   "palabra": "levantás",
+   "inicio": 0.42,
+   "dur": 0.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.94,
+   "dur": 0.1
+  },
+  {
+   "palabra": "noche",
+   "inicio": 1.04,
+   "dur": 0.2
+  },
+  {
+   "palabra": "al",
+   "inicio": 1.24,
+   "dur": 0.18
+  },
+  {
+   "palabra": "baño?",
+   "inicio": 1.42,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Pues",
+   "inicio": 2.325,
+   "dur": 0.156
+  },
+  {
+   "palabra": "antes",
+   "inicio": 2.498,
+   "dur": 0.156
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.827,
+   "dur": 0.06
+  },
+  {
+   "palabra": "bajar",
+   "inicio": 2.894,
+   "dur": 0.418
+  },
+  {
+   "palabra": "los",
+   "inicio": 3.359,
+   "dur": 0.419
+  },
+  {
+   "palabra": "pies",
+   "inicio": 3.824,
+   "dur": 0.419
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.707,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.207,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cama...",
+   "inicio": 5.216,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mirá",
+   "inicio": 5.306,
+   "dur": 0.08
+  },
+  {
+   "palabra": "bien",
+   "inicio": 5.395,
+   "dur": 0.08
+  },
+  {
+   "palabra": "debajo.",
+   "inicio": 5.484,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Es",
+   "inicio": 6.104,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.264,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Mano",
+   "inicio": 6.424,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Peluda.",
+   "inicio": 6.684,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Una",
+   "inicio": 7.702,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mano",
+   "inicio": 7.902,
+   "dur": 0.28
+  },
+  {
+   "palabra": "llena",
+   "inicio": 8.182,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.522,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pelo,",
+   "inicio": 8.642,
+   "dur": 0.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.422,
+   "dur": 0.16
+  },
+  {
+   "palabra": "doble",
+   "inicio": 9.582,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.842,
+   "dur": 0.14
+  },
+  {
+   "palabra": "grande",
+   "inicio": 9.982,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.282,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.502,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.642,
+   "dur": 0.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 10.762,
+   "dur": 0.12
+  },
+  {
+   "palabra": "adulto,",
+   "inicio": 10.882,
+   "dur": 0.54
+  },
+  {
+   "palabra": "con",
+   "inicio": 11.702,
+   "dur": 0.12
+  },
+  {
+   "palabra": "unas",
+   "inicio": 11.822,
+   "dur": 0.2
+  },
+  {
+   "palabra": "uñas",
+   "inicio": 12.022,
+   "dur": 0.28
+  },
+  {
+   "palabra": "largas",
+   "inicio": 12.302,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.782,
+   "dur": 0.12
+  },
+  {
+   "palabra": "afiladas.",
+   "inicio": 12.902,
+   "dur": 0.4
+  },
+  {
+   "palabra": "La",
+   "inicio": 13.954,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 14.114,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 14.494,
+   "dur": 0.18
+  },
+  {
+   "palabra": "todo",
+   "inicio": 14.674,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.934,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Boyacá,",
+   "inicio": 15.134,
+   "dur": 0.52
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 16.034,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.454,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Ráquira",
+   "inicio": 16.654,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.134,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Villa",
+   "inicio": 17.274,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.514,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Leyva,",
+   "inicio": 17.674,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.714,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 18.814,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.074,
+   "dur": 0.18
+  },
+  {
+   "palabra": "su",
+   "inicio": 19.254,
+   "dur": 0.16
+  },
+  {
+   "palabra": "escondite",
+   "inicio": 19.414,
+   "dur": 0.44
+  },
+  {
+   "palabra": "favorito",
+   "inicio": 19.854,
+   "dur": 0.56
+  },
+  {
+   "palabra": "son",
+   "inicio": 20.414,
+   "dur": 0.28
+  },
+  {
+   "palabra": "los",
+   "inicio": 20.694,
+   "dur": 0.12
+  },
+  {
+   "palabra": "conventos.",
+   "inicio": 20.814,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Se",
+   "inicio": 22.041,
+   "dur": 0.32
+  },
+  {
+   "palabra": "mete",
+   "inicio": 22.361,
+   "dur": 0.24
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 22.601,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.021,
+   "dur": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 23.181,
+   "dur": 0.14
+  },
+  {
+   "palabra": "camas,",
+   "inicio": 23.321,
+   "dur": 0.6
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 24.101,
+   "dur": 0.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.601,
+   "dur": 0.1
+  },
+  {
+   "palabra": "las",
+   "inicio": 24.701,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puertas,",
+   "inicio": 24.821,
+   "dur": 0.46
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.721,
+   "dur": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 25.881,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ventanas",
+   "inicio": 26.001,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.521,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.761,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 26.821,
+   "dur": 0.12
+  },
+  {
+   "palabra": "baños...",
+   "inicio": 26.941,
+   "dur": 0.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.741,
+   "dur": 0.3
+  },
+  {
+   "palabra": "por",
+   "inicio": 28.041,
+   "dur": 0.16
+  },
+  {
+   "palabra": "donde",
+   "inicio": 28.201,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 28.381,
+   "dur": 0.36
+  },
+  {
+   "palabra": "deja",
+   "inicio": 28.741,
+   "dur": 0.36
+  },
+  {
+   "palabra": "un",
+   "inicio": 29.101,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rastro",
+   "inicio": 29.281,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.681,
+   "dur": 0.1
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 29.781,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Va",
+   "inicio": 30.642,
+   "dur": 0.2
+  },
+  {
+   "palabra": "por",
+   "inicio": 30.842,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 30.982,
+   "dur": 0.16
+  },
+  {
+   "palabra": "niños",
+   "inicio": 31.142,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 31.402,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 31.602,
+   "dur": 0.12
+  },
+  {
+   "palabra": "levantan",
+   "inicio": 31.722,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 32.122,
+   "dur": 0.08
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 32.202,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.762,
+   "dur": 0.34
+  },
+  {
+   "palabra": "por",
+   "inicio": 33.102,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 33.262,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 33.422,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 33.562,
+   "dur": 0.14
+  },
+  {
+   "palabra": "le",
+   "inicio": 33.702,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hacen",
+   "inicio": 33.822,
+   "dur": 0.18
+  },
+  {
+   "palabra": "caso",
+   "inicio": 34.002,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 34.282,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 34.422,
+   "dur": 0.1
+  },
+  {
+   "palabra": "papás.",
+   "inicio": 34.522,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Te",
+   "inicio": 35.513,
+   "dur": 0.12
+  },
+  {
+   "palabra": "agarra",
+   "inicio": 35.633,
+   "dur": 0.36
+  },
+  {
+   "palabra": "con",
+   "inicio": 35.993,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 36.133,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mano",
+   "inicio": 36.313,
+   "dur": 0.26
+  },
+  {
+   "palabra": "helada...",
+   "inicio": 36.573,
+   "dur": 0.86
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.433,
+   "dur": 0.34
+  },
+  {
+   "palabra": "te",
+   "inicio": 37.773,
+   "dur": 0.1
+  },
+  {
+   "palabra": "arrastra.",
+   "inicio": 37.873,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 38.898,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 39.358,
+   "dur": 0.12
+  },
+  {
+   "palabra": "es",
+   "inicio": 39.478,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rapidísima",
+   "inicio": 39.598,
+   "dur": 0.74
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.338,
+   "dur": 0.1
+  },
+  {
+   "palabra": "muy",
+   "inicio": 40.438,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fuerte,",
+   "inicio": 40.598,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.218,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 41.478,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lo",
+   "inicio": 41.578,
+   "dur": 0.14
+  },
+  {
+   "palabra": "único",
+   "inicio": 41.718,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 41.958,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 42.118,
+   "dur": 0.12
+  },
+  {
+   "palabra": "espanta",
+   "inicio": 42.238,
+   "dur": 0.4
+  },
+  {
+   "palabra": "es",
+   "inicio": 42.638,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 42.838,
+   "dur": 0.14
+  },
+  {
+   "palabra": "agua",
+   "inicio": 42.978,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bendita.",
+   "inicio": 43.158,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Muchos",
+   "inicio": 44.228,
+   "dur": 0.216
+  },
+  {
+   "palabra": "creen",
+   "inicio": 44.684,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 44.924,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 45.024,
+   "dur": 0.14
+  },
+  {
+   "palabra": "inventaron",
+   "inicio": 45.164,
+   "dur": 0.58
+  },
+  {
+   "palabra": "pa'",
+   "inicio": 45.755,
+   "dur": 0.099
+  },
+  {
+   "palabra": "que",
+   "inicio": 45.964,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 46.164,
+   "dur": 0.14
+  },
+  {
+   "palabra": "niños",
+   "inicio": 46.304,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fueran",
+   "inicio": 46.604,
+   "dur": 0.42
+  },
+  {
+   "palabra": "al",
+   "inicio": 47.024,
+   "dur": 0.1
+  },
+  {
+   "palabra": "baño",
+   "inicio": 47.124,
+   "dur": 0.3
+  },
+  {
+   "palabra": "antes",
+   "inicio": 47.424,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 47.644,
+   "dur": 0.16
+  },
+  {
+   "palabra": "acostarse.",
+   "inicio": 47.804,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 48.927,
+   "dur": 0.227
+  },
+  {
+   "palabra": "por",
+   "inicio": 49.179,
+   "dur": 0.227
+  },
+  {
+   "palabra": "si",
+   "inicio": 49.43,
+   "dur": 0.227
+  },
+  {
+   "palabra": "acaso...",
+   "inicio": 49.682,
+   "dur": 0.227
+  },
+  {
+   "palabra": "no",
+   "inicio": 49.934,
+   "dur": 0.227
+  },
+  {
+   "palabra": "bajés",
+   "inicio": 50.186,
+   "dur": 0.227
+  },
+  {
+   "palabra": "los",
+   "inicio": 50.437,
+   "dur": 0.227
+  },
+  {
+   "palabra": "pies",
+   "inicio": 50.689,
+   "dur": 0.227
+  },
+  {
+   "palabra": "de",
+   "inicio": 50.941,
+   "dur": 0.227
+  },
+  {
+   "palabra": "la",
+   "inicio": 51.193,
+   "dur": 0.227
+  },
+  {
+   "palabra": "cama.",
+   "inicio": 51.444,
+   "dur": 0.227
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 52.373,
+   "dur": 0.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 53.253,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 53.373,
+   "dur": 0.12
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 53.493,
+   "dur": 0.3
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 53.793,
+   "dur": 0.54
+  },
+  {
+   "palabra": "es",
+   "inicio": 54.333,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 54.573,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Madre",
+   "inicio": 54.733,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 55.073,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Agua.",
+   "inicio": 55.213,
+   "dur": 0.32
+  }
+ ]
+}
