@@ -1,2 +1,1 @@
-# una línea por motor: motor: guion1, guion2
-qwen-calena: leyenda-la-tunda-g, leyenda-el-mohan-g, leyenda-la-patasola-v2-g, leyenda-la-madremonte-g, leyenda-la-llorona-v2-g, leyenda-el-silbon-g, turno-noche-1301-parte1, turno-noche-1301-parte2b
+qwen-calena: leyenda-el-mohan-g
