@@ -1,0 +1,432 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. No contesté. El citófono timbró... y timbró. Conté cuarenta veces. Y de pronto... paró. Silencio. Solo la lluvia. Respiré. Me tomé el tinto. Y entonces alguien tocó el vidrio de la portería. Tres veces. Pero no desde la calle. Desde adentro del edificio. Levanté la linterna... y en el vidrio empañado, con un dedo, alguien había escrito: ¿por qué no contestás? ¿Salgo a mirar... o llamo a la administradora? Comentá A o B, y seguime: la que gane es la parte tres.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.3,
+   "dur": 0.1
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "No",
+   "inicio": 1.122,
+   "dur": 0.16
+  },
+  {
+   "palabra": "contesté.",
+   "inicio": 1.282,
+   "dur": 0.46
+  },
+  {
+   "palabra": "El",
+   "inicio": 2.366,
+   "dur": 0.18
+  },
+  {
+   "palabra": "citófono",
+   "inicio": 2.546,
+   "dur": 0.6
+  },
+  {
+   "palabra": "timbró...",
+   "inicio": 3.146,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.646,
+   "dur": 0.5
+  },
+  {
+   "palabra": "timbró.",
+   "inicio": 4.146,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Conté",
+   "inicio": 5.259,
+   "dur": 0.38
+  },
+  {
+   "palabra": "cuarenta",
+   "inicio": 5.639,
+   "dur": 0.52
+  },
+  {
+   "palabra": "veces.",
+   "inicio": 6.159,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 7.472,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.752,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pronto...",
+   "inicio": 7.872,
+   "dur": 1.02
+  },
+  {
+   "palabra": "paró.",
+   "inicio": 8.892,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Silencio.",
+   "inicio": 9.809,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 10.875,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.235,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lluvia.",
+   "inicio": 11.415,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Respiré.",
+   "inicio": 12.382,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Me",
+   "inicio": 13.457,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tomé",
+   "inicio": 13.617,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.897,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tinto.",
+   "inicio": 13.957,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.88,
+   "dur": 0.14
+  },
+  {
+   "palabra": "entonces",
+   "inicio": 15.02,
+   "dur": 0.28
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 15.3,
+   "dur": 0.36
+  },
+  {
+   "palabra": "tocó",
+   "inicio": 15.66,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.04,
+   "dur": 0.08
+  },
+  {
+   "palabra": "vidrio",
+   "inicio": 16.119,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.46,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.58,
+   "dur": 0.1
+  },
+  {
+   "palabra": "portería.",
+   "inicio": 16.68,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Tres",
+   "inicio": 17.806,
+   "dur": 0.22
+  },
+  {
+   "palabra": "veces.",
+   "inicio": 18.026,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 18.985,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.145,
+   "dur": 0.24
+  },
+  {
+   "palabra": "desde",
+   "inicio": 19.385,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.605,
+   "dur": 0.2
+  },
+  {
+   "palabra": "calle.",
+   "inicio": 19.805,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Desde",
+   "inicio": 20.769,
+   "dur": 0.42
+  },
+  {
+   "palabra": "adentro",
+   "inicio": 21.189,
+   "dur": 0.4
+  },
+  {
+   "palabra": "del",
+   "inicio": 21.589,
+   "dur": 0.1
+  },
+  {
+   "palabra": "edificio.",
+   "inicio": 21.689,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Levanté",
+   "inicio": 22.693,
+   "dur": 0.46
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.153,
+   "dur": 0.06
+  },
+  {
+   "palabra": "linterna...",
+   "inicio": 23.193,
+   "dur": 0.9
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.093,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.433,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.533,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vidrio",
+   "inicio": 24.653,
+   "dur": 0.28
+  },
+  {
+   "palabra": "empañado,",
+   "inicio": 24.933,
+   "dur": 0.6
+  },
+  {
+   "palabra": "con",
+   "inicio": 25.953,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 26.093,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dedo,",
+   "inicio": 26.233,
+   "dur": 0.44
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 26.973,
+   "dur": 0.22
+  },
+  {
+   "palabra": "había",
+   "inicio": 27.193,
+   "dur": 0.26
+  },
+  {
+   "palabra": "escrito:",
+   "inicio": 27.453,
+   "dur": 0.26
+  },
+  {
+   "palabra": "¿por",
+   "inicio": 28.373,
+   "dur": 0.12
+  },
+  {
+   "palabra": "qué",
+   "inicio": 28.493,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 28.633,
+   "dur": 0.12
+  },
+  {
+   "palabra": "contestás?",
+   "inicio": 28.753,
+   "dur": 0.5
+  },
+  {
+   "palabra": "¿Salgo",
+   "inicio": 29.955,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.335,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mirar...",
+   "inicio": 30.395,
+   "dur": 0.66
+  },
+  {
+   "palabra": "o",
+   "inicio": 31.055,
+   "dur": 0.42
+  },
+  {
+   "palabra": "llamo",
+   "inicio": 31.475,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 31.795,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 31.895,
+   "dur": 0.06
+  },
+  {
+   "palabra": "administradora?",
+   "inicio": 31.955,
+   "dur": 0.74
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 33.378,
+   "dur": 0.4
+  },
+  {
+   "palabra": "A",
+   "inicio": 33.778,
+   "dur": 0.3
+  },
+  {
+   "palabra": "o",
+   "inicio": 34.078,
+   "dur": 0.1
+  },
+  {
+   "palabra": "B,",
+   "inicio": 34.178,
+   "dur": 0.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.738,
+   "dur": 0.08
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 34.818,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.858,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 36.138,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gane",
+   "inicio": 36.278,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 36.578,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.878,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 36.998,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tres.",
+   "inicio": 37.218,
+   "dur": 0.28
+  }
+ ]
+}
