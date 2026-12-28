@@ -1,0 +1,35 @@
+{
+ "preset-Uncle_Fu-11": {
+  "f0_mediana": 220.1,
+  "f0_p90": 387.6,
+  "volumen_desv_db": 6.12,
+  "pico": 0.551,
+  "genero": {
+   "male": 0.999,
+   "female": 0.001
+  },
+  "dur": 7.68
+ },
+ "preset-Ryan-11": {
+  "f0_mediana": 105.1,
+  "f0_p90": 137.6,
+  "volumen_desv_db": 6.92,
+  "pico": 0.231,
+  "genero": {
+   "male": 0.999,
+   "female": 0.001
+  },
+  "dur": 12.64
+ },
+ "preset-Aiden-11": {
+  "f0_mediana": 92.5,
+  "f0_p90": 113.3,
+  "volumen_desv_db": 6.47,
+  "pico": 0.241,
+  "genero": {
+   "male": 0.998,
+   "female": 0.002
+  },
+  "dur": 11.68
+ }
+}
