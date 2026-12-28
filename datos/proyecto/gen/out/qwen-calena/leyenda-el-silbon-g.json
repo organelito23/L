@@ -1,0 +1,537 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si una noche en el llano oyes un silbido muy cerquita... tranquilo. Pero si lo oyes lejos... corre. Es El Silbón, el espanto de los llanos de Venezuela y Colombia. Cuenta la leyenda que era un joven malcriado que mató a su propio papá. Su abuelo lo amarró, lo azotó, y lo maldijo a vagar para siempre. Desde entonces camina de noche: flaco, altísimo, y con sombrero... cargando un costal con los huesos de su papá. Su silbido sube nota por nota. Dicen que solo lo espantan los perros... y el ají. ¿Tú lo has oído? Cuéntame en los comentarios, y sígueme para la próxima leyenda.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 0.18,
+   "dur": 0.16
+  },
+  {
+   "palabra": "noche",
+   "inicio": 0.34,
+   "dur": 0.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.66,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.86,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llano",
+   "inicio": 0.98,
+   "dur": 0.36
+  },
+  {
+   "palabra": "oyes",
+   "inicio": 1.34,
+   "dur": 0.36
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.7,
+   "dur": 0.16
+  },
+  {
+   "palabra": "silbido",
+   "inicio": 1.86,
+   "dur": 0.42
+  },
+  {
+   "palabra": "muy",
+   "inicio": 2.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cerquita...",
+   "inicio": 2.52,
+   "dur": 1.0
+  },
+  {
+   "palabra": "tranquilo.",
+   "inicio": 3.52,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 4.614,
+   "dur": 0.18
+  },
+  {
+   "palabra": "si",
+   "inicio": 4.794,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.974,
+   "dur": 0.18
+  },
+  {
+   "palabra": "oyes",
+   "inicio": 5.154,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lejos...",
+   "inicio": 5.374,
+   "dur": 0.9
+  },
+  {
+   "palabra": "corre.",
+   "inicio": 6.274,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Es",
+   "inicio": 7.127,
+   "dur": 0.2
+  },
+  {
+   "palabra": "El",
+   "inicio": 7.327,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Silbón,",
+   "inicio": 7.467,
+   "dur": 0.46
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.427,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espanto",
+   "inicio": 8.527,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.987,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 9.147,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llanos",
+   "inicio": 9.267,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.567,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Venezuela",
+   "inicio": 9.667,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.107,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Colombia.",
+   "inicio": 10.307,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Cuenta",
+   "inicio": 11.35,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.61,
+   "dur": 0.12
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 11.73,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 12.17,
+   "dur": 0.24
+  },
+  {
+   "palabra": "era",
+   "inicio": 12.41,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.57,
+   "dur": 0.14
+  },
+  {
+   "palabra": "joven",
+   "inicio": 12.71,
+   "dur": 0.32
+  },
+  {
+   "palabra": "malcriado",
+   "inicio": 13.03,
+   "dur": 0.56
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.59,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mató",
+   "inicio": 13.75,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.05,
+   "dur": 0.08
+  },
+  {
+   "palabra": "su",
+   "inicio": 14.13,
+   "dur": 0.1
+  },
+  {
+   "palabra": "propio",
+   "inicio": 14.23,
+   "dur": 0.26
+  },
+  {
+   "palabra": "papá.",
+   "inicio": 14.49,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Su",
+   "inicio": 15.448,
+   "dur": 0.18
+  },
+  {
+   "palabra": "abuelo",
+   "inicio": 15.628,
+   "dur": 0.42
+  },
+  {
+   "palabra": "lo",
+   "inicio": 16.048,
+   "dur": 0.1
+  },
+  {
+   "palabra": "amarró,",
+   "inicio": 16.148,
+   "dur": 0.74
+  },
+  {
+   "palabra": "lo",
+   "inicio": 16.968,
+   "dur": 0.1
+  },
+  {
+   "palabra": "azotó,",
+   "inicio": 17.068,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.968,
+   "dur": 0.06
+  },
+  {
+   "palabra": "lo",
+   "inicio": 17.988,
+   "dur": 0.1
+  },
+  {
+   "palabra": "maldijo",
+   "inicio": 18.088,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.528,
+   "dur": 0.08
+  },
+  {
+   "palabra": "vagar",
+   "inicio": 18.608,
+   "dur": 0.38
+  },
+  {
+   "palabra": "para",
+   "inicio": 18.988,
+   "dur": 0.16
+  },
+  {
+   "palabra": "siempre.",
+   "inicio": 19.148,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Desde",
+   "inicio": 20.166,
+   "dur": 0.32
+  },
+  {
+   "palabra": "entonces",
+   "inicio": 20.486,
+   "dur": 0.4
+  },
+  {
+   "palabra": "camina",
+   "inicio": 20.886,
+   "dur": 0.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.446,
+   "dur": 0.1
+  },
+  {
+   "palabra": "noche:",
+   "inicio": 21.546,
+   "dur": 0.28
+  },
+  {
+   "palabra": "flaco,",
+   "inicio": 22.406,
+   "dur": 0.66
+  },
+  {
+   "palabra": "altísimo,",
+   "inicio": 23.566,
+   "dur": 0.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.726,
+   "dur": 0.06
+  },
+  {
+   "palabra": "con",
+   "inicio": 24.766,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sombrero...",
+   "inicio": 24.906,
+   "dur": 0.54
+  },
+  {
+   "palabra": "cargando",
+   "inicio": 26.181,
+   "dur": 0.42
+  },
+  {
+   "palabra": "un",
+   "inicio": 26.601,
+   "dur": 0.1
+  },
+  {
+   "palabra": "costal",
+   "inicio": 26.701,
+   "dur": 0.42
+  },
+  {
+   "palabra": "con",
+   "inicio": 27.121,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 27.261,
+   "dur": 0.14
+  },
+  {
+   "palabra": "huesos",
+   "inicio": 27.401,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.701,
+   "dur": 0.1
+  },
+  {
+   "palabra": "su",
+   "inicio": 27.801,
+   "dur": 0.1
+  },
+  {
+   "palabra": "papá.",
+   "inicio": 27.901,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Su",
+   "inicio": 28.802,
+   "dur": 0.42
+  },
+  {
+   "palabra": "silbido",
+   "inicio": 29.222,
+   "dur": 0.48
+  },
+  {
+   "palabra": "sube",
+   "inicio": 29.702,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nota",
+   "inicio": 30.062,
+   "dur": 0.2
+  },
+  {
+   "palabra": "por",
+   "inicio": 30.262,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nota.",
+   "inicio": 30.542,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 31.497,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 31.897,
+   "dur": 0.14
+  },
+  {
+   "palabra": "solo",
+   "inicio": 32.037,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lo",
+   "inicio": 32.297,
+   "dur": 0.16
+  },
+  {
+   "palabra": "espantan",
+   "inicio": 32.457,
+   "dur": 0.42
+  },
+  {
+   "palabra": "los",
+   "inicio": 32.877,
+   "dur": 0.14
+  },
+  {
+   "palabra": "perros...",
+   "inicio": 33.017,
+   "dur": 0.98
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.997,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 34.177,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ají.",
+   "inicio": 34.297,
+   "dur": 0.32
+  },
+  {
+   "palabra": "¿Tú",
+   "inicio": 35.194,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lo",
+   "inicio": 35.334,
+   "dur": 0.08
+  },
+  {
+   "palabra": "has",
+   "inicio": 35.414,
+   "dur": 0.14
+  },
+  {
+   "palabra": "oído?",
+   "inicio": 35.554,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Cuéntame",
+   "inicio": 36.557,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 36.937,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 37.077,
+   "dur": 0.1
+  },
+  {
+   "palabra": "comentarios,",
+   "inicio": 37.177,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.157,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sígueme",
+   "inicio": 38.497,
+   "dur": 0.42
+  },
+  {
+   "palabra": "para",
+   "inicio": 38.917,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 39.157,
+   "dur": 0.16
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 39.317,
+   "dur": 0.3
+  },
+  {
+   "palabra": "leyenda.",
+   "inicio": 39.617,
+   "dur": 0.56
+  }
+ ]
+}
