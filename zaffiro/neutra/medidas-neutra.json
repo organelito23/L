@@ -1,0 +1,94 @@
+[
+ {
+  "ref": {
+   "f0_mediana": 114.6,
+   "f0_p90": 138.6,
+   "volumen_desv_db": 6.73,
+   "pico": 0.78,
+   "dur": 10.62,
+   "ppm": 164,
+   "hombre": 0.999,
+   "hablante": "com_05223",
+   "texto": "Tengo muchas computadoras y cassettes viejas Los hijos del presidente se han quedado en un campamento de verano en Rosario ¿Hay algún establecimiento que me pueda dar como referencia?"
+  },
+  "clon": {
+   "f0_mediana": 100.3,
+   "f0_p90": 119.6,
+   "volumen_desv_db": 6.32,
+   "pico": 0.653,
+   "dur": 3.46,
+   "ppm": 208,
+   "hombre": 0.999
+  },
+  "pasa": true
+ },
+ {
+  "ref": {
+   "f0_mediana": 114.3,
+   "f0_p90": 129.4,
+   "volumen_desv_db": 5.88,
+   "pico": 0.704,
+   "dur": 13.92,
+   "ppm": 185,
+   "hombre": 0.999,
+   "hablante": "com_02436",
+   "texto": "Recomiéndame una buena película de cine de arte. La pronunciación del francés es difícil ¿Te gustan los chocolates? La obscuridad del pozo era obscena por naturaleza Las chicas superpoderosas es un programa muy popular y sale todas las tardes de dos a cinco."
+  },
+  "clon": {
+   "f0_mediana": 115.9,
+   "f0_p90": 127.2,
+   "volumen_desv_db": 6.37,
+   "pico": 0.47,
+   "dur": 3.49,
+   "ppm": 206,
+   "hombre": 0.999
+  },
+  "pasa": true
+ },
+ {
+  "ref": {
+   "f0_mediana": 115.9,
+   "f0_p90": 135.5,
+   "volumen_desv_db": 6.73,
+   "pico": 0.856,
+   "dur": 10.62,
+   "ppm": 198,
+   "hombre": 0.999,
+   "hablante": "com_01523",
+   "texto": "Por las tardes se escucha música en la Plaza. El Llano en Llamas es un clásico de Juan Rulfo El precio del boleto del concierto por persona y sin descuento es de trescientos veinte pesos"
+  },
+  "clon": {
+   "f0_mediana": 110.0,
+   "f0_p90": 129.8,
+   "volumen_desv_db": 5.94,
+   "pico": 0.54,
+   "dur": 3.49,
+   "ppm": 206,
+   "hombre": 0.999
+  },
+  "pasa": true
+ },
+ {
+  "ref": {
+   "f0_mediana": 119.3,
+   "f0_p90": 161.9,
+   "volumen_desv_db": 7.88,
+   "pico": 0.679,
+   "dur": 10.21,
+   "ppm": 153,
+   "hombre": 0.999,
+   "hablante": "com_08421",
+   "texto": "El Llano en Llamas es un clásico de Juan Rulfo Ayer llovió mucho, y llegue tarde a mi reunión Esa palabra no tiene un origen conocido"
+  },
+  "clon": {
+   "f0_mediana": 145.2,
+   "f0_p90": 185.1,
+   "volumen_desv_db": 7.27,
+   "pico": 0.502,
+   "dur": 4.42,
+   "ppm": 163,
+   "hombre": 0.999
+  },
+  "pasa": false
+ }
+]
