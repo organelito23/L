@@ -1,0 +1,867 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "¿Vos sabés por qué hay tres cruces en ese cerro de Cali? Dicen que no son de adorno... son una cárcel. Es el Buziraco. Cuentan que en la Colonia lo adoraban en Cartagena, en el cerro de La Popa, alrededor de una fogata. Unos frailes lo exorcizaron y lo echaron de allá... y el Buziraco se vino pa' Cali. Se adueñó del cerro, y desde arriba se reía de la gente que rezaba. Y empezaron los incendios, las pestes, las sequías y las inundaciones. En 1837 unos frailes subieron y clavaron tres cruces de guadua. Pero en 1937 el padre Marco Tulio Collazos mandó a hacer las cruces de cemento, pa' encerrarlo de una vez. Las inauguraron en 1938. Dicen que su celda quedó entre la segunda y la tercera cruz. Y todavía hay caleños que le echan la culpa al Buziraco de lo malo que le pasa a la ciudad. Así que cuando subás a las Tres Cruces... no te quedés de noche. Seguime, que la próxima leyenda es Juan Machete.",
+ "palabras": [
+  {
+   "palabra": "¿Vos",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sabés",
+   "inicio": 0.28,
+   "dur": 0.3
+  },
+  {
+   "palabra": "por",
+   "inicio": 0.58,
+   "dur": 0.14
+  },
+  {
+   "palabra": "qué",
+   "inicio": 0.72,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hay",
+   "inicio": 0.96,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tres",
+   "inicio": 1.14,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cruces",
+   "inicio": 1.38,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.86,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ese",
+   "inicio": 2.08,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cerro",
+   "inicio": 2.24,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.64,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cali?",
+   "inicio": 2.74,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 3.695,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.115,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.255,
+   "dur": 0.24
+  },
+  {
+   "palabra": "son",
+   "inicio": 4.495,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.735,
+   "dur": 0.14
+  },
+  {
+   "palabra": "adorno...",
+   "inicio": 4.875,
+   "dur": 0.86
+  },
+  {
+   "palabra": "son",
+   "inicio": 5.735,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 5.855,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cárcel.",
+   "inicio": 6.095,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Es",
+   "inicio": 7.059,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.219,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Buziraco.",
+   "inicio": 7.379,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Cuentan",
+   "inicio": 8.583,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.943,
+   "dur": 0.12
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.063,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.163,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Colonia",
+   "inicio": 9.243,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lo",
+   "inicio": 9.623,
+   "dur": 0.14
+  },
+  {
+   "palabra": "adoraban",
+   "inicio": 9.763,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.183,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Cartagena,",
+   "inicio": 10.303,
+   "dur": 0.58
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.323,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.423,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cerro",
+   "inicio": 11.543,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.803,
+   "dur": 0.08
+  },
+  {
+   "palabra": "La",
+   "inicio": 11.883,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Popa,",
+   "inicio": 11.983,
+   "dur": 0.4
+  },
+  {
+   "palabra": "alrededor",
+   "inicio": 12.783,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.023,
+   "dur": 0.44
+  },
+  {
+   "palabra": "una",
+   "inicio": 13.463,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fogata.",
+   "inicio": 13.603,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Unos",
+   "inicio": 14.686,
+   "dur": 0.3
+  },
+  {
+   "palabra": "frailes",
+   "inicio": 14.986,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lo",
+   "inicio": 15.365,
+   "dur": 0.2
+  },
+  {
+   "palabra": "exorcizaron",
+   "inicio": 15.566,
+   "dur": 0.7
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.266,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lo",
+   "inicio": 16.486,
+   "dur": 0.12
+  },
+  {
+   "palabra": "echaron",
+   "inicio": 16.606,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.966,
+   "dur": 0.12
+  },
+  {
+   "palabra": "allá...",
+   "inicio": 17.086,
+   "dur": 0.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.726,
+   "dur": 0.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.086,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Buziraco",
+   "inicio": 18.185,
+   "dur": 0.48
+  },
+  {
+   "palabra": "se",
+   "inicio": 18.665,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vino",
+   "inicio": 18.886,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pa'",
+   "inicio": 19.086,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Cali.",
+   "inicio": 19.386,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Se",
+   "inicio": 20.18,
+   "dur": 0.38
+  },
+  {
+   "palabra": "adueñó",
+   "inicio": 20.56,
+   "dur": 0.42
+  },
+  {
+   "palabra": "del",
+   "inicio": 20.98,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cerro,",
+   "inicio": 21.08,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "desde",
+   "inicio": 22.08,
+   "dur": 0.16
+  },
+  {
+   "palabra": "arriba",
+   "inicio": 22.24,
+   "dur": 0.42
+  },
+  {
+   "palabra": "se",
+   "inicio": 22.66,
+   "dur": 0.24
+  },
+  {
+   "palabra": "reía",
+   "inicio": 22.9,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.22,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gente",
+   "inicio": 23.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.68,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rezaba.",
+   "inicio": 23.88,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Y",
+   "inicio": 24.774,
+   "dur": 0.16
+  },
+  {
+   "palabra": "empezaron",
+   "inicio": 24.934,
+   "dur": 0.48
+  },
+  {
+   "palabra": "los",
+   "inicio": 25.414,
+   "dur": 0.12
+  },
+  {
+   "palabra": "incendios,",
+   "inicio": 25.534,
+   "dur": 0.76
+  },
+  {
+   "palabra": "las",
+   "inicio": 26.514,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pestes,",
+   "inicio": 26.594,
+   "dur": 0.62
+  },
+  {
+   "palabra": "las",
+   "inicio": 27.594,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sequías",
+   "inicio": 27.694,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.234,
+   "dur": 0.18
+  },
+  {
+   "palabra": "las",
+   "inicio": 28.414,
+   "dur": 0.1
+  },
+  {
+   "palabra": "inundaciones.",
+   "inicio": 28.514,
+   "dur": 0.5
+  },
+  {
+   "palabra": "En",
+   "inicio": 29.821,
+   "dur": 0.12
+  },
+  {
+   "palabra": "1837",
+   "inicio": 29.941,
+   "dur": 1.16
+  },
+  {
+   "palabra": "unos",
+   "inicio": 31.101,
+   "dur": 0.26
+  },
+  {
+   "palabra": "frailes",
+   "inicio": 31.361,
+   "dur": 0.42
+  },
+  {
+   "palabra": "subieron",
+   "inicio": 31.781,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.241,
+   "dur": 0.2
+  },
+  {
+   "palabra": "clavaron",
+   "inicio": 32.441,
+   "dur": 0.4
+  },
+  {
+   "palabra": "tres",
+   "inicio": 32.841,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cruces",
+   "inicio": 33.081,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.481,
+   "dur": 0.12
+  },
+  {
+   "palabra": "guadua.",
+   "inicio": 33.601,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 34.496,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 34.656,
+   "dur": 0.12
+  },
+  {
+   "palabra": "1937",
+   "inicio": 34.776,
+   "dur": 1.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 35.956,
+   "dur": 0.36
+  },
+  {
+   "palabra": "padre",
+   "inicio": 36.316,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Marco",
+   "inicio": 36.536,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Tulio",
+   "inicio": 36.896,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Collazos",
+   "inicio": 37.296,
+   "dur": 0.62
+  },
+  {
+   "palabra": "mandó",
+   "inicio": 37.916,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 38.336,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hacer",
+   "inicio": 38.416,
+   "dur": 0.2
+  },
+  {
+   "palabra": "las",
+   "inicio": 38.616,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cruces",
+   "inicio": 38.756,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 39.116,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cemento,",
+   "inicio": 39.236,
+   "dur": 0.58
+  },
+  {
+   "palabra": "pa'",
+   "inicio": 40.056,
+   "dur": 0.26
+  },
+  {
+   "palabra": "encerrarlo",
+   "inicio": 40.396,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 40.836,
+   "dur": 0.1
+  },
+  {
+   "palabra": "una",
+   "inicio": 40.936,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vez.",
+   "inicio": 41.076,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Las",
+   "inicio": 41.963,
+   "dur": 0.18
+  },
+  {
+   "palabra": "inauguraron",
+   "inicio": 42.143,
+   "dur": 0.62
+  },
+  {
+   "palabra": "en",
+   "inicio": 42.763,
+   "dur": 0.14
+  },
+  {
+   "palabra": "1938.",
+   "inicio": 42.903,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 44.811,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 45.231,
+   "dur": 0.12
+  },
+  {
+   "palabra": "su",
+   "inicio": 45.351,
+   "dur": 0.16
+  },
+  {
+   "palabra": "celda",
+   "inicio": 45.511,
+   "dur": 0.36
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 45.871,
+   "dur": 0.32
+  },
+  {
+   "palabra": "entre",
+   "inicio": 46.191,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 46.391,
+   "dur": 0.2
+  },
+  {
+   "palabra": "segunda",
+   "inicio": 46.591,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 46.871,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 47.131,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tercera",
+   "inicio": 47.251,
+   "dur": 0.4
+  },
+  {
+   "palabra": "cruz.",
+   "inicio": 47.651,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Y",
+   "inicio": 48.587,
+   "dur": 0.38
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 48.967,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hay",
+   "inicio": 49.267,
+   "dur": 0.26
+  },
+  {
+   "palabra": "caleños",
+   "inicio": 49.527,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 49.987,
+   "dur": 0.16
+  },
+  {
+   "palabra": "le",
+   "inicio": 50.147,
+   "dur": 0.12
+  },
+  {
+   "palabra": "echan",
+   "inicio": 50.267,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 50.467,
+   "dur": 0.18
+  },
+  {
+   "palabra": "culpa",
+   "inicio": 50.647,
+   "dur": 0.26
+  },
+  {
+   "palabra": "al",
+   "inicio": 50.907,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Buziraco",
+   "inicio": 51.147,
+   "dur": 0.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 51.667,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lo",
+   "inicio": 51.807,
+   "dur": 0.12
+  },
+  {
+   "palabra": "malo",
+   "inicio": 51.927,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 52.307,
+   "dur": 0.1
+  },
+  {
+   "palabra": "le",
+   "inicio": 52.407,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 52.527,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 52.827,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 52.987,
+   "dur": 0.06
+  },
+  {
+   "palabra": "ciudad.",
+   "inicio": 53.047,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Así",
+   "inicio": 54.042,
+   "dur": 0.259
+  },
+  {
+   "palabra": "que",
+   "inicio": 54.33,
+   "dur": 0.259
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 54.618,
+   "dur": 0.259
+  },
+  {
+   "palabra": "subás",
+   "inicio": 54.905,
+   "dur": 0.259
+  },
+  {
+   "palabra": "a",
+   "inicio": 55.193,
+   "dur": 0.259
+  },
+  {
+   "palabra": "las",
+   "inicio": 55.481,
+   "dur": 0.259
+  },
+  {
+   "palabra": "Tres",
+   "inicio": 55.769,
+   "dur": 0.259
+  },
+  {
+   "palabra": "Cruces...",
+   "inicio": 56.057,
+   "dur": 0.259
+  },
+  {
+   "palabra": "no",
+   "inicio": 56.345,
+   "dur": 0.259
+  },
+  {
+   "palabra": "te",
+   "inicio": 56.633,
+   "dur": 0.259
+  },
+  {
+   "palabra": "quedés",
+   "inicio": 56.92,
+   "dur": 0.259
+  },
+  {
+   "palabra": "de",
+   "inicio": 57.208,
+   "dur": 0.259
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 57.496,
+   "dur": 0.259
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 58.493,
+   "dur": 0.5
+  },
+  {
+   "palabra": "que",
+   "inicio": 59.333,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 59.433,
+   "dur": 0.14
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 59.573,
+   "dur": 0.3
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 59.873,
+   "dur": 0.56
+  },
+  {
+   "palabra": "es",
+   "inicio": 60.433,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Juan",
+   "inicio": 60.673,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Machete.",
+   "inicio": 60.933,
+   "dur": 0.48
+  }
+ ]
+}
