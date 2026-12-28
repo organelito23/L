@@ -15,7 +15,7 @@ permissions:
 jobs:
   voz:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,17 +25,23 @@ jobs:
         run: |
           sudo apt-get install -y -q sox ffmpeg >/dev/null
           python -m venv /tmp/q && /tmp/q/bin/pip install -q torch torchaudio --extra-index-url https://download.pytorch.org/whl/cpu
-          /tmp/q/bin/pip install -q -U qwen-tts openai-whisper soundfile edge-tts
-      - name: Generar
-        run: /tmp/q/bin/python zaffiro/generar.py
-      - name: Guardar los audios
-        if: always()
+          /tmp/q/bin/pip install -q -U qwen-tts openai-whisper soundfile
+      - name: Muestras (3 voces)
+        run: /tmp/q/bin/python zaffiro/generar.py muestras
+      - name: Guardar muestras
         run: |
-          ls /tmp/salida/ || exit 0
-          mkdir -p zaffiro/salida && cp /tmp/salida/* zaffiro/salida/
+          mkdir -p zaffiro/v2 && cp /tmp/salida/*.wav zaffiro/v2/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add zaffiro/salida
+          git add zaffiro/v2 && git commit -m "Muestras de voz Zaffiro [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+      - name: Guion completo con las 3 voces
+        run: /tmp/q/bin/python zaffiro/generar.py completo
+      - name: Guardar guion completo
+        if: always()
+        run: |
+          mkdir -p zaffiro/v2 && cp /tmp/salida/* zaffiro/v2/ || exit 0
+          git add zaffiro/v2
           if git diff --cached --quiet; then echo "nada nuevo"; exit 0; fi
-          git commit -m "Voz Zaffiro generada [skip ci]"
-          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+          git commit -m "Voz Zaffiro completa [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
