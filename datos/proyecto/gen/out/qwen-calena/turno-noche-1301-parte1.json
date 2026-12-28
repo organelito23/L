@@ -1,0 +1,562 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Primera noche de celador... y el anterior me dejó una sola regla. La tenía escrita en un papelito, pegado al citófono: si timbran del trece cero uno, no contestés. Raro... porque el edificio tiene doce pisos. A la una, todo normal. Lluvia, tinto, el ascensor quieto. A las dos, un vecino entró borracho y ni me saludó. A las tres y trece... el citófono se prendió. Apartamento trece cero uno. Y no dejaba de timbrar. Me acordé del papelito. Y de que el celador anterior renunció sin avisar. Tengo la mano encima del citófono. ¿Contesto... o no contesto? Comentá A o B, y seguime: la que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Primera",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "noche",
+   "inicio": 0.38,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "celador...",
+   "inicio": 0.82,
+   "dur": 0.9
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.72,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.1,
+   "dur": 0.12
+  },
+  {
+   "palabra": "anterior",
+   "inicio": 2.22,
+   "dur": 0.32
+  },
+  {
+   "palabra": "me",
+   "inicio": 2.54,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dejó",
+   "inicio": 2.8,
+   "dur": 0.3
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.1,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sola",
+   "inicio": 3.24,
+   "dur": 0.26
+  },
+  {
+   "palabra": "regla.",
+   "inicio": 3.5,
+   "dur": 0.44
+  },
+  {
+   "palabra": "La",
+   "inicio": 4.544,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 4.744,
+   "dur": 0.28
+  },
+  {
+   "palabra": "escrita",
+   "inicio": 5.024,
+   "dur": 0.46
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.484,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 5.624,
+   "dur": 0.1
+  },
+  {
+   "palabra": "papelito,",
+   "inicio": 5.724,
+   "dur": 0.56
+  },
+  {
+   "palabra": "pegado",
+   "inicio": 6.864,
+   "dur": 0.4
+  },
+  {
+   "palabra": "al",
+   "inicio": 7.264,
+   "dur": 0.12
+  },
+  {
+   "palabra": "citófono:",
+   "inicio": 7.384,
+   "dur": 0.54
+  },
+  {
+   "palabra": "si",
+   "inicio": 8.804,
+   "dur": 0.32
+  },
+  {
+   "palabra": "timbran",
+   "inicio": 9.124,
+   "dur": 0.38
+  },
+  {
+   "palabra": "del",
+   "inicio": 9.504,
+   "dur": 0.12
+  },
+  {
+   "palabra": "trece",
+   "inicio": 9.624,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cero",
+   "inicio": 9.924,
+   "dur": 0.24
+  },
+  {
+   "palabra": "uno,",
+   "inicio": 10.164,
+   "dur": 0.28
+  },
+  {
+   "palabra": "no",
+   "inicio": 11.004,
+   "dur": 0.14
+  },
+  {
+   "palabra": "contestés.",
+   "inicio": 11.144,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Raro...",
+   "inicio": 12.365,
+   "dur": 0.94
+  },
+  {
+   "palabra": "porque",
+   "inicio": 13.305,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.585,
+   "dur": 0.16
+  },
+  {
+   "palabra": "edificio",
+   "inicio": 13.745,
+   "dur": 0.52
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 14.265,
+   "dur": 0.22
+  },
+  {
+   "palabra": "doce",
+   "inicio": 14.485,
+   "dur": 0.36
+  },
+  {
+   "palabra": "pisos.",
+   "inicio": 14.845,
+   "dur": 0.46
+  },
+  {
+   "palabra": "A",
+   "inicio": 15.916,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.056,
+   "dur": 0.08
+  },
+  {
+   "palabra": "una,",
+   "inicio": 16.136,
+   "dur": 0.22
+  },
+  {
+   "palabra": "todo",
+   "inicio": 16.736,
+   "dur": 0.16
+  },
+  {
+   "palabra": "normal.",
+   "inicio": 16.896,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Lluvia,",
+   "inicio": 17.972,
+   "dur": 0.5
+  },
+  {
+   "palabra": "tinto,",
+   "inicio": 18.832,
+   "dur": 0.42
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.432,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ascensor",
+   "inicio": 19.552,
+   "dur": 0.46
+  },
+  {
+   "palabra": "quieto.",
+   "inicio": 20.012,
+   "dur": 0.48
+  },
+  {
+   "palabra": "A",
+   "inicio": 21.009,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 21.129,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dos,",
+   "inicio": 21.269,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.729,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vecino",
+   "inicio": 21.829,
+   "dur": 0.34
+  },
+  {
+   "palabra": "entró",
+   "inicio": 22.169,
+   "dur": 0.3
+  },
+  {
+   "palabra": "borracho",
+   "inicio": 22.469,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.969,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ni",
+   "inicio": 23.289,
+   "dur": 0.08
+  },
+  {
+   "palabra": "me",
+   "inicio": 23.369,
+   "dur": 0.14
+  },
+  {
+   "palabra": "saludó.",
+   "inicio": 23.509,
+   "dur": 0.46
+  },
+  {
+   "palabra": "A",
+   "inicio": 24.793,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 24.913,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tres",
+   "inicio": 25.053,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.353,
+   "dur": 0.2
+  },
+  {
+   "palabra": "trece...",
+   "inicio": 25.553,
+   "dur": 0.78
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.333,
+   "dur": 0.18
+  },
+  {
+   "palabra": "citófono",
+   "inicio": 26.513,
+   "dur": 0.6
+  },
+  {
+   "palabra": "se",
+   "inicio": 27.113,
+   "dur": 0.14
+  },
+  {
+   "palabra": "prendió.",
+   "inicio": 27.253,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Apartamento",
+   "inicio": 28.82,
+   "dur": 0.64
+  },
+  {
+   "palabra": "trece",
+   "inicio": 29.46,
+   "dur": 0.42
+  },
+  {
+   "palabra": "cero",
+   "inicio": 29.88,
+   "dur": 0.18
+  },
+  {
+   "palabra": "uno.",
+   "inicio": 30.06,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Y",
+   "inicio": 30.96,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 31.2,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dejaba",
+   "inicio": 31.36,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 31.72,
+   "dur": 0.14
+  },
+  {
+   "palabra": "timbrar.",
+   "inicio": 31.86,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Me",
+   "inicio": 32.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "acordé",
+   "inicio": 32.96,
+   "dur": 0.44
+  },
+  {
+   "palabra": "del",
+   "inicio": 33.4,
+   "dur": 0.12
+  },
+  {
+   "palabra": "papelito.",
+   "inicio": 33.52,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Y",
+   "inicio": 34.607,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 34.747,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 34.867,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 34.987,
+   "dur": 0.14
+  },
+  {
+   "palabra": "celador",
+   "inicio": 35.127,
+   "dur": 0.32
+  },
+  {
+   "palabra": "anterior",
+   "inicio": 35.447,
+   "dur": 0.42
+  },
+  {
+   "palabra": "renunció",
+   "inicio": 35.867,
+   "dur": 0.64
+  },
+  {
+   "palabra": "sin",
+   "inicio": 36.507,
+   "dur": 0.12
+  },
+  {
+   "palabra": "avisar.",
+   "inicio": 36.627,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Tengo",
+   "inicio": 37.572,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.832,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mano",
+   "inicio": 37.972,
+   "dur": 0.28
+  },
+  {
+   "palabra": "encima",
+   "inicio": 38.252,
+   "dur": 0.46
+  },
+  {
+   "palabra": "del",
+   "inicio": 38.712,
+   "dur": 0.2
+  },
+  {
+   "palabra": "citófono.",
+   "inicio": 38.912,
+   "dur": 0.58
+  },
+  {
+   "palabra": "¿Contesto...",
+   "inicio": 40.67,
+   "dur": 0.86
+  },
+  {
+   "palabra": "o",
+   "inicio": 41.53,
+   "dur": 0.58
+  },
+  {
+   "palabra": "no",
+   "inicio": 42.11,
+   "dur": 0.18
+  },
+  {
+   "palabra": "contesto?",
+   "inicio": 42.29,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 43.368,
+   "dur": 0.58
+  },
+  {
+   "palabra": "A",
+   "inicio": 43.948,
+   "dur": 0.36
+  },
+  {
+   "palabra": "o",
+   "inicio": 44.308,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B,",
+   "inicio": 44.428,
+   "dur": 0.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 45.348,
+   "dur": 0.08
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 45.428,
+   "dur": 0.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 46.468,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 46.688,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gane",
+   "inicio": 46.828,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 47.128,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 47.308,
+   "dur": 0.1
+  },
+  {
+   "palabra": "parte",
+   "inicio": 47.408,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 47.628,
+   "dur": 0.28
+  }
+ ]
+}
