@@ -1,0 +1,712 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si de noche, cerca del río, oyes llorar a una mujer... no te acerques a consolarla. Es La Llorona. Hace casi quinientos años, un fraile en México anotó que, antes de que llegaran los españoles, de noche se oía a una mujer gritando: ¡Hijos míos, ya nos vamos para siempre! La versión más contada dice que era una mujer abandonada que, ciega de rabia, ahogó a sus hijos en el río. Cuando entendió lo que hizo, se lanzó detrás de ellos. Y desde entonces los busca, vestida de blanco, por la orilla, gritando: ¡Ay, mis hijos! En Antioquia le dicen María Pardo, y en Pasto, la Tarumama. Y dicen que si su llanto suena lejos... es porque ya está cerca. Así que si esta noche oyes llorar cerca del río... no te acerques. Seguime, que la próxima leyenda es la Patasola.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 0.32,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 1.02,
+   "dur": 0.32
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.34,
+   "dur": 0.3
+  },
+  {
+   "palabra": "río,",
+   "inicio": 1.64,
+   "dur": 0.36
+  },
+  {
+   "palabra": "oyes",
+   "inicio": 2.28,
+   "dur": 0.26
+  },
+  {
+   "palabra": "llorar",
+   "inicio": 2.54,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.86,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 2.98,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mujer...",
+   "inicio": 3.1,
+   "dur": 0.84
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.94,
+   "dur": 0.3
+  },
+  {
+   "palabra": "te",
+   "inicio": 4.24,
+   "dur": 0.14
+  },
+  {
+   "palabra": "acerques",
+   "inicio": 4.38,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.78,
+   "dur": 0.14
+  },
+  {
+   "palabra": "consolarla.",
+   "inicio": 4.92,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Es",
+   "inicio": 6.111,
+   "dur": 0.22
+  },
+  {
+   "palabra": "La",
+   "inicio": 6.331,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Llorona.",
+   "inicio": 6.571,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Hace",
+   "inicio": 7.558,
+   "dur": 0.26
+  },
+  {
+   "palabra": "casi",
+   "inicio": 7.818,
+   "dur": 0.28
+  },
+  {
+   "palabra": "quinientos",
+   "inicio": 8.098,
+   "dur": 0.52
+  },
+  {
+   "palabra": "años,",
+   "inicio": 8.618,
+   "dur": 0.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.458,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fraile",
+   "inicio": 9.618,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.998,
+   "dur": 0.12
+  },
+  {
+   "palabra": "México",
+   "inicio": 10.118,
+   "dur": 0.42
+  },
+  {
+   "palabra": "anotó",
+   "inicio": 10.538,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que,",
+   "inicio": 10.978,
+   "dur": 0.14
+  },
+  {
+   "palabra": "antes",
+   "inicio": 11.358,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.538,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.698,
+   "dur": 0.1
+  },
+  {
+   "palabra": "llegaran",
+   "inicio": 11.798,
+   "dur": 0.36
+  },
+  {
+   "palabra": "los",
+   "inicio": 12.158,
+   "dur": 0.14
+  },
+  {
+   "palabra": "españoles,",
+   "inicio": 12.298,
+   "dur": 0.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.418,
+   "dur": 0.08
+  },
+  {
+   "palabra": "noche",
+   "inicio": 13.498,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 13.738,
+   "dur": 0.3
+  },
+  {
+   "palabra": "oía",
+   "inicio": 14.038,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.298,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 14.438,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 14.538,
+   "dur": 0.28
+  },
+  {
+   "palabra": "gritando:",
+   "inicio": 14.818,
+   "dur": 0.56
+  },
+  {
+   "palabra": "¡Hijos",
+   "inicio": 15.378,
+   "dur": 1.06
+  },
+  {
+   "palabra": "míos,",
+   "inicio": 16.438,
+   "dur": 0.48
+  },
+  {
+   "palabra": "ya",
+   "inicio": 17.298,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nos",
+   "inicio": 17.458,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vamos",
+   "inicio": 17.618,
+   "dur": 0.26
+  },
+  {
+   "palabra": "para",
+   "inicio": 17.878,
+   "dur": 0.26
+  },
+  {
+   "palabra": "siempre!",
+   "inicio": 18.138,
+   "dur": 0.34
+  },
+  {
+   "palabra": "La",
+   "inicio": 19.124,
+   "dur": 0.14
+  },
+  {
+   "palabra": "versión",
+   "inicio": 19.264,
+   "dur": 0.28
+  },
+  {
+   "palabra": "más",
+   "inicio": 19.544,
+   "dur": 0.24
+  },
+  {
+   "palabra": "contada",
+   "inicio": 19.784,
+   "dur": 0.52
+  },
+  {
+   "palabra": "dice",
+   "inicio": 20.304,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.524,
+   "dur": 0.2
+  },
+  {
+   "palabra": "era",
+   "inicio": 20.724,
+   "dur": 0.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 20.884,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 21.044,
+   "dur": 0.24
+  },
+  {
+   "palabra": "abandonada",
+   "inicio": 21.284,
+   "dur": 0.62
+  },
+  {
+   "palabra": "que,",
+   "inicio": 21.904,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ciega",
+   "inicio": 22.484,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.884,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rabia,",
+   "inicio": 23.004,
+   "dur": 0.44
+  },
+  {
+   "palabra": "ahogó",
+   "inicio": 23.824,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.184,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sus",
+   "inicio": 24.264,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hijos",
+   "inicio": 24.404,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.664,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.864,
+   "dur": 0.1
+  },
+  {
+   "palabra": "río.",
+   "inicio": 24.964,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 25.816,
+   "dur": 0.16
+  },
+  {
+   "palabra": "entendió",
+   "inicio": 25.976,
+   "dur": 0.44
+  },
+  {
+   "palabra": "lo",
+   "inicio": 26.416,
+   "dur": 0.1
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.516,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hizo,",
+   "inicio": 26.656,
+   "dur": 0.26
+  },
+  {
+   "palabra": "se",
+   "inicio": 27.116,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lanzó",
+   "inicio": 27.196,
+   "dur": 0.36
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 27.556,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.916,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ellos.",
+   "inicio": 28.036,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 28.982,
+   "dur": 0.16
+  },
+  {
+   "palabra": "desde",
+   "inicio": 29.142,
+   "dur": 0.14
+  },
+  {
+   "palabra": "entonces",
+   "inicio": 29.282,
+   "dur": 0.42
+  },
+  {
+   "palabra": "los",
+   "inicio": 29.702,
+   "dur": 0.3
+  },
+  {
+   "palabra": "busca,",
+   "inicio": 30.002,
+   "dur": 0.42
+  },
+  {
+   "palabra": "vestida",
+   "inicio": 30.762,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 31.222,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blanco,",
+   "inicio": 31.362,
+   "dur": 0.42
+  },
+  {
+   "palabra": "por",
+   "inicio": 31.902,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.022,
+   "dur": 0.16
+  },
+  {
+   "palabra": "orilla,",
+   "inicio": 32.182,
+   "dur": 0.32
+  },
+  {
+   "palabra": "gritando:",
+   "inicio": 32.602,
+   "dur": 0.46
+  },
+  {
+   "palabra": "¡Ay,",
+   "inicio": 33.062,
+   "dur": 0.76
+  },
+  {
+   "palabra": "mis",
+   "inicio": 33.922,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hijos!",
+   "inicio": 34.042,
+   "dur": 0.32
+  },
+  {
+   "palabra": "En",
+   "inicio": 35.192,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Antioquia",
+   "inicio": 35.352,
+   "dur": 0.48
+  },
+  {
+   "palabra": "le",
+   "inicio": 35.832,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 35.932,
+   "dur": 0.24
+  },
+  {
+   "palabra": "María",
+   "inicio": 36.172,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Pardo,",
+   "inicio": 36.432,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.052,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 37.332,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Pasto,",
+   "inicio": 37.432,
+   "dur": 0.52
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.092,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Tarumama.",
+   "inicio": 38.292,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Y",
+   "inicio": 39.437,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 39.837,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 39.837,
+   "dur": 0.16
+  },
+  {
+   "palabra": "si",
+   "inicio": 40.003,
+   "dur": 0.06
+  },
+  {
+   "palabra": "su",
+   "inicio": 40.117,
+   "dur": 0.16
+  },
+  {
+   "palabra": "llanto",
+   "inicio": 40.277,
+   "dur": 0.3
+  },
+  {
+   "palabra": "suena",
+   "inicio": 40.577,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lejos...",
+   "inicio": 40.917,
+   "dur": 0.42
+  },
+  {
+   "palabra": "es",
+   "inicio": 41.737,
+   "dur": 0.34
+  },
+  {
+   "palabra": "porque",
+   "inicio": 42.077,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ya",
+   "inicio": 42.297,
+   "dur": 0.18
+  },
+  {
+   "palabra": "está",
+   "inicio": 42.477,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cerca.",
+   "inicio": 42.637,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Así",
+   "inicio": 43.64,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 43.64,
+   "dur": 0.06
+  },
+  {
+   "palabra": "si",
+   "inicio": 43.64,
+   "dur": 0.06
+  },
+  {
+   "palabra": "esta",
+   "inicio": 43.64,
+   "dur": 0.06
+  },
+  {
+   "palabra": "noche",
+   "inicio": 43.64,
+   "dur": 0.06
+  },
+  {
+   "palabra": "oyes",
+   "inicio": 43.64,
+   "dur": 0.06
+  },
+  {
+   "palabra": "llorar",
+   "inicio": 43.64,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 43.64,
+   "dur": 0.06
+  },
+  {
+   "palabra": "del",
+   "inicio": 43.64,
+   "dur": 0.06
+  },
+  {
+   "palabra": "río...",
+   "inicio": 43.64,
+   "dur": 0.06
+  },
+  {
+   "palabra": "no",
+   "inicio": 43.64,
+   "dur": 1.16
+  },
+  {
+   "palabra": "te",
+   "inicio": 44.8,
+   "dur": 2.6
+  },
+  {
+   "palabra": "acerques.",
+   "inicio": 47.4,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Seguime,",
+   "inicio": 48.603,
+   "dur": 0.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 49.463,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 49.563,
+   "dur": 0.14
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 49.703,
+   "dur": 0.32
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 50.023,
+   "dur": 0.54
+  },
+  {
+   "palabra": "es",
+   "inicio": 50.563,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 50.763,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Patasola.",
+   "inicio": 50.903,
+   "dur": 0.56
+  }
+ ]
+}
