@@ -1,0 +1,237 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the infection is red. Back then, with no antibiotics, an infection like that killed most people. For me? Germs are a real problem. Some fungi can kill tardigrades. Yellow. Stage five. The years after.",
+ "lineas": [
+  {
+   "texto": "For you, the infection is red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.038
+  },
+  {
+   "texto": "Back then, with no antibiotics, an infection like that killed most people.",
+   "parrafo": 0,
+   "t0": 2.488,
+   "dur": 4.667
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 7.605,
+   "dur": 0.708
+  },
+  {
+   "texto": "Germs are a real problem.",
+   "parrafo": 0,
+   "t0": 8.813,
+   "dur": 1.716
+  },
+  {
+   "texto": "Some fungi can kill tardigrades.",
+   "parrafo": 0,
+   "t0": 10.978,
+   "dur": 2.444
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 13.872,
+   "dur": 0.788
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 15.11,
+   "dur": 0.886
+  },
+  {
+   "texto": "The years after.",
+   "parrafo": 1,
+   "t0": 16.446,
+   "dur": 0.969
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.26,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.8,
+   "dur": 0.08
+  },
+  {
+   "palabra": "infection",
+   "inicio": 0.88,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.28,
+   "dur": 0.28
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Back",
+   "inicio": 2.488,
+   "dur": 0.24
+  },
+  {
+   "palabra": "then,",
+   "inicio": 2.728,
+   "dur": 0.28
+  },
+  {
+   "palabra": "with",
+   "inicio": 3.128,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.288,
+   "dur": 0.24
+  },
+  {
+   "palabra": "antibiotics,",
+   "inicio": 3.528,
+   "dur": 0.62
+  },
+  {
+   "palabra": "an",
+   "inicio": 4.728,
+   "dur": 0.12
+  },
+  {
+   "palabra": "infection",
+   "inicio": 4.848,
+   "dur": 0.42
+  },
+  {
+   "palabra": "like",
+   "inicio": 5.268,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 5.548,
+   "dur": 0.24
+  },
+  {
+   "palabra": "killed",
+   "inicio": 5.788,
+   "dur": 0.28
+  },
+  {
+   "palabra": "most",
+   "inicio": 6.068,
+   "dur": 0.3
+  },
+  {
+   "palabra": "people.",
+   "inicio": 6.368,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.605,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 7.785,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Germs",
+   "inicio": 8.813,
+   "dur": 0.46
+  },
+  {
+   "palabra": "are",
+   "inicio": 9.273,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.433,
+   "dur": 0.14
+  },
+  {
+   "palabra": "real",
+   "inicio": 9.573,
+   "dur": 0.2
+  },
+  {
+   "palabra": "problem.",
+   "inicio": 9.773,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Some",
+   "inicio": 10.978,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fungi",
+   "inicio": 11.218,
+   "dur": 0.5
+  },
+  {
+   "palabra": "can",
+   "inicio": 11.718,
+   "dur": 0.34
+  },
+  {
+   "palabra": "kill",
+   "inicio": 12.058,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tardigrades.",
+   "inicio": 12.298,
+   "dur": 0.78
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 13.872,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 15.11,
+   "dur": 0.3
+  },
+  {
+   "palabra": "five.",
+   "inicio": 15.41,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.446,
+   "dur": 0.12
+  },
+  {
+   "palabra": "years",
+   "inicio": 16.566,
+   "dur": 0.24
+  },
+  {
+   "palabra": "after.",
+   "inicio": 16.806,
+   "dur": 0.34
+  }
+ ]
+}
