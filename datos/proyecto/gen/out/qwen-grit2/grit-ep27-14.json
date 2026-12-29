@@ -1,0 +1,308 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Green. Stage four. The mine. November, nineteen sixteen. The First World War. The Britannic, the third sister, has been turned into a hospital ship. Violet is on board as a nurse. One morning, in the Aegean Sea, the ship hits a mine. There's a huge blast near the front.",
+ "lineas": [
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.905
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 1.355,
+   "dur": 0.876
+  },
+  {
+   "texto": "The mine.",
+   "parrafo": 1,
+   "t0": 2.681,
+   "dur": 0.665
+  },
+  {
+   "texto": "November, nineteen sixteen.",
+   "parrafo": 1,
+   "t0": 3.796,
+   "dur": 2.37
+  },
+  {
+   "texto": "The First World War.",
+   "parrafo": 1,
+   "t0": 6.616,
+   "dur": 1.545
+  },
+  {
+   "texto": "The Britannic, the third sister, has been turned into a hospital ship.",
+   "parrafo": 1,
+   "t0": 8.611,
+   "dur": 3.911
+  },
+  {
+   "texto": "Violet is on board as a nurse.",
+   "parrafo": 1,
+   "t0": 12.972,
+   "dur": 1.964
+  },
+  {
+   "texto": "One morning, in the Aegean Sea, the ship hits a mine.",
+   "parrafo": 1,
+   "t0": 15.386,
+   "dur": 3.506
+  },
+  {
+   "texto": "There's a huge blast near the front.",
+   "parrafo": 1,
+   "t0": 19.341,
+   "dur": 2.383
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Green.",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 1.355,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four.",
+   "inicio": 1.655,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.681,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mine.",
+   "inicio": 2.821,
+   "dur": 0.24
+  },
+  {
+   "palabra": "November,",
+   "inicio": 3.796,
+   "dur": 0.48
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 4.616,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sixteen.",
+   "inicio": 4.876,
+   "dur": 0.78
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.616,
+   "dur": 0.12
+  },
+  {
+   "palabra": "First",
+   "inicio": 6.736,
+   "dur": 0.34
+  },
+  {
+   "palabra": "World",
+   "inicio": 7.076,
+   "dur": 0.4
+  },
+  {
+   "palabra": "War.",
+   "inicio": 7.476,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.611,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Britannic,",
+   "inicio": 8.731,
+   "dur": 0.68
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.691,
+   "dur": 0.1
+  },
+  {
+   "palabra": "third",
+   "inicio": 9.791,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sister,",
+   "inicio": 10.091,
+   "dur": 0.42
+  },
+  {
+   "palabra": "has",
+   "inicio": 10.671,
+   "dur": 0.1
+  },
+  {
+   "palabra": "been",
+   "inicio": 10.771,
+   "dur": 0.18
+  },
+  {
+   "palabra": "turned",
+   "inicio": 10.951,
+   "dur": 0.24
+  },
+  {
+   "palabra": "into",
+   "inicio": 11.191,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.471,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hospital",
+   "inicio": 11.651,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ship.",
+   "inicio": 12.011,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Violet",
+   "inicio": 12.972,
+   "dur": 0.5
+  },
+  {
+   "palabra": "is",
+   "inicio": 13.472,
+   "dur": 0.18
+  },
+  {
+   "palabra": "on",
+   "inicio": 13.652,
+   "dur": 0.18
+  },
+  {
+   "palabra": "board",
+   "inicio": 13.832,
+   "dur": 0.22
+  },
+  {
+   "palabra": "as",
+   "inicio": 14.052,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.272,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nurse.",
+   "inicio": 14.372,
+   "dur": 0.2
+  },
+  {
+   "palabra": "One",
+   "inicio": 15.386,
+   "dur": 0.22
+  },
+  {
+   "palabra": "morning,",
+   "inicio": 15.606,
+   "dur": 0.46
+  },
+  {
+   "palabra": "in",
+   "inicio": 16.206,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.246,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Aegean",
+   "inicio": 16.386,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Sea,",
+   "inicio": 16.786,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.466,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 17.566,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hits",
+   "inicio": 17.806,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.086,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mine.",
+   "inicio": 18.246,
+   "dur": 0.36
+  },
+  {
+   "palabra": "There's",
+   "inicio": 19.341,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.641,
+   "dur": 0.14
+  },
+  {
+   "palabra": "huge",
+   "inicio": 19.781,
+   "dur": 0.42
+  },
+  {
+   "palabra": "blast",
+   "inicio": 20.201,
+   "dur": 0.44
+  },
+  {
+   "palabra": "near",
+   "inicio": 20.641,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.981,
+   "dur": 0.14
+  },
+  {
+   "palabra": "front.",
+   "inicio": 21.121,
+   "dur": 0.28
+  }
+ ]
+}
