@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Agarré la tapa del inodoro y le di al espejo con todas mis fuerzas. El vidrio se rompió, y detrás estaba el cuarto chiquito, con la silla. Vacía. En la pared había fotos. Cientos de fotos. Todas de huéspedes durmiendo, en esa misma cama. La última foto era mía. De espaldas, parado frente al espejo. Y la habían tomado hace un minuto... desde adentro del baño.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Agarré",
+   "inicio": 1.281,
+   "dur": 0.46
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.741,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tapa",
+   "inicio": 1.841,
+   "dur": 0.28
+  },
+  {
+   "palabra": "del",
+   "inicio": 2.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "inodoro",
+   "inicio": 2.321,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.781,
+   "dur": 0.28
+  },
+  {
+   "palabra": "le",
+   "inicio": 3.061,
+   "dur": 0.12
+  },
+  {
+   "palabra": "di",
+   "inicio": 3.181,
+   "dur": 0.16
+  },
+  {
+   "palabra": "al",
+   "inicio": 3.341,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espejo",
+   "inicio": 3.441,
+   "dur": 0.42
+  },
+  {
+   "palabra": "con",
+   "inicio": 3.861,
+   "dur": 0.22
+  },
+  {
+   "palabra": "todas",
+   "inicio": 4.081,
+   "dur": 0.28
+  },
+  {
+   "palabra": "mis",
+   "inicio": 4.361,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fuerzas.",
+   "inicio": 4.601,
+   "dur": 0.38
+  },
+  {
+   "palabra": "El",
+   "inicio": 5.667,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vidrio",
+   "inicio": 5.847,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 6.227,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rompió,",
+   "inicio": 6.407,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.227,
+   "dur": 0.26
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 7.487,
+   "dur": 0.38
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 7.867,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.147,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 8.307,
+   "dur": 0.34
+  },
+  {
+   "palabra": "chiquito,",
+   "inicio": 8.647,
+   "dur": 0.62
+  },
+  {
+   "palabra": "con",
+   "inicio": 9.587,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.747,
+   "dur": 0.14
+  },
+  {
+   "palabra": "silla.",
+   "inicio": 9.887,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Vacía.",
+   "inicio": 10.769,
+   "dur": 0.5
+  },
+  {
+   "palabra": "En",
+   "inicio": 11.868,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.028,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pared",
+   "inicio": 12.128,
+   "dur": 0.44
+  },
+  {
+   "palabra": "había",
+   "inicio": 12.568,
+   "dur": 0.36
+  },
+  {
+   "palabra": "fotos.",
+   "inicio": 12.928,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Cientos",
+   "inicio": 14.108,
+   "dur": 0.54
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.648,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fotos.",
+   "inicio": 14.848,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Todas",
+   "inicio": 15.807,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.127,
+   "dur": 0.12
+  },
+  {
+   "palabra": "huéspedes",
+   "inicio": 16.247,
+   "dur": 0.52
+  },
+  {
+   "palabra": "durmiendo,",
+   "inicio": 16.767,
+   "dur": 0.56
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.627,
+   "dur": 0.18
+  },
+  {
+   "palabra": "esa",
+   "inicio": 17.807,
+   "dur": 0.2
+  },
+  {
+   "palabra": "misma",
+   "inicio": 18.007,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cama.",
+   "inicio": 18.267,
+   "dur": 0.34
+  },
+  {
+   "palabra": "La",
+   "inicio": 19.26,
+   "dur": 0.16
+  },
+  {
+   "palabra": "última",
+   "inicio": 19.42,
+   "dur": 0.24
+  },
+  {
+   "palabra": "foto",
+   "inicio": 19.66,
+   "dur": 0.32
+  },
+  {
+   "palabra": "era",
+   "inicio": 19.98,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mía.",
+   "inicio": 20.16,
+   "dur": 0.28
+  },
+  {
+   "palabra": "De",
+   "inicio": 20.976,
+   "dur": 0.22
+  },
+  {
+   "palabra": "espaldas,",
+   "inicio": 21.196,
+   "dur": 0.66
+  },
+  {
+   "palabra": "parado",
+   "inicio": 21.936,
+   "dur": 0.32
+  },
+  {
+   "palabra": "frente",
+   "inicio": 22.256,
+   "dur": 0.18
+  },
+  {
+   "palabra": "al",
+   "inicio": 22.436,
+   "dur": 0.22
+  },
+  {
+   "palabra": "espejo.",
+   "inicio": 22.656,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 23.662,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.822,
+   "dur": 0.1
+  },
+  {
+   "palabra": "habían",
+   "inicio": 23.922,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tomado",
+   "inicio": 24.102,
+   "dur": 0.46
+  },
+  {
+   "palabra": "hace",
+   "inicio": 24.562,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.742,
+   "dur": 0.16
+  },
+  {
+   "palabra": "minuto...",
+   "inicio": 24.902,
+   "dur": 0.66
+  },
+  {
+   "palabra": "desde",
+   "inicio": 25.562,
+   "dur": 0.3
+  },
+  {
+   "palabra": "adentro",
+   "inicio": 25.862,
+   "dur": 0.48
+  },
+  {
+   "palabra": "del",
+   "inicio": 26.342,
+   "dur": 0.12
+  },
+  {
+   "palabra": "baño.",
+   "inicio": 26.462,
+   "dur": 0.3
+  }
+ ]
+}
