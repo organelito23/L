@@ -1,0 +1,912 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si vas solo por los llanos de noche, y una mujer de blanco te pide que la llevés... no la mirés a la cara. Es la Sayona, una leyenda de Venezuela. Dicen que se llamaba Casilda. Un día alguien le contó que su esposo la engañaba... con su propia mamá. Y Casilda, de los celos, quemó la casa con el esposo adentro, y a la mamá la mató con un machete. Antes de morir, la mamá la maldijo: vas a vagar para siempre, persiguiendo a los hombres infieles. Y desde entonces se aparece en los caminos, con un vestido blanco largo, y el pelo tapándole la cara. Les pide a los hombres que la lleven. Y ellos le dicen que sí, porque es bonita. Pero cuando se le acercan para verle la cara... la cara es una calavera, con unos dientes enormes. Dicen que más de uno no volvió a la casa. Así que si vas por los llanos de noche, y una mujer de blanco te pide que la llevés... decile que no. Sobre todo si tenés algo que esconder.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vas",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "solo",
+   "inicio": 0.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "por",
+   "inicio": 0.56,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 0.76,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llanos",
+   "inicio": 0.88,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.18,
+   "dur": 0.1
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 1.28,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.88,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 2.06,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 2.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.42,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blanco",
+   "inicio": 2.56,
+   "dur": 0.36
+  },
+  {
+   "palabra": "te",
+   "inicio": 2.92,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pide",
+   "inicio": 3.08,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.34,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.44,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llevés...",
+   "inicio": 3.56,
+   "dur": 0.84
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.4,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.66,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mirés",
+   "inicio": 4.78,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.08,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.16,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cara.",
+   "inicio": 5.24,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Es",
+   "inicio": 6.094,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.274,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Sayona,",
+   "inicio": 6.434,
+   "dur": 0.5
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.474,
+   "dur": 0.28
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 7.754,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.174,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Venezuela.",
+   "inicio": 8.294,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 9.492,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.912,
+   "dur": 0.12
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.032,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llamaba",
+   "inicio": 10.152,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Casilda.",
+   "inicio": 10.592,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Un",
+   "inicio": 11.815,
+   "dur": 0.16
+  },
+  {
+   "palabra": "día",
+   "inicio": 11.975,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 12.155,
+   "dur": 0.26
+  },
+  {
+   "palabra": "le",
+   "inicio": 12.415,
+   "dur": 0.18
+  },
+  {
+   "palabra": "contó",
+   "inicio": 12.595,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 12.975,
+   "dur": 0.08
+  },
+  {
+   "palabra": "su",
+   "inicio": 13.055,
+   "dur": 0.12
+  },
+  {
+   "palabra": "esposo",
+   "inicio": 13.175,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.555,
+   "dur": 0.14
+  },
+  {
+   "palabra": "engañaba...",
+   "inicio": 13.695,
+   "dur": 1.18
+  },
+  {
+   "palabra": "con",
+   "inicio": 14.875,
+   "dur": 0.4
+  },
+  {
+   "palabra": "su",
+   "inicio": 15.275,
+   "dur": 0.16
+  },
+  {
+   "palabra": "propia",
+   "inicio": 15.435,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mamá.",
+   "inicio": 15.695,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Y",
+   "inicio": 16.631,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Casilda,",
+   "inicio": 16.751,
+   "dur": 0.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.631,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 17.831,
+   "dur": 0.14
+  },
+  {
+   "palabra": "celos,",
+   "inicio": 17.971,
+   "dur": 0.48
+  },
+  {
+   "palabra": "quemó",
+   "inicio": 18.751,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.051,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa",
+   "inicio": 19.151,
+   "dur": 0.24
+  },
+  {
+   "palabra": "con",
+   "inicio": 19.391,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.631,
+   "dur": 0.1
+  },
+  {
+   "palabra": "esposo",
+   "inicio": 19.731,
+   "dur": 0.34
+  },
+  {
+   "palabra": "adentro,",
+   "inicio": 20.071,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.811,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.051,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.151,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mamá",
+   "inicio": 21.211,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.531,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mató",
+   "inicio": 21.591,
+   "dur": 0.4
+  },
+  {
+   "palabra": "con",
+   "inicio": 21.991,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 22.151,
+   "dur": 0.12
+  },
+  {
+   "palabra": "machete.",
+   "inicio": 22.271,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Antes",
+   "inicio": 23.346,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.666,
+   "dur": 0.18
+  },
+  {
+   "palabra": "morir,",
+   "inicio": 23.846,
+   "dur": 0.72
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.626,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mamá",
+   "inicio": 24.826,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.146,
+   "dur": 0.08
+  },
+  {
+   "palabra": "maldijo:",
+   "inicio": 25.226,
+   "dur": 0.52
+  },
+  {
+   "palabra": "vas",
+   "inicio": 26.386,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.686,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vagar",
+   "inicio": 26.846,
+   "dur": 0.36
+  },
+  {
+   "palabra": "para",
+   "inicio": 27.206,
+   "dur": 0.18
+  },
+  {
+   "palabra": "siempre,",
+   "inicio": 27.386,
+   "dur": 0.46
+  },
+  {
+   "palabra": "persiguiendo",
+   "inicio": 28.346,
+   "dur": 0.6
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.946,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 29.026,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hombres",
+   "inicio": 29.146,
+   "dur": 0.24
+  },
+  {
+   "palabra": "infieles.",
+   "inicio": 29.386,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Y",
+   "inicio": 30.576,
+   "dur": 0.06
+  },
+  {
+   "palabra": "desde",
+   "inicio": 30.576,
+   "dur": 0.06
+  },
+  {
+   "palabra": "entonces",
+   "inicio": 30.576,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 30.576,
+   "dur": 0.06
+  },
+  {
+   "palabra": "aparece",
+   "inicio": 30.576,
+   "dur": 0.06
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.576,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 30.576,
+   "dur": 0.06
+  },
+  {
+   "palabra": "caminos,",
+   "inicio": 30.576,
+   "dur": 0.06
+  },
+  {
+   "palabra": "con",
+   "inicio": 30.576,
+   "dur": 0.06
+  },
+  {
+   "palabra": "un",
+   "inicio": 30.576,
+   "dur": 0.06
+  },
+  {
+   "palabra": "vestido",
+   "inicio": 30.576,
+   "dur": 0.06
+  },
+  {
+   "palabra": "blanco",
+   "inicio": 30.576,
+   "dur": 0.06
+  },
+  {
+   "palabra": "largo,",
+   "inicio": 30.576,
+   "dur": 0.06
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.576,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.756,
+   "dur": 1.0
+  },
+  {
+   "palabra": "pelo",
+   "inicio": 31.756,
+   "dur": 3.98
+  },
+  {
+   "palabra": "tapándole",
+   "inicio": 35.736,
+   "dur": 0.68
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.416,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cara.",
+   "inicio": 36.536,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Les",
+   "inicio": 37.408,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pide",
+   "inicio": 37.588,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 37.968,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 38.028,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hombres",
+   "inicio": 38.128,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 38.408,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.628,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lleven.",
+   "inicio": 38.768,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Y",
+   "inicio": 39.724,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ellos",
+   "inicio": 39.944,
+   "dur": 0.24
+  },
+  {
+   "palabra": "le",
+   "inicio": 40.184,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 40.364,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 40.604,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sí,",
+   "inicio": 40.744,
+   "dur": 0.22
+  },
+  {
+   "palabra": "porque",
+   "inicio": 41.244,
+   "dur": 0.2
+  },
+  {
+   "palabra": "es",
+   "inicio": 41.444,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bonita.",
+   "inicio": 41.604,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 42.574,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 42.774,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 43.014,
+   "dur": 0.18
+  },
+  {
+   "palabra": "le",
+   "inicio": 43.194,
+   "dur": 0.1
+  },
+  {
+   "palabra": "acercan",
+   "inicio": 43.294,
+   "dur": 0.46
+  },
+  {
+   "palabra": "para",
+   "inicio": 43.754,
+   "dur": 0.16
+  },
+  {
+   "palabra": "verle",
+   "inicio": 43.914,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 44.254,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cara...",
+   "inicio": 44.394,
+   "dur": 0.76
+  },
+  {
+   "palabra": "la",
+   "inicio": 45.154,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cara",
+   "inicio": 45.334,
+   "dur": 0.26
+  },
+  {
+   "palabra": "es",
+   "inicio": 45.594,
+   "dur": 0.2
+  },
+  {
+   "palabra": "una",
+   "inicio": 45.794,
+   "dur": 0.16
+  },
+  {
+   "palabra": "calavera,",
+   "inicio": 45.954,
+   "dur": 0.64
+  },
+  {
+   "palabra": "con",
+   "inicio": 46.894,
+   "dur": 0.26
+  },
+  {
+   "palabra": "unos",
+   "inicio": 47.154,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dientes",
+   "inicio": 47.354,
+   "dur": 0.38
+  },
+  {
+   "palabra": "enormes.",
+   "inicio": 47.734,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 48.893,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 49.293,
+   "dur": 0.14
+  },
+  {
+   "palabra": "más",
+   "inicio": 49.433,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 49.693,
+   "dur": 0.18
+  },
+  {
+   "palabra": "uno",
+   "inicio": 49.873,
+   "dur": 0.28
+  },
+  {
+   "palabra": "no",
+   "inicio": 50.153,
+   "dur": 0.22
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 50.373,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 50.793,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 50.873,
+   "dur": 0.06
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 50.933,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Así",
+   "inicio": 52.021,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 52.281,
+   "dur": 0.18
+  },
+  {
+   "palabra": "si",
+   "inicio": 52.461,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vas",
+   "inicio": 52.581,
+   "dur": 0.18
+  },
+  {
+   "palabra": "por",
+   "inicio": 52.761,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 52.961,
+   "dur": 0.14
+  },
+  {
+   "palabra": "llanos",
+   "inicio": 53.101,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 53.421,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 53.541,
+   "dur": 0.26
+  },
+  {
+   "palabra": "y",
+   "inicio": 54.161,
+   "dur": 0.22
+  },
+  {
+   "palabra": "una",
+   "inicio": 54.381,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 54.521,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 54.801,
+   "dur": 0.12
+  },
+  {
+   "palabra": "blanco",
+   "inicio": 54.921,
+   "dur": 0.4
+  },
+  {
+   "palabra": "te",
+   "inicio": 55.321,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pide",
+   "inicio": 55.481,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 55.761,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 55.861,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llevés...",
+   "inicio": 55.981,
+   "dur": 0.84
+  },
+  {
+   "palabra": "decile",
+   "inicio": 56.821,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 57.281,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no.",
+   "inicio": 57.461,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Sobre",
+   "inicio": 58.2,
+   "dur": 0.34
+  },
+  {
+   "palabra": "todo",
+   "inicio": 58.54,
+   "dur": 0.2
+  },
+  {
+   "palabra": "si",
+   "inicio": 58.74,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tenés",
+   "inicio": 58.98,
+   "dur": 0.4
+  },
+  {
+   "palabra": "algo",
+   "inicio": 59.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 59.68,
+   "dur": 0.18
+  },
+  {
+   "palabra": "esconder.",
+   "inicio": 59.86,
+   "dur": 0.4
+  }
+ ]
+}
