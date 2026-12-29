@@ -1,0 +1,146 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "They pull Rizal on board, sunburned and covered in cuts, but alive. The ship takes him to Malaysia, where he gets checked at a hospital.",
+ "lineas": [
+  {
+   "texto": "They pull Rizal on board, sunburned and covered in cuts, but alive.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.367
+  },
+  {
+   "texto": "The ship takes him to Malaysia, where he gets checked at a hospital.",
+   "parrafo": 0,
+   "t0": 4.817,
+   "dur": 3.163
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "They",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pull",
+   "inicio": 0.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Rizal",
+   "inicio": 0.42,
+   "dur": 0.5
+  },
+  {
+   "palabra": "on",
+   "inicio": 0.92,
+   "dur": 0.22
+  },
+  {
+   "palabra": "board,",
+   "inicio": 1.14,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sunburned",
+   "inicio": 1.72,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "covered",
+   "inicio": 2.46,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.78,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cuts,",
+   "inicio": 3.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "but",
+   "inicio": 3.68,
+   "dur": 0.1
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 3.78,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.817,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ship",
+   "inicio": 4.937,
+   "dur": 0.2
+  },
+  {
+   "palabra": "takes",
+   "inicio": 5.137,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 5.397,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.597,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Malaysia,",
+   "inicio": 5.697,
+   "dur": 0.38
+  },
+  {
+   "palabra": "where",
+   "inicio": 6.157,
+   "dur": 0.24
+  },
+  {
+   "palabra": "he",
+   "inicio": 6.397,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gets",
+   "inicio": 6.517,
+   "dur": 0.2
+  },
+  {
+   "palabra": "checked",
+   "inicio": 6.717,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 7.037,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.217,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hospital.",
+   "inicio": 7.297,
+   "dur": 0.32
+  }
+ ]
+}
