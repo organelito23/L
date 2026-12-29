@@ -1,0 +1,272 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the flood is yellow. If you can climb above the water, it can't reach you. But you're trapped in total darkness. For me? I live in a thin film of water anyway. A flood is just more home. Green. Stage two.",
+ "lineas": [
+  {
+   "texto": "For you, the flood is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.644
+  },
+  {
+   "texto": "If you can climb above the water, it can't reach you.",
+   "parrafo": 0,
+   "t0": 2.094,
+   "dur": 2.57
+  },
+  {
+   "texto": "But you're trapped in total darkness.",
+   "parrafo": 0,
+   "t0": 5.114,
+   "dur": 2.064
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 7.628,
+   "dur": 0.562
+  },
+  {
+   "texto": "I live in a thin film of water anyway.",
+   "parrafo": 0,
+   "t0": 8.69,
+   "dur": 2.55
+  },
+  {
+   "texto": "A flood is just more home.",
+   "parrafo": 0,
+   "t0": 11.69,
+   "dur": 1.776
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 13.916,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 15.095,
+   "dur": 0.795
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.46,
+   "dur": 0.08
+  },
+  {
+   "palabra": "flood",
+   "inicio": 0.54,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.76,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 0.94,
+   "dur": 0.3
+  },
+  {
+   "palabra": "If",
+   "inicio": 2.094,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you",
+   "inicio": 2.254,
+   "dur": 0.12
+  },
+  {
+   "palabra": "can",
+   "inicio": 2.374,
+   "dur": 0.18
+  },
+  {
+   "palabra": "climb",
+   "inicio": 2.554,
+   "dur": 0.26
+  },
+  {
+   "palabra": "above",
+   "inicio": 2.814,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.054,
+   "dur": 0.18
+  },
+  {
+   "palabra": "water,",
+   "inicio": 3.234,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 3.674,
+   "dur": 0.08
+  },
+  {
+   "palabra": "can't",
+   "inicio": 3.754,
+   "dur": 0.32
+  },
+  {
+   "palabra": "reach",
+   "inicio": 4.074,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you.",
+   "inicio": 4.254,
+   "dur": 0.22
+  },
+  {
+   "palabra": "But",
+   "inicio": 5.114,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you're",
+   "inicio": 5.274,
+   "dur": 0.26
+  },
+  {
+   "palabra": "trapped",
+   "inicio": 5.534,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.814,
+   "dur": 0.22
+  },
+  {
+   "palabra": "total",
+   "inicio": 6.034,
+   "dur": 0.24
+  },
+  {
+   "palabra": "darkness.",
+   "inicio": 6.274,
+   "dur": 0.46
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.628,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 7.788,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 8.69,
+   "dur": 0.16
+  },
+  {
+   "palabra": "live",
+   "inicio": 8.85,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.07,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.25,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thin",
+   "inicio": 9.35,
+   "dur": 0.28
+  },
+  {
+   "palabra": "film",
+   "inicio": 9.63,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.95,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water",
+   "inicio": 10.11,
+   "dur": 0.3
+  },
+  {
+   "palabra": "anyway.",
+   "inicio": 10.41,
+   "dur": 0.42
+  },
+  {
+   "palabra": "A",
+   "inicio": 11.69,
+   "dur": 0.14
+  },
+  {
+   "palabra": "flood",
+   "inicio": 11.83,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.11,
+   "dur": 0.22
+  },
+  {
+   "palabra": "just",
+   "inicio": 12.33,
+   "dur": 0.24
+  },
+  {
+   "palabra": "more",
+   "inicio": 12.57,
+   "dur": 0.28
+  },
+  {
+   "palabra": "home.",
+   "inicio": 12.85,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 13.916,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 15.095,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 15.415,
+   "dur": 0.3
+  }
+ ]
+}
