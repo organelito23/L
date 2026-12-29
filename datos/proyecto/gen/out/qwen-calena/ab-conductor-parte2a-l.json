@@ -1,0 +1,287 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Abrí la puerta en el semáforo y salí corriendo. Cuando miré para atrás, el carro ya no estaba. Me llegó un mensaje de la aplicación: su viaje terminó, gracias por viajar conmigo. Llegué a mi casa caminando. Y en la puerta, estacionado, estaba el mismo carro... con las luces apagadas, esperándome. ¿Qué habrías hecho vos? Comentá.",
+ "palabras": [
+  {
+   "palabra": "Abrí",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 0.46,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.76,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.96,
+   "dur": 0.12
+  },
+  {
+   "palabra": "semáforo",
+   "inicio": 1.08,
+   "dur": 0.66
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.74,
+   "dur": 0.14
+  },
+  {
+   "palabra": "salí",
+   "inicio": 1.88,
+   "dur": 0.28
+  },
+  {
+   "palabra": "corriendo.",
+   "inicio": 2.16,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 3.223,
+   "dur": 0.16
+  },
+  {
+   "palabra": "miré",
+   "inicio": 3.383,
+   "dur": 0.38
+  },
+  {
+   "palabra": "para",
+   "inicio": 3.763,
+   "dur": 0.14
+  },
+  {
+   "palabra": "atrás,",
+   "inicio": 3.903,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.703,
+   "dur": 0.28
+  },
+  {
+   "palabra": "carro",
+   "inicio": 4.983,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ya",
+   "inicio": 5.263,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.463,
+   "dur": 0.12
+  },
+  {
+   "palabra": "estaba.",
+   "inicio": 5.583,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Me",
+   "inicio": 6.538,
+   "dur": 0.14
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 6.678,
+   "dur": 0.26
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.938,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mensaje",
+   "inicio": 7.138,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.538,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.658,
+   "dur": 0.1
+  },
+  {
+   "palabra": "aplicación:",
+   "inicio": 7.758,
+   "dur": 0.52
+  },
+  {
+   "palabra": "su",
+   "inicio": 9.278,
+   "dur": 0.24
+  },
+  {
+   "palabra": "viaje",
+   "inicio": 9.518,
+   "dur": 0.28
+  },
+  {
+   "palabra": "terminó,",
+   "inicio": 9.798,
+   "dur": 0.58
+  },
+  {
+   "palabra": "gracias",
+   "inicio": 11.078,
+   "dur": 0.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 11.438,
+   "dur": 0.36
+  },
+  {
+   "palabra": "viajar",
+   "inicio": 11.798,
+   "dur": 0.38
+  },
+  {
+   "palabra": "conmigo.",
+   "inicio": 12.178,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Llegué",
+   "inicio": 13.147,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.507,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 13.607,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa",
+   "inicio": 13.707,
+   "dur": 0.18
+  },
+  {
+   "palabra": "caminando.",
+   "inicio": 13.887,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Y",
+   "inicio": 15.039,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.239,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.339,
+   "dur": 0.08
+  },
+  {
+   "palabra": "puerta,",
+   "inicio": 15.419,
+   "dur": 0.32
+  },
+  {
+   "palabra": "estacionado,",
+   "inicio": 16.099,
+   "dur": 0.68
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 17.059,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.299,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 17.479,
+   "dur": 0.22
+  },
+  {
+   "palabra": "carro...",
+   "inicio": 17.699,
+   "dur": 0.9
+  },
+  {
+   "palabra": "con",
+   "inicio": 18.599,
+   "dur": 0.1
+  },
+  {
+   "palabra": "las",
+   "inicio": 18.699,
+   "dur": 0.14
+  },
+  {
+   "palabra": "luces",
+   "inicio": 18.839,
+   "dur": 0.28
+  },
+  {
+   "palabra": "apagadas,",
+   "inicio": 19.119,
+   "dur": 0.66
+  },
+  {
+   "palabra": "esperándome.",
+   "inicio": 19.959,
+   "dur": 0.6
+  },
+  {
+   "palabra": "¿Qué",
+   "inicio": 21.167,
+   "dur": 0.12
+  },
+  {
+   "palabra": "habrías",
+   "inicio": 21.287,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hecho",
+   "inicio": 21.647,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vos?",
+   "inicio": 21.867,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Comentá.",
+   "inicio": 22.813,
+   "dur": 0.42
+  }
+ ]
+}
