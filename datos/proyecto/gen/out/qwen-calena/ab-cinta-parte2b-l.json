@@ -1,0 +1,467 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Lado B. Aquí ya es de día. El muchacho está afuera de la casa, en el potrero, y se ríe. Dice: anoche no pasó nada. Esa casa está sola. Voltea la cámara hacia la casa. En la ventana ya no hay vela. Hay alguien parado, mirando. El muchacho no lo ve. Sigue hablando, de espaldas. La persona de la ventana levanta la mano... y saluda. Y en la esquina de la imagen sale la fecha de la grabación. No es de mil novecientos ochenta y siete. Es de hoy.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Lado",
+   "inicio": 1.163,
+   "dur": 0.42
+  },
+  {
+   "palabra": "B.",
+   "inicio": 1.583,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Aquí",
+   "inicio": 2.589,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ya",
+   "inicio": 2.869,
+   "dur": 0.26
+  },
+  {
+   "palabra": "es",
+   "inicio": 3.129,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.289,
+   "dur": 0.1
+  },
+  {
+   "palabra": "día.",
+   "inicio": 3.389,
+   "dur": 0.18
+  },
+  {
+   "palabra": "El",
+   "inicio": 4.255,
+   "dur": 0.14
+  },
+  {
+   "palabra": "muchacho",
+   "inicio": 4.395,
+   "dur": 0.42
+  },
+  {
+   "palabra": "está",
+   "inicio": 4.815,
+   "dur": 0.22
+  },
+  {
+   "palabra": "afuera",
+   "inicio": 5.035,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.415,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.515,
+   "dur": 0.12
+  },
+  {
+   "palabra": "casa,",
+   "inicio": 5.635,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.195,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.295,
+   "dur": 0.1
+  },
+  {
+   "palabra": "potrero,",
+   "inicio": 6.395,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.155,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 7.175,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ríe.",
+   "inicio": 7.315,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Dice:",
+   "inicio": 8.242,
+   "dur": 0.42
+  },
+  {
+   "palabra": "anoche",
+   "inicio": 9.242,
+   "dur": 0.5
+  },
+  {
+   "palabra": "no",
+   "inicio": 9.742,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pasó",
+   "inicio": 9.882,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 10.102,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Esa",
+   "inicio": 11.116,
+   "dur": 0.26
+  },
+  {
+   "palabra": "casa",
+   "inicio": 11.376,
+   "dur": 0.22
+  },
+  {
+   "palabra": "está",
+   "inicio": 11.596,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sola.",
+   "inicio": 11.876,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Voltea",
+   "inicio": 12.872,
+   "dur": 0.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.352,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cámara",
+   "inicio": 13.452,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 13.752,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.012,
+   "dur": 0.16
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 14.172,
+   "dur": 0.2
+  },
+  {
+   "palabra": "En",
+   "inicio": 15.029,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.169,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ventana",
+   "inicio": 15.269,
+   "dur": 0.42
+  },
+  {
+   "palabra": "ya",
+   "inicio": 15.689,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 15.849,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hay",
+   "inicio": 16.009,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vela.",
+   "inicio": 16.149,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Hay",
+   "inicio": 16.992,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 17.172,
+   "dur": 0.26
+  },
+  {
+   "palabra": "parado,",
+   "inicio": 17.432,
+   "dur": 0.46
+  },
+  {
+   "palabra": "mirando.",
+   "inicio": 18.212,
+   "dur": 0.38
+  },
+  {
+   "palabra": "El",
+   "inicio": 19.216,
+   "dur": 0.16
+  },
+  {
+   "palabra": "muchacho",
+   "inicio": 19.376,
+   "dur": 0.42
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.796,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lo",
+   "inicio": 20.056,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ve.",
+   "inicio": 20.176,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Sigue",
+   "inicio": 20.946,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hablando,",
+   "inicio": 21.286,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.806,
+   "dur": 0.08
+  },
+  {
+   "palabra": "espaldas.",
+   "inicio": 21.886,
+   "dur": 0.48
+  },
+  {
+   "palabra": "La",
+   "inicio": 23.035,
+   "dur": 0.14
+  },
+  {
+   "palabra": "persona",
+   "inicio": 23.175,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.515,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.675,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ventana",
+   "inicio": 23.775,
+   "dur": 0.48
+  },
+  {
+   "palabra": "levanta",
+   "inicio": 24.255,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.695,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mano...",
+   "inicio": 24.775,
+   "dur": 0.76
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.535,
+   "dur": 0.08
+  },
+  {
+   "palabra": "saluda.",
+   "inicio": 25.615,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Y",
+   "inicio": 26.607,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.767,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.907,
+   "dur": 0.14
+  },
+  {
+   "palabra": "esquina",
+   "inicio": 27.047,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.487,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.587,
+   "dur": 0.12
+  },
+  {
+   "palabra": "imagen",
+   "inicio": 27.707,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sale",
+   "inicio": 28.087,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.527,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fecha",
+   "inicio": 28.687,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.047,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.127,
+   "dur": 0.1
+  },
+  {
+   "palabra": "grabación.",
+   "inicio": 29.227,
+   "dur": 0.48
+  },
+  {
+   "palabra": "No",
+   "inicio": 30.421,
+   "dur": 0.22
+  },
+  {
+   "palabra": "es",
+   "inicio": 30.641,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.781,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mil",
+   "inicio": 30.901,
+   "dur": 0.2
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 31.101,
+   "dur": 0.66
+  },
+  {
+   "palabra": "ochenta",
+   "inicio": 31.761,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.081,
+   "dur": 0.08
+  },
+  {
+   "palabra": "siete.",
+   "inicio": 32.161,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Es",
+   "inicio": 33.079,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.259,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hoy.",
+   "inicio": 33.399,
+   "dur": 0.22
+  }
+ ]
+}
