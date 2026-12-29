@@ -1,0 +1,213 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "His hands are frozen, and he can't climb back up the rope. Simon is sitting in soft snow. And slowly, the weight of Joe is pulling him down too. He holds on for over an hour.",
+ "lineas": [
+  {
+   "texto": "His hands are frozen, and he can't climb back up the rope.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.843
+  },
+  {
+   "texto": "Simon is sitting in soft snow.",
+   "parrafo": 0,
+   "t0": 3.293,
+   "dur": 2.058
+  },
+  {
+   "texto": "And slowly, the weight of Joe is pulling him down too.",
+   "parrafo": 0,
+   "t0": 5.801,
+   "dur": 2.96
+  },
+  {
+   "texto": "He holds on for over an hour.",
+   "parrafo": 0,
+   "t0": 9.211,
+   "dur": 1.476
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "His",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hands",
+   "inicio": 0.16,
+   "dur": 0.3
+  },
+  {
+   "palabra": "are",
+   "inicio": 0.46,
+   "dur": 0.16
+  },
+  {
+   "palabra": "frozen,",
+   "inicio": 0.62,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.22,
+   "dur": 0.06
+  },
+  {
+   "palabra": "he",
+   "inicio": 1.28,
+   "dur": 0.1
+  },
+  {
+   "palabra": "can't",
+   "inicio": 1.38,
+   "dur": 0.34
+  },
+  {
+   "palabra": "climb",
+   "inicio": 1.72,
+   "dur": 0.2
+  },
+  {
+   "palabra": "back",
+   "inicio": 1.92,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up",
+   "inicio": 2.16,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.32,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rope.",
+   "inicio": 2.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Simon",
+   "inicio": 3.293,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.673,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sitting",
+   "inicio": 3.933,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.173,
+   "dur": 0.2
+  },
+  {
+   "palabra": "soft",
+   "inicio": 4.373,
+   "dur": 0.26
+  },
+  {
+   "palabra": "snow.",
+   "inicio": 4.633,
+   "dur": 0.38
+  },
+  {
+   "palabra": "And",
+   "inicio": 5.801,
+   "dur": 0.16
+  },
+  {
+   "palabra": "slowly,",
+   "inicio": 5.961,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.601,
+   "dur": 0.06
+  },
+  {
+   "palabra": "weight",
+   "inicio": 6.661,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.841,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Joe",
+   "inicio": 6.981,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 7.221,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pulling",
+   "inicio": 7.401,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 7.661,
+   "dur": 0.22
+  },
+  {
+   "palabra": "down",
+   "inicio": 7.881,
+   "dur": 0.24
+  },
+  {
+   "palabra": "too.",
+   "inicio": 8.121,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.211,
+   "dur": 0.14
+  },
+  {
+   "palabra": "holds",
+   "inicio": 9.351,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 9.551,
+   "dur": 0.2
+  },
+  {
+   "palabra": "for",
+   "inicio": 9.751,
+   "dur": 0.14
+  },
+  {
+   "palabra": "over",
+   "inicio": 9.891,
+   "dur": 0.18
+  },
+  {
+   "palabra": "an",
+   "inicio": 10.071,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 10.271,
+   "dur": 0.18
+  }
+ ]
+}
