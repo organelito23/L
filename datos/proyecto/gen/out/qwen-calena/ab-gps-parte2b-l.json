@@ -1,0 +1,527 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Lo apagué. Le quité el celular al soporte y lo tiré en la silla del lado. Silencio. Solo el motor y los grillos. Respiré. Ya me iba a devolver... cuando el radio se prendió solito. Y con la voz del GPS dijo: recalculando. Frené en seco. El celular seguía apagado, en la silla. Miré por el retrovisor, aunque me había dicho que no... y el asiento de atrás estaba vacío. Me reí, de nervios, otra vez. Y la voz, ya no en el radio, sino bajito, al lado de mi oído, dijo: le dije que no mirara. Ya no estoy atrás.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 1.163,
+   "dur": 0.16
+  },
+  {
+   "palabra": "apagué.",
+   "inicio": 1.323,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Le",
+   "inicio": 2.27,
+   "dur": 0.18
+  },
+  {
+   "palabra": "quité",
+   "inicio": 2.45,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.75,
+   "dur": 0.1
+  },
+  {
+   "palabra": "celular",
+   "inicio": 2.85,
+   "dur": 0.34
+  },
+  {
+   "palabra": "al",
+   "inicio": 3.19,
+   "dur": 0.18
+  },
+  {
+   "palabra": "soporte",
+   "inicio": 3.37,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.83,
+   "dur": 0.28
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.11,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tiré",
+   "inicio": 4.23,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.47,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.55,
+   "dur": 0.08
+  },
+  {
+   "palabra": "silla",
+   "inicio": 4.63,
+   "dur": 0.28
+  },
+  {
+   "palabra": "del",
+   "inicio": 4.91,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lado.",
+   "inicio": 5.05,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Silencio.",
+   "inicio": 5.907,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 7.021,
+   "dur": 0.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.341,
+   "dur": 0.18
+  },
+  {
+   "palabra": "motor",
+   "inicio": 7.521,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.841,
+   "dur": 0.22
+  },
+  {
+   "palabra": "los",
+   "inicio": 8.061,
+   "dur": 0.14
+  },
+  {
+   "palabra": "grillos.",
+   "inicio": 8.201,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Respiré.",
+   "inicio": 9.255,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Ya",
+   "inicio": 10.377,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me",
+   "inicio": 10.597,
+   "dur": 0.12
+  },
+  {
+   "palabra": "iba",
+   "inicio": 10.717,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.917,
+   "dur": 0.14
+  },
+  {
+   "palabra": "devolver...",
+   "inicio": 11.057,
+   "dur": 1.18
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 12.237,
+   "dur": 0.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.717,
+   "dur": 0.16
+  },
+  {
+   "palabra": "radio",
+   "inicio": 12.877,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 13.157,
+   "dur": 0.16
+  },
+  {
+   "palabra": "prendió",
+   "inicio": 13.317,
+   "dur": 0.38
+  },
+  {
+   "palabra": "solito.",
+   "inicio": 13.697,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.776,
+   "dur": 0.16
+  },
+  {
+   "palabra": "con",
+   "inicio": 14.936,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.096,
+   "dur": 0.1
+  },
+  {
+   "palabra": "voz",
+   "inicio": 15.196,
+   "dur": 0.18
+  },
+  {
+   "palabra": "del",
+   "inicio": 15.376,
+   "dur": 0.14
+  },
+  {
+   "palabra": "GPS",
+   "inicio": 15.516,
+   "dur": 0.34
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 15.856,
+   "dur": 0.54
+  },
+  {
+   "palabra": "recalculando.",
+   "inicio": 16.816,
+   "dur": 0.7
+  },
+  {
+   "palabra": "Frené",
+   "inicio": 18.168,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.548,
+   "dur": 0.1
+  },
+  {
+   "palabra": "seco.",
+   "inicio": 18.648,
+   "dur": 0.38
+  },
+  {
+   "palabra": "El",
+   "inicio": 19.573,
+   "dur": 0.14
+  },
+  {
+   "palabra": "celular",
+   "inicio": 19.713,
+   "dur": 0.36
+  },
+  {
+   "palabra": "seguía",
+   "inicio": 20.073,
+   "dur": 0.44
+  },
+  {
+   "palabra": "apagado,",
+   "inicio": 20.513,
+   "dur": 0.56
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.393,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.493,
+   "dur": 0.1
+  },
+  {
+   "palabra": "silla.",
+   "inicio": 21.593,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Miré",
+   "inicio": 22.551,
+   "dur": 0.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 22.911,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.031,
+   "dur": 0.12
+  },
+  {
+   "palabra": "retrovisor,",
+   "inicio": 23.151,
+   "dur": 0.54
+  },
+  {
+   "palabra": "aunque",
+   "inicio": 24.451,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me",
+   "inicio": 24.651,
+   "dur": 0.26
+  },
+  {
+   "palabra": "había",
+   "inicio": 24.911,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dicho",
+   "inicio": 25.111,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.371,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no...",
+   "inicio": 25.531,
+   "dur": 0.82
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.351,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.611,
+   "dur": 0.12
+  },
+  {
+   "palabra": "asiento",
+   "inicio": 26.731,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.031,
+   "dur": 0.18
+  },
+  {
+   "palabra": "atrás",
+   "inicio": 27.211,
+   "dur": 0.32
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 27.531,
+   "dur": 0.4
+  },
+  {
+   "palabra": "vacío.",
+   "inicio": 27.931,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Me",
+   "inicio": 28.988,
+   "dur": 0.16
+  },
+  {
+   "palabra": "reí,",
+   "inicio": 29.148,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.728,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nervios,",
+   "inicio": 29.828,
+   "dur": 0.54
+  },
+  {
+   "palabra": "otra",
+   "inicio": 30.428,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vez.",
+   "inicio": 30.568,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 31.415,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 31.555,
+   "dur": 0.1
+  },
+  {
+   "palabra": "voz,",
+   "inicio": 31.655,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ya",
+   "inicio": 32.115,
+   "dur": 0.12
+  },
+  {
+   "palabra": "no",
+   "inicio": 32.235,
+   "dur": 0.14
+  },
+  {
+   "palabra": "en",
+   "inicio": 32.375,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 32.475,
+   "dur": 0.1
+  },
+  {
+   "palabra": "radio,",
+   "inicio": 32.575,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sino",
+   "inicio": 33.215,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bajito,",
+   "inicio": 33.375,
+   "dur": 0.62
+  },
+  {
+   "palabra": "al",
+   "inicio": 34.455,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lado",
+   "inicio": 34.615,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 34.855,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mi",
+   "inicio": 35.035,
+   "dur": 0.12
+  },
+  {
+   "palabra": "oído,",
+   "inicio": 35.155,
+   "dur": 0.36
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 35.895,
+   "dur": 0.24
+  },
+  {
+   "palabra": "le",
+   "inicio": 36.767,
+   "dur": 0.182
+  },
+  {
+   "palabra": "dije",
+   "inicio": 36.969,
+   "dur": 0.182
+  },
+  {
+   "palabra": "que",
+   "inicio": 37.171,
+   "dur": 0.182
+  },
+  {
+   "palabra": "no",
+   "inicio": 37.373,
+   "dur": 0.182
+  },
+  {
+   "palabra": "mirara.",
+   "inicio": 37.575,
+   "dur": 0.182
+  },
+  {
+   "palabra": "Ya",
+   "inicio": 38.409,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 38.629,
+   "dur": 0.18
+  },
+  {
+   "palabra": "estoy",
+   "inicio": 38.809,
+   "dur": 0.24
+  },
+  {
+   "palabra": "atrás.",
+   "inicio": 39.049,
+   "dur": 0.34
+  }
+ ]
+}
