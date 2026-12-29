@@ -1,0 +1,203 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "They break through, and someone calls her name. Anna is alive. She loses part of her right leg and the toes on her left foot to frostbite. But by that December, she's skiing again.",
+ "lineas": [
+  {
+   "texto": "They break through, and someone calls her name.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.489
+  },
+  {
+   "texto": "Anna is alive.",
+   "parrafo": 0,
+   "t0": 2.939,
+   "dur": 1.063
+  },
+  {
+   "texto": "She loses part of her right leg and the toes on her left foot to frostbite.",
+   "parrafo": 0,
+   "t0": 4.452,
+   "dur": 3.988
+  },
+  {
+   "texto": "But by that December, she's skiing again.",
+   "parrafo": 0,
+   "t0": 8.89,
+   "dur": 2.491
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "They",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "break",
+   "inicio": 0.14,
+   "dur": 0.22
+  },
+  {
+   "palabra": "through,",
+   "inicio": 0.36,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 0.88,
+   "dur": 0.26
+  },
+  {
+   "palabra": "someone",
+   "inicio": 1.14,
+   "dur": 0.32
+  },
+  {
+   "palabra": "calls",
+   "inicio": 1.46,
+   "dur": 0.3
+  },
+  {
+   "palabra": "her",
+   "inicio": 1.76,
+   "dur": 0.22
+  },
+  {
+   "palabra": "name.",
+   "inicio": 1.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Anna",
+   "inicio": 2.939,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.239,
+   "dur": 0.26
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 3.499,
+   "dur": 0.24
+  },
+  {
+   "palabra": "She",
+   "inicio": 4.452,
+   "dur": 0.22
+  },
+  {
+   "palabra": "loses",
+   "inicio": 4.672,
+   "dur": 0.32
+  },
+  {
+   "palabra": "part",
+   "inicio": 4.992,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.332,
+   "dur": 0.14
+  },
+  {
+   "palabra": "her",
+   "inicio": 5.472,
+   "dur": 0.1
+  },
+  {
+   "palabra": "right",
+   "inicio": 5.572,
+   "dur": 0.2
+  },
+  {
+   "palabra": "leg",
+   "inicio": 5.772,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.092,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.272,
+   "dur": 0.12
+  },
+  {
+   "palabra": "toes",
+   "inicio": 6.392,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 6.692,
+   "dur": 0.22
+  },
+  {
+   "palabra": "her",
+   "inicio": 6.912,
+   "dur": 0.12
+  },
+  {
+   "palabra": "left",
+   "inicio": 7.032,
+   "dur": 0.24
+  },
+  {
+   "palabra": "foot",
+   "inicio": 7.272,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.552,
+   "dur": 0.14
+  },
+  {
+   "palabra": "frostbite.",
+   "inicio": 7.692,
+   "dur": 0.6
+  },
+  {
+   "palabra": "But",
+   "inicio": 8.89,
+   "dur": 0.16
+  },
+  {
+   "palabra": "by",
+   "inicio": 9.05,
+   "dur": 0.2
+  },
+  {
+   "palabra": "that",
+   "inicio": 9.25,
+   "dur": 0.2
+  },
+  {
+   "palabra": "December,",
+   "inicio": 9.45,
+   "dur": 0.44
+  },
+  {
+   "palabra": "she's",
+   "inicio": 10.05,
+   "dur": 0.28
+  },
+  {
+   "palabra": "skiing",
+   "inicio": 10.33,
+   "dur": 0.34
+  },
+  {
+   "palabra": "again.",
+   "inicio": 10.67,
+   "dur": 0.4
+  }
+ ]
+}
