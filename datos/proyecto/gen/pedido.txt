@@ -1,1 +1,3 @@
-qwen-calena: leyenda-la-planchada-l2
+qwen-calena: ab-escaleras-parte1-l
+qwen-calena: ab-escaleras-parte2a-l
+qwen-calena: ab-escaleras-parte2b-l
