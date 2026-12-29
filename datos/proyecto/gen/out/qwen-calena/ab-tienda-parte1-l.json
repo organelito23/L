@@ -1,0 +1,532 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Trabajo de noche en una tienda veinticuatro horas. Todas las noches, a las tres en punto, entra el mismo señor y compra lo mismo: una vela y una caja de fósforos. Nunca habla. Nunca me mira. Anoche, a las tres en punto, entró otra vez. Pero esta vez, además de la vela, puso en el mostrador un periódico con la fecha de mañana. Lo abrí en la página de los muertos, y ahí estaba mi foto. Él me miró por primera vez, y sonrió. ¿Le cobro como si nada, o le pregunto quién es? Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Trabajo",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.4,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noche",
+   "inicio": 0.52,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.8,
+   "dur": 0.2
+  },
+  {
+   "palabra": "una",
+   "inicio": 1.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tienda",
+   "inicio": 1.12,
+   "dur": 0.4
+  },
+  {
+   "palabra": "veinticuatro",
+   "inicio": 1.52,
+   "dur": 0.8
+  },
+  {
+   "palabra": "horas.",
+   "inicio": 2.32,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Todas",
+   "inicio": 3.383,
+   "dur": 0.32
+  },
+  {
+   "palabra": "las",
+   "inicio": 3.703,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noches,",
+   "inicio": 3.823,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.443,
+   "dur": 0.06
+  },
+  {
+   "palabra": "las",
+   "inicio": 4.503,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tres",
+   "inicio": 4.643,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.823,
+   "dur": 0.16
+  },
+  {
+   "palabra": "punto,",
+   "inicio": 4.983,
+   "dur": 0.34
+  },
+  {
+   "palabra": "entra",
+   "inicio": 5.783,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.083,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 6.243,
+   "dur": 0.32
+  },
+  {
+   "palabra": "señor",
+   "inicio": 6.563,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.883,
+   "dur": 0.32
+  },
+  {
+   "palabra": "compra",
+   "inicio": 7.203,
+   "dur": 0.32
+  },
+  {
+   "palabra": "lo",
+   "inicio": 7.523,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mismo:",
+   "inicio": 7.683,
+   "dur": 0.24
+  },
+  {
+   "palabra": "una",
+   "inicio": 8.583,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vela",
+   "inicio": 8.743,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.163,
+   "dur": 0.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 9.323,
+   "dur": 0.12
+  },
+  {
+   "palabra": "caja",
+   "inicio": 9.443,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.783,
+   "dur": 0.08
+  },
+  {
+   "palabra": "fósforos.",
+   "inicio": 9.863,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Nunca",
+   "inicio": 10.993,
+   "dur": 0.32
+  },
+  {
+   "palabra": "habla.",
+   "inicio": 11.313,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Nunca",
+   "inicio": 12.175,
+   "dur": 0.32
+  },
+  {
+   "palabra": "me",
+   "inicio": 12.495,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mira.",
+   "inicio": 12.595,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Anoche,",
+   "inicio": 13.447,
+   "dur": 0.56
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.207,
+   "dur": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 14.367,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tres",
+   "inicio": 14.507,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.707,
+   "dur": 0.16
+  },
+  {
+   "palabra": "punto,",
+   "inicio": 14.867,
+   "dur": 0.32
+  },
+  {
+   "palabra": "entró",
+   "inicio": 15.667,
+   "dur": 0.34
+  },
+  {
+   "palabra": "otra",
+   "inicio": 16.007,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vez.",
+   "inicio": 16.187,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 17.127,
+   "dur": 0.209
+  },
+  {
+   "palabra": "esta",
+   "inicio": 17.359,
+   "dur": 0.209
+  },
+  {
+   "palabra": "vez,",
+   "inicio": 17.592,
+   "dur": 0.209
+  },
+  {
+   "palabra": "además",
+   "inicio": 17.824,
+   "dur": 0.209
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.057,
+   "dur": 0.209
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.289,
+   "dur": 0.209
+  },
+  {
+   "palabra": "vela,",
+   "inicio": 18.522,
+   "dur": 0.209
+  },
+  {
+   "palabra": "puso",
+   "inicio": 18.964,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.324,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.504,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mostrador",
+   "inicio": 19.564,
+   "dur": 0.48
+  },
+  {
+   "palabra": "un",
+   "inicio": 20.044,
+   "dur": 0.14
+  },
+  {
+   "palabra": "periódico",
+   "inicio": 20.184,
+   "dur": 0.54
+  },
+  {
+   "palabra": "con",
+   "inicio": 20.724,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.884,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fecha",
+   "inicio": 21.004,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.344,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mañana.",
+   "inicio": 21.444,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 22.429,
+   "dur": 0.18
+  },
+  {
+   "palabra": "abrí",
+   "inicio": 22.609,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.949,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.089,
+   "dur": 0.08
+  },
+  {
+   "palabra": "página",
+   "inicio": 23.169,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.489,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 23.689,
+   "dur": 0.12
+  },
+  {
+   "palabra": "muertos,",
+   "inicio": 23.809,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.569,
+   "dur": 0.06
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 24.609,
+   "dur": 0.16
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 24.769,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mi",
+   "inicio": 25.029,
+   "dur": 0.22
+  },
+  {
+   "palabra": "foto.",
+   "inicio": 25.249,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Él",
+   "inicio": 26.084,
+   "dur": 0.5
+  },
+  {
+   "palabra": "me",
+   "inicio": 26.584,
+   "dur": 0.14
+  },
+  {
+   "palabra": "miró",
+   "inicio": 26.724,
+   "dur": 0.26
+  },
+  {
+   "palabra": "por",
+   "inicio": 26.984,
+   "dur": 0.16
+  },
+  {
+   "palabra": "primera",
+   "inicio": 27.144,
+   "dur": 0.3
+  },
+  {
+   "palabra": "vez,",
+   "inicio": 27.444,
+   "dur": 0.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.264,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sonrió.",
+   "inicio": 28.504,
+   "dur": 0.38
+  },
+  {
+   "palabra": "¿Le",
+   "inicio": 29.541,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cobro",
+   "inicio": 29.681,
+   "dur": 0.3
+  },
+  {
+   "palabra": "como",
+   "inicio": 29.981,
+   "dur": 0.18
+  },
+  {
+   "palabra": "si",
+   "inicio": 30.161,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nada,",
+   "inicio": 30.301,
+   "dur": 0.26
+  },
+  {
+   "palabra": "o",
+   "inicio": 30.861,
+   "dur": 0.22
+  },
+  {
+   "palabra": "le",
+   "inicio": 31.081,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pregunto",
+   "inicio": 31.181,
+   "dur": 0.38
+  },
+  {
+   "palabra": "quién",
+   "inicio": 31.561,
+   "dur": 0.16
+  },
+  {
+   "palabra": "es?",
+   "inicio": 31.721,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 32.624,
+   "dur": 0.42
+  },
+  {
+   "palabra": "A",
+   "inicio": 33.044,
+   "dur": 0.32
+  },
+  {
+   "palabra": "o",
+   "inicio": 33.364,
+   "dur": 0.2
+  },
+  {
+   "palabra": "B.",
+   "inicio": 33.564,
+   "dur": 0.16
+  },
+  {
+   "palabra": "La",
+   "inicio": 34.675,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 34.835,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 34.995,
+   "dur": 0.32
+  },
+  {
+   "palabra": "es",
+   "inicio": 35.315,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.555,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 35.675,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 35.935,
+   "dur": 0.3
+  }
+ ]
+}
