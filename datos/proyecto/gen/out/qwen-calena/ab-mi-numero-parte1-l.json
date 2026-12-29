@@ -1,0 +1,647 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Soy vos. No te bajés de la cama. Ese fue el mensaje. Anoche me timbró el celular a las dos y cuarenta de la mañana. En la pantalla decía: llamada entrante... de mi propio número. Pensé que era una estafa. Colgué. Volvió a timbrar. Colgué otra vez. Y me llegó un mensaje, de mi número: contestá, es importante. Le escribí: ¿quién es? Y me respondió: soy vos. Me reí, y le mandé un sticker. Me contestó: no te bajés de la cama. Hay alguien debajo. Yo vivo solo. Y en ese momento, debajo de la cama, algo se movió. El celular volvió a timbrar. Mi número. ¿Contesto la llamada... o miro debajo de la cama? Comentá A o B, y seguime: la que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Soy",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "vos.",
+   "inicio": 0.32,
+   "dur": 0.2
+  },
+  {
+   "palabra": "No",
+   "inicio": 1.268,
+   "dur": 0.2
+  },
+  {
+   "palabra": "te",
+   "inicio": 1.468,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bajés",
+   "inicio": 1.588,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.888,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.988,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cama.",
+   "inicio": 2.088,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Ese",
+   "inicio": 2.951,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fue",
+   "inicio": 3.191,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.331,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mensaje.",
+   "inicio": 3.411,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Anoche",
+   "inicio": 4.355,
+   "dur": 0.46
+  },
+  {
+   "palabra": "me",
+   "inicio": 4.815,
+   "dur": 0.18
+  },
+  {
+   "palabra": "timbró",
+   "inicio": 4.995,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.375,
+   "dur": 0.08
+  },
+  {
+   "palabra": "celular",
+   "inicio": 5.455,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.855,
+   "dur": 0.22
+  },
+  {
+   "palabra": "las",
+   "inicio": 6.075,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dos",
+   "inicio": 6.215,
+   "dur": 0.26
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.475,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cuarenta",
+   "inicio": 6.815,
+   "dur": 0.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.335,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.415,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mañana.",
+   "inicio": 7.515,
+   "dur": 0.22
+  },
+  {
+   "palabra": "En",
+   "inicio": 8.518,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.638,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pantalla",
+   "inicio": 8.738,
+   "dur": 0.4
+  },
+  {
+   "palabra": "decía:",
+   "inicio": 9.138,
+   "dur": 0.46
+  },
+  {
+   "palabra": "llamada",
+   "inicio": 9.598,
+   "dur": 1.0
+  },
+  {
+   "palabra": "entrante...",
+   "inicio": 10.598,
+   "dur": 0.66
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.258,
+   "dur": 0.5
+  },
+  {
+   "palabra": "mi",
+   "inicio": 11.758,
+   "dur": 0.12
+  },
+  {
+   "palabra": "propio",
+   "inicio": 11.878,
+   "dur": 0.28
+  },
+  {
+   "palabra": "número.",
+   "inicio": 12.158,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Pensé",
+   "inicio": 13.139,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.559,
+   "dur": 0.14
+  },
+  {
+   "palabra": "era",
+   "inicio": 13.699,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 13.879,
+   "dur": 0.18
+  },
+  {
+   "palabra": "estafa.",
+   "inicio": 14.059,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Colgué.",
+   "inicio": 15.111,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Volvió",
+   "inicio": 16.181,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.641,
+   "dur": 0.1
+  },
+  {
+   "palabra": "timbrar.",
+   "inicio": 16.741,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Colgué",
+   "inicio": 17.687,
+   "dur": 0.34
+  },
+  {
+   "palabra": "otra",
+   "inicio": 18.027,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vez.",
+   "inicio": 18.207,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Y",
+   "inicio": 19.147,
+   "dur": 0.14
+  },
+  {
+   "palabra": "me",
+   "inicio": 19.287,
+   "dur": 0.1
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 19.387,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 19.627,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mensaje,",
+   "inicio": 19.827,
+   "dur": 0.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.627,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mi",
+   "inicio": 20.667,
+   "dur": 0.12
+  },
+  {
+   "palabra": "número:",
+   "inicio": 20.787,
+   "dur": 0.32
+  },
+  {
+   "palabra": "contestá,",
+   "inicio": 21.547,
+   "dur": 0.72
+  },
+  {
+   "palabra": "es",
+   "inicio": 22.587,
+   "dur": 0.12
+  },
+  {
+   "palabra": "importante.",
+   "inicio": 22.707,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Le",
+   "inicio": 23.9,
+   "dur": 0.22
+  },
+  {
+   "palabra": "escribí:",
+   "inicio": 24.12,
+   "dur": 0.5
+  },
+  {
+   "palabra": "¿quién",
+   "inicio": 24.62,
+   "dur": 0.74
+  },
+  {
+   "palabra": "es?",
+   "inicio": 25.36,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 26.204,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me",
+   "inicio": 26.384,
+   "dur": 0.12
+  },
+  {
+   "palabra": "respondió:",
+   "inicio": 26.504,
+   "dur": 0.54
+  },
+  {
+   "palabra": "soy",
+   "inicio": 27.444,
+   "dur": 0.3
+  },
+  {
+   "palabra": "vos.",
+   "inicio": 27.744,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Me",
+   "inicio": 28.765,
+   "dur": 0.18
+  },
+  {
+   "palabra": "reí,",
+   "inicio": 28.945,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.765,
+   "dur": 0.08
+  },
+  {
+   "palabra": "le",
+   "inicio": 29.845,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mandé",
+   "inicio": 29.885,
+   "dur": 0.38
+  },
+  {
+   "palabra": "un",
+   "inicio": 30.265,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sticker.",
+   "inicio": 30.385,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Me",
+   "inicio": 31.435,
+   "dur": 0.14
+  },
+  {
+   "palabra": "contestó:",
+   "inicio": 31.575,
+   "dur": 0.54
+  },
+  {
+   "palabra": "no",
+   "inicio": 32.615,
+   "dur": 0.2
+  },
+  {
+   "palabra": "te",
+   "inicio": 32.815,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bajés",
+   "inicio": 32.915,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.235,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.315,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cama.",
+   "inicio": 33.435,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Hay",
+   "inicio": 34.287,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 34.487,
+   "dur": 0.26
+  },
+  {
+   "palabra": "debajo.",
+   "inicio": 34.747,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Yo",
+   "inicio": 35.754,
+   "dur": 0.24
+  },
+  {
+   "palabra": "vivo",
+   "inicio": 35.994,
+   "dur": 0.16
+  },
+  {
+   "palabra": "solo.",
+   "inicio": 36.154,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Y",
+   "inicio": 37.23,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 37.41,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ese",
+   "inicio": 37.53,
+   "dur": 0.16
+  },
+  {
+   "palabra": "momento,",
+   "inicio": 37.69,
+   "dur": 0.46
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 38.37,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 38.79,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.93,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cama,",
+   "inicio": 39.05,
+   "dur": 0.32
+  },
+  {
+   "palabra": "algo",
+   "inicio": 39.83,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 40.03,
+   "dur": 0.18
+  },
+  {
+   "palabra": "movió.",
+   "inicio": 40.21,
+   "dur": 0.34
+  },
+  {
+   "palabra": "El",
+   "inicio": 41.13,
+   "dur": 0.14
+  },
+  {
+   "palabra": "celular",
+   "inicio": 41.27,
+   "dur": 0.38
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 41.65,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 42.11,
+   "dur": 0.08
+  },
+  {
+   "palabra": "timbrar.",
+   "inicio": 42.19,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Mi",
+   "inicio": 43.145,
+   "dur": 0.22
+  },
+  {
+   "palabra": "número.",
+   "inicio": 43.365,
+   "dur": 0.2
+  },
+  {
+   "palabra": "¿Contesto",
+   "inicio": 44.288,
+   "dur": 0.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 44.788,
+   "dur": 0.14
+  },
+  {
+   "palabra": "llamada...",
+   "inicio": 44.928,
+   "dur": 0.74
+  },
+  {
+   "palabra": "o",
+   "inicio": 45.668,
+   "dur": 0.32
+  },
+  {
+   "palabra": "miro",
+   "inicio": 45.988,
+   "dur": 0.28
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 46.268,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 46.588,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 46.688,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cama?",
+   "inicio": 46.788,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 47.684,
+   "dur": 0.58
+  },
+  {
+   "palabra": "A",
+   "inicio": 48.264,
+   "dur": 0.36
+  },
+  {
+   "palabra": "o",
+   "inicio": 48.624,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B,",
+   "inicio": 48.744,
+   "dur": 0.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 49.664,
+   "dur": 0.08
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 49.744,
+   "dur": 0.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 50.784,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 51.004,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gane",
+   "inicio": 51.144,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 51.444,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 51.624,
+   "dur": 0.1
+  },
+  {
+   "palabra": "parte",
+   "inicio": 51.724,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 51.944,
+   "dur": 0.28
+  }
+ ]
+}
