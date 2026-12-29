@@ -1,0 +1,355 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "In nineteen eleven, she joined a company called White Star Line. It had just built three of the biggest ships in the world. Olympic. Titanic. And Britannic. Violet would end up on all three. Stage one. The collision. September, nineteen eleven. Violet is working on the Olympic. It's leaving port in England, on a normal trip.",
+ "lineas": [
+  {
+   "texto": "In nineteen eleven, she joined a company called White Star Line.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.397
+  },
+  {
+   "texto": "It had just built three of the biggest ships in the world.",
+   "parrafo": 0,
+   "t0": 3.847,
+   "dur": 2.824
+  },
+  {
+   "texto": "Olympic.",
+   "parrafo": 0,
+   "t0": 7.121,
+   "dur": 0.687
+  },
+  {
+   "texto": "Titanic.",
+   "parrafo": 0,
+   "t0": 8.259,
+   "dur": 0.874
+  },
+  {
+   "texto": "And Britannic.",
+   "parrafo": 0,
+   "t0": 9.582,
+   "dur": 0.93
+  },
+  {
+   "texto": "Violet would end up on all three.",
+   "parrafo": 0,
+   "t0": 10.962,
+   "dur": 1.777
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 13.189,
+   "dur": 0.829
+  },
+  {
+   "texto": "The collision.",
+   "parrafo": 1,
+   "t0": 14.469,
+   "dur": 0.832
+  },
+  {
+   "texto": "September, nineteen eleven.",
+   "parrafo": 1,
+   "t0": 15.75,
+   "dur": 1.631
+  },
+  {
+   "texto": "Violet is working on the Olympic.",
+   "parrafo": 1,
+   "t0": 17.831,
+   "dur": 1.782
+  },
+  {
+   "texto": "It's leaving port in England, on a normal trip.",
+   "parrafo": 1,
+   "t0": 20.063,
+   "dur": 2.668
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "In",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.16,
+   "dur": 0.34
+  },
+  {
+   "palabra": "eleven,",
+   "inicio": 0.5,
+   "dur": 0.38
+  },
+  {
+   "palabra": "she",
+   "inicio": 1.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "joined",
+   "inicio": 1.28,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.58,
+   "dur": 0.12
+  },
+  {
+   "palabra": "company",
+   "inicio": 1.7,
+   "dur": 0.3
+  },
+  {
+   "palabra": "called",
+   "inicio": 2.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "White",
+   "inicio": 2.3,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Star",
+   "inicio": 2.58,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Line.",
+   "inicio": 2.84,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It",
+   "inicio": 3.847,
+   "dur": 0.16
+  },
+  {
+   "palabra": "had",
+   "inicio": 4.007,
+   "dur": 0.1
+  },
+  {
+   "palabra": "just",
+   "inicio": 4.107,
+   "dur": 0.22
+  },
+  {
+   "palabra": "built",
+   "inicio": 4.327,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three",
+   "inicio": 4.587,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.907,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.087,
+   "dur": 0.14
+  },
+  {
+   "palabra": "biggest",
+   "inicio": 5.227,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ships",
+   "inicio": 5.487,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.827,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.027,
+   "dur": 0.1
+  },
+  {
+   "palabra": "world.",
+   "inicio": 6.127,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Olympic.",
+   "inicio": 7.121,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Titanic.",
+   "inicio": 8.259,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 9.582,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Britannic.",
+   "inicio": 9.742,
+   "dur": 0.64
+  },
+  {
+   "palabra": "Violet",
+   "inicio": 10.962,
+   "dur": 0.46
+  },
+  {
+   "palabra": "would",
+   "inicio": 11.422,
+   "dur": 0.12
+  },
+  {
+   "palabra": "end",
+   "inicio": 11.542,
+   "dur": 0.2
+  },
+  {
+   "palabra": "up",
+   "inicio": 11.742,
+   "dur": 0.14
+  },
+  {
+   "palabra": "on",
+   "inicio": 11.882,
+   "dur": 0.14
+  },
+  {
+   "palabra": "all",
+   "inicio": 12.022,
+   "dur": 0.18
+  },
+  {
+   "palabra": "three.",
+   "inicio": 12.202,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 13.189,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 13.489,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.469,
+   "dur": 0.14
+  },
+  {
+   "palabra": "collision.",
+   "inicio": 14.609,
+   "dur": 0.34
+  },
+  {
+   "palabra": "September,",
+   "inicio": 15.75,
+   "dur": 0.44
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 16.41,
+   "dur": 0.26
+  },
+  {
+   "palabra": "eleven.",
+   "inicio": 16.67,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Violet",
+   "inicio": 17.831,
+   "dur": 0.46
+  },
+  {
+   "palabra": "is",
+   "inicio": 18.291,
+   "dur": 0.1
+  },
+  {
+   "palabra": "working",
+   "inicio": 18.391,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 18.631,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.851,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Olympic.",
+   "inicio": 18.971,
+   "dur": 0.3
+  },
+  {
+   "palabra": "It's",
+   "inicio": 20.063,
+   "dur": 0.24
+  },
+  {
+   "palabra": "leaving",
+   "inicio": 20.303,
+   "dur": 0.22
+  },
+  {
+   "palabra": "port",
+   "inicio": 20.523,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 20.863,
+   "dur": 0.16
+  },
+  {
+   "palabra": "England,",
+   "inicio": 21.023,
+   "dur": 0.4
+  },
+  {
+   "palabra": "on",
+   "inicio": 21.623,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.803,
+   "dur": 0.1
+  },
+  {
+   "palabra": "normal",
+   "inicio": 21.903,
+   "dur": 0.26
+  },
+  {
+   "palabra": "trip.",
+   "inicio": 22.163,
+   "dur": 0.4
+  }
+ ]
+}
