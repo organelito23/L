@@ -1,0 +1,254 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "To save power, almost everything is switched off. And without electronics running, nothing makes heat. The cabin drops to a few degrees above freezing. Water collects on the walls. They cut their drinking water to a fifth of normal, and they barely sleep.",
+ "lineas": [
+  {
+   "texto": "To save power, almost everything is switched off.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.1
+  },
+  {
+   "texto": "And without electronics running, nothing makes heat.",
+   "parrafo": 0,
+   "t0": 3.55,
+   "dur": 3.093
+  },
+  {
+   "texto": "The cabin drops to a few degrees above freezing.",
+   "parrafo": 0,
+   "t0": 7.094,
+   "dur": 2.589
+  },
+  {
+   "texto": "Water collects on the walls.",
+   "parrafo": 0,
+   "t0": 10.133,
+   "dur": 1.718
+  },
+  {
+   "texto": "They cut their drinking water to a fifth of normal, and they barely sleep.",
+   "parrafo": 0,
+   "t0": 12.301,
+   "dur": 4.245
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "To",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "save",
+   "inicio": 0.14,
+   "dur": 0.32
+  },
+  {
+   "palabra": "power,",
+   "inicio": 0.46,
+   "dur": 0.38
+  },
+  {
+   "palabra": "almost",
+   "inicio": 1.04,
+   "dur": 0.22
+  },
+  {
+   "palabra": "everything",
+   "inicio": 1.26,
+   "dur": 0.54
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "switched",
+   "inicio": 2.08,
+   "dur": 0.22
+  },
+  {
+   "palabra": "off.",
+   "inicio": 2.3,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.55,
+   "dur": 0.18
+  },
+  {
+   "palabra": "without",
+   "inicio": 3.73,
+   "dur": 0.24
+  },
+  {
+   "palabra": "electronics",
+   "inicio": 3.97,
+   "dur": 0.64
+  },
+  {
+   "palabra": "running,",
+   "inicio": 4.61,
+   "dur": 0.4
+  },
+  {
+   "palabra": "nothing",
+   "inicio": 5.41,
+   "dur": 0.26
+  },
+  {
+   "palabra": "makes",
+   "inicio": 5.671,
+   "dur": 0.4
+  },
+  {
+   "palabra": "heat.",
+   "inicio": 6.07,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.094,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cabin",
+   "inicio": 7.194,
+   "dur": 0.32
+  },
+  {
+   "palabra": "drops",
+   "inicio": 7.514,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.814,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.054,
+   "dur": 0.12
+  },
+  {
+   "palabra": "few",
+   "inicio": 8.174,
+   "dur": 0.16
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 8.334,
+   "dur": 0.3
+  },
+  {
+   "palabra": "above",
+   "inicio": 8.634,
+   "dur": 0.3
+  },
+  {
+   "palabra": "freezing.",
+   "inicio": 8.934,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Water",
+   "inicio": 10.133,
+   "dur": 0.32
+  },
+  {
+   "palabra": "collects",
+   "inicio": 10.453,
+   "dur": 0.34
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.793,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.113,
+   "dur": 0.12
+  },
+  {
+   "palabra": "walls.",
+   "inicio": 11.233,
+   "dur": 0.28
+  },
+  {
+   "palabra": "They",
+   "inicio": 12.301,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cut",
+   "inicio": 12.421,
+   "dur": 0.28
+  },
+  {
+   "palabra": "their",
+   "inicio": 12.701,
+   "dur": 0.2
+  },
+  {
+   "palabra": "drinking",
+   "inicio": 12.901,
+   "dur": 0.32
+  },
+  {
+   "palabra": "water",
+   "inicio": 13.221,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.581,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.821,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fifth",
+   "inicio": 13.941,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.241,
+   "dur": 0.22
+  },
+  {
+   "palabra": "normal,",
+   "inicio": 14.461,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.241,
+   "dur": 0.1
+  },
+  {
+   "palabra": "they",
+   "inicio": 15.341,
+   "dur": 0.14
+  },
+  {
+   "palabra": "barely",
+   "inicio": 15.481,
+   "dur": 0.4
+  },
+  {
+   "palabra": "sleep.",
+   "inicio": 15.881,
+   "dur": 0.44
+  }
+ ]
+}
