@@ -1,0 +1,264 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For months, he stays on the beach, eating lobsters and staring at the sea, waiting for a ship. Then the sea lions arrive. Hundreds of them, loud and huge, and they take over the beach. So he moves inland. For you, the island is yellow.",
+ "lineas": [
+  {
+   "texto": "For months, he stays on the beach, eating lobsters and staring at the sea, waiting for a ship.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.174
+  },
+  {
+   "texto": "Then the sea lions arrive.",
+   "parrafo": 0,
+   "t0": 5.624,
+   "dur": 1.603
+  },
+  {
+   "texto": "Hundreds of them, loud and huge, and they take over the beach.",
+   "parrafo": 0,
+   "t0": 7.677,
+   "dur": 3.577
+  },
+  {
+   "texto": "So he moves inland.",
+   "parrafo": 0,
+   "t0": 11.704,
+   "dur": 1.341
+  },
+  {
+   "texto": "For you, the island is yellow.",
+   "parrafo": 1,
+   "t0": 13.494,
+   "dur": 2.002
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "months,",
+   "inicio": 0.2,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 0.76,
+   "dur": 0.08
+  },
+  {
+   "palabra": "stays",
+   "inicio": 0.84,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 1.08,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.32,
+   "dur": 0.1
+  },
+  {
+   "palabra": "beach,",
+   "inicio": 1.42,
+   "dur": 0.26
+  },
+  {
+   "palabra": "eating",
+   "inicio": 1.94,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lobsters",
+   "inicio": 2.16,
+   "dur": 0.68
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.84,
+   "dur": 0.16
+  },
+  {
+   "palabra": "staring",
+   "inicio": 3.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 3.3,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.5,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sea,",
+   "inicio": 3.62,
+   "dur": 0.3
+  },
+  {
+   "palabra": "waiting",
+   "inicio": 4.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "for",
+   "inicio": 4.44,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.72,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ship.",
+   "inicio": 4.84,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Then",
+   "inicio": 5.624,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.824,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sea",
+   "inicio": 5.984,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lions",
+   "inicio": 6.224,
+   "dur": 0.36
+  },
+  {
+   "palabra": "arrive.",
+   "inicio": 6.584,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Hundreds",
+   "inicio": 7.677,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.037,
+   "dur": 0.26
+  },
+  {
+   "palabra": "them,",
+   "inicio": 8.297,
+   "dur": 0.2
+  },
+  {
+   "palabra": "loud",
+   "inicio": 8.797,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.097,
+   "dur": 0.24
+  },
+  {
+   "palabra": "huge,",
+   "inicio": 9.337,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.897,
+   "dur": 0.1
+  },
+  {
+   "palabra": "they",
+   "inicio": 9.997,
+   "dur": 0.1
+  },
+  {
+   "palabra": "take",
+   "inicio": 10.097,
+   "dur": 0.24
+  },
+  {
+   "palabra": "over",
+   "inicio": 10.337,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.557,
+   "dur": 0.16
+  },
+  {
+   "palabra": "beach.",
+   "inicio": 10.717,
+   "dur": 0.24
+  },
+  {
+   "palabra": "So",
+   "inicio": 11.704,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 11.924,
+   "dur": 0.12
+  },
+  {
+   "palabra": "moves",
+   "inicio": 12.044,
+   "dur": 0.32
+  },
+  {
+   "palabra": "inland.",
+   "inicio": 12.364,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 13.494,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 13.674,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.094,
+   "dur": 0.1
+  },
+  {
+   "palabra": "island",
+   "inicio": 14.194,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.554,
+   "dur": 0.3
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 14.854,
+   "dur": 0.3
+  }
+ ]
+}
