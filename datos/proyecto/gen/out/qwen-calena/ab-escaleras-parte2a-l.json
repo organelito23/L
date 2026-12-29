@@ -1,0 +1,272 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Seguí bajando. Tercer piso. Tercer piso. Tercer piso. A la vez número cuarenta, el letrero cambió: sótano. Mi edificio no tiene sótano. Abajo había una fila de gente en piyama, bajando las escaleras con los ojos cerrados. El último de la fila se volteó, y tenía mi cara. ¿Qué habrías hecho vos? Comentá.",
+ "palabras": [
+  {
+   "palabra": "Seguí",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "bajando.",
+   "inicio": 0.4,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Tercer",
+   "inicio": 1.369,
+   "dur": 0.38
+  },
+  {
+   "palabra": "piso.",
+   "inicio": 1.749,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Tercer",
+   "inicio": 2.703,
+   "dur": 0.38
+  },
+  {
+   "palabra": "piso.",
+   "inicio": 3.083,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Tercer",
+   "inicio": 4.037,
+   "dur": 0.38
+  },
+  {
+   "palabra": "piso.",
+   "inicio": 4.417,
+   "dur": 0.34
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.371,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.511,
+   "dur": 0.06
+  },
+  {
+   "palabra": "vez",
+   "inicio": 5.571,
+   "dur": 0.18
+  },
+  {
+   "palabra": "número",
+   "inicio": 5.751,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cuarenta,",
+   "inicio": 5.951,
+   "dur": 1.04
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.071,
+   "dur": 0.1
+  },
+  {
+   "palabra": "letrero",
+   "inicio": 7.171,
+   "dur": 0.4
+  },
+  {
+   "palabra": "cambió:",
+   "inicio": 7.571,
+   "dur": 0.46
+  },
+  {
+   "palabra": "sótano.",
+   "inicio": 8.471,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Mi",
+   "inicio": 9.47,
+   "dur": 0.18
+  },
+  {
+   "palabra": "edificio",
+   "inicio": 9.65,
+   "dur": 0.5
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.15,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 10.27,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sótano.",
+   "inicio": 10.51,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Abajo",
+   "inicio": 11.53,
+   "dur": 0.38
+  },
+  {
+   "palabra": "había",
+   "inicio": 11.91,
+   "dur": 0.22
+  },
+  {
+   "palabra": "una",
+   "inicio": 12.13,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fila",
+   "inicio": 12.31,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.69,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gente",
+   "inicio": 12.77,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.07,
+   "dur": 0.16
+  },
+  {
+   "palabra": "piyama,",
+   "inicio": 13.23,
+   "dur": 0.44
+  },
+  {
+   "palabra": "bajando",
+   "inicio": 14.09,
+   "dur": 0.54
+  },
+  {
+   "palabra": "las",
+   "inicio": 14.63,
+   "dur": 0.14
+  },
+  {
+   "palabra": "escaleras",
+   "inicio": 14.77,
+   "dur": 0.52
+  },
+  {
+   "palabra": "con",
+   "inicio": 15.29,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 15.49,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 15.63,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cerrados.",
+   "inicio": 15.85,
+   "dur": 0.48
+  },
+  {
+   "palabra": "El",
+   "inicio": 17.01,
+   "dur": 0.16
+  },
+  {
+   "palabra": "último",
+   "inicio": 17.17,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.43,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.59,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fila",
+   "inicio": 17.69,
+   "dur": 0.3
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.99,
+   "dur": 0.08
+  },
+  {
+   "palabra": "volteó,",
+   "inicio": 18.07,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.89,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 18.95,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mi",
+   "inicio": 19.17,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cara.",
+   "inicio": 19.35,
+   "dur": 0.22
+  },
+  {
+   "palabra": "¿Qué",
+   "inicio": 20.253,
+   "dur": 0.12
+  },
+  {
+   "palabra": "habrías",
+   "inicio": 20.373,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hecho",
+   "inicio": 20.753,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vos?",
+   "inicio": 20.953,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Comentá.",
+   "inicio": 21.943,
+   "dur": 0.46
+  }
+ ]
+}
