@@ -1,0 +1,294 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The men pull off everything they can carry. Food, tents, and three small lifeboats. They set up a camp on the ice and watch. A few weeks later, the Endurance slips under the ice and disappears. Now they're living on a floating sheet of ice, in the middle of the ocean.",
+ "lineas": [
+  {
+   "texto": "The men pull off everything they can carry.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.228
+  },
+  {
+   "texto": "Food, tents, and three small lifeboats.",
+   "parrafo": 0,
+   "t0": 2.678,
+   "dur": 3.356
+  },
+  {
+   "texto": "They set up a camp on the ice and watch.",
+   "parrafo": 0,
+   "t0": 6.484,
+   "dur": 2.301
+  },
+  {
+   "texto": "A few weeks later, the Endurance slips under the ice and disappears.",
+   "parrafo": 0,
+   "t0": 9.235,
+   "dur": 3.823
+  },
+  {
+   "texto": "Now they're living on a floating sheet of ice, in the middle of the ocean.",
+   "parrafo": 0,
+   "t0": 13.508,
+   "dur": 3.811
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "men",
+   "inicio": 0.12,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pull",
+   "inicio": 0.38,
+   "dur": 0.26
+  },
+  {
+   "palabra": "off",
+   "inicio": 0.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "everything",
+   "inicio": 0.82,
+   "dur": 0.4
+  },
+  {
+   "palabra": "they",
+   "inicio": 1.22,
+   "dur": 0.26
+  },
+  {
+   "palabra": "can",
+   "inicio": 1.48,
+   "dur": 0.18
+  },
+  {
+   "palabra": "carry.",
+   "inicio": 1.66,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Food,",
+   "inicio": 2.678,
+   "dur": 0.56
+  },
+  {
+   "palabra": "tents,",
+   "inicio": 3.498,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.358,
+   "dur": 0.08
+  },
+  {
+   "palabra": "three",
+   "inicio": 4.438,
+   "dur": 0.28
+  },
+  {
+   "palabra": "small",
+   "inicio": 4.718,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lifeboats.",
+   "inicio": 5.058,
+   "dur": 0.8
+  },
+  {
+   "palabra": "They",
+   "inicio": 6.484,
+   "dur": 0.16
+  },
+  {
+   "palabra": "set",
+   "inicio": 6.644,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up",
+   "inicio": 6.884,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.044,
+   "dur": 0.12
+  },
+  {
+   "palabra": "camp",
+   "inicio": 7.164,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 7.404,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.624,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ice",
+   "inicio": 7.744,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.964,
+   "dur": 0.18
+  },
+  {
+   "palabra": "watch.",
+   "inicio": 8.144,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 9.235,
+   "dur": 0.14
+  },
+  {
+   "palabra": "few",
+   "inicio": 9.375,
+   "dur": 0.18
+  },
+  {
+   "palabra": "weeks",
+   "inicio": 9.555,
+   "dur": 0.24
+  },
+  {
+   "palabra": "later,",
+   "inicio": 9.795,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.435,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Endurance",
+   "inicio": 10.515,
+   "dur": 0.42
+  },
+  {
+   "palabra": "slips",
+   "inicio": 10.935,
+   "dur": 0.28
+  },
+  {
+   "palabra": "under",
+   "inicio": 11.215,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.515,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ice",
+   "inicio": 11.695,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.915,
+   "dur": 0.28
+  },
+  {
+   "palabra": "disappears.",
+   "inicio": 12.195,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Now",
+   "inicio": 13.508,
+   "dur": 0.3
+  },
+  {
+   "palabra": "they're",
+   "inicio": 13.808,
+   "dur": 0.26
+  },
+  {
+   "palabra": "living",
+   "inicio": 14.068,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 14.308,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.508,
+   "dur": 0.12
+  },
+  {
+   "palabra": "floating",
+   "inicio": 14.628,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sheet",
+   "inicio": 14.928,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.248,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ice,",
+   "inicio": 15.388,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.868,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.088,
+   "dur": 0.12
+  },
+  {
+   "palabra": "middle",
+   "inicio": 16.208,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.408,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.588,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ocean.",
+   "inicio": 16.708,
+   "dur": 0.32
+  }
+ ]
+}
