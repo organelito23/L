@@ -1,0 +1,121 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It goes right through the front of his brain, and he loses his left eye. But somehow, he stays awake.",
+ "lineas": [
+  {
+   "texto": "It goes right through the front of his brain, and he loses his left eye.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.243
+  },
+  {
+   "texto": "But somehow, he stays awake.",
+   "parrafo": 0,
+   "t0": 3.693,
+   "dur": 1.978
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "goes",
+   "inicio": 0.12,
+   "dur": 0.18
+  },
+  {
+   "palabra": "right",
+   "inicio": 0.3,
+   "dur": 0.24
+  },
+  {
+   "palabra": "through",
+   "inicio": 0.54,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.74,
+   "dur": 0.12
+  },
+  {
+   "palabra": "front",
+   "inicio": 0.86,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.06,
+   "dur": 0.1
+  },
+  {
+   "palabra": "his",
+   "inicio": 1.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "brain,",
+   "inicio": 1.28,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.7,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 1.92,
+   "dur": 0.12
+  },
+  {
+   "palabra": "loses",
+   "inicio": 2.04,
+   "dur": 0.28
+  },
+  {
+   "palabra": "his",
+   "inicio": 2.32,
+   "dur": 0.22
+  },
+  {
+   "palabra": "left",
+   "inicio": 2.54,
+   "dur": 0.24
+  },
+  {
+   "palabra": "eye.",
+   "inicio": 2.78,
+   "dur": 0.3
+  },
+  {
+   "palabra": "But",
+   "inicio": 3.693,
+   "dur": 0.2
+  },
+  {
+   "palabra": "somehow,",
+   "inicio": 3.893,
+   "dur": 0.48
+  },
+  {
+   "palabra": "he",
+   "inicio": 4.613,
+   "dur": 0.1
+  },
+  {
+   "palabra": "stays",
+   "inicio": 4.713,
+   "dur": 0.26
+  },
+  {
+   "palabra": "awake.",
+   "inicio": 4.973,
+   "dur": 0.32
+  }
+ ]
+}
