@@ -1,0 +1,157 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm nearly indestructible. Not completely. Let's look at the scoreboard. The ice. The hunger. The sickness. The bears. The wait.",
+ "lineas": [
+  {
+   "texto": "I'm nearly indestructible.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.731
+  },
+  {
+   "texto": "Not completely.",
+   "parrafo": 0,
+   "t0": 2.181,
+   "dur": 1.098
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 3.73,
+   "dur": 1.581
+  },
+  {
+   "texto": "The ice.",
+   "parrafo": 1,
+   "t0": 5.761,
+   "dur": 0.768
+  },
+  {
+   "texto": "The hunger.",
+   "parrafo": 1,
+   "t0": 6.979,
+   "dur": 0.707
+  },
+  {
+   "texto": "The sickness.",
+   "parrafo": 1,
+   "t0": 8.136,
+   "dur": 1.009
+  },
+  {
+   "texto": "The bears.",
+   "parrafo": 1,
+   "t0": 9.596,
+   "dur": 0.894
+  },
+  {
+   "texto": "The wait.",
+   "parrafo": 1,
+   "t0": 10.94,
+   "dur": 0.567
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 0.28,
+   "dur": 0.32
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 0.6,
+   "dur": 0.86
+  },
+  {
+   "palabra": "Not",
+   "inicio": 2.181,
+   "dur": 0.26
+  },
+  {
+   "palabra": "completely.",
+   "inicio": 2.441,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 3.73,
+   "dur": 0.32
+  },
+  {
+   "palabra": "look",
+   "inicio": 4.05,
+   "dur": 0.16
+  },
+  {
+   "palabra": "at",
+   "inicio": 4.21,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.33,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 4.43,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.761,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ice.",
+   "inicio": 5.921,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.979,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hunger.",
+   "inicio": 7.119,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.136,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sickness.",
+   "inicio": 8.256,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.596,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bears.",
+   "inicio": 9.736,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.94,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 11.08,
+   "dur": 0.2
+  }
+ ]
+}
