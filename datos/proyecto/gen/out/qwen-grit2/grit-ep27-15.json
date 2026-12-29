@@ -1,0 +1,284 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The ship starts to tip forward. Some of the portholes were left open to let in fresh air, so water comes in even faster. The Britannic sinks in just fifty five minutes. It's the biggest ship lost in the whole war. But there are lifeboats for everyone this time.",
+ "lineas": [
+  {
+   "texto": "The ship starts to tip forward.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.856
+  },
+  {
+   "texto": "Some of the portholes were left open to let in fresh air, so water comes in even faster.",
+   "parrafo": 0,
+   "t0": 2.306,
+   "dur": 4.624
+  },
+  {
+   "texto": "The Britannic sinks in just fifty five minutes.",
+   "parrafo": 0,
+   "t0": 7.38,
+   "dur": 2.583
+  },
+  {
+   "texto": "It's the biggest ship lost in the whole war.",
+   "parrafo": 0,
+   "t0": 10.413,
+   "dur": 2.296
+  },
+  {
+   "texto": "But there are lifeboats for everyone this time.",
+   "parrafo": 0,
+   "t0": 13.159,
+   "dur": 3.01
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 0.1,
+   "dur": 0.24
+  },
+  {
+   "palabra": "starts",
+   "inicio": 0.34,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.66,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tip",
+   "inicio": 0.92,
+   "dur": 0.18
+  },
+  {
+   "palabra": "forward.",
+   "inicio": 1.1,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Some",
+   "inicio": 2.306,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.546,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.646,
+   "dur": 0.1
+  },
+  {
+   "palabra": "portholes",
+   "inicio": 2.746,
+   "dur": 0.44
+  },
+  {
+   "palabra": "were",
+   "inicio": 3.186,
+   "dur": 0.16
+  },
+  {
+   "palabra": "left",
+   "inicio": 3.346,
+   "dur": 0.2
+  },
+  {
+   "palabra": "open",
+   "inicio": 3.546,
+   "dur": 0.38
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.926,
+   "dur": 0.18
+  },
+  {
+   "palabra": "let",
+   "inicio": 4.106,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.286,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fresh",
+   "inicio": 4.386,
+   "dur": 0.2
+  },
+  {
+   "palabra": "air,",
+   "inicio": 4.586,
+   "dur": 0.34
+  },
+  {
+   "palabra": "so",
+   "inicio": 5.166,
+   "dur": 0.2
+  },
+  {
+   "palabra": "water",
+   "inicio": 5.366,
+   "dur": 0.26
+  },
+  {
+   "palabra": "comes",
+   "inicio": 5.626,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.886,
+   "dur": 0.16
+  },
+  {
+   "palabra": "even",
+   "inicio": 6.046,
+   "dur": 0.18
+  },
+  {
+   "palabra": "faster.",
+   "inicio": 6.226,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Britannic",
+   "inicio": 7.5,
+   "dur": 0.54
+  },
+  {
+   "palabra": "sinks",
+   "inicio": 8.04,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "just",
+   "inicio": 8.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 8.7,
+   "dur": 0.28
+  },
+  {
+   "palabra": "five",
+   "inicio": 8.98,
+   "dur": 0.3
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 9.28,
+   "dur": 0.3
+  },
+  {
+   "palabra": "It's",
+   "inicio": 10.413,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.653,
+   "dur": 0.12
+  },
+  {
+   "palabra": "biggest",
+   "inicio": 10.773,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ship",
+   "inicio": 11.013,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lost",
+   "inicio": 11.353,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.673,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.933,
+   "dur": 0.1
+  },
+  {
+   "palabra": "whole",
+   "inicio": 12.033,
+   "dur": 0.16
+  },
+  {
+   "palabra": "war.",
+   "inicio": 12.193,
+   "dur": 0.3
+  },
+  {
+   "palabra": "But",
+   "inicio": 13.159,
+   "dur": 0.18
+  },
+  {
+   "palabra": "there",
+   "inicio": 13.339,
+   "dur": 0.32
+  },
+  {
+   "palabra": "are",
+   "inicio": 13.659,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lifeboats",
+   "inicio": 13.779,
+   "dur": 0.64
+  },
+  {
+   "palabra": "for",
+   "inicio": 14.419,
+   "dur": 0.18
+  },
+  {
+   "palabra": "everyone",
+   "inicio": 14.599,
+   "dur": 0.52
+  },
+  {
+   "palabra": "this",
+   "inicio": 15.119,
+   "dur": 0.42
+  },
+  {
+   "palabra": "time.",
+   "inicio": 15.539,
+   "dur": 0.34
+  }
+ ]
+}
