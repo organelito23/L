@@ -1,1 +1,1 @@
-qwen-grit2: grit-ep37-01, grit-ep37-02, grit-ep37-03, grit-ep37-04, grit-ep37-05, grit-ep37-06, grit-ep37-07, grit-ep37-08, grit-ep37-09, grit-ep37-10, grit-ep37-11, grit-ep37-12, grit-ep37-13, grit-ep37-14, grit-ep37-15, grit-ep37-16, grit-ep37-17, grit-ep37-18, grit-ep37-19, grit-ep37-20, grit-ep37-21
+qwen-grit2: grit-ep37-10
