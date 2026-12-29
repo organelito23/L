@@ -1,0 +1,273 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The steering. To get home, they have to swing around the Moon, and fire the lander's engine at just the right moment. Too much or too little, and they miss the Earth. Later, they have to fix their aim again, with the computer turned off to save power.",
+ "lineas": [
+  {
+   "texto": "The steering.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.911
+  },
+  {
+   "texto": "To get home, they have to swing around the Moon, and fire the lander's engine at just the right moment.",
+   "parrafo": 0,
+   "t0": 1.361,
+   "dur": 5.418
+  },
+  {
+   "texto": "Too much or too little, and they miss the Earth.",
+   "parrafo": 0,
+   "t0": 7.229,
+   "dur": 2.915
+  },
+  {
+   "texto": "Later, they have to fix their aim again, with the computer turned off to save power.",
+   "parrafo": 0,
+   "t0": 10.594,
+   "dur": 4.723
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "steering.",
+   "inicio": 0.14,
+   "dur": 0.44
+  },
+  {
+   "palabra": "To",
+   "inicio": 1.361,
+   "dur": 0.12
+  },
+  {
+   "palabra": "get",
+   "inicio": 1.481,
+   "dur": 0.18
+  },
+  {
+   "palabra": "home,",
+   "inicio": 1.661,
+   "dur": 0.34
+  },
+  {
+   "palabra": "they",
+   "inicio": 2.141,
+   "dur": 0.1
+  },
+  {
+   "palabra": "have",
+   "inicio": 2.241,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.421,
+   "dur": 0.1
+  },
+  {
+   "palabra": "swing",
+   "inicio": 2.521,
+   "dur": 0.26
+  },
+  {
+   "palabra": "around",
+   "inicio": 2.781,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.041,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Moon,",
+   "inicio": 3.221,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.681,
+   "dur": 0.06
+  },
+  {
+   "palabra": "fire",
+   "inicio": 3.741,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.101,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lander's",
+   "inicio": 4.321,
+   "dur": 0.44
+  },
+  {
+   "palabra": "engine",
+   "inicio": 4.761,
+   "dur": 0.34
+  },
+  {
+   "palabra": "at",
+   "inicio": 5.101,
+   "dur": 0.24
+  },
+  {
+   "palabra": "just",
+   "inicio": 5.341,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.641,
+   "dur": 0.26
+  },
+  {
+   "palabra": "right",
+   "inicio": 5.901,
+   "dur": 0.22
+  },
+  {
+   "palabra": "moment.",
+   "inicio": 6.121,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Too",
+   "inicio": 7.229,
+   "dur": 0.2
+  },
+  {
+   "palabra": "much",
+   "inicio": 7.429,
+   "dur": 0.34
+  },
+  {
+   "palabra": "or",
+   "inicio": 7.769,
+   "dur": 0.36
+  },
+  {
+   "palabra": "too",
+   "inicio": 8.129,
+   "dur": 0.26
+  },
+  {
+   "palabra": "little,",
+   "inicio": 8.389,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.989,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they",
+   "inicio": 9.149,
+   "dur": 0.14
+  },
+  {
+   "palabra": "miss",
+   "inicio": 9.289,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.549,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Earth.",
+   "inicio": 9.769,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Later,",
+   "inicio": 10.594,
+   "dur": 0.38
+  },
+  {
+   "palabra": "they",
+   "inicio": 11.314,
+   "dur": 0.14
+  },
+  {
+   "palabra": "have",
+   "inicio": 11.454,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.634,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fix",
+   "inicio": 11.774,
+   "dur": 0.2
+  },
+  {
+   "palabra": "their",
+   "inicio": 11.974,
+   "dur": 0.22
+  },
+  {
+   "palabra": "aim",
+   "inicio": 12.194,
+   "dur": 0.24
+  },
+  {
+   "palabra": "again,",
+   "inicio": 12.434,
+   "dur": 0.3
+  },
+  {
+   "palabra": "with",
+   "inicio": 13.034,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.134,
+   "dur": 0.12
+  },
+  {
+   "palabra": "computer",
+   "inicio": 13.254,
+   "dur": 0.42
+  },
+  {
+   "palabra": "turned",
+   "inicio": 13.674,
+   "dur": 0.3
+  },
+  {
+   "palabra": "off",
+   "inicio": 13.974,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.214,
+   "dur": 0.18
+  },
+  {
+   "palabra": "save",
+   "inicio": 14.394,
+   "dur": 0.22
+  },
+  {
+   "palabra": "power.",
+   "inicio": 14.614,
+   "dur": 0.4
+  }
+ ]
+}
