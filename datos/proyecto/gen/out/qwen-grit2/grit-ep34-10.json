@@ -1,0 +1,188 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The fourth man, Lorne Knight, stays behind. He's too sick to walk. He has scurvy, a disease you get without fresh food. His gums bleed, and he gets weaker every day.",
+ "lineas": [
+  {
+   "texto": "The fourth man, Lorne Knight, stays behind.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.427
+  },
+  {
+   "texto": "He's too sick to walk.",
+   "parrafo": 0,
+   "t0": 3.877,
+   "dur": 1.295
+  },
+  {
+   "texto": "He has scurvy, a disease you get without fresh food.",
+   "parrafo": 0,
+   "t0": 5.622,
+   "dur": 3.531
+  },
+  {
+   "texto": "His gums bleed, and he gets weaker every day.",
+   "parrafo": 0,
+   "t0": 9.603,
+   "dur": 2.766
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fourth",
+   "inicio": 0.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "man,",
+   "inicio": 0.44,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Lorne",
+   "inicio": 1.26,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Knight,",
+   "inicio": 1.64,
+   "dur": 0.26
+  },
+  {
+   "palabra": "stays",
+   "inicio": 2.22,
+   "dur": 0.3
+  },
+  {
+   "palabra": "behind.",
+   "inicio": 2.52,
+   "dur": 0.46
+  },
+  {
+   "palabra": "He's",
+   "inicio": 3.877,
+   "dur": 0.24
+  },
+  {
+   "palabra": "too",
+   "inicio": 4.117,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sick",
+   "inicio": 4.297,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.517,
+   "dur": 0.22
+  },
+  {
+   "palabra": "walk.",
+   "inicio": 4.737,
+   "dur": 0.2
+  },
+  {
+   "palabra": "He",
+   "inicio": 5.622,
+   "dur": 0.18
+  },
+  {
+   "palabra": "has",
+   "inicio": 5.802,
+   "dur": 0.2
+  },
+  {
+   "palabra": "scurvy,",
+   "inicio": 6.002,
+   "dur": 0.58
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.982,
+   "dur": 0.08
+  },
+  {
+   "palabra": "disease",
+   "inicio": 7.062,
+   "dur": 0.38
+  },
+  {
+   "palabra": "you",
+   "inicio": 7.442,
+   "dur": 0.26
+  },
+  {
+   "palabra": "get",
+   "inicio": 7.702,
+   "dur": 0.16
+  },
+  {
+   "palabra": "without",
+   "inicio": 7.862,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fresh",
+   "inicio": 8.142,
+   "dur": 0.34
+  },
+  {
+   "palabra": "food.",
+   "inicio": 8.482,
+   "dur": 0.38
+  },
+  {
+   "palabra": "His",
+   "inicio": 9.603,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gums",
+   "inicio": 9.743,
+   "dur": 0.34
+  },
+  {
+   "palabra": "bleed,",
+   "inicio": 10.083,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.543,
+   "dur": 0.08
+  },
+  {
+   "palabra": "he",
+   "inicio": 10.623,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gets",
+   "inicio": 10.743,
+   "dur": 0.2
+  },
+  {
+   "palabra": "weaker",
+   "inicio": 10.943,
+   "dur": 0.34
+  },
+  {
+   "palabra": "every",
+   "inicio": 11.283,
+   "dur": 0.48
+  },
+  {
+   "palabra": "day.",
+   "inicio": 11.763,
+   "dur": 0.34
+  }
+ ]
+}
