@@ -1,0 +1,247 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And next to you, me. A tardigrade. Half a millimeter long. Let's see who does better. First, the team. They're called the Wild Boars. The boys are between eleven and sixteen years old. Their coach is twenty five.",
+ "lineas": [
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.786
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 2.236,
+   "dur": 1.194
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 3.88,
+   "dur": 1.828
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 6.157,
+   "dur": 1.381
+  },
+  {
+   "texto": "First, the team.",
+   "parrafo": 1,
+   "t0": 7.988,
+   "dur": 1.35
+  },
+  {
+   "texto": "They're called the Wild Boars.",
+   "parrafo": 1,
+   "t0": 9.788,
+   "dur": 1.807
+  },
+  {
+   "texto": "The boys are between eleven and sixteen years old.",
+   "parrafo": 1,
+   "t0": 12.045,
+   "dur": 3.023
+  },
+  {
+   "texto": "Their coach is twenty five.",
+   "parrafo": 1,
+   "t0": 15.518,
+   "dur": 1.901
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me.",
+   "inicio": 1.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.236,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.396,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Half",
+   "inicio": 3.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 4.44,
+   "dur": 0.38
+  },
+  {
+   "palabra": "long.",
+   "inicio": 4.82,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 6.157,
+   "dur": 0.32
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.477,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.637,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 6.757,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 6.977,
+   "dur": 0.28
+  },
+  {
+   "palabra": "First,",
+   "inicio": 7.988,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.628,
+   "dur": 0.16
+  },
+  {
+   "palabra": "team.",
+   "inicio": 8.788,
+   "dur": 0.28
+  },
+  {
+   "palabra": "They're",
+   "inicio": 9.788,
+   "dur": 0.2
+  },
+  {
+   "palabra": "called",
+   "inicio": 9.988,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.228,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Wild",
+   "inicio": 10.448,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Boars.",
+   "inicio": 10.808,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.045,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boys",
+   "inicio": 12.165,
+   "dur": 0.26
+  },
+  {
+   "palabra": "are",
+   "inicio": 12.425,
+   "dur": 0.22
+  },
+  {
+   "palabra": "between",
+   "inicio": 12.645,
+   "dur": 0.22
+  },
+  {
+   "palabra": "eleven",
+   "inicio": 12.865,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.265,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sixteen",
+   "inicio": 13.505,
+   "dur": 0.42
+  },
+  {
+   "palabra": "years",
+   "inicio": 13.925,
+   "dur": 0.38
+  },
+  {
+   "palabra": "old.",
+   "inicio": 14.305,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Their",
+   "inicio": 15.518,
+   "dur": 0.16
+  },
+  {
+   "palabra": "coach",
+   "inicio": 15.678,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 15.978,
+   "dur": 0.3
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 16.278,
+   "dur": 0.34
+  },
+  {
+   "palabra": "five.",
+   "inicio": 16.618,
+   "dur": 0.42
+  }
+ ]
+}
