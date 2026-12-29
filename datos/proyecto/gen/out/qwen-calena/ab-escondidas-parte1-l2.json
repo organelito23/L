@@ -1,0 +1,572 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Anoche, en la casa de mi abuela, jugamos escondidas. Éramos cinco: mis cuatro primos y yo. Me tocó contar. Encontré a Sara detrás de la cortina, a Tomás debajo de la mesa y a los mellizos en la despensa. Ya estaban todos. Pero desde el cuarto del fondo, el que mi abuela siempre tiene con llave, una voz de niño gritó: ¡todavía no me encontraste! Miré a mis primos. Estaban los cuatro conmigo, pálidos. Y la puerta del cuarto, la que siempre tiene llave... estaba entreabierta. ¿Abro el cuarto del fondo... o prendo todas las luces y contamos otra vez? Comentá A o B, y seguime: la que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Anoche,",
+   "inicio": 0.0,
+   "dur": 0.54
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.8,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.02,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa",
+   "inicio": 1.12,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.34,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mi",
+   "inicio": 1.5,
+   "dur": 0.1
+  },
+  {
+   "palabra": "abuela,",
+   "inicio": 1.6,
+   "dur": 0.36
+  },
+  {
+   "palabra": "jugamos",
+   "inicio": 2.32,
+   "dur": 0.32
+  },
+  {
+   "palabra": "escondidas.",
+   "inicio": 2.64,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Éramos",
+   "inicio": 3.945,
+   "dur": 0.32
+  },
+  {
+   "palabra": "cinco:",
+   "inicio": 4.265,
+   "dur": 0.4
+  },
+  {
+   "palabra": "mis",
+   "inicio": 5.305,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 5.425,
+   "dur": 0.22
+  },
+  {
+   "palabra": "primos",
+   "inicio": 5.645,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.185,
+   "dur": 0.12
+  },
+  {
+   "palabra": "yo.",
+   "inicio": 6.305,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Me",
+   "inicio": 7.081,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tocó",
+   "inicio": 7.241,
+   "dur": 0.26
+  },
+  {
+   "palabra": "contar.",
+   "inicio": 7.501,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Encontré",
+   "inicio": 8.39,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.89,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Sara",
+   "inicio": 8.99,
+   "dur": 0.22
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 9.21,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.59,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.67,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cortina,",
+   "inicio": 9.77,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.57,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Tomás",
+   "inicio": 10.85,
+   "dur": 0.26
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 11.11,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.41,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.55,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mesa",
+   "inicio": 11.63,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.93,
+   "dur": 0.58
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.51,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 12.57,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mellizos",
+   "inicio": 12.67,
+   "dur": 0.46
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.13,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.27,
+   "dur": 0.08
+  },
+  {
+   "palabra": "despensa.",
+   "inicio": 13.35,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Ya",
+   "inicio": 14.424,
+   "dur": 0.2
+  },
+  {
+   "palabra": "estaban",
+   "inicio": 14.624,
+   "dur": 0.3
+  },
+  {
+   "palabra": "todos.",
+   "inicio": 14.924,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 15.944,
+   "dur": 0.16
+  },
+  {
+   "palabra": "desde",
+   "inicio": 16.104,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.324,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 16.504,
+   "dur": 0.26
+  },
+  {
+   "palabra": "del",
+   "inicio": 16.764,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fondo,",
+   "inicio": 16.964,
+   "dur": 0.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.704,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.984,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mi",
+   "inicio": 18.124,
+   "dur": 0.12
+  },
+  {
+   "palabra": "abuela",
+   "inicio": 18.244,
+   "dur": 0.3
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 18.544,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 18.864,
+   "dur": 0.34
+  },
+  {
+   "palabra": "con",
+   "inicio": 19.204,
+   "dur": 0.14
+  },
+  {
+   "palabra": "llave,",
+   "inicio": 19.344,
+   "dur": 0.32
+  },
+  {
+   "palabra": "una",
+   "inicio": 20.164,
+   "dur": 0.16
+  },
+  {
+   "palabra": "voz",
+   "inicio": 20.324,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.504,
+   "dur": 0.14
+  },
+  {
+   "palabra": "niño",
+   "inicio": 20.644,
+   "dur": 0.18
+  },
+  {
+   "palabra": "gritó:",
+   "inicio": 20.824,
+   "dur": 0.44
+  },
+  {
+   "palabra": "¡todavía",
+   "inicio": 21.684,
+   "dur": 0.32
+  },
+  {
+   "palabra": "no",
+   "inicio": 22.004,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me",
+   "inicio": 22.204,
+   "dur": 0.1
+  },
+  {
+   "palabra": "encontraste!",
+   "inicio": 22.304,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Miré",
+   "inicio": 23.534,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.874,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mis",
+   "inicio": 23.934,
+   "dur": 0.12
+  },
+  {
+   "palabra": "primos.",
+   "inicio": 24.054,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Estaban",
+   "inicio": 25.111,
+   "dur": 0.36
+  },
+  {
+   "palabra": "los",
+   "inicio": 25.471,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 25.591,
+   "dur": 0.28
+  },
+  {
+   "palabra": "conmigo,",
+   "inicio": 25.871,
+   "dur": 0.58
+  },
+  {
+   "palabra": "pálidos.",
+   "inicio": 26.771,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 27.9,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.04,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 28.161,
+   "dur": 0.24
+  },
+  {
+   "palabra": "del",
+   "inicio": 28.4,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cuarto,",
+   "inicio": 28.64,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.321,
+   "dur": 0.14
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 29.46,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 29.7,
+   "dur": 0.28
+  },
+  {
+   "palabra": "llave...",
+   "inicio": 29.98,
+   "dur": 0.92
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 30.9,
+   "dur": 0.26
+  },
+  {
+   "palabra": "entreabierta.",
+   "inicio": 31.16,
+   "dur": 0.78
+  },
+  {
+   "palabra": "¿Abro",
+   "inicio": 32.49,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 32.75,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 32.87,
+   "dur": 0.22
+  },
+  {
+   "palabra": "del",
+   "inicio": 33.09,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fondo...",
+   "inicio": 33.31,
+   "dur": 0.78
+  },
+  {
+   "palabra": "o",
+   "inicio": 34.09,
+   "dur": 0.24
+  },
+  {
+   "palabra": "prendo",
+   "inicio": 34.33,
+   "dur": 0.32
+  },
+  {
+   "palabra": "todas",
+   "inicio": 34.65,
+   "dur": 0.18
+  },
+  {
+   "palabra": "las",
+   "inicio": 34.83,
+   "dur": 0.28
+  },
+  {
+   "palabra": "luces",
+   "inicio": 35.11,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.53,
+   "dur": 0.26
+  },
+  {
+   "palabra": "contamos",
+   "inicio": 35.79,
+   "dur": 0.44
+  },
+  {
+   "palabra": "otra",
+   "inicio": 36.23,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vez?",
+   "inicio": 36.41,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 37.359,
+   "dur": 0.52
+  },
+  {
+   "palabra": "A",
+   "inicio": 37.879,
+   "dur": 0.3
+  },
+  {
+   "palabra": "o",
+   "inicio": 38.179,
+   "dur": 0.1
+  },
+  {
+   "palabra": "B,",
+   "inicio": 38.279,
+   "dur": 0.18
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.859,
+   "dur": 0.06
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 38.919,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 39.759,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 39.939,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gane",
+   "inicio": 40.079,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 40.379,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 40.579,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 40.699,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 40.939,
+   "dur": 0.28
+  }
+ ]
+}
