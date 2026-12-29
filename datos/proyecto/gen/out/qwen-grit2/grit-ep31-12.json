@@ -1,0 +1,163 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The rats. The island is full of them. At night, they swarm his hut. They chew his clothes, and they bite his feet while he sleeps.",
+ "lineas": [
+  {
+   "texto": "The rats.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.786
+  },
+  {
+   "texto": "The island is full of them.",
+   "parrafo": 0,
+   "t0": 1.236,
+   "dur": 1.462
+  },
+  {
+   "texto": "At night, they swarm his hut.",
+   "parrafo": 0,
+   "t0": 3.149,
+   "dur": 1.739
+  },
+  {
+   "texto": "They chew his clothes, and they bite his feet while he sleeps.",
+   "parrafo": 0,
+   "t0": 5.338,
+   "dur": 3.015
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rats.",
+   "inicio": 0.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.236,
+   "dur": 0.12
+  },
+  {
+   "palabra": "island",
+   "inicio": 1.356,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.656,
+   "dur": 0.26
+  },
+  {
+   "palabra": "full",
+   "inicio": 1.916,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.116,
+   "dur": 0.16
+  },
+  {
+   "palabra": "them.",
+   "inicio": 2.276,
+   "dur": 0.18
+  },
+  {
+   "palabra": "At",
+   "inicio": 3.149,
+   "dur": 0.16
+  },
+  {
+   "palabra": "night,",
+   "inicio": 3.309,
+   "dur": 0.28
+  },
+  {
+   "palabra": "they",
+   "inicio": 3.729,
+   "dur": 0.1
+  },
+  {
+   "palabra": "swarm",
+   "inicio": 3.829,
+   "dur": 0.32
+  },
+  {
+   "palabra": "his",
+   "inicio": 4.149,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hut.",
+   "inicio": 4.449,
+   "dur": 0.2
+  },
+  {
+   "palabra": "They",
+   "inicio": 5.338,
+   "dur": 0.14
+  },
+  {
+   "palabra": "chew",
+   "inicio": 5.478,
+   "dur": 0.32
+  },
+  {
+   "palabra": "his",
+   "inicio": 5.798,
+   "dur": 0.22
+  },
+  {
+   "palabra": "clothes,",
+   "inicio": 6.018,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.558,
+   "dur": 0.06
+  },
+  {
+   "palabra": "they",
+   "inicio": 6.618,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bite",
+   "inicio": 6.738,
+   "dur": 0.28
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.018,
+   "dur": 0.18
+  },
+  {
+   "palabra": "feet",
+   "inicio": 7.198,
+   "dur": 0.22
+  },
+  {
+   "palabra": "while",
+   "inicio": 7.418,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 7.598,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sleeps.",
+   "inicio": 7.758,
+   "dur": 0.26
+  }
+ ]
+}
