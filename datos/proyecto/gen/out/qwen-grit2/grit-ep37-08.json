@@ -1,0 +1,132 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The walk. Jean is wearing cowboy boots, on snow and ice, in the middle of the night. Every step gets harder.",
+ "lineas": [
+  {
+   "texto": "The walk.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.611
+  },
+  {
+   "texto": "Jean is wearing cowboy boots, on snow and ice, in the middle of the night.",
+   "parrafo": 0,
+   "t0": 1.061,
+   "dur": 4.073
+  },
+  {
+   "texto": "Every step gets harder.",
+   "parrafo": 0,
+   "t0": 5.584,
+   "dur": 1.542
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "walk.",
+   "inicio": 0.14,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Jean",
+   "inicio": 1.061,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.361,
+   "dur": 0.22
+  },
+  {
+   "palabra": "wearing",
+   "inicio": 1.581,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cowboy",
+   "inicio": 1.801,
+   "dur": 0.42
+  },
+  {
+   "palabra": "boots,",
+   "inicio": 2.221,
+   "dur": 0.42
+  },
+  {
+   "palabra": "on",
+   "inicio": 2.781,
+   "dur": 0.1
+  },
+  {
+   "palabra": "snow",
+   "inicio": 2.881,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.181,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ice,",
+   "inicio": 3.381,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.941,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.041,
+   "dur": 0.08
+  },
+  {
+   "palabra": "middle",
+   "inicio": 4.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.321,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.501,
+   "dur": 0.1
+  },
+  {
+   "palabra": "night.",
+   "inicio": 4.601,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Every",
+   "inicio": 5.584,
+   "dur": 0.34
+  },
+  {
+   "palabra": "step",
+   "inicio": 5.924,
+   "dur": 0.32
+  },
+  {
+   "palabra": "gets",
+   "inicio": 6.244,
+   "dur": 0.3
+  },
+  {
+   "palabra": "harder.",
+   "inicio": 6.544,
+   "dur": 0.3
+  }
+ ]
+}
