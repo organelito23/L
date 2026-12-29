@@ -1,0 +1,162 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Nobody knew why back then. Today, some scientists think it was the dogs' livers. Husky liver has so much vitamin A that it can poison a person.",
+ "lineas": [
+  {
+   "texto": "Nobody knew why back then.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.969
+  },
+  {
+   "texto": "Today, some scientists think it was the dogs' livers.",
+   "parrafo": 0,
+   "t0": 2.419,
+   "dur": 3.018
+  },
+  {
+   "texto": "Husky liver has so much vitamin A that it can poison a person.",
+   "parrafo": 0,
+   "t0": 5.887,
+   "dur": 3.829
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Nobody",
+   "inicio": 0.0,
+   "dur": 0.44
+  },
+  {
+   "palabra": "knew",
+   "inicio": 0.44,
+   "dur": 0.32
+  },
+  {
+   "palabra": "why",
+   "inicio": 0.76,
+   "dur": 0.3
+  },
+  {
+   "palabra": "back",
+   "inicio": 1.06,
+   "dur": 0.26
+  },
+  {
+   "palabra": "then.",
+   "inicio": 1.32,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Today,",
+   "inicio": 2.419,
+   "dur": 0.28
+  },
+  {
+   "palabra": "some",
+   "inicio": 2.979,
+   "dur": 0.14
+  },
+  {
+   "palabra": "scientists",
+   "inicio": 3.119,
+   "dur": 0.46
+  },
+  {
+   "palabra": "think",
+   "inicio": 3.579,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it",
+   "inicio": 3.899,
+   "dur": 0.12
+  },
+  {
+   "palabra": "was",
+   "inicio": 4.019,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.159,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dogs'",
+   "inicio": 4.319,
+   "dur": 0.36
+  },
+  {
+   "palabra": "livers.",
+   "inicio": 4.859,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Husky",
+   "inicio": 5.887,
+   "dur": 0.46
+  },
+  {
+   "palabra": "liver",
+   "inicio": 6.347,
+   "dur": 0.26
+  },
+  {
+   "palabra": "has",
+   "inicio": 6.607,
+   "dur": 0.28
+  },
+  {
+   "palabra": "so",
+   "inicio": 6.887,
+   "dur": 0.26
+  },
+  {
+   "palabra": "much",
+   "inicio": 7.147,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vitamin",
+   "inicio": 7.367,
+   "dur": 0.26
+  },
+  {
+   "palabra": "A",
+   "inicio": 7.627,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that",
+   "inicio": 7.967,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 8.187,
+   "dur": 0.08
+  },
+  {
+   "palabra": "can",
+   "inicio": 8.267,
+   "dur": 0.16
+  },
+  {
+   "palabra": "poison",
+   "inicio": 8.427,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.867,
+   "dur": 0.2
+  },
+  {
+   "palabra": "person.",
+   "inicio": 9.067,
+   "dur": 0.34
+  }
+ ]
+}
