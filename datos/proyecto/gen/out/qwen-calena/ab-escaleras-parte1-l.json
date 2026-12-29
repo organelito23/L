@@ -1,0 +1,372 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Se fue la luz en mi edificio, y bajé por las escaleras desde el quinto piso. Cuarto piso. Tercer piso. Segundo piso. Y otra vez, tercer piso. Bajé otra vez. Tercer piso. Llevo veinte minutos bajando, y siempre llego al mismo piso. Y en la puerta del tercero, alguien está tocando desde adentro. ¿Sigo bajando, o abro la puerta del tercer piso? Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Se",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "fue",
+   "inicio": 0.4,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.58,
+   "dur": 0.14
+  },
+  {
+   "palabra": "luz",
+   "inicio": 0.72,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.92,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mi",
+   "inicio": 1.12,
+   "dur": 0.12
+  },
+  {
+   "palabra": "edificio,",
+   "inicio": 1.24,
+   "dur": 0.82
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.06,
+   "dur": 0.24
+  },
+  {
+   "palabra": "bajé",
+   "inicio": 2.3,
+   "dur": 0.32
+  },
+  {
+   "palabra": "por",
+   "inicio": 2.62,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 2.76,
+   "dur": 0.18
+  },
+  {
+   "palabra": "escaleras",
+   "inicio": 2.94,
+   "dur": 0.62
+  },
+  {
+   "palabra": "desde",
+   "inicio": 3.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "quinto",
+   "inicio": 4.08,
+   "dur": 0.34
+  },
+  {
+   "palabra": "piso.",
+   "inicio": 4.42,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Cuarto",
+   "inicio": 5.4,
+   "dur": 0.32
+  },
+  {
+   "palabra": "piso.",
+   "inicio": 5.72,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Tercer",
+   "inicio": 6.695,
+   "dur": 0.38
+  },
+  {
+   "palabra": "piso.",
+   "inicio": 7.075,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Segundo",
+   "inicio": 8.103,
+   "dur": 0.44
+  },
+  {
+   "palabra": "piso.",
+   "inicio": 8.543,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Y",
+   "inicio": 9.454,
+   "dur": 0.2
+  },
+  {
+   "palabra": "otra",
+   "inicio": 9.654,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vez,",
+   "inicio": 9.834,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tercer",
+   "inicio": 10.334,
+   "dur": 0.22
+  },
+  {
+   "palabra": "piso.",
+   "inicio": 10.554,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Bajé",
+   "inicio": 11.625,
+   "dur": 0.44
+  },
+  {
+   "palabra": "otra",
+   "inicio": 12.065,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vez.",
+   "inicio": 12.225,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Tercer",
+   "inicio": 13.091,
+   "dur": 0.38
+  },
+  {
+   "palabra": "piso.",
+   "inicio": 13.471,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Llevo",
+   "inicio": 14.499,
+   "dur": 0.28
+  },
+  {
+   "palabra": "veinte",
+   "inicio": 14.779,
+   "dur": 0.28
+  },
+  {
+   "palabra": "minutos",
+   "inicio": 15.059,
+   "dur": 0.32
+  },
+  {
+   "palabra": "bajando,",
+   "inicio": 15.379,
+   "dur": 0.58
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.239,
+   "dur": 0.06
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 16.279,
+   "dur": 0.38
+  },
+  {
+   "palabra": "llego",
+   "inicio": 16.659,
+   "dur": 0.38
+  },
+  {
+   "palabra": "al",
+   "inicio": 17.039,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 17.119,
+   "dur": 0.2
+  },
+  {
+   "palabra": "piso.",
+   "inicio": 17.319,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.269,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.429,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.529,
+   "dur": 0.08
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 18.609,
+   "dur": 0.22
+  },
+  {
+   "palabra": "del",
+   "inicio": 18.829,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tercero,",
+   "inicio": 19.069,
+   "dur": 0.56
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 19.749,
+   "dur": 0.2
+  },
+  {
+   "palabra": "está",
+   "inicio": 19.949,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tocando",
+   "inicio": 20.209,
+   "dur": 0.4
+  },
+  {
+   "palabra": "desde",
+   "inicio": 20.609,
+   "dur": 0.2
+  },
+  {
+   "palabra": "adentro.",
+   "inicio": 20.809,
+   "dur": 0.5
+  },
+  {
+   "palabra": "¿Sigo",
+   "inicio": 21.893,
+   "dur": 0.28
+  },
+  {
+   "palabra": "bajando,",
+   "inicio": 22.173,
+   "dur": 0.54
+  },
+  {
+   "palabra": "o",
+   "inicio": 22.973,
+   "dur": 0.1
+  },
+  {
+   "palabra": "abro",
+   "inicio": 23.073,
+   "dur": 0.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.353,
+   "dur": 0.14
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 23.493,
+   "dur": 0.26
+  },
+  {
+   "palabra": "del",
+   "inicio": 23.753,
+   "dur": 0.28
+  },
+  {
+   "palabra": "tercer",
+   "inicio": 24.033,
+   "dur": 0.24
+  },
+  {
+   "palabra": "piso?",
+   "inicio": 24.273,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 25.278,
+   "dur": 0.5
+  },
+  {
+   "palabra": "A",
+   "inicio": 25.778,
+   "dur": 0.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 26.338,
+   "dur": 0.18
+  },
+  {
+   "palabra": "B.",
+   "inicio": 26.518,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 27.404,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.564,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 27.724,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 28.064,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.384,
+   "dur": 0.16
+  },
+  {
+   "palabra": "parte",
+   "inicio": 28.544,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 28.784,
+   "dur": 0.26
+  }
+ ]
+}
