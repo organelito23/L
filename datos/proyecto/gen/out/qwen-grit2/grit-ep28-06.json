@@ -1,0 +1,310 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The sea there is full of floating ice. It gets thicker every day. Then one day, the ship can't move anymore. The ice has frozen all around it, like a hand closing. The Endurance is stuck. And with it, the men drift slowly across the sea, for months, through the long Antarctic winter.",
+ "lineas": [
+  {
+   "texto": "The sea there is full of floating ice.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.54
+  },
+  {
+   "texto": "It gets thicker every day.",
+   "parrafo": 0,
+   "t0": 2.99,
+   "dur": 1.758
+  },
+  {
+   "texto": "Then one day, the ship can't move anymore.",
+   "parrafo": 0,
+   "t0": 5.198,
+   "dur": 2.261
+  },
+  {
+   "texto": "The ice has frozen all around it, like a hand closing.",
+   "parrafo": 0,
+   "t0": 7.909,
+   "dur": 3.316
+  },
+  {
+   "texto": "The Endurance is stuck.",
+   "parrafo": 0,
+   "t0": 11.675,
+   "dur": 1.582
+  },
+  {
+   "texto": "And with it, the men drift slowly across the sea, for months, through the long Antarctic winter.",
+   "parrafo": 0,
+   "t0": 13.707,
+   "dur": 5.627
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sea",
+   "inicio": 0.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "there",
+   "inicio": 0.44,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "full",
+   "inicio": 0.84,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.16,
+   "dur": 0.16
+  },
+  {
+   "palabra": "floating",
+   "inicio": 1.32,
+   "dur": 0.4
+  },
+  {
+   "palabra": "ice.",
+   "inicio": 1.72,
+   "dur": 0.44
+  },
+  {
+   "palabra": "It",
+   "inicio": 2.99,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gets",
+   "inicio": 3.13,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thicker",
+   "inicio": 3.35,
+   "dur": 0.32
+  },
+  {
+   "palabra": "every",
+   "inicio": 3.67,
+   "dur": 0.5
+  },
+  {
+   "palabra": "day.",
+   "inicio": 4.17,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Then",
+   "inicio": 5.198,
+   "dur": 0.18
+  },
+  {
+   "palabra": "one",
+   "inicio": 5.378,
+   "dur": 0.24
+  },
+  {
+   "palabra": "day,",
+   "inicio": 5.618,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.978,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 6.078,
+   "dur": 0.22
+  },
+  {
+   "palabra": "can't",
+   "inicio": 6.298,
+   "dur": 0.4
+  },
+  {
+   "palabra": "move",
+   "inicio": 6.698,
+   "dur": 0.12
+  },
+  {
+   "palabra": "anymore.",
+   "inicio": 6.818,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.909,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ice",
+   "inicio": 8.029,
+   "dur": 0.34
+  },
+  {
+   "palabra": "has",
+   "inicio": 8.369,
+   "dur": 0.18
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 8.549,
+   "dur": 0.34
+  },
+  {
+   "palabra": "all",
+   "inicio": 8.889,
+   "dur": 0.42
+  },
+  {
+   "palabra": "around",
+   "inicio": 9.309,
+   "dur": 0.34
+  },
+  {
+   "palabra": "it,",
+   "inicio": 9.649,
+   "dur": 0.22
+  },
+  {
+   "palabra": "like",
+   "inicio": 9.929,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.069,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hand",
+   "inicio": 10.189,
+   "dur": 0.3
+  },
+  {
+   "palabra": "closing.",
+   "inicio": 10.489,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.675,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Endurance",
+   "inicio": 11.815,
+   "dur": 0.52
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.335,
+   "dur": 0.28
+  },
+  {
+   "palabra": "stuck.",
+   "inicio": 12.615,
+   "dur": 0.36
+  },
+  {
+   "palabra": "And",
+   "inicio": 13.707,
+   "dur": 0.18
+  },
+  {
+   "palabra": "with",
+   "inicio": 13.887,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it,",
+   "inicio": 14.167,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.607,
+   "dur": 0.1
+  },
+  {
+   "palabra": "men",
+   "inicio": 14.707,
+   "dur": 0.28
+  },
+  {
+   "palabra": "drift",
+   "inicio": 14.987,
+   "dur": 0.32
+  },
+  {
+   "palabra": "slowly",
+   "inicio": 15.307,
+   "dur": 0.54
+  },
+  {
+   "palabra": "across",
+   "inicio": 15.847,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.247,
+   "dur": 0.36
+  },
+  {
+   "palabra": "sea,",
+   "inicio": 16.607,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 16.967,
+   "dur": 0.12
+  },
+  {
+   "palabra": "months,",
+   "inicio": 17.087,
+   "dur": 0.38
+  },
+  {
+   "palabra": "through",
+   "inicio": 17.647,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.767,
+   "dur": 0.14
+  },
+  {
+   "palabra": "long",
+   "inicio": 17.907,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Antarctic",
+   "inicio": 18.167,
+   "dur": 0.58
+  },
+  {
+   "palabra": "winter.",
+   "inicio": 18.747,
+   "dur": 0.28
+  }
+ ]
+}
