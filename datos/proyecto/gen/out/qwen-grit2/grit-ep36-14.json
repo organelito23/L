@@ -1,0 +1,181 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He's left hanging on a rope, more than four meters down, tied to his sledge at the top. He pulls himself up, slips back, and tries again, until he finally climbs out.",
+ "lineas": [
+  {
+   "texto": "He's left hanging on a rope, more than four meters down, tied to his sledge at the top.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.046
+  },
+  {
+   "texto": "He pulls himself up, slips back, and tries again, until he finally climbs out.",
+   "parrafo": 0,
+   "t0": 5.496,
+   "dur": 4.694
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He's",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "left",
+   "inicio": 0.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hanging",
+   "inicio": 0.44,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on",
+   "inicio": 0.8,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.02,
+   "dur": 0.1
+  },
+  {
+   "palabra": "rope,",
+   "inicio": 1.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "more",
+   "inicio": 1.68,
+   "dur": 0.12
+  },
+  {
+   "palabra": "than",
+   "inicio": 1.8,
+   "dur": 0.18
+  },
+  {
+   "palabra": "four",
+   "inicio": 1.98,
+   "dur": 0.34
+  },
+  {
+   "palabra": "meters",
+   "inicio": 2.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "down,",
+   "inicio": 2.56,
+   "dur": 0.5
+  },
+  {
+   "palabra": "tied",
+   "inicio": 3.3,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.6,
+   "dur": 0.22
+  },
+  {
+   "palabra": "his",
+   "inicio": 3.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sledge",
+   "inicio": 3.96,
+   "dur": 0.46
+  },
+  {
+   "palabra": "at",
+   "inicio": 4.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.54,
+   "dur": 0.08
+  },
+  {
+   "palabra": "top.",
+   "inicio": 4.62,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 5.496,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 5.636,
+   "dur": 0.3
+  },
+  {
+   "palabra": "himself",
+   "inicio": 5.936,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up,",
+   "inicio": 6.156,
+   "dur": 0.42
+  },
+  {
+   "palabra": "slips",
+   "inicio": 6.896,
+   "dur": 0.18
+  },
+  {
+   "palabra": "back,",
+   "inicio": 7.076,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.696,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tries",
+   "inicio": 7.756,
+   "dur": 0.28
+  },
+  {
+   "palabra": "again,",
+   "inicio": 8.036,
+   "dur": 0.4
+  },
+  {
+   "palabra": "until",
+   "inicio": 8.656,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 8.836,
+   "dur": 0.14
+  },
+  {
+   "palabra": "finally",
+   "inicio": 8.976,
+   "dur": 0.34
+  },
+  {
+   "palabra": "climbs",
+   "inicio": 9.316,
+   "dur": 0.34
+  },
+  {
+   "palabra": "out.",
+   "inicio": 9.656,
+   "dur": 0.34
+  }
+ ]
+}
