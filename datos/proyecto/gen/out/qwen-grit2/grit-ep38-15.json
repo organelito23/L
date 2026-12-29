@@ -1,0 +1,157 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "She has nothing to drink. Her feet start to freeze, and she rubs them to keep them alive. She keeps telling herself she can make it.",
+ "lineas": [
+  {
+   "texto": "She has nothing to drink.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.32
+  },
+  {
+   "texto": "Her feet start to freeze, and she rubs them to keep them alive.",
+   "parrafo": 0,
+   "t0": 1.77,
+   "dur": 3.61
+  },
+  {
+   "texto": "She keeps telling herself she can make it.",
+   "parrafo": 0,
+   "t0": 5.829,
+   "dur": 2.119
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "She",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "has",
+   "inicio": 0.22,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nothing",
+   "inicio": 0.42,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.66,
+   "dur": 0.24
+  },
+  {
+   "palabra": "drink.",
+   "inicio": 0.9,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Her",
+   "inicio": 1.77,
+   "dur": 0.14
+  },
+  {
+   "palabra": "feet",
+   "inicio": 1.91,
+   "dur": 0.26
+  },
+  {
+   "palabra": "start",
+   "inicio": 2.17,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.47,
+   "dur": 0.18
+  },
+  {
+   "palabra": "freeze,",
+   "inicio": 2.65,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.41,
+   "dur": 0.08
+  },
+  {
+   "palabra": "she",
+   "inicio": 3.49,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rubs",
+   "inicio": 3.63,
+   "dur": 0.36
+  },
+  {
+   "palabra": "them",
+   "inicio": 3.99,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.17,
+   "dur": 0.14
+  },
+  {
+   "palabra": "keep",
+   "inicio": 4.31,
+   "dur": 0.22
+  },
+  {
+   "palabra": "them",
+   "inicio": 4.53,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 4.71,
+   "dur": 0.28
+  },
+  {
+   "palabra": "She",
+   "inicio": 5.829,
+   "dur": 0.2
+  },
+  {
+   "palabra": "keeps",
+   "inicio": 6.029,
+   "dur": 0.28
+  },
+  {
+   "palabra": "telling",
+   "inicio": 6.309,
+   "dur": 0.3
+  },
+  {
+   "palabra": "herself",
+   "inicio": 6.609,
+   "dur": 0.38
+  },
+  {
+   "palabra": "she",
+   "inicio": 6.989,
+   "dur": 0.28
+  },
+  {
+   "palabra": "can",
+   "inicio": 7.269,
+   "dur": 0.16
+  },
+  {
+   "palabra": "make",
+   "inicio": 7.429,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 7.669,
+   "dur": 0.16
+  }
+ ]
+}
