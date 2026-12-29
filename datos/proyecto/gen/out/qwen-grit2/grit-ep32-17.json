@@ -1,0 +1,230 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It goes wrong again and again. A rescue sub's rope breaks. Another one finds them, but its line won't hold. One gets a leak. The robot has an electrical fault. Down below, the oxygen keeps going down.",
+ "lineas": [
+  {
+   "texto": "It goes wrong again and again.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.973
+  },
+  {
+   "texto": "A rescue sub's rope breaks.",
+   "parrafo": 0,
+   "t0": 2.423,
+   "dur": 1.89
+  },
+  {
+   "texto": "Another one finds them, but its line won't hold.",
+   "parrafo": 0,
+   "t0": 4.763,
+   "dur": 2.781
+  },
+  {
+   "texto": "One gets a leak.",
+   "parrafo": 0,
+   "t0": 7.994,
+   "dur": 1.012
+  },
+  {
+   "texto": "The robot has an electrical fault.",
+   "parrafo": 0,
+   "t0": 9.456,
+   "dur": 2.121
+  },
+  {
+   "texto": "Down below, the oxygen keeps going down.",
+   "parrafo": 0,
+   "t0": 12.026,
+   "dur": 2.62
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "goes",
+   "inicio": 0.14,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wrong",
+   "inicio": 0.3,
+   "dur": 0.28
+  },
+  {
+   "palabra": "again",
+   "inicio": 0.58,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 0.98,
+   "dur": 0.22
+  },
+  {
+   "palabra": "again.",
+   "inicio": 1.2,
+   "dur": 0.36
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.423,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 2.563,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sub's",
+   "inicio": 2.903,
+   "dur": 0.5
+  },
+  {
+   "palabra": "rope",
+   "inicio": 3.403,
+   "dur": 0.2
+  },
+  {
+   "palabra": "breaks.",
+   "inicio": 3.603,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Another",
+   "inicio": 4.763,
+   "dur": 0.38
+  },
+  {
+   "palabra": "one",
+   "inicio": 5.143,
+   "dur": 0.28
+  },
+  {
+   "palabra": "finds",
+   "inicio": 5.423,
+   "dur": 0.3
+  },
+  {
+   "palabra": "them,",
+   "inicio": 5.723,
+   "dur": 0.32
+  },
+  {
+   "palabra": "but",
+   "inicio": 6.143,
+   "dur": 0.1
+  },
+  {
+   "palabra": "its",
+   "inicio": 6.243,
+   "dur": 0.18
+  },
+  {
+   "palabra": "line",
+   "inicio": 6.423,
+   "dur": 0.32
+  },
+  {
+   "palabra": "won't",
+   "inicio": 6.743,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hold.",
+   "inicio": 7.083,
+   "dur": 0.26
+  },
+  {
+   "palabra": "One",
+   "inicio": 7.994,
+   "dur": 0.2
+  },
+  {
+   "palabra": "gets",
+   "inicio": 8.194,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.434,
+   "dur": 0.16
+  },
+  {
+   "palabra": "leak.",
+   "inicio": 8.594,
+   "dur": 0.16
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.456,
+   "dur": 0.12
+  },
+  {
+   "palabra": "robot",
+   "inicio": 9.576,
+   "dur": 0.32
+  },
+  {
+   "palabra": "has",
+   "inicio": 9.896,
+   "dur": 0.36
+  },
+  {
+   "palabra": "an",
+   "inicio": 10.256,
+   "dur": 0.18
+  },
+  {
+   "palabra": "electrical",
+   "inicio": 10.436,
+   "dur": 0.36
+  },
+  {
+   "palabra": "fault.",
+   "inicio": 10.796,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Down",
+   "inicio": 12.026,
+   "dur": 0.22
+  },
+  {
+   "palabra": "below,",
+   "inicio": 12.246,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.846,
+   "dur": 0.08
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 12.926,
+   "dur": 0.46
+  },
+  {
+   "palabra": "keeps",
+   "inicio": 13.386,
+   "dur": 0.38
+  },
+  {
+   "palabra": "going",
+   "inicio": 13.766,
+   "dur": 0.28
+  },
+  {
+   "palabra": "down.",
+   "inicio": 14.046,
+   "dur": 0.36
+  }
+ ]
+}
