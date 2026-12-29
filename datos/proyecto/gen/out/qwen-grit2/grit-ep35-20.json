@@ -1,0 +1,330 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, a green, three yellows and a red. For me, four greens and a yellow. And Nick? When the elevator finally moved, it took him down to the lobby, and he pushed the doors open and walked out. Years later, he got a settlement from the building. And here's the surprising part: he still takes elevators.",
+ "lineas": [
+  {
+   "texto": "For you, a green, three yellows and a red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.83
+  },
+  {
+   "texto": "For me, four greens and a yellow.",
+   "parrafo": 0,
+   "t0": 3.28,
+   "dur": 2.406
+  },
+  {
+   "texto": "And Nick?",
+   "parrafo": 0,
+   "t0": 6.136,
+   "dur": 0.6
+  },
+  {
+   "texto": "When the elevator finally moved, it took him down to the lobby, and he pushed the doors open and walked out.",
+   "parrafo": 0,
+   "t0": 7.237,
+   "dur": 6.241
+  },
+  {
+   "texto": "Years later, he got a settlement from the building.",
+   "parrafo": 0,
+   "t0": 13.928,
+   "dur": 2.581
+  },
+  {
+   "texto": "And here's the surprising part: he still takes elevators.",
+   "parrafo": 0,
+   "t0": 16.958,
+   "dur": 3.559
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.8,
+   "dur": 0.12
+  },
+  {
+   "palabra": "green,",
+   "inicio": 0.92,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three",
+   "inicio": 1.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 1.56,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.12,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.26,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 2.36,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 4.08,
+   "dur": 0.32
+  },
+  {
+   "palabra": "greens",
+   "inicio": 4.4,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.8,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.02,
+   "dur": 0.12
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 5.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 6.136,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Nick?",
+   "inicio": 6.296,
+   "dur": 0.2
+  },
+  {
+   "palabra": "When",
+   "inicio": 7.237,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.397,
+   "dur": 0.16
+  },
+  {
+   "palabra": "elevator",
+   "inicio": 7.557,
+   "dur": 0.42
+  },
+  {
+   "palabra": "finally",
+   "inicio": 7.977,
+   "dur": 0.54
+  },
+  {
+   "palabra": "moved,",
+   "inicio": 8.517,
+   "dur": 0.58
+  },
+  {
+   "palabra": "it",
+   "inicio": 9.417,
+   "dur": 0.16
+  },
+  {
+   "palabra": "took",
+   "inicio": 9.577,
+   "dur": 0.22
+  },
+  {
+   "palabra": "him",
+   "inicio": 9.797,
+   "dur": 0.14
+  },
+  {
+   "palabra": "down",
+   "inicio": 9.937,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.157,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.337,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lobby,",
+   "inicio": 10.457,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.297,
+   "dur": 0.06
+  },
+  {
+   "palabra": "he",
+   "inicio": 11.357,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pushed",
+   "inicio": 11.457,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.697,
+   "dur": 0.18
+  },
+  {
+   "palabra": "doors",
+   "inicio": 11.877,
+   "dur": 0.24
+  },
+  {
+   "palabra": "open",
+   "inicio": 12.117,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.537,
+   "dur": 0.2
+  },
+  {
+   "palabra": "walked",
+   "inicio": 12.737,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out.",
+   "inicio": 13.017,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Years",
+   "inicio": 13.953,
+   "dur": 0.232
+  },
+  {
+   "palabra": "later,",
+   "inicio": 14.211,
+   "dur": 0.232
+  },
+  {
+   "palabra": "he",
+   "inicio": 14.469,
+   "dur": 0.232
+  },
+  {
+   "palabra": "got",
+   "inicio": 14.728,
+   "dur": 0.232
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.986,
+   "dur": 0.232
+  },
+  {
+   "palabra": "settlement",
+   "inicio": 15.244,
+   "dur": 0.232
+  },
+  {
+   "palabra": "from",
+   "inicio": 15.502,
+   "dur": 0.232
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.76,
+   "dur": 0.232
+  },
+  {
+   "palabra": "building.",
+   "inicio": 16.018,
+   "dur": 0.232
+  },
+  {
+   "palabra": "And",
+   "inicio": 16.958,
+   "dur": 0.18
+  },
+  {
+   "palabra": "here's",
+   "inicio": 17.138,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.438,
+   "dur": 0.12
+  },
+  {
+   "palabra": "surprising",
+   "inicio": 17.558,
+   "dur": 0.44
+  },
+  {
+   "palabra": "part:",
+   "inicio": 17.998,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he",
+   "inicio": 18.858,
+   "dur": 0.12
+  },
+  {
+   "palabra": "still",
+   "inicio": 18.978,
+   "dur": 0.26
+  },
+  {
+   "palabra": "takes",
+   "inicio": 19.238,
+   "dur": 0.26
+  },
+  {
+   "palabra": "elevators.",
+   "inicio": 19.498,
+   "dur": 0.72
+  }
+ ]
+}
