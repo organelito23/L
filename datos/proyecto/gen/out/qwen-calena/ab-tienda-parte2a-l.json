@@ -1,0 +1,347 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Le cobré como si nada. Le di las vueltas, y se fue sin decir una palabra. Pero dejó el periódico. Lo volví a abrir, y la foto había cambiado. Ya no estaba yo solo. Estaba yo, detrás del mostrador, y detrás de mí, estaba él. Miré hacia atrás, y no había nadie. Pero en la cámara de seguridad, él sigue ahí, parado detrás de mí.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Le",
+   "inicio": 1.281,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cobré",
+   "inicio": 1.461,
+   "dur": 0.36
+  },
+  {
+   "palabra": "como",
+   "inicio": 1.821,
+   "dur": 0.14
+  },
+  {
+   "palabra": "si",
+   "inicio": 1.961,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 2.121,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Le",
+   "inicio": 2.996,
+   "dur": 0.16
+  },
+  {
+   "palabra": "di",
+   "inicio": 3.157,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 3.296,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vueltas,",
+   "inicio": 3.456,
+   "dur": 0.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.176,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.236,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fue",
+   "inicio": 4.357,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sin",
+   "inicio": 4.496,
+   "dur": 0.18
+  },
+  {
+   "palabra": "decir",
+   "inicio": 4.676,
+   "dur": 0.28
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.956,
+   "dur": 0.16
+  },
+  {
+   "palabra": "palabra.",
+   "inicio": 5.116,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 6.46,
+   "dur": 0.225
+  },
+  {
+   "palabra": "dejó",
+   "inicio": 6.711,
+   "dur": 0.225
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.961,
+   "dur": 0.225
+  },
+  {
+   "palabra": "periódico.",
+   "inicio": 7.212,
+   "dur": 0.225
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 8.137,
+   "dur": 0.16
+  },
+  {
+   "palabra": "volví",
+   "inicio": 8.298,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.718,
+   "dur": 0.08
+  },
+  {
+   "palabra": "abrir,",
+   "inicio": 8.798,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.397,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.577,
+   "dur": 0.12
+  },
+  {
+   "palabra": "foto",
+   "inicio": 9.698,
+   "dur": 0.3
+  },
+  {
+   "palabra": "había",
+   "inicio": 9.997,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cambiado.",
+   "inicio": 10.278,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Ya",
+   "inicio": 11.44,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 11.62,
+   "dur": 0.12
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 11.74,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yo",
+   "inicio": 11.96,
+   "dur": 0.2
+  },
+  {
+   "palabra": "solo.",
+   "inicio": 12.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Estaba",
+   "inicio": 13.013,
+   "dur": 0.38
+  },
+  {
+   "palabra": "yo,",
+   "inicio": 13.393,
+   "dur": 0.26
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 14.013,
+   "dur": 0.4
+  },
+  {
+   "palabra": "del",
+   "inicio": 14.413,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mostrador,",
+   "inicio": 14.533,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.553,
+   "dur": 0.06
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 15.573,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.953,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mí,",
+   "inicio": 16.053,
+   "dur": 0.22
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 16.713,
+   "dur": 0.28
+  },
+  {
+   "palabra": "él.",
+   "inicio": 16.993,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Miré",
+   "inicio": 17.86,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 18.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "atrás,",
+   "inicio": 18.4,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.16,
+   "dur": 0.08
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.24,
+   "dur": 0.12
+  },
+  {
+   "palabra": "había",
+   "inicio": 19.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 19.58,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 20.529,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.689,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.809,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cámara",
+   "inicio": 20.889,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.189,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seguridad,",
+   "inicio": 21.369,
+   "dur": 0.52
+  },
+  {
+   "palabra": "él",
+   "inicio": 22.409,
+   "dur": 0.32
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 22.729,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ahí,",
+   "inicio": 23.009,
+   "dur": 0.28
+  },
+  {
+   "palabra": "parado",
+   "inicio": 23.589,
+   "dur": 0.3
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 23.889,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.249,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mí.",
+   "inicio": 24.349,
+   "dur": 0.14
+  }
+ ]
+}
