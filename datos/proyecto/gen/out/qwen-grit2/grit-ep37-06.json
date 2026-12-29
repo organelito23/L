@@ -1,0 +1,186 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "At thirty below, your body loses heat much faster than it can make it. Your hands and feet go numb first, because your body pulls blood back to protect your heart and brain.",
+ "lineas": [
+  {
+   "texto": "At thirty below, your body loses heat much faster than it can make it.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.026
+  },
+  {
+   "texto": "Your hands and feet go numb first, because your body pulls blood back to protect your heart and brain.",
+   "parrafo": 0,
+   "t0": 4.476,
+   "dur": 5.375
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "At",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 0.16,
+   "dur": 0.34
+  },
+  {
+   "palabra": "below,",
+   "inicio": 0.5,
+   "dur": 0.34
+  },
+  {
+   "palabra": "your",
+   "inicio": 1.06,
+   "dur": 0.08
+  },
+  {
+   "palabra": "body",
+   "inicio": 1.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "loses",
+   "inicio": 1.42,
+   "dur": 0.38
+  },
+  {
+   "palabra": "heat",
+   "inicio": 1.8,
+   "dur": 0.38
+  },
+  {
+   "palabra": "much",
+   "inicio": 2.18,
+   "dur": 0.38
+  },
+  {
+   "palabra": "faster",
+   "inicio": 2.56,
+   "dur": 0.52
+  },
+  {
+   "palabra": "than",
+   "inicio": 3.08,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 3.26,
+   "dur": 0.1
+  },
+  {
+   "palabra": "can",
+   "inicio": 3.36,
+   "dur": 0.12
+  },
+  {
+   "palabra": "make",
+   "inicio": 3.48,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 3.72,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Your",
+   "inicio": 4.476,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hands",
+   "inicio": 4.656,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.076,
+   "dur": 0.18
+  },
+  {
+   "palabra": "feet",
+   "inicio": 5.256,
+   "dur": 0.26
+  },
+  {
+   "palabra": "go",
+   "inicio": 5.516,
+   "dur": 0.26
+  },
+  {
+   "palabra": "numb",
+   "inicio": 5.776,
+   "dur": 0.26
+  },
+  {
+   "palabra": "first,",
+   "inicio": 6.036,
+   "dur": 0.4
+  },
+  {
+   "palabra": "because",
+   "inicio": 6.516,
+   "dur": 0.26
+  },
+  {
+   "palabra": "your",
+   "inicio": 6.776,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body",
+   "inicio": 6.996,
+   "dur": 0.32
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 7.316,
+   "dur": 0.28
+  },
+  {
+   "palabra": "blood",
+   "inicio": 7.596,
+   "dur": 0.28
+  },
+  {
+   "palabra": "back",
+   "inicio": 7.876,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.176,
+   "dur": 0.16
+  },
+  {
+   "palabra": "protect",
+   "inicio": 8.336,
+   "dur": 0.24
+  },
+  {
+   "palabra": "your",
+   "inicio": 8.576,
+   "dur": 0.24
+  },
+  {
+   "palabra": "heart",
+   "inicio": 8.816,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.076,
+   "dur": 0.2
+  },
+  {
+   "palabra": "brain.",
+   "inicio": 9.276,
+   "dur": 0.24
+  }
+ ]
+}
