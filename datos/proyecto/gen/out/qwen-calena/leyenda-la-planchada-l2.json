@@ -1,0 +1,587 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si alguna vez estás en el hospital de noche, y te atiende una enfermera con el uniforme perfectamente planchado, no le preguntes el nombre. En Ciudad de México le dicen la Planchada. Dicen que se llamaba Eulalia, y que trabajaba en el Hospital Juárez. Se enamoró de un doctor que le prometió casarse con ella. Pero un día supo que él ya se había casado con otra. Eulalia dejó de cuidar a sus pacientes, se enfermó, y murió en el mismo hospital. Ahora vuelve de noche a cuidar a los enfermos. Te pone el suero, te arropa, y se va. Y al otro día, cuando preguntás por ella, nadie la conoce. ¿A vos te atendería? Contame.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alguna",
+   "inicio": 0.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vez",
+   "inicio": 0.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "estás",
+   "inicio": 0.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.96,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.18,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hospital",
+   "inicio": 1.28,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.58,
+   "dur": 0.2
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 1.78,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.56,
+   "dur": 0.06
+  },
+  {
+   "palabra": "te",
+   "inicio": 2.6,
+   "dur": 0.12
+  },
+  {
+   "palabra": "atiende",
+   "inicio": 2.72,
+   "dur": 0.32
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.04,
+   "dur": 0.18
+  },
+  {
+   "palabra": "enfermera",
+   "inicio": 3.22,
+   "dur": 0.54
+  },
+  {
+   "palabra": "con",
+   "inicio": 3.76,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.94,
+   "dur": 0.14
+  },
+  {
+   "palabra": "uniforme",
+   "inicio": 4.08,
+   "dur": 0.54
+  },
+  {
+   "palabra": "perfectamente",
+   "inicio": 4.62,
+   "dur": 0.76
+  },
+  {
+   "palabra": "planchado,",
+   "inicio": 5.38,
+   "dur": 0.66
+  },
+  {
+   "palabra": "no",
+   "inicio": 6.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "le",
+   "inicio": 6.68,
+   "dur": 0.12
+  },
+  {
+   "palabra": "preguntes",
+   "inicio": 6.8,
+   "dur": 0.54
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nombre.",
+   "inicio": 7.46,
+   "dur": 0.28
+  },
+  {
+   "palabra": "En",
+   "inicio": 8.4,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Ciudad",
+   "inicio": 8.56,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.92,
+   "dur": 0.1
+  },
+  {
+   "palabra": "México",
+   "inicio": 9.02,
+   "dur": 0.36
+  },
+  {
+   "palabra": "le",
+   "inicio": 9.38,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 9.6,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.84,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Planchada.",
+   "inicio": 10.0,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 11.037,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.497,
+   "dur": 0.1
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.597,
+   "dur": 0.14
+  },
+  {
+   "palabra": "llamaba",
+   "inicio": 11.737,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Eulalia,",
+   "inicio": 12.197,
+   "dur": 0.66
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.197,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.417,
+   "dur": 0.12
+  },
+  {
+   "palabra": "trabajaba",
+   "inicio": 13.537,
+   "dur": 0.56
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.097,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.197,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Hospital",
+   "inicio": 14.297,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Juárez.",
+   "inicio": 14.577,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Se",
+   "inicio": 15.767,
+   "dur": 0.52
+  },
+  {
+   "palabra": "enamoró",
+   "inicio": 16.287,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.687,
+   "dur": 0.08
+  },
+  {
+   "palabra": "un",
+   "inicio": 16.767,
+   "dur": 0.1
+  },
+  {
+   "palabra": "doctor",
+   "inicio": 16.867,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.167,
+   "dur": 0.22
+  },
+  {
+   "palabra": "le",
+   "inicio": 17.387,
+   "dur": 0.1
+  },
+  {
+   "palabra": "prometió",
+   "inicio": 17.487,
+   "dur": 0.44
+  },
+  {
+   "palabra": "casarse",
+   "inicio": 17.927,
+   "dur": 0.38
+  },
+  {
+   "palabra": "con",
+   "inicio": 18.307,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ella.",
+   "inicio": 18.527,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 19.374,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 19.534,
+   "dur": 0.16
+  },
+  {
+   "palabra": "día",
+   "inicio": 19.694,
+   "dur": 0.16
+  },
+  {
+   "palabra": "supo",
+   "inicio": 19.854,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.214,
+   "dur": 0.14
+  },
+  {
+   "palabra": "él",
+   "inicio": 20.354,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ya",
+   "inicio": 20.554,
+   "dur": 0.16
+  },
+  {
+   "palabra": "se",
+   "inicio": 20.714,
+   "dur": 0.12
+  },
+  {
+   "palabra": "había",
+   "inicio": 20.834,
+   "dur": 0.2
+  },
+  {
+   "palabra": "casado",
+   "inicio": 21.034,
+   "dur": 0.38
+  },
+  {
+   "palabra": "con",
+   "inicio": 21.414,
+   "dur": 0.2
+  },
+  {
+   "palabra": "otra.",
+   "inicio": 21.614,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Eulalia",
+   "inicio": 22.438,
+   "dur": 0.48
+  },
+  {
+   "palabra": "dejó",
+   "inicio": 22.918,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.238,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuidar",
+   "inicio": 23.338,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.678,
+   "dur": 0.06
+  },
+  {
+   "palabra": "sus",
+   "inicio": 23.738,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pacientes,",
+   "inicio": 23.898,
+   "dur": 0.56
+  },
+  {
+   "palabra": "se",
+   "inicio": 24.938,
+   "dur": 0.1
+  },
+  {
+   "palabra": "enfermó,",
+   "inicio": 25.038,
+   "dur": 0.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.918,
+   "dur": 0.14
+  },
+  {
+   "palabra": "murió",
+   "inicio": 26.058,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.418,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.558,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 26.658,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hospital.",
+   "inicio": 26.878,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Ahora",
+   "inicio": 28.046,
+   "dur": 0.28
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 28.326,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.686,
+   "dur": 0.1
+  },
+  {
+   "palabra": "noche",
+   "inicio": 28.786,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.006,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cuidar",
+   "inicio": 29.166,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.466,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 29.526,
+   "dur": 0.12
+  },
+  {
+   "palabra": "enfermos.",
+   "inicio": 29.646,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Te",
+   "inicio": 30.822,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pone",
+   "inicio": 30.922,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 31.182,
+   "dur": 0.16
+  },
+  {
+   "palabra": "suero,",
+   "inicio": 31.342,
+   "dur": 0.4
+  },
+  {
+   "palabra": "te",
+   "inicio": 31.882,
+   "dur": 0.1
+  },
+  {
+   "palabra": "arropa,",
+   "inicio": 31.982,
+   "dur": 0.6
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.682,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 32.722,
+   "dur": 0.16
+  },
+  {
+   "palabra": "va.",
+   "inicio": 32.882,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Y",
+   "inicio": 33.655,
+   "dur": 0.16
+  },
+  {
+   "palabra": "al",
+   "inicio": 33.815,
+   "dur": 0.12
+  },
+  {
+   "palabra": "otro",
+   "inicio": 33.935,
+   "dur": 0.16
+  },
+  {
+   "palabra": "día,",
+   "inicio": 34.095,
+   "dur": 0.32
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 34.615,
+   "dur": 0.12
+  },
+  {
+   "palabra": "preguntás",
+   "inicio": 34.735,
+   "dur": 0.52
+  },
+  {
+   "palabra": "por",
+   "inicio": 35.255,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ella,",
+   "inicio": 35.435,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 36.035,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.335,
+   "dur": 0.16
+  },
+  {
+   "palabra": "conoce.",
+   "inicio": 36.495,
+   "dur": 0.42
+  },
+  {
+   "palabra": "¿A",
+   "inicio": 37.494,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vos",
+   "inicio": 37.634,
+   "dur": 0.12
+  },
+  {
+   "palabra": "te",
+   "inicio": 37.754,
+   "dur": 0.16
+  },
+  {
+   "palabra": "atendería?",
+   "inicio": 37.914,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 39.064,
+   "dur": 0.44
+  }
+ ]
+}
