@@ -1,0 +1,241 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the bears are red. A hungry polar bear at your door, with no training, is almost always the end. For me? A polar bear would never even know I was there. Green. Stage five. The wait.",
+ "lineas": [
+  {
+   "texto": "For you, the bears are red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.895
+  },
+  {
+   "texto": "A hungry polar bear at your door, with no training, is almost always the end.",
+   "parrafo": 0,
+   "t0": 2.345,
+   "dur": 5.033
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 7.828,
+   "dur": 0.798
+  },
+  {
+   "texto": "A polar bear would never even know I was there.",
+   "parrafo": 0,
+   "t0": 9.126,
+   "dur": 2.83
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 12.405,
+   "dur": 0.683
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 13.538,
+   "dur": 0.885
+  },
+  {
+   "texto": "The wait.",
+   "parrafo": 1,
+   "t0": 14.873,
+   "dur": 0.543
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.78,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bears",
+   "inicio": 0.92,
+   "dur": 0.22
+  },
+  {
+   "palabra": "are",
+   "inicio": 1.14,
+   "dur": 0.24
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.345,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hungry",
+   "inicio": 2.505,
+   "dur": 0.42
+  },
+  {
+   "palabra": "polar",
+   "inicio": 2.925,
+   "dur": 0.44
+  },
+  {
+   "palabra": "bear",
+   "inicio": 3.365,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 3.685,
+   "dur": 0.26
+  },
+  {
+   "palabra": "your",
+   "inicio": 3.945,
+   "dur": 0.24
+  },
+  {
+   "palabra": "door,",
+   "inicio": 4.185,
+   "dur": 0.36
+  },
+  {
+   "palabra": "with",
+   "inicio": 4.765,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.945,
+   "dur": 0.2
+  },
+  {
+   "palabra": "training,",
+   "inicio": 5.145,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.905,
+   "dur": 0.12
+  },
+  {
+   "palabra": "almost",
+   "inicio": 6.025,
+   "dur": 0.24
+  },
+  {
+   "palabra": "always",
+   "inicio": 6.265,
+   "dur": 0.44
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.705,
+   "dur": 0.3
+  },
+  {
+   "palabra": "end.",
+   "inicio": 7.005,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.828,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me?",
+   "inicio": 8.048,
+   "dur": 0.22
+  },
+  {
+   "palabra": "A",
+   "inicio": 9.126,
+   "dur": 0.16
+  },
+  {
+   "palabra": "polar",
+   "inicio": 9.286,
+   "dur": 0.36
+  },
+  {
+   "palabra": "bear",
+   "inicio": 9.646,
+   "dur": 0.3
+  },
+  {
+   "palabra": "would",
+   "inicio": 9.946,
+   "dur": 0.14
+  },
+  {
+   "palabra": "never",
+   "inicio": 10.086,
+   "dur": 0.34
+  },
+  {
+   "palabra": "even",
+   "inicio": 10.426,
+   "dur": 0.3
+  },
+  {
+   "palabra": "know",
+   "inicio": 10.726,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I",
+   "inicio": 11.006,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.146,
+   "dur": 0.16
+  },
+  {
+   "palabra": "there.",
+   "inicio": 11.306,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 12.405,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 13.538,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five.",
+   "inicio": 13.858,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.873,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 14.993,
+   "dur": 0.2
+  }
+ ]
+}
