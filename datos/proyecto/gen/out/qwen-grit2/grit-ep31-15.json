@@ -1,0 +1,193 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "England and Spain are at war. One day, Spanish ships stop at the island. The sailors spot Selkirk, and they shoot at him. He runs into the forest and climbs a tree.",
+ "lineas": [
+  {
+   "texto": "England and Spain are at war.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.022
+  },
+  {
+   "texto": "One day, Spanish ships stop at the island.",
+   "parrafo": 0,
+   "t0": 2.473,
+   "dur": 2.453
+  },
+  {
+   "texto": "The sailors spot Selkirk, and they shoot at him.",
+   "parrafo": 0,
+   "t0": 5.375,
+   "dur": 3.207
+  },
+  {
+   "texto": "He runs into the forest and climbs a tree.",
+   "parrafo": 0,
+   "t0": 9.032,
+   "dur": 2.554
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "England",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 0.32,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Spain",
+   "inicio": 0.6,
+   "dur": 0.38
+  },
+  {
+   "palabra": "are",
+   "inicio": 0.98,
+   "dur": 0.36
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "war.",
+   "inicio": 1.46,
+   "dur": 0.28
+  },
+  {
+   "palabra": "One",
+   "inicio": 2.472,
+   "dur": 0.16
+  },
+  {
+   "palabra": "day,",
+   "inicio": 2.633,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Spanish",
+   "inicio": 2.992,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ships",
+   "inicio": 3.332,
+   "dur": 0.28
+  },
+  {
+   "palabra": "stop",
+   "inicio": 3.612,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 3.932,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.112,
+   "dur": 0.1
+  },
+  {
+   "palabra": "island.",
+   "inicio": 4.212,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.375,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sailors",
+   "inicio": 5.515,
+   "dur": 0.42
+  },
+  {
+   "palabra": "spot",
+   "inicio": 5.935,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Selkirk,",
+   "inicio": 6.395,
+   "dur": 0.68
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.275,
+   "dur": 0.2
+  },
+  {
+   "palabra": "they",
+   "inicio": 7.475,
+   "dur": 0.18
+  },
+  {
+   "palabra": "shoot",
+   "inicio": 7.655,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 7.975,
+   "dur": 0.18
+  },
+  {
+   "palabra": "him.",
+   "inicio": 8.155,
+   "dur": 0.22
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.032,
+   "dur": 0.16
+  },
+  {
+   "palabra": "runs",
+   "inicio": 9.192,
+   "dur": 0.26
+  },
+  {
+   "palabra": "into",
+   "inicio": 9.452,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.712,
+   "dur": 0.16
+  },
+  {
+   "palabra": "forest",
+   "inicio": 9.872,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.252,
+   "dur": 0.24
+  },
+  {
+   "palabra": "climbs",
+   "inicio": 10.492,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.852,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tree.",
+   "inicio": 11.072,
+   "dur": 0.28
+  }
+ ]
+}
