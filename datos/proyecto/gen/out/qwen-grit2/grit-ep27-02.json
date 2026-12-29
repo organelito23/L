@@ -1,0 +1,367 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you were on the Titanic, and both of its sister ships? A woman named Violet Jessop really went through it. So we know what it does to a human body. We'll go step by step. The collision.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.694
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.144,
+   "dur": 0.777
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 2.371,
+   "dur": 4.904
+  },
+  {
+   "texto": "Today's question: what would happen if you were on the Titanic, and both of its sister ships?",
+   "parrafo": 0,
+   "t0": 7.725,
+   "dur": 5.256
+  },
+  {
+   "texto": "A woman named Violet Jessop really went through it.",
+   "parrafo": 0,
+   "t0": 13.481,
+   "dur": 2.734
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 16.665,
+   "dur": 2.357
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 19.472,
+   "dur": 1.422
+  },
+  {
+   "texto": "The collision.",
+   "parrafo": 0,
+   "t0": 21.344,
+   "dur": 0.937
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.144,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.424,
+   "dur": 0.34
+  },
+  {
+   "palabra": "On",
+   "inicio": 2.371,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.591,
+   "dur": 0.26
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 2.851,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.411,
+   "dur": 0.08
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.491,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.711,
+   "dur": 0.14
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.851,
+   "dur": 0.2
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 4.051,
+   "dur": 0.6
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 4.651,
+   "dur": 0.76
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.731,
+   "dur": 0.14
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.871,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 6.171,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.351,
+   "dur": 0.18
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.531,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.711,
+   "dur": 0.1
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.811,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 7.725,
+   "dur": 0.42
+  },
+  {
+   "palabra": "question:",
+   "inicio": 8.145,
+   "dur": 0.38
+  },
+  {
+   "palabra": "what",
+   "inicio": 8.925,
+   "dur": 0.2
+  },
+  {
+   "palabra": "would",
+   "inicio": 9.125,
+   "dur": 0.16
+  },
+  {
+   "palabra": "happen",
+   "inicio": 9.285,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.605,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 9.805,
+   "dur": 0.12
+  },
+  {
+   "palabra": "were",
+   "inicio": 9.925,
+   "dur": 0.12
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.045,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.225,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Titanic,",
+   "inicio": 10.365,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.225,
+   "dur": 0.1
+  },
+  {
+   "palabra": "both",
+   "inicio": 11.325,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.625,
+   "dur": 0.16
+  },
+  {
+   "palabra": "its",
+   "inicio": 11.785,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sister",
+   "inicio": 11.945,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ships?",
+   "inicio": 12.265,
+   "dur": 0.36
+  },
+  {
+   "palabra": "A",
+   "inicio": 13.481,
+   "dur": 0.14
+  },
+  {
+   "palabra": "woman",
+   "inicio": 13.621,
+   "dur": 0.24
+  },
+  {
+   "palabra": "named",
+   "inicio": 13.861,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Violet",
+   "inicio": 14.121,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Jessop",
+   "inicio": 14.621,
+   "dur": 0.4
+  },
+  {
+   "palabra": "really",
+   "inicio": 15.021,
+   "dur": 0.32
+  },
+  {
+   "palabra": "went",
+   "inicio": 15.341,
+   "dur": 0.26
+  },
+  {
+   "palabra": "through",
+   "inicio": 15.601,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it.",
+   "inicio": 15.821,
+   "dur": 0.22
+  },
+  {
+   "palabra": "So",
+   "inicio": 16.665,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 16.885,
+   "dur": 0.14
+  },
+  {
+   "palabra": "know",
+   "inicio": 17.025,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 17.225,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.385,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 17.505,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.745,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.925,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 18.045,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body.",
+   "inicio": 18.265,
+   "dur": 0.42
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 19.472,
+   "dur": 0.26
+  },
+  {
+   "palabra": "go",
+   "inicio": 19.732,
+   "dur": 0.16
+  },
+  {
+   "palabra": "step",
+   "inicio": 19.892,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 20.212,
+   "dur": 0.26
+  },
+  {
+   "palabra": "step.",
+   "inicio": 20.472,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 21.344,
+   "dur": 0.14
+  },
+  {
+   "palabra": "collision.",
+   "inicio": 21.484,
+   "dur": 0.48
+  }
+ ]
+}
