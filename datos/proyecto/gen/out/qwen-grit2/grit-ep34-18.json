@@ -1,0 +1,306 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the wait is yellow. Months alone, not knowing if a ship will ever come, is crushing. But with a reason to keep going, people can last. For me? Awake, I only live a few months to a couple of years. I'd have to dry out to make it. Yellow.",
+ "lineas": [
+  {
+   "texto": "For you, the wait is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.818
+  },
+  {
+   "texto": "Months alone, not knowing if a ship will ever come, is crushing.",
+   "parrafo": 0,
+   "t0": 2.268,
+   "dur": 4.134
+  },
+  {
+   "texto": "But with a reason to keep going, people can last.",
+   "parrafo": 0,
+   "t0": 6.852,
+   "dur": 2.685
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 9.988,
+   "dur": 0.562
+  },
+  {
+   "texto": "Awake, I only live a few months to a couple of years.",
+   "parrafo": 0,
+   "t0": 11.049,
+   "dur": 3.184
+  },
+  {
+   "texto": "I'd have to dry out to make it.",
+   "parrafo": 0,
+   "t0": 14.684,
+   "dur": 1.729
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 16.863,
+   "dur": 0.642
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wait",
+   "inicio": 0.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.84,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Months",
+   "inicio": 2.268,
+   "dur": 0.4
+  },
+  {
+   "palabra": "alone,",
+   "inicio": 2.668,
+   "dur": 0.3
+  },
+  {
+   "palabra": "not",
+   "inicio": 3.308,
+   "dur": 0.22
+  },
+  {
+   "palabra": "knowing",
+   "inicio": 3.528,
+   "dur": 0.28
+  },
+  {
+   "palabra": "if",
+   "inicio": 3.808,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.968,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 4.068,
+   "dur": 0.24
+  },
+  {
+   "palabra": "will",
+   "inicio": 4.308,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ever",
+   "inicio": 4.508,
+   "dur": 0.2
+  },
+  {
+   "palabra": "come,",
+   "inicio": 4.708,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.228,
+   "dur": 0.16
+  },
+  {
+   "palabra": "crushing.",
+   "inicio": 5.388,
+   "dur": 0.42
+  },
+  {
+   "palabra": "But",
+   "inicio": 6.852,
+   "dur": 0.18
+  },
+  {
+   "palabra": "with",
+   "inicio": 7.032,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.252,
+   "dur": 0.12
+  },
+  {
+   "palabra": "reason",
+   "inicio": 7.372,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.612,
+   "dur": 0.16
+  },
+  {
+   "palabra": "keep",
+   "inicio": 7.772,
+   "dur": 0.16
+  },
+  {
+   "palabra": "going,",
+   "inicio": 7.932,
+   "dur": 0.32
+  },
+  {
+   "palabra": "people",
+   "inicio": 8.452,
+   "dur": 0.18
+  },
+  {
+   "palabra": "can",
+   "inicio": 8.632,
+   "dur": 0.22
+  },
+  {
+   "palabra": "last.",
+   "inicio": 8.852,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.988,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 10.148,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Awake,",
+   "inicio": 11.049,
+   "dur": 0.44
+  },
+  {
+   "palabra": "I",
+   "inicio": 11.829,
+   "dur": 0.12
+  },
+  {
+   "palabra": "only",
+   "inicio": 11.949,
+   "dur": 0.2
+  },
+  {
+   "palabra": "live",
+   "inicio": 12.149,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.349,
+   "dur": 0.16
+  },
+  {
+   "palabra": "few",
+   "inicio": 12.509,
+   "dur": 0.16
+  },
+  {
+   "palabra": "months",
+   "inicio": 12.669,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.909,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.129,
+   "dur": 0.14
+  },
+  {
+   "palabra": "couple",
+   "inicio": 13.269,
+   "dur": 0.14
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.409,
+   "dur": 0.2
+  },
+  {
+   "palabra": "years.",
+   "inicio": 13.609,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 14.684,
+   "dur": 0.24
+  },
+  {
+   "palabra": "have",
+   "inicio": 14.924,
+   "dur": 0.16
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.084,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dry",
+   "inicio": 15.204,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out",
+   "inicio": 15.464,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.704,
+   "dur": 0.16
+  },
+  {
+   "palabra": "make",
+   "inicio": 15.864,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 16.104,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 16.863,
+   "dur": 0.34
+  }
+ ]
+}
