@@ -1,0 +1,300 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the air is yellow. Fifteen percent is hard, but you can live on it for a while, as long as it doesn't get worse. For me? When the air gets bad, I curl up into a little ball called a tun, and I barely need any. Green. Stage four.",
+ "lineas": [
+  {
+   "texto": "For you, the air is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.197
+  },
+  {
+   "texto": "Fifteen percent is hard, but you can live on it for a while, as long as it doesn't get worse.",
+   "parrafo": 0,
+   "t0": 2.647,
+   "dur": 5.187
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 8.285,
+   "dur": 0.708
+  },
+  {
+   "texto": "When the air gets bad, I curl up into a little ball called a tun, and I barely need any.",
+   "parrafo": 0,
+   "t0": 9.492,
+   "dur": 5.386
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 15.328,
+   "dur": 0.798
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 16.576,
+   "dur": 0.876
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.26,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.88,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air",
+   "inicio": 1.02,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.56,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Fifteen",
+   "inicio": 2.647,
+   "dur": 0.48
+  },
+  {
+   "palabra": "percent",
+   "inicio": 3.127,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.407,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hard,",
+   "inicio": 3.707,
+   "dur": 0.34
+  },
+  {
+   "palabra": "but",
+   "inicio": 4.267,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you",
+   "inicio": 4.427,
+   "dur": 0.24
+  },
+  {
+   "palabra": "can",
+   "inicio": 4.667,
+   "dur": 0.16
+  },
+  {
+   "palabra": "live",
+   "inicio": 4.827,
+   "dur": 0.18
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.007,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.207,
+   "dur": 0.12
+  },
+  {
+   "palabra": "for",
+   "inicio": 5.327,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.507,
+   "dur": 0.14
+  },
+  {
+   "palabra": "while,",
+   "inicio": 5.647,
+   "dur": 0.28
+  },
+  {
+   "palabra": "as",
+   "inicio": 6.127,
+   "dur": 0.14
+  },
+  {
+   "palabra": "long",
+   "inicio": 6.267,
+   "dur": 0.2
+  },
+  {
+   "palabra": "as",
+   "inicio": 6.467,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.627,
+   "dur": 0.1
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 6.727,
+   "dur": 0.32
+  },
+  {
+   "palabra": "get",
+   "inicio": 7.047,
+   "dur": 0.1
+  },
+  {
+   "palabra": "worse.",
+   "inicio": 7.147,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.285,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 8.465,
+   "dur": 0.26
+  },
+  {
+   "palabra": "When",
+   "inicio": 9.492,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.652,
+   "dur": 0.16
+  },
+  {
+   "palabra": "air",
+   "inicio": 9.812,
+   "dur": 0.22
+  },
+  {
+   "palabra": "gets",
+   "inicio": 10.032,
+   "dur": 0.28
+  },
+  {
+   "palabra": "bad,",
+   "inicio": 10.312,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I",
+   "inicio": 10.752,
+   "dur": 0.08
+  },
+  {
+   "palabra": "curl",
+   "inicio": 10.832,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up",
+   "inicio": 11.112,
+   "dur": 0.18
+  },
+  {
+   "palabra": "into",
+   "inicio": 11.292,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.492,
+   "dur": 0.16
+  },
+  {
+   "palabra": "little",
+   "inicio": 11.652,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ball",
+   "inicio": 11.812,
+   "dur": 0.3
+  },
+  {
+   "palabra": "called",
+   "inicio": 12.112,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.352,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tun,",
+   "inicio": 12.532,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.152,
+   "dur": 0.2
+  },
+  {
+   "palabra": "I",
+   "inicio": 13.352,
+   "dur": 0.2
+  },
+  {
+   "palabra": "barely",
+   "inicio": 13.552,
+   "dur": 0.32
+  },
+  {
+   "palabra": "need",
+   "inicio": 13.872,
+   "dur": 0.4
+  },
+  {
+   "palabra": "any.",
+   "inicio": 14.272,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 15.328,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 16.576,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four.",
+   "inicio": 16.876,
+   "dur": 0.36
+  }
+ ]
+}
