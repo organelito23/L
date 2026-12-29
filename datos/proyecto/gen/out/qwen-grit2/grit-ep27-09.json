@@ -1,0 +1,270 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The Titanic was built to stay afloat with a few compartments flooded. Not with this many. It's going to sink. And there's another problem. There are about two thousand two hundred people on board. And the lifeboats only have room for about half of them.",
+ "lineas": [
+  {
+   "texto": "The Titanic was built to stay afloat with a few compartments flooded.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.676
+  },
+  {
+   "texto": "Not with this many.",
+   "parrafo": 0,
+   "t0": 4.126,
+   "dur": 1.215
+  },
+  {
+   "texto": "It's going to sink.",
+   "parrafo": 0,
+   "t0": 5.791,
+   "dur": 1.274
+  },
+  {
+   "texto": "And there's another problem.",
+   "parrafo": 0,
+   "t0": 7.515,
+   "dur": 1.426
+  },
+  {
+   "texto": "There are about two thousand two hundred people on board.",
+   "parrafo": 0,
+   "t0": 9.391,
+   "dur": 2.695
+  },
+  {
+   "texto": "And the lifeboats only have room for about half of them.",
+   "parrafo": 0,
+   "t0": 12.536,
+   "dur": 2.852
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Titanic",
+   "inicio": 0.14,
+   "dur": 0.36
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.5,
+   "dur": 0.42
+  },
+  {
+   "palabra": "built",
+   "inicio": 0.92,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "stay",
+   "inicio": 1.38,
+   "dur": 0.24
+  },
+  {
+   "palabra": "afloat",
+   "inicio": 1.62,
+   "dur": 0.46
+  },
+  {
+   "palabra": "with",
+   "inicio": 2.08,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "few",
+   "inicio": 2.32,
+   "dur": 0.16
+  },
+  {
+   "palabra": "compartments",
+   "inicio": 2.48,
+   "dur": 0.66
+  },
+  {
+   "palabra": "flooded.",
+   "inicio": 3.14,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Not",
+   "inicio": 4.126,
+   "dur": 0.26
+  },
+  {
+   "palabra": "with",
+   "inicio": 4.386,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 4.606,
+   "dur": 0.24
+  },
+  {
+   "palabra": "many.",
+   "inicio": 4.846,
+   "dur": 0.22
+  },
+  {
+   "palabra": "It's",
+   "inicio": 5.791,
+   "dur": 0.26
+  },
+  {
+   "palabra": "going",
+   "inicio": 6.051,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.271,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sink.",
+   "inicio": 6.451,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 7.515,
+   "dur": 0.18
+  },
+  {
+   "palabra": "there's",
+   "inicio": 7.695,
+   "dur": 0.28
+  },
+  {
+   "palabra": "another",
+   "inicio": 7.975,
+   "dur": 0.2
+  },
+  {
+   "palabra": "problem.",
+   "inicio": 8.175,
+   "dur": 0.46
+  },
+  {
+   "palabra": "There",
+   "inicio": 9.391,
+   "dur": 0.14
+  },
+  {
+   "palabra": "are",
+   "inicio": 9.531,
+   "dur": 0.18
+  },
+  {
+   "palabra": "about",
+   "inicio": 9.711,
+   "dur": 0.24
+  },
+  {
+   "palabra": "two",
+   "inicio": 9.951,
+   "dur": 0.26
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 10.211,
+   "dur": 0.3
+  },
+  {
+   "palabra": "two",
+   "inicio": 10.511,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 10.771,
+   "dur": 0.26
+  },
+  {
+   "palabra": "people",
+   "inicio": 11.031,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 11.351,
+   "dur": 0.24
+  },
+  {
+   "palabra": "board.",
+   "inicio": 11.591,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.536,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.716,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lifeboats",
+   "inicio": 12.836,
+   "dur": 0.58
+  },
+  {
+   "palabra": "only",
+   "inicio": 13.416,
+   "dur": 0.28
+  },
+  {
+   "palabra": "have",
+   "inicio": 13.696,
+   "dur": 0.24
+  },
+  {
+   "palabra": "room",
+   "inicio": 13.936,
+   "dur": 0.18
+  },
+  {
+   "palabra": "for",
+   "inicio": 14.116,
+   "dur": 0.18
+  },
+  {
+   "palabra": "about",
+   "inicio": 14.296,
+   "dur": 0.2
+  },
+  {
+   "palabra": "half",
+   "inicio": 14.496,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.816,
+   "dur": 0.2
+  },
+  {
+   "palabra": "them.",
+   "inicio": 15.016,
+   "dur": 0.18
+  }
+ ]
+}
