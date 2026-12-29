@@ -1,0 +1,310 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, four yellows and a red. For me, four greens and a yellow. And the Wild Boars? They spent a few days in the hospital, and then they went home. All thirteen of them. Seventeen days after they walked into the cave, every one of them came back out into the light.",
+ "lineas": [
+  {
+   "texto": "For you, four yellows and a red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.371
+  },
+  {
+   "texto": "For me, four greens and a yellow.",
+   "parrafo": 0,
+   "t0": 2.821,
+   "dur": 2.371
+  },
+  {
+   "texto": "And the Wild Boars?",
+   "parrafo": 0,
+   "t0": 5.641,
+   "dur": 1.417
+  },
+  {
+   "texto": "They spent a few days in the hospital, and then they went home.",
+   "parrafo": 0,
+   "t0": 7.558,
+   "dur": 3.12
+  },
+  {
+   "texto": "All thirteen of them.",
+   "parrafo": 0,
+   "t0": 11.128,
+   "dur": 1.424
+  },
+  {
+   "texto": "Seventeen days after they walked into the cave, every one of them came back out into the light.",
+   "parrafo": 0,
+   "t0": 13.003,
+   "dur": 5.489
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 0.84,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 1.1,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.72,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.82,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.92,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.821,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.021,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 3.641,
+   "dur": 0.3
+  },
+  {
+   "palabra": "greens",
+   "inicio": 3.941,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.301,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.501,
+   "dur": 0.1
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 4.601,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 5.641,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.821,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Wild",
+   "inicio": 5.921,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Boars?",
+   "inicio": 6.201,
+   "dur": 0.6
+  },
+  {
+   "palabra": "They",
+   "inicio": 7.558,
+   "dur": 0.14
+  },
+  {
+   "palabra": "spent",
+   "inicio": 7.698,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.998,
+   "dur": 0.18
+  },
+  {
+   "palabra": "few",
+   "inicio": 8.178,
+   "dur": 0.2
+  },
+  {
+   "palabra": "days",
+   "inicio": 8.378,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.618,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.798,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hospital,",
+   "inicio": 8.898,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.558,
+   "dur": 0.08
+  },
+  {
+   "palabra": "then",
+   "inicio": 9.638,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they",
+   "inicio": 9.798,
+   "dur": 0.16
+  },
+  {
+   "palabra": "went",
+   "inicio": 9.958,
+   "dur": 0.18
+  },
+  {
+   "palabra": "home.",
+   "inicio": 10.138,
+   "dur": 0.28
+  },
+  {
+   "palabra": "All",
+   "inicio": 11.128,
+   "dur": 0.26
+  },
+  {
+   "palabra": "thirteen",
+   "inicio": 11.388,
+   "dur": 0.42
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.808,
+   "dur": 0.26
+  },
+  {
+   "palabra": "them.",
+   "inicio": 12.068,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Seventeen",
+   "inicio": 13.003,
+   "dur": 0.6
+  },
+  {
+   "palabra": "days",
+   "inicio": 13.603,
+   "dur": 0.28
+  },
+  {
+   "palabra": "after",
+   "inicio": 13.883,
+   "dur": 0.3
+  },
+  {
+   "palabra": "they",
+   "inicio": 14.183,
+   "dur": 0.18
+  },
+  {
+   "palabra": "walked",
+   "inicio": 14.363,
+   "dur": 0.28
+  },
+  {
+   "palabra": "into",
+   "inicio": 14.643,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.863,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cave,",
+   "inicio": 15.023,
+   "dur": 0.3
+  },
+  {
+   "palabra": "every",
+   "inicio": 15.663,
+   "dur": 0.32
+  },
+  {
+   "palabra": "one",
+   "inicio": 15.983,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 16.283,
+   "dur": 0.12
+  },
+  {
+   "palabra": "them",
+   "inicio": 16.403,
+   "dur": 0.16
+  },
+  {
+   "palabra": "came",
+   "inicio": 16.563,
+   "dur": 0.26
+  },
+  {
+   "palabra": "back",
+   "inicio": 16.823,
+   "dur": 0.36
+  },
+  {
+   "palabra": "out",
+   "inicio": 17.183,
+   "dur": 0.38
+  },
+  {
+   "palabra": "into",
+   "inicio": 17.563,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.823,
+   "dur": 0.16
+  },
+  {
+   "palabra": "light.",
+   "inicio": 17.983,
+   "dur": 0.28
+  }
+ ]
+}
