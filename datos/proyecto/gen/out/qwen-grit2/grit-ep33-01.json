@@ -1,0 +1,340 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Nineteen eighty five. The Andes mountains, in Peru. Two young climbers are on their way down from a peak more than six thousand meters high. One of them breaks his leg. Hours later, he's hanging off a cliff at the end of a rope, in the dark. And his partner, up above, has to decide whether to cut it.",
+ "lineas": [
+  {
+   "texto": "Nineteen eighty five.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.93
+  },
+  {
+   "texto": "The Andes mountains, in Peru.",
+   "parrafo": 0,
+   "t0": 2.38,
+   "dur": 2.212
+  },
+  {
+   "texto": "Two young climbers are on their way down from a peak more than six thousand meters high.",
+   "parrafo": 0,
+   "t0": 5.042,
+   "dur": 4.629
+  },
+  {
+   "texto": "One of them breaks his leg.",
+   "parrafo": 0,
+   "t0": 10.122,
+   "dur": 1.324
+  },
+  {
+   "texto": "Hours later, he's hanging off a cliff at the end of a rope, in the dark.",
+   "parrafo": 0,
+   "t0": 11.896,
+   "dur": 3.692
+  },
+  {
+   "texto": "And his partner, up above, has to decide whether to cut it.",
+   "parrafo": 0,
+   "t0": 16.038,
+   "dur": 3.008
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Nineteen",
+   "inicio": 0.62,
+   "dur": 0.48
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 1.1,
+   "dur": 0.16
+  },
+  {
+   "palabra": "five.",
+   "inicio": 1.26,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.38,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Andes",
+   "inicio": 2.52,
+   "dur": 0.6
+  },
+  {
+   "palabra": "mountains,",
+   "inicio": 3.12,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.52,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Peru.",
+   "inicio": 3.92,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Two",
+   "inicio": 5.042,
+   "dur": 0.2
+  },
+  {
+   "palabra": "young",
+   "inicio": 5.242,
+   "dur": 0.38
+  },
+  {
+   "palabra": "climbers",
+   "inicio": 5.622,
+   "dur": 0.52
+  },
+  {
+   "palabra": "are",
+   "inicio": 6.142,
+   "dur": 0.12
+  },
+  {
+   "palabra": "on",
+   "inicio": 6.262,
+   "dur": 0.16
+  },
+  {
+   "palabra": "their",
+   "inicio": 6.422,
+   "dur": 0.16
+  },
+  {
+   "palabra": "way",
+   "inicio": 6.582,
+   "dur": 0.18
+  },
+  {
+   "palabra": "down",
+   "inicio": 6.762,
+   "dur": 0.28
+  },
+  {
+   "palabra": "from",
+   "inicio": 7.042,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.282,
+   "dur": 0.14
+  },
+  {
+   "palabra": "peak",
+   "inicio": 7.422,
+   "dur": 0.18
+  },
+  {
+   "palabra": "more",
+   "inicio": 7.602,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 7.842,
+   "dur": 0.2
+  },
+  {
+   "palabra": "six",
+   "inicio": 8.042,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 8.342,
+   "dur": 0.42
+  },
+  {
+   "palabra": "meters",
+   "inicio": 8.762,
+   "dur": 0.28
+  },
+  {
+   "palabra": "high.",
+   "inicio": 9.042,
+   "dur": 0.38
+  },
+  {
+   "palabra": "One",
+   "inicio": 10.122,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.322,
+   "dur": 0.1
+  },
+  {
+   "palabra": "them",
+   "inicio": 10.422,
+   "dur": 0.14
+  },
+  {
+   "palabra": "breaks",
+   "inicio": 10.562,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 10.762,
+   "dur": 0.22
+  },
+  {
+   "palabra": "leg.",
+   "inicio": 10.982,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Hours",
+   "inicio": 11.896,
+   "dur": 0.32
+  },
+  {
+   "palabra": "later,",
+   "inicio": 12.216,
+   "dur": 0.28
+  },
+  {
+   "palabra": "he's",
+   "inicio": 12.616,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hanging",
+   "inicio": 12.796,
+   "dur": 0.2
+  },
+  {
+   "palabra": "off",
+   "inicio": 12.996,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.236,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cliff",
+   "inicio": 13.316,
+   "dur": 0.26
+  },
+  {
+   "palabra": "at",
+   "inicio": 13.576,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.776,
+   "dur": 0.12
+  },
+  {
+   "palabra": "end",
+   "inicio": 13.896,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.196,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.356,
+   "dur": 0.1
+  },
+  {
+   "palabra": "rope,",
+   "inicio": 14.456,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.856,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.996,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dark.",
+   "inicio": 15.096,
+   "dur": 0.3
+  },
+  {
+   "palabra": "And",
+   "inicio": 16.038,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 16.198,
+   "dur": 0.14
+  },
+  {
+   "palabra": "partner,",
+   "inicio": 16.338,
+   "dur": 0.38
+  },
+  {
+   "palabra": "up",
+   "inicio": 16.918,
+   "dur": 0.14
+  },
+  {
+   "palabra": "above,",
+   "inicio": 17.058,
+   "dur": 0.28
+  },
+  {
+   "palabra": "has",
+   "inicio": 17.558,
+   "dur": 0.1
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.658,
+   "dur": 0.18
+  },
+  {
+   "palabra": "decide",
+   "inicio": 17.838,
+   "dur": 0.36
+  },
+  {
+   "palabra": "whether",
+   "inicio": 18.198,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 18.398,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cut",
+   "inicio": 18.638,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it.",
+   "inicio": 18.818,
+   "dur": 0.14
+  }
+ ]
+}
