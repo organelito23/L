@@ -1,0 +1,322 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if an avalanche buried you alive? Anna Conrad really went through it. So we know what it does to a human body. We'll go step by step. The storm.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.694
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.144,
+   "dur": 0.777
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 2.371,
+   "dur": 4.904
+  },
+  {
+   "texto": "Today's question: what would happen if an avalanche buried you alive?",
+   "parrafo": 0,
+   "t0": 7.725,
+   "dur": 3.792
+  },
+  {
+   "texto": "Anna Conrad really went through it.",
+   "parrafo": 0,
+   "t0": 12.017,
+   "dur": 2.085
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 14.552,
+   "dur": 2.357
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 17.359,
+   "dur": 1.422
+  },
+  {
+   "texto": "The storm.",
+   "parrafo": 0,
+   "t0": 19.231,
+   "dur": 0.923
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.144,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.424,
+   "dur": 0.34
+  },
+  {
+   "palabra": "On",
+   "inicio": 2.371,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.591,
+   "dur": 0.26
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 2.851,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.411,
+   "dur": 0.08
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.491,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.711,
+   "dur": 0.14
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.851,
+   "dur": 0.2
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 4.051,
+   "dur": 0.6
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 4.651,
+   "dur": 0.76
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.731,
+   "dur": 0.14
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.871,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 6.171,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.351,
+   "dur": 0.18
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.531,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.711,
+   "dur": 0.1
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.811,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 7.725,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 8.125,
+   "dur": 0.34
+  },
+  {
+   "palabra": "what",
+   "inicio": 8.865,
+   "dur": 0.2
+  },
+  {
+   "palabra": "would",
+   "inicio": 9.065,
+   "dur": 0.16
+  },
+  {
+   "palabra": "happen",
+   "inicio": 9.225,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.545,
+   "dur": 0.26
+  },
+  {
+   "palabra": "an",
+   "inicio": 9.805,
+   "dur": 0.14
+  },
+  {
+   "palabra": "avalanche",
+   "inicio": 9.945,
+   "dur": 0.58
+  },
+  {
+   "palabra": "buried",
+   "inicio": 10.525,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 10.765,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alive?",
+   "inicio": 10.965,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Anna",
+   "inicio": 12.017,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Conrad",
+   "inicio": 12.277,
+   "dur": 0.56
+  },
+  {
+   "palabra": "really",
+   "inicio": 12.837,
+   "dur": 0.38
+  },
+  {
+   "palabra": "went",
+   "inicio": 13.217,
+   "dur": 0.24
+  },
+  {
+   "palabra": "through",
+   "inicio": 13.457,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 13.697,
+   "dur": 0.22
+  },
+  {
+   "palabra": "So",
+   "inicio": 14.552,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 14.772,
+   "dur": 0.14
+  },
+  {
+   "palabra": "know",
+   "inicio": 14.912,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 15.112,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 15.272,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 15.392,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.632,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.812,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 15.932,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body.",
+   "inicio": 16.152,
+   "dur": 0.42
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 17.359,
+   "dur": 0.26
+  },
+  {
+   "palabra": "go",
+   "inicio": 17.619,
+   "dur": 0.16
+  },
+  {
+   "palabra": "step",
+   "inicio": 17.779,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 18.099,
+   "dur": 0.26
+  },
+  {
+   "palabra": "step.",
+   "inicio": 18.359,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 19.231,
+   "dur": 0.14
+  },
+  {
+   "palabra": "storm.",
+   "inicio": 19.371,
+   "dur": 0.38
+  }
+ ]
+}
