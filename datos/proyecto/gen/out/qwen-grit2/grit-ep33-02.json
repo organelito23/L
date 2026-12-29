@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you broke your leg on top of a mountain? Joe Simpson really went through it. So we know what it does to a human body. We'll go step by step. The leg.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.608
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.058,
+   "dur": 0.631
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 2.138,
+   "dur": 5.073
+  },
+  {
+   "texto": "Today's question: what would happen if you broke your leg on top of a mountain?",
+   "parrafo": 0,
+   "t0": 7.661,
+   "dur": 4.233
+  },
+  {
+   "texto": "Joe Simpson really went through it.",
+   "parrafo": 0,
+   "t0": 12.395,
+   "dur": 2.064
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 14.908,
+   "dur": 2.459
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 17.818,
+   "dur": 1.237
+  },
+  {
+   "texto": "The leg.",
+   "parrafo": 0,
+   "t0": 19.505,
+   "dur": 0.68
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.058,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.298,
+   "dur": 0.28
+  },
+  {
+   "palabra": "On",
+   "inicio": 2.138,
+   "dur": 0.18
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.318,
+   "dur": 0.22
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 2.538,
+   "dur": 0.5
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.338,
+   "dur": 0.24
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.578,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.818,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.938,
+   "dur": 0.18
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 4.118,
+   "dur": 0.54
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 4.658,
+   "dur": 0.8
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.698,
+   "dur": 0.28
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.978,
+   "dur": 0.24
+  },
+  {
+   "palabra": "if",
+   "inicio": 6.218,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.338,
+   "dur": 0.14
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.478,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.658,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.778,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 7.661,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 8.061,
+   "dur": 0.32
+  },
+  {
+   "palabra": "what",
+   "inicio": 8.881,
+   "dur": 0.24
+  },
+  {
+   "palabra": "would",
+   "inicio": 9.121,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happen",
+   "inicio": 9.261,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.561,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 9.741,
+   "dur": 0.1
+  },
+  {
+   "palabra": "broke",
+   "inicio": 9.841,
+   "dur": 0.22
+  },
+  {
+   "palabra": "your",
+   "inicio": 10.061,
+   "dur": 0.2
+  },
+  {
+   "palabra": "leg",
+   "inicio": 10.261,
+   "dur": 0.28
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.541,
+   "dur": 0.24
+  },
+  {
+   "palabra": "top",
+   "inicio": 10.781,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.021,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.201,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mountain?",
+   "inicio": 11.301,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Joe",
+   "inicio": 12.395,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Simpson",
+   "inicio": 12.635,
+   "dur": 0.4
+  },
+  {
+   "palabra": "really",
+   "inicio": 13.035,
+   "dur": 0.5
+  },
+  {
+   "palabra": "went",
+   "inicio": 13.535,
+   "dur": 0.32
+  },
+  {
+   "palabra": "through",
+   "inicio": 13.855,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 14.095,
+   "dur": 0.22
+  },
+  {
+   "palabra": "So",
+   "inicio": 14.908,
+   "dur": 0.34
+  },
+  {
+   "palabra": "we",
+   "inicio": 15.248,
+   "dur": 0.2
+  },
+  {
+   "palabra": "know",
+   "inicio": 15.448,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 15.648,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 15.828,
+   "dur": 0.1
+  },
+  {
+   "palabra": "does",
+   "inicio": 15.928,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.188,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.388,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 16.508,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body.",
+   "inicio": 16.728,
+   "dur": 0.4
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 17.818,
+   "dur": 0.2
+  },
+  {
+   "palabra": "go",
+   "inicio": 18.018,
+   "dur": 0.1
+  },
+  {
+   "palabra": "step",
+   "inicio": 18.118,
+   "dur": 0.24
+  },
+  {
+   "palabra": "by",
+   "inicio": 18.358,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 18.558,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 19.505,
+   "dur": 0.14
+  },
+  {
+   "palabra": "leg.",
+   "inicio": 19.645,
+   "dur": 0.28
+  }
+ ]
+}
