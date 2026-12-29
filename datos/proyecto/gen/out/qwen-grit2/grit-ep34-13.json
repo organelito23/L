@@ -1,0 +1,219 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The bears. Polar bears walk around the camp. To protect herself, Ada teaches herself to shoot. In her diary, she writes about her first shot at an empty tin. She hit it, and she was proud.",
+ "lineas": [
+  {
+   "texto": "The bears.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.887
+  },
+  {
+   "texto": "Polar bears walk around the camp.",
+   "parrafo": 0,
+   "t0": 1.337,
+   "dur": 2.212
+  },
+  {
+   "texto": "To protect herself, Ada teaches herself to shoot.",
+   "parrafo": 0,
+   "t0": 4.0,
+   "dur": 3.662
+  },
+  {
+   "texto": "In her diary, she writes about her first shot at an empty tin.",
+   "parrafo": 0,
+   "t0": 8.111,
+   "dur": 3.482
+  },
+  {
+   "texto": "She hit it, and she was proud.",
+   "parrafo": 0,
+   "t0": 12.044,
+   "dur": 1.872
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bears.",
+   "inicio": 0.14,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Polar",
+   "inicio": 1.577,
+   "dur": 0.48
+  },
+  {
+   "palabra": "bears",
+   "inicio": 2.057,
+   "dur": 0.18
+  },
+  {
+   "palabra": "walk",
+   "inicio": 2.237,
+   "dur": 0.32
+  },
+  {
+   "palabra": "around",
+   "inicio": 2.557,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.817,
+   "dur": 0.16
+  },
+  {
+   "palabra": "camp.",
+   "inicio": 2.977,
+   "dur": 0.28
+  },
+  {
+   "palabra": "To",
+   "inicio": 4.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "protect",
+   "inicio": 4.14,
+   "dur": 0.34
+  },
+  {
+   "palabra": "herself,",
+   "inicio": 4.48,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Ada",
+   "inicio": 5.4,
+   "dur": 0.28
+  },
+  {
+   "palabra": "teaches",
+   "inicio": 5.68,
+   "dur": 0.5
+  },
+  {
+   "palabra": "herself",
+   "inicio": 6.18,
+   "dur": 0.54
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.72,
+   "dur": 0.24
+  },
+  {
+   "palabra": "shoot.",
+   "inicio": 6.96,
+   "dur": 0.36
+  },
+  {
+   "palabra": "In",
+   "inicio": 8.111,
+   "dur": 0.16
+  },
+  {
+   "palabra": "her",
+   "inicio": 8.271,
+   "dur": 0.16
+  },
+  {
+   "palabra": "diary,",
+   "inicio": 8.431,
+   "dur": 0.36
+  },
+  {
+   "palabra": "she",
+   "inicio": 9.071,
+   "dur": 0.1
+  },
+  {
+   "palabra": "writes",
+   "inicio": 9.171,
+   "dur": 0.24
+  },
+  {
+   "palabra": "about",
+   "inicio": 9.411,
+   "dur": 0.22
+  },
+  {
+   "palabra": "her",
+   "inicio": 9.631,
+   "dur": 0.14
+  },
+  {
+   "palabra": "first",
+   "inicio": 9.771,
+   "dur": 0.28
+  },
+  {
+   "palabra": "shot",
+   "inicio": 10.051,
+   "dur": 0.32
+  },
+  {
+   "palabra": "at",
+   "inicio": 10.371,
+   "dur": 0.22
+  },
+  {
+   "palabra": "an",
+   "inicio": 10.591,
+   "dur": 0.12
+  },
+  {
+   "palabra": "empty",
+   "inicio": 10.711,
+   "dur": 0.3
+  },
+  {
+   "palabra": "tin.",
+   "inicio": 11.011,
+   "dur": 0.34
+  },
+  {
+   "palabra": "She",
+   "inicio": 12.044,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hit",
+   "inicio": 12.284,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it,",
+   "inicio": 12.564,
+   "dur": 0.12
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.804,
+   "dur": 0.08
+  },
+  {
+   "palabra": "she",
+   "inicio": 12.884,
+   "dur": 0.18
+  },
+  {
+   "palabra": "was",
+   "inicio": 13.064,
+   "dur": 0.16
+  },
+  {
+   "palabra": "proud.",
+   "inicio": 13.224,
+   "dur": 0.34
+  }
+ ]
+}
