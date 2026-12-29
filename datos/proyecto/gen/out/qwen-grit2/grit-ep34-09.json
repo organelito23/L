@@ -1,0 +1,231 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the hunger is yellow. With almost no food, in the cold, your body starts eating itself. For me? When I dry out, I can go for years without eating. Green. Stage three. The sickness.",
+ "lineas": [
+  {
+   "texto": "For you, the hunger is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.738
+  },
+  {
+   "texto": "With almost no food, in the cold, your body starts eating itself.",
+   "parrafo": 0,
+   "t0": 2.188,
+   "dur": 3.832
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 6.47,
+   "dur": 0.562
+  },
+  {
+   "texto": "When I dry out, I can go for years without eating.",
+   "parrafo": 0,
+   "t0": 7.532,
+   "dur": 3.364
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 11.346,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 12.525,
+   "dur": 0.946
+  },
+  {
+   "texto": "The sickness.",
+   "parrafo": 1,
+   "t0": 13.921,
+   "dur": 1.026
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.16,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.46,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hunger",
+   "inicio": 0.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.82,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.1,
+   "dur": 0.3
+  },
+  {
+   "palabra": "With",
+   "inicio": 2.188,
+   "dur": 0.2
+  },
+  {
+   "palabra": "almost",
+   "inicio": 2.388,
+   "dur": 0.38
+  },
+  {
+   "palabra": "no",
+   "inicio": 2.768,
+   "dur": 0.28
+  },
+  {
+   "palabra": "food,",
+   "inicio": 3.048,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.428,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.428,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cold,",
+   "inicio": 3.528,
+   "dur": 0.28
+  },
+  {
+   "palabra": "your",
+   "inicio": 4.208,
+   "dur": 0.16
+  },
+  {
+   "palabra": "body",
+   "inicio": 4.368,
+   "dur": 0.28
+  },
+  {
+   "palabra": "starts",
+   "inicio": 4.648,
+   "dur": 0.28
+  },
+  {
+   "palabra": "eating",
+   "inicio": 4.928,
+   "dur": 0.38
+  },
+  {
+   "palabra": "itself.",
+   "inicio": 5.308,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 6.47,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 6.63,
+   "dur": 0.16
+  },
+  {
+   "palabra": "When",
+   "inicio": 7.532,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 7.692,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dry",
+   "inicio": 7.852,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out,",
+   "inicio": 8.132,
+   "dur": 0.42
+  },
+  {
+   "palabra": "I",
+   "inicio": 8.752,
+   "dur": 0.06
+  },
+  {
+   "palabra": "can",
+   "inicio": 8.792,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 8.972,
+   "dur": 0.16
+  },
+  {
+   "palabra": "for",
+   "inicio": 9.132,
+   "dur": 0.2
+  },
+  {
+   "palabra": "years",
+   "inicio": 9.332,
+   "dur": 0.38
+  },
+  {
+   "palabra": "without",
+   "inicio": 9.712,
+   "dur": 0.38
+  },
+  {
+   "palabra": "eating.",
+   "inicio": 10.092,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 11.346,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 12.525,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 12.865,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.921,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sickness.",
+   "inicio": 14.061,
+   "dur": 0.4
+  }
+ ]
+}
