@@ -1,0 +1,216 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the ride is yellow. Staying calm and getting help fast is what keeps him alive. For me? I'd just hitch a ride on the cart wheel. Green. Stage four. The infection.",
+ "lineas": [
+  {
+   "texto": "For you, the ride is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.782
+  },
+  {
+   "texto": "Staying calm and getting help fast is what keeps him alive.",
+   "parrafo": 0,
+   "t0": 2.232,
+   "dur": 3.269
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 5.95,
+   "dur": 0.562
+  },
+  {
+   "texto": "I'd just hitch a ride on the cart wheel.",
+   "parrafo": 0,
+   "t0": 7.012,
+   "dur": 1.99
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 9.452,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 10.631,
+   "dur": 0.869
+  },
+  {
+   "texto": "The infection.",
+   "parrafo": 1,
+   "t0": 11.95,
+   "dur": 0.907
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.6,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ride",
+   "inicio": 0.68,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.92,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Staying",
+   "inicio": 2.232,
+   "dur": 0.44
+  },
+  {
+   "palabra": "calm",
+   "inicio": 2.672,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.012,
+   "dur": 0.2
+  },
+  {
+   "palabra": "getting",
+   "inicio": 3.212,
+   "dur": 0.16
+  },
+  {
+   "palabra": "help",
+   "inicio": 3.372,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fast",
+   "inicio": 3.672,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.032,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 4.232,
+   "dur": 0.14
+  },
+  {
+   "palabra": "keeps",
+   "inicio": 4.372,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 4.632,
+   "dur": 0.16
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 4.792,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.95,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 6.11,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 7.012,
+   "dur": 0.24
+  },
+  {
+   "palabra": "just",
+   "inicio": 7.252,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hitch",
+   "inicio": 7.372,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.572,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ride",
+   "inicio": 7.732,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 7.952,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.112,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cart",
+   "inicio": 8.212,
+   "dur": 0.24
+  },
+  {
+   "palabra": "wheel.",
+   "inicio": 8.452,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 9.452,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 10.631,
+   "dur": 0.34
+  },
+  {
+   "palabra": "four.",
+   "inicio": 10.971,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.95,
+   "dur": 0.12
+  },
+  {
+   "palabra": "infection.",
+   "inicio": 12.07,
+   "dur": 0.28
+  }
+ ]
+}
