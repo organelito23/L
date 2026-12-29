@@ -1,0 +1,325 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Let's look at the scoreboard. The cold. The walk. The fall. The freeze. The thaw. For you, four yellows and a red. For me, four greens and a yellow. And Jean Hilliard? She recovered completely. As one emergency doctor puts it: no one is dead until they're warm and dead.",
+ "lineas": [
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.45
+  },
+  {
+   "texto": "The cold.",
+   "parrafo": 0,
+   "t0": 1.9,
+   "dur": 0.722
+  },
+  {
+   "texto": "The walk.",
+   "parrafo": 0,
+   "t0": 3.071,
+   "dur": 0.924
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 0,
+   "t0": 4.446,
+   "dur": 0.884
+  },
+  {
+   "texto": "The freeze.",
+   "parrafo": 0,
+   "t0": 5.78,
+   "dur": 0.739
+  },
+  {
+   "texto": "The thaw.",
+   "parrafo": 0,
+   "t0": 6.969,
+   "dur": 0.767
+  },
+  {
+   "texto": "For you, four yellows and a red.",
+   "parrafo": 0,
+   "t0": 8.185,
+   "dur": 2.823
+  },
+  {
+   "texto": "For me, four greens and a yellow.",
+   "parrafo": 0,
+   "t0": 11.458,
+   "dur": 2.406
+  },
+  {
+   "texto": "And Jean Hilliard?",
+   "parrafo": 0,
+   "t0": 14.314,
+   "dur": 1.091
+  },
+  {
+   "texto": "She recovered completely.",
+   "parrafo": 0,
+   "t0": 15.906,
+   "dur": 1.428
+  },
+  {
+   "texto": "As one emergency doctor puts it: no one is dead until they're warm and dead.",
+   "parrafo": 0,
+   "t0": 17.784,
+   "dur": 5.11
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Let's",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 0.28,
+   "dur": 0.12
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.4,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.52,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 0.6,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.9,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 2.04,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.071,
+   "dur": 0.16
+  },
+  {
+   "palabra": "walk.",
+   "inicio": 3.231,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.446,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 4.606,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.78,
+   "dur": 0.12
+  },
+  {
+   "palabra": "freeze.",
+   "inicio": 5.9,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.969,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thaw.",
+   "inicio": 7.129,
+   "dur": 0.4
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.185,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.365,
+   "dur": 0.34
+  },
+  {
+   "palabra": "four",
+   "inicio": 9.285,
+   "dur": 0.42
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 9.705,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.325,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.445,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 10.545,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 11.458,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 11.638,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 12.258,
+   "dur": 0.32
+  },
+  {
+   "palabra": "greens",
+   "inicio": 12.578,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.978,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.198,
+   "dur": 0.12
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 13.318,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 14.314,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Jean",
+   "inicio": 14.494,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Hilliard?",
+   "inicio": 14.774,
+   "dur": 0.52
+  },
+  {
+   "palabra": "She",
+   "inicio": 15.906,
+   "dur": 0.2
+  },
+  {
+   "palabra": "recovered",
+   "inicio": 16.106,
+   "dur": 0.38
+  },
+  {
+   "palabra": "completely.",
+   "inicio": 16.486,
+   "dur": 0.46
+  },
+  {
+   "palabra": "As",
+   "inicio": 17.784,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 18.004,
+   "dur": 0.24
+  },
+  {
+   "palabra": "emergency",
+   "inicio": 18.244,
+   "dur": 0.42
+  },
+  {
+   "palabra": "doctor",
+   "inicio": 18.664,
+   "dur": 0.44
+  },
+  {
+   "palabra": "puts",
+   "inicio": 19.104,
+   "dur": 0.38
+  },
+  {
+   "palabra": "it:",
+   "inicio": 19.484,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.944,
+   "dur": 0.24
+  },
+  {
+   "palabra": "one",
+   "inicio": 20.184,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.444,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dead",
+   "inicio": 20.604,
+   "dur": 0.26
+  },
+  {
+   "palabra": "until",
+   "inicio": 20.864,
+   "dur": 0.36
+  },
+  {
+   "palabra": "they're",
+   "inicio": 21.224,
+   "dur": 0.26
+  },
+  {
+   "palabra": "warm",
+   "inicio": 21.484,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 21.884,
+   "dur": 0.36
+  },
+  {
+   "palabra": "dead.",
+   "inicio": 22.244,
+   "dur": 0.4
+  }
+ ]
+}
