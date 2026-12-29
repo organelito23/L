@@ -1,0 +1,239 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "On the way down, they run out of food and fuel for their stove. Then Joe falls off a small ice cliff. He lands hard. His right leg breaks. The bone of his shin is pushed up into his knee.",
+ "lineas": [
+  {
+   "texto": "On the way down, they run out of food and fuel for their stove.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.165
+  },
+  {
+   "texto": "Then Joe falls off a small ice cliff.",
+   "parrafo": 0,
+   "t0": 3.615,
+   "dur": 2.222
+  },
+  {
+   "texto": "He lands hard.",
+   "parrafo": 0,
+   "t0": 6.287,
+   "dur": 1.085
+  },
+  {
+   "texto": "His right leg breaks.",
+   "parrafo": 0,
+   "t0": 7.822,
+   "dur": 1.633
+  },
+  {
+   "texto": "The bone of his shin is pushed up into his knee.",
+   "parrafo": 0,
+   "t0": 9.905,
+   "dur": 2.861
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "On",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.18,
+   "dur": 0.1
+  },
+  {
+   "palabra": "way",
+   "inicio": 0.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "down,",
+   "inicio": 0.46,
+   "dur": 0.32
+  },
+  {
+   "palabra": "they",
+   "inicio": 0.92,
+   "dur": 0.1
+  },
+  {
+   "palabra": "run",
+   "inicio": 1.02,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out",
+   "inicio": 1.24,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.4,
+   "dur": 0.12
+  },
+  {
+   "palabra": "food",
+   "inicio": 1.52,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.76,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fuel",
+   "inicio": 1.94,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.22,
+   "dur": 0.2
+  },
+  {
+   "palabra": "their",
+   "inicio": 2.42,
+   "dur": 0.18
+  },
+  {
+   "palabra": "stove.",
+   "inicio": 2.6,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Then",
+   "inicio": 3.615,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Joe",
+   "inicio": 3.815,
+   "dur": 0.24
+  },
+  {
+   "palabra": "falls",
+   "inicio": 4.055,
+   "dur": 0.3
+  },
+  {
+   "palabra": "off",
+   "inicio": 4.355,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.635,
+   "dur": 0.14
+  },
+  {
+   "palabra": "small",
+   "inicio": 4.775,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ice",
+   "inicio": 4.975,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cliff.",
+   "inicio": 5.315,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 6.287,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lands",
+   "inicio": 6.447,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hard.",
+   "inicio": 6.787,
+   "dur": 0.34
+  },
+  {
+   "palabra": "His",
+   "inicio": 7.822,
+   "dur": 0.18
+  },
+  {
+   "palabra": "right",
+   "inicio": 8.002,
+   "dur": 0.3
+  },
+  {
+   "palabra": "leg",
+   "inicio": 8.302,
+   "dur": 0.3
+  },
+  {
+   "palabra": "breaks.",
+   "inicio": 8.602,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.905,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bone",
+   "inicio": 10.025,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.365,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 10.525,
+   "dur": 0.16
+  },
+  {
+   "palabra": "shin",
+   "inicio": 10.685,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 10.985,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pushed",
+   "inicio": 11.185,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up",
+   "inicio": 11.485,
+   "dur": 0.22
+  },
+  {
+   "palabra": "into",
+   "inicio": 11.705,
+   "dur": 0.22
+  },
+  {
+   "palabra": "his",
+   "inicio": 11.925,
+   "dur": 0.18
+  },
+  {
+   "palabra": "knee.",
+   "inicio": 12.105,
+   "dur": 0.28
+  }
+ ]
+}
