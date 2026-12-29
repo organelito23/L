@@ -1,0 +1,248 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Thousands of people come to help, from soldiers to farmers to divers from all over the world. And the rescuers have to make a choice. Wait for months until the rain stops, or try something nobody has ever done. Dive the boys out.",
+ "lineas": [
+  {
+   "texto": "Thousands of people come to help, from soldiers to farmers to divers from all over the world.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.536
+  },
+  {
+   "texto": "And the rescuers have to make a choice.",
+   "parrafo": 0,
+   "t0": 5.986,
+   "dur": 2.055
+  },
+  {
+   "texto": "Wait for months until the rain stops, or try something nobody has ever done.",
+   "parrafo": 0,
+   "t0": 8.491,
+   "dur": 4.187
+  },
+  {
+   "texto": "Dive the boys out.",
+   "parrafo": 0,
+   "t0": 13.128,
+   "dur": 1.291
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Thousands",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 0.34,
+   "dur": 0.22
+  },
+  {
+   "palabra": "people",
+   "inicio": 0.56,
+   "dur": 0.22
+  },
+  {
+   "palabra": "come",
+   "inicio": 0.78,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.98,
+   "dur": 0.18
+  },
+  {
+   "palabra": "help,",
+   "inicio": 1.16,
+   "dur": 0.22
+  },
+  {
+   "palabra": "from",
+   "inicio": 1.72,
+   "dur": 0.2
+  },
+  {
+   "palabra": "soldiers",
+   "inicio": 1.92,
+   "dur": 0.48
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.4,
+   "dur": 0.36
+  },
+  {
+   "palabra": "farmers",
+   "inicio": 2.76,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "divers",
+   "inicio": 3.52,
+   "dur": 0.34
+  },
+  {
+   "palabra": "from",
+   "inicio": 3.86,
+   "dur": 0.4
+  },
+  {
+   "palabra": "all",
+   "inicio": 4.26,
+   "dur": 0.34
+  },
+  {
+   "palabra": "over",
+   "inicio": 4.6,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.88,
+   "dur": 0.12
+  },
+  {
+   "palabra": "world.",
+   "inicio": 5.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 5.986,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.146,
+   "dur": 0.1
+  },
+  {
+   "palabra": "rescuers",
+   "inicio": 6.246,
+   "dur": 0.52
+  },
+  {
+   "palabra": "have",
+   "inicio": 6.766,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.006,
+   "dur": 0.18
+  },
+  {
+   "palabra": "make",
+   "inicio": 7.186,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.346,
+   "dur": 0.1
+  },
+  {
+   "palabra": "choice.",
+   "inicio": 7.446,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Wait",
+   "inicio": 8.491,
+   "dur": 0.2
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.691,
+   "dur": 0.2
+  },
+  {
+   "palabra": "months",
+   "inicio": 8.891,
+   "dur": 0.3
+  },
+  {
+   "palabra": "until",
+   "inicio": 9.191,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.471,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rain",
+   "inicio": 9.671,
+   "dur": 0.18
+  },
+  {
+   "palabra": "stops,",
+   "inicio": 9.851,
+   "dur": 0.42
+  },
+  {
+   "palabra": "or",
+   "inicio": 10.391,
+   "dur": 0.14
+  },
+  {
+   "palabra": "try",
+   "inicio": 10.531,
+   "dur": 0.26
+  },
+  {
+   "palabra": "something",
+   "inicio": 10.791,
+   "dur": 0.32
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 11.111,
+   "dur": 0.42
+  },
+  {
+   "palabra": "has",
+   "inicio": 11.531,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ever",
+   "inicio": 11.831,
+   "dur": 0.22
+  },
+  {
+   "palabra": "done.",
+   "inicio": 12.051,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Dive",
+   "inicio": 13.128,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.448,
+   "dur": 0.14
+  },
+  {
+   "palabra": "boys",
+   "inicio": 13.588,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out.",
+   "inicio": 13.808,
+   "dur": 0.38
+  }
+ ]
+}
