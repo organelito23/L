@@ -1,0 +1,255 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the ice is yellow. Being cut off from the world is scary, but you still have a tent, a stove and each other. For me? Tardigrades can be frozen solid, and wake up again when they thaw. Green. Stage two.",
+ "lineas": [
+  {
+   "texto": "For you, the ice is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.051
+  },
+  {
+   "texto": "Being cut off from the world is scary, but you still have a tent, a stove and each other.",
+   "parrafo": 0,
+   "t0": 2.501,
+   "dur": 5.338
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 8.289,
+   "dur": 0.798
+  },
+  {
+   "texto": "Tardigrades can be frozen solid, and wake up again when they thaw.",
+   "parrafo": 0,
+   "t0": 9.587,
+   "dur": 3.506
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 13.542,
+   "dur": 0.683
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 14.675,
+   "dur": 0.892
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.2,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.78,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ice",
+   "inicio": 0.88,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.24,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.44,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Being",
+   "inicio": 2.501,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cut",
+   "inicio": 2.721,
+   "dur": 0.26
+  },
+  {
+   "palabra": "off",
+   "inicio": 2.981,
+   "dur": 0.14
+  },
+  {
+   "palabra": "from",
+   "inicio": 3.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.321,
+   "dur": 0.1
+  },
+  {
+   "palabra": "world",
+   "inicio": 3.421,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.641,
+   "dur": 0.2
+  },
+  {
+   "palabra": "scary,",
+   "inicio": 3.841,
+   "dur": 0.38
+  },
+  {
+   "palabra": "but",
+   "inicio": 4.461,
+   "dur": 0.1
+  },
+  {
+   "palabra": "you",
+   "inicio": 4.561,
+   "dur": 0.16
+  },
+  {
+   "palabra": "still",
+   "inicio": 4.721,
+   "dur": 0.24
+  },
+  {
+   "palabra": "have",
+   "inicio": 4.961,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.201,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tent,",
+   "inicio": 5.301,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.001,
+   "dur": 0.06
+  },
+  {
+   "palabra": "stove",
+   "inicio": 6.061,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.481,
+   "dur": 0.6
+  },
+  {
+   "palabra": "each",
+   "inicio": 7.081,
+   "dur": 0.26
+  },
+  {
+   "palabra": "other.",
+   "inicio": 7.341,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.289,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me?",
+   "inicio": 8.509,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Tardigrades",
+   "inicio": 9.587,
+   "dur": 0.62
+  },
+  {
+   "palabra": "can",
+   "inicio": 10.207,
+   "dur": 0.18
+  },
+  {
+   "palabra": "be",
+   "inicio": 10.387,
+   "dur": 0.16
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 10.547,
+   "dur": 0.3
+  },
+  {
+   "palabra": "solid,",
+   "inicio": 10.847,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.567,
+   "dur": 0.06
+  },
+  {
+   "palabra": "wake",
+   "inicio": 11.627,
+   "dur": 0.18
+  },
+  {
+   "palabra": "up",
+   "inicio": 11.807,
+   "dur": 0.18
+  },
+  {
+   "palabra": "again",
+   "inicio": 11.987,
+   "dur": 0.26
+  },
+  {
+   "palabra": "when",
+   "inicio": 12.247,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they",
+   "inicio": 12.407,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thaw.",
+   "inicio": 12.567,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 13.542,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 14.675,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 14.995,
+   "dur": 0.36
+  }
+ ]
+}
