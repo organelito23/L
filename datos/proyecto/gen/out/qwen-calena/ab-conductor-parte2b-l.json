@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Le pregunté cómo sabía dónde vivía. Abrió los ojos en el espejo, y me dijo: porque yo ya lo traje una vez. Revisé el historial de la aplicación. Había un viaje de hace un año, a la misma hora, con el mismo conductor. Y ese día... yo nunca llegué a mi casa. Mi mamá todavía tiene mi foto en la sala, con una vela. ¿Qué habrías hecho vos? Comentá.",
+ "palabras": [
+  {
+   "palabra": "Le",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pregunté",
+   "inicio": 0.14,
+   "dur": 0.48
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 0.62,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sabía",
+   "inicio": 0.82,
+   "dur": 0.44
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 1.26,
+   "dur": 0.24
+  },
+  {
+   "palabra": "vivía.",
+   "inicio": 1.5,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Abrió",
+   "inicio": 2.59,
+   "dur": 0.32
+  },
+  {
+   "palabra": "los",
+   "inicio": 2.91,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 3.09,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.35,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.55,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espejo,",
+   "inicio": 3.65,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.37,
+   "dur": 0.06
+  },
+  {
+   "palabra": "me",
+   "inicio": 4.43,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 4.53,
+   "dur": 0.24
+  },
+  {
+   "palabra": "porque",
+   "inicio": 5.45,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yo",
+   "inicio": 5.73,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ya",
+   "inicio": 5.99,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lo",
+   "inicio": 6.17,
+   "dur": 0.12
+  },
+  {
+   "palabra": "traje",
+   "inicio": 6.29,
+   "dur": 0.36
+  },
+  {
+   "palabra": "una",
+   "inicio": 6.65,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vez.",
+   "inicio": 6.79,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Revisé",
+   "inicio": 8.054,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.254,
+   "dur": 0.1
+  },
+  {
+   "palabra": "historial",
+   "inicio": 8.354,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.794,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.894,
+   "dur": 0.08
+  },
+  {
+   "palabra": "aplicación.",
+   "inicio": 8.974,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Había",
+   "inicio": 10.083,
+   "dur": 0.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 10.403,
+   "dur": 0.14
+  },
+  {
+   "palabra": "viaje",
+   "inicio": 10.543,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.823,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hace",
+   "inicio": 11.023,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 11.183,
+   "dur": 0.18
+  },
+  {
+   "palabra": "año,",
+   "inicio": 11.363,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.923,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.003,
+   "dur": 0.08
+  },
+  {
+   "palabra": "misma",
+   "inicio": 12.083,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hora,",
+   "inicio": 12.323,
+   "dur": 0.34
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.983,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.183,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 13.323,
+   "dur": 0.28
+  },
+  {
+   "palabra": "conductor.",
+   "inicio": 13.603,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.752,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ese",
+   "inicio": 14.932,
+   "dur": 0.18
+  },
+  {
+   "palabra": "día...",
+   "inicio": 15.112,
+   "dur": 0.94
+  },
+  {
+   "palabra": "yo",
+   "inicio": 16.052,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 16.412,
+   "dur": 0.36
+  },
+  {
+   "palabra": "llegué",
+   "inicio": 16.772,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.172,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mi",
+   "inicio": 17.212,
+   "dur": 0.08
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 17.292,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Mi",
+   "inicio": 18.265,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mamá",
+   "inicio": 18.425,
+   "dur": 0.72
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 19.145,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 19.145,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mi",
+   "inicio": 19.405,
+   "dur": 0.16
+  },
+  {
+   "palabra": "foto",
+   "inicio": 19.565,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.825,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.965,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sala,",
+   "inicio": 20.045,
+   "dur": 0.32
+  },
+  {
+   "palabra": "con",
+   "inicio": 20.665,
+   "dur": 0.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 20.825,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vela.",
+   "inicio": 20.985,
+   "dur": 0.38
+  },
+  {
+   "palabra": "¿Qué",
+   "inicio": 21.926,
+   "dur": 0.12
+  },
+  {
+   "palabra": "habrías",
+   "inicio": 22.046,
+   "dur": 0.46
+  },
+  {
+   "palabra": "hecho",
+   "inicio": 22.506,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vos?",
+   "inicio": 22.706,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Comentá.",
+   "inicio": 23.572,
+   "dur": 0.4
+  }
+ ]
+}
