@@ -1,0 +1,240 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the wait is green. A hut, food and friends will get you through a winter. For me? Awake, I only live a few months to a couple of years. I'd have to freeze to make it. Yellow.",
+ "lineas": [
+  {
+   "texto": "For you, the wait is green.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.478
+  },
+  {
+   "texto": "A hut, food and friends will get you through a winter.",
+   "parrafo": 0,
+   "t0": 1.928,
+   "dur": 2.846
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 5.225,
+   "dur": 0.562
+  },
+  {
+   "texto": "Awake, I only live a few months to a couple of years.",
+   "parrafo": 0,
+   "t0": 6.286,
+   "dur": 3.184
+  },
+  {
+   "texto": "I'd have to freeze to make it.",
+   "parrafo": 0,
+   "t0": 9.921,
+   "dur": 1.878
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 12.249,
+   "dur": 0.642
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.48,
+   "dur": 0.08
+  },
+  {
+   "palabra": "wait",
+   "inicio": 0.56,
+   "dur": 0.16
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.72,
+   "dur": 0.16
+  },
+  {
+   "palabra": "green.",
+   "inicio": 0.88,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 1.928,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hut,",
+   "inicio": 2.108,
+   "dur": 0.24
+  },
+  {
+   "palabra": "food",
+   "inicio": 2.708,
+   "dur": 0.2
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.908,
+   "dur": 0.18
+  },
+  {
+   "palabra": "friends",
+   "inicio": 3.088,
+   "dur": 0.26
+  },
+  {
+   "palabra": "will",
+   "inicio": 3.348,
+   "dur": 0.16
+  },
+  {
+   "palabra": "get",
+   "inicio": 3.508,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.668,
+   "dur": 0.12
+  },
+  {
+   "palabra": "through",
+   "inicio": 3.788,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.988,
+   "dur": 0.18
+  },
+  {
+   "palabra": "winter.",
+   "inicio": 4.168,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.225,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 5.385,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Awake,",
+   "inicio": 6.286,
+   "dur": 0.44
+  },
+  {
+   "palabra": "I",
+   "inicio": 7.066,
+   "dur": 0.12
+  },
+  {
+   "palabra": "only",
+   "inicio": 7.186,
+   "dur": 0.2
+  },
+  {
+   "palabra": "live",
+   "inicio": 7.386,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.586,
+   "dur": 0.16
+  },
+  {
+   "palabra": "few",
+   "inicio": 7.746,
+   "dur": 0.16
+  },
+  {
+   "palabra": "months",
+   "inicio": 7.906,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.146,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.366,
+   "dur": 0.14
+  },
+  {
+   "palabra": "couple",
+   "inicio": 8.506,
+   "dur": 0.14
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.646,
+   "dur": 0.2
+  },
+  {
+   "palabra": "years.",
+   "inicio": 8.846,
+   "dur": 0.28
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 9.921,
+   "dur": 0.24
+  },
+  {
+   "palabra": "have",
+   "inicio": 10.161,
+   "dur": 0.16
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.321,
+   "dur": 0.14
+  },
+  {
+   "palabra": "freeze",
+   "inicio": 10.461,
+   "dur": 0.38
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.841,
+   "dur": 0.28
+  },
+  {
+   "palabra": "make",
+   "inicio": 11.121,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 11.361,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 12.249,
+   "dur": 0.34
+  }
+ ]
+}
