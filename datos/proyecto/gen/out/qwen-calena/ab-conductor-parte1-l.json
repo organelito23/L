@@ -1,0 +1,482 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Pedí un carro de aplicación a las dos de la mañana, para volver a mi casa. El conductor no habló en todo el camino. Pero en la aplicación decía que el carro iba vacío... sin pasajero. Le pregunté si íbamos bien, y me dijo: ya casi llegamos a su casa. Pero yo nunca le di mi dirección. En el espejo vi que tenía los ojos cerrados... y el carro seguía andando solo. ¿Me bajo en el semáforo, o le pregunto cómo sabe dónde vivo? Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Pedí",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.28,
+   "dur": 0.1
+  },
+  {
+   "palabra": "carro",
+   "inicio": 0.38,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.62,
+   "dur": 0.16
+  },
+  {
+   "palabra": "aplicación",
+   "inicio": 0.78,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.32,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 1.46,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dos",
+   "inicio": 1.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.74,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.88,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mañana,",
+   "inicio": 1.96,
+   "dur": 0.36
+  },
+  {
+   "palabra": "para",
+   "inicio": 2.56,
+   "dur": 0.2
+  },
+  {
+   "palabra": "volver",
+   "inicio": 2.76,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.98,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mi",
+   "inicio": 3.14,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 3.24,
+   "dur": 0.22
+  },
+  {
+   "palabra": "El",
+   "inicio": 4.121,
+   "dur": 0.14
+  },
+  {
+   "palabra": "conductor",
+   "inicio": 4.261,
+   "dur": 0.4
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.661,
+   "dur": 0.28
+  },
+  {
+   "palabra": "habló",
+   "inicio": 4.941,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.221,
+   "dur": 0.14
+  },
+  {
+   "palabra": "todo",
+   "inicio": 5.361,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.541,
+   "dur": 0.18
+  },
+  {
+   "palabra": "camino.",
+   "inicio": 5.721,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 6.651,
+   "dur": 0.09
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.841,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.021,
+   "dur": 0.06
+  },
+  {
+   "palabra": "aplicación",
+   "inicio": 7.058,
+   "dur": 0.331
+  },
+  {
+   "palabra": "decía",
+   "inicio": 7.426,
+   "dur": 0.331
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.794,
+   "dur": 0.331
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.162,
+   "dur": 0.331
+  },
+  {
+   "palabra": "carro",
+   "inicio": 8.53,
+   "dur": 0.331
+  },
+  {
+   "palabra": "iba",
+   "inicio": 8.898,
+   "dur": 0.331
+  },
+  {
+   "palabra": "vacío...",
+   "inicio": 9.266,
+   "dur": 0.331
+  },
+  {
+   "palabra": "sin",
+   "inicio": 9.634,
+   "dur": 0.331
+  },
+  {
+   "palabra": "pasajero.",
+   "inicio": 10.002,
+   "dur": 0.331
+  },
+  {
+   "palabra": "Le",
+   "inicio": 11.151,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pregunté",
+   "inicio": 11.291,
+   "dur": 0.5
+  },
+  {
+   "palabra": "si",
+   "inicio": 11.791,
+   "dur": 0.1
+  },
+  {
+   "palabra": "íbamos",
+   "inicio": 11.891,
+   "dur": 0.4
+  },
+  {
+   "palabra": "bien,",
+   "inicio": 12.291,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.931,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me",
+   "inicio": 13.171,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 13.291,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ya",
+   "inicio": 14.171,
+   "dur": 0.2
+  },
+  {
+   "palabra": "casi",
+   "inicio": 14.371,
+   "dur": 0.3
+  },
+  {
+   "palabra": "llegamos",
+   "inicio": 14.671,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.071,
+   "dur": 0.14
+  },
+  {
+   "palabra": "su",
+   "inicio": 15.211,
+   "dur": 0.12
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 15.331,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 16.271,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yo",
+   "inicio": 16.431,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 16.591,
+   "dur": 0.22
+  },
+  {
+   "palabra": "le",
+   "inicio": 16.811,
+   "dur": 0.18
+  },
+  {
+   "palabra": "di",
+   "inicio": 16.991,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mi",
+   "inicio": 17.131,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dirección.",
+   "inicio": 17.231,
+   "dur": 0.44
+  },
+  {
+   "palabra": "En",
+   "inicio": 18.376,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.536,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espejo",
+   "inicio": 18.636,
+   "dur": 0.46
+  },
+  {
+   "palabra": "vi",
+   "inicio": 19.096,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.256,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 19.356,
+   "dur": 0.28
+  },
+  {
+   "palabra": "los",
+   "inicio": 19.636,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 19.816,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cerrados...",
+   "inicio": 20.036,
+   "dur": 0.94
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.976,
+   "dur": 0.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.496,
+   "dur": 0.14
+  },
+  {
+   "palabra": "carro",
+   "inicio": 21.636,
+   "dur": 0.26
+  },
+  {
+   "palabra": "seguía",
+   "inicio": 21.896,
+   "dur": 0.46
+  },
+  {
+   "palabra": "andando",
+   "inicio": 22.356,
+   "dur": 0.36
+  },
+  {
+   "palabra": "solo.",
+   "inicio": 22.716,
+   "dur": 0.22
+  },
+  {
+   "palabra": "¿Me",
+   "inicio": 23.595,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bajo",
+   "inicio": 23.755,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.015,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.175,
+   "dur": 0.12
+  },
+  {
+   "palabra": "semáforo,",
+   "inicio": 24.295,
+   "dur": 0.76
+  },
+  {
+   "palabra": "o",
+   "inicio": 25.115,
+   "dur": 0.08
+  },
+  {
+   "palabra": "le",
+   "inicio": 25.195,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pregunto",
+   "inicio": 25.275,
+   "dur": 0.42
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 25.695,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sabe",
+   "inicio": 25.955,
+   "dur": 0.3
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 26.255,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vivo?",
+   "inicio": 26.435,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 27.452,
+   "dur": 0.5
+  },
+  {
+   "palabra": "A",
+   "inicio": 27.952,
+   "dur": 0.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 28.512,
+   "dur": 0.18
+  },
+  {
+   "palabra": "B.",
+   "inicio": 28.692,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 29.578,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.738,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 29.898,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 30.238,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.558,
+   "dur": 0.16
+  },
+  {
+   "palabra": "parte",
+   "inicio": 30.718,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 30.958,
+   "dur": 0.26
+  }
+ ]
+}
