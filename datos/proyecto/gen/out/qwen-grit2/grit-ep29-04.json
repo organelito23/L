@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And next to you, me. A tardigrade. Half a millimeter long. Let's see who does better. First, the crew. Jim Lovell was the commander. Jack Swigert flew the main ship. And Fred Haise flew the lander, the little craft that was going to land on the Moon.",
+ "lineas": [
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.916
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 2.366,
+   "dur": 1.025
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 3.842,
+   "dur": 1.414
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 5.706,
+   "dur": 1.379
+  },
+  {
+   "texto": "First, the crew.",
+   "parrafo": 1,
+   "t0": 7.535,
+   "dur": 1.171
+  },
+  {
+   "texto": "Jim Lovell was the commander.",
+   "parrafo": 1,
+   "t0": 9.156,
+   "dur": 1.55
+  },
+  {
+   "texto": "Jack Swigert flew the main ship.",
+   "parrafo": 1,
+   "t0": 11.156,
+   "dur": 1.982
+  },
+  {
+   "texto": "And Fred Haise flew the lander, the little craft that was going to land on the Moon.",
+   "parrafo": 1,
+   "t0": 13.588,
+   "dur": 4.53
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.18,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.68,
+   "dur": 0.26
+  },
+  {
+   "palabra": "me.",
+   "inicio": 1.24,
+   "dur": 0.32
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.366,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.526,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Half",
+   "inicio": 3.842,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.102,
+   "dur": 0.16
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 4.262,
+   "dur": 0.3
+  },
+  {
+   "palabra": "long.",
+   "inicio": 4.562,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 5.706,
+   "dur": 0.32
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.026,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.186,
+   "dur": 0.16
+  },
+  {
+   "palabra": "does",
+   "inicio": 6.346,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 6.566,
+   "dur": 0.26
+  },
+  {
+   "palabra": "First,",
+   "inicio": 7.535,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.055,
+   "dur": 0.08
+  },
+  {
+   "palabra": "crew.",
+   "inicio": 8.135,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Jim",
+   "inicio": 9.156,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Lovell",
+   "inicio": 9.376,
+   "dur": 0.38
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.756,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.936,
+   "dur": 0.14
+  },
+  {
+   "palabra": "commander.",
+   "inicio": 10.076,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Jack",
+   "inicio": 11.156,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Swigert",
+   "inicio": 11.376,
+   "dur": 0.52
+  },
+  {
+   "palabra": "flew",
+   "inicio": 11.896,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.216,
+   "dur": 0.2
+  },
+  {
+   "palabra": "main",
+   "inicio": 12.416,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ship.",
+   "inicio": 12.656,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 13.588,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Fred",
+   "inicio": 13.748,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Haise",
+   "inicio": 14.048,
+   "dur": 0.44
+  },
+  {
+   "palabra": "flew",
+   "inicio": 14.488,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.808,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lander,",
+   "inicio": 15.028,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.768,
+   "dur": 0.12
+  },
+  {
+   "palabra": "little",
+   "inicio": 15.888,
+   "dur": 0.22
+  },
+  {
+   "palabra": "craft",
+   "inicio": 16.108,
+   "dur": 0.4
+  },
+  {
+   "palabra": "that",
+   "inicio": 16.508,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 16.648,
+   "dur": 0.12
+  },
+  {
+   "palabra": "going",
+   "inicio": 16.768,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.988,
+   "dur": 0.2
+  },
+  {
+   "palabra": "land",
+   "inicio": 17.188,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 17.388,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.548,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Moon.",
+   "inicio": 17.648,
+   "dur": 0.22
+  }
+ ]
+}
