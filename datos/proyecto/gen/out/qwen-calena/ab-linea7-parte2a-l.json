@@ -1,0 +1,497 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Me bajé. La puerta se cerró detrás de mí, y el bus se fue sin luces. La calle era igualita a la mía... pero todo estaba al revés, como en un espejo. Caminé hasta mi casa. La puerta estaba abierta. Adentro, en el comedor, estaba mi familia comiendo. Les hablé, y nadie me oyó. En la mesa había un puesto más. Con mi foto, y una vela. Detrás de mí se oyó un bus frenando. Era la línea siete. Se abrió la puerta, y el conductor sin cara me dijo: ya se acabó tu paradero.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Me",
+   "inicio": 1.281,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bajé.",
+   "inicio": 1.461,
+   "dur": 0.32
+  },
+  {
+   "palabra": "La",
+   "inicio": 2.27,
+   "dur": 0.14
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 2.41,
+   "dur": 0.22
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.63,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cerró",
+   "inicio": 2.93,
+   "dur": 0.4
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 3.33,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.69,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mí,",
+   "inicio": 3.79,
+   "dur": 0.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.33,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.61,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bus",
+   "inicio": 4.73,
+   "dur": 0.22
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.95,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fue",
+   "inicio": 5.07,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sin",
+   "inicio": 5.27,
+   "dur": 0.18
+  },
+  {
+   "palabra": "luces.",
+   "inicio": 5.45,
+   "dur": 0.34
+  },
+  {
+   "palabra": "La",
+   "inicio": 6.518,
+   "dur": 0.16
+  },
+  {
+   "palabra": "calle",
+   "inicio": 6.678,
+   "dur": 0.28
+  },
+  {
+   "palabra": "era",
+   "inicio": 6.958,
+   "dur": 0.22
+  },
+  {
+   "palabra": "igualita",
+   "inicio": 7.178,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.578,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.658,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mía...",
+   "inicio": 7.698,
+   "dur": 0.82
+  },
+  {
+   "palabra": "pero",
+   "inicio": 8.518,
+   "dur": 0.38
+  },
+  {
+   "palabra": "todo",
+   "inicio": 8.898,
+   "dur": 0.28
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 9.178,
+   "dur": 0.3
+  },
+  {
+   "palabra": "al",
+   "inicio": 9.478,
+   "dur": 0.18
+  },
+  {
+   "palabra": "revés,",
+   "inicio": 9.658,
+   "dur": 0.42
+  },
+  {
+   "palabra": "como",
+   "inicio": 10.378,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.738,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 10.898,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espejo.",
+   "inicio": 10.998,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Caminé",
+   "inicio": 12.027,
+   "dur": 0.48
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 12.507,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mi",
+   "inicio": 12.687,
+   "dur": 0.16
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 12.847,
+   "dur": 0.26
+  },
+  {
+   "palabra": "La",
+   "inicio": 13.736,
+   "dur": 0.16
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 13.896,
+   "dur": 0.26
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 14.156,
+   "dur": 0.34
+  },
+  {
+   "palabra": "abierta.",
+   "inicio": 14.496,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Adentro,",
+   "inicio": 15.623,
+   "dur": 0.64
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.643,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.763,
+   "dur": 0.1
+  },
+  {
+   "palabra": "comedor,",
+   "inicio": 16.863,
+   "dur": 0.5
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 17.683,
+   "dur": 0.32
+  },
+  {
+   "palabra": "mi",
+   "inicio": 18.003,
+   "dur": 0.24
+  },
+  {
+   "palabra": "familia",
+   "inicio": 18.243,
+   "dur": 0.42
+  },
+  {
+   "palabra": "comiendo.",
+   "inicio": 18.663,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Les",
+   "inicio": 19.763,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hablé,",
+   "inicio": 19.943,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.803,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 20.963,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me",
+   "inicio": 21.203,
+   "dur": 0.22
+  },
+  {
+   "palabra": "oyó.",
+   "inicio": 21.423,
+   "dur": 0.22
+  },
+  {
+   "palabra": "En",
+   "inicio": 22.26,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.42,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mesa",
+   "inicio": 22.52,
+   "dur": 0.26
+  },
+  {
+   "palabra": "había",
+   "inicio": 22.78,
+   "dur": 0.3
+  },
+  {
+   "palabra": "un",
+   "inicio": 23.08,
+   "dur": 0.16
+  },
+  {
+   "palabra": "puesto",
+   "inicio": 23.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "más.",
+   "inicio": 23.48,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Con",
+   "inicio": 24.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mi",
+   "inicio": 24.54,
+   "dur": 0.14
+  },
+  {
+   "palabra": "foto,",
+   "inicio": 24.68,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.22,
+   "dur": 0.36
+  },
+  {
+   "palabra": "una",
+   "inicio": 25.58,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vela.",
+   "inicio": 25.72,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Detrás",
+   "inicio": 26.567,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.027,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mí",
+   "inicio": 27.147,
+   "dur": 0.14
+  },
+  {
+   "palabra": "se",
+   "inicio": 27.287,
+   "dur": 0.22
+  },
+  {
+   "palabra": "oyó",
+   "inicio": 27.507,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 27.747,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bus",
+   "inicio": 27.887,
+   "dur": 0.16
+  },
+  {
+   "palabra": "frenando.",
+   "inicio": 28.047,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Era",
+   "inicio": 29.783,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.003,
+   "dur": 0.16
+  },
+  {
+   "palabra": "línea",
+   "inicio": 30.163,
+   "dur": 0.26
+  },
+  {
+   "palabra": "siete.",
+   "inicio": 30.423,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Se",
+   "inicio": 31.533,
+   "dur": 0.18
+  },
+  {
+   "palabra": "abrió",
+   "inicio": 31.713,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 31.953,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta,",
+   "inicio": 32.053,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.693,
+   "dur": 0.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 33.093,
+   "dur": 0.1
+  },
+  {
+   "palabra": "conductor",
+   "inicio": 33.193,
+   "dur": 0.42
+  },
+  {
+   "palabra": "sin",
+   "inicio": 33.613,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cara",
+   "inicio": 33.873,
+   "dur": 0.34
+  },
+  {
+   "palabra": "me",
+   "inicio": 34.213,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 34.393,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ya",
+   "inicio": 35.073,
+   "dur": 0.26
+  },
+  {
+   "palabra": "se",
+   "inicio": 35.333,
+   "dur": 0.12
+  },
+  {
+   "palabra": "acabó",
+   "inicio": 35.453,
+   "dur": 0.34
+  },
+  {
+   "palabra": "tu",
+   "inicio": 35.793,
+   "dur": 0.08
+  },
+  {
+   "palabra": "paradero.",
+   "inicio": 35.873,
+   "dur": 0.44
+  }
+ ]
+}
