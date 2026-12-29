@@ -1,0 +1,187 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The rope. The crevasse. The crawl. And the thirst. Here's the scoreboard. Green means you're fine. Yellow means you barely make it. Red means you don't.",
+ "lineas": [
+  {
+   "texto": "The rope.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.51
+  },
+  {
+   "texto": "The crevasse.",
+   "parrafo": 0,
+   "t0": 0.96,
+   "dur": 1.132
+  },
+  {
+   "texto": "The crawl.",
+   "parrafo": 0,
+   "t0": 2.542,
+   "dur": 0.798
+  },
+  {
+   "texto": "And the thirst.",
+   "parrafo": 0,
+   "t0": 3.79,
+   "dur": 0.857
+  },
+  {
+   "texto": "Here's the scoreboard.",
+   "parrafo": 1,
+   "t0": 5.097,
+   "dur": 1.309
+  },
+  {
+   "texto": "Green means you're fine.",
+   "parrafo": 1,
+   "t0": 6.856,
+   "dur": 1.482
+  },
+  {
+   "texto": "Yellow means you barely make it.",
+   "parrafo": 1,
+   "t0": 8.788,
+   "dur": 2.201
+  },
+  {
+   "texto": "Red means you don't.",
+   "parrafo": 1,
+   "t0": 11.438,
+   "dur": 1.788
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rope.",
+   "inicio": 0.12,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 0.96,
+   "dur": 0.12
+  },
+  {
+   "palabra": "crevasse.",
+   "inicio": 1.08,
+   "dur": 0.88
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.542,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crawl.",
+   "inicio": 2.682,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 3.79,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.97,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thirst.",
+   "inicio": 4.07,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Here's",
+   "inicio": 5.097,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.497,
+   "dur": 0.1
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 5.597,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Green",
+   "inicio": 6.856,
+   "dur": 0.3
+  },
+  {
+   "palabra": "means",
+   "inicio": 7.156,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you're",
+   "inicio": 7.476,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 7.736,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Yellow",
+   "inicio": 8.788,
+   "dur": 0.3
+  },
+  {
+   "palabra": "means",
+   "inicio": 9.088,
+   "dur": 0.38
+  },
+  {
+   "palabra": "you",
+   "inicio": 9.468,
+   "dur": 0.24
+  },
+  {
+   "palabra": "barely",
+   "inicio": 9.708,
+   "dur": 0.48
+  },
+  {
+   "palabra": "make",
+   "inicio": 10.188,
+   "dur": 0.42
+  },
+  {
+   "palabra": "it.",
+   "inicio": 10.608,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Red",
+   "inicio": 11.958,
+   "dur": 0.22
+  },
+  {
+   "palabra": "means",
+   "inicio": 12.178,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 12.498,
+   "dur": 0.18
+  },
+  {
+   "palabra": "don't.",
+   "inicio": 12.678,
+   "dur": 0.52
+  }
+ ]
+}
