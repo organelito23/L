@@ -1,0 +1,136 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Things look so bad that a local cabinetmaker measures him for a coffin. But the doctor drains the infection, and Phineas pulls through.",
+ "lineas": [
+  {
+   "texto": "Things look so bad that a local cabinetmaker measures him for a coffin.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.814
+  },
+  {
+   "texto": "But the doctor drains the infection, and Phineas pulls through.",
+   "parrafo": 0,
+   "t0": 4.264,
+   "dur": 3.57
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Things",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "look",
+   "inicio": 0.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "so",
+   "inicio": 0.42,
+   "dur": 0.32
+  },
+  {
+   "palabra": "bad",
+   "inicio": 0.74,
+   "dur": 0.38
+  },
+  {
+   "palabra": "that",
+   "inicio": 1.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.32,
+   "dur": 0.1
+  },
+  {
+   "palabra": "local",
+   "inicio": 1.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cabinetmaker",
+   "inicio": 1.64,
+   "dur": 0.74
+  },
+  {
+   "palabra": "measures",
+   "inicio": 2.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him",
+   "inicio": 2.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.96,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.14,
+   "dur": 0.1
+  },
+  {
+   "palabra": "coffin.",
+   "inicio": 3.24,
+   "dur": 0.32
+  },
+  {
+   "palabra": "But",
+   "inicio": 4.297,
+   "dur": 0.292
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.621,
+   "dur": 0.292
+  },
+  {
+   "palabra": "doctor",
+   "inicio": 4.946,
+   "dur": 0.292
+  },
+  {
+   "palabra": "drains",
+   "inicio": 5.27,
+   "dur": 0.292
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.595,
+   "dur": 0.292
+  },
+  {
+   "palabra": "infection,",
+   "inicio": 5.919,
+   "dur": 0.292
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.244,
+   "dur": 0.292
+  },
+  {
+   "palabra": "Phineas",
+   "inicio": 6.568,
+   "dur": 0.292
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 6.893,
+   "dur": 0.292
+  },
+  {
+   "palabra": "through.",
+   "inicio": 7.217,
+   "dur": 0.292
+  }
+ ]
+}
