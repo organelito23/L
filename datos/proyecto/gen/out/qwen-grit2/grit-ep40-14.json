@@ -1,0 +1,151 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "During the day, there's no shade anywhere. The sun burns his skin, and his arms and legs get covered in cuts from hanging onto the tree.",
+ "lineas": [
+  {
+   "texto": "During the day, there's no shade anywhere.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.165
+  },
+  {
+   "texto": "The sun burns his skin, and his arms and legs get covered in cuts from hanging onto the tree.",
+   "parrafo": 0,
+   "t0": 2.615,
+   "dur": 5.12
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "During",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "day,",
+   "inicio": 0.42,
+   "dur": 0.24
+  },
+  {
+   "palabra": "there's",
+   "inicio": 0.78,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "shade",
+   "inicio": 1.16,
+   "dur": 0.34
+  },
+  {
+   "palabra": "anywhere.",
+   "inicio": 1.5,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.615,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sun",
+   "inicio": 2.735,
+   "dur": 0.32
+  },
+  {
+   "palabra": "burns",
+   "inicio": 3.055,
+   "dur": 0.42
+  },
+  {
+   "palabra": "his",
+   "inicio": 3.475,
+   "dur": 0.2
+  },
+  {
+   "palabra": "skin,",
+   "inicio": 3.675,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.235,
+   "dur": 0.06
+  },
+  {
+   "palabra": "his",
+   "inicio": 4.295,
+   "dur": 0.14
+  },
+  {
+   "palabra": "arms",
+   "inicio": 4.435,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.775,
+   "dur": 0.18
+  },
+  {
+   "palabra": "legs",
+   "inicio": 4.955,
+   "dur": 0.24
+  },
+  {
+   "palabra": "get",
+   "inicio": 5.195,
+   "dur": 0.22
+  },
+  {
+   "palabra": "covered",
+   "inicio": 5.415,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 5.775,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuts",
+   "inicio": 5.955,
+   "dur": 0.28
+  },
+  {
+   "palabra": "from",
+   "inicio": 6.235,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hanging",
+   "inicio": 6.475,
+   "dur": 0.3
+  },
+  {
+   "palabra": "onto",
+   "inicio": 6.775,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.055,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tree.",
+   "inicio": 7.255,
+   "dur": 0.26
+  }
+ ]
+}
