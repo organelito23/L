@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the thirst is yellow. Two days without water is miserable, but most people can last a few days. For me? Awake, I need water around me. Without it, I'd have to dry out into a little ball to make it. Yellow. Stage five. The wait.",
+ "lineas": [
+  {
+   "texto": "For you, the thirst is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.721
+  },
+  {
+   "texto": "Two days without water is miserable, but most people can last a few days.",
+   "parrafo": 0,
+   "t0": 2.171,
+   "dur": 4.3
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 6.921,
+   "dur": 0.562
+  },
+  {
+   "texto": "Awake, I need water around me.",
+   "parrafo": 0,
+   "t0": 7.983,
+   "dur": 2.185
+  },
+  {
+   "texto": "Without it, I'd have to dry out into a little ball to make it.",
+   "parrafo": 0,
+   "t0": 10.618,
+   "dur": 3.32
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 14.388,
+   "dur": 0.642
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 15.48,
+   "dur": 0.866
+  },
+  {
+   "texto": "The wait.",
+   "parrafo": 1,
+   "t0": 16.796,
+   "dur": 0.571
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.46,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thirst",
+   "inicio": 0.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.82,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.04,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Two",
+   "inicio": 2.171,
+   "dur": 0.2
+  },
+  {
+   "palabra": "days",
+   "inicio": 2.371,
+   "dur": 0.28
+  },
+  {
+   "palabra": "without",
+   "inicio": 2.651,
+   "dur": 0.28
+  },
+  {
+   "palabra": "water",
+   "inicio": 2.931,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.291,
+   "dur": 0.22
+  },
+  {
+   "palabra": "miserable,",
+   "inicio": 3.511,
+   "dur": 0.44
+  },
+  {
+   "palabra": "but",
+   "inicio": 4.371,
+   "dur": 0.12
+  },
+  {
+   "palabra": "most",
+   "inicio": 4.491,
+   "dur": 0.28
+  },
+  {
+   "palabra": "people",
+   "inicio": 4.771,
+   "dur": 0.28
+  },
+  {
+   "palabra": "can",
+   "inicio": 5.051,
+   "dur": 0.22
+  },
+  {
+   "palabra": "last",
+   "inicio": 5.271,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.531,
+   "dur": 0.16
+  },
+  {
+   "palabra": "few",
+   "inicio": 5.691,
+   "dur": 0.16
+  },
+  {
+   "palabra": "days.",
+   "inicio": 5.851,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 6.922,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 7.082,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Awake,",
+   "inicio": 7.983,
+   "dur": 0.42
+  },
+  {
+   "palabra": "I",
+   "inicio": 8.683,
+   "dur": 0.12
+  },
+  {
+   "palabra": "need",
+   "inicio": 8.803,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water",
+   "inicio": 8.963,
+   "dur": 0.38
+  },
+  {
+   "palabra": "around",
+   "inicio": 9.343,
+   "dur": 0.4
+  },
+  {
+   "palabra": "me.",
+   "inicio": 9.743,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Without",
+   "inicio": 10.618,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it,",
+   "inicio": 10.898,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 11.298,
+   "dur": 0.18
+  },
+  {
+   "palabra": "have",
+   "inicio": 11.478,
+   "dur": 0.14
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.618,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dry",
+   "inicio": 11.758,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out",
+   "inicio": 12.038,
+   "dur": 0.22
+  },
+  {
+   "palabra": "into",
+   "inicio": 12.258,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.498,
+   "dur": 0.2
+  },
+  {
+   "palabra": "little",
+   "inicio": 12.698,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ball",
+   "inicio": 12.838,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.238,
+   "dur": 0.24
+  },
+  {
+   "palabra": "make",
+   "inicio": 13.478,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 13.718,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 14.388,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 15.48,
+   "dur": 0.3
+  },
+  {
+   "palabra": "five.",
+   "inicio": 15.78,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.796,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 16.936,
+   "dur": 0.18
+  }
+ ]
+}
