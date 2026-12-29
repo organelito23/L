@@ -1,0 +1,260 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "September, seventeen oh four. A sailor named Alexander Selkirk is sure his ship is about to sink. So he asks to be left on an island. The captain says yes. The ship sails away without him. And nobody comes back for four years.",
+ "lineas": [
+  {
+   "texto": "September, seventeen oh four.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.924
+  },
+  {
+   "texto": "A sailor named Alexander Selkirk is sure his ship is about to sink.",
+   "parrafo": 0,
+   "t0": 2.374,
+   "dur": 4.135
+  },
+  {
+   "texto": "So he asks to be left on an island.",
+   "parrafo": 0,
+   "t0": 6.959,
+   "dur": 2.199
+  },
+  {
+   "texto": "The captain says yes.",
+   "parrafo": 0,
+   "t0": 9.608,
+   "dur": 1.413
+  },
+  {
+   "texto": "The ship sails away without him.",
+   "parrafo": 0,
+   "t0": 11.471,
+   "dur": 2.061
+  },
+  {
+   "texto": "And nobody comes back for four years.",
+   "parrafo": 0,
+   "t0": 13.982,
+   "dur": 2.498
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "September,",
+   "inicio": 0.0,
+   "dur": 0.46
+  },
+  {
+   "palabra": "seventeen",
+   "inicio": 0.72,
+   "dur": 0.24
+  },
+  {
+   "palabra": "oh",
+   "inicio": 0.96,
+   "dur": 0.38
+  },
+  {
+   "palabra": "four.",
+   "inicio": 1.34,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.374,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sailor",
+   "inicio": 2.514,
+   "dur": 0.44
+  },
+  {
+   "palabra": "named",
+   "inicio": 2.954,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Alexander",
+   "inicio": 3.174,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Selkirk",
+   "inicio": 3.754,
+   "dur": 0.72
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.474,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sure",
+   "inicio": 4.734,
+   "dur": 0.26
+  },
+  {
+   "palabra": "his",
+   "inicio": 4.994,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ship",
+   "inicio": 5.194,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.434,
+   "dur": 0.18
+  },
+  {
+   "palabra": "about",
+   "inicio": 5.614,
+   "dur": 0.16
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.774,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sink.",
+   "inicio": 5.974,
+   "dur": 0.24
+  },
+  {
+   "palabra": "So",
+   "inicio": 6.959,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 7.179,
+   "dur": 0.16
+  },
+  {
+   "palabra": "asks",
+   "inicio": 7.339,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.639,
+   "dur": 0.24
+  },
+  {
+   "palabra": "be",
+   "inicio": 7.879,
+   "dur": 0.1
+  },
+  {
+   "palabra": "left",
+   "inicio": 7.979,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.179,
+   "dur": 0.24
+  },
+  {
+   "palabra": "an",
+   "inicio": 8.419,
+   "dur": 0.16
+  },
+  {
+   "palabra": "island.",
+   "inicio": 8.579,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.608,
+   "dur": 0.1
+  },
+  {
+   "palabra": "captain",
+   "inicio": 9.708,
+   "dur": 0.34
+  },
+  {
+   "palabra": "says",
+   "inicio": 10.048,
+   "dur": 0.36
+  },
+  {
+   "palabra": "yes.",
+   "inicio": 10.408,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.471,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 11.571,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sails",
+   "inicio": 11.811,
+   "dur": 0.54
+  },
+  {
+   "palabra": "away",
+   "inicio": 12.351,
+   "dur": 0.3
+  },
+  {
+   "palabra": "without",
+   "inicio": 12.651,
+   "dur": 0.3
+  },
+  {
+   "palabra": "him.",
+   "inicio": 12.951,
+   "dur": 0.36
+  },
+  {
+   "palabra": "And",
+   "inicio": 13.982,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 14.162,
+   "dur": 0.34
+  },
+  {
+   "palabra": "comes",
+   "inicio": 14.502,
+   "dur": 0.3
+  },
+  {
+   "palabra": "back",
+   "inicio": 14.802,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 15.082,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 15.302,
+   "dur": 0.38
+  },
+  {
+   "palabra": "years.",
+   "inicio": 15.682,
+   "dur": 0.36
+  }
+ ]
+}
