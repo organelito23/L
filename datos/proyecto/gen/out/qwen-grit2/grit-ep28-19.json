@@ -1,0 +1,380 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the mountains are yellow. You're exhausted, starving and frostbitten. But you can still walk. For me? I can't walk across a mountain. I'm half a millimeter. It would take me years. Red. I'm nearly indestructible. Not completely. Let's look at the scoreboard. The ice. The crush. The boats. The open sea. The mountains.",
+ "lineas": [
+  {
+   "texto": "For you, the mountains are yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.808
+  },
+  {
+   "texto": "You're exhausted, starving and frostbitten.",
+   "parrafo": 0,
+   "t0": 2.258,
+   "dur": 2.57
+  },
+  {
+   "texto": "But you can still walk.",
+   "parrafo": 0,
+   "t0": 5.278,
+   "dur": 1.53
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 7.258,
+   "dur": 0.562
+  },
+  {
+   "texto": "I can't walk across a mountain.",
+   "parrafo": 0,
+   "t0": 8.32,
+   "dur": 1.793
+  },
+  {
+   "texto": "I'm half a millimeter.",
+   "parrafo": 0,
+   "t0": 10.563,
+   "dur": 1.473
+  },
+  {
+   "texto": "It would take me years.",
+   "parrafo": 0,
+   "t0": 12.486,
+   "dur": 1.633
+  },
+  {
+   "texto": "Red.",
+   "parrafo": 0,
+   "t0": 14.568,
+   "dur": 0.521
+  },
+  {
+   "texto": "I'm nearly indestructible.",
+   "parrafo": 0,
+   "t0": 15.54,
+   "dur": 1.938
+  },
+  {
+   "texto": "Not completely.",
+   "parrafo": 0,
+   "t0": 17.928,
+   "dur": 1.119
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 19.496,
+   "dur": 1.45
+  },
+  {
+   "texto": "The ice.",
+   "parrafo": 1,
+   "t0": 21.396,
+   "dur": 0.758
+  },
+  {
+   "texto": "The crush.",
+   "parrafo": 1,
+   "t0": 22.604,
+   "dur": 0.829
+  },
+  {
+   "texto": "The boats.",
+   "parrafo": 1,
+   "t0": 23.883,
+   "dur": 0.756
+  },
+  {
+   "texto": "The open sea.",
+   "parrafo": 1,
+   "t0": 25.089,
+   "dur": 1.341
+  },
+  {
+   "texto": "The mountains.",
+   "parrafo": 1,
+   "t0": 26.881,
+   "dur": 0.93
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.6,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mountains",
+   "inicio": 0.68,
+   "dur": 0.38
+  },
+  {
+   "palabra": "are",
+   "inicio": 1.06,
+   "dur": 0.24
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.3,
+   "dur": 0.28
+  },
+  {
+   "palabra": "You're",
+   "inicio": 2.258,
+   "dur": 0.24
+  },
+  {
+   "palabra": "exhausted,",
+   "inicio": 2.498,
+   "dur": 0.58
+  },
+  {
+   "palabra": "starving",
+   "inicio": 3.318,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.758,
+   "dur": 0.18
+  },
+  {
+   "palabra": "frostbitten.",
+   "inicio": 3.938,
+   "dur": 0.64
+  },
+  {
+   "palabra": "But",
+   "inicio": 5.278,
+   "dur": 0.06
+  },
+  {
+   "palabra": "you",
+   "inicio": 5.278,
+   "dur": 0.36
+  },
+  {
+   "palabra": "can",
+   "inicio": 5.667,
+   "dur": 0.263
+  },
+  {
+   "palabra": "still",
+   "inicio": 5.959,
+   "dur": 0.263
+  },
+  {
+   "palabra": "walk.",
+   "inicio": 6.252,
+   "dur": 0.263
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.258,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 7.418,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 8.32,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can't",
+   "inicio": 8.46,
+   "dur": 0.36
+  },
+  {
+   "palabra": "walk",
+   "inicio": 8.82,
+   "dur": 0.18
+  },
+  {
+   "palabra": "across",
+   "inicio": 9.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mountain.",
+   "inicio": 9.54,
+   "dur": 0.22
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 10.563,
+   "dur": 0.24
+  },
+  {
+   "palabra": "half",
+   "inicio": 10.803,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.083,
+   "dur": 0.14
+  },
+  {
+   "palabra": "millimeter.",
+   "inicio": 11.223,
+   "dur": 0.28
+  },
+  {
+   "palabra": "It",
+   "inicio": 12.486,
+   "dur": 0.14
+  },
+  {
+   "palabra": "would",
+   "inicio": 12.626,
+   "dur": 0.12
+  },
+  {
+   "palabra": "take",
+   "inicio": 12.746,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me",
+   "inicio": 12.966,
+   "dur": 0.22
+  },
+  {
+   "palabra": "years.",
+   "inicio": 13.186,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Red.",
+   "inicio": 14.568,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 15.54,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 15.8,
+   "dur": 0.34
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 16.14,
+   "dur": 1.12
+  },
+  {
+   "palabra": "Not",
+   "inicio": 17.928,
+   "dur": 0.28
+  },
+  {
+   "palabra": "completely.",
+   "inicio": 18.208,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 19.496,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 19.776,
+   "dur": 0.12
+  },
+  {
+   "palabra": "at",
+   "inicio": 19.896,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.016,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 20.096,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 21.396,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ice.",
+   "inicio": 21.536,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 22.604,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crush.",
+   "inicio": 22.744,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 23.883,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boats.",
+   "inicio": 24.003,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 25.089,
+   "dur": 0.14
+  },
+  {
+   "palabra": "open",
+   "inicio": 25.229,
+   "dur": 0.42
+  },
+  {
+   "palabra": "sea.",
+   "inicio": 25.649,
+   "dur": 0.46
+  },
+  {
+   "palabra": "The",
+   "inicio": 26.881,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mountains.",
+   "inicio": 27.021,
+   "dur": 0.34
+  }
+ ]
+}
