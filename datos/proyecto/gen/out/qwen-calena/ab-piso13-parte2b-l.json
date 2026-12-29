@@ -1,0 +1,447 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Espiché el botón de cerrar, una y otra vez. La puerta se cerró justo cuando el de la pijama llegó. Y el ascensor bajó. Doce, once, diez... y en el uno se abrió. Salí corriendo hasta la portería. El portero me miró raro y me dijo: ¿otra vez usted? Hace un minuto subió. Miré las cámaras de seguridad. En la pantalla, en el pasillo de mi piso, yo estaba entrando a mi apartamento. Y antes de cerrar la puerta, se volteó a mirar la cámara.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.3,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.42,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Espiché",
+   "inicio": 1.147,
+   "dur": 0.5
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.647,
+   "dur": 0.08
+  },
+  {
+   "palabra": "botón",
+   "inicio": 1.727,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.047,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cerrar,",
+   "inicio": 2.147,
+   "dur": 0.42
+  },
+  {
+   "palabra": "una",
+   "inicio": 2.807,
+   "dur": 0.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.007,
+   "dur": 0.16
+  },
+  {
+   "palabra": "otra",
+   "inicio": 3.167,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vez.",
+   "inicio": 3.327,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 4.151,
+   "dur": 0.14
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 4.291,
+   "dur": 0.22
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.511,
+   "dur": 0.32
+  },
+  {
+   "palabra": "cerró",
+   "inicio": 4.831,
+   "dur": 0.32
+  },
+  {
+   "palabra": "justo",
+   "inicio": 5.151,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 5.391,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.691,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.851,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.931,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pijama",
+   "inicio": 6.031,
+   "dur": 0.4
+  },
+  {
+   "palabra": "llegó.",
+   "inicio": 6.431,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 7.319,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.479,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ascensor",
+   "inicio": 7.639,
+   "dur": 0.42
+  },
+  {
+   "palabra": "bajó.",
+   "inicio": 8.059,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Doce,",
+   "inicio": 9.024,
+   "dur": 0.44
+  },
+  {
+   "palabra": "once,",
+   "inicio": 9.624,
+   "dur": 0.24
+  },
+  {
+   "palabra": "diez...",
+   "inicio": 10.144,
+   "dur": 1.02
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.164,
+   "dur": 0.06
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.204,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.304,
+   "dur": 0.1
+  },
+  {
+   "palabra": "uno",
+   "inicio": 11.404,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.584,
+   "dur": 0.18
+  },
+  {
+   "palabra": "abrió.",
+   "inicio": 11.764,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Salí",
+   "inicio": 12.663,
+   "dur": 0.36
+  },
+  {
+   "palabra": "corriendo",
+   "inicio": 13.023,
+   "dur": 0.44
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 13.463,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.703,
+   "dur": 0.14
+  },
+  {
+   "palabra": "portería.",
+   "inicio": 13.843,
+   "dur": 0.5
+  },
+  {
+   "palabra": "El",
+   "inicio": 14.874,
+   "dur": 0.12
+  },
+  {
+   "palabra": "portero",
+   "inicio": 14.994,
+   "dur": 0.44
+  },
+  {
+   "palabra": "me",
+   "inicio": 15.434,
+   "dur": 0.1
+  },
+  {
+   "palabra": "miró",
+   "inicio": 15.534,
+   "dur": 0.3
+  },
+  {
+   "palabra": "raro",
+   "inicio": 15.834,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.174,
+   "dur": 0.12
+  },
+  {
+   "palabra": "me",
+   "inicio": 16.294,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 16.394,
+   "dur": 0.22
+  },
+  {
+   "palabra": "¿otra",
+   "inicio": 16.614,
+   "dur": 0.92
+  },
+  {
+   "palabra": "vez",
+   "inicio": 17.534,
+   "dur": 0.12
+  },
+  {
+   "palabra": "usted?",
+   "inicio": 17.654,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Hace",
+   "inicio": 18.563,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.803,
+   "dur": 0.12
+  },
+  {
+   "palabra": "minuto",
+   "inicio": 18.923,
+   "dur": 0.36
+  },
+  {
+   "palabra": "subió.",
+   "inicio": 19.283,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Miré",
+   "inicio": 20.287,
+   "dur": 0.3
+  },
+  {
+   "palabra": "las",
+   "inicio": 20.587,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cámaras",
+   "inicio": 20.747,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.187,
+   "dur": 0.08
+  },
+  {
+   "palabra": "seguridad.",
+   "inicio": 21.267,
+   "dur": 0.24
+  },
+  {
+   "palabra": "En",
+   "inicio": 22.385,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.385,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pantalla,",
+   "inicio": 22.385,
+   "dur": 0.06
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.385,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.525,
+   "dur": 0.96
+  },
+  {
+   "palabra": "pasillo",
+   "inicio": 23.485,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.965,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mi",
+   "inicio": 24.085,
+   "dur": 0.14
+  },
+  {
+   "palabra": "piso,",
+   "inicio": 24.225,
+   "dur": 0.42
+  },
+  {
+   "palabra": "yo",
+   "inicio": 24.845,
+   "dur": 0.44
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 25.285,
+   "dur": 0.24
+  },
+  {
+   "palabra": "entrando",
+   "inicio": 25.525,
+   "dur": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.005,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 26.105,
+   "dur": 0.1
+  },
+  {
+   "palabra": "apartamento.",
+   "inicio": 26.205,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Y",
+   "inicio": 27.325,
+   "dur": 0.18
+  },
+  {
+   "palabra": "antes",
+   "inicio": 27.505,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.745,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cerrar",
+   "inicio": 27.885,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.265,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta,",
+   "inicio": 28.365,
+   "dur": 0.34
+  },
+  {
+   "palabra": "se",
+   "inicio": 29.105,
+   "dur": 0.1
+  },
+  {
+   "palabra": "volteó",
+   "inicio": 29.205,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.605,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mirar",
+   "inicio": 29.685,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.985,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cámara.",
+   "inicio": 30.065,
+   "dur": 0.26
+  }
+ ]
+}
