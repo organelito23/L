@@ -1,0 +1,197 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "But Anna gets lucky. A row of metal lockers falls onto a bench, and makes a tiny pocket of air. It's about sixty centimeters high, and just long enough for her to lie down.",
+ "lineas": [
+  {
+   "texto": "But Anna gets lucky.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.779
+  },
+  {
+   "texto": "A row of metal lockers falls onto a bench, and makes a tiny pocket of air.",
+   "parrafo": 0,
+   "t0": 2.229,
+   "dur": 4.448
+  },
+  {
+   "texto": "It's about sixty centimeters high, and just long enough for her to lie down.",
+   "parrafo": 0,
+   "t0": 7.127,
+   "dur": 4.081
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "But",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Anna",
+   "inicio": 0.18,
+   "dur": 0.42
+  },
+  {
+   "palabra": "gets",
+   "inicio": 0.6,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lucky.",
+   "inicio": 0.98,
+   "dur": 0.36
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.229,
+   "dur": 0.14
+  },
+  {
+   "palabra": "row",
+   "inicio": 2.369,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.609,
+   "dur": 0.16
+  },
+  {
+   "palabra": "metal",
+   "inicio": 2.769,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lockers",
+   "inicio": 3.009,
+   "dur": 0.5
+  },
+  {
+   "palabra": "falls",
+   "inicio": 3.509,
+   "dur": 0.22
+  },
+  {
+   "palabra": "onto",
+   "inicio": 3.729,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.049,
+   "dur": 0.2
+  },
+  {
+   "palabra": "bench,",
+   "inicio": 4.249,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.789,
+   "dur": 0.22
+  },
+  {
+   "palabra": "makes",
+   "inicio": 5.009,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.189,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 5.349,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pocket",
+   "inicio": 5.649,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.009,
+   "dur": 0.18
+  },
+  {
+   "palabra": "air.",
+   "inicio": 6.189,
+   "dur": 0.28
+  },
+  {
+   "palabra": "It's",
+   "inicio": 7.127,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 7.347,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 7.507,
+   "dur": 0.42
+  },
+  {
+   "palabra": "centimeters",
+   "inicio": 7.927,
+   "dur": 0.36
+  },
+  {
+   "palabra": "high,",
+   "inicio": 8.287,
+   "dur": 0.52
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.147,
+   "dur": 0.16
+  },
+  {
+   "palabra": "just",
+   "inicio": 9.307,
+   "dur": 0.28
+  },
+  {
+   "palabra": "long",
+   "inicio": 9.587,
+   "dur": 0.3
+  },
+  {
+   "palabra": "enough",
+   "inicio": 9.887,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 10.127,
+   "dur": 0.2
+  },
+  {
+   "palabra": "her",
+   "inicio": 10.327,
+   "dur": 0.14
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.467,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lie",
+   "inicio": 10.567,
+   "dur": 0.18
+  },
+  {
+   "palabra": "down.",
+   "inicio": 10.747,
+   "dur": 0.24
+  }
+ ]
+}
