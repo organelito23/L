@@ -1,0 +1,198 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The hunger. Mawson and Mertz now have food for about one week, and they're around four hundred and eighty kilometers from base. So they make a terrible choice. They start eating their dogs.",
+ "lineas": [
+  {
+   "texto": "The hunger.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.694
+  },
+  {
+   "texto": "Mawson and Mertz now have food for about one week, and they're around four hundred and eighty kilometers from base.",
+   "parrafo": 0,
+   "t0": 1.144,
+   "dur": 5.67
+  },
+  {
+   "texto": "So they make a terrible choice.",
+   "parrafo": 0,
+   "t0": 7.264,
+   "dur": 1.895
+  },
+  {
+   "texto": "They start eating their dogs.",
+   "parrafo": 0,
+   "t0": 9.608,
+   "dur": 1.624
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hunger.",
+   "inicio": 0.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Mawson",
+   "inicio": 1.144,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.624,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Mertz",
+   "inicio": 1.744,
+   "dur": 0.36
+  },
+  {
+   "palabra": "now",
+   "inicio": 2.104,
+   "dur": 0.12
+  },
+  {
+   "palabra": "have",
+   "inicio": 2.224,
+   "dur": 0.22
+  },
+  {
+   "palabra": "food",
+   "inicio": 2.444,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.704,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.904,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 3.124,
+   "dur": 0.3
+  },
+  {
+   "palabra": "week,",
+   "inicio": 3.424,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.784,
+   "dur": 0.08
+  },
+  {
+   "palabra": "they're",
+   "inicio": 3.864,
+   "dur": 0.18
+  },
+  {
+   "palabra": "around",
+   "inicio": 4.044,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 4.264,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 4.564,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.824,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 5.024,
+   "dur": 0.16
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 5.184,
+   "dur": 0.38
+  },
+  {
+   "palabra": "from",
+   "inicio": 5.564,
+   "dur": 0.46
+  },
+  {
+   "palabra": "base.",
+   "inicio": 6.024,
+   "dur": 0.28
+  },
+  {
+   "palabra": "So",
+   "inicio": 7.264,
+   "dur": 0.2
+  },
+  {
+   "palabra": "they",
+   "inicio": 7.464,
+   "dur": 0.14
+  },
+  {
+   "palabra": "make",
+   "inicio": 7.604,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.804,
+   "dur": 0.12
+  },
+  {
+   "palabra": "terrible",
+   "inicio": 7.924,
+   "dur": 0.46
+  },
+  {
+   "palabra": "choice.",
+   "inicio": 8.384,
+   "dur": 0.44
+  },
+  {
+   "palabra": "They",
+   "inicio": 9.608,
+   "dur": 0.14
+  },
+  {
+   "palabra": "start",
+   "inicio": 9.748,
+   "dur": 0.3
+  },
+  {
+   "palabra": "eating",
+   "inicio": 10.048,
+   "dur": 0.26
+  },
+  {
+   "palabra": "their",
+   "inicio": 10.308,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dogs.",
+   "inicio": 10.548,
+   "dur": 0.3
+  }
+ ]
+}
