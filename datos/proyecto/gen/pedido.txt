@@ -1,1 +1,1 @@
-qwen-calena: leyenda-el-tunjo-g, leyenda-la-mancarita-g, leyenda-el-riviel-g, ab-gps-parte1, ab-gps-parte2a, ab-gps-parte2b, ab-mi-numero-parte1, ab-mi-numero-parte2a, ab-mi-numero-parte2b
+qwen-calena: leyenda-el-tunjo-l, leyenda-la-mancarita-l, leyenda-el-riviel-l, ab-gps-parte1-l, ab-gps-parte2a-l, ab-gps-parte2b-l, ab-mi-numero-parte1-l, ab-mi-numero-parte2a-l, ab-mi-numero-parte2b-l
