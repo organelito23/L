@@ -1,0 +1,299 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Let's look at the scoreboard. The storm. The avalanche. The trap. The wait. The rescue. For you, three yellows and two reds. For me, four greens and a yellow. And Anna Conrad? She went back to the mountains, and spent decades working at a ski resort.",
+ "lineas": [
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.367
+  },
+  {
+   "texto": "The storm.",
+   "parrafo": 0,
+   "t0": 1.817,
+   "dur": 0.923
+  },
+  {
+   "texto": "The avalanche.",
+   "parrafo": 0,
+   "t0": 3.191,
+   "dur": 1.211
+  },
+  {
+   "texto": "The trap.",
+   "parrafo": 0,
+   "t0": 4.851,
+   "dur": 0.66
+  },
+  {
+   "texto": "The wait.",
+   "parrafo": 0,
+   "t0": 5.962,
+   "dur": 0.543
+  },
+  {
+   "texto": "The rescue.",
+   "parrafo": 0,
+   "t0": 6.954,
+   "dur": 0.909
+  },
+  {
+   "texto": "For you, three yellows and two reds.",
+   "parrafo": 0,
+   "t0": 8.313,
+   "dur": 2.607
+  },
+  {
+   "texto": "For me, four greens and a yellow.",
+   "parrafo": 0,
+   "t0": 11.37,
+   "dur": 2.371
+  },
+  {
+   "texto": "And Anna Conrad?",
+   "parrafo": 0,
+   "t0": 14.191,
+   "dur": 1.506
+  },
+  {
+   "texto": "She went back to the mountains, and spent decades working at a ski resort.",
+   "parrafo": 0,
+   "t0": 16.196,
+   "dur": 3.725
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Let's",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "look",
+   "inicio": 0.3,
+   "dur": 0.16
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.46,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.58,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 0.66,
+   "dur": 0.46
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.817,
+   "dur": 0.14
+  },
+  {
+   "palabra": "storm.",
+   "inicio": 1.957,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.191,
+   "dur": 0.12
+  },
+  {
+   "palabra": "avalanche.",
+   "inicio": 3.311,
+   "dur": 0.94
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.851,
+   "dur": 0.14
+  },
+  {
+   "palabra": "trap.",
+   "inicio": 4.991,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.962,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 6.082,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.954,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 7.074,
+   "dur": 0.42
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.313,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.493,
+   "dur": 0.28
+  },
+  {
+   "palabra": "three",
+   "inicio": 9.173,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 9.433,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.993,
+   "dur": 0.1
+  },
+  {
+   "palabra": "two",
+   "inicio": 10.093,
+   "dur": 0.24
+  },
+  {
+   "palabra": "reds.",
+   "inicio": 10.333,
+   "dur": 0.5
+  },
+  {
+   "palabra": "For",
+   "inicio": 11.37,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me,",
+   "inicio": 11.57,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 12.19,
+   "dur": 0.3
+  },
+  {
+   "palabra": "greens",
+   "inicio": 12.49,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.85,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.05,
+   "dur": 0.1
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 13.15,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 14.191,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Anna",
+   "inicio": 14.591,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Conrad?",
+   "inicio": 14.891,
+   "dur": 0.56
+  },
+  {
+   "palabra": "She",
+   "inicio": 16.196,
+   "dur": 0.22
+  },
+  {
+   "palabra": "went",
+   "inicio": 16.416,
+   "dur": 0.22
+  },
+  {
+   "palabra": "back",
+   "inicio": 16.636,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.876,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.036,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mountains,",
+   "inicio": 17.136,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 17.736,
+   "dur": 0.06
+  },
+  {
+   "palabra": "spent",
+   "inicio": 17.796,
+   "dur": 0.2
+  },
+  {
+   "palabra": "decades",
+   "inicio": 17.996,
+   "dur": 0.48
+  },
+  {
+   "palabra": "working",
+   "inicio": 18.476,
+   "dur": 0.4
+  },
+  {
+   "palabra": "at",
+   "inicio": 18.876,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.096,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ski",
+   "inicio": 19.196,
+   "dur": 0.18
+  },
+  {
+   "palabra": "resort.",
+   "inicio": 19.376,
+   "dur": 0.28
+  }
+ ]
+}
