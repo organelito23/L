@@ -1,0 +1,274 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "March, nineteen eighty-two. A ski resort near Lake Tahoe. A wall of snow slams into a building with a young woman inside. For five days, she lies in the dark, under the snow, in a space barely bigger than she is. And then she hears a dog.",
+ "lineas": [
+  {
+   "texto": "March, nineteen eighty-two.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.74
+  },
+  {
+   "texto": "A ski resort near Lake Tahoe.",
+   "parrafo": 0,
+   "t0": 2.19,
+   "dur": 1.956
+  },
+  {
+   "texto": "A wall of snow slams into a building with a young woman inside.",
+   "parrafo": 0,
+   "t0": 4.595,
+   "dur": 3.57
+  },
+  {
+   "texto": "For five days, she lies in the dark, under the snow, in a space barely bigger than she is.",
+   "parrafo": 0,
+   "t0": 8.615,
+   "dur": 5.567
+  },
+  {
+   "texto": "And then she hears a dog.",
+   "parrafo": 0,
+   "t0": 14.633,
+   "dur": 1.397
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "March,",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "eighty-two.",
+   "inicio": 0.752,
+   "dur": 0.468
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.19,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ski",
+   "inicio": 2.33,
+   "dur": 0.26
+  },
+  {
+   "palabra": "resort",
+   "inicio": 2.59,
+   "dur": 0.34
+  },
+  {
+   "palabra": "near",
+   "inicio": 2.93,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Lake",
+   "inicio": 3.19,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Tahoe.",
+   "inicio": 3.45,
+   "dur": 0.56
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.595,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wall",
+   "inicio": 4.735,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.015,
+   "dur": 0.16
+  },
+  {
+   "palabra": "snow",
+   "inicio": 5.176,
+   "dur": 0.3
+  },
+  {
+   "palabra": "slams",
+   "inicio": 5.475,
+   "dur": 0.52
+  },
+  {
+   "palabra": "into",
+   "inicio": 5.996,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.195,
+   "dur": 0.14
+  },
+  {
+   "palabra": "building",
+   "inicio": 6.336,
+   "dur": 0.26
+  },
+  {
+   "palabra": "with",
+   "inicio": 6.595,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.816,
+   "dur": 0.12
+  },
+  {
+   "palabra": "young",
+   "inicio": 6.935,
+   "dur": 0.2
+  },
+  {
+   "palabra": "woman",
+   "inicio": 7.135,
+   "dur": 0.24
+  },
+  {
+   "palabra": "inside.",
+   "inicio": 7.375,
+   "dur": 0.42
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.615,
+   "dur": 0.18
+  },
+  {
+   "palabra": "five",
+   "inicio": 8.795,
+   "dur": 0.4
+  },
+  {
+   "palabra": "days,",
+   "inicio": 9.196,
+   "dur": 0.38
+  },
+  {
+   "palabra": "she",
+   "inicio": 9.756,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lies",
+   "inicio": 9.856,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.156,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.375,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dark,",
+   "inicio": 10.475,
+   "dur": 0.32
+  },
+  {
+   "palabra": "under",
+   "inicio": 10.975,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.235,
+   "dur": 0.2
+  },
+  {
+   "palabra": "snow,",
+   "inicio": 11.436,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.955,
+   "dur": 0.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.035,
+   "dur": 0.1
+  },
+  {
+   "palabra": "space",
+   "inicio": 12.135,
+   "dur": 0.22
+  },
+  {
+   "palabra": "barely",
+   "inicio": 12.356,
+   "dur": 0.48
+  },
+  {
+   "palabra": "bigger",
+   "inicio": 12.836,
+   "dur": 0.34
+  },
+  {
+   "palabra": "than",
+   "inicio": 13.176,
+   "dur": 0.26
+  },
+  {
+   "palabra": "she",
+   "inicio": 13.436,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is.",
+   "inicio": 13.676,
+   "dur": 0.3
+  },
+  {
+   "palabra": "And",
+   "inicio": 14.633,
+   "dur": 0.18
+  },
+  {
+   "palabra": "then",
+   "inicio": 14.813,
+   "dur": 0.2
+  },
+  {
+   "palabra": "she",
+   "inicio": 15.013,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hears",
+   "inicio": 15.233,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.453,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dog.",
+   "inicio": 15.613,
+   "dur": 0.2
+  }
+ ]
+}
