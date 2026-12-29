@@ -1,0 +1,332 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if an iron bar went through your head? Phineas Gage really went through it. So we know what it does to a human body. We'll go step by step. The blast.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.553
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.003,
+   "dur": 0.54
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 1.992,
+   "dur": 4.896
+  },
+  {
+   "texto": "Today's question: what would happen if an iron bar went through your head?",
+   "parrafo": 0,
+   "t0": 7.338,
+   "dur": 4.076
+  },
+  {
+   "texto": "Phineas Gage really went through it.",
+   "parrafo": 0,
+   "t0": 11.914,
+   "dur": 2.086
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 14.45,
+   "dur": 2.197
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 17.097,
+   "dur": 1.569
+  },
+  {
+   "texto": "The blast.",
+   "parrafo": 0,
+   "t0": 19.117,
+   "dur": 0.853
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.003,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.243,
+   "dur": 0.24
+  },
+  {
+   "palabra": "On",
+   "inicio": 1.992,
+   "dur": 0.2
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.192,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 2.432,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.112,
+   "dur": 0.12
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.232,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.412,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.532,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 3.692,
+   "dur": 0.64
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 4.332,
+   "dur": 0.78
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.412,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.592,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 5.892,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.052,
+   "dur": 0.16
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.212,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.372,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.512,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 7.338,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 7.738,
+   "dur": 0.34
+  },
+  {
+   "palabra": "what",
+   "inicio": 8.458,
+   "dur": 0.28
+  },
+  {
+   "palabra": "would",
+   "inicio": 8.738,
+   "dur": 0.16
+  },
+  {
+   "palabra": "happen",
+   "inicio": 8.898,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.218,
+   "dur": 0.3
+  },
+  {
+   "palabra": "an",
+   "inicio": 9.518,
+   "dur": 0.14
+  },
+  {
+   "palabra": "iron",
+   "inicio": 9.658,
+   "dur": 0.32
+  },
+  {
+   "palabra": "bar",
+   "inicio": 9.978,
+   "dur": 0.28
+  },
+  {
+   "palabra": "went",
+   "inicio": 10.258,
+   "dur": 0.28
+  },
+  {
+   "palabra": "through",
+   "inicio": 10.538,
+   "dur": 0.2
+  },
+  {
+   "palabra": "your",
+   "inicio": 10.738,
+   "dur": 0.18
+  },
+  {
+   "palabra": "head?",
+   "inicio": 10.918,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Phineas",
+   "inicio": 11.914,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Gage",
+   "inicio": 12.414,
+   "dur": 0.36
+  },
+  {
+   "palabra": "really",
+   "inicio": 12.774,
+   "dur": 0.26
+  },
+  {
+   "palabra": "went",
+   "inicio": 13.034,
+   "dur": 0.26
+  },
+  {
+   "palabra": "through",
+   "inicio": 13.294,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 13.534,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So",
+   "inicio": 14.45,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 14.67,
+   "dur": 0.16
+  },
+  {
+   "palabra": "know",
+   "inicio": 14.83,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 14.99,
+   "dur": 0.14
+  },
+  {
+   "palabra": "it",
+   "inicio": 15.13,
+   "dur": 0.08
+  },
+  {
+   "palabra": "does",
+   "inicio": 15.21,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.43,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.61,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 15.73,
+   "dur": 0.2
+  },
+  {
+   "palabra": "body.",
+   "inicio": 15.93,
+   "dur": 0.38
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 17.097,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 17.277,
+   "dur": 0.14
+  },
+  {
+   "palabra": "step",
+   "inicio": 17.417,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 17.737,
+   "dur": 0.24
+  },
+  {
+   "palabra": "step.",
+   "inicio": 17.977,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 19.117,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blast.",
+   "inicio": 19.257,
+   "dur": 0.34
+  }
+ ]
+}
