@@ -1,0 +1,151 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "All around him is water, but he can't drink any of it. Sea water is so salty that it makes your body lose even more water.",
+ "lineas": [
+  {
+   "texto": "All around him is water, but he can't drink any of it.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.046
+  },
+  {
+   "texto": "Sea water is so salty that it makes your body lose even more water.",
+   "parrafo": 0,
+   "t0": 3.496,
+   "dur": 3.86
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "All",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "around",
+   "inicio": 0.22,
+   "dur": 0.32
+  },
+  {
+   "palabra": "him",
+   "inicio": 0.54,
+   "dur": 0.18
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.72,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water,",
+   "inicio": 0.88,
+   "dur": 0.32
+  },
+  {
+   "palabra": "but",
+   "inicio": 1.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "he",
+   "inicio": 1.54,
+   "dur": 0.18
+  },
+  {
+   "palabra": "can't",
+   "inicio": 1.72,
+   "dur": 0.36
+  },
+  {
+   "palabra": "drink",
+   "inicio": 2.08,
+   "dur": 0.26
+  },
+  {
+   "palabra": "any",
+   "inicio": 2.34,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.58,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it.",
+   "inicio": 2.8,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Sea",
+   "inicio": 3.496,
+   "dur": 0.26
+  },
+  {
+   "palabra": "water",
+   "inicio": 3.756,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.976,
+   "dur": 0.24
+  },
+  {
+   "palabra": "so",
+   "inicio": 4.216,
+   "dur": 0.18
+  },
+  {
+   "palabra": "salty",
+   "inicio": 4.396,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 4.676,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.896,
+   "dur": 0.1
+  },
+  {
+   "palabra": "makes",
+   "inicio": 4.996,
+   "dur": 0.18
+  },
+  {
+   "palabra": "your",
+   "inicio": 5.176,
+   "dur": 0.18
+  },
+  {
+   "palabra": "body",
+   "inicio": 5.356,
+   "dur": 0.3
+  },
+  {
+   "palabra": "lose",
+   "inicio": 5.656,
+   "dur": 0.32
+  },
+  {
+   "palabra": "even",
+   "inicio": 5.976,
+   "dur": 0.36
+  },
+  {
+   "palabra": "more",
+   "inicio": 6.336,
+   "dur": 0.36
+  },
+  {
+   "palabra": "water.",
+   "inicio": 6.696,
+   "dur": 0.38
+  }
+ ]
+}
