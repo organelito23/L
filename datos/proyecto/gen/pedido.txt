@@ -1,4 +1,1 @@
-qwen-calena: leyenda-la-luz-mala-l
-qwen-calena: ab-finca-parte1-l
-qwen-calena: ab-finca-parte2a-l
-qwen-calena: ab-finca-parte2b-l
+qwen-calena: leyenda-juan-machete-l
