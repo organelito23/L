@@ -1,0 +1,917 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si de noche, en el monte, oís un silbido que parece de pájaro... no le contestés. Es el Pombero, el duende más famoso del Paraguay. También lo cuentan en el norte de Argentina y en el sur de Brasil. Es bajito, peludo, con una fuerza que no es de su tamaño. Y dicen que tiene los pies al revés, para que nadie lo pueda rastrear. Se vuelve invisible, habla con los pájaros y puede imitar cualquier voz: un silbido, una risa... hasta el llanto de un niño. Cuida a los animales del monte. Si ponés trampas, te las rompe. Y si maltratás a los animales, te espanta el ganado. Por eso en el campo le dejan regalos: tabaco, caña y miel. Y si se los dejás, te cuida la casa y los sembrados. Pero si te olvidás de él... empieza a robarte cosas, a esconderte todo y a asustarte de noche. Su nombre en guaraní es Karai Pyhare: el señor de la noche. Así que si esta noche se te pierde algo en la casa... fijate si le dejaste su tabaco afuera.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 0.32,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.18,
+   "dur": 0.1
+  },
+  {
+   "palabra": "monte,",
+   "inicio": 1.28,
+   "dur": 0.3
+  },
+  {
+   "palabra": "oís",
+   "inicio": 2.02,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.26,
+   "dur": 0.12
+  },
+  {
+   "palabra": "silbido",
+   "inicio": 2.38,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "parece",
+   "inicio": 2.96,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.32,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pájaro...",
+   "inicio": 3.5,
+   "dur": 1.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.72,
+   "dur": 0.24
+  },
+  {
+   "palabra": "le",
+   "inicio": 4.96,
+   "dur": 0.12
+  },
+  {
+   "palabra": "contestés.",
+   "inicio": 5.08,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Es",
+   "inicio": 6.313,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.493,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Pombero,",
+   "inicio": 6.573,
+   "dur": 0.42
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.373,
+   "dur": 0.08
+  },
+  {
+   "palabra": "duende",
+   "inicio": 7.453,
+   "dur": 0.3
+  },
+  {
+   "palabra": "más",
+   "inicio": 7.753,
+   "dur": 0.26
+  },
+  {
+   "palabra": "famoso",
+   "inicio": 8.013,
+   "dur": 0.36
+  },
+  {
+   "palabra": "del",
+   "inicio": 8.373,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Paraguay.",
+   "inicio": 8.613,
+   "dur": 0.52
+  },
+  {
+   "palabra": "También",
+   "inicio": 9.68,
+   "dur": 0.32
+  },
+  {
+   "palabra": "lo",
+   "inicio": 10.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 10.2,
+   "dur": 0.46
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.66,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.78,
+   "dur": 0.12
+  },
+  {
+   "palabra": "norte",
+   "inicio": 10.9,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.18,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Argentina",
+   "inicio": 11.36,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.22,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sur",
+   "inicio": 12.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.68,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Brasil.",
+   "inicio": 12.84,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Es",
+   "inicio": 13.866,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bajito,",
+   "inicio": 14.006,
+   "dur": 0.44
+  },
+  {
+   "palabra": "peludo,",
+   "inicio": 14.646,
+   "dur": 0.38
+  },
+  {
+   "palabra": "con",
+   "inicio": 15.406,
+   "dur": 0.1
+  },
+  {
+   "palabra": "una",
+   "inicio": 15.506,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fuerza",
+   "inicio": 15.646,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 15.906,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 16.126,
+   "dur": 0.12
+  },
+  {
+   "palabra": "es",
+   "inicio": 16.246,
+   "dur": 0.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.326,
+   "dur": 0.1
+  },
+  {
+   "palabra": "su",
+   "inicio": 16.426,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tamaño.",
+   "inicio": 16.526,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 17.511,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 17.651,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.891,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 18.051,
+   "dur": 0.22
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.271,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pies",
+   "inicio": 18.431,
+   "dur": 0.22
+  },
+  {
+   "palabra": "al",
+   "inicio": 18.651,
+   "dur": 0.18
+  },
+  {
+   "palabra": "revés,",
+   "inicio": 18.831,
+   "dur": 0.42
+  },
+  {
+   "palabra": "para",
+   "inicio": 19.531,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.811,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 19.971,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lo",
+   "inicio": 20.231,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pueda",
+   "inicio": 20.451,
+   "dur": 0.26
+  },
+  {
+   "palabra": "rastrear.",
+   "inicio": 20.711,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Se",
+   "inicio": 21.846,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 22.066,
+   "dur": 0.34
+  },
+  {
+   "palabra": "invisible,",
+   "inicio": 22.406,
+   "dur": 0.44
+  },
+  {
+   "palabra": "habla",
+   "inicio": 23.326,
+   "dur": 0.3
+  },
+  {
+   "palabra": "con",
+   "inicio": 23.626,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 23.826,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pájaros",
+   "inicio": 23.966,
+   "dur": 0.58
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.546,
+   "dur": 0.14
+  },
+  {
+   "palabra": "puede",
+   "inicio": 24.686,
+   "dur": 0.28
+  },
+  {
+   "palabra": "imitar",
+   "inicio": 24.966,
+   "dur": 0.4
+  },
+  {
+   "palabra": "cualquier",
+   "inicio": 25.366,
+   "dur": 0.2
+  },
+  {
+   "palabra": "voz:",
+   "inicio": 25.566,
+   "dur": 0.46
+  },
+  {
+   "palabra": "un",
+   "inicio": 26.566,
+   "dur": 0.18
+  },
+  {
+   "palabra": "silbido,",
+   "inicio": 26.746,
+   "dur": 0.52
+  },
+  {
+   "palabra": "una",
+   "inicio": 27.446,
+   "dur": 0.12
+  },
+  {
+   "palabra": "risa...",
+   "inicio": 27.566,
+   "dur": 0.8
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 28.366,
+   "dur": 0.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.686,
+   "dur": 0.14
+  },
+  {
+   "palabra": "llanto",
+   "inicio": 28.826,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.086,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 29.246,
+   "dur": 0.1
+  },
+  {
+   "palabra": "niño.",
+   "inicio": 29.346,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Cuida",
+   "inicio": 30.193,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.533,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 30.653,
+   "dur": 0.08
+  },
+  {
+   "palabra": "animales",
+   "inicio": 30.733,
+   "dur": 0.4
+  },
+  {
+   "palabra": "del",
+   "inicio": 31.133,
+   "dur": 0.24
+  },
+  {
+   "palabra": "monte.",
+   "inicio": 31.373,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Si",
+   "inicio": 33.217,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ponés",
+   "inicio": 33.557,
+   "dur": 0.38
+  },
+  {
+   "palabra": "trampas,",
+   "inicio": 33.937,
+   "dur": 0.54
+  },
+  {
+   "palabra": "te",
+   "inicio": 34.617,
+   "dur": 0.22
+  },
+  {
+   "palabra": "las",
+   "inicio": 34.837,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rompe.",
+   "inicio": 35.037,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Y",
+   "inicio": 35.957,
+   "dur": 0.14
+  },
+  {
+   "palabra": "si",
+   "inicio": 36.097,
+   "dur": 0.1
+  },
+  {
+   "palabra": "maltratás",
+   "inicio": 36.197,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 36.737,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 36.817,
+   "dur": 0.08
+  },
+  {
+   "palabra": "animales,",
+   "inicio": 36.897,
+   "dur": 0.46
+  },
+  {
+   "palabra": "te",
+   "inicio": 37.557,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espanta",
+   "inicio": 37.657,
+   "dur": 0.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 38.057,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ganado.",
+   "inicio": 38.157,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Por",
+   "inicio": 39.123,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eso",
+   "inicio": 39.283,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 39.483,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 39.623,
+   "dur": 0.1
+  },
+  {
+   "palabra": "campo",
+   "inicio": 39.723,
+   "dur": 0.3
+  },
+  {
+   "palabra": "le",
+   "inicio": 40.023,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dejan",
+   "inicio": 40.243,
+   "dur": 0.3
+  },
+  {
+   "palabra": "regalos:",
+   "inicio": 40.543,
+   "dur": 0.64
+  },
+  {
+   "palabra": "tabaco,",
+   "inicio": 41.703,
+   "dur": 0.48
+  },
+  {
+   "palabra": "caña",
+   "inicio": 42.423,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 42.863,
+   "dur": 0.16
+  },
+  {
+   "palabra": "miel.",
+   "inicio": 43.023,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 43.941,
+   "dur": 0.14
+  },
+  {
+   "palabra": "si",
+   "inicio": 44.081,
+   "dur": 0.12
+  },
+  {
+   "palabra": "se",
+   "inicio": 44.201,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 44.341,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dejás,",
+   "inicio": 44.461,
+   "dur": 0.46
+  },
+  {
+   "palabra": "te",
+   "inicio": 45.281,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cuida",
+   "inicio": 45.501,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 45.801,
+   "dur": 0.08
+  },
+  {
+   "palabra": "casa",
+   "inicio": 45.881,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 46.201,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 46.381,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sembrados.",
+   "inicio": 46.501,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 47.679,
+   "dur": 0.28
+  },
+  {
+   "palabra": "si",
+   "inicio": 47.99,
+   "dur": 0.28
+  },
+  {
+   "palabra": "te",
+   "inicio": 48.3,
+   "dur": 0.28
+  },
+  {
+   "palabra": "olvidás",
+   "inicio": 48.611,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 48.922,
+   "dur": 0.28
+  },
+  {
+   "palabra": "él...",
+   "inicio": 49.232,
+   "dur": 0.28
+  },
+  {
+   "palabra": "empieza",
+   "inicio": 49.543,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 49.853,
+   "dur": 0.28
+  },
+  {
+   "palabra": "robarte",
+   "inicio": 50.164,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cosas,",
+   "inicio": 50.474,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 50.785,
+   "dur": 0.28
+  },
+  {
+   "palabra": "esconderte",
+   "inicio": 51.095,
+   "dur": 0.28
+  },
+  {
+   "palabra": "todo",
+   "inicio": 51.406,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 51.717,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 52.027,
+   "dur": 0.28
+  },
+  {
+   "palabra": "asustarte",
+   "inicio": 52.338,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 52.648,
+   "dur": 0.28
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 52.959,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Su",
+   "inicio": 53.999,
+   "dur": 0.48
+  },
+  {
+   "palabra": "nombre",
+   "inicio": 54.479,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 54.759,
+   "dur": 0.12
+  },
+  {
+   "palabra": "guaraní",
+   "inicio": 54.879,
+   "dur": 0.46
+  },
+  {
+   "palabra": "es",
+   "inicio": 55.339,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Karai",
+   "inicio": 55.619,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Pyhare:",
+   "inicio": 56.059,
+   "dur": 0.5
+  },
+  {
+   "palabra": "el",
+   "inicio": 57.199,
+   "dur": 0.1
+  },
+  {
+   "palabra": "señor",
+   "inicio": 57.299,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 57.579,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 57.779,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 57.899,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Así",
+   "inicio": 59.804,
+   "dur": 0.23
+  },
+  {
+   "palabra": "que",
+   "inicio": 60.059,
+   "dur": 0.23
+  },
+  {
+   "palabra": "si",
+   "inicio": 60.314,
+   "dur": 0.23
+  },
+  {
+   "palabra": "esta",
+   "inicio": 60.57,
+   "dur": 0.23
+  },
+  {
+   "palabra": "noche",
+   "inicio": 60.825,
+   "dur": 0.23
+  },
+  {
+   "palabra": "se",
+   "inicio": 61.08,
+   "dur": 0.23
+  },
+  {
+   "palabra": "te",
+   "inicio": 61.336,
+   "dur": 0.23
+  },
+  {
+   "palabra": "pierde",
+   "inicio": 61.591,
+   "dur": 0.23
+  },
+  {
+   "palabra": "algo",
+   "inicio": 61.846,
+   "dur": 0.23
+  },
+  {
+   "palabra": "en",
+   "inicio": 62.101,
+   "dur": 0.23
+  },
+  {
+   "palabra": "la",
+   "inicio": 62.357,
+   "dur": 0.23
+  },
+  {
+   "palabra": "casa...",
+   "inicio": 62.612,
+   "dur": 0.23
+  },
+  {
+   "palabra": "fijate",
+   "inicio": 62.867,
+   "dur": 0.23
+  },
+  {
+   "palabra": "si",
+   "inicio": 63.123,
+   "dur": 0.23
+  },
+  {
+   "palabra": "le",
+   "inicio": 63.378,
+   "dur": 0.23
+  },
+  {
+   "palabra": "dejaste",
+   "inicio": 63.633,
+   "dur": 0.23
+  },
+  {
+   "palabra": "su",
+   "inicio": 63.888,
+   "dur": 0.23
+  },
+  {
+   "palabra": "tabaco",
+   "inicio": 64.144,
+   "dur": 0.23
+  },
+  {
+   "palabra": "afuera.",
+   "inicio": 64.399,
+   "dur": 0.23
+  }
+ ]
+}
