@@ -1,0 +1,263 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "They even let the bad air build up longer than they should, to stretch the chemicals. It gives them pounding headaches, and makes them sleepy. For you, the air is red. If you panic and breathe fast, you run out long before anyone can reach you.",
+ "lineas": [
+  {
+   "texto": "They even let the bad air build up longer than they should, to stretch the chemicals.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.321
+  },
+  {
+   "texto": "It gives them pounding headaches, and makes them sleepy.",
+   "parrafo": 0,
+   "t0": 4.771,
+   "dur": 3.337
+  },
+  {
+   "texto": "For you, the air is red.",
+   "parrafo": 1,
+   "t0": 8.558,
+   "dur": 1.933
+  },
+  {
+   "texto": "If you panic and breathe fast, you run out long before anyone can reach you.",
+   "parrafo": 1,
+   "t0": 10.941,
+   "dur": 4.342
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "They",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "even",
+   "inicio": 0.16,
+   "dur": 0.38
+  },
+  {
+   "palabra": "let",
+   "inicio": 0.54,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.78,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bad",
+   "inicio": 0.9,
+   "dur": 0.26
+  },
+  {
+   "palabra": "air",
+   "inicio": 1.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "build",
+   "inicio": 1.36,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up",
+   "inicio": 1.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "longer",
+   "inicio": 1.84,
+   "dur": 0.28
+  },
+  {
+   "palabra": "than",
+   "inicio": 2.12,
+   "dur": 0.26
+  },
+  {
+   "palabra": "they",
+   "inicio": 2.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "should,",
+   "inicio": 2.56,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.96,
+   "dur": 0.1
+  },
+  {
+   "palabra": "stretch",
+   "inicio": 3.06,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.3,
+   "dur": 0.16
+  },
+  {
+   "palabra": "chemicals.",
+   "inicio": 3.46,
+   "dur": 0.38
+  },
+  {
+   "palabra": "It",
+   "inicio": 4.771,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gives",
+   "inicio": 4.911,
+   "dur": 0.24
+  },
+  {
+   "palabra": "them",
+   "inicio": 5.151,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pounding",
+   "inicio": 5.391,
+   "dur": 0.4
+  },
+  {
+   "palabra": "headaches,",
+   "inicio": 5.791,
+   "dur": 0.52
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.631,
+   "dur": 0.24
+  },
+  {
+   "palabra": "makes",
+   "inicio": 6.871,
+   "dur": 0.2
+  },
+  {
+   "palabra": "them",
+   "inicio": 7.071,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sleepy.",
+   "inicio": 7.271,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.558,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.758,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.318,
+   "dur": 0.1
+  },
+  {
+   "palabra": "air",
+   "inicio": 9.418,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.738,
+   "dur": 0.16
+  },
+  {
+   "palabra": "red.",
+   "inicio": 9.898,
+   "dur": 0.32
+  },
+  {
+   "palabra": "If",
+   "inicio": 10.941,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 11.121,
+   "dur": 0.12
+  },
+  {
+   "palabra": "panic",
+   "inicio": 11.241,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.601,
+   "dur": 0.26
+  },
+  {
+   "palabra": "breathe",
+   "inicio": 11.861,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fast,",
+   "inicio": 12.101,
+   "dur": 0.42
+  },
+  {
+   "palabra": "you",
+   "inicio": 12.801,
+   "dur": 0.1
+  },
+  {
+   "palabra": "run",
+   "inicio": 12.901,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out",
+   "inicio": 13.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "long",
+   "inicio": 13.321,
+   "dur": 0.24
+  },
+  {
+   "palabra": "before",
+   "inicio": 13.561,
+   "dur": 0.26
+  },
+  {
+   "palabra": "anyone",
+   "inicio": 13.821,
+   "dur": 0.44
+  },
+  {
+   "palabra": "can",
+   "inicio": 14.261,
+   "dur": 0.32
+  },
+  {
+   "palabra": "reach",
+   "inicio": 14.581,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you.",
+   "inicio": 14.801,
+   "dur": 0.28
+  }
+ ]
+}
