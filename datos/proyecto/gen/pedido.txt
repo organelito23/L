@@ -1,2 +1,1 @@
-qwen-grit2: grit-ep31-19
-# reintento 1020
+qwen-grit2: grit-ep31-19b
