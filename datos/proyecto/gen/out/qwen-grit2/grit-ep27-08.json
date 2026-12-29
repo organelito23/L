@@ -1,0 +1,300 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The iceberg. April, nineteen twelve. Violet is now a stewardess on the Titanic, on its very first trip. Late at night, on the fourteenth of April, the Titanic hits an iceberg. It scrapes along the side of the ship, under the water. One compartment after another starts to fill with water.",
+ "lineas": [
+  {
+   "texto": "The iceberg.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.964
+  },
+  {
+   "texto": "April, nineteen twelve.",
+   "parrafo": 0,
+   "t0": 1.414,
+   "dur": 1.535
+  },
+  {
+   "texto": "Violet is now a stewardess on the Titanic, on its very first trip.",
+   "parrafo": 0,
+   "t0": 3.399,
+   "dur": 3.537
+  },
+  {
+   "texto": "Late at night, on the fourteenth of April, the Titanic hits an iceberg.",
+   "parrafo": 0,
+   "t0": 7.386,
+   "dur": 4.221
+  },
+  {
+   "texto": "It scrapes along the side of the ship, under the water.",
+   "parrafo": 0,
+   "t0": 12.057,
+   "dur": 2.962
+  },
+  {
+   "texto": "One compartment after another starts to fill with water.",
+   "parrafo": 0,
+   "t0": 15.469,
+   "dur": 2.882
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "iceberg.",
+   "inicio": 0.12,
+   "dur": 0.4
+  },
+  {
+   "palabra": "April,",
+   "inicio": 1.414,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 1.954,
+   "dur": 0.24
+  },
+  {
+   "palabra": "twelve.",
+   "inicio": 2.194,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Violet",
+   "inicio": 3.399,
+   "dur": 0.48
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.879,
+   "dur": 0.1
+  },
+  {
+   "palabra": "now",
+   "inicio": 3.979,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.139,
+   "dur": 0.14
+  },
+  {
+   "palabra": "stewardess",
+   "inicio": 4.279,
+   "dur": 0.5
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.779,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.899,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Titanic,",
+   "inicio": 4.999,
+   "dur": 0.4
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.679,
+   "dur": 0.1
+  },
+  {
+   "palabra": "its",
+   "inicio": 5.779,
+   "dur": 0.16
+  },
+  {
+   "palabra": "very",
+   "inicio": 5.939,
+   "dur": 0.28
+  },
+  {
+   "palabra": "first",
+   "inicio": 6.219,
+   "dur": 0.26
+  },
+  {
+   "palabra": "trip.",
+   "inicio": 6.479,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Late",
+   "inicio": 7.386,
+   "dur": 0.18
+  },
+  {
+   "palabra": "at",
+   "inicio": 7.566,
+   "dur": 0.16
+  },
+  {
+   "palabra": "night,",
+   "inicio": 7.726,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.246,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.406,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fourteenth",
+   "inicio": 8.526,
+   "dur": 0.52
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.046,
+   "dur": 0.14
+  },
+  {
+   "palabra": "April,",
+   "inicio": 9.186,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.846,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Titanic",
+   "inicio": 9.906,
+   "dur": 0.44
+  },
+  {
+   "palabra": "hits",
+   "inicio": 10.346,
+   "dur": 0.4
+  },
+  {
+   "palabra": "an",
+   "inicio": 10.746,
+   "dur": 0.14
+  },
+  {
+   "palabra": "iceberg.",
+   "inicio": 10.886,
+   "dur": 0.3
+  },
+  {
+   "palabra": "It",
+   "inicio": 12.057,
+   "dur": 0.16
+  },
+  {
+   "palabra": "scrapes",
+   "inicio": 12.217,
+   "dur": 0.54
+  },
+  {
+   "palabra": "along",
+   "inicio": 12.757,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.977,
+   "dur": 0.22
+  },
+  {
+   "palabra": "side",
+   "inicio": 13.197,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.437,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.577,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship,",
+   "inicio": 13.677,
+   "dur": 0.24
+  },
+  {
+   "palabra": "under",
+   "inicio": 14.057,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.217,
+   "dur": 0.2
+  },
+  {
+   "palabra": "water.",
+   "inicio": 14.417,
+   "dur": 0.28
+  },
+  {
+   "palabra": "One",
+   "inicio": 15.469,
+   "dur": 0.26
+  },
+  {
+   "palabra": "compartment",
+   "inicio": 15.729,
+   "dur": 0.44
+  },
+  {
+   "palabra": "after",
+   "inicio": 16.169,
+   "dur": 0.34
+  },
+  {
+   "palabra": "another",
+   "inicio": 16.509,
+   "dur": 0.32
+  },
+  {
+   "palabra": "starts",
+   "inicio": 16.829,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.169,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fill",
+   "inicio": 17.429,
+   "dur": 0.16
+  },
+  {
+   "palabra": "with",
+   "inicio": 17.589,
+   "dur": 0.2
+  },
+  {
+   "palabra": "water.",
+   "inicio": 17.789,
+   "dur": 0.26
+  }
+ ]
+}
