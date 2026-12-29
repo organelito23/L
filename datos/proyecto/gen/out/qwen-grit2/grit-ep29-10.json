@@ -1,0 +1,266 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the cold is yellow. You'd shiver for days, but a few degrees above freezing won't kill you. Fred Haise did get sick, with a fever. For me? Tardigrades have been frozen for thirty years and woken up again. Green. Stage three.",
+ "lineas": [
+  {
+   "texto": "For you, the cold is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.057
+  },
+  {
+   "texto": "You'd shiver for days, but a few degrees above freezing won't kill you.",
+   "parrafo": 0,
+   "t0": 2.507,
+   "dur": 3.497
+  },
+  {
+   "texto": "Fred Haise did get sick, with a fever.",
+   "parrafo": 0,
+   "t0": 6.455,
+   "dur": 2.464
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 9.369,
+   "dur": 0.708
+  },
+  {
+   "texto": "Tardigrades have been frozen for thirty years and woken up again.",
+   "parrafo": 0,
+   "t0": 10.577,
+   "dur": 3.482
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 14.508,
+   "dur": 0.798
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 15.756,
+   "dur": 0.97
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.22,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.64,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cold",
+   "inicio": 0.76,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.04,
+   "dur": 0.24
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.28,
+   "dur": 0.36
+  },
+  {
+   "palabra": "You'd",
+   "inicio": 2.507,
+   "dur": 0.24
+  },
+  {
+   "palabra": "shiver",
+   "inicio": 2.747,
+   "dur": 0.32
+  },
+  {
+   "palabra": "for",
+   "inicio": 3.067,
+   "dur": 0.24
+  },
+  {
+   "palabra": "days,",
+   "inicio": 3.307,
+   "dur": 0.34
+  },
+  {
+   "palabra": "but",
+   "inicio": 3.847,
+   "dur": 0.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.927,
+   "dur": 0.12
+  },
+  {
+   "palabra": "few",
+   "inicio": 4.047,
+   "dur": 0.12
+  },
+  {
+   "palabra": "degrees",
+   "inicio": 4.167,
+   "dur": 0.24
+  },
+  {
+   "palabra": "above",
+   "inicio": 4.407,
+   "dur": 0.26
+  },
+  {
+   "palabra": "freezing",
+   "inicio": 4.667,
+   "dur": 0.4
+  },
+  {
+   "palabra": "won't",
+   "inicio": 5.067,
+   "dur": 0.36
+  },
+  {
+   "palabra": "kill",
+   "inicio": 5.427,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you.",
+   "inicio": 5.607,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Fred",
+   "inicio": 6.455,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Haise",
+   "inicio": 6.755,
+   "dur": 0.44
+  },
+  {
+   "palabra": "did",
+   "inicio": 7.195,
+   "dur": 0.28
+  },
+  {
+   "palabra": "get",
+   "inicio": 7.475,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sick,",
+   "inicio": 7.735,
+   "dur": 0.28
+  },
+  {
+   "palabra": "with",
+   "inicio": 8.175,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.275,
+   "dur": 0.08
+  },
+  {
+   "palabra": "fever.",
+   "inicio": 8.355,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.369,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 9.549,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Tardigrades",
+   "inicio": 10.577,
+   "dur": 0.64
+  },
+  {
+   "palabra": "have",
+   "inicio": 11.217,
+   "dur": 0.16
+  },
+  {
+   "palabra": "been",
+   "inicio": 11.377,
+   "dur": 0.12
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 11.497,
+   "dur": 0.32
+  },
+  {
+   "palabra": "for",
+   "inicio": 11.817,
+   "dur": 0.26
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 12.077,
+   "dur": 0.34
+  },
+  {
+   "palabra": "years",
+   "inicio": 12.417,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.797,
+   "dur": 0.2
+  },
+  {
+   "palabra": "woken",
+   "inicio": 12.997,
+   "dur": 0.36
+  },
+  {
+   "palabra": "up",
+   "inicio": 13.357,
+   "dur": 0.18
+  },
+  {
+   "palabra": "again.",
+   "inicio": 13.537,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 14.508,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 15.756,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 16.096,
+   "dur": 0.42
+  }
+ ]
+}
