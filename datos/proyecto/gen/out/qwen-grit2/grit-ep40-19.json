@@ -1,0 +1,226 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the rescue is yellow. A ship has to see one small head in a huge ocean. For me? Nobody would ever spot something half a millimeter long. Yellow. I'm nearly indestructible. Not completely.",
+ "lineas": [
+  {
+   "texto": "For you, the rescue is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.872
+  },
+  {
+   "texto": "A ship has to see one small head in a huge ocean.",
+   "parrafo": 0,
+   "t0": 2.322,
+   "dur": 3.069
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 5.841,
+   "dur": 0.562
+  },
+  {
+   "texto": "Nobody would ever spot something half a millimeter long.",
+   "parrafo": 0,
+   "t0": 6.903,
+   "dur": 3.223
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 10.576,
+   "dur": 0.642
+  },
+  {
+   "texto": "I'm nearly indestructible.",
+   "parrafo": 1,
+   "t0": 11.668,
+   "dur": 1.938
+  },
+  {
+   "texto": "Not completely.",
+   "parrafo": 1,
+   "t0": 14.056,
+   "dur": 1.119
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.5,
+   "dur": 0.08
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 0.58,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.94,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.322,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ship",
+   "inicio": 2.462,
+   "dur": 0.22
+  },
+  {
+   "palabra": "has",
+   "inicio": 2.682,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.882,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 3.062,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one",
+   "inicio": 3.262,
+   "dur": 0.32
+  },
+  {
+   "palabra": "small",
+   "inicio": 3.582,
+   "dur": 0.26
+  },
+  {
+   "palabra": "head",
+   "inicio": 3.842,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.162,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.302,
+   "dur": 0.12
+  },
+  {
+   "palabra": "huge",
+   "inicio": 4.422,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ocean.",
+   "inicio": 4.682,
+   "dur": 0.44
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.841,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 6.001,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 6.903,
+   "dur": 0.4
+  },
+  {
+   "palabra": "would",
+   "inicio": 7.303,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ever",
+   "inicio": 7.523,
+   "dur": 0.18
+  },
+  {
+   "palabra": "spot",
+   "inicio": 7.703,
+   "dur": 0.32
+  },
+  {
+   "palabra": "something",
+   "inicio": 8.023,
+   "dur": 0.36
+  },
+  {
+   "palabra": "half",
+   "inicio": 8.383,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.703,
+   "dur": 0.14
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 8.843,
+   "dur": 0.34
+  },
+  {
+   "palabra": "long.",
+   "inicio": 9.183,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 10.576,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 11.668,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 11.928,
+   "dur": 0.34
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 12.268,
+   "dur": 1.12
+  },
+  {
+   "palabra": "Not",
+   "inicio": 14.056,
+   "dur": 0.28
+  },
+  {
+   "palabra": "completely.",
+   "inicio": 14.336,
+   "dur": 0.42
+  }
+ ]
+}
