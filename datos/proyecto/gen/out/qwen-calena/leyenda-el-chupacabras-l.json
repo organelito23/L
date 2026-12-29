@@ -1,0 +1,767 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si un día amanecen las cabras del vecino con dos huequitos en el cuello... no fue un perro. Es el Chupacabras, la leyenda que nació en Puerto Rico en el noventa y cinco. Primero aparecieron unas ovejas muertas, con unos huequitos chiquitos, y la gente decía que no les quedaba ni una gota de sangre. El nombre se lo puso un humorista en la radio: chupa, de chupar... y cabras. Una señora de Canóvanas dijo que lo vio, y que tenía unas púas en la espalda. Después lo vieron en México, en Chile, en Argentina y hasta en Texas. Pero cuando atrapaban algo, resultaba ser un perro, o un coyote pelado por la sarna. Y los veterinarios nunca encontraron un animal sin sangre. Aunque en el campo todavía dicen que eso no lo hace un perro. Así que si mañana amanecen las cabras con dos huequitos... revisá bien al perro del vecino.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.18,
+   "dur": 0.16
+  },
+  {
+   "palabra": "día",
+   "inicio": 0.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "amanecen",
+   "inicio": 0.54,
+   "dur": 0.48
+  },
+  {
+   "palabra": "las",
+   "inicio": 1.02,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cabras",
+   "inicio": 1.16,
+   "dur": 0.4
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.56,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vecino",
+   "inicio": 1.76,
+   "dur": 0.42
+  },
+  {
+   "palabra": "con",
+   "inicio": 2.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dos",
+   "inicio": 2.4,
+   "dur": 0.2
+  },
+  {
+   "palabra": "huequitos",
+   "inicio": 2.6,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.02,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.18,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuello...",
+   "inicio": 3.28,
+   "dur": 0.86
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.14,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fue",
+   "inicio": 4.28,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "perro.",
+   "inicio": 4.54,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Es",
+   "inicio": 5.416,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.576,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Chupacabras,",
+   "inicio": 5.696,
+   "dur": 0.7
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.696,
+   "dur": 0.2
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 6.896,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.336,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nació",
+   "inicio": 7.476,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.816,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Puerto",
+   "inicio": 7.916,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Rico",
+   "inicio": 8.097,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.497,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.696,
+   "dur": 0.1
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 8.796,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.176,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cinco.",
+   "inicio": 9.236,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Primero",
+   "inicio": 10.151,
+   "dur": 0.594
+  },
+  {
+   "palabra": "aparecieron",
+   "inicio": 10.811,
+   "dur": 0.594
+  },
+  {
+   "palabra": "unas",
+   "inicio": 11.471,
+   "dur": 0.594
+  },
+  {
+   "palabra": "ovejas",
+   "inicio": 12.131,
+   "dur": 0.594
+  },
+  {
+   "palabra": "muertas,",
+   "inicio": 12.791,
+   "dur": 0.594
+  },
+  {
+   "palabra": "con",
+   "inicio": 14.045,
+   "dur": 0.98
+  },
+  {
+   "palabra": "unos",
+   "inicio": 15.049,
+   "dur": 0.216
+  },
+  {
+   "palabra": "huequitos",
+   "inicio": 15.289,
+   "dur": 0.216
+  },
+  {
+   "palabra": "chiquitos,",
+   "inicio": 15.529,
+   "dur": 0.216
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.769,
+   "dur": 0.216
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.009,
+   "dur": 0.216
+  },
+  {
+   "palabra": "gente",
+   "inicio": 16.249,
+   "dur": 0.216
+  },
+  {
+   "palabra": "decía",
+   "inicio": 16.489,
+   "dur": 0.216
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.729,
+   "dur": 0.216
+  },
+  {
+   "palabra": "no",
+   "inicio": 16.969,
+   "dur": 0.216
+  },
+  {
+   "palabra": "les",
+   "inicio": 17.209,
+   "dur": 0.216
+  },
+  {
+   "palabra": "quedaba",
+   "inicio": 17.449,
+   "dur": 0.216
+  },
+  {
+   "palabra": "ni",
+   "inicio": 17.689,
+   "dur": 0.216
+  },
+  {
+   "palabra": "una",
+   "inicio": 17.929,
+   "dur": 0.216
+  },
+  {
+   "palabra": "gota",
+   "inicio": 18.169,
+   "dur": 0.216
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.625,
+   "dur": 0.06
+  },
+  {
+   "palabra": "sangre.",
+   "inicio": 18.627,
+   "dur": 0.06
+  },
+  {
+   "palabra": "El",
+   "inicio": 19.106,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nombre",
+   "inicio": 19.266,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.466,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lo",
+   "inicio": 19.646,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puso",
+   "inicio": 19.766,
+   "dur": 0.3
+  },
+  {
+   "palabra": "un",
+   "inicio": 20.066,
+   "dur": 0.16
+  },
+  {
+   "palabra": "humorista",
+   "inicio": 20.226,
+   "dur": 0.46
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.686,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.766,
+   "dur": 0.1
+  },
+  {
+   "palabra": "radio:",
+   "inicio": 20.866,
+   "dur": 0.42
+  },
+  {
+   "palabra": "chupa,",
+   "inicio": 21.666,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.546,
+   "dur": 0.06
+  },
+  {
+   "palabra": "chupar...",
+   "inicio": 22.586,
+   "dur": 0.96
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.546,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cabras.",
+   "inicio": 23.626,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Una",
+   "inicio": 24.665,
+   "dur": 0.22
+  },
+  {
+   "palabra": "señora",
+   "inicio": 24.885,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.305,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Canóvanas",
+   "inicio": 25.525,
+   "dur": 0.64
+  },
+  {
+   "palabra": "dijo",
+   "inicio": 26.165,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.345,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lo",
+   "inicio": 26.525,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vio,",
+   "inicio": 26.645,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.285,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.485,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 27.585,
+   "dur": 0.3
+  },
+  {
+   "palabra": "unas",
+   "inicio": 27.885,
+   "dur": 0.2
+  },
+  {
+   "palabra": "púas",
+   "inicio": 28.085,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 28.505,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.625,
+   "dur": 0.08
+  },
+  {
+   "palabra": "espalda.",
+   "inicio": 28.705,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Después",
+   "inicio": 29.744,
+   "dur": 0.281
+  },
+  {
+   "palabra": "lo",
+   "inicio": 30.056,
+   "dur": 0.281
+  },
+  {
+   "palabra": "vieron",
+   "inicio": 30.369,
+   "dur": 0.281
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.681,
+   "dur": 0.281
+  },
+  {
+   "palabra": "México,",
+   "inicio": 30.993,
+   "dur": 0.281
+  },
+  {
+   "palabra": "en",
+   "inicio": 31.305,
+   "dur": 0.281
+  },
+  {
+   "palabra": "Chile,",
+   "inicio": 31.617,
+   "dur": 0.281
+  },
+  {
+   "palabra": "en",
+   "inicio": 31.929,
+   "dur": 0.281
+  },
+  {
+   "palabra": "Argentina",
+   "inicio": 32.241,
+   "dur": 0.281
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.554,
+   "dur": 0.281
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 32.866,
+   "dur": 0.281
+  },
+  {
+   "palabra": "en",
+   "inicio": 33.178,
+   "dur": 0.281
+  },
+  {
+   "palabra": "Texas.",
+   "inicio": 33.49,
+   "dur": 0.281
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 34.564,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 34.875,
+   "dur": 0.28
+  },
+  {
+   "palabra": "atrapaban",
+   "inicio": 35.186,
+   "dur": 0.28
+  },
+  {
+   "palabra": "algo,",
+   "inicio": 35.496,
+   "dur": 0.28
+  },
+  {
+   "palabra": "resultaba",
+   "inicio": 35.807,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ser",
+   "inicio": 36.118,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 36.429,
+   "dur": 0.28
+  },
+  {
+   "palabra": "perro,",
+   "inicio": 36.74,
+   "dur": 0.28
+  },
+  {
+   "palabra": "o",
+   "inicio": 37.05,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 37.361,
+   "dur": 0.28
+  },
+  {
+   "palabra": "coyote",
+   "inicio": 37.672,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pelado",
+   "inicio": 37.983,
+   "dur": 0.28
+  },
+  {
+   "palabra": "por",
+   "inicio": 38.573,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.705,
+   "dur": 0.287
+  },
+  {
+   "palabra": "sarna.",
+   "inicio": 39.024,
+   "dur": 0.287
+  },
+  {
+   "palabra": "Y",
+   "inicio": 40.079,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 40.219,
+   "dur": 0.12
+  },
+  {
+   "palabra": "veterinarios",
+   "inicio": 40.339,
+   "dur": 0.7
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 41.039,
+   "dur": 0.24
+  },
+  {
+   "palabra": "encontraron",
+   "inicio": 41.279,
+   "dur": 0.82
+  },
+  {
+   "palabra": "un",
+   "inicio": 42.099,
+   "dur": 0.18
+  },
+  {
+   "palabra": "animal",
+   "inicio": 42.279,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sin",
+   "inicio": 42.579,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sangre.",
+   "inicio": 42.819,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Aunque",
+   "inicio": 43.863,
+   "dur": 0.238
+  },
+  {
+   "palabra": "en",
+   "inicio": 44.127,
+   "dur": 0.238
+  },
+  {
+   "palabra": "el",
+   "inicio": 44.392,
+   "dur": 0.238
+  },
+  {
+   "palabra": "campo",
+   "inicio": 44.656,
+   "dur": 0.238
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 44.92,
+   "dur": 0.238
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 45.185,
+   "dur": 0.238
+  },
+  {
+   "palabra": "que",
+   "inicio": 45.449,
+   "dur": 0.238
+  },
+  {
+   "palabra": "eso",
+   "inicio": 45.714,
+   "dur": 0.238
+  },
+  {
+   "palabra": "no",
+   "inicio": 46.216,
+   "dur": 0.06
+  },
+  {
+   "palabra": "lo",
+   "inicio": 46.238,
+   "dur": 0.193
+  },
+  {
+   "palabra": "hace",
+   "inicio": 46.452,
+   "dur": 0.193
+  },
+  {
+   "palabra": "un",
+   "inicio": 46.667,
+   "dur": 0.193
+  },
+  {
+   "palabra": "perro.",
+   "inicio": 46.882,
+   "dur": 0.193
+  },
+  {
+   "palabra": "Así",
+   "inicio": 47.755,
+   "dur": 0.138
+  },
+  {
+   "palabra": "que",
+   "inicio": 47.909,
+   "dur": 0.138
+  },
+  {
+   "palabra": "si",
+   "inicio": 48.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mañana",
+   "inicio": 48.42,
+   "dur": 0.36
+  },
+  {
+   "palabra": "amanecen",
+   "inicio": 48.78,
+   "dur": 0.76
+  },
+  {
+   "palabra": "las",
+   "inicio": 49.54,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cabras",
+   "inicio": 49.68,
+   "dur": 0.36
+  },
+  {
+   "palabra": "con",
+   "inicio": 50.04,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dos",
+   "inicio": 50.2,
+   "dur": 0.16
+  },
+  {
+   "palabra": "huequitos...",
+   "inicio": 50.36,
+   "dur": 0.98
+  },
+  {
+   "palabra": "revisá",
+   "inicio": 51.34,
+   "dur": 0.6
+  },
+  {
+   "palabra": "bien",
+   "inicio": 51.94,
+   "dur": 0.18
+  },
+  {
+   "palabra": "al",
+   "inicio": 52.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "perro",
+   "inicio": 52.32,
+   "dur": 0.3
+  },
+  {
+   "palabra": "del",
+   "inicio": 52.62,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vecino.",
+   "inicio": 52.72,
+   "dur": 0.48
+  }
+ ]
+}
