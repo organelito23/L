@@ -1,0 +1,157 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "I'm nearly indestructible. Not completely. Let's look at the scoreboard. The crevasse. The hunger. The poison. The fall. The wait.",
+ "lineas": [
+  {
+   "texto": "I'm nearly indestructible.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.938
+  },
+  {
+   "texto": "Not completely.",
+   "parrafo": 0,
+   "t0": 2.388,
+   "dur": 1.119
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 3.957,
+   "dur": 1.45
+  },
+  {
+   "texto": "The crevasse.",
+   "parrafo": 1,
+   "t0": 5.856,
+   "dur": 1.058
+  },
+  {
+   "texto": "The hunger.",
+   "parrafo": 1,
+   "t0": 7.365,
+   "dur": 0.923
+  },
+  {
+   "texto": "The poison.",
+   "parrafo": 1,
+   "t0": 8.738,
+   "dur": 0.844
+  },
+  {
+   "texto": "The fall.",
+   "parrafo": 1,
+   "t0": 10.032,
+   "dur": 0.884
+  },
+  {
+   "texto": "The wait.",
+   "parrafo": 1,
+   "t0": 11.366,
+   "dur": 0.571
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "I'm",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 0.26,
+   "dur": 0.34
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 0.6,
+   "dur": 1.12
+  },
+  {
+   "palabra": "Not",
+   "inicio": 2.388,
+   "dur": 0.28
+  },
+  {
+   "palabra": "completely.",
+   "inicio": 2.668,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 3.956,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 4.236,
+   "dur": 0.12
+  },
+  {
+   "palabra": "at",
+   "inicio": 4.357,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.476,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 4.556,
+   "dur": 0.54
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.856,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crevasse.",
+   "inicio": 5.996,
+   "dur": 0.86
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.365,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hunger.",
+   "inicio": 7.525,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.738,
+   "dur": 0.14
+  },
+  {
+   "palabra": "poison.",
+   "inicio": 8.878,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.032,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 10.192,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.366,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wait.",
+   "inicio": 11.506,
+   "dur": 0.18
+  }
+ ]
+}
