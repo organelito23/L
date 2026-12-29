@@ -1,0 +1,287 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The car shakes, and most people think the same thing: the cable snapped, and I'm going to fall. But elevators hang from several steel cables, and just one of them is usually strong enough to hold the whole car. And if a car ever goes down too fast, brakes grab the rails.",
+ "lineas": [
+  {
+   "texto": "The car shakes, and most people think the same thing: the cable snapped, and I'm going to fall.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.293
+  },
+  {
+   "texto": "But elevators hang from several steel cables, and just one of them is usually strong enough to hold the whole car.",
+   "parrafo": 0,
+   "t0": 5.743,
+   "dur": 6.543
+  },
+  {
+   "texto": "And if a car ever goes down too fast, brakes grab the rails.",
+   "parrafo": 0,
+   "t0": 12.736,
+   "dur": 3.595
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "car",
+   "inicio": 0.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "shakes,",
+   "inicio": 0.42,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.02,
+   "dur": 0.16
+  },
+  {
+   "palabra": "most",
+   "inicio": 1.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "people",
+   "inicio": 1.38,
+   "dur": 0.24
+  },
+  {
+   "palabra": "think",
+   "inicio": 1.62,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.84,
+   "dur": 0.18
+  },
+  {
+   "palabra": "same",
+   "inicio": 2.02,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thing:",
+   "inicio": 2.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.78,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cable",
+   "inicio": 2.9,
+   "dur": 0.28
+  },
+  {
+   "palabra": "snapped,",
+   "inicio": 3.18,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.02,
+   "dur": 0.1
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 4.12,
+   "dur": 0.38
+  },
+  {
+   "palabra": "going",
+   "inicio": 4.5,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.7,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 4.86,
+   "dur": 0.24
+  },
+  {
+   "palabra": "But",
+   "inicio": 5.75,
+   "dur": 0.063
+  },
+  {
+   "palabra": "elevators",
+   "inicio": 5.883,
+   "dur": 0.76
+  },
+  {
+   "palabra": "hang",
+   "inicio": 6.643,
+   "dur": 0.24
+  },
+  {
+   "palabra": "from",
+   "inicio": 6.883,
+   "dur": 0.2
+  },
+  {
+   "palabra": "several",
+   "inicio": 7.083,
+   "dur": 0.38
+  },
+  {
+   "palabra": "steel",
+   "inicio": 7.463,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cables,",
+   "inicio": 7.803,
+   "dur": 0.54
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.703,
+   "dur": 0.24
+  },
+  {
+   "palabra": "just",
+   "inicio": 8.943,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 9.163,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.463,
+   "dur": 0.12
+  },
+  {
+   "palabra": "them",
+   "inicio": 9.583,
+   "dur": 0.16
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.743,
+   "dur": 0.16
+  },
+  {
+   "palabra": "usually",
+   "inicio": 9.903,
+   "dur": 0.38
+  },
+  {
+   "palabra": "strong",
+   "inicio": 10.283,
+   "dur": 0.4
+  },
+  {
+   "palabra": "enough",
+   "inicio": 10.683,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.963,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hold",
+   "inicio": 11.143,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.363,
+   "dur": 0.16
+  },
+  {
+   "palabra": "whole",
+   "inicio": 11.523,
+   "dur": 0.16
+  },
+  {
+   "palabra": "car.",
+   "inicio": 11.683,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.736,
+   "dur": 0.16
+  },
+  {
+   "palabra": "if",
+   "inicio": 12.896,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.016,
+   "dur": 0.1
+  },
+  {
+   "palabra": "car",
+   "inicio": 13.116,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ever",
+   "inicio": 13.356,
+   "dur": 0.18
+  },
+  {
+   "palabra": "goes",
+   "inicio": 13.536,
+   "dur": 0.28
+  },
+  {
+   "palabra": "down",
+   "inicio": 13.816,
+   "dur": 0.26
+  },
+  {
+   "palabra": "too",
+   "inicio": 14.076,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fast,",
+   "inicio": 14.256,
+   "dur": 0.34
+  },
+  {
+   "palabra": "brakes",
+   "inicio": 14.836,
+   "dur": 0.2
+  },
+  {
+   "palabra": "grab",
+   "inicio": 15.036,
+   "dur": 0.5
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.536,
+   "dur": 0.24
+  },
+  {
+   "palabra": "rails.",
+   "inicio": 15.776,
+   "dur": 0.26
+  }
+ ]
+}
