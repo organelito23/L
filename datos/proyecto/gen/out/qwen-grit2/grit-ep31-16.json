@@ -1,0 +1,224 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The Spanish sailors stop right under his tree. They look around, and they don't look up. Then they leave. Meanwhile, his clothes wear out. So he makes new ones from goat skins, sewing them with a nail.",
+ "lineas": [
+  {
+   "texto": "The Spanish sailors stop right under his tree.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.762
+  },
+  {
+   "texto": "They look around, and they don't look up.",
+   "parrafo": 0,
+   "t0": 3.212,
+   "dur": 2.254
+  },
+  {
+   "texto": "Then they leave.",
+   "parrafo": 0,
+   "t0": 5.916,
+   "dur": 0.699
+  },
+  {
+   "texto": "Meanwhile, his clothes wear out.",
+   "parrafo": 0,
+   "t0": 7.065,
+   "dur": 1.853
+  },
+  {
+   "texto": "So he makes new ones from goat skins, sewing them with a nail.",
+   "parrafo": 0,
+   "t0": 9.368,
+   "dur": 3.992
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Spanish",
+   "inicio": 0.12,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sailors",
+   "inicio": 0.5,
+   "dur": 0.44
+  },
+  {
+   "palabra": "stop",
+   "inicio": 0.94,
+   "dur": 0.36
+  },
+  {
+   "palabra": "right",
+   "inicio": 1.3,
+   "dur": 0.34
+  },
+  {
+   "palabra": "under",
+   "inicio": 1.64,
+   "dur": 0.26
+  },
+  {
+   "palabra": "his",
+   "inicio": 1.9,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tree.",
+   "inicio": 2.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "They",
+   "inicio": 3.212,
+   "dur": 0.14
+  },
+  {
+   "palabra": "look",
+   "inicio": 3.352,
+   "dur": 0.2
+  },
+  {
+   "palabra": "around,",
+   "inicio": 3.552,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.232,
+   "dur": 0.14
+  },
+  {
+   "palabra": "they",
+   "inicio": 4.372,
+   "dur": 0.28
+  },
+  {
+   "palabra": "don't",
+   "inicio": 4.652,
+   "dur": 0.28
+  },
+  {
+   "palabra": "look",
+   "inicio": 4.932,
+   "dur": 0.12
+  },
+  {
+   "palabra": "up.",
+   "inicio": 5.052,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Then",
+   "inicio": 5.916,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they",
+   "inicio": 6.076,
+   "dur": 0.12
+  },
+  {
+   "palabra": "leave.",
+   "inicio": 6.196,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Meanwhile,",
+   "inicio": 7.065,
+   "dur": 0.4
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.665,
+   "dur": 0.08
+  },
+  {
+   "palabra": "clothes",
+   "inicio": 7.745,
+   "dur": 0.36
+  },
+  {
+   "palabra": "wear",
+   "inicio": 8.105,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out.",
+   "inicio": 8.405,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So",
+   "inicio": 9.368,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he",
+   "inicio": 9.588,
+   "dur": 0.2
+  },
+  {
+   "palabra": "makes",
+   "inicio": 9.788,
+   "dur": 0.26
+  },
+  {
+   "palabra": "new",
+   "inicio": 10.048,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ones",
+   "inicio": 10.328,
+   "dur": 0.26
+  },
+  {
+   "palabra": "from",
+   "inicio": 10.588,
+   "dur": 0.2
+  },
+  {
+   "palabra": "goat",
+   "inicio": 10.788,
+   "dur": 0.26
+  },
+  {
+   "palabra": "skins,",
+   "inicio": 11.048,
+   "dur": 0.42
+  },
+  {
+   "palabra": "sewing",
+   "inicio": 11.808,
+   "dur": 0.28
+  },
+  {
+   "palabra": "them",
+   "inicio": 12.088,
+   "dur": 0.26
+  },
+  {
+   "palabra": "with",
+   "inicio": 12.348,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.548,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nail.",
+   "inicio": 12.648,
+   "dur": 0.22
+  }
+ ]
+}
