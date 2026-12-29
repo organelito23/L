@@ -1,0 +1,331 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, a green, three yellows and a red. For me, four greens and a yellow. And Violet? She went back to sea. She kept working on ships until nineteen fifty, and sailed around the world twice. She retired to a little house in England, and lived to be eighty three. People called her Miss Unsinkable.",
+ "lineas": [
+  {
+   "texto": "For you, a green, three yellows and a red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.83
+  },
+  {
+   "texto": "For me, four greens and a yellow.",
+   "parrafo": 0,
+   "t0": 3.28,
+   "dur": 2.406
+  },
+  {
+   "texto": "And Violet?",
+   "parrafo": 0,
+   "t0": 6.136,
+   "dur": 0.668
+  },
+  {
+   "texto": "She went back to sea.",
+   "parrafo": 0,
+   "t0": 7.304,
+   "dur": 1.28
+  },
+  {
+   "texto": "She kept working on ships until nineteen fifty, and sailed around the world twice.",
+   "parrafo": 0,
+   "t0": 9.034,
+   "dur": 4.994
+  },
+  {
+   "texto": "She retired to a little house in England, and lived to be eighty three.",
+   "parrafo": 0,
+   "t0": 14.478,
+   "dur": 3.839
+  },
+  {
+   "texto": "People called her Miss Unsinkable.",
+   "parrafo": 0,
+   "t0": 18.766,
+   "dur": 2.049
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.8,
+   "dur": 0.12
+  },
+  {
+   "palabra": "green,",
+   "inicio": 0.92,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three",
+   "inicio": 1.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 1.56,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.12,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.26,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 2.36,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.46,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 4.08,
+   "dur": 0.32
+  },
+  {
+   "palabra": "greens",
+   "inicio": 4.4,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.8,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.02,
+   "dur": 0.12
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 5.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 6.136,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Violet?",
+   "inicio": 6.316,
+   "dur": 0.4
+  },
+  {
+   "palabra": "She",
+   "inicio": 7.304,
+   "dur": 0.2
+  },
+  {
+   "palabra": "went",
+   "inicio": 7.504,
+   "dur": 0.18
+  },
+  {
+   "palabra": "back",
+   "inicio": 7.684,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.904,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sea.",
+   "inicio": 8.104,
+   "dur": 0.22
+  },
+  {
+   "palabra": "She",
+   "inicio": 9.034,
+   "dur": 0.2
+  },
+  {
+   "palabra": "kept",
+   "inicio": 9.234,
+   "dur": 0.28
+  },
+  {
+   "palabra": "working",
+   "inicio": 9.514,
+   "dur": 0.28
+  },
+  {
+   "palabra": "on",
+   "inicio": 9.794,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ships",
+   "inicio": 10.014,
+   "dur": 0.26
+  },
+  {
+   "palabra": "until",
+   "inicio": 10.274,
+   "dur": 0.44
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 10.714,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fifty,",
+   "inicio": 11.014,
+   "dur": 0.54
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.034,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sailed",
+   "inicio": 12.174,
+   "dur": 0.34
+  },
+  {
+   "palabra": "around",
+   "inicio": 12.514,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.814,
+   "dur": 0.2
+  },
+  {
+   "palabra": "world",
+   "inicio": 13.014,
+   "dur": 0.22
+  },
+  {
+   "palabra": "twice.",
+   "inicio": 13.234,
+   "dur": 0.38
+  },
+  {
+   "palabra": "She",
+   "inicio": 14.478,
+   "dur": 0.2
+  },
+  {
+   "palabra": "retired",
+   "inicio": 14.678,
+   "dur": 0.42
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.098,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.338,
+   "dur": 0.12
+  },
+  {
+   "palabra": "little",
+   "inicio": 15.458,
+   "dur": 0.12
+  },
+  {
+   "palabra": "house",
+   "inicio": 15.578,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.858,
+   "dur": 0.18
+  },
+  {
+   "palabra": "England,",
+   "inicio": 16.038,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.638,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lived",
+   "inicio": 16.718,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.978,
+   "dur": 0.2
+  },
+  {
+   "palabra": "be",
+   "inicio": 17.178,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 17.338,
+   "dur": 0.3
+  },
+  {
+   "palabra": "three.",
+   "inicio": 17.638,
+   "dur": 0.38
+  },
+  {
+   "palabra": "People",
+   "inicio": 18.766,
+   "dur": 0.26
+  },
+  {
+   "palabra": "called",
+   "inicio": 19.026,
+   "dur": 0.26
+  },
+  {
+   "palabra": "her",
+   "inicio": 19.286,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Miss",
+   "inicio": 19.506,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Unsinkable.",
+   "inicio": 19.726,
+   "dur": 0.86
+  }
+ ]
+}
