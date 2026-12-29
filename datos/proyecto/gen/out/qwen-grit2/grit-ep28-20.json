@@ -1,0 +1,427 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, four yellows and a red. For me, four greens and a red. And the twenty two men on Elephant Island? Shackleton tried four times to reach them. At the end of August, a small ship from Chile finally got through the ice. Every single one of them was alive. All twenty eight men made it home. And in twenty twenty two, the Endurance was found, three kilometers down, still in one piece.",
+ "lineas": [
+  {
+   "texto": "For you, four yellows and a red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.371
+  },
+  {
+   "texto": "For me, four greens and a red.",
+   "parrafo": 0,
+   "t0": 2.821,
+   "dur": 2.509
+  },
+  {
+   "texto": "And the twenty two men on Elephant Island?",
+   "parrafo": 0,
+   "t0": 5.779,
+   "dur": 2.622
+  },
+  {
+   "texto": "Shackleton tried four times to reach them.",
+   "parrafo": 0,
+   "t0": 8.901,
+   "dur": 2.373
+  },
+  {
+   "texto": "At the end of August, a small ship from Chile finally got through the ice.",
+   "parrafo": 0,
+   "t0": 11.724,
+   "dur": 4.635
+  },
+  {
+   "texto": "Every single one of them was alive.",
+   "parrafo": 0,
+   "t0": 16.809,
+   "dur": 2.061
+  },
+  {
+   "texto": "All twenty eight men made it home.",
+   "parrafo": 0,
+   "t0": 19.321,
+   "dur": 1.889
+  },
+  {
+   "texto": "And in twenty twenty two, the Endurance was found, three kilometers down, still in one piece.",
+   "parrafo": 0,
+   "t0": 21.659,
+   "dur": 5.66
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 0.84,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 1.1,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.72,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.82,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.92,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.821,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.021,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 3.661,
+   "dur": 0.36
+  },
+  {
+   "palabra": "greens",
+   "inicio": 4.021,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.441,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.801,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 4.901,
+   "dur": 0.22
+  },
+  {
+   "palabra": "And",
+   "inicio": 5.779,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.979,
+   "dur": 0.14
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 6.119,
+   "dur": 0.26
+  },
+  {
+   "palabra": "two",
+   "inicio": 6.379,
+   "dur": 0.24
+  },
+  {
+   "palabra": "men",
+   "inicio": 6.619,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 6.919,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Elephant",
+   "inicio": 7.099,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Island?",
+   "inicio": 7.539,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Shackleton",
+   "inicio": 8.901,
+   "dur": 0.58
+  },
+  {
+   "palabra": "tried",
+   "inicio": 9.481,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four",
+   "inicio": 9.781,
+   "dur": 0.28
+  },
+  {
+   "palabra": "times",
+   "inicio": 10.061,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.401,
+   "dur": 0.22
+  },
+  {
+   "palabra": "reach",
+   "inicio": 10.621,
+   "dur": 0.22
+  },
+  {
+   "palabra": "them.",
+   "inicio": 10.841,
+   "dur": 0.24
+  },
+  {
+   "palabra": "At",
+   "inicio": 11.724,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.884,
+   "dur": 0.12
+  },
+  {
+   "palabra": "end",
+   "inicio": 12.004,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.244,
+   "dur": 0.14
+  },
+  {
+   "palabra": "August,",
+   "inicio": 12.384,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.204,
+   "dur": 0.12
+  },
+  {
+   "palabra": "small",
+   "inicio": 13.324,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ship",
+   "inicio": 13.624,
+   "dur": 0.3
+  },
+  {
+   "palabra": "from",
+   "inicio": 13.924,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Chile",
+   "inicio": 14.144,
+   "dur": 0.36
+  },
+  {
+   "palabra": "finally",
+   "inicio": 14.504,
+   "dur": 0.56
+  },
+  {
+   "palabra": "got",
+   "inicio": 15.064,
+   "dur": 0.36
+  },
+  {
+   "palabra": "through",
+   "inicio": 15.424,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.664,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ice.",
+   "inicio": 15.804,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Every",
+   "inicio": 16.809,
+   "dur": 0.36
+  },
+  {
+   "palabra": "single",
+   "inicio": 17.169,
+   "dur": 0.32
+  },
+  {
+   "palabra": "one",
+   "inicio": 17.489,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 17.749,
+   "dur": 0.12
+  },
+  {
+   "palabra": "them",
+   "inicio": 17.869,
+   "dur": 0.16
+  },
+  {
+   "palabra": "was",
+   "inicio": 18.029,
+   "dur": 0.22
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 18.249,
+   "dur": 0.32
+  },
+  {
+   "palabra": "All",
+   "inicio": 19.321,
+   "dur": 0.22
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 19.541,
+   "dur": 0.38
+  },
+  {
+   "palabra": "eight",
+   "inicio": 19.921,
+   "dur": 0.2
+  },
+  {
+   "palabra": "men",
+   "inicio": 20.121,
+   "dur": 0.22
+  },
+  {
+   "palabra": "made",
+   "inicio": 20.341,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it",
+   "inicio": 20.621,
+   "dur": 0.12
+  },
+  {
+   "palabra": "home.",
+   "inicio": 20.741,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 21.659,
+   "dur": 0.16
+  },
+  {
+   "palabra": "in",
+   "inicio": 21.819,
+   "dur": 0.16
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 21.979,
+   "dur": 0.32
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 22.299,
+   "dur": 0.28
+  },
+  {
+   "palabra": "two,",
+   "inicio": 22.579,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 23.079,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Endurance",
+   "inicio": 23.179,
+   "dur": 0.38
+  },
+  {
+   "palabra": "was",
+   "inicio": 23.559,
+   "dur": 0.26
+  },
+  {
+   "palabra": "found,",
+   "inicio": 23.819,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three",
+   "inicio": 24.519,
+   "dur": 0.26
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 24.779,
+   "dur": 0.52
+  },
+  {
+   "palabra": "down,",
+   "inicio": 25.299,
+   "dur": 0.54
+  },
+  {
+   "palabra": "still",
+   "inicio": 26.159,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 26.399,
+   "dur": 0.16
+  },
+  {
+   "palabra": "one",
+   "inicio": 26.559,
+   "dur": 0.2
+  },
+  {
+   "palabra": "piece.",
+   "inicio": 26.759,
+   "dur": 0.28
+  }
+ ]
+}
