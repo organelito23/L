@@ -1,0 +1,147 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Up on top, Simon reaches the crevasse the next morning. He calls Joe's name, and gets no answer. He's sure his friend is dead.",
+ "lineas": [
+  {
+   "texto": "Up on top, Simon reaches the crevasse the next morning.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.416
+  },
+  {
+   "texto": "He calls Joe's name, and gets no answer.",
+   "parrafo": 0,
+   "t0": 3.866,
+   "dur": 2.482
+  },
+  {
+   "texto": "He's sure his friend is dead.",
+   "parrafo": 0,
+   "t0": 6.798,
+   "dur": 1.496
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Up",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "on",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "top,",
+   "inicio": 0.42,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Simon",
+   "inicio": 0.96,
+   "dur": 0.28
+  },
+  {
+   "palabra": "reaches",
+   "inicio": 1.24,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.64,
+   "dur": 0.26
+  },
+  {
+   "palabra": "crevasse",
+   "inicio": 1.9,
+   "dur": 0.56
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.46,
+   "dur": 0.1
+  },
+  {
+   "palabra": "next",
+   "inicio": 2.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "morning.",
+   "inicio": 2.8,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 3.866,
+   "dur": 0.14
+  },
+  {
+   "palabra": "calls",
+   "inicio": 4.006,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Joe's",
+   "inicio": 4.346,
+   "dur": 0.42
+  },
+  {
+   "palabra": "name,",
+   "inicio": 4.766,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.166,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gets",
+   "inicio": 5.246,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.446,
+   "dur": 0.3
+  },
+  {
+   "palabra": "answer.",
+   "inicio": 5.746,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He's",
+   "inicio": 6.798,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sure",
+   "inicio": 6.998,
+   "dur": 0.22
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.218,
+   "dur": 0.2
+  },
+  {
+   "palabra": "friend",
+   "inicio": 7.418,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 7.638,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dead.",
+   "inicio": 7.798,
+   "dur": 0.26
+  }
+ ]
+}
