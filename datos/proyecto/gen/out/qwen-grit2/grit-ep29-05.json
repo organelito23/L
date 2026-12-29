@@ -1,0 +1,286 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The main ship was called Odyssey. The lander was called Aquarius. They launched from Florida on the eleventh of April, nineteen seventy. Stage one. The explosion. A bit more than two days into the trip, Mission Control asks Swigert to stir the oxygen tanks. A normal job.",
+ "lineas": [
+  {
+   "texto": "The main ship was called Odyssey.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.402
+  },
+  {
+   "texto": "The lander was called Aquarius.",
+   "parrafo": 0,
+   "t0": 2.852,
+   "dur": 2.286
+  },
+  {
+   "texto": "They launched from Florida on the eleventh of April, nineteen seventy.",
+   "parrafo": 0,
+   "t0": 5.588,
+   "dur": 3.688
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 9.726,
+   "dur": 0.848
+  },
+  {
+   "texto": "The explosion.",
+   "parrafo": 1,
+   "t0": 11.024,
+   "dur": 0.909
+  },
+  {
+   "texto": "A bit more than two days into the trip, Mission Control asks Swigert to stir the oxygen tanks.",
+   "parrafo": 1,
+   "t0": 12.383,
+   "dur": 6.092
+  },
+  {
+   "texto": "A normal job.",
+   "parrafo": 1,
+   "t0": 18.925,
+   "dur": 1.055
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "main",
+   "inicio": 0.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ship",
+   "inicio": 0.44,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 0.74,
+   "dur": 0.22
+  },
+  {
+   "palabra": "called",
+   "inicio": 0.96,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Odyssey.",
+   "inicio": 1.28,
+   "dur": 0.66
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.852,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lander",
+   "inicio": 2.972,
+   "dur": 0.44
+  },
+  {
+   "palabra": "was",
+   "inicio": 3.412,
+   "dur": 0.18
+  },
+  {
+   "palabra": "called",
+   "inicio": 3.592,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Aquarius.",
+   "inicio": 3.932,
+   "dur": 0.82
+  },
+  {
+   "palabra": "They",
+   "inicio": 5.588,
+   "dur": 0.14
+  },
+  {
+   "palabra": "launched",
+   "inicio": 5.728,
+   "dur": 0.36
+  },
+  {
+   "palabra": "from",
+   "inicio": 6.088,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Florida",
+   "inicio": 6.308,
+   "dur": 0.34
+  },
+  {
+   "palabra": "on",
+   "inicio": 6.648,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.968,
+   "dur": 0.1
+  },
+  {
+   "palabra": "eleventh",
+   "inicio": 7.068,
+   "dur": 0.46
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.528,
+   "dur": 0.12
+  },
+  {
+   "palabra": "April,",
+   "inicio": 7.648,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 8.188,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seventy.",
+   "inicio": 8.368,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 9.726,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 10.026,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.024,
+   "dur": 0.12
+  },
+  {
+   "palabra": "explosion.",
+   "inicio": 11.144,
+   "dur": 0.32
+  },
+  {
+   "palabra": "A",
+   "inicio": 12.383,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bit",
+   "inicio": 12.523,
+   "dur": 0.2
+  },
+  {
+   "palabra": "more",
+   "inicio": 12.723,
+   "dur": 0.26
+  },
+  {
+   "palabra": "than",
+   "inicio": 12.983,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 13.203,
+   "dur": 0.32
+  },
+  {
+   "palabra": "days",
+   "inicio": 13.523,
+   "dur": 0.28
+  },
+  {
+   "palabra": "into",
+   "inicio": 13.803,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.023,
+   "dur": 0.16
+  },
+  {
+   "palabra": "trip,",
+   "inicio": 14.183,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Mission",
+   "inicio": 14.783,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Control",
+   "inicio": 15.103,
+   "dur": 0.52
+  },
+  {
+   "palabra": "asks",
+   "inicio": 15.623,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Swigert",
+   "inicio": 16.063,
+   "dur": 0.72
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.783,
+   "dur": 0.18
+  },
+  {
+   "palabra": "stir",
+   "inicio": 16.963,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.203,
+   "dur": 0.16
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 17.363,
+   "dur": 0.44
+  },
+  {
+   "palabra": "tanks.",
+   "inicio": 17.803,
+   "dur": 0.4
+  },
+  {
+   "palabra": "A",
+   "inicio": 18.925,
+   "dur": 0.12
+  },
+  {
+   "palabra": "normal",
+   "inicio": 19.045,
+   "dur": 0.28
+  },
+  {
+   "palabra": "job.",
+   "inicio": 19.325,
+   "dur": 0.38
+  }
+ ]
+}
