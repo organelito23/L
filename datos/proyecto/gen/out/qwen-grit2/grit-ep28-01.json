@@ -1,0 +1,353 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "October, nineteen fifteen. The Weddell Sea, near Antarctica. A wooden ship is stuck in the ice. All around it, the ice is moving. It squeezes the ship from both sides, harder and harder. The wood groans. The beams start to snap. Twenty eight men are on board. And the nearest people are more than a thousand kilometers away.",
+ "lineas": [
+  {
+   "texto": "October, nineteen fifteen.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.698
+  },
+  {
+   "texto": "The Weddell Sea, near Antarctica.",
+   "parrafo": 0,
+   "t0": 2.148,
+   "dur": 2.167
+  },
+  {
+   "texto": "A wooden ship is stuck in the ice.",
+   "parrafo": 0,
+   "t0": 4.765,
+   "dur": 2.202
+  },
+  {
+   "texto": "All around it, the ice is moving.",
+   "parrafo": 0,
+   "t0": 7.417,
+   "dur": 2.174
+  },
+  {
+   "texto": "It squeezes the ship from both sides, harder and harder.",
+   "parrafo": 0,
+   "t0": 10.041,
+   "dur": 3.633
+  },
+  {
+   "texto": "The wood groans.",
+   "parrafo": 0,
+   "t0": 14.124,
+   "dur": 1.265
+  },
+  {
+   "texto": "The beams start to snap.",
+   "parrafo": 0,
+   "t0": 15.838,
+   "dur": 1.625
+  },
+  {
+   "texto": "Twenty eight men are on board.",
+   "parrafo": 0,
+   "t0": 17.913,
+   "dur": 1.58
+  },
+  {
+   "texto": "And the nearest people are more than a thousand kilometers away.",
+   "parrafo": 0,
+   "t0": 19.944,
+   "dur": 3.022
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "October,",
+   "inicio": 0.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fifteen.",
+   "inicio": 0.82,
+   "dur": 0.42
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.148,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Weddell",
+   "inicio": 2.268,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Sea,",
+   "inicio": 2.648,
+   "dur": 0.34
+  },
+  {
+   "palabra": "near",
+   "inicio": 3.248,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Antarctica.",
+   "inicio": 3.388,
+   "dur": 0.52
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.765,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wooden",
+   "inicio": 4.905,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ship",
+   "inicio": 5.185,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.585,
+   "dur": 0.26
+  },
+  {
+   "palabra": "stuck",
+   "inicio": 5.845,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.125,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.305,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ice.",
+   "inicio": 6.425,
+   "dur": 0.2
+  },
+  {
+   "palabra": "All",
+   "inicio": 7.417,
+   "dur": 0.24
+  },
+  {
+   "palabra": "around",
+   "inicio": 7.657,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it,",
+   "inicio": 7.957,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.317,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ice",
+   "inicio": 8.437,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.737,
+   "dur": 0.2
+  },
+  {
+   "palabra": "moving.",
+   "inicio": 8.937,
+   "dur": 0.3
+  },
+  {
+   "palabra": "It",
+   "inicio": 10.041,
+   "dur": 0.16
+  },
+  {
+   "palabra": "squeezes",
+   "inicio": 10.201,
+   "dur": 0.58
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.781,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ship",
+   "inicio": 10.921,
+   "dur": 0.24
+  },
+  {
+   "palabra": "from",
+   "inicio": 11.161,
+   "dur": 0.22
+  },
+  {
+   "palabra": "both",
+   "inicio": 11.381,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sides,",
+   "inicio": 11.561,
+   "dur": 0.46
+  },
+  {
+   "palabra": "harder",
+   "inicio": 12.261,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.681,
+   "dur": 0.4
+  },
+  {
+   "palabra": "harder.",
+   "inicio": 13.081,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.124,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wood",
+   "inicio": 14.224,
+   "dur": 0.26
+  },
+  {
+   "palabra": "groans.",
+   "inicio": 14.484,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.838,
+   "dur": 0.12
+  },
+  {
+   "palabra": "beams",
+   "inicio": 15.958,
+   "dur": 0.32
+  },
+  {
+   "palabra": "start",
+   "inicio": 16.278,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.638,
+   "dur": 0.18
+  },
+  {
+   "palabra": "snap.",
+   "inicio": 16.818,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Twenty",
+   "inicio": 17.914,
+   "dur": 0.24
+  },
+  {
+   "palabra": "eight",
+   "inicio": 18.153,
+   "dur": 0.22
+  },
+  {
+   "palabra": "men",
+   "inicio": 18.374,
+   "dur": 0.2
+  },
+  {
+   "palabra": "are",
+   "inicio": 18.574,
+   "dur": 0.12
+  },
+  {
+   "palabra": "on",
+   "inicio": 18.694,
+   "dur": 0.16
+  },
+  {
+   "palabra": "board.",
+   "inicio": 18.854,
+   "dur": 0.22
+  },
+  {
+   "palabra": "And",
+   "inicio": 19.944,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.104,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nearest",
+   "inicio": 20.224,
+   "dur": 0.26
+  },
+  {
+   "palabra": "people",
+   "inicio": 20.484,
+   "dur": 0.32
+  },
+  {
+   "palabra": "are",
+   "inicio": 20.804,
+   "dur": 0.18
+  },
+  {
+   "palabra": "more",
+   "inicio": 20.984,
+   "dur": 0.16
+  },
+  {
+   "palabra": "than",
+   "inicio": 21.144,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.304,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 21.444,
+   "dur": 0.32
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 21.764,
+   "dur": 0.5
+  },
+  {
+   "palabra": "away.",
+   "inicio": 22.264,
+   "dur": 0.38
+  }
+ ]
+}
