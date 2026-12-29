@@ -1,4 +1,1 @@
-qwen-calena: leyenda-la-pisadeira-l
-qwen-calena: ab-vecino-parte1-l
-qwen-calena: ab-vecino-parte2a-l
-qwen-calena: ab-vecino-parte2b-l
+qwen-calena: leyenda-el-familiar-l
