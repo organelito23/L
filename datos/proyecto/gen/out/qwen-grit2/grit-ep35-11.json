@@ -1,0 +1,178 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Nick climbs up to the hatch in the ceiling. It's locked. That's on purpose. The hatch is there so rescuers can get in, not so riders can get out.",
+ "lineas": [
+  {
+   "texto": "Nick climbs up to the hatch in the ceiling.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.204
+  },
+  {
+   "texto": "It's locked.",
+   "parrafo": 0,
+   "t0": 2.654,
+   "dur": 0.938
+  },
+  {
+   "texto": "That's on purpose.",
+   "parrafo": 0,
+   "t0": 4.042,
+   "dur": 1.068
+  },
+  {
+   "texto": "The hatch is there so rescuers can get in, not so riders can get out.",
+   "parrafo": 0,
+   "t0": 5.56,
+   "dur": 4.297
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Nick",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "climbs",
+   "inicio": 0.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up",
+   "inicio": 0.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.8,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.96,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hatch",
+   "inicio": 1.06,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.32,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.5,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ceiling.",
+   "inicio": 1.6,
+   "dur": 0.28
+  },
+  {
+   "palabra": "It's",
+   "inicio": 2.654,
+   "dur": 0.28
+  },
+  {
+   "palabra": "locked.",
+   "inicio": 2.934,
+   "dur": 0.32
+  },
+  {
+   "palabra": "That's",
+   "inicio": 4.042,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.342,
+   "dur": 0.1
+  },
+  {
+   "palabra": "purpose.",
+   "inicio": 4.442,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.56,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hatch",
+   "inicio": 5.68,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.92,
+   "dur": 0.18
+  },
+  {
+   "palabra": "there",
+   "inicio": 6.1,
+   "dur": 0.18
+  },
+  {
+   "palabra": "so",
+   "inicio": 6.28,
+   "dur": 0.22
+  },
+  {
+   "palabra": "rescuers",
+   "inicio": 6.5,
+   "dur": 0.66
+  },
+  {
+   "palabra": "can",
+   "inicio": 7.16,
+   "dur": 0.24
+  },
+  {
+   "palabra": "get",
+   "inicio": 7.4,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in,",
+   "inicio": 7.58,
+   "dur": 0.24
+  },
+  {
+   "palabra": "not",
+   "inicio": 8.14,
+   "dur": 0.2
+  },
+  {
+   "palabra": "so",
+   "inicio": 8.34,
+   "dur": 0.24
+  },
+  {
+   "palabra": "riders",
+   "inicio": 8.58,
+   "dur": 0.32
+  },
+  {
+   "palabra": "can",
+   "inicio": 8.9,
+   "dur": 0.34
+  },
+  {
+   "palabra": "get",
+   "inicio": 9.24,
+   "dur": 0.16
+  },
+  {
+   "palabra": "out.",
+   "inicio": 9.4,
+   "dur": 0.22
+  }
+ ]
+}
