@@ -1,0 +1,627 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Me escondí en el cuarto de mi abuela. Todo seguía igual: la cama tendida, el rosario en la mesita y su olor a café. Los golpes siguieron toda la noche. Pero a las seis, cuando cantó el gallo, pararon. Salí y le pregunté a mi mamá qué era eso. Me dijo que mi abuela, antes de morirse, le había hecho una promesa: que nunca dejaría que esa cosa entrara a la finca. Que por eso la regla. Que por eso, después de las seis, nadie abre. Esa noche volví al cuarto a dormir. Y debajo de la almohada encontré una nota con la letra de mi abuela. Decía: mijo, gracias por no abrir. Ahora le toca a usted cuidar la puerta.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.3,
+   "dur": 0.1
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Me",
+   "inicio": 1.122,
+   "dur": 0.14
+  },
+  {
+   "palabra": "escondí",
+   "inicio": 1.262,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.662,
+   "dur": 0.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.742,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 1.842,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.082,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mi",
+   "inicio": 2.342,
+   "dur": 0.1
+  },
+  {
+   "palabra": "abuela.",
+   "inicio": 2.442,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Todo",
+   "inicio": 3.362,
+   "dur": 0.16
+  },
+  {
+   "palabra": "seguía",
+   "inicio": 3.522,
+   "dur": 0.36
+  },
+  {
+   "palabra": "igual:",
+   "inicio": 3.882,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.642,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cama",
+   "inicio": 4.842,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tendida,",
+   "inicio": 5.062,
+   "dur": 0.54
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.062,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rosario",
+   "inicio": 6.262,
+   "dur": 0.46
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.722,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.822,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mesita",
+   "inicio": 6.882,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.382,
+   "dur": 0.2
+  },
+  {
+   "palabra": "su",
+   "inicio": 7.582,
+   "dur": 0.14
+  },
+  {
+   "palabra": "olor",
+   "inicio": 7.722,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.042,
+   "dur": 0.06
+  },
+  {
+   "palabra": "café.",
+   "inicio": 8.102,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Los",
+   "inicio": 8.929,
+   "dur": 0.18
+  },
+  {
+   "palabra": "golpes",
+   "inicio": 9.109,
+   "dur": 0.44
+  },
+  {
+   "palabra": "siguieron",
+   "inicio": 9.549,
+   "dur": 0.44
+  },
+  {
+   "palabra": "toda",
+   "inicio": 9.989,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.209,
+   "dur": 0.2
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 10.409,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 11.25,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.41,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 11.53,
+   "dur": 0.12
+  },
+  {
+   "palabra": "seis,",
+   "inicio": 11.65,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 12.33,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cantó",
+   "inicio": 12.53,
+   "dur": 0.42
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.95,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gallo,",
+   "inicio": 13.05,
+   "dur": 0.4
+  },
+  {
+   "palabra": "pararon.",
+   "inicio": 13.59,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Salí",
+   "inicio": 14.716,
+   "dur": 0.68
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.396,
+   "dur": 0.32
+  },
+  {
+   "palabra": "le",
+   "inicio": 15.716,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pregunté",
+   "inicio": 15.816,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.276,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mi",
+   "inicio": 16.336,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mamá",
+   "inicio": 16.436,
+   "dur": 0.4
+  },
+  {
+   "palabra": "qué",
+   "inicio": 16.836,
+   "dur": 0.1
+  },
+  {
+   "palabra": "era",
+   "inicio": 16.936,
+   "dur": 0.26
+  },
+  {
+   "palabra": "eso.",
+   "inicio": 17.196,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Me",
+   "inicio": 18.029,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dijo",
+   "inicio": 18.189,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.409,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mi",
+   "inicio": 18.569,
+   "dur": 0.14
+  },
+  {
+   "palabra": "abuela,",
+   "inicio": 18.709,
+   "dur": 0.4
+  },
+  {
+   "palabra": "antes",
+   "inicio": 19.289,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.569,
+   "dur": 0.14
+  },
+  {
+   "palabra": "morirse,",
+   "inicio": 19.709,
+   "dur": 0.44
+  },
+  {
+   "palabra": "le",
+   "inicio": 20.709,
+   "dur": 0.14
+  },
+  {
+   "palabra": "había",
+   "inicio": 20.849,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hecho",
+   "inicio": 21.109,
+   "dur": 0.24
+  },
+  {
+   "palabra": "una",
+   "inicio": 21.349,
+   "dur": 0.16
+  },
+  {
+   "palabra": "promesa:",
+   "inicio": 21.509,
+   "dur": 0.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.689,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 22.809,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dejaría",
+   "inicio": 23.029,
+   "dur": 0.58
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.609,
+   "dur": 0.18
+  },
+  {
+   "palabra": "esa",
+   "inicio": 23.789,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cosa",
+   "inicio": 23.989,
+   "dur": 0.28
+  },
+  {
+   "palabra": "entrara",
+   "inicio": 24.269,
+   "dur": 0.58
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.849,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.949,
+   "dur": 0.08
+  },
+  {
+   "palabra": "finca.",
+   "inicio": 25.029,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Que",
+   "inicio": 25.956,
+   "dur": 0.14
+  },
+  {
+   "palabra": "por",
+   "inicio": 26.096,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eso",
+   "inicio": 26.296,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.496,
+   "dur": 0.18
+  },
+  {
+   "palabra": "regla.",
+   "inicio": 26.676,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Que",
+   "inicio": 27.643,
+   "dur": 0.12
+  },
+  {
+   "palabra": "por",
+   "inicio": 27.763,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eso,",
+   "inicio": 27.963,
+   "dur": 0.24
+  },
+  {
+   "palabra": "después",
+   "inicio": 28.563,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.703,
+   "dur": 0.2
+  },
+  {
+   "palabra": "las",
+   "inicio": 28.903,
+   "dur": 0.12
+  },
+  {
+   "palabra": "seis,",
+   "inicio": 29.023,
+   "dur": 0.3
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 29.723,
+   "dur": 0.22
+  },
+  {
+   "palabra": "abre.",
+   "inicio": 29.943,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Esa",
+   "inicio": 30.836,
+   "dur": 0.3
+  },
+  {
+   "palabra": "noche",
+   "inicio": 31.136,
+   "dur": 0.16
+  },
+  {
+   "palabra": "volví",
+   "inicio": 31.296,
+   "dur": 0.44
+  },
+  {
+   "palabra": "al",
+   "inicio": 31.736,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 31.856,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 32.116,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dormir.",
+   "inicio": 32.296,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 33.142,
+   "dur": 0.4
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 33.542,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.842,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.982,
+   "dur": 0.1
+  },
+  {
+   "palabra": "almohada",
+   "inicio": 34.082,
+   "dur": 0.36
+  },
+  {
+   "palabra": "encontré",
+   "inicio": 34.442,
+   "dur": 0.44
+  },
+  {
+   "palabra": "una",
+   "inicio": 34.882,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nota",
+   "inicio": 35.002,
+   "dur": 0.26
+  },
+  {
+   "palabra": "con",
+   "inicio": 35.262,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.482,
+   "dur": 0.1
+  },
+  {
+   "palabra": "letra",
+   "inicio": 35.582,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 35.902,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 36.002,
+   "dur": 0.12
+  },
+  {
+   "palabra": "abuela.",
+   "inicio": 36.122,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Decía:",
+   "inicio": 37.022,
+   "dur": 0.5
+  },
+  {
+   "palabra": "mijo,",
+   "inicio": 37.942,
+   "dur": 0.46
+  },
+  {
+   "palabra": "gracias",
+   "inicio": 38.662,
+   "dur": 0.32
+  },
+  {
+   "palabra": "por",
+   "inicio": 38.982,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 39.242,
+   "dur": 0.14
+  },
+  {
+   "palabra": "abrir.",
+   "inicio": 39.382,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Ahora",
+   "inicio": 40.161,
+   "dur": 0.24
+  },
+  {
+   "palabra": "le",
+   "inicio": 40.401,
+   "dur": 0.18
+  },
+  {
+   "palabra": "toca",
+   "inicio": 40.581,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 40.801,
+   "dur": 0.12
+  },
+  {
+   "palabra": "usted",
+   "inicio": 40.921,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cuidar",
+   "inicio": 41.161,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 41.601,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta.",
+   "inicio": 41.701,
+   "dur": 0.16
+  }
+ ]
+}
