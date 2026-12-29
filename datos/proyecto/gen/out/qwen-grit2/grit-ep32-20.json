@@ -1,0 +1,305 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, four yellows and a red. For me, four greens and a red. And the two Rogers? They came up on the first of September, more than three days after they sank. When they checked their oxygen tank, they had about twelve minutes left. They said that lemonade tasted like champagne.",
+ "lineas": [
+  {
+   "texto": "For you, four yellows and a red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.823
+  },
+  {
+   "texto": "For me, four greens and a red.",
+   "parrafo": 0,
+   "t0": 3.273,
+   "dur": 2.363
+  },
+  {
+   "texto": "And the two Rogers?",
+   "parrafo": 0,
+   "t0": 6.086,
+   "dur": 1.374
+  },
+  {
+   "texto": "They came up on the first of September, more than three days after they sank.",
+   "parrafo": 0,
+   "t0": 7.96,
+   "dur": 3.953
+  },
+  {
+   "texto": "When they checked their oxygen tank, they had about twelve minutes left.",
+   "parrafo": 0,
+   "t0": 12.363,
+   "dur": 3.533
+  },
+  {
+   "texto": "They said that lemonade tasted like champagne.",
+   "parrafo": 0,
+   "t0": 16.347,
+   "dur": 2.963
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.34
+  },
+  {
+   "palabra": "four",
+   "inicio": 1.1,
+   "dur": 0.42
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 1.52,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.26,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 2.36,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.273,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.453,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 4.033,
+   "dur": 0.34
+  },
+  {
+   "palabra": "greens",
+   "inicio": 4.373,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.793,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.113,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 5.213,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 6.086,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.306,
+   "dur": 0.12
+  },
+  {
+   "palabra": "two",
+   "inicio": 6.426,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Rogers?",
+   "inicio": 6.626,
+   "dur": 0.42
+  },
+  {
+   "palabra": "They",
+   "inicio": 7.96,
+   "dur": 0.14
+  },
+  {
+   "palabra": "came",
+   "inicio": 8.1,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up",
+   "inicio": 8.32,
+   "dur": 0.18
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.5,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.66,
+   "dur": 0.1
+  },
+  {
+   "palabra": "first",
+   "inicio": 8.76,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.98,
+   "dur": 0.18
+  },
+  {
+   "palabra": "September,",
+   "inicio": 9.16,
+   "dur": 0.48
+  },
+  {
+   "palabra": "more",
+   "inicio": 9.94,
+   "dur": 0.16
+  },
+  {
+   "palabra": "than",
+   "inicio": 10.1,
+   "dur": 0.2
+  },
+  {
+   "palabra": "three",
+   "inicio": 10.3,
+   "dur": 0.28
+  },
+  {
+   "palabra": "days",
+   "inicio": 10.58,
+   "dur": 0.28
+  },
+  {
+   "palabra": "after",
+   "inicio": 10.86,
+   "dur": 0.34
+  },
+  {
+   "palabra": "they",
+   "inicio": 11.2,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sank.",
+   "inicio": 11.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "When",
+   "inicio": 12.363,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they",
+   "inicio": 12.523,
+   "dur": 0.16
+  },
+  {
+   "palabra": "checked",
+   "inicio": 12.683,
+   "dur": 0.24
+  },
+  {
+   "palabra": "their",
+   "inicio": 12.923,
+   "dur": 0.18
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 13.103,
+   "dur": 0.42
+  },
+  {
+   "palabra": "tank,",
+   "inicio": 13.523,
+   "dur": 0.42
+  },
+  {
+   "palabra": "they",
+   "inicio": 14.243,
+   "dur": 0.12
+  },
+  {
+   "palabra": "had",
+   "inicio": 14.363,
+   "dur": 0.18
+  },
+  {
+   "palabra": "about",
+   "inicio": 14.543,
+   "dur": 0.18
+  },
+  {
+   "palabra": "twelve",
+   "inicio": 14.723,
+   "dur": 0.26
+  },
+  {
+   "palabra": "minutes",
+   "inicio": 14.983,
+   "dur": 0.32
+  },
+  {
+   "palabra": "left.",
+   "inicio": 15.303,
+   "dur": 0.36
+  },
+  {
+   "palabra": "They",
+   "inicio": 16.347,
+   "dur": 0.14
+  },
+  {
+   "palabra": "said",
+   "inicio": 16.487,
+   "dur": 0.36
+  },
+  {
+   "palabra": "that",
+   "inicio": 16.847,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lemonade",
+   "inicio": 17.087,
+   "dur": 0.42
+  },
+  {
+   "palabra": "tasted",
+   "inicio": 17.507,
+   "dur": 0.52
+  },
+  {
+   "palabra": "like",
+   "inicio": 18.027,
+   "dur": 0.3
+  },
+  {
+   "palabra": "champagne.",
+   "inicio": 18.327,
+   "dur": 0.42
+  }
+ ]
+}
