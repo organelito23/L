@@ -1,2 +1,4 @@
-qwen-calena: leyenda-el-coco-l2
-qwen-calena: ab-airbnb-parte2a-l2
+qwen-calena: leyenda-el-pombero-l
+qwen-calena: ab-escondidas-parte1-l
+qwen-calena: ab-escondidas-parte2a-l
+qwen-calena: ab-escondidas-parte2b-l
