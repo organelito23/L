@@ -1,0 +1,347 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you were left alone in Antarctica, with almost no food? Douglas Mawson really went through it. So we know what it does to a human body. We'll go step by step. The crevasse.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.694
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.144,
+   "dur": 0.777
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 2.371,
+   "dur": 4.904
+  },
+  {
+   "texto": "Today's question: what would happen if you were left alone in Antarctica, with almost no food?",
+   "parrafo": 0,
+   "t0": 7.725,
+   "dur": 5.928
+  },
+  {
+   "texto": "Douglas Mawson really went through it.",
+   "parrafo": 0,
+   "t0": 14.153,
+   "dur": 2.089
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 16.692,
+   "dur": 2.357
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 19.499,
+   "dur": 1.422
+  },
+  {
+   "texto": "The crevasse.",
+   "parrafo": 0,
+   "t0": 21.371,
+   "dur": 1.132
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.144,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.424,
+   "dur": 0.34
+  },
+  {
+   "palabra": "On",
+   "inicio": 2.371,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.591,
+   "dur": 0.26
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 2.851,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.411,
+   "dur": 0.08
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.491,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.711,
+   "dur": 0.14
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.851,
+   "dur": 0.2
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 4.051,
+   "dur": 0.6
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 4.651,
+   "dur": 0.76
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.731,
+   "dur": 0.14
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.871,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 6.171,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.351,
+   "dur": 0.18
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.531,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.711,
+   "dur": 0.1
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.811,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 7.725,
+   "dur": 0.44
+  },
+  {
+   "palabra": "question:",
+   "inicio": 8.165,
+   "dur": 0.4
+  },
+  {
+   "palabra": "what",
+   "inicio": 9.005,
+   "dur": 0.16
+  },
+  {
+   "palabra": "would",
+   "inicio": 9.165,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happen",
+   "inicio": 9.305,
+   "dur": 0.34
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.645,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 9.845,
+   "dur": 0.2
+  },
+  {
+   "palabra": "were",
+   "inicio": 10.045,
+   "dur": 0.14
+  },
+  {
+   "palabra": "left",
+   "inicio": 10.185,
+   "dur": 0.22
+  },
+  {
+   "palabra": "alone",
+   "inicio": 10.405,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.785,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Antarctica,",
+   "inicio": 10.965,
+   "dur": 0.58
+  },
+  {
+   "palabra": "with",
+   "inicio": 12.125,
+   "dur": 0.14
+  },
+  {
+   "palabra": "almost",
+   "inicio": 12.265,
+   "dur": 0.42
+  },
+  {
+   "palabra": "no",
+   "inicio": 12.685,
+   "dur": 0.3
+  },
+  {
+   "palabra": "food?",
+   "inicio": 12.985,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Douglas",
+   "inicio": 14.153,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Mawson",
+   "inicio": 14.413,
+   "dur": 0.52
+  },
+  {
+   "palabra": "really",
+   "inicio": 14.933,
+   "dur": 0.38
+  },
+  {
+   "palabra": "went",
+   "inicio": 15.313,
+   "dur": 0.3
+  },
+  {
+   "palabra": "through",
+   "inicio": 15.613,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it.",
+   "inicio": 15.833,
+   "dur": 0.22
+  },
+  {
+   "palabra": "So",
+   "inicio": 16.692,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 16.912,
+   "dur": 0.14
+  },
+  {
+   "palabra": "know",
+   "inicio": 17.052,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 17.252,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 17.412,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 17.532,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.772,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.952,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 18.072,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body.",
+   "inicio": 18.292,
+   "dur": 0.42
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 19.499,
+   "dur": 0.26
+  },
+  {
+   "palabra": "go",
+   "inicio": 19.759,
+   "dur": 0.16
+  },
+  {
+   "palabra": "step",
+   "inicio": 19.919,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 20.239,
+   "dur": 0.26
+  },
+  {
+   "palabra": "step.",
+   "inicio": 20.499,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 21.371,
+   "dur": 0.12
+  },
+  {
+   "palabra": "crevasse.",
+   "inicio": 21.491,
+   "dur": 0.88
+  }
+ ]
+}
