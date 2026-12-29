@@ -1,0 +1,220 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And next to you, me. A tardigrade. Half a millimeter long. Let's see who does better. First, Phineas. He's twenty-five, and he's the foreman of a crew blasting rock to make way for a railroad.",
+ "lineas": [
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.786
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 2.236,
+   "dur": 1.194
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 3.88,
+   "dur": 1.828
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 6.157,
+   "dur": 1.381
+  },
+  {
+   "texto": "First, Phineas.",
+   "parrafo": 1,
+   "t0": 7.988,
+   "dur": 1.316
+  },
+  {
+   "texto": "He's twenty-five, and he's the foreman of a crew blasting rock to make way for a railroad.",
+   "parrafo": 1,
+   "t0": 9.754,
+   "dur": 5.146
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me.",
+   "inicio": 1.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.236,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.396,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Half",
+   "inicio": 3.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 4.44,
+   "dur": 0.38
+  },
+  {
+   "palabra": "long.",
+   "inicio": 4.82,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 6.157,
+   "dur": 0.32
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.477,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.637,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 6.757,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 6.977,
+   "dur": 0.28
+  },
+  {
+   "palabra": "First,",
+   "inicio": 7.988,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Phineas.",
+   "inicio": 8.688,
+   "dur": 0.48
+  },
+  {
+   "palabra": "He's",
+   "inicio": 9.754,
+   "dur": 0.24
+  },
+  {
+   "palabra": "twenty-five,",
+   "inicio": 10.042,
+   "dur": 0.432
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.954,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he's",
+   "inicio": 11.094,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.334,
+   "dur": 0.12
+  },
+  {
+   "palabra": "foreman",
+   "inicio": 11.454,
+   "dur": 0.42
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.874,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.994,
+   "dur": 0.12
+  },
+  {
+   "palabra": "crew",
+   "inicio": 12.114,
+   "dur": 0.24
+  },
+  {
+   "palabra": "blasting",
+   "inicio": 12.354,
+   "dur": 0.56
+  },
+  {
+   "palabra": "rock",
+   "inicio": 12.914,
+   "dur": 0.38
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.294,
+   "dur": 0.2
+  },
+  {
+   "palabra": "make",
+   "inicio": 13.494,
+   "dur": 0.18
+  },
+  {
+   "palabra": "way",
+   "inicio": 13.674,
+   "dur": 0.22
+  },
+  {
+   "palabra": "for",
+   "inicio": 13.894,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.114,
+   "dur": 0.1
+  },
+  {
+   "palabra": "railroad.",
+   "inicio": 14.214,
+   "dur": 0.32
+  }
+ ]
+}
