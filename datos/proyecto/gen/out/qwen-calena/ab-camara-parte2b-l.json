@@ -1,0 +1,312 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Abrí la grabación de ayer, a las tres y diecisiete. La persona estaba parada frente a mi puerta, igual que siempre. Pero a las tres y dieciocho, la puerta se abrió desde adentro. Y el que le abrió... era yo. En piyama, con los ojos cerrados. En la grabación, la persona entra a mi casa. Y nunca sale.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Abrí",
+   "inicio": 1.163,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.503,
+   "dur": 0.08
+  },
+  {
+   "palabra": "grabación",
+   "inicio": 1.583,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.003,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ayer,",
+   "inicio": 2.163,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.763,
+   "dur": 0.22
+  },
+  {
+   "palabra": "las",
+   "inicio": 2.983,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tres",
+   "inicio": 3.103,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.403,
+   "dur": 0.28
+  },
+  {
+   "palabra": "diecisiete.",
+   "inicio": 3.683,
+   "dur": 0.56
+  },
+  {
+   "palabra": "La",
+   "inicio": 4.884,
+   "dur": 0.14
+  },
+  {
+   "palabra": "persona",
+   "inicio": 5.024,
+   "dur": 0.3
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 5.324,
+   "dur": 0.26
+  },
+  {
+   "palabra": "parada",
+   "inicio": 5.584,
+   "dur": 0.52
+  },
+  {
+   "palabra": "frente",
+   "inicio": 6.104,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.344,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mi",
+   "inicio": 6.584,
+   "dur": 0.08
+  },
+  {
+   "palabra": "puerta,",
+   "inicio": 6.664,
+   "dur": 0.36
+  },
+  {
+   "palabra": "igual",
+   "inicio": 7.544,
+   "dur": 0.1
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.644,
+   "dur": 0.22
+  },
+  {
+   "palabra": "siempre.",
+   "inicio": 7.864,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 8.89,
+   "dur": 0.06
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.89,
+   "dur": 0.06
+  },
+  {
+   "palabra": "las",
+   "inicio": 8.89,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tres",
+   "inicio": 8.89,
+   "dur": 0.06
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.89,
+   "dur": 0.06
+  },
+  {
+   "palabra": "dieciocho,",
+   "inicio": 8.89,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.89,
+   "dur": 0.32
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 9.21,
+   "dur": 2.02
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.23,
+   "dur": 0.28
+  },
+  {
+   "palabra": "abrió",
+   "inicio": 11.51,
+   "dur": 0.3
+  },
+  {
+   "palabra": "desde",
+   "inicio": 11.81,
+   "dur": 0.16
+  },
+  {
+   "palabra": "adentro.",
+   "inicio": 11.97,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Y",
+   "inicio": 13.039,
+   "dur": 0.44
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.479,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.599,
+   "dur": 0.12
+  },
+  {
+   "palabra": "le",
+   "inicio": 13.719,
+   "dur": 0.1
+  },
+  {
+   "palabra": "abrió...",
+   "inicio": 13.819,
+   "dur": 0.78
+  },
+  {
+   "palabra": "era",
+   "inicio": 14.599,
+   "dur": 0.52
+  },
+  {
+   "palabra": "yo.",
+   "inicio": 15.119,
+   "dur": 0.26
+  },
+  {
+   "palabra": "En",
+   "inicio": 16.037,
+   "dur": 0.16
+  },
+  {
+   "palabra": "piyama,",
+   "inicio": 16.197,
+   "dur": 0.46
+  },
+  {
+   "palabra": "con",
+   "inicio": 16.757,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 16.877,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 17.017,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cerrados.",
+   "inicio": 17.177,
+   "dur": 0.5
+  },
+  {
+   "palabra": "En",
+   "inicio": 18.39,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.53,
+   "dur": 0.1
+  },
+  {
+   "palabra": "grabación,",
+   "inicio": 18.63,
+   "dur": 0.56
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.55,
+   "dur": 0.36
+  },
+  {
+   "palabra": "persona",
+   "inicio": 19.91,
+   "dur": 0.38
+  },
+  {
+   "palabra": "entra",
+   "inicio": 20.29,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.65,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mi",
+   "inicio": 20.81,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 20.91,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 21.839,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 22.179,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sale.",
+   "inicio": 22.419,
+   "dur": 0.4
+  }
+ ]
+}
