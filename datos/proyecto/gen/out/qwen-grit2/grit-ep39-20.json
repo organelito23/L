@@ -1,0 +1,334 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Let's look at the scoreboard. The blast. The bar. The ride. The infection. The years after. For you, three yellows and two reds. For me, three greens, a yellow and a red. And Phineas Gage? His skull and the iron bar are still kept at Harvard, and doctors still learn from him today.",
+ "lineas": [
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.367
+  },
+  {
+   "texto": "The blast.",
+   "parrafo": 0,
+   "t0": 1.817,
+   "dur": 0.774
+  },
+  {
+   "texto": "The bar.",
+   "parrafo": 0,
+   "t0": 3.041,
+   "dur": 0.715
+  },
+  {
+   "texto": "The ride.",
+   "parrafo": 0,
+   "t0": 4.206,
+   "dur": 0.857
+  },
+  {
+   "texto": "The infection.",
+   "parrafo": 0,
+   "t0": 5.513,
+   "dur": 1.176
+  },
+  {
+   "texto": "The years after.",
+   "parrafo": 0,
+   "t0": 7.14,
+   "dur": 1.333
+  },
+  {
+   "texto": "For you, three yellows and two reds.",
+   "parrafo": 0,
+   "t0": 8.923,
+   "dur": 2.607
+  },
+  {
+   "texto": "For me, three greens, a yellow and a red.",
+   "parrafo": 0,
+   "t0": 11.979,
+   "dur": 3.469
+  },
+  {
+   "texto": "And Phineas Gage?",
+   "parrafo": 0,
+   "t0": 15.898,
+   "dur": 1.63
+  },
+  {
+   "texto": "His skull and the iron bar are still kept at Harvard, and doctors still learn from him today.",
+   "parrafo": 0,
+   "t0": 18.028,
+   "dur": 5.013
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Let's",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "look",
+   "inicio": 0.3,
+   "dur": 0.16
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.46,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.58,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 0.66,
+   "dur": 0.46
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.817,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blast.",
+   "inicio": 1.957,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.041,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bar.",
+   "inicio": 3.181,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.206,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ride.",
+   "inicio": 4.346,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.513,
+   "dur": 0.14
+  },
+  {
+   "palabra": "infection.",
+   "inicio": 5.653,
+   "dur": 0.42
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "years",
+   "inicio": 7.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "after.",
+   "inicio": 7.56,
+   "dur": 0.44
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.923,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 9.103,
+   "dur": 0.28
+  },
+  {
+   "palabra": "three",
+   "inicio": 9.783,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 10.043,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.603,
+   "dur": 0.1
+  },
+  {
+   "palabra": "two",
+   "inicio": 10.703,
+   "dur": 0.24
+  },
+  {
+   "palabra": "reds.",
+   "inicio": 10.943,
+   "dur": 0.5
+  },
+  {
+   "palabra": "For",
+   "inicio": 11.979,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 12.159,
+   "dur": 0.3
+  },
+  {
+   "palabra": "three",
+   "inicio": 12.839,
+   "dur": 0.28
+  },
+  {
+   "palabra": "greens,",
+   "inicio": 13.119,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.959,
+   "dur": 0.08
+  },
+  {
+   "palabra": "yellow",
+   "inicio": 14.039,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.339,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.799,
+   "dur": 0.16
+  },
+  {
+   "palabra": "red.",
+   "inicio": 14.959,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 15.898,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Phineas",
+   "inicio": 16.258,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Gage?",
+   "inicio": 16.838,
+   "dur": 0.34
+  },
+  {
+   "palabra": "His",
+   "inicio": 18.028,
+   "dur": 0.16
+  },
+  {
+   "palabra": "skull",
+   "inicio": 18.188,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 18.648,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.868,
+   "dur": 0.12
+  },
+  {
+   "palabra": "iron",
+   "inicio": 18.988,
+   "dur": 0.3
+  },
+  {
+   "palabra": "bar",
+   "inicio": 19.288,
+   "dur": 0.28
+  },
+  {
+   "palabra": "are",
+   "inicio": 19.568,
+   "dur": 0.2
+  },
+  {
+   "palabra": "still",
+   "inicio": 19.768,
+   "dur": 0.24
+  },
+  {
+   "palabra": "kept",
+   "inicio": 20.008,
+   "dur": 0.24
+  },
+  {
+   "palabra": "at",
+   "inicio": 20.248,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Harvard,",
+   "inicio": 20.408,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 20.908,
+   "dur": 0.1
+  },
+  {
+   "palabra": "doctors",
+   "inicio": 21.008,
+   "dur": 0.42
+  },
+  {
+   "palabra": "still",
+   "inicio": 21.428,
+   "dur": 0.38
+  },
+  {
+   "palabra": "learn",
+   "inicio": 21.808,
+   "dur": 0.28
+  },
+  {
+   "palabra": "from",
+   "inicio": 22.088,
+   "dur": 0.22
+  },
+  {
+   "palabra": "him",
+   "inicio": 22.308,
+   "dur": 0.16
+  },
+  {
+   "palabra": "today.",
+   "inicio": 22.468,
+   "dur": 0.28
+  }
+ ]
+}
