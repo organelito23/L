@@ -1,0 +1,209 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Mertz gets sick. He gets weaker every day, and stops making sense. On the eighth of January, he dies. Mawson is very sick too. The skin on the bottom of his feet comes off.",
+ "lineas": [
+  {
+   "texto": "Mertz gets sick.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.372
+  },
+  {
+   "texto": "He gets weaker every day, and stops making sense.",
+   "parrafo": 0,
+   "t0": 1.822,
+   "dur": 2.913
+  },
+  {
+   "texto": "On the eighth of January, he dies.",
+   "parrafo": 0,
+   "t0": 5.184,
+   "dur": 2.1
+  },
+  {
+   "texto": "Mawson is very sick too.",
+   "parrafo": 0,
+   "t0": 7.734,
+   "dur": 1.671
+  },
+  {
+   "texto": "The skin on the bottom of his feet comes off.",
+   "parrafo": 0,
+   "t0": 9.855,
+   "dur": 2.11
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Mertz",
+   "inicio": 0.0,
+   "dur": 0.58
+  },
+  {
+   "palabra": "gets",
+   "inicio": 0.58,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sick.",
+   "inicio": 0.72,
+   "dur": 0.36
+  },
+  {
+   "palabra": "He",
+   "inicio": 1.822,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gets",
+   "inicio": 1.962,
+   "dur": 0.18
+  },
+  {
+   "palabra": "weaker",
+   "inicio": 2.142,
+   "dur": 0.32
+  },
+  {
+   "palabra": "every",
+   "inicio": 2.462,
+   "dur": 0.4
+  },
+  {
+   "palabra": "day,",
+   "inicio": 2.862,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.362,
+   "dur": 0.1
+  },
+  {
+   "palabra": "stops",
+   "inicio": 3.462,
+   "dur": 0.26
+  },
+  {
+   "palabra": "making",
+   "inicio": 3.722,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sense.",
+   "inicio": 4.062,
+   "dur": 0.32
+  },
+  {
+   "palabra": "On",
+   "inicio": 5.184,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.324,
+   "dur": 0.12
+  },
+  {
+   "palabra": "eighth",
+   "inicio": 5.444,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.684,
+   "dur": 0.16
+  },
+  {
+   "palabra": "January,",
+   "inicio": 5.844,
+   "dur": 0.4
+  },
+  {
+   "palabra": "he",
+   "inicio": 6.584,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dies.",
+   "inicio": 6.684,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Mawson",
+   "inicio": 7.734,
+   "dur": 0.46
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.194,
+   "dur": 0.16
+  },
+  {
+   "palabra": "very",
+   "inicio": 8.354,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sick",
+   "inicio": 8.594,
+   "dur": 0.26
+  },
+  {
+   "palabra": "too.",
+   "inicio": 8.854,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.855,
+   "dur": 0.1
+  },
+  {
+   "palabra": "skin",
+   "inicio": 9.955,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.275,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.455,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bottom",
+   "inicio": 10.555,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.775,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 10.935,
+   "dur": 0.14
+  },
+  {
+   "palabra": "feet",
+   "inicio": 11.075,
+   "dur": 0.2
+  },
+  {
+   "palabra": "comes",
+   "inicio": 11.275,
+   "dur": 0.26
+  },
+  {
+   "palabra": "off.",
+   "inicio": 11.535,
+   "dur": 0.3
+  }
+ ]
+}
