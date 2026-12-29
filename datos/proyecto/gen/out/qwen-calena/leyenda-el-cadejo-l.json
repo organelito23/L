@@ -1,0 +1,792 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si de noche, en una calle sola, oís cadenas detrás de vos... no es un borracho. Es el Cadejo, la leyenda más famosa de Guatemala, El Salvador y Honduras. Y dicen que son dos perros. El blanco cuida a los que caminan solos de madrugada, y a los borrachos que no encuentran la casa: se les pone al lado, y no deja que nadie les haga nada. Pero el negro... el negro es grandote, tiene cascos de cabra, los ojos rojos como brasas, aliento de fuego... y arrastra cadenas. Si te lame la boca, te sigue nueve días. Y al noveno... se lleva tu alma. Por eso los abuelos dicen que, si te lo encontrás, no le hablés, porque te puede volver loco. Así que si esta noche vas solo... y detrás de vos suenan cadenas... mirá bien el color del perro. Porque si es blanco, te está cuidando. Y si es negro... no es un borracho.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 0.32,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 1.16,
+   "dur": 0.16
+  },
+  {
+   "palabra": "calle",
+   "inicio": 1.32,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sola,",
+   "inicio": 1.6,
+   "dur": 0.42
+  },
+  {
+   "palabra": "oís",
+   "inicio": 2.44,
+   "dur": 0.46
+  },
+  {
+   "palabra": "cadenas",
+   "inicio": 2.9,
+   "dur": 0.36
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 3.26,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.7,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vos...",
+   "inicio": 3.8,
+   "dur": 1.08
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.88,
+   "dur": 0.24
+  },
+  {
+   "palabra": "es",
+   "inicio": 5.12,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 5.3,
+   "dur": 0.12
+  },
+  {
+   "palabra": "borracho.",
+   "inicio": 5.42,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Es",
+   "inicio": 6.571,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.771,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cadejo,",
+   "inicio": 6.911,
+   "dur": 0.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.531,
+   "dur": 0.06
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 7.591,
+   "dur": 0.44
+  },
+  {
+   "palabra": "más",
+   "inicio": 8.031,
+   "dur": 0.22
+  },
+  {
+   "palabra": "famosa",
+   "inicio": 8.251,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.691,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Guatemala,",
+   "inicio": 8.791,
+   "dur": 0.46
+  },
+  {
+   "palabra": "El",
+   "inicio": 9.731,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Salvador",
+   "inicio": 9.811,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.171,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Honduras.",
+   "inicio": 10.431,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Y",
+   "inicio": 11.504,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 11.644,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.904,
+   "dur": 0.14
+  },
+  {
+   "palabra": "son",
+   "inicio": 12.044,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dos",
+   "inicio": 12.224,
+   "dur": 0.18
+  },
+  {
+   "palabra": "perros.",
+   "inicio": 12.404,
+   "dur": 0.4
+  },
+  {
+   "palabra": "El",
+   "inicio": 13.461,
+   "dur": 0.16
+  },
+  {
+   "palabra": "blanco",
+   "inicio": 13.621,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cuida",
+   "inicio": 13.961,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.341,
+   "dur": 0.1
+  },
+  {
+   "palabra": "los",
+   "inicio": 14.441,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.561,
+   "dur": 0.12
+  },
+  {
+   "palabra": "caminan",
+   "inicio": 14.681,
+   "dur": 0.48
+  },
+  {
+   "palabra": "solos",
+   "inicio": 15.16,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.601,
+   "dur": 0.08
+  },
+  {
+   "palabra": "madrugada,",
+   "inicio": 15.681,
+   "dur": 0.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.58,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.9,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 16.961,
+   "dur": 0.1
+  },
+  {
+   "palabra": "borrachos",
+   "inicio": 17.06,
+   "dur": 0.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.58,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 17.72,
+   "dur": 0.12
+  },
+  {
+   "palabra": "encuentran",
+   "inicio": 17.841,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.26,
+   "dur": 0.12
+  },
+  {
+   "palabra": "casa:",
+   "inicio": 18.38,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "les",
+   "inicio": 19.4,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pone",
+   "inicio": 19.521,
+   "dur": 0.26
+  },
+  {
+   "palabra": "al",
+   "inicio": 19.781,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lado,",
+   "inicio": 19.94,
+   "dur": 0.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.48,
+   "dur": 0.12
+  },
+  {
+   "palabra": "no",
+   "inicio": 20.6,
+   "dur": 0.12
+  },
+  {
+   "palabra": "deja",
+   "inicio": 20.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.94,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 21.1,
+   "dur": 0.24
+  },
+  {
+   "palabra": "les",
+   "inicio": 21.341,
+   "dur": 0.22
+  },
+  {
+   "palabra": "haga",
+   "inicio": 21.56,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 21.74,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 22.602,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.802,
+   "dur": 0.18
+  },
+  {
+   "palabra": "negro...",
+   "inicio": 22.982,
+   "dur": 0.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.782,
+   "dur": 0.22
+  },
+  {
+   "palabra": "negro",
+   "inicio": 24.002,
+   "dur": 0.22
+  },
+  {
+   "palabra": "es",
+   "inicio": 24.222,
+   "dur": 0.16
+  },
+  {
+   "palabra": "grandote,",
+   "inicio": 24.382,
+   "dur": 0.54
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 25.122,
+   "dur": 0.32
+  },
+  {
+   "palabra": "cascos",
+   "inicio": 25.442,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.802,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cabra,",
+   "inicio": 25.922,
+   "dur": 0.4
+  },
+  {
+   "palabra": "los",
+   "inicio": 26.802,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 26.942,
+   "dur": 0.26
+  },
+  {
+   "palabra": "rojos",
+   "inicio": 27.202,
+   "dur": 0.48
+  },
+  {
+   "palabra": "como",
+   "inicio": 27.682,
+   "dur": 0.22
+  },
+  {
+   "palabra": "brasas,",
+   "inicio": 27.902,
+   "dur": 0.62
+  },
+  {
+   "palabra": "aliento",
+   "inicio": 28.862,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.142,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fuego...",
+   "inicio": 29.322,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.642,
+   "dur": 0.56
+  },
+  {
+   "palabra": "arrastra",
+   "inicio": 30.202,
+   "dur": 0.42
+  },
+  {
+   "palabra": "cadenas.",
+   "inicio": 30.622,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Si",
+   "inicio": 31.715,
+   "dur": 0.2
+  },
+  {
+   "palabra": "te",
+   "inicio": 31.915,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lame",
+   "inicio": 32.055,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.215,
+   "dur": 0.16
+  },
+  {
+   "palabra": "boca,",
+   "inicio": 32.375,
+   "dur": 0.24
+  },
+  {
+   "palabra": "te",
+   "inicio": 32.995,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 33.135,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nueve",
+   "inicio": 33.395,
+   "dur": 0.38
+  },
+  {
+   "palabra": "días.",
+   "inicio": 33.775,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Y",
+   "inicio": 34.77,
+   "dur": 0.16
+  },
+  {
+   "palabra": "al",
+   "inicio": 34.93,
+   "dur": 0.1
+  },
+  {
+   "palabra": "noveno...",
+   "inicio": 35.03,
+   "dur": 0.66
+  },
+  {
+   "palabra": "se",
+   "inicio": 35.69,
+   "dur": 0.44
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 36.13,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tu",
+   "inicio": 36.37,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alma.",
+   "inicio": 36.55,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Por",
+   "inicio": 37.452,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eso",
+   "inicio": 37.612,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 37.772,
+   "dur": 0.16
+  },
+  {
+   "palabra": "abuelos",
+   "inicio": 37.932,
+   "dur": 0.42
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 38.352,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que,",
+   "inicio": 38.612,
+   "dur": 0.24
+  },
+  {
+   "palabra": "si",
+   "inicio": 39.232,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.372,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lo",
+   "inicio": 39.492,
+   "dur": 0.1
+  },
+  {
+   "palabra": "encontrás,",
+   "inicio": 39.592,
+   "dur": 0.54
+  },
+  {
+   "palabra": "no",
+   "inicio": 40.472,
+   "dur": 0.1
+  },
+  {
+   "palabra": "le",
+   "inicio": 40.572,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hablés,",
+   "inicio": 40.692,
+   "dur": 0.38
+  },
+  {
+   "palabra": "porque",
+   "inicio": 41.352,
+   "dur": 0.26
+  },
+  {
+   "palabra": "te",
+   "inicio": 41.612,
+   "dur": 0.18
+  },
+  {
+   "palabra": "puede",
+   "inicio": 41.792,
+   "dur": 0.2
+  },
+  {
+   "palabra": "volver",
+   "inicio": 41.992,
+   "dur": 0.28
+  },
+  {
+   "palabra": "loco.",
+   "inicio": 42.272,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Así",
+   "inicio": 43.274,
+   "dur": 0.156
+  },
+  {
+   "palabra": "que",
+   "inicio": 43.447,
+   "dur": 0.156
+  },
+  {
+   "palabra": "si",
+   "inicio": 43.777,
+   "dur": 0.12
+  },
+  {
+   "palabra": "esta",
+   "inicio": 43.897,
+   "dur": 0.38
+  },
+  {
+   "palabra": "noche",
+   "inicio": 44.277,
+   "dur": 0.24
+  },
+  {
+   "palabra": "vas",
+   "inicio": 44.517,
+   "dur": 0.26
+  },
+  {
+   "palabra": "solo...",
+   "inicio": 44.777,
+   "dur": 0.96
+  },
+  {
+   "palabra": "y",
+   "inicio": 45.737,
+   "dur": 0.26
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 45.997,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 46.317,
+   "dur": 0.06
+  },
+  {
+   "palabra": "vos",
+   "inicio": 46.377,
+   "dur": 0.18
+  },
+  {
+   "palabra": "suenan",
+   "inicio": 46.557,
+   "dur": 0.36
+  },
+  {
+   "palabra": "cadenas...",
+   "inicio": 46.917,
+   "dur": 1.22
+  },
+  {
+   "palabra": "mirá",
+   "inicio": 48.137,
+   "dur": 0.34
+  },
+  {
+   "palabra": "bien",
+   "inicio": 48.477,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 48.577,
+   "dur": 0.14
+  },
+  {
+   "palabra": "color",
+   "inicio": 48.717,
+   "dur": 0.2
+  },
+  {
+   "palabra": "del",
+   "inicio": 48.917,
+   "dur": 0.2
+  },
+  {
+   "palabra": "perro.",
+   "inicio": 49.117,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Porque",
+   "inicio": 50.085,
+   "dur": 0.135
+  },
+  {
+   "palabra": "si",
+   "inicio": 50.37,
+   "dur": 0.18
+  },
+  {
+   "palabra": "es",
+   "inicio": 50.55,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blanco,",
+   "inicio": 50.69,
+   "dur": 0.36
+  },
+  {
+   "palabra": "te",
+   "inicio": 51.11,
+   "dur": 0.2
+  },
+  {
+   "palabra": "está",
+   "inicio": 51.31,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuidando.",
+   "inicio": 51.49,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Y",
+   "inicio": 52.585,
+   "dur": 0.16
+  },
+  {
+   "palabra": "si",
+   "inicio": 52.745,
+   "dur": 0.08
+  },
+  {
+   "palabra": "es",
+   "inicio": 52.825,
+   "dur": 0.12
+  },
+  {
+   "palabra": "negro...",
+   "inicio": 52.945,
+   "dur": 0.82
+  },
+  {
+   "palabra": "no",
+   "inicio": 53.765,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 54.065,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 54.225,
+   "dur": 0.1
+  },
+  {
+   "palabra": "borracho.",
+   "inicio": 54.325,
+   "dur": 0.4
+  }
+ ]
+}
