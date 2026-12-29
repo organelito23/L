@@ -1,1 +1,3 @@
-qwen-calena: leyenda-la-mula-sin-cabeza-l
+qwen-calena: ab-reflejo-parte1-l
+qwen-calena: ab-reflejo-parte2a-l
+qwen-calena: ab-reflejo-parte2b-l
