@@ -1,0 +1,202 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Then, in August, nineteen twenty three, a ship comes out of the fog. The rescuers find Ada alive, with Vic the cat by her side. She has been on the island for almost two years.",
+ "lineas": [
+  {
+   "texto": "Then, in August, nineteen twenty three, a ship comes out of the fog.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.951
+  },
+  {
+   "texto": "The rescuers find Ada alive, with Vic the cat by her side.",
+   "parrafo": 0,
+   "t0": 4.401,
+   "dur": 4.316
+  },
+  {
+   "texto": "She has been on the island for almost two years.",
+   "parrafo": 0,
+   "t0": 9.167,
+   "dur": 3.175
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Then,",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 0.36,
+   "dur": 0.08
+  },
+  {
+   "palabra": "August,",
+   "inicio": 0.44,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.78,
+   "dur": 0.38
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 1.16,
+   "dur": 0.44
+  },
+  {
+   "palabra": "three,",
+   "inicio": 1.6,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.3,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 2.4,
+   "dur": 0.24
+  },
+  {
+   "palabra": "comes",
+   "inicio": 2.64,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out",
+   "inicio": 2.92,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.28,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fog.",
+   "inicio": 3.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.401,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rescuers",
+   "inicio": 4.521,
+   "dur": 0.7
+  },
+  {
+   "palabra": "find",
+   "inicio": 5.221,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Ada",
+   "inicio": 5.501,
+   "dur": 0.4
+  },
+  {
+   "palabra": "alive,",
+   "inicio": 5.901,
+   "dur": 0.62
+  },
+  {
+   "palabra": "with",
+   "inicio": 6.901,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Vic",
+   "inicio": 7.021,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.281,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cat",
+   "inicio": 7.521,
+   "dur": 0.24
+  },
+  {
+   "palabra": "by",
+   "inicio": 7.761,
+   "dur": 0.24
+  },
+  {
+   "palabra": "her",
+   "inicio": 8.001,
+   "dur": 0.16
+  },
+  {
+   "palabra": "side.",
+   "inicio": 8.161,
+   "dur": 0.34
+  },
+  {
+   "palabra": "She",
+   "inicio": 9.167,
+   "dur": 0.24
+  },
+  {
+   "palabra": "has",
+   "inicio": 9.407,
+   "dur": 0.18
+  },
+  {
+   "palabra": "been",
+   "inicio": 9.587,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 9.787,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.047,
+   "dur": 0.12
+  },
+  {
+   "palabra": "island",
+   "inicio": 10.167,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 10.447,
+   "dur": 0.24
+  },
+  {
+   "palabra": "almost",
+   "inicio": 10.687,
+   "dur": 0.48
+  },
+  {
+   "palabra": "two",
+   "inicio": 11.167,
+   "dur": 0.38
+  },
+  {
+   "palabra": "years.",
+   "inicio": 11.547,
+   "dur": 0.42
+  }
+ ]
+}
