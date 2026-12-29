@@ -1,0 +1,322 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "April, nineteen seventy. A spaceship is on its way to the Moon, with three men on board. Everything is going fine. Then there's a bang. Warning lights come on all over the panel. Outside the window, something is leaking into space. Their oxygen. And they're more than three hundred thousand kilometers from home.",
+ "lineas": [
+  {
+   "texto": "April, nineteen seventy.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.713
+  },
+  {
+   "texto": "A spaceship is on its way to the Moon, with three men on board.",
+   "parrafo": 0,
+   "t0": 2.163,
+   "dur": 3.42
+  },
+  {
+   "texto": "Everything is going fine.",
+   "parrafo": 0,
+   "t0": 6.033,
+   "dur": 1.811
+  },
+  {
+   "texto": "Then there's a bang.",
+   "parrafo": 0,
+   "t0": 8.294,
+   "dur": 1.336
+  },
+  {
+   "texto": "Warning lights come on all over the panel.",
+   "parrafo": 0,
+   "t0": 10.08,
+   "dur": 2.747
+  },
+  {
+   "texto": "Outside the window, something is leaking into space.",
+   "parrafo": 0,
+   "t0": 13.276,
+   "dur": 3.204
+  },
+  {
+   "texto": "Their oxygen.",
+   "parrafo": 0,
+   "t0": 16.931,
+   "dur": 0.956
+  },
+  {
+   "texto": "And they're more than three hundred thousand kilometers from home.",
+   "parrafo": 0,
+   "t0": 18.337,
+   "dur": 3.215
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "April,",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.56,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seventy.",
+   "inicio": 0.84,
+   "dur": 0.44
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.163,
+   "dur": 0.14
+  },
+  {
+   "palabra": "spaceship",
+   "inicio": 2.303,
+   "dur": 0.48
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.783,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 3.003,
+   "dur": 0.2
+  },
+  {
+   "palabra": "its",
+   "inicio": 3.203,
+   "dur": 0.16
+  },
+  {
+   "palabra": "way",
+   "inicio": 3.363,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.543,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.663,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Moon,",
+   "inicio": 3.783,
+   "dur": 0.24
+  },
+  {
+   "palabra": "with",
+   "inicio": 4.143,
+   "dur": 0.14
+  },
+  {
+   "palabra": "three",
+   "inicio": 4.283,
+   "dur": 0.24
+  },
+  {
+   "palabra": "men",
+   "inicio": 4.523,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.823,
+   "dur": 0.22
+  },
+  {
+   "palabra": "board.",
+   "inicio": 5.043,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Everything",
+   "inicio": 6.033,
+   "dur": 0.46
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.493,
+   "dur": 0.3
+  },
+  {
+   "palabra": "going",
+   "inicio": 6.793,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fine.",
+   "inicio": 7.033,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Then",
+   "inicio": 8.294,
+   "dur": 0.18
+  },
+  {
+   "palabra": "there's",
+   "inicio": 8.474,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.734,
+   "dur": 0.08
+  },
+  {
+   "palabra": "bang.",
+   "inicio": 8.814,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Warning",
+   "inicio": 10.08,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lights",
+   "inicio": 10.34,
+   "dur": 0.36
+  },
+  {
+   "palabra": "come",
+   "inicio": 10.7,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 11.02,
+   "dur": 0.2
+  },
+  {
+   "palabra": "all",
+   "inicio": 11.22,
+   "dur": 0.4
+  },
+  {
+   "palabra": "over",
+   "inicio": 11.62,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.9,
+   "dur": 0.16
+  },
+  {
+   "palabra": "panel.",
+   "inicio": 12.06,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Outside",
+   "inicio": 13.276,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.616,
+   "dur": 0.3
+  },
+  {
+   "palabra": "window,",
+   "inicio": 13.916,
+   "dur": 0.28
+  },
+  {
+   "palabra": "something",
+   "inicio": 14.436,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.716,
+   "dur": 0.3
+  },
+  {
+   "palabra": "leaking",
+   "inicio": 15.016,
+   "dur": 0.4
+  },
+  {
+   "palabra": "into",
+   "inicio": 15.416,
+   "dur": 0.3
+  },
+  {
+   "palabra": "space.",
+   "inicio": 15.716,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Their",
+   "inicio": 16.931,
+   "dur": 0.16
+  },
+  {
+   "palabra": "oxygen.",
+   "inicio": 17.091,
+   "dur": 0.4
+  },
+  {
+   "palabra": "And",
+   "inicio": 18.337,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they're",
+   "inicio": 18.497,
+   "dur": 0.16
+  },
+  {
+   "palabra": "more",
+   "inicio": 18.657,
+   "dur": 0.16
+  },
+  {
+   "palabra": "than",
+   "inicio": 18.817,
+   "dur": 0.2
+  },
+  {
+   "palabra": "three",
+   "inicio": 19.017,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 19.377,
+   "dur": 0.4
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 19.777,
+   "dur": 0.42
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 20.197,
+   "dur": 0.48
+  },
+  {
+   "palabra": "from",
+   "inicio": 20.677,
+   "dur": 0.38
+  },
+  {
+   "palabra": "home.",
+   "inicio": 21.057,
+   "dur": 0.26
+  }
+ ]
+}
