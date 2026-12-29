@@ -1,1 +1,1 @@
-qwen-calena: leyenda-el-cadejo-l, ab-cinta-parte1-l, ab-cinta-parte2a-l, ab-cinta-parte2b-l
+qwen-calena: ab-gps-parte2a-l, ab-cinta-parte2a-l
