@@ -1,1 +1,3 @@
-qwen-calena: leyenda-el-charro-negro-l
+qwen-calena: ab-muneca-parte1-l
+qwen-calena: ab-muneca-parte2a-l
+qwen-calena: ab-muneca-parte2b-l
