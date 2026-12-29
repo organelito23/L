@@ -1,0 +1,264 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The air. Every time you breathe out, you make a gas called carbon dioxide. In a small closed space, it builds up. Too much of it makes you pass out, and then it kills you. Spaceships have filters that pull it out of the air.",
+ "lineas": [
+  {
+   "texto": "The air.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.851
+  },
+  {
+   "texto": "Every time you breathe out, you make a gas called carbon dioxide.",
+   "parrafo": 0,
+   "t0": 1.301,
+   "dur": 3.894
+  },
+  {
+   "texto": "In a small closed space, it builds up.",
+   "parrafo": 0,
+   "t0": 5.645,
+   "dur": 2.753
+  },
+  {
+   "texto": "Too much of it makes you pass out, and then it kills you.",
+   "parrafo": 0,
+   "t0": 8.848,
+   "dur": 2.685
+  },
+  {
+   "texto": "Spaceships have filters that pull it out of the air.",
+   "parrafo": 0,
+   "t0": 11.982,
+   "dur": 2.606
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air.",
+   "inicio": 0.14,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Every",
+   "inicio": 1.301,
+   "dur": 0.34
+  },
+  {
+   "palabra": "time",
+   "inicio": 1.641,
+   "dur": 0.28
+  },
+  {
+   "palabra": "you",
+   "inicio": 1.921,
+   "dur": 0.18
+  },
+  {
+   "palabra": "breathe",
+   "inicio": 2.101,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out,",
+   "inicio": 2.321,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 2.741,
+   "dur": 0.06
+  },
+  {
+   "palabra": "make",
+   "inicio": 2.761,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.941,
+   "dur": 0.08
+  },
+  {
+   "palabra": "gas",
+   "inicio": 3.021,
+   "dur": 0.4
+  },
+  {
+   "palabra": "called",
+   "inicio": 3.421,
+   "dur": 0.28
+  },
+  {
+   "palabra": "carbon",
+   "inicio": 3.701,
+   "dur": 0.46
+  },
+  {
+   "palabra": "dioxide.",
+   "inicio": 4.161,
+   "dur": 0.38
+  },
+  {
+   "palabra": "In",
+   "inicio": 5.645,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.805,
+   "dur": 0.1
+  },
+  {
+   "palabra": "small",
+   "inicio": 5.905,
+   "dur": 0.32
+  },
+  {
+   "palabra": "closed",
+   "inicio": 6.225,
+   "dur": 0.34
+  },
+  {
+   "palabra": "space,",
+   "inicio": 6.565,
+   "dur": 0.48
+  },
+  {
+   "palabra": "it",
+   "inicio": 7.325,
+   "dur": 0.12
+  },
+  {
+   "palabra": "builds",
+   "inicio": 7.445,
+   "dur": 0.34
+  },
+  {
+   "palabra": "up.",
+   "inicio": 7.785,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Too",
+   "inicio": 8.848,
+   "dur": 0.18
+  },
+  {
+   "palabra": "much",
+   "inicio": 9.028,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.268,
+   "dur": 0.12
+  },
+  {
+   "palabra": "it",
+   "inicio": 9.388,
+   "dur": 0.1
+  },
+  {
+   "palabra": "makes",
+   "inicio": 9.488,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 9.708,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pass",
+   "inicio": 9.868,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out,",
+   "inicio": 10.068,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.468,
+   "dur": 0.06
+  },
+  {
+   "palabra": "then",
+   "inicio": 10.528,
+   "dur": 0.1
+  },
+  {
+   "palabra": "it",
+   "inicio": 10.628,
+   "dur": 0.12
+  },
+  {
+   "palabra": "kills",
+   "inicio": 10.748,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you.",
+   "inicio": 10.988,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Spaceships",
+   "inicio": 11.982,
+   "dur": 0.58
+  },
+  {
+   "palabra": "have",
+   "inicio": 12.562,
+   "dur": 0.18
+  },
+  {
+   "palabra": "filters",
+   "inicio": 12.742,
+   "dur": 0.34
+  },
+  {
+   "palabra": "that",
+   "inicio": 13.082,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pull",
+   "inicio": 13.342,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it",
+   "inicio": 13.582,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out",
+   "inicio": 13.702,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.882,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.022,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air.",
+   "inicio": 14.142,
+   "dur": 0.24
+  }
+ ]
+}
