@@ -1,0 +1,531 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Each trip takes hours. On the dry parts, hundreds of rescuers pass them along on stretchers. In three days, all twelve boys and the coach are out. For you, the dive is red. Alone, with no training, in a dark flooded cave, almost nobody would make it. For me? I can't swim against a current. I'd just float wherever the water takes me. Yellow. I'm nearly indestructible. Not completely. Let's look at the scoreboard. The flood. The hunger. The air. The rain. The dive.",
+ "lineas": [
+  {
+   "texto": "Each trip takes hours.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.902
+  },
+  {
+   "texto": "On the dry parts, hundreds of rescuers pass them along on stretchers.",
+   "parrafo": 0,
+   "t0": 2.352,
+   "dur": 3.943
+  },
+  {
+   "texto": "In three days, all twelve boys and the coach are out.",
+   "parrafo": 0,
+   "t0": 6.745,
+   "dur": 2.851
+  },
+  {
+   "texto": "For you, the dive is red.",
+   "parrafo": 0,
+   "t0": 10.047,
+   "dur": 2.218
+  },
+  {
+   "texto": "Alone, with no training, in a dark flooded cave, almost nobody would make it.",
+   "parrafo": 0,
+   "t0": 12.714,
+   "dur": 4.096
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 17.26,
+   "dur": 0.798
+  },
+  {
+   "texto": "I can't swim against a current.",
+   "parrafo": 0,
+   "t0": 18.558,
+   "dur": 1.826
+  },
+  {
+   "texto": "I'd just float wherever the water takes me.",
+   "parrafo": 0,
+   "t0": 20.834,
+   "dur": 2.693
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 23.977,
+   "dur": 0.847
+  },
+  {
+   "texto": "I'm nearly indestructible.",
+   "parrafo": 0,
+   "t0": 25.274,
+   "dur": 2.006
+  },
+  {
+   "texto": "Not completely.",
+   "parrafo": 0,
+   "t0": 27.73,
+   "dur": 1.009
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 29.19,
+   "dur": 1.367
+  },
+  {
+   "texto": "The flood.",
+   "parrafo": 1,
+   "t0": 31.007,
+   "dur": 0.799
+  },
+  {
+   "texto": "The hunger.",
+   "parrafo": 1,
+   "t0": 32.256,
+   "dur": 0.694
+  },
+  {
+   "texto": "The air.",
+   "parrafo": 1,
+   "t0": 33.4,
+   "dur": 0.712
+  },
+  {
+   "texto": "The rain.",
+   "parrafo": 1,
+   "t0": 34.562,
+   "dur": 0.805
+  },
+  {
+   "texto": "The dive.",
+   "parrafo": 1,
+   "t0": 35.817,
+   "dur": 0.777
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Each",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "trip",
+   "inicio": 0.3,
+   "dur": 0.36
+  },
+  {
+   "palabra": "takes",
+   "inicio": 0.66,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 1.0,
+   "dur": 0.5
+  },
+  {
+   "palabra": "On",
+   "inicio": 2.352,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.512,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dry",
+   "inicio": 2.632,
+   "dur": 0.26
+  },
+  {
+   "palabra": "parts,",
+   "inicio": 2.892,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hundreds",
+   "inicio": 3.472,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.772,
+   "dur": 0.22
+  },
+  {
+   "palabra": "rescuers",
+   "inicio": 3.992,
+   "dur": 0.6
+  },
+  {
+   "palabra": "pass",
+   "inicio": 4.592,
+   "dur": 0.3
+  },
+  {
+   "palabra": "them",
+   "inicio": 4.892,
+   "dur": 0.24
+  },
+  {
+   "palabra": "along",
+   "inicio": 5.132,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.352,
+   "dur": 0.22
+  },
+  {
+   "palabra": "stretchers.",
+   "inicio": 5.572,
+   "dur": 0.52
+  },
+  {
+   "palabra": "In",
+   "inicio": 6.745,
+   "dur": 0.14
+  },
+  {
+   "palabra": "three",
+   "inicio": 6.885,
+   "dur": 0.24
+  },
+  {
+   "palabra": "days,",
+   "inicio": 7.125,
+   "dur": 0.28
+  },
+  {
+   "palabra": "all",
+   "inicio": 7.645,
+   "dur": 0.14
+  },
+  {
+   "palabra": "twelve",
+   "inicio": 7.785,
+   "dur": 0.26
+  },
+  {
+   "palabra": "boys",
+   "inicio": 8.045,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.405,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.585,
+   "dur": 0.1
+  },
+  {
+   "palabra": "coach",
+   "inicio": 8.685,
+   "dur": 0.24
+  },
+  {
+   "palabra": "are",
+   "inicio": 8.925,
+   "dur": 0.18
+  },
+  {
+   "palabra": "out.",
+   "inicio": 9.105,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 10.047,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 10.247,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.907,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dive",
+   "inicio": 11.107,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.467,
+   "dur": 0.2
+  },
+  {
+   "palabra": "red.",
+   "inicio": 11.667,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Alone,",
+   "inicio": 12.714,
+   "dur": 0.32
+  },
+  {
+   "palabra": "with",
+   "inicio": 13.214,
+   "dur": 0.08
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.294,
+   "dur": 0.2
+  },
+  {
+   "palabra": "training,",
+   "inicio": 13.494,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.994,
+   "dur": 0.06
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.054,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dark",
+   "inicio": 14.154,
+   "dur": 0.24
+  },
+  {
+   "palabra": "flooded",
+   "inicio": 14.394,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cave,",
+   "inicio": 14.654,
+   "dur": 0.42
+  },
+  {
+   "palabra": "almost",
+   "inicio": 15.294,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 15.494,
+   "dur": 0.38
+  },
+  {
+   "palabra": "would",
+   "inicio": 15.874,
+   "dur": 0.24
+  },
+  {
+   "palabra": "make",
+   "inicio": 16.114,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 16.354,
+   "dur": 0.2
+  },
+  {
+   "palabra": "For",
+   "inicio": 17.26,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me?",
+   "inicio": 17.48,
+   "dur": 0.22
+  },
+  {
+   "palabra": "I",
+   "inicio": 18.558,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can't",
+   "inicio": 18.698,
+   "dur": 0.36
+  },
+  {
+   "palabra": "swim",
+   "inicio": 19.058,
+   "dur": 0.22
+  },
+  {
+   "palabra": "against",
+   "inicio": 19.278,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.638,
+   "dur": 0.2
+  },
+  {
+   "palabra": "current.",
+   "inicio": 19.838,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 20.834,
+   "dur": 0.28
+  },
+  {
+   "palabra": "just",
+   "inicio": 21.114,
+   "dur": 0.18
+  },
+  {
+   "palabra": "float",
+   "inicio": 21.294,
+   "dur": 0.44
+  },
+  {
+   "palabra": "wherever",
+   "inicio": 21.734,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 22.114,
+   "dur": 0.26
+  },
+  {
+   "palabra": "water",
+   "inicio": 22.374,
+   "dur": 0.26
+  },
+  {
+   "palabra": "takes",
+   "inicio": 22.634,
+   "dur": 0.38
+  },
+  {
+   "palabra": "me.",
+   "inicio": 23.014,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 23.977,
+   "dur": 0.42
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 25.274,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 25.554,
+   "dur": 0.3
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 25.854,
+   "dur": 1.16
+  },
+  {
+   "palabra": "Not",
+   "inicio": 27.73,
+   "dur": 0.26
+  },
+  {
+   "palabra": "completely.",
+   "inicio": 27.99,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 29.19,
+   "dur": 0.3
+  },
+  {
+   "palabra": "look",
+   "inicio": 29.49,
+   "dur": 0.16
+  },
+  {
+   "palabra": "at",
+   "inicio": 29.65,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 29.77,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 29.85,
+   "dur": 0.46
+  },
+  {
+   "palabra": "The",
+   "inicio": 31.007,
+   "dur": 0.14
+  },
+  {
+   "palabra": "flood.",
+   "inicio": 31.147,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 32.256,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hunger.",
+   "inicio": 32.396,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 33.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air.",
+   "inicio": 33.54,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 34.562,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rain.",
+   "inicio": 34.722,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 35.817,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dive.",
+   "inicio": 35.977,
+   "dur": 0.36
+  }
+ ]
+}
