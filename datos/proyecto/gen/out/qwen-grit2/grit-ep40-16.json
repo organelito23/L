@@ -1,0 +1,236 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the sun is yellow. Days of sunburn and no shade wear your body down fast. For me? Some tardigrades can handle doses of ultraviolet light that would kill most animals. Green. Stage five. The rescue.",
+ "lineas": [
+  {
+   "texto": "For you, the sun is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.789
+  },
+  {
+   "texto": "Days of sunburn and no shade wear your body down fast.",
+   "parrafo": 0,
+   "t0": 2.239,
+   "dur": 3.34
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 6.029,
+   "dur": 0.798
+  },
+  {
+   "texto": "Some tardigrades can handle doses of ultraviolet light that would kill most animals.",
+   "parrafo": 0,
+   "t0": 7.326,
+   "dur": 4.21
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 11.986,
+   "dur": 0.683
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 13.119,
+   "dur": 0.885
+  },
+  {
+   "texto": "The rescue.",
+   "parrafo": 1,
+   "t0": 14.454,
+   "dur": 0.909
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.58,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sun",
+   "inicio": 0.68,
+   "dur": 0.24
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.92,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.1,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Days",
+   "inicio": 2.239,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.459,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sunburn",
+   "inicio": 2.679,
+   "dur": 0.5
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.179,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.399,
+   "dur": 0.24
+  },
+  {
+   "palabra": "shade",
+   "inicio": 3.639,
+   "dur": 0.34
+  },
+  {
+   "palabra": "wear",
+   "inicio": 3.979,
+   "dur": 0.24
+  },
+  {
+   "palabra": "your",
+   "inicio": 4.219,
+   "dur": 0.16
+  },
+  {
+   "palabra": "body",
+   "inicio": 4.379,
+   "dur": 0.28
+  },
+  {
+   "palabra": "down",
+   "inicio": 4.659,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fast.",
+   "inicio": 4.899,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 6.029,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me?",
+   "inicio": 6.249,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Some",
+   "inicio": 7.326,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 7.586,
+   "dur": 0.62
+  },
+  {
+   "palabra": "can",
+   "inicio": 8.206,
+   "dur": 0.18
+  },
+  {
+   "palabra": "handle",
+   "inicio": 8.386,
+   "dur": 0.26
+  },
+  {
+   "palabra": "doses",
+   "inicio": 8.646,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.006,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ultraviolet",
+   "inicio": 9.186,
+   "dur": 0.66
+  },
+  {
+   "palabra": "light",
+   "inicio": 9.846,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 10.026,
+   "dur": 0.18
+  },
+  {
+   "palabra": "would",
+   "inicio": 10.206,
+   "dur": 0.12
+  },
+  {
+   "palabra": "kill",
+   "inicio": 10.326,
+   "dur": 0.22
+  },
+  {
+   "palabra": "most",
+   "inicio": 10.546,
+   "dur": 0.24
+  },
+  {
+   "palabra": "animals.",
+   "inicio": 10.786,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 11.986,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 13.119,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five.",
+   "inicio": 13.439,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.454,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 14.574,
+   "dur": 0.42
+  }
+ ]
+}
