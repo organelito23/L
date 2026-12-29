@@ -1,0 +1,276 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the cold is yellow. Wet clothes in the cold, for days, can give you hypothermia. Roger Mallinson did get a mild case. For me? Tardigrades have been cooled to almost absolute zero, the coldest anything can get, and woken up. Green. Stage three.",
+ "lineas": [
+  {
+   "texto": "For you, the cold is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.732
+  },
+  {
+   "texto": "Wet clothes in the cold, for days, can give you hypothermia.",
+   "parrafo": 0,
+   "t0": 2.182,
+   "dur": 3.221
+  },
+  {
+   "texto": "Roger Mallinson did get a mild case.",
+   "parrafo": 0,
+   "t0": 5.853,
+   "dur": 2.292
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 8.595,
+   "dur": 0.562
+  },
+  {
+   "texto": "Tardigrades have been cooled to almost absolute zero, the coldest anything can get, and woken up.",
+   "parrafo": 0,
+   "t0": 9.657,
+   "dur": 5.915
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 16.022,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 17.201,
+   "dur": 0.946
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.58,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cold",
+   "inicio": 0.66,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.92,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Wet",
+   "inicio": 2.182,
+   "dur": 0.2
+  },
+  {
+   "palabra": "clothes",
+   "inicio": 2.382,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.722,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.922,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cold,",
+   "inicio": 3.002,
+   "dur": 0.32
+  },
+  {
+   "palabra": "for",
+   "inicio": 3.562,
+   "dur": 0.14
+  },
+  {
+   "palabra": "days,",
+   "inicio": 3.702,
+   "dur": 0.26
+  },
+  {
+   "palabra": "can",
+   "inicio": 4.182,
+   "dur": 0.1
+  },
+  {
+   "palabra": "give",
+   "inicio": 4.282,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you",
+   "inicio": 4.442,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hypothermia.",
+   "inicio": 4.542,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Roger",
+   "inicio": 5.853,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Mallinson",
+   "inicio": 6.153,
+   "dur": 0.58
+  },
+  {
+   "palabra": "did",
+   "inicio": 6.733,
+   "dur": 0.3
+  },
+  {
+   "palabra": "get",
+   "inicio": 7.033,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.233,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mild",
+   "inicio": 7.333,
+   "dur": 0.24
+  },
+  {
+   "palabra": "case.",
+   "inicio": 7.573,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.595,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 8.755,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Tardigrades",
+   "inicio": 9.657,
+   "dur": 0.6
+  },
+  {
+   "palabra": "have",
+   "inicio": 10.257,
+   "dur": 0.14
+  },
+  {
+   "palabra": "been",
+   "inicio": 10.397,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cooled",
+   "inicio": 10.557,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.797,
+   "dur": 0.2
+  },
+  {
+   "palabra": "almost",
+   "inicio": 10.997,
+   "dur": 0.26
+  },
+  {
+   "palabra": "absolute",
+   "inicio": 11.257,
+   "dur": 0.64
+  },
+  {
+   "palabra": "zero,",
+   "inicio": 11.897,
+   "dur": 0.44
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.817,
+   "dur": 0.12
+  },
+  {
+   "palabra": "coldest",
+   "inicio": 12.937,
+   "dur": 0.54
+  },
+  {
+   "palabra": "anything",
+   "inicio": 13.477,
+   "dur": 0.32
+  },
+  {
+   "palabra": "can",
+   "inicio": 13.797,
+   "dur": 0.34
+  },
+  {
+   "palabra": "get,",
+   "inicio": 14.137,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.737,
+   "dur": 0.14
+  },
+  {
+   "palabra": "woken",
+   "inicio": 14.877,
+   "dur": 0.34
+  },
+  {
+   "palabra": "up.",
+   "inicio": 15.217,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 16.022,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 17.201,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 17.541,
+   "dur": 0.36
+  }
+ ]
+}
