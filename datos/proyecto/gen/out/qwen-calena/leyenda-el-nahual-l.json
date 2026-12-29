@@ -1,0 +1,777 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si de noche vas por la carretera y un perro negro corre al lado del carro... no lo mirés por el retrovisor. Puede ser un nahual, una leyenda de México que viene de los pueblos antiguos. Nahual viene del náhuatl nahualli, que quiere decir: lo que es mi vestidura. Porque el nahual es un brujo que se pone otra piel: la de un coyote, un perro, un búho o un jaguar. Dicen que deja su cuerpo dormido en la casa, y sale de noche convertido en animal. Y que les hace daño a los que nadie cuida... sobre todo a los niños. Hay choferes que cuentan que un perro les corría al lado del carro. Y cuando miraban por el retrovisor, ya no había perro. Había un hombre. Otros cuentan que vieron un perro... con cara de persona. Así que si esta noche un perro negro te corre al lado... no mirés el retrovisor.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "noche",
+   "inicio": 0.32,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vas",
+   "inicio": 0.52,
+   "dur": 0.26
+  },
+  {
+   "palabra": "por",
+   "inicio": 0.78,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.94,
+   "dur": 0.1
+  },
+  {
+   "palabra": "carretera",
+   "inicio": 1.04,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.54,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.68,
+   "dur": 0.14
+  },
+  {
+   "palabra": "perro",
+   "inicio": 1.82,
+   "dur": 0.28
+  },
+  {
+   "palabra": "negro",
+   "inicio": 2.1,
+   "dur": 0.2
+  },
+  {
+   "palabra": "corre",
+   "inicio": 2.3,
+   "dur": 0.36
+  },
+  {
+   "palabra": "al",
+   "inicio": 2.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lado",
+   "inicio": 2.84,
+   "dur": 0.22
+  },
+  {
+   "palabra": "del",
+   "inicio": 3.06,
+   "dur": 0.18
+  },
+  {
+   "palabra": "carro...",
+   "inicio": 3.24,
+   "dur": 0.74
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.98,
+   "dur": 0.4
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mirés",
+   "inicio": 4.5,
+   "dur": 0.32
+  },
+  {
+   "palabra": "por",
+   "inicio": 4.82,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.98,
+   "dur": 0.12
+  },
+  {
+   "palabra": "retrovisor.",
+   "inicio": 5.1,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Puede",
+   "inicio": 6.222,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ser",
+   "inicio": 6.462,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.622,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nahual,",
+   "inicio": 6.802,
+   "dur": 0.34
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.562,
+   "dur": 0.16
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 7.722,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.142,
+   "dur": 0.14
+  },
+  {
+   "palabra": "México",
+   "inicio": 8.282,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.642,
+   "dur": 0.28
+  },
+  {
+   "palabra": "viene",
+   "inicio": 8.922,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.142,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 9.302,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pueblos",
+   "inicio": 9.422,
+   "dur": 0.44
+  },
+  {
+   "palabra": "antiguos.",
+   "inicio": 9.862,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Nahual",
+   "inicio": 10.994,
+   "dur": 0.38
+  },
+  {
+   "palabra": "viene",
+   "inicio": 11.374,
+   "dur": 0.22
+  },
+  {
+   "palabra": "del",
+   "inicio": 11.594,
+   "dur": 0.26
+  },
+  {
+   "palabra": "náhuatl",
+   "inicio": 11.854,
+   "dur": 0.5
+  },
+  {
+   "palabra": "nahualli,",
+   "inicio": 12.354,
+   "dur": 0.68
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.134,
+   "dur": 0.18
+  },
+  {
+   "palabra": "quiere",
+   "inicio": 13.314,
+   "dur": 0.24
+  },
+  {
+   "palabra": "decir:",
+   "inicio": 13.554,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lo",
+   "inicio": 13.894,
+   "dur": 0.76
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.654,
+   "dur": 0.18
+  },
+  {
+   "palabra": "es",
+   "inicio": 14.834,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mi",
+   "inicio": 14.994,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vestidura.",
+   "inicio": 15.114,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Porque",
+   "inicio": 16.237,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.237,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nahual",
+   "inicio": 16.577,
+   "dur": 0.38
+  },
+  {
+   "palabra": "es",
+   "inicio": 16.957,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 17.197,
+   "dur": 0.12
+  },
+  {
+   "palabra": "brujo",
+   "inicio": 17.317,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.697,
+   "dur": 0.08
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.777,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pone",
+   "inicio": 17.897,
+   "dur": 0.24
+  },
+  {
+   "palabra": "otra",
+   "inicio": 18.137,
+   "dur": 0.2
+  },
+  {
+   "palabra": "piel:",
+   "inicio": 18.337,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.117,
+   "dur": 0.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.237,
+   "dur": 0.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 19.357,
+   "dur": 0.1
+  },
+  {
+   "palabra": "coyote,",
+   "inicio": 19.457,
+   "dur": 0.52
+  },
+  {
+   "palabra": "un",
+   "inicio": 20.277,
+   "dur": 0.12
+  },
+  {
+   "palabra": "perro,",
+   "inicio": 20.397,
+   "dur": 0.5
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.137,
+   "dur": 0.06
+  },
+  {
+   "palabra": "búho",
+   "inicio": 21.197,
+   "dur": 0.5
+  },
+  {
+   "palabra": "o",
+   "inicio": 21.697,
+   "dur": 0.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.897,
+   "dur": 0.14
+  },
+  {
+   "palabra": "jaguar.",
+   "inicio": 22.037,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 23.548,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.948,
+   "dur": 0.1
+  },
+  {
+   "palabra": "deja",
+   "inicio": 24.048,
+   "dur": 0.22
+  },
+  {
+   "palabra": "su",
+   "inicio": 24.268,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 24.468,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dormido",
+   "inicio": 24.748,
+   "dur": 0.54
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.288,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.408,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa,",
+   "inicio": 25.508,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.208,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sale",
+   "inicio": 26.468,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.648,
+   "dur": 0.16
+  },
+  {
+   "palabra": "noche",
+   "inicio": 26.808,
+   "dur": 0.26
+  },
+  {
+   "palabra": "convertido",
+   "inicio": 27.068,
+   "dur": 0.72
+  },
+  {
+   "palabra": "en",
+   "inicio": 27.788,
+   "dur": 0.1
+  },
+  {
+   "palabra": "animal.",
+   "inicio": 27.888,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Y",
+   "inicio": 28.833,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.953,
+   "dur": 0.1
+  },
+  {
+   "palabra": "les",
+   "inicio": 29.053,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hace",
+   "inicio": 29.193,
+   "dur": 0.2
+  },
+  {
+   "palabra": "daño",
+   "inicio": 29.393,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.773,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 29.853,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.973,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 30.133,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cuida...",
+   "inicio": 30.433,
+   "dur": 0.92
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 31.353,
+   "dur": 0.54
+  },
+  {
+   "palabra": "todo",
+   "inicio": 31.893,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 32.173,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 32.313,
+   "dur": 0.14
+  },
+  {
+   "palabra": "niños.",
+   "inicio": 32.453,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Hay",
+   "inicio": 33.522,
+   "dur": 0.18
+  },
+  {
+   "palabra": "choferes",
+   "inicio": 33.702,
+   "dur": 0.54
+  },
+  {
+   "palabra": "que",
+   "inicio": 34.242,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 34.382,
+   "dur": 0.5
+  },
+  {
+   "palabra": "que",
+   "inicio": 34.882,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 35.042,
+   "dur": 0.16
+  },
+  {
+   "palabra": "perro",
+   "inicio": 35.202,
+   "dur": 0.36
+  },
+  {
+   "palabra": "les",
+   "inicio": 35.562,
+   "dur": 0.14
+  },
+  {
+   "palabra": "corría",
+   "inicio": 35.702,
+   "dur": 0.46
+  },
+  {
+   "palabra": "al",
+   "inicio": 36.162,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lado",
+   "inicio": 36.342,
+   "dur": 0.18
+  },
+  {
+   "palabra": "del",
+   "inicio": 36.522,
+   "dur": 0.2
+  },
+  {
+   "palabra": "carro.",
+   "inicio": 36.722,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Y",
+   "inicio": 37.66,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 37.78,
+   "dur": 0.2
+  },
+  {
+   "palabra": "miraban",
+   "inicio": 37.98,
+   "dur": 0.44
+  },
+  {
+   "palabra": "por",
+   "inicio": 38.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 38.64,
+   "dur": 0.14
+  },
+  {
+   "palabra": "retrovisor,",
+   "inicio": 38.78,
+   "dur": 0.54
+  },
+  {
+   "palabra": "ya",
+   "inicio": 39.68,
+   "dur": 0.36
+  },
+  {
+   "palabra": "no",
+   "inicio": 40.04,
+   "dur": 0.14
+  },
+  {
+   "palabra": "había",
+   "inicio": 40.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "perro.",
+   "inicio": 40.38,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Había",
+   "inicio": 41.323,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 41.603,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hombre.",
+   "inicio": 41.763,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Otros",
+   "inicio": 42.615,
+   "dur": 0.29
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 42.937,
+   "dur": 0.29
+  },
+  {
+   "palabra": "que",
+   "inicio": 43.259,
+   "dur": 0.29
+  },
+  {
+   "palabra": "vieron",
+   "inicio": 43.581,
+   "dur": 0.29
+  },
+  {
+   "palabra": "un",
+   "inicio": 43.904,
+   "dur": 0.29
+  },
+  {
+   "palabra": "perro...",
+   "inicio": 44.226,
+   "dur": 0.29
+  },
+  {
+   "palabra": "con",
+   "inicio": 44.548,
+   "dur": 0.29
+  },
+  {
+   "palabra": "cara",
+   "inicio": 44.87,
+   "dur": 0.29
+  },
+  {
+   "palabra": "de",
+   "inicio": 45.192,
+   "dur": 0.29
+  },
+  {
+   "palabra": "persona.",
+   "inicio": 45.514,
+   "dur": 0.29
+  },
+  {
+   "palabra": "Así",
+   "inicio": 46.591,
+   "dur": 0.141
+  },
+  {
+   "palabra": "que",
+   "inicio": 46.748,
+   "dur": 0.141
+  },
+  {
+   "palabra": "si",
+   "inicio": 46.905,
+   "dur": 0.141
+  },
+  {
+   "palabra": "esta",
+   "inicio": 47.062,
+   "dur": 0.141
+  },
+  {
+   "palabra": "noche",
+   "inicio": 47.219,
+   "dur": 0.141
+  },
+  {
+   "palabra": "un",
+   "inicio": 47.376,
+   "dur": 0.141
+  },
+  {
+   "palabra": "perro",
+   "inicio": 47.533,
+   "dur": 0.141
+  },
+  {
+   "palabra": "negro",
+   "inicio": 47.69,
+   "dur": 0.141
+  },
+  {
+   "palabra": "te",
+   "inicio": 47.847,
+   "dur": 0.141
+  },
+  {
+   "palabra": "corre",
+   "inicio": 48.004,
+   "dur": 0.141
+  },
+  {
+   "palabra": "al",
+   "inicio": 48.161,
+   "dur": 0.141
+  },
+  {
+   "palabra": "lado...",
+   "inicio": 48.317,
+   "dur": 0.141
+  },
+  {
+   "palabra": "no",
+   "inicio": 48.616,
+   "dur": 0.8
+  },
+  {
+   "palabra": "mirés",
+   "inicio": 49.416,
+   "dur": 0.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 50.216,
+   "dur": 0.1
+  },
+  {
+   "palabra": "retrovisor.",
+   "inicio": 50.316,
+   "dur": 0.4
+  }
+ ]
+}
