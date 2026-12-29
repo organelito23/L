@@ -1,0 +1,337 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Llamé a mi tía y me contestó al primer timbre. Le conté todo, temblando. Se quedó callada un rato. Después me dijo: mijo, ese monitor no tiene cámara. Lo compré sin pantalla porque era más barato. Miré el monitor que tenía en la mano. Era un aparatico blanco, con un parlante y un bombillo. Sin pantalla. Y por el parlante, alguien seguía cantando.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Llamé",
+   "inicio": 1.163,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.543,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mi",
+   "inicio": 1.603,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tía",
+   "inicio": 1.703,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.023,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me",
+   "inicio": 2.183,
+   "dur": 0.12
+  },
+  {
+   "palabra": "contestó",
+   "inicio": 2.303,
+   "dur": 0.54
+  },
+  {
+   "palabra": "al",
+   "inicio": 2.843,
+   "dur": 0.1
+  },
+  {
+   "palabra": "primer",
+   "inicio": 2.943,
+   "dur": 0.26
+  },
+  {
+   "palabra": "timbre.",
+   "inicio": 3.203,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Le",
+   "inicio": 4.325,
+   "dur": 0.14
+  },
+  {
+   "palabra": "conté",
+   "inicio": 4.465,
+   "dur": 0.38
+  },
+  {
+   "palabra": "todo,",
+   "inicio": 4.845,
+   "dur": 0.2
+  },
+  {
+   "palabra": "temblando.",
+   "inicio": 5.485,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Se",
+   "inicio": 6.569,
+   "dur": 0.18
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 6.749,
+   "dur": 0.28
+  },
+  {
+   "palabra": "callada",
+   "inicio": 7.029,
+   "dur": 0.34
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.369,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rato.",
+   "inicio": 7.489,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Después",
+   "inicio": 8.391,
+   "dur": 0.36
+  },
+  {
+   "palabra": "me",
+   "inicio": 8.751,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 8.991,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mijo,",
+   "inicio": 9.591,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ese",
+   "inicio": 10.111,
+   "dur": 0.14
+  },
+  {
+   "palabra": "monitor",
+   "inicio": 10.251,
+   "dur": 0.36
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.611,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 10.831,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cámara.",
+   "inicio": 11.051,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 12.001,
+   "dur": 0.14
+  },
+  {
+   "palabra": "compré",
+   "inicio": 12.141,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sin",
+   "inicio": 12.521,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pantalla",
+   "inicio": 12.621,
+   "dur": 0.42
+  },
+  {
+   "palabra": "porque",
+   "inicio": 13.041,
+   "dur": 0.38
+  },
+  {
+   "palabra": "era",
+   "inicio": 13.421,
+   "dur": 0.22
+  },
+  {
+   "palabra": "más",
+   "inicio": 13.641,
+   "dur": 0.2
+  },
+  {
+   "palabra": "barato.",
+   "inicio": 13.841,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Miré",
+   "inicio": 14.883,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.263,
+   "dur": 0.12
+  },
+  {
+   "palabra": "monitor",
+   "inicio": 15.383,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 15.763,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 15.923,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.203,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.363,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mano.",
+   "inicio": 16.443,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Era",
+   "inicio": 17.378,
+   "dur": 0.265
+  },
+  {
+   "palabra": "un",
+   "inicio": 17.673,
+   "dur": 0.265
+  },
+  {
+   "palabra": "aparatico",
+   "inicio": 17.967,
+   "dur": 0.265
+  },
+  {
+   "palabra": "blanco,",
+   "inicio": 18.261,
+   "dur": 0.265
+  },
+  {
+   "palabra": "con",
+   "inicio": 18.556,
+   "dur": 0.265
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.85,
+   "dur": 0.265
+  },
+  {
+   "palabra": "parlante",
+   "inicio": 19.144,
+   "dur": 0.265
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.439,
+   "dur": 0.265
+  },
+  {
+   "palabra": "un",
+   "inicio": 19.733,
+   "dur": 0.265
+  },
+  {
+   "palabra": "bombillo.",
+   "inicio": 20.027,
+   "dur": 0.265
+  },
+  {
+   "palabra": "Sin",
+   "inicio": 21.037,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pantalla.",
+   "inicio": 21.277,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 22.341,
+   "dur": 0.16
+  },
+  {
+   "palabra": "por",
+   "inicio": 22.501,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.661,
+   "dur": 0.1
+  },
+  {
+   "palabra": "parlante,",
+   "inicio": 22.761,
+   "dur": 0.54
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 23.581,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seguía",
+   "inicio": 23.861,
+   "dur": 0.36
+  },
+  {
+   "palabra": "cantando.",
+   "inicio": 24.221,
+   "dur": 0.48
+  }
+ ]
+}
