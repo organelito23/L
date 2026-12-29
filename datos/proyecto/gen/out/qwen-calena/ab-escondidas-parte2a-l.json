@@ -1,0 +1,457 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Abrí la puerta del cuarto del fondo. Olía a guardado, a polvo, a ropa vieja. No había nadie. Solo un baúl viejo con el candado abierto. Adentro había juguetes de hace muchos años, y una foto en blanco y negro: unos niños jugando escondidas en el patio de esta misma casa. Detrás de la foto, con la letra de mi abuela, decía: mi hermanito Julián, que nunca encontramos. Y en ese momento, detrás de mí, una voz de niño me dijo: ahora te toca esconderte a vos.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.36,
+   "dur": 0.2
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.56,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Abrí",
+   "inicio": 1.255,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.575,
+   "dur": 0.08
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 1.655,
+   "dur": 0.22
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.875,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 2.115,
+   "dur": 0.28
+  },
+  {
+   "palabra": "del",
+   "inicio": 2.395,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fondo.",
+   "inicio": 2.615,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Olía",
+   "inicio": 3.524,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.904,
+   "dur": 0.12
+  },
+  {
+   "palabra": "guardado,",
+   "inicio": 4.024,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.884,
+   "dur": 0.06
+  },
+  {
+   "palabra": "polvo,",
+   "inicio": 4.944,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.584,
+   "dur": 0.06
+  },
+  {
+   "palabra": "ropa",
+   "inicio": 5.644,
+   "dur": 0.24
+  },
+  {
+   "palabra": "vieja.",
+   "inicio": 5.884,
+   "dur": 0.38
+  },
+  {
+   "palabra": "No",
+   "inicio": 6.813,
+   "dur": 0.14
+  },
+  {
+   "palabra": "había",
+   "inicio": 6.953,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 7.153,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 8.134,
+   "dur": 0.34
+  },
+  {
+   "palabra": "un",
+   "inicio": 8.474,
+   "dur": 0.2
+  },
+  {
+   "palabra": "baúl",
+   "inicio": 8.674,
+   "dur": 0.36
+  },
+  {
+   "palabra": "viejo",
+   "inicio": 9.034,
+   "dur": 0.36
+  },
+  {
+   "palabra": "con",
+   "inicio": 9.394,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.574,
+   "dur": 0.14
+  },
+  {
+   "palabra": "candado",
+   "inicio": 9.714,
+   "dur": 0.42
+  },
+  {
+   "palabra": "abierto.",
+   "inicio": 10.134,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Adentro",
+   "inicio": 11.102,
+   "dur": 0.42
+  },
+  {
+   "palabra": "había",
+   "inicio": 11.522,
+   "dur": 0.16
+  },
+  {
+   "palabra": "juguetes",
+   "inicio": 11.682,
+   "dur": 0.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.182,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hace",
+   "inicio": 12.282,
+   "dur": 0.14
+  },
+  {
+   "palabra": "muchos",
+   "inicio": 12.422,
+   "dur": 0.24
+  },
+  {
+   "palabra": "años,",
+   "inicio": 12.662,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.322,
+   "dur": 0.22
+  },
+  {
+   "palabra": "una",
+   "inicio": 13.542,
+   "dur": 0.16
+  },
+  {
+   "palabra": "foto",
+   "inicio": 13.702,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.962,
+   "dur": 0.16
+  },
+  {
+   "palabra": "blanco",
+   "inicio": 14.122,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.422,
+   "dur": 0.1
+  },
+  {
+   "palabra": "negro:",
+   "inicio": 14.522,
+   "dur": 0.24
+  },
+  {
+   "palabra": "unos",
+   "inicio": 15.342,
+   "dur": 0.28
+  },
+  {
+   "palabra": "niños",
+   "inicio": 15.622,
+   "dur": 0.18
+  },
+  {
+   "palabra": "jugando",
+   "inicio": 15.802,
+   "dur": 0.46
+  },
+  {
+   "palabra": "escondidas",
+   "inicio": 16.262,
+   "dur": 0.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.782,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.002,
+   "dur": 0.12
+  },
+  {
+   "palabra": "patio",
+   "inicio": 17.122,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.362,
+   "dur": 0.22
+  },
+  {
+   "palabra": "esta",
+   "inicio": 17.582,
+   "dur": 0.16
+  },
+  {
+   "palabra": "misma",
+   "inicio": 17.742,
+   "dur": 0.22
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 17.962,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Detrás",
+   "inicio": 18.985,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.385,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.485,
+   "dur": 0.1
+  },
+  {
+   "palabra": "foto,",
+   "inicio": 19.585,
+   "dur": 0.28
+  },
+  {
+   "palabra": "con",
+   "inicio": 20.245,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.425,
+   "dur": 0.14
+  },
+  {
+   "palabra": "letra",
+   "inicio": 20.565,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.925,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 21.025,
+   "dur": 0.1
+  },
+  {
+   "palabra": "abuela,",
+   "inicio": 21.125,
+   "dur": 0.34
+  },
+  {
+   "palabra": "decía:",
+   "inicio": 21.865,
+   "dur": 0.3
+  },
+  {
+   "palabra": "mi",
+   "inicio": 22.845,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hermanito",
+   "inicio": 22.965,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Julián,",
+   "inicio": 23.365,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.145,
+   "dur": 0.06
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 24.205,
+   "dur": 0.26
+  },
+  {
+   "palabra": "encontramos.",
+   "inicio": 24.465,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 25.77,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.95,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ese",
+   "inicio": 26.07,
+   "dur": 0.16
+  },
+  {
+   "palabra": "momento,",
+   "inicio": 26.23,
+   "dur": 0.48
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 26.93,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.29,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mí,",
+   "inicio": 27.39,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 27.93,
+   "dur": 0.16
+  },
+  {
+   "palabra": "voz",
+   "inicio": 28.09,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.31,
+   "dur": 0.14
+  },
+  {
+   "palabra": "niño",
+   "inicio": 28.45,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me",
+   "inicio": 28.67,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 28.85,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ahora",
+   "inicio": 30.03,
+   "dur": 0.26
+  },
+  {
+   "palabra": "te",
+   "inicio": 30.29,
+   "dur": 0.24
+  },
+  {
+   "palabra": "toca",
+   "inicio": 30.53,
+   "dur": 0.26
+  },
+  {
+   "palabra": "esconderte",
+   "inicio": 30.79,
+   "dur": 0.62
+  },
+  {
+   "palabra": "a",
+   "inicio": 31.41,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vos.",
+   "inicio": 31.53,
+   "dur": 0.16
+  }
+ ]
+}
