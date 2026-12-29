@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Violet's lifeboat is one of them. She jumps into the water. She's pulled under, and hits her head hard on something below the surface. Then someone in another boat grabs her, and pulls her out. Two lifeboats are smashed. Thirty people die. Violet survives, with a serious head injury. And she said she still remembered to grab her toothbrush.",
+ "lineas": [
+  {
+   "texto": "Violet's lifeboat is one of them.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.918
+  },
+  {
+   "texto": "She jumps into the water.",
+   "parrafo": 0,
+   "t0": 2.368,
+   "dur": 1.523
+  },
+  {
+   "texto": "She's pulled under, and hits her head hard on something below the surface.",
+   "parrafo": 0,
+   "t0": 4.341,
+   "dur": 3.856
+  },
+  {
+   "texto": "Then someone in another boat grabs her, and pulls her out.",
+   "parrafo": 0,
+   "t0": 8.647,
+   "dur": 3.472
+  },
+  {
+   "texto": "Two lifeboats are smashed.",
+   "parrafo": 0,
+   "t0": 12.569,
+   "dur": 1.98
+  },
+  {
+   "texto": "Thirty people die.",
+   "parrafo": 0,
+   "t0": 14.999,
+   "dur": 1.402
+  },
+  {
+   "texto": "Violet survives, with a serious head injury.",
+   "parrafo": 0,
+   "t0": 16.851,
+   "dur": 2.953
+  },
+  {
+   "texto": "And she said she still remembered to grab her toothbrush.",
+   "parrafo": 0,
+   "t0": 20.253,
+   "dur": 2.797
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Violet's",
+   "inicio": 0.0,
+   "dur": 0.52
+  },
+  {
+   "palabra": "lifeboat",
+   "inicio": 0.52,
+   "dur": 0.44
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.96,
+   "dur": 0.18
+  },
+  {
+   "palabra": "one",
+   "inicio": 1.14,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.34,
+   "dur": 0.16
+  },
+  {
+   "palabra": "them.",
+   "inicio": 1.5,
+   "dur": 0.18
+  },
+  {
+   "palabra": "She",
+   "inicio": 2.368,
+   "dur": 0.2
+  },
+  {
+   "palabra": "jumps",
+   "inicio": 2.568,
+   "dur": 0.32
+  },
+  {
+   "palabra": "into",
+   "inicio": 2.888,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.188,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water.",
+   "inicio": 3.328,
+   "dur": 0.26
+  },
+  {
+   "palabra": "She's",
+   "inicio": 4.341,
+   "dur": 0.34
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 4.681,
+   "dur": 0.22
+  },
+  {
+   "palabra": "under,",
+   "inicio": 4.901,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.561,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hits",
+   "inicio": 5.641,
+   "dur": 0.22
+  },
+  {
+   "palabra": "her",
+   "inicio": 5.861,
+   "dur": 0.16
+  },
+  {
+   "palabra": "head",
+   "inicio": 6.021,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hard",
+   "inicio": 6.201,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on",
+   "inicio": 6.561,
+   "dur": 0.2
+  },
+  {
+   "palabra": "something",
+   "inicio": 6.761,
+   "dur": 0.28
+  },
+  {
+   "palabra": "below",
+   "inicio": 7.041,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.321,
+   "dur": 0.2
+  },
+  {
+   "palabra": "surface.",
+   "inicio": 7.521,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Then",
+   "inicio": 8.647,
+   "dur": 0.18
+  },
+  {
+   "palabra": "someone",
+   "inicio": 8.827,
+   "dur": 0.46
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.287,
+   "dur": 0.22
+  },
+  {
+   "palabra": "another",
+   "inicio": 9.507,
+   "dur": 0.28
+  },
+  {
+   "palabra": "boat",
+   "inicio": 9.787,
+   "dur": 0.28
+  },
+  {
+   "palabra": "grabs",
+   "inicio": 10.067,
+   "dur": 0.32
+  },
+  {
+   "palabra": "her,",
+   "inicio": 10.387,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.107,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 11.187,
+   "dur": 0.3
+  },
+  {
+   "palabra": "her",
+   "inicio": 11.487,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out.",
+   "inicio": 11.707,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Two",
+   "inicio": 12.569,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lifeboats",
+   "inicio": 12.769,
+   "dur": 0.66
+  },
+  {
+   "palabra": "are",
+   "inicio": 13.429,
+   "dur": 0.1
+  },
+  {
+   "palabra": "smashed.",
+   "inicio": 13.529,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Thirty",
+   "inicio": 14.999,
+   "dur": 0.36
+  },
+  {
+   "palabra": "people",
+   "inicio": 15.359,
+   "dur": 0.36
+  },
+  {
+   "palabra": "die.",
+   "inicio": 15.719,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Violet",
+   "inicio": 16.851,
+   "dur": 0.54
+  },
+  {
+   "palabra": "survives,",
+   "inicio": 17.391,
+   "dur": 0.28
+  },
+  {
+   "palabra": "with",
+   "inicio": 17.991,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.191,
+   "dur": 0.12
+  },
+  {
+   "palabra": "serious",
+   "inicio": 18.311,
+   "dur": 0.42
+  },
+  {
+   "palabra": "head",
+   "inicio": 18.731,
+   "dur": 0.36
+  },
+  {
+   "palabra": "injury.",
+   "inicio": 19.091,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 20.253,
+   "dur": 0.14
+  },
+  {
+   "palabra": "she",
+   "inicio": 20.393,
+   "dur": 0.2
+  },
+  {
+   "palabra": "said",
+   "inicio": 20.593,
+   "dur": 0.26
+  },
+  {
+   "palabra": "she",
+   "inicio": 20.853,
+   "dur": 0.24
+  },
+  {
+   "palabra": "still",
+   "inicio": 21.093,
+   "dur": 0.3
+  },
+  {
+   "palabra": "remembered",
+   "inicio": 21.393,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 21.713,
+   "dur": 0.26
+  },
+  {
+   "palabra": "grab",
+   "inicio": 21.973,
+   "dur": 0.2
+  },
+  {
+   "palabra": "her",
+   "inicio": 22.173,
+   "dur": 0.14
+  },
+  {
+   "palabra": "toothbrush.",
+   "inicio": 22.313,
+   "dur": 0.3
+  }
+ ]
+}
