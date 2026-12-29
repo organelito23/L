@@ -1,0 +1,497 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Contesté. Era mi voz. Igualita. Pero bajito, como con miedo: no te asomés. Solo escuchá lo que te digo. Debajo de la cama se oyó algo raspando la madera, despacito. Mi voz dijo: tengo que contarte algo. Yo ya pasé por esta noche. Y no me fue bien. Ahora, a la cuenta de tres, corré hacia la puerta. Sin mirar atrás. Uno... Dos... Y la voz cambió. Ya no era la mía. Era más gruesa, más lenta. Dijo: tres. Y la cosa de debajo de la cama, con mi misma voz, dijo: gracias por contestar.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.36,
+   "dur": 0.2
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.56,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Contesté.",
+   "inicio": 1.255,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Era",
+   "inicio": 2.488,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mi",
+   "inicio": 2.688,
+   "dur": 0.14
+  },
+  {
+   "palabra": "voz.",
+   "inicio": 2.828,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Igualita.",
+   "inicio": 3.768,
+   "dur": 0.64
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 4.95,
+   "dur": 0.06
+  },
+  {
+   "palabra": "bajito,",
+   "inicio": 4.95,
+   "dur": 0.06
+  },
+  {
+   "palabra": "como",
+   "inicio": 4.95,
+   "dur": 0.06
+  },
+  {
+   "palabra": "con",
+   "inicio": 4.95,
+   "dur": 0.06
+  },
+  {
+   "palabra": "miedo:",
+   "inicio": 4.95,
+   "dur": 0.06
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.95,
+   "dur": 1.0
+  },
+  {
+   "palabra": "te",
+   "inicio": 5.95,
+   "dur": 1.16
+  },
+  {
+   "palabra": "asomés.",
+   "inicio": 7.11,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 8.111,
+   "dur": 0.32
+  },
+  {
+   "palabra": "escuchá",
+   "inicio": 8.431,
+   "dur": 0.46
+  },
+  {
+   "palabra": "lo",
+   "inicio": 8.891,
+   "dur": 0.1
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.991,
+   "dur": 0.12
+  },
+  {
+   "palabra": "te",
+   "inicio": 9.111,
+   "dur": 0.14
+  },
+  {
+   "palabra": "digo.",
+   "inicio": 9.251,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Debajo",
+   "inicio": 10.089,
+   "dur": 0.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.649,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.709,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cama",
+   "inicio": 10.809,
+   "dur": 0.26
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.069,
+   "dur": 0.24
+  },
+  {
+   "palabra": "oyó",
+   "inicio": 11.309,
+   "dur": 0.24
+  },
+  {
+   "palabra": "algo",
+   "inicio": 11.549,
+   "dur": 0.22
+  },
+  {
+   "palabra": "raspando",
+   "inicio": 11.769,
+   "dur": 0.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.269,
+   "dur": 0.12
+  },
+  {
+   "palabra": "madera,",
+   "inicio": 12.389,
+   "dur": 0.38
+  },
+  {
+   "palabra": "despacito.",
+   "inicio": 13.189,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Mi",
+   "inicio": 14.428,
+   "dur": 0.18
+  },
+  {
+   "palabra": "voz",
+   "inicio": 14.608,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 14.808,
+   "dur": 0.3
+  },
+  {
+   "palabra": "tengo",
+   "inicio": 15.688,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 15.928,
+   "dur": 0.16
+  },
+  {
+   "palabra": "contarte",
+   "inicio": 16.088,
+   "dur": 0.48
+  },
+  {
+   "palabra": "algo.",
+   "inicio": 16.568,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Yo",
+   "inicio": 17.511,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ya",
+   "inicio": 17.731,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pasé",
+   "inicio": 17.891,
+   "dur": 0.28
+  },
+  {
+   "palabra": "por",
+   "inicio": 18.171,
+   "dur": 0.2
+  },
+  {
+   "palabra": "esta",
+   "inicio": 18.371,
+   "dur": 0.16
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 18.531,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 19.398,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.638,
+   "dur": 0.12
+  },
+  {
+   "palabra": "me",
+   "inicio": 19.758,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fue",
+   "inicio": 19.898,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bien.",
+   "inicio": 20.038,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Ahora,",
+   "inicio": 20.881,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.561,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.821,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cuenta",
+   "inicio": 21.881,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.101,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tres,",
+   "inicio": 22.281,
+   "dur": 0.28
+  },
+  {
+   "palabra": "corré",
+   "inicio": 23.141,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 23.541,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.701,
+   "dur": 0.14
+  },
+  {
+   "palabra": "puerta.",
+   "inicio": 23.841,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Sin",
+   "inicio": 24.823,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mirar",
+   "inicio": 25.063,
+   "dur": 0.36
+  },
+  {
+   "palabra": "atrás.",
+   "inicio": 25.423,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Uno...",
+   "inicio": 26.416,
+   "dur": 0.78
+  },
+  {
+   "palabra": "Dos...",
+   "inicio": 27.956,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Y",
+   "inicio": 29.264,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.424,
+   "dur": 0.1
+  },
+  {
+   "palabra": "voz",
+   "inicio": 29.524,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cambió.",
+   "inicio": 29.704,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Ya",
+   "inicio": 30.719,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 30.979,
+   "dur": 0.16
+  },
+  {
+   "palabra": "era",
+   "inicio": 31.139,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 31.279,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mía.",
+   "inicio": 31.419,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Era",
+   "inicio": 32.314,
+   "dur": 0.2
+  },
+  {
+   "palabra": "más",
+   "inicio": 32.514,
+   "dur": 0.24
+  },
+  {
+   "palabra": "gruesa,",
+   "inicio": 32.754,
+   "dur": 0.58
+  },
+  {
+   "palabra": "más",
+   "inicio": 33.474,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lenta.",
+   "inicio": 33.734,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Dijo:",
+   "inicio": 34.845,
+   "dur": 0.36
+  },
+  {
+   "palabra": "tres.",
+   "inicio": 35.205,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Y",
+   "inicio": 36.433,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.573,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cosa",
+   "inicio": 36.693,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.953,
+   "dur": 0.2
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 37.153,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 37.513,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.653,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cama,",
+   "inicio": 37.753,
+   "dur": 0.36
+  },
+  {
+   "palabra": "con",
+   "inicio": 38.433,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mi",
+   "inicio": 38.633,
+   "dur": 0.14
+  },
+  {
+   "palabra": "misma",
+   "inicio": 38.773,
+   "dur": 0.28
+  },
+  {
+   "palabra": "voz,",
+   "inicio": 39.053,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 39.733,
+   "dur": 0.26
+  },
+  {
+   "palabra": "gracias",
+   "inicio": 40.433,
+   "dur": 0.38
+  },
+  {
+   "palabra": "por",
+   "inicio": 40.813,
+   "dur": 0.28
+  },
+  {
+   "palabra": "contestar.",
+   "inicio": 41.093,
+   "dur": 0.56
+  }
+ ]
+}
