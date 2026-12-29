@@ -1,0 +1,762 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Hola... hola. Si en el monte alguien te repite la última palabra... no le contestés. Es la Mancarita, una leyenda de Santander, Boyacá y Cundinamarca. Dicen que es una mujer salvaje, con el pelo enredado que le tapa casi todo el cuerpo, las uñas largas... y los pies al revés, para que nunca sepás si viene o si va. Imita voces. La de tu mamá, la de tu mejor amigo... y hasta el llanto de un bebé, para que te metás al monte detrás de ella. Los campesinos de antes hablaban gritando en el monte, para que ella no les copiara la voz. Cuentan que era una mujer chismosa a la que el pueblo echó, y que en el monte se volvió así: repitiendo todo lo que oye. Lo único que la espanta son los perros. Así que si vas por el monte y decís hola... y alguien te contesta... hola...",
+ "palabras": [
+  {
+   "palabra": "Hola...",
+   "inicio": 0.0,
+   "dur": 1.0
+  },
+  {
+   "palabra": "hola.",
+   "inicio": 1.0,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Si",
+   "inicio": 2.04,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.22,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.32,
+   "dur": 0.1
+  },
+  {
+   "palabra": "monte",
+   "inicio": 2.42,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 2.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "te",
+   "inicio": 2.96,
+   "dur": 0.16
+  },
+  {
+   "palabra": "repite",
+   "inicio": 3.12,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.48,
+   "dur": 0.12
+  },
+  {
+   "palabra": "última",
+   "inicio": 3.6,
+   "dur": 0.24
+  },
+  {
+   "palabra": "palabra...",
+   "inicio": 3.84,
+   "dur": 1.06
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.9,
+   "dur": 0.4
+  },
+  {
+   "palabra": "le",
+   "inicio": 5.3,
+   "dur": 0.12
+  },
+  {
+   "palabra": "contestés.",
+   "inicio": 5.42,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Es",
+   "inicio": 6.497,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.737,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Mancarita,",
+   "inicio": 6.857,
+   "dur": 0.58
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.917,
+   "dur": 0.14
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 8.057,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.437,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Santander,",
+   "inicio": 8.577,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Boyacá",
+   "inicio": 9.397,
+   "dur": 0.62
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.017,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cundinamarca.",
+   "inicio": 10.117,
+   "dur": 0.7
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 11.298,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.658,
+   "dur": 0.12
+  },
+  {
+   "palabra": "es",
+   "inicio": 11.778,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 11.918,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 12.058,
+   "dur": 0.24
+  },
+  {
+   "palabra": "salvaje,",
+   "inicio": 12.298,
+   "dur": 0.68
+  },
+  {
+   "palabra": "con",
+   "inicio": 13.378,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.478,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pelo",
+   "inicio": 13.638,
+   "dur": 0.22
+  },
+  {
+   "palabra": "enredado",
+   "inicio": 13.858,
+   "dur": 0.54
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.398,
+   "dur": 0.12
+  },
+  {
+   "palabra": "le",
+   "inicio": 14.518,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tapa",
+   "inicio": 14.638,
+   "dur": 0.3
+  },
+  {
+   "palabra": "casi",
+   "inicio": 14.938,
+   "dur": 0.3
+  },
+  {
+   "palabra": "todo",
+   "inicio": 15.238,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.518,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuerpo,",
+   "inicio": 15.698,
+   "dur": 0.36
+  },
+  {
+   "palabra": "las",
+   "inicio": 16.478,
+   "dur": 0.16
+  },
+  {
+   "palabra": "uñas",
+   "inicio": 16.638,
+   "dur": 0.28
+  },
+  {
+   "palabra": "largas...",
+   "inicio": 16.918,
+   "dur": 1.06
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.978,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.058,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pies",
+   "inicio": 18.198,
+   "dur": 0.2
+  },
+  {
+   "palabra": "al",
+   "inicio": 18.398,
+   "dur": 0.16
+  },
+  {
+   "palabra": "revés,",
+   "inicio": 18.558,
+   "dur": 0.4
+  },
+  {
+   "palabra": "para",
+   "inicio": 19.298,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.518,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 19.678,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sepás",
+   "inicio": 19.898,
+   "dur": 0.58
+  },
+  {
+   "palabra": "si",
+   "inicio": 20.478,
+   "dur": 0.12
+  },
+  {
+   "palabra": "viene",
+   "inicio": 20.598,
+   "dur": 0.26
+  },
+  {
+   "palabra": "o",
+   "inicio": 20.858,
+   "dur": 0.18
+  },
+  {
+   "palabra": "si",
+   "inicio": 21.038,
+   "dur": 0.1
+  },
+  {
+   "palabra": "va.",
+   "inicio": 21.138,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Imita",
+   "inicio": 21.866,
+   "dur": 0.46
+  },
+  {
+   "palabra": "voces.",
+   "inicio": 22.326,
+   "dur": 0.38
+  },
+  {
+   "palabra": "La",
+   "inicio": 23.325,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.485,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tu",
+   "inicio": 23.645,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mamá,",
+   "inicio": 23.745,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.725,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.945,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tu",
+   "inicio": 25.125,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mejor",
+   "inicio": 25.245,
+   "dur": 0.24
+  },
+  {
+   "palabra": "amigo...",
+   "inicio": 25.485,
+   "dur": 0.94
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.425,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 26.685,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.885,
+   "dur": 0.16
+  },
+  {
+   "palabra": "llanto",
+   "inicio": 27.045,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.365,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 27.505,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bebé,",
+   "inicio": 27.625,
+   "dur": 0.4
+  },
+  {
+   "palabra": "para",
+   "inicio": 28.325,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.585,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 28.725,
+   "dur": 0.12
+  },
+  {
+   "palabra": "metás",
+   "inicio": 28.845,
+   "dur": 0.34
+  },
+  {
+   "palabra": "al",
+   "inicio": 29.185,
+   "dur": 0.12
+  },
+  {
+   "palabra": "monte",
+   "inicio": 29.305,
+   "dur": 0.28
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 29.585,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.025,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ella.",
+   "inicio": 30.145,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Los",
+   "inicio": 30.995,
+   "dur": 0.16
+  },
+  {
+   "palabra": "campesinos",
+   "inicio": 31.155,
+   "dur": 0.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 31.715,
+   "dur": 0.18
+  },
+  {
+   "palabra": "antes",
+   "inicio": 31.895,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hablaban",
+   "inicio": 32.155,
+   "dur": 0.5
+  },
+  {
+   "palabra": "gritando",
+   "inicio": 32.655,
+   "dur": 0.46
+  },
+  {
+   "palabra": "en",
+   "inicio": 33.115,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 33.235,
+   "dur": 0.1
+  },
+  {
+   "palabra": "monte,",
+   "inicio": 33.335,
+   "dur": 0.3
+  },
+  {
+   "palabra": "para",
+   "inicio": 33.915,
+   "dur": 0.14
+  },
+  {
+   "palabra": "que",
+   "inicio": 34.055,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ella",
+   "inicio": 34.235,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 34.455,
+   "dur": 0.18
+  },
+  {
+   "palabra": "les",
+   "inicio": 34.635,
+   "dur": 0.14
+  },
+  {
+   "palabra": "copiara",
+   "inicio": 34.775,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.135,
+   "dur": 0.12
+  },
+  {
+   "palabra": "voz.",
+   "inicio": 35.255,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Cuentan",
+   "inicio": 36.204,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 36.544,
+   "dur": 0.14
+  },
+  {
+   "palabra": "era",
+   "inicio": 36.684,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 36.804,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 36.944,
+   "dur": 0.24
+  },
+  {
+   "palabra": "chismosa",
+   "inicio": 37.184,
+   "dur": 0.6
+  },
+  {
+   "palabra": "a",
+   "inicio": 37.784,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.924,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 37.964,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 38.104,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pueblo",
+   "inicio": 38.204,
+   "dur": 0.18
+  },
+  {
+   "palabra": "echó,",
+   "inicio": 38.384,
+   "dur": 0.72
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.204,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 39.244,
+   "dur": 0.1
+  },
+  {
+   "palabra": "en",
+   "inicio": 39.344,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 39.464,
+   "dur": 0.1
+  },
+  {
+   "palabra": "monte",
+   "inicio": 39.564,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 39.764,
+   "dur": 0.18
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 39.944,
+   "dur": 0.34
+  },
+  {
+   "palabra": "así:",
+   "inicio": 40.284,
+   "dur": 0.22
+  },
+  {
+   "palabra": "repitiendo",
+   "inicio": 41.264,
+   "dur": 0.32
+  },
+  {
+   "palabra": "todo",
+   "inicio": 41.584,
+   "dur": 0.28
+  },
+  {
+   "palabra": "lo",
+   "inicio": 41.864,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 42.064,
+   "dur": 0.12
+  },
+  {
+   "palabra": "oye.",
+   "inicio": 42.184,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 42.982,
+   "dur": 0.26
+  },
+  {
+   "palabra": "único",
+   "inicio": 43.242,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 43.522,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 43.742,
+   "dur": 0.12
+  },
+  {
+   "palabra": "espanta",
+   "inicio": 43.862,
+   "dur": 0.42
+  },
+  {
+   "palabra": "son",
+   "inicio": 44.282,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 44.462,
+   "dur": 0.16
+  },
+  {
+   "palabra": "perros.",
+   "inicio": 44.622,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Así",
+   "inicio": 45.724,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 45.944,
+   "dur": 0.14
+  },
+  {
+   "palabra": "si",
+   "inicio": 46.084,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vas",
+   "inicio": 46.204,
+   "dur": 0.18
+  },
+  {
+   "palabra": "por",
+   "inicio": 46.384,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 46.584,
+   "dur": 0.1
+  },
+  {
+   "palabra": "monte",
+   "inicio": 46.684,
+   "dur": 0.26
+  },
+  {
+   "palabra": "y",
+   "inicio": 46.944,
+   "dur": 0.22
+  },
+  {
+   "palabra": "decís",
+   "inicio": 47.164,
+   "dur": 0.42
+  },
+  {
+   "palabra": "hola...",
+   "inicio": 47.584,
+   "dur": 0.96
+  },
+  {
+   "palabra": "y",
+   "inicio": 48.544,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 48.784,
+   "dur": 0.24
+  },
+  {
+   "palabra": "te",
+   "inicio": 49.024,
+   "dur": 0.18
+  },
+  {
+   "palabra": "contesta...",
+   "inicio": 49.204,
+   "dur": 1.44
+  },
+  {
+   "palabra": "hola...",
+   "inicio": 50.644,
+   "dur": 0.42
+  }
+ ]
+}
