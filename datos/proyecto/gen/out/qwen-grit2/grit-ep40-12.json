@@ -1,0 +1,116 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So Rizal drinks rain when it falls. And when coconuts float past, he cracks them open and eats them.",
+ "lineas": [
+  {
+   "texto": "So Rizal drinks rain when it falls.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.435
+  },
+  {
+   "texto": "And when coconuts float past, he cracks them open and eats them.",
+   "parrafo": 0,
+   "t0": 2.885,
+   "dur": 3.571
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Rizal",
+   "inicio": 0.24,
+   "dur": 0.42
+  },
+  {
+   "palabra": "drinks",
+   "inicio": 0.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "rain",
+   "inicio": 0.96,
+   "dur": 0.32
+  },
+  {
+   "palabra": "when",
+   "inicio": 1.28,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 1.48,
+   "dur": 0.14
+  },
+  {
+   "palabra": "falls.",
+   "inicio": 1.62,
+   "dur": 0.3
+  },
+  {
+   "palabra": "And",
+   "inicio": 2.885,
+   "dur": 0.16
+  },
+  {
+   "palabra": "when",
+   "inicio": 3.045,
+   "dur": 0.12
+  },
+  {
+   "palabra": "coconuts",
+   "inicio": 3.165,
+   "dur": 0.6
+  },
+  {
+   "palabra": "float",
+   "inicio": 3.765,
+   "dur": 0.22
+  },
+  {
+   "palabra": "past,",
+   "inicio": 3.985,
+   "dur": 0.52
+  },
+  {
+   "palabra": "he",
+   "inicio": 4.665,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cracks",
+   "inicio": 4.745,
+   "dur": 0.34
+  },
+  {
+   "palabra": "them",
+   "inicio": 5.085,
+   "dur": 0.26
+  },
+  {
+   "palabra": "open",
+   "inicio": 5.345,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.585,
+   "dur": 0.2
+  },
+  {
+   "palabra": "eats",
+   "inicio": 5.785,
+   "dur": 0.22
+  },
+  {
+   "palabra": "them.",
+   "inicio": 6.005,
+   "dur": 0.28
+  }
+ ]
+}
