@@ -1,0 +1,315 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Let's look at the scoreboard. The wave. The debris. The salt water. The sun. The rescue. For you, three yellows and two reds. For me, three greens and two yellows. And Rizal? He lost many people he loved that day. But he never let go of that tree.",
+ "lineas": [
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.367
+  },
+  {
+   "texto": "The wave.",
+   "parrafo": 0,
+   "t0": 1.817,
+   "dur": 0.778
+  },
+  {
+   "texto": "The debris.",
+   "parrafo": 0,
+   "t0": 3.045,
+   "dur": 0.788
+  },
+  {
+   "texto": "The salt water.",
+   "parrafo": 0,
+   "t0": 4.284,
+   "dur": 1.077
+  },
+  {
+   "texto": "The sun.",
+   "parrafo": 0,
+   "t0": 5.811,
+   "dur": 0.992
+  },
+  {
+   "texto": "The rescue.",
+   "parrafo": 0,
+   "t0": 7.253,
+   "dur": 0.909
+  },
+  {
+   "texto": "For you, three yellows and two reds.",
+   "parrafo": 0,
+   "t0": 8.612,
+   "dur": 2.607
+  },
+  {
+   "texto": "For me, three greens and two yellows.",
+   "parrafo": 0,
+   "t0": 11.668,
+   "dur": 2.691
+  },
+  {
+   "texto": "And Rizal?",
+   "parrafo": 0,
+   "t0": 14.809,
+   "dur": 0.952
+  },
+  {
+   "texto": "He lost many people he loved that day.",
+   "parrafo": 0,
+   "t0": 16.262,
+   "dur": 2.766
+  },
+  {
+   "texto": "But he never let go of that tree.",
+   "parrafo": 0,
+   "t0": 19.478,
+   "dur": 2.123
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Let's",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "look",
+   "inicio": 0.3,
+   "dur": 0.16
+  },
+  {
+   "palabra": "at",
+   "inicio": 0.46,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.58,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 0.66,
+   "dur": 0.46
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.817,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wave.",
+   "inicio": 1.957,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.045,
+   "dur": 0.14
+  },
+  {
+   "palabra": "debris.",
+   "inicio": 3.185,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.284,
+   "dur": 0.12
+  },
+  {
+   "palabra": "salt",
+   "inicio": 4.404,
+   "dur": 0.28
+  },
+  {
+   "palabra": "water.",
+   "inicio": 4.684,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.811,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sun.",
+   "inicio": 5.951,
+   "dur": 0.44
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.253,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 7.373,
+   "dur": 0.42
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.612,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.792,
+   "dur": 0.28
+  },
+  {
+   "palabra": "three",
+   "inicio": 9.472,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 9.732,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.292,
+   "dur": 0.1
+  },
+  {
+   "palabra": "two",
+   "inicio": 10.392,
+   "dur": 0.24
+  },
+  {
+   "palabra": "reds.",
+   "inicio": 10.632,
+   "dur": 0.5
+  },
+  {
+   "palabra": "For",
+   "inicio": 11.668,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me,",
+   "inicio": 11.868,
+   "dur": 0.24
+  },
+  {
+   "palabra": "three",
+   "inicio": 12.408,
+   "dur": 0.22
+  },
+  {
+   "palabra": "greens",
+   "inicio": 12.628,
+   "dur": 0.38
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.008,
+   "dur": 0.28
+  },
+  {
+   "palabra": "two",
+   "inicio": 13.288,
+   "dur": 0.3
+  },
+  {
+   "palabra": "yellows.",
+   "inicio": 13.588,
+   "dur": 0.66
+  },
+  {
+   "palabra": "And",
+   "inicio": 14.809,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Rizal?",
+   "inicio": 15.049,
+   "dur": 0.48
+  },
+  {
+   "palabra": "He",
+   "inicio": 16.262,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lost",
+   "inicio": 16.442,
+   "dur": 0.28
+  },
+  {
+   "palabra": "many",
+   "inicio": 16.722,
+   "dur": 0.42
+  },
+  {
+   "palabra": "people",
+   "inicio": 17.142,
+   "dur": 0.46
+  },
+  {
+   "palabra": "he",
+   "inicio": 17.602,
+   "dur": 0.24
+  },
+  {
+   "palabra": "loved",
+   "inicio": 17.842,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that",
+   "inicio": 18.162,
+   "dur": 0.3
+  },
+  {
+   "palabra": "day.",
+   "inicio": 18.462,
+   "dur": 0.32
+  },
+  {
+   "palabra": "But",
+   "inicio": 19.478,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 19.658,
+   "dur": 0.12
+  },
+  {
+   "palabra": "never",
+   "inicio": 19.778,
+   "dur": 0.3
+  },
+  {
+   "palabra": "let",
+   "inicio": 20.078,
+   "dur": 0.28
+  },
+  {
+   "palabra": "go",
+   "inicio": 20.358,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 20.558,
+   "dur": 0.14
+  },
+  {
+   "palabra": "that",
+   "inicio": 20.698,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tree.",
+   "inicio": 20.858,
+   "dur": 0.38
+  }
+ ]
+}
