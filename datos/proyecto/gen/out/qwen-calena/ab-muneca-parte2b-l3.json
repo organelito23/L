@@ -1,0 +1,327 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Dejé el celular grabando toda la noche. En la mañana revisé el video. A las tres y doce, la muñeca giró la cabeza hacia mí. Se bajó de la silla, caminó hasta mi cama, y se quedó parada al lado mío, mirándome dormir, hasta que amaneció. Justo antes de volver a la silla, miró a la cámara, y sonrió. ¿Qué habrías hecho vos? Comentá.",
+ "palabras": [
+  {
+   "palabra": "Dejé",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.38,
+   "dur": 0.08
+  },
+  {
+   "palabra": "celular",
+   "inicio": 0.46,
+   "dur": 0.36
+  },
+  {
+   "palabra": "grabando",
+   "inicio": 0.82,
+   "dur": 0.56
+  },
+  {
+   "palabra": "toda",
+   "inicio": 1.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.66,
+   "dur": 0.22
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 1.88,
+   "dur": 0.26
+  },
+  {
+   "palabra": "En",
+   "inicio": 3.044,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.204,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mañana",
+   "inicio": 3.284,
+   "dur": 0.28
+  },
+  {
+   "palabra": "revisé",
+   "inicio": 3.564,
+   "dur": 0.56
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.124,
+   "dur": 0.08
+  },
+  {
+   "palabra": "video.",
+   "inicio": 4.204,
+   "dur": 0.22
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.119,
+   "dur": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 5.279,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tres",
+   "inicio": 5.419,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.699,
+   "dur": 0.16
+  },
+  {
+   "palabra": "doce,",
+   "inicio": 5.859,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.619,
+   "dur": 0.08
+  },
+  {
+   "palabra": "muñeca",
+   "inicio": 6.699,
+   "dur": 0.46
+  },
+  {
+   "palabra": "giró",
+   "inicio": 7.159,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.479,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cabeza",
+   "inicio": 7.619,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 7.999,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mí.",
+   "inicio": 8.239,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Se",
+   "inicio": 9.094,
+   "dur": 0.44
+  },
+  {
+   "palabra": "bajó",
+   "inicio": 9.534,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.834,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.914,
+   "dur": 0.1
+  },
+  {
+   "palabra": "silla,",
+   "inicio": 10.014,
+   "dur": 0.32
+  },
+  {
+   "palabra": "caminó",
+   "inicio": 10.614,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 10.994,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mi",
+   "inicio": 11.154,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cama,",
+   "inicio": 11.314,
+   "dur": 0.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.954,
+   "dur": 0.22
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.174,
+   "dur": 0.1
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 12.274,
+   "dur": 0.26
+  },
+  {
+   "palabra": "parada",
+   "inicio": 12.534,
+   "dur": 0.36
+  },
+  {
+   "palabra": "al",
+   "inicio": 12.894,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lado",
+   "inicio": 13.074,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mío,",
+   "inicio": 13.214,
+   "dur": 0.42
+  },
+  {
+   "palabra": "mirándome",
+   "inicio": 13.934,
+   "dur": 0.42
+  },
+  {
+   "palabra": "dormir,",
+   "inicio": 14.354,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 15.094,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 15.294,
+   "dur": 0.14
+  },
+  {
+   "palabra": "amaneció.",
+   "inicio": 15.434,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Justo",
+   "inicio": 16.587,
+   "dur": 1.11
+  },
+  {
+   "palabra": "antes",
+   "inicio": 17.821,
+   "dur": 1.11
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.164,
+   "dur": 0.06
+  },
+  {
+   "palabra": "volver",
+   "inicio": 20.164,
+   "dur": 0.06
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.168,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.171,
+   "dur": 0.06
+  },
+  {
+   "palabra": "silla,",
+   "inicio": 20.174,
+   "dur": 0.06
+  },
+  {
+   "palabra": "miró",
+   "inicio": 20.177,
+   "dur": 0.06
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.181,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.184,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cámara,",
+   "inicio": 20.187,
+   "dur": 0.06
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.191,
+   "dur": 0.06
+  },
+  {
+   "palabra": "sonrió.",
+   "inicio": 20.194,
+   "dur": 0.06
+  },
+  {
+   "palabra": "¿Qué",
+   "inicio": 20.65,
+   "dur": 0.12
+  },
+  {
+   "palabra": "habrías",
+   "inicio": 20.77,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hecho",
+   "inicio": 21.15,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vos?",
+   "inicio": 21.35,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Comentá.",
+   "inicio": 22.34,
+   "dur": 0.46
+  }
+ ]
+}
