@@ -1,0 +1,284 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, a red, three yellows and a green. For me, four greens and a yellow. And Douglas Mawson? When the ship came back the next summer, he finally sailed home. And the half of the sledge he pulled alone is still on display in a museum in Australia.",
+ "lineas": [
+  {
+   "texto": "For you, a red, three yellows and a green.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.008
+  },
+  {
+   "texto": "For me, four greens and a yellow.",
+   "parrafo": 0,
+   "t0": 3.458,
+   "dur": 2.371
+  },
+  {
+   "texto": "And Douglas Mawson?",
+   "parrafo": 0,
+   "t0": 6.279,
+   "dur": 1.328
+  },
+  {
+   "texto": "When the ship came back the next summer, he finally sailed home.",
+   "parrafo": 0,
+   "t0": 8.107,
+   "dur": 3.433
+  },
+  {
+   "texto": "And the half of the sledge he pulled alone is still on display in a museum in Australia.",
+   "parrafo": 0,
+   "t0": 11.99,
+   "dur": 5.099
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.02,
+   "dur": 0.16
+  },
+  {
+   "palabra": "red,",
+   "inicio": 1.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "three",
+   "inicio": 1.64,
+   "dur": 0.08
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 1.72,
+   "dur": 0.58
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.3,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.42,
+   "dur": 0.1
+  },
+  {
+   "palabra": "green.",
+   "inicio": 2.52,
+   "dur": 0.2
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.458,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.658,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 4.278,
+   "dur": 0.3
+  },
+  {
+   "palabra": "greens",
+   "inicio": 4.578,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.938,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.138,
+   "dur": 0.1
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 5.238,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 6.279,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Douglas",
+   "inicio": 6.439,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Mawson?",
+   "inicio": 6.779,
+   "dur": 0.58
+  },
+  {
+   "palabra": "When",
+   "inicio": 8.107,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.247,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ship",
+   "inicio": 8.367,
+   "dur": 0.18
+  },
+  {
+   "palabra": "came",
+   "inicio": 8.547,
+   "dur": 0.26
+  },
+  {
+   "palabra": "back",
+   "inicio": 8.807,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.027,
+   "dur": 0.2
+  },
+  {
+   "palabra": "next",
+   "inicio": 9.227,
+   "dur": 0.2
+  },
+  {
+   "palabra": "summer,",
+   "inicio": 9.427,
+   "dur": 0.32
+  },
+  {
+   "palabra": "he",
+   "inicio": 9.907,
+   "dur": 0.08
+  },
+  {
+   "palabra": "finally",
+   "inicio": 9.987,
+   "dur": 0.46
+  },
+  {
+   "palabra": "sailed",
+   "inicio": 10.447,
+   "dur": 0.44
+  },
+  {
+   "palabra": "home.",
+   "inicio": 10.887,
+   "dur": 0.38
+  },
+  {
+   "palabra": "And",
+   "inicio": 11.99,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.15,
+   "dur": 0.16
+  },
+  {
+   "palabra": "half",
+   "inicio": 12.31,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.53,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.69,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sledge",
+   "inicio": 12.87,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 13.25,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pulled",
+   "inicio": 13.41,
+   "dur": 0.28
+  },
+  {
+   "palabra": "alone",
+   "inicio": 13.69,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.05,
+   "dur": 0.3
+  },
+  {
+   "palabra": "still",
+   "inicio": 14.35,
+   "dur": 0.34
+  },
+  {
+   "palabra": "on",
+   "inicio": 14.69,
+   "dur": 0.34
+  },
+  {
+   "palabra": "display",
+   "inicio": 15.03,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.33,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.67,
+   "dur": 0.06
+  },
+  {
+   "palabra": "museum",
+   "inicio": 15.73,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 16.09,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Australia.",
+   "inicio": 16.29,
+   "dur": 0.26
+  }
+ ]
+}
