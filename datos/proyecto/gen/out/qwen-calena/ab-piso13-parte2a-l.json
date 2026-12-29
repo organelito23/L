@@ -1,0 +1,412 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Salí. El que venía por el pasillo era yo, pero con los ojos cerrados, como dormido. Pasó por mi lado sin mirarme, y se metió al ascensor. La puerta se cerró. Y todos los que estaban en las puertas me dijeron al mismo tiempo: bienvenido al trece. Busqué el botón para llamar el ascensor. No había botón. Solo una placa en la pared que decía: piso trece, residentes permanentes. Y abajo, en la lista, ya estaba mi nombre.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Salí.",
+   "inicio": 1.281,
+   "dur": 0.44
+  },
+  {
+   "palabra": "El",
+   "inicio": 2.32,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.48,
+   "dur": 0.12
+  },
+  {
+   "palabra": "venía",
+   "inicio": 2.601,
+   "dur": 0.28
+  },
+  {
+   "palabra": "por",
+   "inicio": 2.88,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.06,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pasillo",
+   "inicio": 3.18,
+   "dur": 0.42
+  },
+  {
+   "palabra": "era",
+   "inicio": 3.601,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yo,",
+   "inicio": 3.82,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pero",
+   "inicio": 4.56,
+   "dur": 0.12
+  },
+  {
+   "palabra": "con",
+   "inicio": 4.68,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 4.86,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 5.001,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cerrados,",
+   "inicio": 5.2,
+   "dur": 0.54
+  },
+  {
+   "palabra": "como",
+   "inicio": 5.9,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dormido.",
+   "inicio": 6.06,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Pasó",
+   "inicio": 7.133,
+   "dur": 0.38
+  },
+  {
+   "palabra": "por",
+   "inicio": 7.513,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mi",
+   "inicio": 7.733,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lado",
+   "inicio": 7.873,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sin",
+   "inicio": 8.133,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mirarme,",
+   "inicio": 8.353,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.133,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 9.373,
+   "dur": 0.12
+  },
+  {
+   "palabra": "metió",
+   "inicio": 9.493,
+   "dur": 0.34
+  },
+  {
+   "palabra": "al",
+   "inicio": 9.833,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ascensor.",
+   "inicio": 9.973,
+   "dur": 0.4
+  },
+  {
+   "palabra": "La",
+   "inicio": 10.925,
+   "dur": 0.14
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 11.065,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.265,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cerró.",
+   "inicio": 11.505,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Y",
+   "inicio": 12.425,
+   "dur": 0.16
+  },
+  {
+   "palabra": "todos",
+   "inicio": 12.585,
+   "dur": 0.3
+  },
+  {
+   "palabra": "los",
+   "inicio": 12.885,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.145,
+   "dur": 0.16
+  },
+  {
+   "palabra": "estaban",
+   "inicio": 13.305,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.585,
+   "dur": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 13.745,
+   "dur": 0.14
+  },
+  {
+   "palabra": "puertas",
+   "inicio": 13.885,
+   "dur": 0.44
+  },
+  {
+   "palabra": "me",
+   "inicio": 14.325,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dijeron",
+   "inicio": 14.525,
+   "dur": 0.38
+  },
+  {
+   "palabra": "al",
+   "inicio": 14.905,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 15.005,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tiempo:",
+   "inicio": 15.205,
+   "dur": 0.44
+  },
+  {
+   "palabra": "bienvenido",
+   "inicio": 16.325,
+   "dur": 0.46
+  },
+  {
+   "palabra": "al",
+   "inicio": 16.785,
+   "dur": 0.12
+  },
+  {
+   "palabra": "trece.",
+   "inicio": 16.905,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Busqué",
+   "inicio": 17.921,
+   "dur": 0.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.281,
+   "dur": 0.1
+  },
+  {
+   "palabra": "botón",
+   "inicio": 18.381,
+   "dur": 0.36
+  },
+  {
+   "palabra": "para",
+   "inicio": 18.741,
+   "dur": 0.14
+  },
+  {
+   "palabra": "llamar",
+   "inicio": 18.881,
+   "dur": 0.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.241,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ascensor.",
+   "inicio": 19.341,
+   "dur": 0.42
+  },
+  {
+   "palabra": "No",
+   "inicio": 20.32,
+   "dur": 0.2
+  },
+  {
+   "palabra": "había",
+   "inicio": 20.52,
+   "dur": 0.22
+  },
+  {
+   "palabra": "botón.",
+   "inicio": 20.74,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 21.772,
+   "dur": 0.17
+  },
+  {
+   "palabra": "una",
+   "inicio": 21.961,
+   "dur": 0.17
+  },
+  {
+   "palabra": "placa",
+   "inicio": 22.15,
+   "dur": 0.17
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.339,
+   "dur": 0.17
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.528,
+   "dur": 0.17
+  },
+  {
+   "palabra": "pared",
+   "inicio": 22.717,
+   "dur": 0.17
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.906,
+   "dur": 0.17
+  },
+  {
+   "palabra": "decía:",
+   "inicio": 23.095,
+   "dur": 0.17
+  },
+  {
+   "palabra": "piso",
+   "inicio": 23.453,
+   "dur": 1.08
+  },
+  {
+   "palabra": "trece,",
+   "inicio": 24.533,
+   "dur": 0.48
+  },
+  {
+   "palabra": "residentes",
+   "inicio": 25.133,
+   "dur": 0.66
+  },
+  {
+   "palabra": "permanentes.",
+   "inicio": 25.793,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Y",
+   "inicio": 27.075,
+   "dur": 0.18
+  },
+  {
+   "palabra": "abajo,",
+   "inicio": 27.255,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 27.835,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.895,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lista,",
+   "inicio": 27.995,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ya",
+   "inicio": 28.835,
+   "dur": 0.24
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 29.075,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mi",
+   "inicio": 29.315,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nombre.",
+   "inicio": 29.515,
+   "dur": 0.22
+  }
+ ]
+}
