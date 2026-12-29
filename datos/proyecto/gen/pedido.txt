@@ -1,3 +1,1 @@
-qwen-calena: ab-domicilio-parte1-l
-qwen-calena: ab-domicilio-parte2a-l
-qwen-calena: ab-domicilio-parte2b-l
+qwen-calena: ab-domicilio-parte2a-l2
