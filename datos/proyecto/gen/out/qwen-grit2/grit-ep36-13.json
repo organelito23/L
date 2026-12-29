@@ -1,0 +1,193 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Now Mawson is alone. He cuts his sledge in half, so he can pull it by himself. Then, crossing another glacier, the snow gives way under him. He drops into a crevasse.",
+ "lineas": [
+  {
+   "texto": "Now Mawson is alone.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.571
+  },
+  {
+   "texto": "He cuts his sledge in half, so he can pull it by himself.",
+   "parrafo": 0,
+   "t0": 2.021,
+   "dur": 3.24
+  },
+  {
+   "texto": "Then, crossing another glacier, the snow gives way under him.",
+   "parrafo": 0,
+   "t0": 5.712,
+   "dur": 3.655
+  },
+  {
+   "texto": "He drops into a crevasse.",
+   "parrafo": 0,
+   "t0": 9.817,
+   "dur": 1.625
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Now",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Mawson",
+   "inicio": 0.24,
+   "dur": 0.52
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.76,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alone.",
+   "inicio": 1.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 2.021,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuts",
+   "inicio": 2.161,
+   "dur": 0.3
+  },
+  {
+   "palabra": "his",
+   "inicio": 2.461,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sledge",
+   "inicio": 2.641,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.041,
+   "dur": 0.08
+  },
+  {
+   "palabra": "half,",
+   "inicio": 3.121,
+   "dur": 0.36
+  },
+  {
+   "palabra": "so",
+   "inicio": 3.621,
+   "dur": 0.26
+  },
+  {
+   "palabra": "he",
+   "inicio": 3.881,
+   "dur": 0.12
+  },
+  {
+   "palabra": "can",
+   "inicio": 4.001,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pull",
+   "inicio": 4.141,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.361,
+   "dur": 0.08
+  },
+  {
+   "palabra": "by",
+   "inicio": 4.441,
+   "dur": 0.18
+  },
+  {
+   "palabra": "himself.",
+   "inicio": 4.621,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Then,",
+   "inicio": 5.712,
+   "dur": 0.2
+  },
+  {
+   "palabra": "crossing",
+   "inicio": 5.992,
+   "dur": 0.28
+  },
+  {
+   "palabra": "another",
+   "inicio": 6.272,
+   "dur": 0.36
+  },
+  {
+   "palabra": "glacier,",
+   "inicio": 6.632,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.512,
+   "dur": 0.08
+  },
+  {
+   "palabra": "snow",
+   "inicio": 7.592,
+   "dur": 0.28
+  },
+  {
+   "palabra": "gives",
+   "inicio": 7.872,
+   "dur": 0.28
+  },
+  {
+   "palabra": "way",
+   "inicio": 8.152,
+   "dur": 0.32
+  },
+  {
+   "palabra": "under",
+   "inicio": 8.472,
+   "dur": 0.34
+  },
+  {
+   "palabra": "him.",
+   "inicio": 8.812,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.817,
+   "dur": 0.14
+  },
+  {
+   "palabra": "drops",
+   "inicio": 9.957,
+   "dur": 0.3
+  },
+  {
+   "palabra": "into",
+   "inicio": 10.257,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.577,
+   "dur": 0.16
+  },
+  {
+   "palabra": "crevasse.",
+   "inicio": 10.737,
+   "dur": 0.62
+  }
+ ]
+}
