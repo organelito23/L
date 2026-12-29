@@ -1,0 +1,597 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Alquilé un Airbnb para pasar una noche solo, y todo estaba perfecto. Demasiado perfecto. En el baño había un espejo enorme. Dicen que si ponés el dedo en el vidrio y no queda espacio con el reflejo, no es un espejo normal. Puse el dedo... y no quedó espacio. Pegué la linterna del celular al vidrio. Del otro lado se veía un cuarto chiquito, oscuro, con una silla. Y en la silla había alguien sentado. Mirándome. En ese momento me llegó un mensaje del anfitrión: espero que esté disfrutando su estadía. Por favor, no toque el espejo. ¿Rompo el espejo... o me voy ya mismo? Comentá A o B, y seguime: la que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Alquilé",
+   "inicio": 0.0,
+   "dur": 0.54
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.54,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Airbnb",
+   "inicio": 0.7,
+   "dur": 0.38
+  },
+  {
+   "palabra": "para",
+   "inicio": 1.08,
+   "dur": 0.36
+  },
+  {
+   "palabra": "pasar",
+   "inicio": 1.44,
+   "dur": 0.32
+  },
+  {
+   "palabra": "una",
+   "inicio": 1.76,
+   "dur": 0.2
+  },
+  {
+   "palabra": "noche",
+   "inicio": 1.96,
+   "dur": 0.26
+  },
+  {
+   "palabra": "solo,",
+   "inicio": 2.22,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.06,
+   "dur": 0.22
+  },
+  {
+   "palabra": "todo",
+   "inicio": 3.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 3.52,
+   "dur": 0.38
+  },
+  {
+   "palabra": "perfecto.",
+   "inicio": 3.9,
+   "dur": 0.64
+  },
+  {
+   "palabra": "Demasiado",
+   "inicio": 5.07,
+   "dur": 0.6
+  },
+  {
+   "palabra": "perfecto.",
+   "inicio": 5.67,
+   "dur": 0.62
+  },
+  {
+   "palabra": "En",
+   "inicio": 6.825,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.965,
+   "dur": 0.12
+  },
+  {
+   "palabra": "baño",
+   "inicio": 7.085,
+   "dur": 0.3
+  },
+  {
+   "palabra": "había",
+   "inicio": 7.385,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.605,
+   "dur": 0.22
+  },
+  {
+   "palabra": "espejo",
+   "inicio": 7.825,
+   "dur": 0.38
+  },
+  {
+   "palabra": "enorme.",
+   "inicio": 8.205,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 9.282,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.722,
+   "dur": 0.12
+  },
+  {
+   "palabra": "si",
+   "inicio": 9.842,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ponés",
+   "inicio": 10.002,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.382,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dedo",
+   "inicio": 10.522,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.802,
+   "dur": 0.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.882,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vidrio",
+   "inicio": 10.982,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.402,
+   "dur": 0.28
+  },
+  {
+   "palabra": "no",
+   "inicio": 11.682,
+   "dur": 0.14
+  },
+  {
+   "palabra": "queda",
+   "inicio": 11.822,
+   "dur": 0.2
+  },
+  {
+   "palabra": "espacio",
+   "inicio": 12.022,
+   "dur": 0.4
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.422,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.622,
+   "dur": 0.12
+  },
+  {
+   "palabra": "reflejo,",
+   "inicio": 12.742,
+   "dur": 0.52
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.602,
+   "dur": 0.22
+  },
+  {
+   "palabra": "es",
+   "inicio": 13.822,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 14.002,
+   "dur": 0.12
+  },
+  {
+   "palabra": "espejo",
+   "inicio": 14.122,
+   "dur": 0.32
+  },
+  {
+   "palabra": "normal.",
+   "inicio": 14.442,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Puse",
+   "inicio": 15.368,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.668,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dedo...",
+   "inicio": 15.808,
+   "dur": 0.88
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.688,
+   "dur": 0.08
+  },
+  {
+   "palabra": "no",
+   "inicio": 16.768,
+   "dur": 0.12
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 16.888,
+   "dur": 0.28
+  },
+  {
+   "palabra": "espacio.",
+   "inicio": 17.168,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Pegué",
+   "inicio": 18.237,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.477,
+   "dur": 0.1
+  },
+  {
+   "palabra": "linterna",
+   "inicio": 18.577,
+   "dur": 0.42
+  },
+  {
+   "palabra": "del",
+   "inicio": 18.997,
+   "dur": 0.12
+  },
+  {
+   "palabra": "celular",
+   "inicio": 19.117,
+   "dur": 0.4
+  },
+  {
+   "palabra": "al",
+   "inicio": 19.517,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vidrio.",
+   "inicio": 19.717,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Del",
+   "inicio": 20.585,
+   "dur": 0.28
+  },
+  {
+   "palabra": "otro",
+   "inicio": 20.865,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lado",
+   "inicio": 21.085,
+   "dur": 0.34
+  },
+  {
+   "palabra": "se",
+   "inicio": 21.425,
+   "dur": 0.2
+  },
+  {
+   "palabra": "veía",
+   "inicio": 21.625,
+   "dur": 0.3
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.925,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 22.025,
+   "dur": 0.28
+  },
+  {
+   "palabra": "chiquito,",
+   "inicio": 22.305,
+   "dur": 0.6
+  },
+  {
+   "palabra": "oscuro,",
+   "inicio": 23.145,
+   "dur": 0.6
+  },
+  {
+   "palabra": "con",
+   "inicio": 24.145,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 24.265,
+   "dur": 0.16
+  },
+  {
+   "palabra": "silla.",
+   "inicio": 24.425,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Y",
+   "inicio": 25.349,
+   "dur": 0.14
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.489,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.629,
+   "dur": 0.08
+  },
+  {
+   "palabra": "silla",
+   "inicio": 25.709,
+   "dur": 0.36
+  },
+  {
+   "palabra": "había",
+   "inicio": 26.069,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 26.309,
+   "dur": 0.32
+  },
+  {
+   "palabra": "sentado.",
+   "inicio": 26.629,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Mirándome.",
+   "inicio": 27.688,
+   "dur": 0.6
+  },
+  {
+   "palabra": "En",
+   "inicio": 28.901,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ese",
+   "inicio": 29.061,
+   "dur": 0.16
+  },
+  {
+   "palabra": "momento",
+   "inicio": 29.221,
+   "dur": 0.46
+  },
+  {
+   "palabra": "me",
+   "inicio": 29.681,
+   "dur": 0.34
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 30.021,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 30.241,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mensaje",
+   "inicio": 30.401,
+   "dur": 0.48
+  },
+  {
+   "palabra": "del",
+   "inicio": 30.881,
+   "dur": 0.14
+  },
+  {
+   "palabra": "anfitrión:",
+   "inicio": 31.021,
+   "dur": 0.62
+  },
+  {
+   "palabra": "espero",
+   "inicio": 32.381,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 32.821,
+   "dur": 0.22
+  },
+  {
+   "palabra": "esté",
+   "inicio": 33.041,
+   "dur": 0.2
+  },
+  {
+   "palabra": "disfrutando",
+   "inicio": 33.241,
+   "dur": 0.62
+  },
+  {
+   "palabra": "su",
+   "inicio": 33.861,
+   "dur": 0.12
+  },
+  {
+   "palabra": "estadía.",
+   "inicio": 33.981,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Por",
+   "inicio": 34.983,
+   "dur": 0.14
+  },
+  {
+   "palabra": "favor,",
+   "inicio": 35.123,
+   "dur": 0.36
+  },
+  {
+   "palabra": "no",
+   "inicio": 35.743,
+   "dur": 0.24
+  },
+  {
+   "palabra": "toque",
+   "inicio": 35.983,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 36.263,
+   "dur": 0.12
+  },
+  {
+   "palabra": "espejo.",
+   "inicio": 36.383,
+   "dur": 0.4
+  },
+  {
+   "palabra": "¿Rompo",
+   "inicio": 37.385,
+   "dur": 0.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 37.865,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espejo...",
+   "inicio": 37.965,
+   "dur": 0.74
+  },
+  {
+   "palabra": "o",
+   "inicio": 38.705,
+   "dur": 0.36
+  },
+  {
+   "palabra": "me",
+   "inicio": 39.065,
+   "dur": 0.12
+  },
+  {
+   "palabra": "voy",
+   "inicio": 39.185,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ya",
+   "inicio": 39.345,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mismo?",
+   "inicio": 39.505,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 40.482,
+   "dur": 0.58
+  },
+  {
+   "palabra": "A",
+   "inicio": 41.062,
+   "dur": 0.36
+  },
+  {
+   "palabra": "o",
+   "inicio": 41.422,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B,",
+   "inicio": 41.542,
+   "dur": 0.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 42.462,
+   "dur": 0.08
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 42.542,
+   "dur": 0.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 43.582,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 43.802,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gane",
+   "inicio": 43.942,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 44.242,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 44.422,
+   "dur": 0.1
+  },
+  {
+   "palabra": "parte",
+   "inicio": 44.522,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 44.742,
+   "dur": 0.28
+  }
+ ]
+}
