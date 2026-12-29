@@ -1,0 +1,280 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For me? When I dry out, I can go for years without eating or drinking. Green. Stage five. The lift. Up on the surface, ships rush in from Britain, Canada and the United States, carrying other small submarines and a robot that can work at the bottom.",
+ "lineas": [
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.798
+  },
+  {
+   "texto": "When I dry out, I can go for years without eating or drinking.",
+   "parrafo": 0,
+   "t0": 1.298,
+   "dur": 3.444
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 5.191,
+   "dur": 0.683
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 6.324,
+   "dur": 0.885
+  },
+  {
+   "texto": "The lift.",
+   "parrafo": 1,
+   "t0": 7.659,
+   "dur": 0.734
+  },
+  {
+   "texto": "Up on the surface, ships rush in from Britain, Canada and the United States, carrying other small submarines and a robot that can work at the bottom.",
+   "parrafo": 1,
+   "t0": 8.843,
+   "dur": 7.934
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me?",
+   "inicio": 0.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "When",
+   "inicio": 1.298,
+   "dur": 0.14
+  },
+  {
+   "palabra": "I",
+   "inicio": 1.438,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dry",
+   "inicio": 1.598,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out,",
+   "inicio": 1.878,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I",
+   "inicio": 2.298,
+   "dur": 0.08
+  },
+  {
+   "palabra": "can",
+   "inicio": 2.378,
+   "dur": 0.16
+  },
+  {
+   "palabra": "go",
+   "inicio": 2.538,
+   "dur": 0.14
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.678,
+   "dur": 0.16
+  },
+  {
+   "palabra": "years",
+   "inicio": 2.838,
+   "dur": 0.36
+  },
+  {
+   "palabra": "without",
+   "inicio": 3.198,
+   "dur": 0.32
+  },
+  {
+   "palabra": "eating",
+   "inicio": 3.518,
+   "dur": 0.34
+  },
+  {
+   "palabra": "or",
+   "inicio": 3.858,
+   "dur": 0.2
+  },
+  {
+   "palabra": "drinking.",
+   "inicio": 4.058,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 5.191,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 6.324,
+   "dur": 0.32
+  },
+  {
+   "palabra": "five.",
+   "inicio": 6.644,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 7.659,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lift.",
+   "inicio": 7.799,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Up",
+   "inicio": 8.843,
+   "dur": 0.14
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.983,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.163,
+   "dur": 0.1
+  },
+  {
+   "palabra": "surface,",
+   "inicio": 9.263,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ships",
+   "inicio": 9.903,
+   "dur": 0.22
+  },
+  {
+   "palabra": "rush",
+   "inicio": 10.123,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.503,
+   "dur": 0.28
+  },
+  {
+   "palabra": "from",
+   "inicio": 10.783,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Britain,",
+   "inicio": 10.983,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Canada",
+   "inicio": 11.543,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.843,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.143,
+   "dur": 0.1
+  },
+  {
+   "palabra": "United",
+   "inicio": 12.243,
+   "dur": 0.22
+  },
+  {
+   "palabra": "States,",
+   "inicio": 12.463,
+   "dur": 0.48
+  },
+  {
+   "palabra": "carrying",
+   "inicio": 13.163,
+   "dur": 0.42
+  },
+  {
+   "palabra": "other",
+   "inicio": 13.583,
+   "dur": 0.3
+  },
+  {
+   "palabra": "small",
+   "inicio": 13.883,
+   "dur": 0.38
+  },
+  {
+   "palabra": "submarines",
+   "inicio": 14.263,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.743,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.103,
+   "dur": 0.08
+  },
+  {
+   "palabra": "robot",
+   "inicio": 15.183,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 15.463,
+   "dur": 0.26
+  },
+  {
+   "palabra": "can",
+   "inicio": 15.723,
+   "dur": 0.12
+  },
+  {
+   "palabra": "work",
+   "inicio": 15.843,
+   "dur": 0.2
+  },
+  {
+   "palabra": "at",
+   "inicio": 16.043,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.203,
+   "dur": 0.08
+  },
+  {
+   "palabra": "bottom.",
+   "inicio": 16.283,
+   "dur": 0.26
+  }
+ ]
+}
