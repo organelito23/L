@@ -1,0 +1,296 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Their submarine is called Pisces three. It's small, just two metal balls stuck together. They sit in the front one. The back one holds the machines. Their job is to bury a telephone cable on the seabed, a cable that crosses the whole Atlantic Ocean. Stage one. The crash.",
+ "lineas": [
+  {
+   "texto": "Their submarine is called Pisces three.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.397
+  },
+  {
+   "texto": "It's small, just two metal balls stuck together.",
+   "parrafo": 0,
+   "t0": 2.847,
+   "dur": 3.312
+  },
+  {
+   "texto": "They sit in the front one.",
+   "parrafo": 0,
+   "t0": 6.609,
+   "dur": 1.473
+  },
+  {
+   "texto": "The back one holds the machines.",
+   "parrafo": 0,
+   "t0": 8.532,
+   "dur": 1.84
+  },
+  {
+   "texto": "Their job is to bury a telephone cable on the seabed, a cable that crosses the whole Atlantic Ocean.",
+   "parrafo": 0,
+   "t0": 10.822,
+   "dur": 5.916
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 17.189,
+   "dur": 1.066
+  },
+  {
+   "texto": "The crash.",
+   "parrafo": 1,
+   "t0": 18.705,
+   "dur": 0.904
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Their",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "submarine",
+   "inicio": 0.18,
+   "dur": 0.5
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.68,
+   "dur": 0.26
+  },
+  {
+   "palabra": "called",
+   "inicio": 0.94,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Pisces",
+   "inicio": 1.18,
+   "dur": 0.74
+  },
+  {
+   "palabra": "three.",
+   "inicio": 1.92,
+   "dur": 0.22
+  },
+  {
+   "palabra": "It's",
+   "inicio": 2.847,
+   "dur": 0.32
+  },
+  {
+   "palabra": "small,",
+   "inicio": 3.167,
+   "dur": 0.38
+  },
+  {
+   "palabra": "just",
+   "inicio": 4.047,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 4.267,
+   "dur": 0.3
+  },
+  {
+   "palabra": "metal",
+   "inicio": 4.567,
+   "dur": 0.3
+  },
+  {
+   "palabra": "balls",
+   "inicio": 4.867,
+   "dur": 0.32
+  },
+  {
+   "palabra": "stuck",
+   "inicio": 5.187,
+   "dur": 0.3
+  },
+  {
+   "palabra": "together.",
+   "inicio": 5.487,
+   "dur": 0.4
+  },
+  {
+   "palabra": "They",
+   "inicio": 6.609,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sit",
+   "inicio": 6.749,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.049,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.289,
+   "dur": 0.1
+  },
+  {
+   "palabra": "front",
+   "inicio": 7.389,
+   "dur": 0.24
+  },
+  {
+   "palabra": "one.",
+   "inicio": 7.629,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.532,
+   "dur": 0.1
+  },
+  {
+   "palabra": "back",
+   "inicio": 8.632,
+   "dur": 0.26
+  },
+  {
+   "palabra": "one",
+   "inicio": 8.892,
+   "dur": 0.2
+  },
+  {
+   "palabra": "holds",
+   "inicio": 9.092,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.332,
+   "dur": 0.18
+  },
+  {
+   "palabra": "machines.",
+   "inicio": 9.512,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Their",
+   "inicio": 10.822,
+   "dur": 0.18
+  },
+  {
+   "palabra": "job",
+   "inicio": 11.002,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.302,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.522,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bury",
+   "inicio": 11.662,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.882,
+   "dur": 0.16
+  },
+  {
+   "palabra": "telephone",
+   "inicio": 12.042,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cable",
+   "inicio": 12.382,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 12.762,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.982,
+   "dur": 0.12
+  },
+  {
+   "palabra": "seabed,",
+   "inicio": 13.102,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.882,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cable",
+   "inicio": 14.002,
+   "dur": 0.24
+  },
+  {
+   "palabra": "that",
+   "inicio": 14.242,
+   "dur": 0.22
+  },
+  {
+   "palabra": "crosses",
+   "inicio": 14.462,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.882,
+   "dur": 0.22
+  },
+  {
+   "palabra": "whole",
+   "inicio": 15.102,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Atlantic",
+   "inicio": 15.442,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Ocean.",
+   "inicio": 15.962,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 17.189,
+   "dur": 0.4
+  },
+  {
+   "palabra": "one.",
+   "inicio": 17.589,
+   "dur": 0.42
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.705,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crash.",
+   "inicio": 18.845,
+   "dur": 0.28
+  }
+ ]
+}
