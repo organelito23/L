@@ -1,0 +1,346 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "They have no tents and no sleeping bags. Just a rope, a small axe, and screws pushed into their boots for grip. They walk for about thirty six hours without stopping. At one point, they slide down a mountain on a coil of rope. Then they hear a whistle. The whaling station is calling its workers. They made it.",
+ "lineas": [
+  {
+   "texto": "They have no tents and no sleeping bags.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.868
+  },
+  {
+   "texto": "Just a rope, a small axe, and screws pushed into their boots for grip.",
+   "parrafo": 0,
+   "t0": 3.318,
+   "dur": 4.027
+  },
+  {
+   "texto": "They walk for about thirty six hours without stopping.",
+   "parrafo": 0,
+   "t0": 7.794,
+   "dur": 3.147
+  },
+  {
+   "texto": "At one point, they slide down a mountain on a coil of rope.",
+   "parrafo": 0,
+   "t0": 11.391,
+   "dur": 3.239
+  },
+  {
+   "texto": "Then they hear a whistle.",
+   "parrafo": 0,
+   "t0": 15.08,
+   "dur": 1.187
+  },
+  {
+   "texto": "The whaling station is calling its workers.",
+   "parrafo": 0,
+   "t0": 16.717,
+   "dur": 2.782
+  },
+  {
+   "texto": "They made it.",
+   "parrafo": 0,
+   "t0": 19.949,
+   "dur": 0.708
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "They",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "have",
+   "inicio": 0.12,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tents",
+   "inicio": 0.54,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 0.9,
+   "dur": 0.4
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.3,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sleeping",
+   "inicio": 1.5,
+   "dur": 0.36
+  },
+  {
+   "palabra": "bags.",
+   "inicio": 1.86,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Just",
+   "inicio": 3.318,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.538,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rope,",
+   "inicio": 3.738,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.338,
+   "dur": 0.08
+  },
+  {
+   "palabra": "small",
+   "inicio": 4.418,
+   "dur": 0.24
+  },
+  {
+   "palabra": "axe,",
+   "inicio": 4.658,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.278,
+   "dur": 0.06
+  },
+  {
+   "palabra": "screws",
+   "inicio": 5.338,
+   "dur": 0.32
+  },
+  {
+   "palabra": "pushed",
+   "inicio": 5.658,
+   "dur": 0.36
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.018,
+   "dur": 0.26
+  },
+  {
+   "palabra": "their",
+   "inicio": 6.278,
+   "dur": 0.2
+  },
+  {
+   "palabra": "boots",
+   "inicio": 6.478,
+   "dur": 0.22
+  },
+  {
+   "palabra": "for",
+   "inicio": 6.698,
+   "dur": 0.2
+  },
+  {
+   "palabra": "grip.",
+   "inicio": 6.898,
+   "dur": 0.22
+  },
+  {
+   "palabra": "They",
+   "inicio": 7.794,
+   "dur": 0.14
+  },
+  {
+   "palabra": "walk",
+   "inicio": 7.934,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.194,
+   "dur": 0.24
+  },
+  {
+   "palabra": "about",
+   "inicio": 8.434,
+   "dur": 0.2
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 8.634,
+   "dur": 0.34
+  },
+  {
+   "palabra": "six",
+   "inicio": 8.974,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hours",
+   "inicio": 9.314,
+   "dur": 0.44
+  },
+  {
+   "palabra": "without",
+   "inicio": 9.754,
+   "dur": 0.3
+  },
+  {
+   "palabra": "stopping.",
+   "inicio": 10.054,
+   "dur": 0.54
+  },
+  {
+   "palabra": "At",
+   "inicio": 11.391,
+   "dur": 0.2
+  },
+  {
+   "palabra": "one",
+   "inicio": 11.591,
+   "dur": 0.24
+  },
+  {
+   "palabra": "point,",
+   "inicio": 11.831,
+   "dur": 0.3
+  },
+  {
+   "palabra": "they",
+   "inicio": 12.251,
+   "dur": 0.08
+  },
+  {
+   "palabra": "slide",
+   "inicio": 12.331,
+   "dur": 0.32
+  },
+  {
+   "palabra": "down",
+   "inicio": 12.651,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.931,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mountain",
+   "inicio": 13.051,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 13.371,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.631,
+   "dur": 0.1
+  },
+  {
+   "palabra": "coil",
+   "inicio": 13.731,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.971,
+   "dur": 0.22
+  },
+  {
+   "palabra": "rope.",
+   "inicio": 14.191,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Then",
+   "inicio": 15.08,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they",
+   "inicio": 15.24,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hear",
+   "inicio": 15.42,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.58,
+   "dur": 0.12
+  },
+  {
+   "palabra": "whistle.",
+   "inicio": 15.7,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.717,
+   "dur": 0.16
+  },
+  {
+   "palabra": "whaling",
+   "inicio": 16.877,
+   "dur": 0.42
+  },
+  {
+   "palabra": "station",
+   "inicio": 17.297,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 17.677,
+   "dur": 0.34
+  },
+  {
+   "palabra": "calling",
+   "inicio": 18.017,
+   "dur": 0.36
+  },
+  {
+   "palabra": "its",
+   "inicio": 18.377,
+   "dur": 0.3
+  },
+  {
+   "palabra": "workers.",
+   "inicio": 18.677,
+   "dur": 0.34
+  },
+  {
+   "palabra": "They",
+   "inicio": 19.949,
+   "dur": 0.14
+  },
+  {
+   "palabra": "made",
+   "inicio": 20.089,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 20.329,
+   "dur": 0.2
+  }
+ ]
+}
