@@ -1,0 +1,241 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the wait is yellow. Almost two days alone, not knowing if anyone will ever come, is brutal. But your body can handle it. For me? Forty one hours is nothing. I can wait for years. Green.",
+ "lineas": [
+  {
+   "texto": "For you, the wait is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.366
+  },
+  {
+   "texto": "Almost two days alone, not knowing if anyone will ever come, is brutal.",
+   "parrafo": 0,
+   "t0": 2.816,
+   "dur": 4.278
+  },
+  {
+   "texto": "But your body can handle it.",
+   "parrafo": 0,
+   "t0": 7.545,
+   "dur": 1.837
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 9.831,
+   "dur": 0.798
+  },
+  {
+   "texto": "Forty one hours is nothing.",
+   "parrafo": 0,
+   "t0": 11.129,
+   "dur": 2.139
+  },
+  {
+   "texto": "I can wait for years.",
+   "parrafo": 0,
+   "t0": 13.718,
+   "dur": 1.499
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 15.667,
+   "dur": 0.683
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.88,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wait",
+   "inicio": 1.02,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.24,
+   "dur": 0.3
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.54,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Almost",
+   "inicio": 2.816,
+   "dur": 0.28
+  },
+  {
+   "palabra": "two",
+   "inicio": 3.096,
+   "dur": 0.3
+  },
+  {
+   "palabra": "days",
+   "inicio": 3.396,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alone,",
+   "inicio": 3.576,
+   "dur": 0.4
+  },
+  {
+   "palabra": "not",
+   "inicio": 4.256,
+   "dur": 0.18
+  },
+  {
+   "palabra": "knowing",
+   "inicio": 4.436,
+   "dur": 0.26
+  },
+  {
+   "palabra": "if",
+   "inicio": 4.696,
+   "dur": 0.16
+  },
+  {
+   "palabra": "anyone",
+   "inicio": 4.856,
+   "dur": 0.24
+  },
+  {
+   "palabra": "will",
+   "inicio": 5.096,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ever",
+   "inicio": 5.336,
+   "dur": 0.2
+  },
+  {
+   "palabra": "come,",
+   "inicio": 5.536,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.036,
+   "dur": 0.14
+  },
+  {
+   "palabra": "brutal.",
+   "inicio": 6.176,
+   "dur": 0.4
+  },
+  {
+   "palabra": "But",
+   "inicio": 7.545,
+   "dur": 0.16
+  },
+  {
+   "palabra": "your",
+   "inicio": 7.705,
+   "dur": 0.14
+  },
+  {
+   "palabra": "body",
+   "inicio": 7.845,
+   "dur": 0.32
+  },
+  {
+   "palabra": "can",
+   "inicio": 8.165,
+   "dur": 0.34
+  },
+  {
+   "palabra": "handle",
+   "inicio": 8.505,
+   "dur": 0.4
+  },
+  {
+   "palabra": "it.",
+   "inicio": 8.905,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.831,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me?",
+   "inicio": 10.051,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Forty",
+   "inicio": 11.129,
+   "dur": 0.54
+  },
+  {
+   "palabra": "one",
+   "inicio": 11.669,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hours",
+   "inicio": 11.849,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.229,
+   "dur": 0.32
+  },
+  {
+   "palabra": "nothing.",
+   "inicio": 12.549,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I",
+   "inicio": 13.718,
+   "dur": 0.16
+  },
+  {
+   "palabra": "can",
+   "inicio": 13.878,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wait",
+   "inicio": 13.998,
+   "dur": 0.22
+  },
+  {
+   "palabra": "for",
+   "inicio": 14.218,
+   "dur": 0.2
+  },
+  {
+   "palabra": "years.",
+   "inicio": 14.418,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 15.667,
+   "dur": 0.3
+  }
+ ]
+}
