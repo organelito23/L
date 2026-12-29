@@ -1,0 +1,236 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the hunger is yellow. Weeks of hard walking with almost no food will eat away your body. For me? When I dry out, I can go for years without eating. Green. Stage three. The poison.",
+ "lineas": [
+  {
+   "texto": "For you, the hunger is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.738
+  },
+  {
+   "texto": "Weeks of hard walking with almost no food will eat away your body.",
+   "parrafo": 0,
+   "t0": 2.188,
+   "dur": 3.574
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 6.212,
+   "dur": 0.562
+  },
+  {
+   "texto": "When I dry out, I can go for years without eating.",
+   "parrafo": 0,
+   "t0": 7.274,
+   "dur": 3.364
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 11.089,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage three.",
+   "parrafo": 1,
+   "t0": 12.268,
+   "dur": 0.946
+  },
+  {
+   "texto": "The poison.",
+   "parrafo": 1,
+   "t0": 13.664,
+   "dur": 0.844
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.16,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.46,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hunger",
+   "inicio": 0.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.82,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.1,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Weeks",
+   "inicio": 2.188,
+   "dur": 0.38
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.568,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hard",
+   "inicio": 2.648,
+   "dur": 0.24
+  },
+  {
+   "palabra": "walking",
+   "inicio": 2.888,
+   "dur": 0.38
+  },
+  {
+   "palabra": "with",
+   "inicio": 3.268,
+   "dur": 0.24
+  },
+  {
+   "palabra": "almost",
+   "inicio": 3.508,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.768,
+   "dur": 0.34
+  },
+  {
+   "palabra": "food",
+   "inicio": 4.108,
+   "dur": 0.3
+  },
+  {
+   "palabra": "will",
+   "inicio": 4.408,
+   "dur": 0.18
+  },
+  {
+   "palabra": "eat",
+   "inicio": 4.588,
+   "dur": 0.2
+  },
+  {
+   "palabra": "away",
+   "inicio": 4.788,
+   "dur": 0.2
+  },
+  {
+   "palabra": "your",
+   "inicio": 4.988,
+   "dur": 0.16
+  },
+  {
+   "palabra": "body.",
+   "inicio": 5.148,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 6.212,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 6.372,
+   "dur": 0.16
+  },
+  {
+   "palabra": "When",
+   "inicio": 7.274,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 7.434,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dry",
+   "inicio": 7.594,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out,",
+   "inicio": 7.874,
+   "dur": 0.42
+  },
+  {
+   "palabra": "I",
+   "inicio": 8.494,
+   "dur": 0.06
+  },
+  {
+   "palabra": "can",
+   "inicio": 8.534,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 8.714,
+   "dur": 0.16
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.874,
+   "dur": 0.2
+  },
+  {
+   "palabra": "years",
+   "inicio": 9.074,
+   "dur": 0.38
+  },
+  {
+   "palabra": "without",
+   "inicio": 9.454,
+   "dur": 0.38
+  },
+  {
+   "palabra": "eating.",
+   "inicio": 9.834,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 11.089,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 12.268,
+   "dur": 0.34
+  },
+  {
+   "palabra": "three.",
+   "inicio": 12.608,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.664,
+   "dur": 0.14
+  },
+  {
+   "palabra": "poison.",
+   "inicio": 13.804,
+   "dur": 0.36
+  }
+ ]
+}
