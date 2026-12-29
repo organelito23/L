@@ -1,0 +1,357 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, four yellows and a red. For me, four greens and a yellow. And Alexander Selkirk? He had been alone for four years and four months. And he was right about his old ship. It sank off the coast of South America. His story probably helped inspire the book Robinson Crusoe. Today, his island is called Robinson Crusoe Island.",
+ "lineas": [
+  {
+   "texto": "For you, four yellows and a red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.371
+  },
+  {
+   "texto": "For me, four greens and a yellow.",
+   "parrafo": 0,
+   "t0": 2.821,
+   "dur": 2.371
+  },
+  {
+   "texto": "And Alexander Selkirk?",
+   "parrafo": 0,
+   "t0": 5.641,
+   "dur": 1.894
+  },
+  {
+   "texto": "He had been alone for four years and four months.",
+   "parrafo": 0,
+   "t0": 8.036,
+   "dur": 2.969
+  },
+  {
+   "texto": "And he was right about his old ship.",
+   "parrafo": 0,
+   "t0": 11.455,
+   "dur": 1.635
+  },
+  {
+   "texto": "It sank off the coast of South America.",
+   "parrafo": 0,
+   "t0": 13.54,
+   "dur": 2.217
+  },
+  {
+   "texto": "His story probably helped inspire the book Robinson Crusoe.",
+   "parrafo": 0,
+   "t0": 16.207,
+   "dur": 3.545
+  },
+  {
+   "texto": "Today, his island is called Robinson Crusoe Island.",
+   "parrafo": 0,
+   "t0": 20.202,
+   "dur": 3.546
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 0.84,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 1.1,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.72,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.82,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.92,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.821,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.021,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 3.641,
+   "dur": 0.3
+  },
+  {
+   "palabra": "greens",
+   "inicio": 3.941,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.301,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.501,
+   "dur": 0.1
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 4.601,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 5.641,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Alexander",
+   "inicio": 5.921,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Selkirk?",
+   "inicio": 6.541,
+   "dur": 0.8
+  },
+  {
+   "palabra": "He",
+   "inicio": 8.036,
+   "dur": 0.2
+  },
+  {
+   "palabra": "had",
+   "inicio": 8.236,
+   "dur": 0.18
+  },
+  {
+   "palabra": "been",
+   "inicio": 8.416,
+   "dur": 0.16
+  },
+  {
+   "palabra": "alone",
+   "inicio": 8.576,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.916,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 9.156,
+   "dur": 0.32
+  },
+  {
+   "palabra": "years",
+   "inicio": 9.476,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.816,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 10.056,
+   "dur": 0.28
+  },
+  {
+   "palabra": "months.",
+   "inicio": 10.336,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 11.455,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 11.615,
+   "dur": 0.1
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.715,
+   "dur": 0.16
+  },
+  {
+   "palabra": "right",
+   "inicio": 11.875,
+   "dur": 0.24
+  },
+  {
+   "palabra": "about",
+   "inicio": 12.115,
+   "dur": 0.2
+  },
+  {
+   "palabra": "his",
+   "inicio": 12.315,
+   "dur": 0.18
+  },
+  {
+   "palabra": "old",
+   "inicio": 12.495,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ship.",
+   "inicio": 12.675,
+   "dur": 0.28
+  },
+  {
+   "palabra": "It",
+   "inicio": 13.54,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sank",
+   "inicio": 13.7,
+   "dur": 0.28
+  },
+  {
+   "palabra": "off",
+   "inicio": 13.98,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "coast",
+   "inicio": 14.44,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.66,
+   "dur": 0.2
+  },
+  {
+   "palabra": "South",
+   "inicio": 14.86,
+   "dur": 0.2
+  },
+  {
+   "palabra": "America.",
+   "inicio": 15.06,
+   "dur": 0.36
+  },
+  {
+   "palabra": "His",
+   "inicio": 16.207,
+   "dur": 0.16
+  },
+  {
+   "palabra": "story",
+   "inicio": 16.367,
+   "dur": 0.38
+  },
+  {
+   "palabra": "probably",
+   "inicio": 16.747,
+   "dur": 0.4
+  },
+  {
+   "palabra": "helped",
+   "inicio": 17.147,
+   "dur": 0.36
+  },
+  {
+   "palabra": "inspire",
+   "inicio": 17.507,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.927,
+   "dur": 0.18
+  },
+  {
+   "palabra": "book",
+   "inicio": 18.107,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Robinson",
+   "inicio": 18.307,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Crusoe.",
+   "inicio": 18.787,
+   "dur": 0.78
+  },
+  {
+   "palabra": "Today,",
+   "inicio": 20.202,
+   "dur": 0.28
+  },
+  {
+   "palabra": "his",
+   "inicio": 20.862,
+   "dur": 0.16
+  },
+  {
+   "palabra": "island",
+   "inicio": 21.022,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 21.422,
+   "dur": 0.24
+  },
+  {
+   "palabra": "called",
+   "inicio": 21.662,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Robinson",
+   "inicio": 21.842,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Crusoe",
+   "inicio": 22.342,
+   "dur": 0.74
+  },
+  {
+   "palabra": "Island.",
+   "inicio": 23.082,
+   "dur": 0.36
+  }
+ ]
+}
