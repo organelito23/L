@@ -1,0 +1,217 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He lies down on the floor and tries to sleep. When he wakes up, he has no idea if it's day or night. In the end, he has to use the gap in the doors as a toilet.",
+ "lineas": [
+  {
+   "texto": "He lies down on the floor and tries to sleep.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.612
+  },
+  {
+   "texto": "When he wakes up, he has no idea if it's day or night.",
+   "parrafo": 0,
+   "t0": 3.062,
+   "dur": 2.84
+  },
+  {
+   "texto": "In the end, he has to use the gap in the doors as a toilet.",
+   "parrafo": 0,
+   "t0": 6.353,
+   "dur": 3.016
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lies",
+   "inicio": 0.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "down",
+   "inicio": 0.48,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 0.78,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.96,
+   "dur": 0.14
+  },
+  {
+   "palabra": "floor",
+   "inicio": 1.1,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.36,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tries",
+   "inicio": 1.6,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.86,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sleep.",
+   "inicio": 2.06,
+   "dur": 0.3
+  },
+  {
+   "palabra": "When",
+   "inicio": 3.062,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he",
+   "inicio": 3.202,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wakes",
+   "inicio": 3.322,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up,",
+   "inicio": 3.582,
+   "dur": 0.26
+  },
+  {
+   "palabra": "he",
+   "inicio": 3.882,
+   "dur": 0.1
+  },
+  {
+   "palabra": "has",
+   "inicio": 3.982,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.142,
+   "dur": 0.2
+  },
+  {
+   "palabra": "idea",
+   "inicio": 4.342,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 4.662,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it's",
+   "inicio": 4.882,
+   "dur": 0.2
+  },
+  {
+   "palabra": "day",
+   "inicio": 5.082,
+   "dur": 0.16
+  },
+  {
+   "palabra": "or",
+   "inicio": 5.242,
+   "dur": 0.14
+  },
+  {
+   "palabra": "night.",
+   "inicio": 5.382,
+   "dur": 0.24
+  },
+  {
+   "palabra": "In",
+   "inicio": 6.353,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.513,
+   "dur": 0.14
+  },
+  {
+   "palabra": "end,",
+   "inicio": 6.653,
+   "dur": 0.24
+  },
+  {
+   "palabra": "he",
+   "inicio": 7.013,
+   "dur": 0.08
+  },
+  {
+   "palabra": "has",
+   "inicio": 7.093,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.313,
+   "dur": 0.18
+  },
+  {
+   "palabra": "use",
+   "inicio": 7.493,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.673,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gap",
+   "inicio": 7.833,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.053,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.193,
+   "dur": 0.08
+  },
+  {
+   "palabra": "doors",
+   "inicio": 8.273,
+   "dur": 0.24
+  },
+  {
+   "palabra": "as",
+   "inicio": 8.513,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.733,
+   "dur": 0.08
+  },
+  {
+   "palabra": "toilet.",
+   "inicio": 8.813,
+   "dur": 0.26
+  }
+ ]
+}
