@@ -1,0 +1,827 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si en el monte ves huellas de pies descalzos que se alejan de tu casa... fijate para dónde apuntan los dedos. Es la Ciguapa, la leyenda más famosa de República Dominicana. Una mujer chiquita, desnuda, con un pelo tan largo que le llega a las rodillas. Pero tiene los pies al revés: el talón adelante y los dedos para atrás. Por eso, cuando creés que la vas siguiendo... en realidad ella viene detrás de vos. Vive en las montañas del Cibao, metida en cuevas, en los ríos y en los árboles. Y sale solo de noche. Casi no habla. Lo único que hace es un chillido, como de animal. Dicen que si te mira a los ojos, te enamora y te lleva al monte. Y no volvés nunca. Los viejos dicen que solo un perro negro, muy raro, le puede seguir el rastro. Así que si oís un chillido afuera y ves huellas que se alejan... no salgás. Esas huellas vienen para tu casa.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.3,
+   "dur": 0.08
+  },
+  {
+   "palabra": "monte",
+   "inicio": 0.38,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ves",
+   "inicio": 0.6,
+   "dur": 0.26
+  },
+  {
+   "palabra": "huellas",
+   "inicio": 0.86,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.24,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pies",
+   "inicio": 1.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "descalzos",
+   "inicio": 1.54,
+   "dur": 0.54
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.08,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.28,
+   "dur": 0.12
+  },
+  {
+   "palabra": "alejan",
+   "inicio": 2.4,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.72,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tu",
+   "inicio": 2.82,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa...",
+   "inicio": 2.92,
+   "dur": 0.8
+  },
+  {
+   "palabra": "fijate",
+   "inicio": 3.72,
+   "dur": 0.42
+  },
+  {
+   "palabra": "para",
+   "inicio": 4.14,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 4.36,
+   "dur": 0.26
+  },
+  {
+   "palabra": "apuntan",
+   "inicio": 4.62,
+   "dur": 0.42
+  },
+  {
+   "palabra": "los",
+   "inicio": 5.04,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dedos.",
+   "inicio": 5.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Es",
+   "inicio": 6.095,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.275,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Ciguapa,",
+   "inicio": 6.435,
+   "dur": 0.46
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.055,
+   "dur": 0.08
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 7.135,
+   "dur": 0.4
+  },
+  {
+   "palabra": "más",
+   "inicio": 7.535,
+   "dur": 0.3
+  },
+  {
+   "palabra": "famosa",
+   "inicio": 7.835,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.315,
+   "dur": 0.1
+  },
+  {
+   "palabra": "República",
+   "inicio": 8.415,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Dominicana.",
+   "inicio": 8.795,
+   "dur": 0.7
+  },
+  {
+   "palabra": "Una",
+   "inicio": 10.183,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 10.383,
+   "dur": 0.3
+  },
+  {
+   "palabra": "chiquita,",
+   "inicio": 10.683,
+   "dur": 0.52
+  },
+  {
+   "palabra": "desnuda,",
+   "inicio": 11.503,
+   "dur": 0.48
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.343,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.523,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pelo",
+   "inicio": 12.643,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tan",
+   "inicio": 12.823,
+   "dur": 0.2
+  },
+  {
+   "palabra": "largo",
+   "inicio": 13.023,
+   "dur": 0.32
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.343,
+   "dur": 0.22
+  },
+  {
+   "palabra": "le",
+   "inicio": 13.563,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llega",
+   "inicio": 13.683,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.923,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 14.063,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rodillas.",
+   "inicio": 14.223,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 15.351,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 15.531,
+   "dur": 0.28
+  },
+  {
+   "palabra": "los",
+   "inicio": 15.811,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pies",
+   "inicio": 15.991,
+   "dur": 0.26
+  },
+  {
+   "palabra": "al",
+   "inicio": 16.251,
+   "dur": 0.2
+  },
+  {
+   "palabra": "revés:",
+   "inicio": 16.451,
+   "dur": 0.46
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.371,
+   "dur": 0.16
+  },
+  {
+   "palabra": "talón",
+   "inicio": 17.531,
+   "dur": 0.3
+  },
+  {
+   "palabra": "adelante",
+   "inicio": 17.831,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.131,
+   "dur": 0.48
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.611,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dedos",
+   "inicio": 18.791,
+   "dur": 0.4
+  },
+  {
+   "palabra": "para",
+   "inicio": 19.191,
+   "dur": 0.18
+  },
+  {
+   "palabra": "atrás.",
+   "inicio": 19.371,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Por",
+   "inicio": 20.401,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eso,",
+   "inicio": 20.561,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 21.101,
+   "dur": 0.22
+  },
+  {
+   "palabra": "creés",
+   "inicio": 21.321,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.761,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.861,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vas",
+   "inicio": 21.961,
+   "dur": 0.14
+  },
+  {
+   "palabra": "siguiendo...",
+   "inicio": 22.101,
+   "dur": 1.08
+  },
+  {
+   "palabra": "en",
+   "inicio": 23.181,
+   "dur": 0.22
+  },
+  {
+   "palabra": "realidad",
+   "inicio": 23.401,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ella",
+   "inicio": 23.761,
+   "dur": 0.34
+  },
+  {
+   "palabra": "viene",
+   "inicio": 24.101,
+   "dur": 0.24
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 24.341,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.761,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vos.",
+   "inicio": 24.861,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Vive",
+   "inicio": 25.739,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.979,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 26.119,
+   "dur": 0.1
+  },
+  {
+   "palabra": "montañas",
+   "inicio": 26.219,
+   "dur": 0.54
+  },
+  {
+   "palabra": "del",
+   "inicio": 26.759,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Cibao,",
+   "inicio": 26.879,
+   "dur": 0.56
+  },
+  {
+   "palabra": "metida",
+   "inicio": 27.739,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 28.119,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuevas,",
+   "inicio": 28.219,
+   "dur": 0.56
+  },
+  {
+   "palabra": "en",
+   "inicio": 29.039,
+   "dur": 0.1
+  },
+  {
+   "palabra": "los",
+   "inicio": 29.139,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ríos",
+   "inicio": 29.259,
+   "dur": 0.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.659,
+   "dur": 0.1
+  },
+  {
+   "palabra": "en",
+   "inicio": 29.759,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 29.799,
+   "dur": 0.14
+  },
+  {
+   "palabra": "árboles.",
+   "inicio": 29.939,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 31.048,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sale",
+   "inicio": 31.188,
+   "dur": 0.2
+  },
+  {
+   "palabra": "solo",
+   "inicio": 31.388,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 31.648,
+   "dur": 0.2
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 31.848,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Casi",
+   "inicio": 32.798,
+   "dur": 0.28
+  },
+  {
+   "palabra": "no",
+   "inicio": 33.078,
+   "dur": 0.2
+  },
+  {
+   "palabra": "habla.",
+   "inicio": 33.278,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 34.161,
+   "dur": 0.18
+  },
+  {
+   "palabra": "único",
+   "inicio": 34.341,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 34.641,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hace",
+   "inicio": 34.861,
+   "dur": 0.26
+  },
+  {
+   "palabra": "es",
+   "inicio": 35.121,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 35.401,
+   "dur": 0.12
+  },
+  {
+   "palabra": "chillido,",
+   "inicio": 35.521,
+   "dur": 0.44
+  },
+  {
+   "palabra": "como",
+   "inicio": 36.161,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.361,
+   "dur": 0.14
+  },
+  {
+   "palabra": "animal.",
+   "inicio": 36.501,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 37.388,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 37.848,
+   "dur": 0.12
+  },
+  {
+   "palabra": "si",
+   "inicio": 37.968,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 38.108,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mira",
+   "inicio": 38.248,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 38.508,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 38.648,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ojos,",
+   "inicio": 38.788,
+   "dur": 0.34
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.408,
+   "dur": 0.1
+  },
+  {
+   "palabra": "enamora",
+   "inicio": 39.508,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.988,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 40.128,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 40.248,
+   "dur": 0.24
+  },
+  {
+   "palabra": "al",
+   "inicio": 40.488,
+   "dur": 0.12
+  },
+  {
+   "palabra": "monte.",
+   "inicio": 40.608,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Y",
+   "inicio": 41.487,
+   "dur": 0.3
+  },
+  {
+   "palabra": "no",
+   "inicio": 41.787,
+   "dur": 0.12
+  },
+  {
+   "palabra": "volvés",
+   "inicio": 41.907,
+   "dur": 0.4
+  },
+  {
+   "palabra": "nunca.",
+   "inicio": 42.307,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Los",
+   "inicio": 43.211,
+   "dur": 0.16
+  },
+  {
+   "palabra": "viejos",
+   "inicio": 43.371,
+   "dur": 0.38
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 43.751,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 44.031,
+   "dur": 0.2
+  },
+  {
+   "palabra": "solo",
+   "inicio": 44.231,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 44.451,
+   "dur": 0.18
+  },
+  {
+   "palabra": "perro",
+   "inicio": 44.631,
+   "dur": 0.3
+  },
+  {
+   "palabra": "negro,",
+   "inicio": 44.931,
+   "dur": 0.3
+  },
+  {
+   "palabra": "muy",
+   "inicio": 45.571,
+   "dur": 0.26
+  },
+  {
+   "palabra": "raro,",
+   "inicio": 45.831,
+   "dur": 0.42
+  },
+  {
+   "palabra": "le",
+   "inicio": 46.591,
+   "dur": 0.14
+  },
+  {
+   "palabra": "puede",
+   "inicio": 46.731,
+   "dur": 0.2
+  },
+  {
+   "palabra": "seguir",
+   "inicio": 46.931,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 47.231,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rastro.",
+   "inicio": 47.431,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Así",
+   "inicio": 48.459,
+   "dur": 0.267
+  },
+  {
+   "palabra": "que",
+   "inicio": 48.756,
+   "dur": 0.267
+  },
+  {
+   "palabra": "si",
+   "inicio": 49.053,
+   "dur": 0.267
+  },
+  {
+   "palabra": "oís",
+   "inicio": 49.349,
+   "dur": 0.267
+  },
+  {
+   "palabra": "un",
+   "inicio": 49.646,
+   "dur": 0.267
+  },
+  {
+   "palabra": "chillido",
+   "inicio": 49.943,
+   "dur": 0.267
+  },
+  {
+   "palabra": "afuera",
+   "inicio": 50.239,
+   "dur": 0.267
+  },
+  {
+   "palabra": "y",
+   "inicio": 50.536,
+   "dur": 0.267
+  },
+  {
+   "palabra": "ves",
+   "inicio": 50.832,
+   "dur": 0.267
+  },
+  {
+   "palabra": "huellas",
+   "inicio": 51.129,
+   "dur": 0.267
+  },
+  {
+   "palabra": "que",
+   "inicio": 51.426,
+   "dur": 0.267
+  },
+  {
+   "palabra": "se",
+   "inicio": 51.722,
+   "dur": 0.267
+  },
+  {
+   "palabra": "alejan...",
+   "inicio": 52.019,
+   "dur": 0.267
+  },
+  {
+   "palabra": "no",
+   "inicio": 52.316,
+   "dur": 0.267
+  },
+  {
+   "palabra": "salgás.",
+   "inicio": 52.612,
+   "dur": 0.267
+  },
+  {
+   "palabra": "Esas",
+   "inicio": 53.626,
+   "dur": 0.3
+  },
+  {
+   "palabra": "huellas",
+   "inicio": 53.926,
+   "dur": 0.38
+  },
+  {
+   "palabra": "vienen",
+   "inicio": 54.306,
+   "dur": 0.22
+  },
+  {
+   "palabra": "para",
+   "inicio": 54.526,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tu",
+   "inicio": 54.786,
+   "dur": 0.14
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 54.926,
+   "dur": 0.2
+  }
+ ]
+}
