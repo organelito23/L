@@ -1,1 +1,3 @@
-qwen-calena: leyenda-el-pishtaco-l
+qwen-calena: ab-tienda-parte1-l
+qwen-calena: ab-tienda-parte2a-l
+qwen-calena: ab-tienda-parte2b-l
