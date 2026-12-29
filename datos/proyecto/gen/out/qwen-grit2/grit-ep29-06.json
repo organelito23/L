@@ -1,0 +1,280 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He flips the switch. Inside one of the tanks, a damaged wire sparks. The tank blows up. Swigert calls Earth. Okay, Houston, we've had a problem here. The blast blows a whole panel off the side of the ship, and the other oxygen tank starts leaking too.",
+ "lineas": [
+  {
+   "texto": "He flips the switch.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.294
+  },
+  {
+   "texto": "Inside one of the tanks, a damaged wire sparks.",
+   "parrafo": 0,
+   "t0": 1.744,
+   "dur": 3.204
+  },
+  {
+   "texto": "The tank blows up.",
+   "parrafo": 0,
+   "t0": 5.398,
+   "dur": 1.502
+  },
+  {
+   "texto": "Swigert calls Earth.",
+   "parrafo": 0,
+   "t0": 7.351,
+   "dur": 1.342
+  },
+  {
+   "texto": "Okay, Houston, we've had a problem here.",
+   "parrafo": 0,
+   "t0": 9.143,
+   "dur": 2.258
+  },
+  {
+   "texto": "The blast blows a whole panel off the side of the ship, and the other oxygen tank starts leaking too.",
+   "parrafo": 0,
+   "t0": 11.85,
+   "dur": 5.771
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "flips",
+   "inicio": 0.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.44,
+   "dur": 0.28
+  },
+  {
+   "palabra": "switch.",
+   "inicio": 0.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Inside",
+   "inicio": 1.744,
+   "dur": 0.46
+  },
+  {
+   "palabra": "one",
+   "inicio": 2.204,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.484,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.624,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tanks,",
+   "inicio": 2.764,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.224,
+   "dur": 0.08
+  },
+  {
+   "palabra": "damaged",
+   "inicio": 3.304,
+   "dur": 0.36
+  },
+  {
+   "palabra": "wire",
+   "inicio": 3.664,
+   "dur": 0.46
+  },
+  {
+   "palabra": "sparks.",
+   "inicio": 4.124,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.398,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tank",
+   "inicio": 5.518,
+   "dur": 0.32
+  },
+  {
+   "palabra": "blows",
+   "inicio": 5.838,
+   "dur": 0.38
+  },
+  {
+   "palabra": "up.",
+   "inicio": 6.218,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Swigert",
+   "inicio": 7.351,
+   "dur": 0.58
+  },
+  {
+   "palabra": "calls",
+   "inicio": 7.931,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Earth.",
+   "inicio": 8.191,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Okay,",
+   "inicio": 9.143,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Houston,",
+   "inicio": 9.503,
+   "dur": 0.26
+  },
+  {
+   "palabra": "we've",
+   "inicio": 10.163,
+   "dur": 0.24
+  },
+  {
+   "palabra": "had",
+   "inicio": 10.403,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.523,
+   "dur": 0.08
+  },
+  {
+   "palabra": "problem",
+   "inicio": 10.603,
+   "dur": 0.32
+  },
+  {
+   "palabra": "here.",
+   "inicio": 10.923,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.85,
+   "dur": 0.12
+  },
+  {
+   "palabra": "blast",
+   "inicio": 11.97,
+   "dur": 0.36
+  },
+  {
+   "palabra": "blows",
+   "inicio": 12.33,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.71,
+   "dur": 0.24
+  },
+  {
+   "palabra": "whole",
+   "inicio": 12.95,
+   "dur": 0.18
+  },
+  {
+   "palabra": "panel",
+   "inicio": 13.13,
+   "dur": 0.4
+  },
+  {
+   "palabra": "off",
+   "inicio": 13.53,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.77,
+   "dur": 0.14
+  },
+  {
+   "palabra": "side",
+   "inicio": 13.91,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.13,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.23,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ship,",
+   "inicio": 14.35,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.81,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.01,
+   "dur": 0.16
+  },
+  {
+   "palabra": "other",
+   "inicio": 15.17,
+   "dur": 0.24
+  },
+  {
+   "palabra": "oxygen",
+   "inicio": 15.41,
+   "dur": 0.54
+  },
+  {
+   "palabra": "tank",
+   "inicio": 15.95,
+   "dur": 0.32
+  },
+  {
+   "palabra": "starts",
+   "inicio": 16.27,
+   "dur": 0.32
+  },
+  {
+   "palabra": "leaking",
+   "inicio": 16.59,
+   "dur": 0.36
+  },
+  {
+   "palabra": "too.",
+   "inicio": 16.95,
+   "dur": 0.34
+  }
+ ]
+}
