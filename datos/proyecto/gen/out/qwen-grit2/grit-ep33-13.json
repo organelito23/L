@@ -1,0 +1,197 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He lands on a small ledge, with a long drop below him. The hole he fell through is far above, and the ice walls hang over him. With his leg, he can't climb out.",
+ "lineas": [
+  {
+   "texto": "He lands on a small ledge, with a long drop below him.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.568
+  },
+  {
+   "texto": "The hole he fell through is far above, and the ice walls hang over him.",
+   "parrafo": 0,
+   "t0": 4.018,
+   "dur": 4.86
+  },
+  {
+   "texto": "With his leg, he can't climb out.",
+   "parrafo": 0,
+   "t0": 9.329,
+   "dur": 2.449
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lands",
+   "inicio": 0.16,
+   "dur": 0.4
+  },
+  {
+   "palabra": "on",
+   "inicio": 0.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "small",
+   "inicio": 0.96,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ledge,",
+   "inicio": 1.22,
+   "dur": 0.4
+  },
+  {
+   "palabra": "with",
+   "inicio": 1.9,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.02,
+   "dur": 0.14
+  },
+  {
+   "palabra": "long",
+   "inicio": 2.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "drop",
+   "inicio": 2.48,
+   "dur": 0.28
+  },
+  {
+   "palabra": "below",
+   "inicio": 2.76,
+   "dur": 0.32
+  },
+  {
+   "palabra": "him.",
+   "inicio": 3.08,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.018,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hole",
+   "inicio": 4.178,
+   "dur": 0.3
+  },
+  {
+   "palabra": "he",
+   "inicio": 4.478,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fell",
+   "inicio": 4.698,
+   "dur": 0.28
+  },
+  {
+   "palabra": "through",
+   "inicio": 4.978,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.278,
+   "dur": 0.32
+  },
+  {
+   "palabra": "far",
+   "inicio": 5.598,
+   "dur": 0.36
+  },
+  {
+   "palabra": "above,",
+   "inicio": 5.958,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.538,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.798,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ice",
+   "inicio": 6.938,
+   "dur": 0.3
+  },
+  {
+   "palabra": "walls",
+   "inicio": 7.238,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hang",
+   "inicio": 7.498,
+   "dur": 0.38
+  },
+  {
+   "palabra": "over",
+   "inicio": 7.878,
+   "dur": 0.42
+  },
+  {
+   "palabra": "him.",
+   "inicio": 8.298,
+   "dur": 0.36
+  },
+  {
+   "palabra": "With",
+   "inicio": 9.328,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 9.488,
+   "dur": 0.22
+  },
+  {
+   "palabra": "leg,",
+   "inicio": 9.708,
+   "dur": 0.34
+  },
+  {
+   "palabra": "he",
+   "inicio": 10.308,
+   "dur": 0.12
+  },
+  {
+   "palabra": "can't",
+   "inicio": 10.428,
+   "dur": 0.48
+  },
+  {
+   "palabra": "climb",
+   "inicio": 10.908,
+   "dur": 0.28
+  },
+  {
+   "palabra": "out.",
+   "inicio": 11.188,
+   "dur": 0.32
+  }
+ ]
+}
