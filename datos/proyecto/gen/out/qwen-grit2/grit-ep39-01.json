@@ -1,0 +1,275 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "September, eighteen forty-eight. Vermont. A railroad worker is packing gunpowder into a hole in the rock. It goes off. An iron bar more than a meter long shoots straight through his head, and lands more than twenty meters away. And a few minutes later, he's talking.",
+ "lineas": [
+  {
+   "texto": "September, eighteen forty-eight.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.847
+  },
+  {
+   "texto": "Vermont.",
+   "parrafo": 0,
+   "t0": 2.297,
+   "dur": 0.635
+  },
+  {
+   "texto": "A railroad worker is packing gunpowder into a hole in the rock.",
+   "parrafo": 0,
+   "t0": 3.383,
+   "dur": 3.465
+  },
+  {
+   "texto": "It goes off.",
+   "parrafo": 0,
+   "t0": 7.298,
+   "dur": 0.774
+  },
+  {
+   "texto": "An iron bar more than a meter long shoots straight through his head, and lands more than twenty meters away.",
+   "parrafo": 0,
+   "t0": 8.521,
+   "dur": 5.737
+  },
+  {
+   "texto": "And a few minutes later, he's talking.",
+   "parrafo": 0,
+   "t0": 14.708,
+   "dur": 2.448
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "September,",
+   "inicio": 0.0,
+   "dur": 0.5
+  },
+  {
+   "palabra": "eighteen",
+   "inicio": 0.88,
+   "dur": 0.24
+  },
+  {
+   "palabra": "forty-eight.",
+   "inicio": 1.156,
+   "dur": 0.327
+  },
+  {
+   "palabra": "Vermont.",
+   "inicio": 2.297,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 3.383,
+   "dur": 0.14
+  },
+  {
+   "palabra": "railroad",
+   "inicio": 3.523,
+   "dur": 0.36
+  },
+  {
+   "palabra": "worker",
+   "inicio": 3.883,
+   "dur": 0.5
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.383,
+   "dur": 0.14
+  },
+  {
+   "palabra": "packing",
+   "inicio": 4.523,
+   "dur": 0.3
+  },
+  {
+   "palabra": "gunpowder",
+   "inicio": 4.823,
+   "dur": 0.76
+  },
+  {
+   "palabra": "into",
+   "inicio": 5.583,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.763,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hole",
+   "inicio": 5.943,
+   "dur": 0.16
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.103,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.263,
+   "dur": 0.08
+  },
+  {
+   "palabra": "rock.",
+   "inicio": 6.343,
+   "dur": 0.24
+  },
+  {
+   "palabra": "It",
+   "inicio": 7.298,
+   "dur": 0.14
+  },
+  {
+   "palabra": "goes",
+   "inicio": 7.438,
+   "dur": 0.16
+  },
+  {
+   "palabra": "off.",
+   "inicio": 7.598,
+   "dur": 0.28
+  },
+  {
+   "palabra": "An",
+   "inicio": 8.521,
+   "dur": 0.14
+  },
+  {
+   "palabra": "iron",
+   "inicio": 8.661,
+   "dur": 0.34
+  },
+  {
+   "palabra": "bar",
+   "inicio": 9.001,
+   "dur": 0.26
+  },
+  {
+   "palabra": "more",
+   "inicio": 9.261,
+   "dur": 0.22
+  },
+  {
+   "palabra": "than",
+   "inicio": 9.481,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.701,
+   "dur": 0.1
+  },
+  {
+   "palabra": "meter",
+   "inicio": 9.801,
+   "dur": 0.22
+  },
+  {
+   "palabra": "long",
+   "inicio": 10.021,
+   "dur": 0.36
+  },
+  {
+   "palabra": "shoots",
+   "inicio": 10.381,
+   "dur": 0.4
+  },
+  {
+   "palabra": "straight",
+   "inicio": 10.781,
+   "dur": 0.48
+  },
+  {
+   "palabra": "through",
+   "inicio": 11.261,
+   "dur": 0.22
+  },
+  {
+   "palabra": "his",
+   "inicio": 11.481,
+   "dur": 0.16
+  },
+  {
+   "palabra": "head,",
+   "inicio": 11.641,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.041,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lands",
+   "inicio": 12.121,
+   "dur": 0.28
+  },
+  {
+   "palabra": "more",
+   "inicio": 12.401,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 12.641,
+   "dur": 0.18
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 12.821,
+   "dur": 0.34
+  },
+  {
+   "palabra": "meters",
+   "inicio": 13.161,
+   "dur": 0.32
+  },
+  {
+   "palabra": "away.",
+   "inicio": 13.481,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 14.708,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.088,
+   "dur": 0.24
+  },
+  {
+   "palabra": "few",
+   "inicio": 15.328,
+   "dur": 0.18
+  },
+  {
+   "palabra": "minutes",
+   "inicio": 15.508,
+   "dur": 0.24
+  },
+  {
+   "palabra": "later,",
+   "inicio": 15.748,
+   "dur": 0.42
+  },
+  {
+   "palabra": "he's",
+   "inicio": 16.328,
+   "dur": 0.22
+  },
+  {
+   "palabra": "talking.",
+   "inicio": 16.548,
+   "dur": 0.32
+  }
+ ]
+}
