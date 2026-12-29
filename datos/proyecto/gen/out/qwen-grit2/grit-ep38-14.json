@@ -1,0 +1,184 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Anna can't get out on her own. She can hear explosions and people searching up above, but nobody can hear her. One day goes by. Then two. Then three.",
+ "lineas": [
+  {
+   "texto": "Anna can't get out on her own.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.705
+  },
+  {
+   "texto": "She can hear explosions and people searching up above, but nobody can hear her.",
+   "parrafo": 0,
+   "t0": 2.155,
+   "dur": 4.24
+  },
+  {
+   "texto": "One day goes by.",
+   "parrafo": 0,
+   "t0": 6.845,
+   "dur": 1.033
+  },
+  {
+   "texto": "Then two.",
+   "parrafo": 0,
+   "t0": 8.328,
+   "dur": 0.615
+  },
+  {
+   "texto": "Then three.",
+   "parrafo": 0,
+   "t0": 9.393,
+   "dur": 0.81
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Anna",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "can't",
+   "inicio": 0.3,
+   "dur": 0.34
+  },
+  {
+   "palabra": "get",
+   "inicio": 0.64,
+   "dur": 0.1
+  },
+  {
+   "palabra": "out",
+   "inicio": 0.74,
+   "dur": 0.16
+  },
+  {
+   "palabra": "on",
+   "inicio": 0.9,
+   "dur": 0.18
+  },
+  {
+   "palabra": "her",
+   "inicio": 1.08,
+   "dur": 0.14
+  },
+  {
+   "palabra": "own.",
+   "inicio": 1.22,
+   "dur": 0.24
+  },
+  {
+   "palabra": "She",
+   "inicio": 2.155,
+   "dur": 0.22
+  },
+  {
+   "palabra": "can",
+   "inicio": 2.375,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hear",
+   "inicio": 2.595,
+   "dur": 0.18
+  },
+  {
+   "palabra": "explosions",
+   "inicio": 2.775,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.335,
+   "dur": 0.28
+  },
+  {
+   "palabra": "people",
+   "inicio": 3.615,
+   "dur": 0.28
+  },
+  {
+   "palabra": "searching",
+   "inicio": 3.895,
+   "dur": 0.42
+  },
+  {
+   "palabra": "up",
+   "inicio": 4.315,
+   "dur": 0.2
+  },
+  {
+   "palabra": "above,",
+   "inicio": 4.515,
+   "dur": 0.3
+  },
+  {
+   "palabra": "but",
+   "inicio": 4.975,
+   "dur": 0.08
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 5.055,
+   "dur": 0.44
+  },
+  {
+   "palabra": "can",
+   "inicio": 5.495,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hear",
+   "inicio": 5.815,
+   "dur": 0.22
+  },
+  {
+   "palabra": "her.",
+   "inicio": 6.035,
+   "dur": 0.2
+  },
+  {
+   "palabra": "One",
+   "inicio": 6.845,
+   "dur": 0.18
+  },
+  {
+   "palabra": "day",
+   "inicio": 7.025,
+   "dur": 0.16
+  },
+  {
+   "palabra": "goes",
+   "inicio": 7.185,
+   "dur": 0.18
+  },
+  {
+   "palabra": "by.",
+   "inicio": 7.365,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Then",
+   "inicio": 8.328,
+   "dur": 0.18
+  },
+  {
+   "palabra": "two.",
+   "inicio": 8.508,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Then",
+   "inicio": 9.393,
+   "dur": 0.26
+  },
+  {
+   "palabra": "three.",
+   "inicio": 9.653,
+   "dur": 0.3
+  }
+ ]
+}
