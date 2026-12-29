@@ -1,0 +1,200 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And next to you, me. A tardigrade. Half a millimeter long. Let's see who does better. First, Douglas. He's an Australian scientist, leading an expedition to map the coast of Antarctica.",
+ "lineas": [
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.786
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 2.236,
+   "dur": 1.194
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 3.88,
+   "dur": 1.828
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 6.157,
+   "dur": 1.381
+  },
+  {
+   "texto": "First, Douglas.",
+   "parrafo": 1,
+   "t0": 7.988,
+   "dur": 1.077
+  },
+  {
+   "texto": "He's an Australian scientist, leading an expedition to map the coast of Antarctica.",
+   "parrafo": 1,
+   "t0": 9.515,
+   "dur": 4.561
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me.",
+   "inicio": 1.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.236,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.396,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Half",
+   "inicio": 3.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 4.44,
+   "dur": 0.38
+  },
+  {
+   "palabra": "long.",
+   "inicio": 4.82,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 6.157,
+   "dur": 0.32
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.477,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.637,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 6.757,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 6.977,
+   "dur": 0.28
+  },
+  {
+   "palabra": "First,",
+   "inicio": 7.988,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Douglas.",
+   "inicio": 8.468,
+   "dur": 0.24
+  },
+  {
+   "palabra": "He's",
+   "inicio": 9.515,
+   "dur": 0.3
+  },
+  {
+   "palabra": "an",
+   "inicio": 9.815,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Australian",
+   "inicio": 9.895,
+   "dur": 0.34
+  },
+  {
+   "palabra": "scientist,",
+   "inicio": 10.235,
+   "dur": 0.74
+  },
+  {
+   "palabra": "leading",
+   "inicio": 11.275,
+   "dur": 0.22
+  },
+  {
+   "palabra": "an",
+   "inicio": 11.495,
+   "dur": 0.2
+  },
+  {
+   "palabra": "expedition",
+   "inicio": 11.695,
+   "dur": 0.5
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.195,
+   "dur": 0.28
+  },
+  {
+   "palabra": "map",
+   "inicio": 12.475,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.695,
+   "dur": 0.16
+  },
+  {
+   "palabra": "coast",
+   "inicio": 12.855,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.035,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Antarctica.",
+   "inicio": 13.235,
+   "dur": 0.4
+  }
+ ]
+}
