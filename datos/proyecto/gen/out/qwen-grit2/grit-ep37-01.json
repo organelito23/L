@@ -1,0 +1,264 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "December, nineteen eighty. A farm in northern Minnesota, early in the morning. A man walks out of his house and finds his best friend's girlfriend lying in the snow. Her body is frozen stiff. And then he sees tiny bubbles coming out of her nose.",
+ "lineas": [
+  {
+   "texto": "December, nineteen eighty.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.735
+  },
+  {
+   "texto": "A farm in northern Minnesota, early in the morning.",
+   "parrafo": 0,
+   "t0": 2.185,
+   "dur": 3.215
+  },
+  {
+   "texto": "A man walks out of his house and finds his best friend's girlfriend lying in the snow.",
+   "parrafo": 0,
+   "t0": 5.85,
+   "dur": 4.425
+  },
+  {
+   "texto": "Her body is frozen stiff.",
+   "parrafo": 0,
+   "t0": 10.724,
+   "dur": 1.662
+  },
+  {
+   "texto": "And then he sees tiny bubbles coming out of her nose.",
+   "parrafo": 0,
+   "t0": 12.837,
+   "dur": 3.005
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "December,",
+   "inicio": 0.0,
+   "dur": 0.52
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.78,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eighty.",
+   "inicio": 0.94,
+   "dur": 0.48
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.185,
+   "dur": 0.14
+  },
+  {
+   "palabra": "farm",
+   "inicio": 2.325,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 2.705,
+   "dur": 0.24
+  },
+  {
+   "palabra": "northern",
+   "inicio": 2.945,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Minnesota,",
+   "inicio": 3.245,
+   "dur": 0.62
+  },
+  {
+   "palabra": "early",
+   "inicio": 4.205,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.585,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.785,
+   "dur": 0.08
+  },
+  {
+   "palabra": "morning.",
+   "inicio": 4.865,
+   "dur": 0.24
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.85,
+   "dur": 0.14
+  },
+  {
+   "palabra": "man",
+   "inicio": 5.99,
+   "dur": 0.26
+  },
+  {
+   "palabra": "walks",
+   "inicio": 6.25,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out",
+   "inicio": 6.55,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.81,
+   "dur": 0.1
+  },
+  {
+   "palabra": "his",
+   "inicio": 6.91,
+   "dur": 0.12
+  },
+  {
+   "palabra": "house",
+   "inicio": 7.03,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.31,
+   "dur": 0.22
+  },
+  {
+   "palabra": "finds",
+   "inicio": 7.53,
+   "dur": 0.24
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.77,
+   "dur": 0.22
+  },
+  {
+   "palabra": "best",
+   "inicio": 7.99,
+   "dur": 0.24
+  },
+  {
+   "palabra": "friend's",
+   "inicio": 8.23,
+   "dur": 0.4
+  },
+  {
+   "palabra": "girlfriend",
+   "inicio": 8.63,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lying",
+   "inicio": 8.97,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.37,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.57,
+   "dur": 0.1
+  },
+  {
+   "palabra": "snow.",
+   "inicio": 9.67,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Her",
+   "inicio": 10.724,
+   "dur": 0.14
+  },
+  {
+   "palabra": "body",
+   "inicio": 10.864,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.184,
+   "dur": 0.2
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 11.384,
+   "dur": 0.36
+  },
+  {
+   "palabra": "stiff.",
+   "inicio": 11.744,
+   "dur": 0.42
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.837,
+   "dur": 0.18
+  },
+  {
+   "palabra": "then",
+   "inicio": 13.017,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 13.177,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sees",
+   "inicio": 13.337,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 13.557,
+   "dur": 0.46
+  },
+  {
+   "palabra": "bubbles",
+   "inicio": 14.017,
+   "dur": 0.4
+  },
+  {
+   "palabra": "coming",
+   "inicio": 14.417,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out",
+   "inicio": 14.737,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.997,
+   "dur": 0.12
+  },
+  {
+   "palabra": "her",
+   "inicio": 15.117,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nose.",
+   "inicio": 15.237,
+   "dur": 0.26
+  }
+ ]
+}
