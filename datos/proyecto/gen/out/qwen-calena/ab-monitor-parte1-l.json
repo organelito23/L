@@ -1,0 +1,572 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Anoche me tocó cuidar a mi primito de un año. Mi tía me dejó el monitor del bebé y se fue a una fiesta. A las dos de la mañana, por el monitor se oyó a alguien cantándole al bebé. Una canción de cuna, despacito. Miré la pantalla del monitor: en la cámara se veía la cuna, y al lado, alguien muy flaco agachado, meciéndola. Yo estaba solo en la casa. Entonces esa cosa dejó de cantar, volteó a mirar la cámara... y se puso un dedo en la boca. ¿Subo al cuarto del bebé... o llamo a mi tía? Comentá A o B, y seguime: la que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Anoche",
+   "inicio": 0.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "me",
+   "inicio": 0.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tocó",
+   "inicio": 0.54,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cuidar",
+   "inicio": 0.84,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.18,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mi",
+   "inicio": 1.26,
+   "dur": 0.08
+  },
+  {
+   "palabra": "primito",
+   "inicio": 1.34,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.76,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.9,
+   "dur": 0.14
+  },
+  {
+   "palabra": "año.",
+   "inicio": 2.04,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Mi",
+   "inicio": 2.87,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tía",
+   "inicio": 3.03,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me",
+   "inicio": 3.27,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dejó",
+   "inicio": 3.39,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.69,
+   "dur": 0.08
+  },
+  {
+   "palabra": "monitor",
+   "inicio": 3.77,
+   "dur": 0.36
+  },
+  {
+   "palabra": "del",
+   "inicio": 4.13,
+   "dur": 0.2
+  },
+  {
+   "palabra": "bebé",
+   "inicio": 4.33,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.69,
+   "dur": 0.26
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.95,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fue",
+   "inicio": 5.09,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.29,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 5.41,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fiesta.",
+   "inicio": 5.55,
+   "dur": 0.36
+  },
+  {
+   "palabra": "A",
+   "inicio": 6.517,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 6.656,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dos",
+   "inicio": 6.797,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.977,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.116,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mañana,",
+   "inicio": 7.217,
+   "dur": 0.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 7.776,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.897,
+   "dur": 0.08
+  },
+  {
+   "palabra": "monitor",
+   "inicio": 7.977,
+   "dur": 0.32
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.296,
+   "dur": 0.22
+  },
+  {
+   "palabra": "oyó",
+   "inicio": 8.516,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.776,
+   "dur": 0.1
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 8.876,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cantándole",
+   "inicio": 9.056,
+   "dur": 0.6
+  },
+  {
+   "palabra": "al",
+   "inicio": 9.657,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bebé.",
+   "inicio": 9.776,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Una",
+   "inicio": 10.506,
+   "dur": 0.2
+  },
+  {
+   "palabra": "canción",
+   "inicio": 10.706,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.067,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuna,",
+   "inicio": 11.247,
+   "dur": 0.42
+  },
+  {
+   "palabra": "despacito.",
+   "inicio": 11.807,
+   "dur": 0.64
+  },
+  {
+   "palabra": "Miré",
+   "inicio": 13.064,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.404,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pantalla",
+   "inicio": 13.504,
+   "dur": 0.38
+  },
+  {
+   "palabra": "del",
+   "inicio": 13.884,
+   "dur": 0.22
+  },
+  {
+   "palabra": "monitor:",
+   "inicio": 14.104,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.084,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.244,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cámara",
+   "inicio": 15.364,
+   "dur": 0.32
+  },
+  {
+   "palabra": "se",
+   "inicio": 15.684,
+   "dur": 0.26
+  },
+  {
+   "palabra": "veía",
+   "inicio": 15.944,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.264,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuna,",
+   "inicio": 16.384,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.984,
+   "dur": 0.22
+  },
+  {
+   "palabra": "al",
+   "inicio": 17.204,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lado,",
+   "inicio": 17.324,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 17.884,
+   "dur": 0.22
+  },
+  {
+   "palabra": "muy",
+   "inicio": 18.104,
+   "dur": 0.3
+  },
+  {
+   "palabra": "flaco",
+   "inicio": 18.404,
+   "dur": 0.34
+  },
+  {
+   "palabra": "agachado,",
+   "inicio": 18.744,
+   "dur": 0.56
+  },
+  {
+   "palabra": "meciéndola.",
+   "inicio": 19.504,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Yo",
+   "inicio": 20.675,
+   "dur": 0.22
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 20.895,
+   "dur": 0.28
+  },
+  {
+   "palabra": "solo",
+   "inicio": 21.175,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.535,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.635,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 21.735,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Entonces",
+   "inicio": 22.602,
+   "dur": 0.46
+  },
+  {
+   "palabra": "esa",
+   "inicio": 23.062,
+   "dur": 0.38
+  },
+  {
+   "palabra": "cosa",
+   "inicio": 23.442,
+   "dur": 0.3
+  },
+  {
+   "palabra": "dejó",
+   "inicio": 23.742,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.102,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cantar,",
+   "inicio": 24.182,
+   "dur": 0.5
+  },
+  {
+   "palabra": "volteó",
+   "inicio": 25.022,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.562,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mirar",
+   "inicio": 25.642,
+   "dur": 0.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.922,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cámara...",
+   "inicio": 26.022,
+   "dur": 0.76
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.782,
+   "dur": 0.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 27.142,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puso",
+   "inicio": 27.242,
+   "dur": 0.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 27.562,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dedo",
+   "inicio": 27.722,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 28.022,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.102,
+   "dur": 0.08
+  },
+  {
+   "palabra": "boca.",
+   "inicio": 28.182,
+   "dur": 0.22
+  },
+  {
+   "palabra": "¿Subo",
+   "inicio": 29.11,
+   "dur": 0.5
+  },
+  {
+   "palabra": "al",
+   "inicio": 29.61,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 29.79,
+   "dur": 0.3
+  },
+  {
+   "palabra": "del",
+   "inicio": 30.09,
+   "dur": 0.28
+  },
+  {
+   "palabra": "bebé...",
+   "inicio": 30.37,
+   "dur": 0.78
+  },
+  {
+   "palabra": "o",
+   "inicio": 31.15,
+   "dur": 0.66
+  },
+  {
+   "palabra": "llamo",
+   "inicio": 31.81,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 32.09,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 32.19,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tía?",
+   "inicio": 32.25,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 33.1,
+   "dur": 0.66
+  },
+  {
+   "palabra": "A",
+   "inicio": 33.759,
+   "dur": 0.4
+  },
+  {
+   "palabra": "o",
+   "inicio": 34.16,
+   "dur": 0.28
+  },
+  {
+   "palabra": "B,",
+   "inicio": 34.44,
+   "dur": 0.26
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.14,
+   "dur": 0.06
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 35.2,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.14,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 36.34,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 36.5,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 36.84,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 37.3,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 37.5,
+   "dur": 0.28
+  }
+ ]
+}
