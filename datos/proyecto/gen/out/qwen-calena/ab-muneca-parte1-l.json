@@ -1,0 +1,402 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Mi abuela me dejó su muñeca de porcelana. Todas las noches la dejo sentada en la silla, mirando a la pared. Y todas las mañanas amanece mirándome a mí. Anoche la amarré a la silla con una cinta. Hoy me desperté, y la cinta estaba cortada... y la muñeca estaba acostada a mi lado, en la almohada. ¿La boto a la basura, o pongo una cámara esta noche? Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Mi",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "abuela",
+   "inicio": 0.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "me",
+   "inicio": 0.48,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dejó",
+   "inicio": 0.64,
+   "dur": 0.28
+  },
+  {
+   "palabra": "su",
+   "inicio": 0.92,
+   "dur": 0.12
+  },
+  {
+   "palabra": "muñeca",
+   "inicio": 1.04,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.48,
+   "dur": 0.1
+  },
+  {
+   "palabra": "porcelana.",
+   "inicio": 1.58,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Todas",
+   "inicio": 2.782,
+   "dur": 0.34
+  },
+  {
+   "palabra": "las",
+   "inicio": 3.122,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noches",
+   "inicio": 3.242,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.622,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dejo",
+   "inicio": 3.742,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sentada",
+   "inicio": 3.962,
+   "dur": 0.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.402,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.482,
+   "dur": 0.1
+  },
+  {
+   "palabra": "silla,",
+   "inicio": 4.582,
+   "dur": 0.34
+  },
+  {
+   "palabra": "mirando",
+   "inicio": 5.242,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.682,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.802,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pared.",
+   "inicio": 5.862,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 6.769,
+   "dur": 0.16
+  },
+  {
+   "palabra": "todas",
+   "inicio": 6.929,
+   "dur": 0.2
+  },
+  {
+   "palabra": "las",
+   "inicio": 7.129,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mañanas",
+   "inicio": 7.389,
+   "dur": 0.46
+  },
+  {
+   "palabra": "amanece",
+   "inicio": 7.849,
+   "dur": 0.52
+  },
+  {
+   "palabra": "mirándome",
+   "inicio": 8.369,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.869,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mí.",
+   "inicio": 8.969,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Anoche",
+   "inicio": 9.706,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.146,
+   "dur": 0.14
+  },
+  {
+   "palabra": "amarré",
+   "inicio": 10.286,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.706,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.766,
+   "dur": 0.1
+  },
+  {
+   "palabra": "silla",
+   "inicio": 10.866,
+   "dur": 0.4
+  },
+  {
+   "palabra": "con",
+   "inicio": 11.266,
+   "dur": 0.22
+  },
+  {
+   "palabra": "una",
+   "inicio": 11.486,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cinta.",
+   "inicio": 11.646,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Hoy",
+   "inicio": 12.662,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me",
+   "inicio": 12.862,
+   "dur": 0.14
+  },
+  {
+   "palabra": "desperté,",
+   "inicio": 13.002,
+   "dur": 0.62
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.922,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.122,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cinta",
+   "inicio": 14.242,
+   "dur": 0.36
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 14.602,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cortada...",
+   "inicio": 14.882,
+   "dur": 1.08
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.962,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.262,
+   "dur": 0.12
+  },
+  {
+   "palabra": "muñeca",
+   "inicio": 16.382,
+   "dur": 0.44
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 16.822,
+   "dur": 0.28
+  },
+  {
+   "palabra": "acostada",
+   "inicio": 17.102,
+   "dur": 0.56
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.662,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 17.762,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lado,",
+   "inicio": 17.842,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.502,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.602,
+   "dur": 0.1
+  },
+  {
+   "palabra": "almohada.",
+   "inicio": 18.702,
+   "dur": 0.38
+  },
+  {
+   "palabra": "¿La",
+   "inicio": 19.683,
+   "dur": 0.46
+  },
+  {
+   "palabra": "boto",
+   "inicio": 20.143,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.403,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.523,
+   "dur": 0.08
+  },
+  {
+   "palabra": "basura,",
+   "inicio": 20.603,
+   "dur": 0.46
+  },
+  {
+   "palabra": "o",
+   "inicio": 21.403,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pongo",
+   "inicio": 21.583,
+   "dur": 0.28
+  },
+  {
+   "palabra": "una",
+   "inicio": 21.863,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cámara",
+   "inicio": 22.023,
+   "dur": 0.34
+  },
+  {
+   "palabra": "esta",
+   "inicio": 22.363,
+   "dur": 0.28
+  },
+  {
+   "palabra": "noche?",
+   "inicio": 22.643,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 23.695,
+   "dur": 0.42
+  },
+  {
+   "palabra": "A",
+   "inicio": 24.115,
+   "dur": 0.32
+  },
+  {
+   "palabra": "o",
+   "inicio": 24.435,
+   "dur": 0.2
+  },
+  {
+   "palabra": "B.",
+   "inicio": 24.635,
+   "dur": 0.16
+  },
+  {
+   "palabra": "La",
+   "inicio": 25.746,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.906,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 26.066,
+   "dur": 0.32
+  },
+  {
+   "palabra": "es",
+   "inicio": 26.386,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.626,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 26.746,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 27.006,
+   "dur": 0.3
+  }
+ ]
+}
