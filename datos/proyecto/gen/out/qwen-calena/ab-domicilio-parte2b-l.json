@@ -1,0 +1,257 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Llamé al número que salía en el pedido. Sonó una vez... y escuché un celular timbrar adentro de mi casa. En mi cuarto. Colgué. El timbre paró. Volví a llamar... y esta vez sonó más cerca. En el pasillo. Justo detrás de la puerta de la sala.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Llamé",
+   "inicio": 1.163,
+   "dur": 0.4
+  },
+  {
+   "palabra": "al",
+   "inicio": 1.563,
+   "dur": 0.12
+  },
+  {
+   "palabra": "número",
+   "inicio": 1.683,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.903,
+   "dur": 0.22
+  },
+  {
+   "palabra": "salía",
+   "inicio": 2.123,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.503,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.603,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pedido.",
+   "inicio": 2.703,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Sonó",
+   "inicio": 3.651,
+   "dur": 0.4
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.051,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vez...",
+   "inicio": 4.191,
+   "dur": 0.94
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.131,
+   "dur": 0.44
+  },
+  {
+   "palabra": "escuché",
+   "inicio": 5.571,
+   "dur": 0.42
+  },
+  {
+   "palabra": "un",
+   "inicio": 5.991,
+   "dur": 0.06
+  },
+  {
+   "palabra": "celular",
+   "inicio": 6.051,
+   "dur": 0.36
+  },
+  {
+   "palabra": "timbrar",
+   "inicio": 6.411,
+   "dur": 0.5
+  },
+  {
+   "palabra": "adentro",
+   "inicio": 6.911,
+   "dur": 0.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.471,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mi",
+   "inicio": 7.551,
+   "dur": 0.08
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 7.631,
+   "dur": 0.3
+  },
+  {
+   "palabra": "En",
+   "inicio": 8.573,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mi",
+   "inicio": 8.733,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 8.833,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Colgué.",
+   "inicio": 10.151,
+   "dur": 0.42
+  },
+  {
+   "palabra": "El",
+   "inicio": 11.222,
+   "dur": 0.18
+  },
+  {
+   "palabra": "timbre",
+   "inicio": 11.402,
+   "dur": 0.38
+  },
+  {
+   "palabra": "paró.",
+   "inicio": 11.782,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Volví",
+   "inicio": 12.709,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.109,
+   "dur": 0.06
+  },
+  {
+   "palabra": "llamar...",
+   "inicio": 13.169,
+   "dur": 0.72
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.889,
+   "dur": 0.34
+  },
+  {
+   "palabra": "esta",
+   "inicio": 14.229,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vez",
+   "inicio": 14.429,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sonó",
+   "inicio": 14.669,
+   "dur": 0.36
+  },
+  {
+   "palabra": "más",
+   "inicio": 15.029,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cerca.",
+   "inicio": 15.209,
+   "dur": 0.26
+  },
+  {
+   "palabra": "En",
+   "inicio": 16.199,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.359,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pasillo.",
+   "inicio": 16.479,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Justo",
+   "inicio": 17.566,
+   "dur": 0.46
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 18.026,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.386,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.506,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 18.606,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.866,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.086,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sala.",
+   "inicio": 19.206,
+   "dur": 0.2
+  }
+ ]
+}
