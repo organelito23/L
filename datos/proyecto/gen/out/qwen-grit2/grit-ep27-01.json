@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "November, nineteen sixteen. A hospital ship in the Aegean Sea. A nurse is sitting in a lifeboat, waiting to be lowered into the water. Then she looks down. The ship's giant propellers are still turning. And they're pulling the lifeboats in. She has been here before. Twice.",
+ "lineas": [
+  {
+   "texto": "November, nineteen sixteen.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.127
+  },
+  {
+   "texto": "A hospital ship in the Aegean Sea.",
+   "parrafo": 0,
+   "t0": 2.577,
+   "dur": 2.321
+  },
+  {
+   "texto": "A nurse is sitting in a lifeboat, waiting to be lowered into the water.",
+   "parrafo": 0,
+   "t0": 5.348,
+   "dur": 3.738
+  },
+  {
+   "texto": "Then she looks down.",
+   "parrafo": 0,
+   "t0": 9.537,
+   "dur": 1.201
+  },
+  {
+   "texto": "The ship's giant propellers are still turning.",
+   "parrafo": 0,
+   "t0": 11.187,
+   "dur": 2.647
+  },
+  {
+   "texto": "And they're pulling the lifeboats in.",
+   "parrafo": 0,
+   "t0": 14.284,
+   "dur": 1.901
+  },
+  {
+   "texto": "She has been here before.",
+   "parrafo": 0,
+   "t0": 16.635,
+   "dur": 1.629
+  },
+  {
+   "texto": "Twice.",
+   "parrafo": 0,
+   "t0": 18.715,
+   "dur": 0.54
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "November,",
+   "inicio": 0.0,
+   "dur": 0.44
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 0.74,
+   "dur": 0.32
+  },
+  {
+   "palabra": "sixteen.",
+   "inicio": 1.06,
+   "dur": 0.54
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.577,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hospital",
+   "inicio": 2.757,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ship",
+   "inicio": 3.117,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.517,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.737,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Aegean",
+   "inicio": 3.857,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Sea.",
+   "inicio": 4.297,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 5.348,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nurse",
+   "inicio": 5.488,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.768,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sitting",
+   "inicio": 6.048,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.288,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.468,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lifeboat,",
+   "inicio": 6.548,
+   "dur": 0.54
+  },
+  {
+   "palabra": "waiting",
+   "inicio": 7.268,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.448,
+   "dur": 0.26
+  },
+  {
+   "palabra": "be",
+   "inicio": 7.708,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lowered",
+   "inicio": 7.808,
+   "dur": 0.3
+  },
+  {
+   "palabra": "into",
+   "inicio": 8.108,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.388,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water.",
+   "inicio": 8.528,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Then",
+   "inicio": 9.537,
+   "dur": 0.16
+  },
+  {
+   "palabra": "she",
+   "inicio": 9.697,
+   "dur": 0.18
+  },
+  {
+   "palabra": "looks",
+   "inicio": 9.877,
+   "dur": 0.22
+  },
+  {
+   "palabra": "down.",
+   "inicio": 10.097,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.187,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ship's",
+   "inicio": 11.327,
+   "dur": 0.4
+  },
+  {
+   "palabra": "giant",
+   "inicio": 11.727,
+   "dur": 0.3
+  },
+  {
+   "palabra": "propellers",
+   "inicio": 12.027,
+   "dur": 0.58
+  },
+  {
+   "palabra": "are",
+   "inicio": 12.607,
+   "dur": 0.2
+  },
+  {
+   "palabra": "still",
+   "inicio": 12.807,
+   "dur": 0.34
+  },
+  {
+   "palabra": "turning.",
+   "inicio": 13.147,
+   "dur": 0.42
+  },
+  {
+   "palabra": "And",
+   "inicio": 14.284,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they're",
+   "inicio": 14.444,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pulling",
+   "inicio": 14.644,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.924,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lifeboats",
+   "inicio": 15.164,
+   "dur": 0.62
+  },
+  {
+   "palabra": "in.",
+   "inicio": 15.784,
+   "dur": 0.2
+  },
+  {
+   "palabra": "She",
+   "inicio": 16.635,
+   "dur": 0.28
+  },
+  {
+   "palabra": "has",
+   "inicio": 16.915,
+   "dur": 0.26
+  },
+  {
+   "palabra": "been",
+   "inicio": 17.175,
+   "dur": 0.22
+  },
+  {
+   "palabra": "here",
+   "inicio": 17.395,
+   "dur": 0.18
+  },
+  {
+   "palabra": "before.",
+   "inicio": 17.575,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Twice.",
+   "inicio": 18.715,
+   "dur": 0.24
+  }
+ ]
+}
