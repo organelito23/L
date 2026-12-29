@@ -1,0 +1,547 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si una noche de jueves escuchás cascos de hierro galopando por la calle... y no ves ningún caballo... tirate al piso. En Brasil le dicen la Mula sin Cabeza. Dicen que es una mujer maldita, que de noche se convierte en una mula... sin cabeza. Y del cuello le sale fuego. Galopa por los campos, y pisotea a todo el que se le atraviesa. Si te la encontrás, acostate boca abajo, y escondé las uñas y los dientes, porque dicen que ve todo lo que brilla. Y el único que la puede liberar es el que se atreva a quitarle el freno de hierro. ¿Vos te atreverías? Contame.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 0.18,
+   "dur": 0.18
+  },
+  {
+   "palabra": "noche",
+   "inicio": 0.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "jueves",
+   "inicio": 0.74,
+   "dur": 0.38
+  },
+  {
+   "palabra": "escuchás",
+   "inicio": 1.12,
+   "dur": 0.48
+  },
+  {
+   "palabra": "cascos",
+   "inicio": 1.6,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.98,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hierro",
+   "inicio": 2.12,
+   "dur": 0.34
+  },
+  {
+   "palabra": "galopando",
+   "inicio": 2.46,
+   "dur": 0.5
+  },
+  {
+   "palabra": "por",
+   "inicio": 2.96,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.14,
+   "dur": 0.14
+  },
+  {
+   "palabra": "calle...",
+   "inicio": 3.28,
+   "dur": 0.78
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.06,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ves",
+   "inicio": 4.44,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ningún",
+   "inicio": 4.62,
+   "dur": 0.28
+  },
+  {
+   "palabra": "caballo...",
+   "inicio": 4.9,
+   "dur": 1.0
+  },
+  {
+   "palabra": "tirate",
+   "inicio": 5.9,
+   "dur": 0.26
+  },
+  {
+   "palabra": "al",
+   "inicio": 6.16,
+   "dur": 0.1
+  },
+  {
+   "palabra": "piso.",
+   "inicio": 6.26,
+   "dur": 0.32
+  },
+  {
+   "palabra": "En",
+   "inicio": 7.179,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Brasil",
+   "inicio": 7.359,
+   "dur": 0.36
+  },
+  {
+   "palabra": "le",
+   "inicio": 7.719,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 7.939,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.179,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Mula",
+   "inicio": 8.339,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sin",
+   "inicio": 8.619,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cabeza.",
+   "inicio": 8.799,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 9.896,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.316,
+   "dur": 0.14
+  },
+  {
+   "palabra": "es",
+   "inicio": 10.456,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.576,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 10.696,
+   "dur": 0.26
+  },
+  {
+   "palabra": "maldita,",
+   "inicio": 10.956,
+   "dur": 0.68
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.956,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.176,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noche",
+   "inicio": 12.296,
+   "dur": 0.22
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.516,
+   "dur": 0.16
+  },
+  {
+   "palabra": "convierte",
+   "inicio": 12.676,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.156,
+   "dur": 0.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 13.316,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mula...",
+   "inicio": 13.436,
+   "dur": 1.0
+  },
+  {
+   "palabra": "sin",
+   "inicio": 14.436,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cabeza.",
+   "inicio": 14.556,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Y",
+   "inicio": 15.687,
+   "dur": 0.16
+  },
+  {
+   "palabra": "del",
+   "inicio": 15.852,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cuello",
+   "inicio": 15.947,
+   "dur": 0.4
+  },
+  {
+   "palabra": "le",
+   "inicio": 16.347,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sale",
+   "inicio": 16.467,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fuego.",
+   "inicio": 16.687,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Galopa",
+   "inicio": 17.679,
+   "dur": 0.4
+  },
+  {
+   "palabra": "por",
+   "inicio": 18.079,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.279,
+   "dur": 0.14
+  },
+  {
+   "palabra": "campos,",
+   "inicio": 18.419,
+   "dur": 0.72
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.259,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pisotea",
+   "inicio": 19.319,
+   "dur": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.799,
+   "dur": 0.06
+  },
+  {
+   "palabra": "todo",
+   "inicio": 19.859,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.099,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.279,
+   "dur": 0.1
+  },
+  {
+   "palabra": "se",
+   "inicio": 20.379,
+   "dur": 0.1
+  },
+  {
+   "palabra": "le",
+   "inicio": 20.479,
+   "dur": 0.1
+  },
+  {
+   "palabra": "atraviesa.",
+   "inicio": 20.579,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Si",
+   "inicio": 21.69,
+   "dur": 0.2
+  },
+  {
+   "palabra": "te",
+   "inicio": 21.89,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.99,
+   "dur": 0.12
+  },
+  {
+   "palabra": "encontrás,",
+   "inicio": 22.11,
+   "dur": 0.56
+  },
+  {
+   "palabra": "acostate",
+   "inicio": 22.93,
+   "dur": 0.4
+  },
+  {
+   "palabra": "boca",
+   "inicio": 23.33,
+   "dur": 0.22
+  },
+  {
+   "palabra": "abajo,",
+   "inicio": 23.55,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.39,
+   "dur": 0.22
+  },
+  {
+   "palabra": "escondé",
+   "inicio": 24.61,
+   "dur": 0.46
+  },
+  {
+   "palabra": "las",
+   "inicio": 25.07,
+   "dur": 0.16
+  },
+  {
+   "palabra": "uñas",
+   "inicio": 25.23,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.61,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 25.79,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dientes,",
+   "inicio": 25.91,
+   "dur": 0.42
+  },
+  {
+   "palabra": "porque",
+   "inicio": 26.79,
+   "dur": 0.32
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 27.11,
+   "dur": 0.32
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.43,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ve",
+   "inicio": 27.63,
+   "dur": 0.14
+  },
+  {
+   "palabra": "todo",
+   "inicio": 27.77,
+   "dur": 0.3
+  },
+  {
+   "palabra": "lo",
+   "inicio": 28.07,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.27,
+   "dur": 0.1
+  },
+  {
+   "palabra": "brilla.",
+   "inicio": 28.37,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Y",
+   "inicio": 29.307,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.507,
+   "dur": 0.12
+  },
+  {
+   "palabra": "único",
+   "inicio": 29.627,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.827,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.027,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puede",
+   "inicio": 30.147,
+   "dur": 0.2
+  },
+  {
+   "palabra": "liberar",
+   "inicio": 30.347,
+   "dur": 0.54
+  },
+  {
+   "palabra": "es",
+   "inicio": 30.887,
+   "dur": 0.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 31.407,
+   "dur": 0.14
+  },
+  {
+   "palabra": "que",
+   "inicio": 31.547,
+   "dur": 0.1
+  },
+  {
+   "palabra": "se",
+   "inicio": 31.647,
+   "dur": 0.12
+  },
+  {
+   "palabra": "atreva",
+   "inicio": 31.767,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 32.147,
+   "dur": 0.08
+  },
+  {
+   "palabra": "quitarle",
+   "inicio": 32.227,
+   "dur": 0.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 32.707,
+   "dur": 0.08
+  },
+  {
+   "palabra": "freno",
+   "inicio": 32.787,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.127,
+   "dur": 0.06
+  },
+  {
+   "palabra": "hierro.",
+   "inicio": 33.187,
+   "dur": 0.38
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 34.123,
+   "dur": 0.28
+  },
+  {
+   "palabra": "te",
+   "inicio": 34.403,
+   "dur": 0.1
+  },
+  {
+   "palabra": "atreverías?",
+   "inicio": 34.503,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 35.692,
+   "dur": 0.42
+  }
+ ]
+}
