@@ -1,0 +1,141 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "That's one of the scary things about the cold. As your body cools down, your brain slows down too, and you stop thinking clearly.",
+ "lineas": [
+  {
+   "texto": "That's one of the scary things about the cold.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.214
+  },
+  {
+   "texto": "As your body cools down, your brain slows down too, and you stop thinking clearly.",
+   "parrafo": 0,
+   "t0": 2.664,
+   "dur": 5.34
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "That's",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one",
+   "inicio": 0.3,
+   "dur": 0.14
+  },
+  {
+   "palabra": "of",
+   "inicio": 0.44,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.54,
+   "dur": 0.12
+  },
+  {
+   "palabra": "scary",
+   "inicio": 0.66,
+   "dur": 0.34
+  },
+  {
+   "palabra": "things",
+   "inicio": 1.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "about",
+   "inicio": 1.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.56,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 1.72,
+   "dur": 0.26
+  },
+  {
+   "palabra": "As",
+   "inicio": 2.664,
+   "dur": 0.26
+  },
+  {
+   "palabra": "your",
+   "inicio": 2.924,
+   "dur": 0.14
+  },
+  {
+   "palabra": "body",
+   "inicio": 3.064,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cools",
+   "inicio": 3.324,
+   "dur": 0.34
+  },
+  {
+   "palabra": "down,",
+   "inicio": 3.664,
+   "dur": 0.4
+  },
+  {
+   "palabra": "your",
+   "inicio": 4.464,
+   "dur": 0.06
+  },
+  {
+   "palabra": "brain",
+   "inicio": 4.524,
+   "dur": 0.42
+  },
+  {
+   "palabra": "slows",
+   "inicio": 4.944,
+   "dur": 0.34
+  },
+  {
+   "palabra": "down",
+   "inicio": 5.284,
+   "dur": 0.42
+  },
+  {
+   "palabra": "too,",
+   "inicio": 5.704,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.304,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 6.504,
+   "dur": 0.1
+  },
+  {
+   "palabra": "stop",
+   "inicio": 6.604,
+   "dur": 0.26
+  },
+  {
+   "palabra": "thinking",
+   "inicio": 6.864,
+   "dur": 0.34
+  },
+  {
+   "palabra": "clearly.",
+   "inicio": 7.204,
+   "dur": 0.34
+  }
+ ]
+}
