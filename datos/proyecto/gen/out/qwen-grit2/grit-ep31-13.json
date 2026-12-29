@@ -1,0 +1,228 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "But ships also left cats on the island, and those cats went wild. So Selkirk feeds goat meat to the wild cats, until they trust him. Soon, dozens of cats sleep around his hut. And the rats stay away.",
+ "lineas": [
+  {
+   "texto": "But ships also left cats on the island, and those cats went wild.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.647
+  },
+  {
+   "texto": "So Selkirk feeds goat meat to the wild cats, until they trust him.",
+   "parrafo": 0,
+   "t0": 5.097,
+   "dur": 4.054
+  },
+  {
+   "texto": "Soon, dozens of cats sleep around his hut.",
+   "parrafo": 0,
+   "t0": 9.601,
+   "dur": 2.504
+  },
+  {
+   "texto": "And the rats stay away.",
+   "parrafo": 0,
+   "t0": 12.555,
+   "dur": 1.354
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "But",
+   "inicio": 0.0,
+   "dur": 0.06
+  },
+  {
+   "palabra": "ships",
+   "inicio": 0.0,
+   "dur": 0.06
+  },
+  {
+   "palabra": "also",
+   "inicio": 0.0,
+   "dur": 0.06
+  },
+  {
+   "palabra": "left",
+   "inicio": 0.0,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cats",
+   "inicio": 0.0,
+   "dur": 0.06
+  },
+  {
+   "palabra": "on",
+   "inicio": 0.0,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "island,",
+   "inicio": 0.204,
+   "dur": 0.579
+  },
+  {
+   "palabra": "and",
+   "inicio": 0.848,
+   "dur": 0.579
+  },
+  {
+   "palabra": "those",
+   "inicio": 1.492,
+   "dur": 0.579
+  },
+  {
+   "palabra": "cats",
+   "inicio": 2.136,
+   "dur": 0.579
+  },
+  {
+   "palabra": "went",
+   "inicio": 2.78,
+   "dur": 0.579
+  },
+  {
+   "palabra": "wild.",
+   "inicio": 3.423,
+   "dur": 0.579
+  },
+  {
+   "palabra": "So",
+   "inicio": 5.097,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Selkirk",
+   "inicio": 5.437,
+   "dur": 0.6
+  },
+  {
+   "palabra": "feeds",
+   "inicio": 6.037,
+   "dur": 0.28
+  },
+  {
+   "palabra": "goat",
+   "inicio": 6.317,
+   "dur": 0.26
+  },
+  {
+   "palabra": "meat",
+   "inicio": 6.577,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.797,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.957,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wild",
+   "inicio": 7.057,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cats,",
+   "inicio": 7.237,
+   "dur": 0.48
+  },
+  {
+   "palabra": "until",
+   "inicio": 7.997,
+   "dur": 0.26
+  },
+  {
+   "palabra": "they",
+   "inicio": 8.257,
+   "dur": 0.2
+  },
+  {
+   "palabra": "trust",
+   "inicio": 8.457,
+   "dur": 0.3
+  },
+  {
+   "palabra": "him.",
+   "inicio": 8.757,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Soon,",
+   "inicio": 9.601,
+   "dur": 0.4
+  },
+  {
+   "palabra": "dozens",
+   "inicio": 10.201,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.481,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cats",
+   "inicio": 10.721,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sleep",
+   "inicio": 10.981,
+   "dur": 0.32
+  },
+  {
+   "palabra": "around",
+   "inicio": 11.301,
+   "dur": 0.28
+  },
+  {
+   "palabra": "his",
+   "inicio": 11.581,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hut.",
+   "inicio": 11.801,
+   "dur": 0.18
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.555,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.695,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rats",
+   "inicio": 12.815,
+   "dur": 0.22
+  },
+  {
+   "palabra": "stay",
+   "inicio": 13.035,
+   "dur": 0.32
+  },
+  {
+   "palabra": "away.",
+   "inicio": 13.355,
+   "dur": 0.28
+  }
+ ]
+}
