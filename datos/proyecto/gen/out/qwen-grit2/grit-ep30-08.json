@@ -1,0 +1,269 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The hunger. They have no food. Their flashlights start to die. The coach tells them to drink the water dripping from the rocks, not the muddy floodwater. He used to be a monk, so he teaches them to meditate, to stay calm and save their energy.",
+ "lineas": [
+  {
+   "texto": "The hunger.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.923
+  },
+  {
+   "texto": "They have no food.",
+   "parrafo": 0,
+   "t0": 1.373,
+   "dur": 1.091
+  },
+  {
+   "texto": "Their flashlights start to die.",
+   "parrafo": 0,
+   "t0": 2.914,
+   "dur": 1.906
+  },
+  {
+   "texto": "The coach tells them to drink the water dripping from the rocks, not the muddy floodwater.",
+   "parrafo": 0,
+   "t0": 5.27,
+   "dur": 4.777
+  },
+  {
+   "texto": "He used to be a monk, so he teaches them to meditate, to stay calm and save their energy.",
+   "parrafo": 0,
+   "t0": 10.497,
+   "dur": 5.306
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hunger.",
+   "inicio": 0.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "They",
+   "inicio": 1.373,
+   "dur": 0.12
+  },
+  {
+   "palabra": "have",
+   "inicio": 1.493,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.733,
+   "dur": 0.2
+  },
+  {
+   "palabra": "food.",
+   "inicio": 1.933,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Their",
+   "inicio": 2.92,
+   "dur": 0.06
+  },
+  {
+   "palabra": "flashlights",
+   "inicio": 3.034,
+   "dur": 0.72
+  },
+  {
+   "palabra": "start",
+   "inicio": 3.754,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.014,
+   "dur": 0.18
+  },
+  {
+   "palabra": "die.",
+   "inicio": 4.194,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.27,
+   "dur": 0.12
+  },
+  {
+   "palabra": "coach",
+   "inicio": 5.39,
+   "dur": 0.3
+  },
+  {
+   "palabra": "tells",
+   "inicio": 5.69,
+   "dur": 0.32
+  },
+  {
+   "palabra": "them",
+   "inicio": 6.01,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.27,
+   "dur": 0.12
+  },
+  {
+   "palabra": "drink",
+   "inicio": 6.39,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.69,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water",
+   "inicio": 6.85,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dripping",
+   "inicio": 7.09,
+   "dur": 0.42
+  },
+  {
+   "palabra": "from",
+   "inicio": 7.51,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.81,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rocks,",
+   "inicio": 7.95,
+   "dur": 0.34
+  },
+  {
+   "palabra": "not",
+   "inicio": 8.59,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.81,
+   "dur": 0.22
+  },
+  {
+   "palabra": "muddy",
+   "inicio": 9.03,
+   "dur": 0.18
+  },
+  {
+   "palabra": "floodwater.",
+   "inicio": 9.21,
+   "dur": 0.62
+  },
+  {
+   "palabra": "He",
+   "inicio": 10.497,
+   "dur": 0.2
+  },
+  {
+   "palabra": "used",
+   "inicio": 10.697,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.957,
+   "dur": 0.18
+  },
+  {
+   "palabra": "be",
+   "inicio": 11.137,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.237,
+   "dur": 0.1
+  },
+  {
+   "palabra": "monk,",
+   "inicio": 11.337,
+   "dur": 0.36
+  },
+  {
+   "palabra": "so",
+   "inicio": 11.977,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he",
+   "inicio": 12.117,
+   "dur": 0.14
+  },
+  {
+   "palabra": "teaches",
+   "inicio": 12.257,
+   "dur": 0.32
+  },
+  {
+   "palabra": "them",
+   "inicio": 12.577,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.817,
+   "dur": 0.14
+  },
+  {
+   "palabra": "meditate,",
+   "inicio": 12.957,
+   "dur": 0.44
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.737,
+   "dur": 0.1
+  },
+  {
+   "palabra": "stay",
+   "inicio": 13.837,
+   "dur": 0.16
+  },
+  {
+   "palabra": "calm",
+   "inicio": 13.997,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.437,
+   "dur": 0.24
+  },
+  {
+   "palabra": "save",
+   "inicio": 14.677,
+   "dur": 0.3
+  },
+  {
+   "palabra": "their",
+   "inicio": 14.977,
+   "dur": 0.22
+  },
+  {
+   "palabra": "energy.",
+   "inicio": 15.197,
+   "dur": 0.36
+  }
+ ]
+}
