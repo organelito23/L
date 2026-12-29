@@ -1,0 +1,247 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Shackleton makes a decision. He'll take five men and the strongest lifeboat, the James Caird, and sail back to South Georgia for help. That's about thirteen hundred kilometers, across one of the stormiest oceans on Earth, in a boat less than seven meters long.",
+ "lineas": [
+  {
+   "texto": "Shackleton makes a decision.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.753
+  },
+  {
+   "texto": "He'll take five men and the strongest lifeboat, the James Caird, and sail back to South Georgia for help.",
+   "parrafo": 0,
+   "t0": 2.203,
+   "dur": 5.337
+  },
+  {
+   "texto": "That's about thirteen hundred kilometers, across one of the stormiest oceans on Earth, in a boat less than seven meters long.",
+   "parrafo": 0,
+   "t0": 7.99,
+   "dur": 7.535
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Shackleton",
+   "inicio": 0.0,
+   "dur": 0.52
+  },
+  {
+   "palabra": "makes",
+   "inicio": 0.52,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.86,
+   "dur": 0.18
+  },
+  {
+   "palabra": "decision.",
+   "inicio": 1.04,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He'll",
+   "inicio": 2.203,
+   "dur": 0.26
+  },
+  {
+   "palabra": "take",
+   "inicio": 2.463,
+   "dur": 0.22
+  },
+  {
+   "palabra": "five",
+   "inicio": 2.683,
+   "dur": 0.32
+  },
+  {
+   "palabra": "men",
+   "inicio": 3.003,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.343,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.583,
+   "dur": 0.12
+  },
+  {
+   "palabra": "strongest",
+   "inicio": 3.703,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lifeboat,",
+   "inicio": 4.083,
+   "dur": 0.6
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.803,
+   "dur": 0.08
+  },
+  {
+   "palabra": "James",
+   "inicio": 4.883,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Caird,",
+   "inicio": 5.143,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.723,
+   "dur": 0.06
+  },
+  {
+   "palabra": "sail",
+   "inicio": 5.783,
+   "dur": 0.26
+  },
+  {
+   "palabra": "back",
+   "inicio": 6.043,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 6.263,
+   "dur": 0.18
+  },
+  {
+   "palabra": "South",
+   "inicio": 6.443,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Georgia",
+   "inicio": 6.623,
+   "dur": 0.36
+  },
+  {
+   "palabra": "for",
+   "inicio": 6.983,
+   "dur": 0.18
+  },
+  {
+   "palabra": "help.",
+   "inicio": 7.163,
+   "dur": 0.26
+  },
+  {
+   "palabra": "That's",
+   "inicio": 7.99,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 8.27,
+   "dur": 0.16
+  },
+  {
+   "palabra": "thirteen",
+   "inicio": 8.43,
+   "dur": 0.6
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 9.03,
+   "dur": 0.54
+  },
+  {
+   "palabra": "kilometers,",
+   "inicio": 9.57,
+   "dur": 0.62
+  },
+  {
+   "palabra": "across",
+   "inicio": 10.47,
+   "dur": 0.26
+  },
+  {
+   "palabra": "one",
+   "inicio": 10.73,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.03,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.13,
+   "dur": 0.14
+  },
+  {
+   "palabra": "stormiest",
+   "inicio": 11.27,
+   "dur": 0.66
+  },
+  {
+   "palabra": "oceans",
+   "inicio": 11.93,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 12.31,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Earth,",
+   "inicio": 12.59,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.21,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.31,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boat",
+   "inicio": 13.43,
+   "dur": 0.14
+  },
+  {
+   "palabra": "less",
+   "inicio": 13.57,
+   "dur": 0.26
+  },
+  {
+   "palabra": "than",
+   "inicio": 13.83,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seven",
+   "inicio": 14.11,
+   "dur": 0.38
+  },
+  {
+   "palabra": "meters",
+   "inicio": 14.49,
+   "dur": 0.32
+  },
+  {
+   "palabra": "long.",
+   "inicio": 14.81,
+   "dur": 0.48
+  }
+ ]
+}
