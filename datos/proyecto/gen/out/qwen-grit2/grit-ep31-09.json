@@ -1,0 +1,258 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Earlier sailors had left goats on the island, and now there are lots of them. At first, Selkirk shoots them. But his gunpowder starts to run out. So he learns to chase them down on foot, barefoot, until his feet are as hard as leather.",
+ "lineas": [
+  {
+   "texto": "Earlier sailors had left goats on the island, and now there are lots of them.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.206
+  },
+  {
+   "texto": "At first, Selkirk shoots them.",
+   "parrafo": 0,
+   "t0": 4.656,
+   "dur": 2.284
+  },
+  {
+   "texto": "But his gunpowder starts to run out.",
+   "parrafo": 0,
+   "t0": 7.39,
+   "dur": 2.191
+  },
+  {
+   "texto": "So he learns to chase them down on foot, barefoot, until his feet are as hard as leather.",
+   "parrafo": 0,
+   "t0": 10.03,
+   "dur": 4.562
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Earlier",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sailors",
+   "inicio": 0.38,
+   "dur": 0.36
+  },
+  {
+   "palabra": "had",
+   "inicio": 0.74,
+   "dur": 0.34
+  },
+  {
+   "palabra": "left",
+   "inicio": 1.08,
+   "dur": 0.18
+  },
+  {
+   "palabra": "goats",
+   "inicio": 1.26,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 1.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.82,
+   "dur": 0.12
+  },
+  {
+   "palabra": "island,",
+   "inicio": 1.94,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.58,
+   "dur": 0.12
+  },
+  {
+   "palabra": "now",
+   "inicio": 2.7,
+   "dur": 0.22
+  },
+  {
+   "palabra": "there",
+   "inicio": 2.92,
+   "dur": 0.16
+  },
+  {
+   "palabra": "are",
+   "inicio": 3.08,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lots",
+   "inicio": 3.22,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.5,
+   "dur": 0.28
+  },
+  {
+   "palabra": "them.",
+   "inicio": 3.78,
+   "dur": 0.18
+  },
+  {
+   "palabra": "At",
+   "inicio": 4.656,
+   "dur": 0.2
+  },
+  {
+   "palabra": "first,",
+   "inicio": 4.856,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Selkirk",
+   "inicio": 5.476,
+   "dur": 0.54
+  },
+  {
+   "palabra": "shoots",
+   "inicio": 6.016,
+   "dur": 0.3
+  },
+  {
+   "palabra": "them.",
+   "inicio": 6.316,
+   "dur": 0.3
+  },
+  {
+   "palabra": "But",
+   "inicio": 7.39,
+   "dur": 0.16
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.55,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gunpowder",
+   "inicio": 7.71,
+   "dur": 0.64
+  },
+  {
+   "palabra": "starts",
+   "inicio": 8.35,
+   "dur": 0.28
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.63,
+   "dur": 0.26
+  },
+  {
+   "palabra": "run",
+   "inicio": 8.89,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out.",
+   "inicio": 9.09,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So",
+   "inicio": 10.03,
+   "dur": 0.2
+  },
+  {
+   "palabra": "he",
+   "inicio": 10.23,
+   "dur": 0.14
+  },
+  {
+   "palabra": "learns",
+   "inicio": 10.37,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.59,
+   "dur": 0.2
+  },
+  {
+   "palabra": "chase",
+   "inicio": 10.79,
+   "dur": 0.24
+  },
+  {
+   "palabra": "them",
+   "inicio": 11.03,
+   "dur": 0.24
+  },
+  {
+   "palabra": "down",
+   "inicio": 11.27,
+   "dur": 0.2
+  },
+  {
+   "palabra": "on",
+   "inicio": 11.47,
+   "dur": 0.18
+  },
+  {
+   "palabra": "foot,",
+   "inicio": 11.65,
+   "dur": 0.3
+  },
+  {
+   "palabra": "barefoot,",
+   "inicio": 12.17,
+   "dur": 0.42
+  },
+  {
+   "palabra": "until",
+   "inicio": 12.75,
+   "dur": 0.18
+  },
+  {
+   "palabra": "his",
+   "inicio": 12.93,
+   "dur": 0.22
+  },
+  {
+   "palabra": "feet",
+   "inicio": 13.15,
+   "dur": 0.22
+  },
+  {
+   "palabra": "are",
+   "inicio": 13.37,
+   "dur": 0.2
+  },
+  {
+   "palabra": "as",
+   "inicio": 13.57,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hard",
+   "inicio": 13.69,
+   "dur": 0.22
+  },
+  {
+   "palabra": "as",
+   "inicio": 13.91,
+   "dur": 0.16
+  },
+  {
+   "palabra": "leather.",
+   "inicio": 14.07,
+   "dur": 0.24
+  }
+ ]
+}
