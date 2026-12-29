@@ -1,0 +1,287 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Prendí todas las luces de la casa y nos sentamos en la sala a contarnos. Uno, dos, tres, cuatro... y yo, cinco. Estábamos todos. Respiramos. Entonces Sara se quedó mirando la pared. Con todas las luces prendidas, en la pared se veían nuestras sombras, sentadas en fila. Las contamos dos veces. Eran seis.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.3,
+   "dur": 0.1
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Prendí",
+   "inicio": 1.122,
+   "dur": 0.38
+  },
+  {
+   "palabra": "todas",
+   "inicio": 1.502,
+   "dur": 0.28
+  },
+  {
+   "palabra": "las",
+   "inicio": 1.782,
+   "dur": 0.34
+  },
+  {
+   "palabra": "luces",
+   "inicio": 2.122,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.482,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.622,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa",
+   "inicio": 2.722,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.062,
+   "dur": 0.58
+  },
+  {
+   "palabra": "nos",
+   "inicio": 3.642,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sentamos",
+   "inicio": 3.762,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.162,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.302,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sala",
+   "inicio": 4.402,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.662,
+   "dur": 0.16
+  },
+  {
+   "palabra": "contarnos.",
+   "inicio": 4.822,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Uno,",
+   "inicio": 6.05,
+   "dur": 0.3
+  },
+  {
+   "palabra": "dos,",
+   "inicio": 6.65,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tres,",
+   "inicio": 7.09,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cuatro...",
+   "inicio": 7.53,
+   "dur": 0.84
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.37,
+   "dur": 0.08
+  },
+  {
+   "palabra": "yo,",
+   "inicio": 8.45,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cinco.",
+   "inicio": 8.83,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Estábamos",
+   "inicio": 9.805,
+   "dur": 0.52
+  },
+  {
+   "palabra": "todos.",
+   "inicio": 10.325,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Respiramos.",
+   "inicio": 11.261,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Entonces",
+   "inicio": 12.454,
+   "dur": 0.06
+  },
+  {
+   "palabra": "Sara",
+   "inicio": 12.454,
+   "dur": 0.82
+  },
+  {
+   "palabra": "se",
+   "inicio": 13.274,
+   "dur": 0.22
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 13.494,
+   "dur": 0.32
+  },
+  {
+   "palabra": "mirando",
+   "inicio": 13.814,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.154,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pared.",
+   "inicio": 14.294,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Con",
+   "inicio": 15.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "todas",
+   "inicio": 15.32,
+   "dur": 0.26
+  },
+  {
+   "palabra": "las",
+   "inicio": 15.58,
+   "dur": 0.28
+  },
+  {
+   "palabra": "luces",
+   "inicio": 15.86,
+   "dur": 0.38
+  },
+  {
+   "palabra": "prendidas,",
+   "inicio": 16.24,
+   "dur": 0.66
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.4,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.48,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pared",
+   "inicio": 17.6,
+   "dur": 0.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.96,
+   "dur": 0.16
+  },
+  {
+   "palabra": "veían",
+   "inicio": 18.12,
+   "dur": 0.38
+  },
+  {
+   "palabra": "nuestras",
+   "inicio": 18.5,
+   "dur": 0.28
+  },
+  {
+   "palabra": "sombras,",
+   "inicio": 18.78,
+   "dur": 0.68
+  },
+  {
+   "palabra": "sentadas",
+   "inicio": 19.68,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.16,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fila.",
+   "inicio": 20.32,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Las",
+   "inicio": 21.204,
+   "dur": 0.16
+  },
+  {
+   "palabra": "contamos",
+   "inicio": 21.364,
+   "dur": 0.52
+  },
+  {
+   "palabra": "dos",
+   "inicio": 21.884,
+   "dur": 0.18
+  },
+  {
+   "palabra": "veces.",
+   "inicio": 22.064,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Eran",
+   "inicio": 23.037,
+   "dur": 0.34
+  },
+  {
+   "palabra": "seis.",
+   "inicio": 23.377,
+   "dur": 0.26
+  }
+ ]
+}
