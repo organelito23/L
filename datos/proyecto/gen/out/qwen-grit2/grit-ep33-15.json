@@ -1,0 +1,259 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Joe has only one idea left. Instead of going up, he lowers himself deeper into the crevasse, into the dark, hoping to find another way out. And he does. A slope of snow leads up to the sunlight. For you, the crevasse is red.",
+ "lineas": [
+  {
+   "texto": "Joe has only one idea left.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.901
+  },
+  {
+   "texto": "Instead of going up, he lowers himself deeper into the crevasse, into the dark, hoping to find another way out.",
+   "parrafo": 0,
+   "t0": 2.351,
+   "dur": 6.536
+  },
+  {
+   "texto": "And he does.",
+   "parrafo": 0,
+   "t0": 9.337,
+   "dur": 0.776
+  },
+  {
+   "texto": "A slope of snow leads up to the sunlight.",
+   "parrafo": 0,
+   "t0": 10.563,
+   "dur": 2.546
+  },
+  {
+   "texto": "For you, the crevasse is red.",
+   "parrafo": 1,
+   "t0": 13.559,
+   "dur": 2.361
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Joe",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "has",
+   "inicio": 0.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "only",
+   "inicio": 0.48,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 0.7,
+   "dur": 0.3
+  },
+  {
+   "palabra": "idea",
+   "inicio": 1.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "left.",
+   "inicio": 1.3,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Instead",
+   "inicio": 2.351,
+   "dur": 0.36
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.711,
+   "dur": 0.2
+  },
+  {
+   "palabra": "going",
+   "inicio": 2.911,
+   "dur": 0.22
+  },
+  {
+   "palabra": "up,",
+   "inicio": 3.131,
+   "dur": 0.32
+  },
+  {
+   "palabra": "he",
+   "inicio": 3.711,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lowers",
+   "inicio": 3.831,
+   "dur": 0.34
+  },
+  {
+   "palabra": "himself",
+   "inicio": 4.171,
+   "dur": 0.26
+  },
+  {
+   "palabra": "deeper",
+   "inicio": 4.431,
+   "dur": 0.6
+  },
+  {
+   "palabra": "into",
+   "inicio": 5.031,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.331,
+   "dur": 0.16
+  },
+  {
+   "palabra": "crevasse,",
+   "inicio": 5.491,
+   "dur": 0.68
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.231,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.391,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dark,",
+   "inicio": 6.551,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hoping",
+   "inicio": 7.151,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.411,
+   "dur": 0.26
+  },
+  {
+   "palabra": "find",
+   "inicio": 7.671,
+   "dur": 0.24
+  },
+  {
+   "palabra": "another",
+   "inicio": 7.911,
+   "dur": 0.3
+  },
+  {
+   "palabra": "way",
+   "inicio": 8.211,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out.",
+   "inicio": 8.471,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 9.337,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 9.517,
+   "dur": 0.08
+  },
+  {
+   "palabra": "does.",
+   "inicio": 9.597,
+   "dur": 0.22
+  },
+  {
+   "palabra": "A",
+   "inicio": 10.563,
+   "dur": 0.14
+  },
+  {
+   "palabra": "slope",
+   "inicio": 10.703,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.003,
+   "dur": 0.24
+  },
+  {
+   "palabra": "snow",
+   "inicio": 11.243,
+   "dur": 0.32
+  },
+  {
+   "palabra": "leads",
+   "inicio": 11.563,
+   "dur": 0.34
+  },
+  {
+   "palabra": "up",
+   "inicio": 11.903,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.143,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.283,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sunlight.",
+   "inicio": 12.403,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 13.559,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 13.739,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.379,
+   "dur": 0.2
+  },
+  {
+   "palabra": "crevasse",
+   "inicio": 14.579,
+   "dur": 0.58
+  },
+  {
+   "palabra": "is",
+   "inicio": 15.159,
+   "dur": 0.12
+  },
+  {
+   "palabra": "red.",
+   "inicio": 15.279,
+   "dur": 0.34
+  }
+ ]
+}
