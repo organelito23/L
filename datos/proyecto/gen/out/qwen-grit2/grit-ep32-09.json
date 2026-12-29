@@ -1,0 +1,243 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "At the bottom, there's no sunlight at all. The cold water outside pulls the heat out through the steel walls. To save power, they turn almost everything off. The inside of the ball gets cold and wet, and it stays that way.",
+ "lineas": [
+  {
+   "texto": "At the bottom, there's no sunlight at all.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.52
+  },
+  {
+   "texto": "The cold water outside pulls the heat out through the steel walls.",
+   "parrafo": 0,
+   "t0": 2.97,
+   "dur": 3.337
+  },
+  {
+   "texto": "To save power, they turn almost everything off.",
+   "parrafo": 0,
+   "t0": 6.757,
+   "dur": 2.921
+  },
+  {
+   "texto": "The inside of the ball gets cold and wet, and it stays that way.",
+   "parrafo": 0,
+   "t0": 10.128,
+   "dur": 3.701
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "At",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bottom,",
+   "inicio": 0.32,
+   "dur": 0.28
+  },
+  {
+   "palabra": "there's",
+   "inicio": 1.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.24,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sunlight",
+   "inicio": 1.42,
+   "dur": 0.44
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.86,
+   "dur": 0.2
+  },
+  {
+   "palabra": "all.",
+   "inicio": 2.06,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.97,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cold",
+   "inicio": 3.09,
+   "dur": 0.3
+  },
+  {
+   "palabra": "water",
+   "inicio": 3.39,
+   "dur": 0.3
+  },
+  {
+   "palabra": "outside",
+   "inicio": 3.69,
+   "dur": 0.42
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 4.11,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.43,
+   "dur": 0.2
+  },
+  {
+   "palabra": "heat",
+   "inicio": 4.63,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out",
+   "inicio": 4.83,
+   "dur": 0.2
+  },
+  {
+   "palabra": "through",
+   "inicio": 5.03,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.23,
+   "dur": 0.1
+  },
+  {
+   "palabra": "steel",
+   "inicio": 5.33,
+   "dur": 0.22
+  },
+  {
+   "palabra": "walls.",
+   "inicio": 5.55,
+   "dur": 0.38
+  },
+  {
+   "palabra": "To",
+   "inicio": 6.757,
+   "dur": 0.14
+  },
+  {
+   "palabra": "save",
+   "inicio": 6.897,
+   "dur": 0.36
+  },
+  {
+   "palabra": "power,",
+   "inicio": 7.257,
+   "dur": 0.42
+  },
+  {
+   "palabra": "they",
+   "inicio": 7.837,
+   "dur": 0.1
+  },
+  {
+   "palabra": "turn",
+   "inicio": 7.937,
+   "dur": 0.28
+  },
+  {
+   "palabra": "almost",
+   "inicio": 8.217,
+   "dur": 0.34
+  },
+  {
+   "palabra": "everything",
+   "inicio": 8.557,
+   "dur": 0.54
+  },
+  {
+   "palabra": "off.",
+   "inicio": 9.097,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.128,
+   "dur": 0.14
+  },
+  {
+   "palabra": "inside",
+   "inicio": 10.268,
+   "dur": 0.38
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.648,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.848,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ball",
+   "inicio": 10.948,
+   "dur": 0.22
+  },
+  {
+   "palabra": "gets",
+   "inicio": 11.168,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cold",
+   "inicio": 11.408,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.828,
+   "dur": 0.18
+  },
+  {
+   "palabra": "wet,",
+   "inicio": 12.008,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.468,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it",
+   "inicio": 12.708,
+   "dur": 0.12
+  },
+  {
+   "palabra": "stays",
+   "inicio": 12.828,
+   "dur": 0.3
+  },
+  {
+   "palabra": "that",
+   "inicio": 13.128,
+   "dur": 0.3
+  },
+  {
+   "palabra": "way.",
+   "inicio": 13.428,
+   "dur": 0.22
+  }
+ ]
+}
