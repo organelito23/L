@@ -1,0 +1,171 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "When that much snow piles up on a steep slope, it gets heavy, and unstable. All it takes is one weak layer underneath, and the whole slope can let go.",
+ "lineas": [
+  {
+   "texto": "When that much snow piles up on a steep slope, it gets heavy, and unstable.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.621
+  },
+  {
+   "texto": "All it takes is one weak layer underneath, and the whole slope can let go.",
+   "parrafo": 0,
+   "t0": 5.071,
+   "dur": 4.4
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "When",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "that",
+   "inicio": 0.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "much",
+   "inicio": 0.42,
+   "dur": 0.2
+  },
+  {
+   "palabra": "snow",
+   "inicio": 0.62,
+   "dur": 0.3
+  },
+  {
+   "palabra": "piles",
+   "inicio": 0.92,
+   "dur": 0.44
+  },
+  {
+   "palabra": "up",
+   "inicio": 1.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 1.58,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.72,
+   "dur": 0.14
+  },
+  {
+   "palabra": "steep",
+   "inicio": 1.86,
+   "dur": 0.18
+  },
+  {
+   "palabra": "slope,",
+   "inicio": 2.04,
+   "dur": 0.4
+  },
+  {
+   "palabra": "it",
+   "inicio": 2.72,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gets",
+   "inicio": 2.82,
+   "dur": 0.22
+  },
+  {
+   "palabra": "heavy,",
+   "inicio": 3.04,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.64,
+   "dur": 0.06
+  },
+  {
+   "palabra": "unstable.",
+   "inicio": 3.7,
+   "dur": 0.44
+  },
+  {
+   "palabra": "All",
+   "inicio": 5.071,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 5.271,
+   "dur": 0.18
+  },
+  {
+   "palabra": "takes",
+   "inicio": 5.451,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.711,
+   "dur": 0.18
+  },
+  {
+   "palabra": "one",
+   "inicio": 5.891,
+   "dur": 0.28
+  },
+  {
+   "palabra": "weak",
+   "inicio": 6.171,
+   "dur": 0.28
+  },
+  {
+   "palabra": "layer",
+   "inicio": 6.451,
+   "dur": 0.3
+  },
+  {
+   "palabra": "underneath,",
+   "inicio": 6.751,
+   "dur": 0.5
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.551,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.771,
+   "dur": 0.14
+  },
+  {
+   "palabra": "whole",
+   "inicio": 7.911,
+   "dur": 0.18
+  },
+  {
+   "palabra": "slope",
+   "inicio": 8.091,
+   "dur": 0.36
+  },
+  {
+   "palabra": "can",
+   "inicio": 8.451,
+   "dur": 0.26
+  },
+  {
+   "palabra": "let",
+   "inicio": 8.711,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go.",
+   "inicio": 8.891,
+   "dur": 0.28
+  }
+ ]
+}
