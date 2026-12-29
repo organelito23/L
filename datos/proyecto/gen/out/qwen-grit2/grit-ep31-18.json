@@ -1,0 +1,157 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Every day, he looks out at the sea for a ship. He reads his Bible out loud, and he sings to himself. Months turn into years.",
+ "lineas": [
+  {
+   "texto": "Every day, he looks out at the sea for a ship.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.696
+  },
+  {
+   "texto": "He reads his Bible out loud, and he sings to himself.",
+   "parrafo": 0,
+   "t0": 3.146,
+   "dur": 3.389
+  },
+  {
+   "texto": "Months turn into years.",
+   "parrafo": 0,
+   "t0": 6.985,
+   "dur": 1.901
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Every",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "day,",
+   "inicio": 0.36,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he",
+   "inicio": 0.8,
+   "dur": 0.12
+  },
+  {
+   "palabra": "looks",
+   "inicio": 0.92,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out",
+   "inicio": 1.12,
+   "dur": 0.24
+  },
+  {
+   "palabra": "at",
+   "inicio": 1.36,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.5,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sea",
+   "inicio": 1.6,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.84,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.08,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ship.",
+   "inicio": 2.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 3.146,
+   "dur": 0.2
+  },
+  {
+   "palabra": "reads",
+   "inicio": 3.346,
+   "dur": 0.32
+  },
+  {
+   "palabra": "his",
+   "inicio": 3.666,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Bible",
+   "inicio": 3.806,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out",
+   "inicio": 4.126,
+   "dur": 0.32
+  },
+  {
+   "palabra": "loud,",
+   "inicio": 4.446,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.226,
+   "dur": 0.06
+  },
+  {
+   "palabra": "he",
+   "inicio": 5.286,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sings",
+   "inicio": 5.386,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.686,
+   "dur": 0.28
+  },
+  {
+   "palabra": "himself.",
+   "inicio": 5.966,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Months",
+   "inicio": 6.985,
+   "dur": 0.66
+  },
+  {
+   "palabra": "turn",
+   "inicio": 7.645,
+   "dur": 0.16
+  },
+  {
+   "palabra": "into",
+   "inicio": 7.805,
+   "dur": 0.26
+  },
+  {
+   "palabra": "years.",
+   "inicio": 8.065,
+   "dur": 0.44
+  }
+ ]
+}
