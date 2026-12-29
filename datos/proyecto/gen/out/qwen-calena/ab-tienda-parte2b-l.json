@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Le pregunté quién era. Y me contestó con mi propia voz: soy el que trabaja aquí mañana. Me quitó el delantal, se lo puso, y se paró detrás del mostrador. Yo quise gritar, pero no me salía la voz. Y cuando me vi en el vidrio de la puerta, ya no tenía cara. Esta noche, a las tres en punto, entra un señor a comprar una vela. Ese señor soy yo.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Le",
+   "inicio": 1.163,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pregunté",
+   "inicio": 1.303,
+   "dur": 0.46
+  },
+  {
+   "palabra": "quién",
+   "inicio": 1.763,
+   "dur": 0.16
+  },
+  {
+   "palabra": "era.",
+   "inicio": 1.923,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 2.764,
+   "dur": 0.14
+  },
+  {
+   "palabra": "me",
+   "inicio": 2.904,
+   "dur": 0.1
+  },
+  {
+   "palabra": "contestó",
+   "inicio": 3.004,
+   "dur": 0.54
+  },
+  {
+   "palabra": "con",
+   "inicio": 3.544,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 3.644,
+   "dur": 0.16
+  },
+  {
+   "palabra": "propia",
+   "inicio": 3.804,
+   "dur": 0.22
+  },
+  {
+   "palabra": "voz:",
+   "inicio": 4.024,
+   "dur": 0.4
+  },
+  {
+   "palabra": "soy",
+   "inicio": 4.964,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.344,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.544,
+   "dur": 0.12
+  },
+  {
+   "palabra": "trabaja",
+   "inicio": 5.664,
+   "dur": 0.56
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 6.224,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mañana.",
+   "inicio": 6.384,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Me",
+   "inicio": 7.358,
+   "dur": 0.18
+  },
+  {
+   "palabra": "quitó",
+   "inicio": 7.538,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.818,
+   "dur": 0.08
+  },
+  {
+   "palabra": "delantal,",
+   "inicio": 7.898,
+   "dur": 0.44
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.878,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lo",
+   "inicio": 9.038,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puso,",
+   "inicio": 9.158,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.798,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 9.978,
+   "dur": 0.14
+  },
+  {
+   "palabra": "paró",
+   "inicio": 10.118,
+   "dur": 0.24
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 10.358,
+   "dur": 0.34
+  },
+  {
+   "palabra": "del",
+   "inicio": 10.698,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mostrador.",
+   "inicio": 10.818,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Yo",
+   "inicio": 11.899,
+   "dur": 0.2
+  },
+  {
+   "palabra": "quise",
+   "inicio": 12.099,
+   "dur": 0.32
+  },
+  {
+   "palabra": "gritar,",
+   "inicio": 12.419,
+   "dur": 0.48
+  },
+  {
+   "palabra": "pero",
+   "inicio": 13.299,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.479,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me",
+   "inicio": 13.639,
+   "dur": 0.14
+  },
+  {
+   "palabra": "salía",
+   "inicio": 13.779,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.079,
+   "dur": 0.1
+  },
+  {
+   "palabra": "voz.",
+   "inicio": 14.179,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 15.126,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 15.246,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me",
+   "inicio": 15.426,
+   "dur": 0.24
+  },
+  {
+   "palabra": "vi",
+   "inicio": 15.666,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.826,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.946,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vidrio",
+   "inicio": 16.066,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.386,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.486,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puerta,",
+   "inicio": 16.606,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ya",
+   "inicio": 17.326,
+   "dur": 0.3
+  },
+  {
+   "palabra": "no",
+   "inicio": 17.626,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 17.786,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cara.",
+   "inicio": 18.026,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Esta",
+   "inicio": 18.979,
+   "dur": 0.26
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 19.239,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.899,
+   "dur": 0.24
+  },
+  {
+   "palabra": "las",
+   "inicio": 20.139,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tres",
+   "inicio": 20.279,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.479,
+   "dur": 0.16
+  },
+  {
+   "palabra": "punto,",
+   "inicio": 20.639,
+   "dur": 0.34
+  },
+  {
+   "palabra": "entra",
+   "inicio": 21.439,
+   "dur": 0.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.639,
+   "dur": 0.2
+  },
+  {
+   "palabra": "señor",
+   "inicio": 21.839,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.079,
+   "dur": 0.14
+  },
+  {
+   "palabra": "comprar",
+   "inicio": 22.219,
+   "dur": 0.28
+  },
+  {
+   "palabra": "una",
+   "inicio": 22.499,
+   "dur": 0.24
+  },
+  {
+   "palabra": "vela.",
+   "inicio": 22.739,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Ese",
+   "inicio": 23.663,
+   "dur": 0.28
+  },
+  {
+   "palabra": "señor",
+   "inicio": 23.943,
+   "dur": 0.36
+  },
+  {
+   "palabra": "soy",
+   "inicio": 24.303,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yo.",
+   "inicio": 24.563,
+   "dur": 0.2
+  }
+ ]
+}
