@@ -1,0 +1,117 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "One day goes by, then another. He keeps hanging on. In the end, he floats for eight days.",
+ "lineas": [
+  {
+   "texto": "One day goes by, then another.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.019
+  },
+  {
+   "texto": "He keeps hanging on.",
+   "parrafo": 0,
+   "t0": 2.469,
+   "dur": 1.366
+  },
+  {
+   "texto": "In the end, he floats for eight days.",
+   "parrafo": 0,
+   "t0": 4.285,
+   "dur": 2.379
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "One",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "day",
+   "inicio": 0.2,
+   "dur": 0.18
+  },
+  {
+   "palabra": "goes",
+   "inicio": 0.38,
+   "dur": 0.2
+  },
+  {
+   "palabra": "by,",
+   "inicio": 0.58,
+   "dur": 0.32
+  },
+  {
+   "palabra": "then",
+   "inicio": 1.1,
+   "dur": 0.16
+  },
+  {
+   "palabra": "another.",
+   "inicio": 1.26,
+   "dur": 0.4
+  },
+  {
+   "palabra": "He",
+   "inicio": 2.469,
+   "dur": 0.12
+  },
+  {
+   "palabra": "keeps",
+   "inicio": 2.589,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hanging",
+   "inicio": 2.829,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on.",
+   "inicio": 3.129,
+   "dur": 0.34
+  },
+  {
+   "palabra": "In",
+   "inicio": 4.285,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.465,
+   "dur": 0.14
+  },
+  {
+   "palabra": "end,",
+   "inicio": 4.605,
+   "dur": 0.24
+  },
+  {
+   "palabra": "he",
+   "inicio": 5.085,
+   "dur": 0.12
+  },
+  {
+   "palabra": "floats",
+   "inicio": 5.205,
+   "dur": 0.32
+  },
+  {
+   "palabra": "for",
+   "inicio": 5.525,
+   "dur": 0.26
+  },
+  {
+   "palabra": "eight",
+   "inicio": 5.785,
+   "dur": 0.3
+  },
+  {
+   "palabra": "days.",
+   "inicio": 6.085,
+   "dur": 0.34
+  }
+ ]
+}
