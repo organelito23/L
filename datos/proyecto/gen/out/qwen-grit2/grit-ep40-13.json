@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the salt water is red. Without fresh water, a few days at sea is all your body can take. For me? I'm a moss tardigrade. Some of my cousins live in the sea, but salt water is not my thing. Yellow. Stage four. The sun.",
+ "lineas": [
+  {
+   "texto": "For you, the salt water is red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.169
+  },
+  {
+   "texto": "Without fresh water, a few days at sea is all your body can take.",
+   "parrafo": 0,
+   "t0": 2.619,
+   "dur": 4.521
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 7.59,
+   "dur": 0.708
+  },
+  {
+   "texto": "I'm a moss tardigrade.",
+   "parrafo": 0,
+   "t0": 8.798,
+   "dur": 1.395
+  },
+  {
+   "texto": "Some of my cousins live in the sea, but salt water is not my thing.",
+   "parrafo": 0,
+   "t0": 10.643,
+   "dur": 4.082
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 15.175,
+   "dur": 0.788
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 16.412,
+   "dur": 0.876
+  },
+  {
+   "texto": "The sun.",
+   "parrafo": 1,
+   "t0": 17.738,
+   "dur": 0.9
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.22,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.74,
+   "dur": 0.1
+  },
+  {
+   "palabra": "salt",
+   "inicio": 0.84,
+   "dur": 0.28
+  },
+  {
+   "palabra": "water",
+   "inicio": 1.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.42,
+   "dur": 0.24
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.66,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Without",
+   "inicio": 2.619,
+   "dur": 0.28
+  },
+  {
+   "palabra": "fresh",
+   "inicio": 2.899,
+   "dur": 0.38
+  },
+  {
+   "palabra": "water,",
+   "inicio": 3.279,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.139,
+   "dur": 0.14
+  },
+  {
+   "palabra": "few",
+   "inicio": 4.279,
+   "dur": 0.28
+  },
+  {
+   "palabra": "days",
+   "inicio": 4.559,
+   "dur": 0.26
+  },
+  {
+   "palabra": "at",
+   "inicio": 4.819,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sea",
+   "inicio": 5.039,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.319,
+   "dur": 0.32
+  },
+  {
+   "palabra": "all",
+   "inicio": 5.639,
+   "dur": 0.34
+  },
+  {
+   "palabra": "your",
+   "inicio": 5.979,
+   "dur": 0.16
+  },
+  {
+   "palabra": "body",
+   "inicio": 6.139,
+   "dur": 0.3
+  },
+  {
+   "palabra": "can",
+   "inicio": 6.439,
+   "dur": 0.24
+  },
+  {
+   "palabra": "take.",
+   "inicio": 6.679,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.59,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 7.77,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 8.798,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.038,
+   "dur": 0.08
+  },
+  {
+   "palabra": "moss",
+   "inicio": 9.118,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 9.378,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Some",
+   "inicio": 10.643,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.883,
+   "dur": 0.12
+  },
+  {
+   "palabra": "my",
+   "inicio": 11.003,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cousins",
+   "inicio": 11.163,
+   "dur": 0.22
+  },
+  {
+   "palabra": "live",
+   "inicio": 11.383,
+   "dur": 0.32
+  },
+  {
+   "palabra": "in",
+   "inicio": 11.703,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.843,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sea,",
+   "inicio": 11.943,
+   "dur": 0.28
+  },
+  {
+   "palabra": "but",
+   "inicio": 12.563,
+   "dur": 0.16
+  },
+  {
+   "palabra": "salt",
+   "inicio": 12.723,
+   "dur": 0.34
+  },
+  {
+   "palabra": "water",
+   "inicio": 13.063,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 13.443,
+   "dur": 0.3
+  },
+  {
+   "palabra": "not",
+   "inicio": 13.743,
+   "dur": 0.22
+  },
+  {
+   "palabra": "my",
+   "inicio": 13.963,
+   "dur": 0.24
+  },
+  {
+   "palabra": "thing.",
+   "inicio": 14.203,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 15.175,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 16.412,
+   "dur": 0.3
+  },
+  {
+   "palabra": "four.",
+   "inicio": 16.712,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 17.738,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sun.",
+   "inicio": 17.878,
+   "dur": 0.4
+  }
+ ]
+}
