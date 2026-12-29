@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Abrí la puerta. Afuera no había nadie, solo el pasillo vacío. Me quedé ahí, con la puerta abierta, y miré el celular. La cámara me mostraba a mí, en la puerta, de frente. Y detrás de mí, adentro de mi sala, estaba la persona. Me llegó otra notificación: persona detectada. Dos personas.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Abrí",
+   "inicio": 1.281,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.601,
+   "dur": 0.08
+  },
+  {
+   "palabra": "puerta.",
+   "inicio": 1.681,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Afuera",
+   "inicio": 2.59,
+   "dur": 0.38
+  },
+  {
+   "palabra": "no",
+   "inicio": 2.97,
+   "dur": 0.16
+  },
+  {
+   "palabra": "había",
+   "inicio": 3.13,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nadie,",
+   "inicio": 3.35,
+   "dur": 0.38
+  },
+  {
+   "palabra": "solo",
+   "inicio": 4.09,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.43,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pasillo",
+   "inicio": 4.63,
+   "dur": 0.4
+  },
+  {
+   "palabra": "vacío.",
+   "inicio": 5.03,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Me",
+   "inicio": 10.165,
+   "dur": 0.06
+  },
+  {
+   "palabra": "quedé",
+   "inicio": 10.166,
+   "dur": 0.06
+  },
+  {
+   "palabra": "ahí,",
+   "inicio": 10.173,
+   "dur": 0.06
+  },
+  {
+   "palabra": "con",
+   "inicio": 10.18,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.186,
+   "dur": 0.06
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 10.193,
+   "dur": 0.06
+  },
+  {
+   "palabra": "abierta,",
+   "inicio": 10.2,
+   "dur": 0.06
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.207,
+   "dur": 0.06
+  },
+  {
+   "palabra": "miré",
+   "inicio": 10.214,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.22,
+   "dur": 0.06
+  },
+  {
+   "palabra": "celular.",
+   "inicio": 10.227,
+   "dur": 0.06
+  },
+  {
+   "palabra": "La",
+   "inicio": 10.69,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cámara",
+   "inicio": 10.83,
+   "dur": 0.32
+  },
+  {
+   "palabra": "me",
+   "inicio": 11.15,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mostraba",
+   "inicio": 11.35,
+   "dur": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.83,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mí,",
+   "inicio": 11.95,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.43,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.63,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta,",
+   "inicio": 12.73,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.51,
+   "dur": 0.08
+  },
+  {
+   "palabra": "frente.",
+   "inicio": 13.59,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.56,
+   "dur": 0.16
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 14.736,
+   "dur": 0.144
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.04,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mí,",
+   "inicio": 15.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "adentro",
+   "inicio": 15.82,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.24,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 16.34,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sala,",
+   "inicio": 16.44,
+   "dur": 0.28
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 17.06,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.28,
+   "dur": 0.16
+  },
+  {
+   "palabra": "persona.",
+   "inicio": 17.44,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Me",
+   "inicio": 18.498,
+   "dur": 0.16
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 18.658,
+   "dur": 0.22
+  },
+  {
+   "palabra": "otra",
+   "inicio": 18.878,
+   "dur": 0.44
+  },
+  {
+   "palabra": "notificación:",
+   "inicio": 19.318,
+   "dur": 0.7
+  },
+  {
+   "palabra": "persona",
+   "inicio": 20.578,
+   "dur": 0.36
+  },
+  {
+   "palabra": "detectada.",
+   "inicio": 20.938,
+   "dur": 0.64
+  },
+  {
+   "palabra": "Dos",
+   "inicio": 22.196,
+   "dur": 0.24
+  },
+  {
+   "palabra": "personas.",
+   "inicio": 22.436,
+   "dur": 0.36
+  }
+ ]
+}
