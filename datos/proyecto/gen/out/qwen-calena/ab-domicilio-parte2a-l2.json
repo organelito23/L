@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Abrí la caja. Adentro había un juego de llaves: la de mi puerta, la de mi cuarto, la de mi carro. Todas copiadas. Y otra nota que decía: ya no las necesitamos. Ahí me di cuenta de que la puerta de la casa estaba abierta. Y yo la había dejado con llave.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Abrí",
+   "inicio": 1.281,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.621,
+   "dur": 0.08
+  },
+  {
+   "palabra": "caja.",
+   "inicio": 1.701,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Adentro",
+   "inicio": 2.575,
+   "dur": 0.42
+  },
+  {
+   "palabra": "había",
+   "inicio": 2.995,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.175,
+   "dur": 0.14
+  },
+  {
+   "palabra": "juego",
+   "inicio": 3.315,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.495,
+   "dur": 0.18
+  },
+  {
+   "palabra": "llaves:",
+   "inicio": 3.675,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.535,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.755,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mi",
+   "inicio": 4.875,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta,",
+   "inicio": 4.975,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.955,
+   "dur": 0.06
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.015,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mi",
+   "inicio": 6.155,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuarto,",
+   "inicio": 6.275,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.295,
+   "dur": 0.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.375,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mi",
+   "inicio": 7.495,
+   "dur": 0.12
+  },
+  {
+   "palabra": "carro.",
+   "inicio": 7.615,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Todas",
+   "inicio": 8.526,
+   "dur": 0.28
+  },
+  {
+   "palabra": "copiadas.",
+   "inicio": 8.806,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Y",
+   "inicio": 9.94,
+   "dur": 0.28
+  },
+  {
+   "palabra": "otra",
+   "inicio": 10.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nota",
+   "inicio": 10.44,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.7,
+   "dur": 0.22
+  },
+  {
+   "palabra": "decía:",
+   "inicio": 10.92,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ya",
+   "inicio": 11.78,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 11.94,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 12.08,
+   "dur": 0.16
+  },
+  {
+   "palabra": "necesitamos.",
+   "inicio": 12.24,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Ahí",
+   "inicio": 13.657,
+   "dur": 0.06
+  },
+  {
+   "palabra": "me",
+   "inicio": 13.701,
+   "dur": 0.06
+  },
+  {
+   "palabra": "di",
+   "inicio": 13.745,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cuenta",
+   "inicio": 13.789,
+   "dur": 0.06
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.872,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.872,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.872,
+   "dur": 0.06
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 13.872,
+   "dur": 0.06
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.872,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.872,
+   "dur": 0.06
+  },
+  {
+   "palabra": "casa",
+   "inicio": 13.951,
+   "dur": 0.709
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 14.739,
+   "dur": 0.709
+  },
+  {
+   "palabra": "abierta.",
+   "inicio": 15.527,
+   "dur": 0.709
+  },
+  {
+   "palabra": "Y",
+   "inicio": 17.474,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yo",
+   "inicio": 17.634,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.814,
+   "dur": 0.12
+  },
+  {
+   "palabra": "había",
+   "inicio": 17.934,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dejado",
+   "inicio": 18.134,
+   "dur": 0.4
+  },
+  {
+   "palabra": "con",
+   "inicio": 18.534,
+   "dur": 0.16
+  },
+  {
+   "palabra": "llave.",
+   "inicio": 18.694,
+   "dur": 0.3
+  }
+ ]
+}
