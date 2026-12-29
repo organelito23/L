@@ -1,0 +1,234 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "They're dropped off on the island in September. The plan is simple: a ship will come back the next summer with more supplies. But that summer, the sea ice is too thick. The ship can't get through. Nobody comes.",
+ "lineas": [
+  {
+   "texto": "They're dropped off on the island in September.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.127
+  },
+  {
+   "texto": "The plan is simple: a ship will come back the next summer with more supplies.",
+   "parrafo": 0,
+   "t0": 2.577,
+   "dur": 4.236
+  },
+  {
+   "texto": "But that summer, the sea ice is too thick.",
+   "parrafo": 0,
+   "t0": 7.263,
+   "dur": 3.13
+  },
+  {
+   "texto": "The ship can't get through.",
+   "parrafo": 0,
+   "t0": 10.843,
+   "dur": 1.366
+  },
+  {
+   "texto": "Nobody comes.",
+   "parrafo": 0,
+   "t0": 12.658,
+   "dur": 1.206
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "They're",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dropped",
+   "inicio": 0.2,
+   "dur": 0.2
+  },
+  {
+   "palabra": "off",
+   "inicio": 0.4,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 0.62,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.82,
+   "dur": 0.1
+  },
+  {
+   "palabra": "island",
+   "inicio": 0.92,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "September.",
+   "inicio": 1.44,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.577,
+   "dur": 0.14
+  },
+  {
+   "palabra": "plan",
+   "inicio": 2.717,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.077,
+   "dur": 0.2
+  },
+  {
+   "palabra": "simple:",
+   "inicio": 3.277,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.957,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 4.057,
+   "dur": 0.2
+  },
+  {
+   "palabra": "will",
+   "inicio": 4.257,
+   "dur": 0.2
+  },
+  {
+   "palabra": "come",
+   "inicio": 4.457,
+   "dur": 0.2
+  },
+  {
+   "palabra": "back",
+   "inicio": 4.657,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.857,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 5.037,
+   "dur": 0.16
+  },
+  {
+   "palabra": "summer",
+   "inicio": 5.197,
+   "dur": 0.3
+  },
+  {
+   "palabra": "with",
+   "inicio": 5.497,
+   "dur": 0.24
+  },
+  {
+   "palabra": "more",
+   "inicio": 5.737,
+   "dur": 0.26
+  },
+  {
+   "palabra": "supplies.",
+   "inicio": 5.997,
+   "dur": 0.32
+  },
+  {
+   "palabra": "But",
+   "inicio": 7.263,
+   "dur": 0.06
+  },
+  {
+   "palabra": "that",
+   "inicio": 7.263,
+   "dur": 0.06
+  },
+  {
+   "palabra": "summer,",
+   "inicio": 7.263,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.263,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sea",
+   "inicio": 7.563,
+   "dur": 1.46
+  },
+  {
+   "palabra": "ice",
+   "inicio": 9.023,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.243,
+   "dur": 0.28
+  },
+  {
+   "palabra": "too",
+   "inicio": 9.523,
+   "dur": 0.28
+  },
+  {
+   "palabra": "thick.",
+   "inicio": 9.803,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.843,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 10.943,
+   "dur": 0.24
+  },
+  {
+   "palabra": "can't",
+   "inicio": 11.183,
+   "dur": 0.38
+  },
+  {
+   "palabra": "get",
+   "inicio": 11.563,
+   "dur": 0.12
+  },
+  {
+   "palabra": "through.",
+   "inicio": 11.683,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 12.658,
+   "dur": 0.38
+  },
+  {
+   "palabra": "comes.",
+   "inicio": 13.038,
+   "dur": 0.4
+  }
+ ]
+}
