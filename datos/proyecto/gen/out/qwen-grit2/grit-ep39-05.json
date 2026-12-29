@@ -1,0 +1,178 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "His job is to pour gunpowder into a hole, and pack it down with a long iron bar. It's about four thirty in the afternoon. Stage one. The blast.",
+ "lineas": [
+  {
+   "texto": "His job is to pour gunpowder into a hole, and pack it down with a long iron bar.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.708
+  },
+  {
+   "texto": "It's about four thirty in the afternoon.",
+   "parrafo": 0,
+   "t0": 5.158,
+   "dur": 2.222
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 7.83,
+   "dur": 0.848
+  },
+  {
+   "texto": "The blast.",
+   "parrafo": 1,
+   "t0": 9.129,
+   "dur": 0.853
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "His",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "job",
+   "inicio": 0.18,
+   "dur": 0.28
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.46,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.64,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pour",
+   "inicio": 0.76,
+   "dur": 0.2
+  },
+  {
+   "palabra": "gunpowder",
+   "inicio": 0.96,
+   "dur": 0.62
+  },
+  {
+   "palabra": "into",
+   "inicio": 1.58,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.84,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hole,",
+   "inicio": 2.06,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.52,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pack",
+   "inicio": 2.56,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it",
+   "inicio": 2.84,
+   "dur": 0.14
+  },
+  {
+   "palabra": "down",
+   "inicio": 2.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "with",
+   "inicio": 3.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "long",
+   "inicio": 3.5,
+   "dur": 0.3
+  },
+  {
+   "palabra": "iron",
+   "inicio": 3.8,
+   "dur": 0.38
+  },
+  {
+   "palabra": "bar.",
+   "inicio": 4.18,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It's",
+   "inicio": 5.158,
+   "dur": 0.24
+  },
+  {
+   "palabra": "about",
+   "inicio": 5.398,
+   "dur": 0.16
+  },
+  {
+   "palabra": "four",
+   "inicio": 5.558,
+   "dur": 0.3
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 5.858,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.198,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.418,
+   "dur": 0.12
+  },
+  {
+   "palabra": "afternoon.",
+   "inicio": 6.538,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 7.83,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 8.13,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.129,
+   "dur": 0.14
+  },
+  {
+   "palabra": "blast.",
+   "inicio": 9.269,
+   "dur": 0.34
+  }
+ ]
+}
