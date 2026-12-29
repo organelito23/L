@@ -1,0 +1,339 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Those tanks made their air, their water and their electricity. Within a couple of hours, the main ship is dying. For you, the explosion is yellow. It didn't hit the crew directly. But it took away almost everything that keeps you alive. For me? A bang? I don't even have ears. Green. Stage two.",
+ "lineas": [
+  {
+   "texto": "Those tanks made their air, their water and their electricity.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.496
+  },
+  {
+   "texto": "Within a couple of hours, the main ship is dying.",
+   "parrafo": 0,
+   "t0": 3.946,
+   "dur": 3.203
+  },
+  {
+   "texto": "For you, the explosion is yellow.",
+   "parrafo": 1,
+   "t0": 7.599,
+   "dur": 2.068
+  },
+  {
+   "texto": "It didn't hit the crew directly.",
+   "parrafo": 1,
+   "t0": 10.116,
+   "dur": 1.72
+  },
+  {
+   "texto": "But it took away almost everything that keeps you alive.",
+   "parrafo": 1,
+   "t0": 12.286,
+   "dur": 3.016
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 1,
+   "t0": 15.752,
+   "dur": 0.562
+  },
+  {
+   "texto": "A bang?",
+   "parrafo": 1,
+   "t0": 16.814,
+   "dur": 0.861
+  },
+  {
+   "texto": "I don't even have ears.",
+   "parrafo": 1,
+   "t0": 18.174,
+   "dur": 1.307
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 1,
+   "t0": 19.932,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 2,
+   "t0": 21.111,
+   "dur": 0.795
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Those",
+   "inicio": 0.032,
+   "dur": 0.286
+  },
+  {
+   "palabra": "tanks",
+   "inicio": 0.35,
+   "dur": 0.286
+  },
+  {
+   "palabra": "made",
+   "inicio": 0.667,
+   "dur": 0.286
+  },
+  {
+   "palabra": "their",
+   "inicio": 0.985,
+   "dur": 0.286
+  },
+  {
+   "palabra": "air,",
+   "inicio": 1.303,
+   "dur": 0.286
+  },
+  {
+   "palabra": "their",
+   "inicio": 1.621,
+   "dur": 0.286
+  },
+  {
+   "palabra": "water",
+   "inicio": 1.939,
+   "dur": 0.286
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.257,
+   "dur": 0.286
+  },
+  {
+   "palabra": "their",
+   "inicio": 2.574,
+   "dur": 0.286
+  },
+  {
+   "palabra": "electricity.",
+   "inicio": 2.892,
+   "dur": 0.286
+  },
+  {
+   "palabra": "Within",
+   "inicio": 3.946,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.206,
+   "dur": 0.18
+  },
+  {
+   "palabra": "couple",
+   "inicio": 4.386,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 4.566,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hours,",
+   "inicio": 4.746,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.286,
+   "dur": 0.08
+  },
+  {
+   "palabra": "main",
+   "inicio": 5.366,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ship",
+   "inicio": 5.646,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 5.986,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dying.",
+   "inicio": 6.246,
+   "dur": 0.42
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.599,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 7.779,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.199,
+   "dur": 0.1
+  },
+  {
+   "palabra": "explosion",
+   "inicio": 8.299,
+   "dur": 0.46
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.759,
+   "dur": 0.3
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 9.059,
+   "dur": 0.28
+  },
+  {
+   "palabra": "It",
+   "inicio": 10.116,
+   "dur": 0.16
+  },
+  {
+   "palabra": "didn't",
+   "inicio": 10.276,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hit",
+   "inicio": 10.656,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.756,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crew",
+   "inicio": 10.896,
+   "dur": 0.22
+  },
+  {
+   "palabra": "directly.",
+   "inicio": 11.116,
+   "dur": 0.28
+  },
+  {
+   "palabra": "But",
+   "inicio": 12.286,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 12.446,
+   "dur": 0.14
+  },
+  {
+   "palabra": "took",
+   "inicio": 12.586,
+   "dur": 0.16
+  },
+  {
+   "palabra": "away",
+   "inicio": 12.746,
+   "dur": 0.28
+  },
+  {
+   "palabra": "almost",
+   "inicio": 13.026,
+   "dur": 0.3
+  },
+  {
+   "palabra": "everything",
+   "inicio": 13.326,
+   "dur": 0.56
+  },
+  {
+   "palabra": "that",
+   "inicio": 13.886,
+   "dur": 0.26
+  },
+  {
+   "palabra": "keeps",
+   "inicio": 14.146,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you",
+   "inicio": 14.406,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 14.586,
+   "dur": 0.36
+  },
+  {
+   "palabra": "For",
+   "inicio": 15.752,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 15.912,
+   "dur": 0.16
+  },
+  {
+   "palabra": "A",
+   "inicio": 16.814,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bang?",
+   "inicio": 16.954,
+   "dur": 0.38
+  },
+  {
+   "palabra": "I",
+   "inicio": 18.174,
+   "dur": 0.16
+  },
+  {
+   "palabra": "don't",
+   "inicio": 18.334,
+   "dur": 0.26
+  },
+  {
+   "palabra": "even",
+   "inicio": 18.594,
+   "dur": 0.08
+  },
+  {
+   "palabra": "have",
+   "inicio": 18.674,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ears.",
+   "inicio": 18.894,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 19.932,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 21.111,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 21.431,
+   "dur": 0.3
+  }
+ ]
+}
