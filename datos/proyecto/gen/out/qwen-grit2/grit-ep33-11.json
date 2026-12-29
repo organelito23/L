@@ -1,0 +1,235 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "If he keeps holding, they both fall. So Simon takes out his knife, and cuts the rope. Joe falls into the dark. For you, the rope is yellow. A fall like that should kill you. Joe got lucky.",
+ "lineas": [
+  {
+   "texto": "If he keeps holding, they both fall.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.091
+  },
+  {
+   "texto": "So Simon takes out his knife, and cuts the rope.",
+   "parrafo": 0,
+   "t0": 2.541,
+   "dur": 2.615
+  },
+  {
+   "texto": "Joe falls into the dark.",
+   "parrafo": 0,
+   "t0": 5.605,
+   "dur": 1.581
+  },
+  {
+   "texto": "For you, the rope is yellow.",
+   "parrafo": 1,
+   "t0": 7.636,
+   "dur": 1.791
+  },
+  {
+   "texto": "A fall like that should kill you.",
+   "parrafo": 1,
+   "t0": 9.877,
+   "dur": 2.215
+  },
+  {
+   "texto": "Joe got lucky.",
+   "parrafo": 1,
+   "t0": 12.542,
+   "dur": 1.218
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "If",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 0.18,
+   "dur": 0.1
+  },
+  {
+   "palabra": "keeps",
+   "inicio": 0.28,
+   "dur": 0.22
+  },
+  {
+   "palabra": "holding,",
+   "inicio": 0.5,
+   "dur": 0.36
+  },
+  {
+   "palabra": "they",
+   "inicio": 1.16,
+   "dur": 0.14
+  },
+  {
+   "palabra": "both",
+   "inicio": 1.3,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 1.5,
+   "dur": 0.36
+  },
+  {
+   "palabra": "So",
+   "inicio": 2.541,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Simon",
+   "inicio": 2.761,
+   "dur": 0.32
+  },
+  {
+   "palabra": "takes",
+   "inicio": 3.081,
+   "dur": 0.34
+  },
+  {
+   "palabra": "out",
+   "inicio": 3.421,
+   "dur": 0.22
+  },
+  {
+   "palabra": "his",
+   "inicio": 3.641,
+   "dur": 0.14
+  },
+  {
+   "palabra": "knife,",
+   "inicio": 3.781,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.241,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cuts",
+   "inicio": 4.281,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.581,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rope.",
+   "inicio": 4.781,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Joe",
+   "inicio": 5.605,
+   "dur": 0.28
+  },
+  {
+   "palabra": "falls",
+   "inicio": 5.885,
+   "dur": 0.3
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.185,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.485,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dark.",
+   "inicio": 6.625,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.636,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 7.816,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.236,
+   "dur": 0.1
+  },
+  {
+   "palabra": "rope",
+   "inicio": 8.336,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.536,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 8.736,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 9.877,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fall",
+   "inicio": 10.017,
+   "dur": 0.32
+  },
+  {
+   "palabra": "like",
+   "inicio": 10.337,
+   "dur": 0.3
+  },
+  {
+   "palabra": "that",
+   "inicio": 10.637,
+   "dur": 0.22
+  },
+  {
+   "palabra": "should",
+   "inicio": 10.857,
+   "dur": 0.24
+  },
+  {
+   "palabra": "kill",
+   "inicio": 11.097,
+   "dur": 0.38
+  },
+  {
+   "palabra": "you.",
+   "inicio": 11.477,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Joe",
+   "inicio": 12.542,
+   "dur": 0.28
+  },
+  {
+   "palabra": "got",
+   "inicio": 12.822,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lucky.",
+   "inicio": 13.082,
+   "dur": 0.32
+  }
+ ]
+}
