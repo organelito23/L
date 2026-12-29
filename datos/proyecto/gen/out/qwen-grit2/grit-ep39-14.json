@@ -1,0 +1,136 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A few days later, the wound gets infected, and his brain starts to swell. Phineas slips into a coma for about a week.",
+ "lineas": [
+  {
+   "texto": "A few days later, the wound gets infected, and his brain starts to swell.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.104
+  },
+  {
+   "texto": "Phineas slips into a coma for about a week.",
+   "parrafo": 0,
+   "t0": 4.554,
+   "dur": 2.393
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "few",
+   "inicio": 0.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "days",
+   "inicio": 0.32,
+   "dur": 0.2
+  },
+  {
+   "palabra": "later,",
+   "inicio": 0.52,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.04,
+   "dur": 0.08
+  },
+  {
+   "palabra": "wound",
+   "inicio": 1.12,
+   "dur": 0.26
+  },
+  {
+   "palabra": "gets",
+   "inicio": 1.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "infected,",
+   "inicio": 1.66,
+   "dur": 0.5
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.42,
+   "dur": 0.06
+  },
+  {
+   "palabra": "his",
+   "inicio": 2.44,
+   "dur": 0.12
+  },
+  {
+   "palabra": "brain",
+   "inicio": 2.56,
+   "dur": 0.32
+  },
+  {
+   "palabra": "starts",
+   "inicio": 2.88,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.24,
+   "dur": 0.26
+  },
+  {
+   "palabra": "swell.",
+   "inicio": 3.5,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Phineas",
+   "inicio": 4.554,
+   "dur": 0.48
+  },
+  {
+   "palabra": "slips",
+   "inicio": 5.034,
+   "dur": 0.2
+  },
+  {
+   "palabra": "into",
+   "inicio": 5.234,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.494,
+   "dur": 0.14
+  },
+  {
+   "palabra": "coma",
+   "inicio": 5.634,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 5.894,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 6.114,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.294,
+   "dur": 0.16
+  },
+  {
+   "palabra": "week.",
+   "inicio": 6.454,
+   "dur": 0.2
+  }
+ ]
+}
