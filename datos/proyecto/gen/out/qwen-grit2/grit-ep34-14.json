@@ -1,0 +1,232 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "She builds a lookout on top of a tent, so she can see bears coming from far away. She traps foxes, hunts birds, and collects their eggs. She even makes a small boat out of wood and skin to hunt seals.",
+ "lineas": [
+  {
+   "texto": "She builds a lookout on top of a tent, so she can see bears coming from far away.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.817
+  },
+  {
+   "texto": "She traps foxes, hunts birds, and collects their eggs.",
+   "parrafo": 0,
+   "t0": 5.267,
+   "dur": 3.597
+  },
+  {
+   "texto": "She even makes a small boat out of wood and skin to hunt seals.",
+   "parrafo": 0,
+   "t0": 9.314,
+   "dur": 3.702
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "She",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "builds",
+   "inicio": 0.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.42,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lookout",
+   "inicio": 0.58,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 0.82,
+   "dur": 0.36
+  },
+  {
+   "palabra": "top",
+   "inicio": 1.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.4,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.58,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tent,",
+   "inicio": 1.68,
+   "dur": 0.24
+  },
+  {
+   "palabra": "so",
+   "inicio": 2.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "she",
+   "inicio": 2.3,
+   "dur": 0.16
+  },
+  {
+   "palabra": "can",
+   "inicio": 2.46,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 2.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bears",
+   "inicio": 2.82,
+   "dur": 0.34
+  },
+  {
+   "palabra": "coming",
+   "inicio": 3.16,
+   "dur": 0.38
+  },
+  {
+   "palabra": "from",
+   "inicio": 3.54,
+   "dur": 0.3
+  },
+  {
+   "palabra": "far",
+   "inicio": 3.84,
+   "dur": 0.34
+  },
+  {
+   "palabra": "away.",
+   "inicio": 4.18,
+   "dur": 0.28
+  },
+  {
+   "palabra": "She",
+   "inicio": 5.267,
+   "dur": 0.2
+  },
+  {
+   "palabra": "traps",
+   "inicio": 5.467,
+   "dur": 0.34
+  },
+  {
+   "palabra": "foxes,",
+   "inicio": 5.807,
+   "dur": 0.8
+  },
+  {
+   "palabra": "hunts",
+   "inicio": 6.847,
+   "dur": 0.28
+  },
+  {
+   "palabra": "birds,",
+   "inicio": 7.127,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.627,
+   "dur": 0.06
+  },
+  {
+   "palabra": "collects",
+   "inicio": 7.687,
+   "dur": 0.36
+  },
+  {
+   "palabra": "their",
+   "inicio": 8.047,
+   "dur": 0.24
+  },
+  {
+   "palabra": "eggs.",
+   "inicio": 8.287,
+   "dur": 0.34
+  },
+  {
+   "palabra": "She",
+   "inicio": 9.314,
+   "dur": 0.24
+  },
+  {
+   "palabra": "even",
+   "inicio": 9.554,
+   "dur": 0.34
+  },
+  {
+   "palabra": "makes",
+   "inicio": 9.894,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.134,
+   "dur": 0.18
+  },
+  {
+   "palabra": "small",
+   "inicio": 10.314,
+   "dur": 0.24
+  },
+  {
+   "palabra": "boat",
+   "inicio": 10.554,
+   "dur": 0.32
+  },
+  {
+   "palabra": "out",
+   "inicio": 10.874,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 11.074,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wood",
+   "inicio": 11.214,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.434,
+   "dur": 0.12
+  },
+  {
+   "palabra": "skin",
+   "inicio": 11.554,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.874,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hunt",
+   "inicio": 12.094,
+   "dur": 0.16
+  },
+  {
+   "palabra": "seals.",
+   "inicio": 12.254,
+   "dur": 0.36
+  }
+ ]
+}
