@@ -1,0 +1,271 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "June, twenty eighteen. Northern Thailand. Twelve boys from a soccer team and their coach go into a cave after practice. While they're inside, it starts to rain. Hard. The water rushes into the cave behind them. And it cuts off the only way out.",
+ "lineas": [
+  {
+   "texto": "June, twenty eighteen.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.569
+  },
+  {
+   "texto": "Northern Thailand.",
+   "parrafo": 0,
+   "t0": 2.019,
+   "dur": 1.471
+  },
+  {
+   "texto": "Twelve boys from a soccer team and their coach go into a cave after practice.",
+   "parrafo": 0,
+   "t0": 3.939,
+   "dur": 4.14
+  },
+  {
+   "texto": "While they're inside, it starts to rain.",
+   "parrafo": 0,
+   "t0": 8.529,
+   "dur": 2.255
+  },
+  {
+   "texto": "Hard.",
+   "parrafo": 0,
+   "t0": 11.234,
+   "dur": 0.58
+  },
+  {
+   "texto": "The water rushes into the cave behind them.",
+   "parrafo": 0,
+   "t0": 12.264,
+   "dur": 2.522
+  },
+  {
+   "texto": "And it cuts off the only way out.",
+   "parrafo": 0,
+   "t0": 15.237,
+   "dur": 1.949
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "June,",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 0.6,
+   "dur": 0.18
+  },
+  {
+   "palabra": "eighteen.",
+   "inicio": 0.78,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Northern",
+   "inicio": 2.019,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Thailand.",
+   "inicio": 2.399,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Twelve",
+   "inicio": 3.939,
+   "dur": 0.24
+  },
+  {
+   "palabra": "boys",
+   "inicio": 4.179,
+   "dur": 0.4
+  },
+  {
+   "palabra": "from",
+   "inicio": 4.579,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.799,
+   "dur": 0.1
+  },
+  {
+   "palabra": "soccer",
+   "inicio": 4.899,
+   "dur": 0.3
+  },
+  {
+   "palabra": "team",
+   "inicio": 5.199,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.519,
+   "dur": 0.22
+  },
+  {
+   "palabra": "their",
+   "inicio": 5.739,
+   "dur": 0.1
+  },
+  {
+   "palabra": "coach",
+   "inicio": 5.839,
+   "dur": 0.28
+  },
+  {
+   "palabra": "go",
+   "inicio": 6.119,
+   "dur": 0.24
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.359,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.539,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cave",
+   "inicio": 6.699,
+   "dur": 0.28
+  },
+  {
+   "palabra": "after",
+   "inicio": 6.979,
+   "dur": 0.3
+  },
+  {
+   "palabra": "practice.",
+   "inicio": 7.279,
+   "dur": 0.4
+  },
+  {
+   "palabra": "While",
+   "inicio": 8.529,
+   "dur": 0.22
+  },
+  {
+   "palabra": "they're",
+   "inicio": 8.749,
+   "dur": 0.26
+  },
+  {
+   "palabra": "inside,",
+   "inicio": 9.009,
+   "dur": 0.42
+  },
+  {
+   "palabra": "it",
+   "inicio": 9.629,
+   "dur": 0.06
+  },
+  {
+   "palabra": "starts",
+   "inicio": 9.649,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.889,
+   "dur": 0.3
+  },
+  {
+   "palabra": "rain.",
+   "inicio": 10.189,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Hard.",
+   "inicio": 11.234,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.264,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water",
+   "inicio": 12.404,
+   "dur": 0.34
+  },
+  {
+   "palabra": "rushes",
+   "inicio": 12.744,
+   "dur": 0.62
+  },
+  {
+   "palabra": "into",
+   "inicio": 13.364,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.524,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cave",
+   "inicio": 13.664,
+   "dur": 0.26
+  },
+  {
+   "palabra": "behind",
+   "inicio": 13.924,
+   "dur": 0.34
+  },
+  {
+   "palabra": "them.",
+   "inicio": 14.264,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 15.237,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 15.437,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuts",
+   "inicio": 15.537,
+   "dur": 0.24
+  },
+  {
+   "palabra": "off",
+   "inicio": 15.777,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.017,
+   "dur": 0.2
+  },
+  {
+   "palabra": "only",
+   "inicio": 16.217,
+   "dur": 0.32
+  },
+  {
+   "palabra": "way",
+   "inicio": 16.537,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out.",
+   "inicio": 16.777,
+   "dur": 0.22
+  }
+ ]
+}
