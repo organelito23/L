@@ -1,0 +1,212 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Joe is out, but base camp is many kilometers away, across a glacier full of cracks and a long field of rocks. He can't stand. So he crawls, and hops, and drags his broken leg behind him.",
+ "lineas": [
+  {
+   "texto": "Joe is out, but base camp is many kilometers away, across a glacier full of cracks and a long field of rocks.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 7.502
+  },
+  {
+   "texto": "He can't stand.",
+   "parrafo": 0,
+   "t0": 7.952,
+   "dur": 1.263
+  },
+  {
+   "texto": "So he crawls, and hops, and drags his broken leg behind him.",
+   "parrafo": 0,
+   "t0": 9.665,
+   "dur": 3.901
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Joe",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "out,",
+   "inicio": 0.56,
+   "dur": 0.28
+  },
+  {
+   "palabra": "but",
+   "inicio": 1.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "base",
+   "inicio": 1.3,
+   "dur": 0.32
+  },
+  {
+   "palabra": "camp",
+   "inicio": 1.62,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.94,
+   "dur": 0.28
+  },
+  {
+   "palabra": "many",
+   "inicio": 2.22,
+   "dur": 0.38
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 2.6,
+   "dur": 0.5
+  },
+  {
+   "palabra": "away,",
+   "inicio": 3.1,
+   "dur": 0.5
+  },
+  {
+   "palabra": "across",
+   "inicio": 3.96,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "glacier",
+   "inicio": 4.44,
+   "dur": 0.36
+  },
+  {
+   "palabra": "full",
+   "inicio": 4.8,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.12,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cracks",
+   "inicio": 5.24,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.58,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.02,
+   "dur": 0.12
+  },
+  {
+   "palabra": "long",
+   "inicio": 6.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "field",
+   "inicio": 6.4,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.68,
+   "dur": 0.22
+  },
+  {
+   "palabra": "rocks.",
+   "inicio": 6.9,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He",
+   "inicio": 7.952,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can't",
+   "inicio": 8.092,
+   "dur": 0.48
+  },
+  {
+   "palabra": "stand.",
+   "inicio": 8.572,
+   "dur": 0.28
+  },
+  {
+   "palabra": "So",
+   "inicio": 9.665,
+   "dur": 0.24
+  },
+  {
+   "palabra": "he",
+   "inicio": 9.905,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crawls,",
+   "inicio": 10.045,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.705,
+   "dur": 0.06
+  },
+  {
+   "palabra": "hops,",
+   "inicio": 10.725,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.245,
+   "dur": 0.06
+  },
+  {
+   "palabra": "drags",
+   "inicio": 11.285,
+   "dur": 0.54
+  },
+  {
+   "palabra": "his",
+   "inicio": 11.825,
+   "dur": 0.1
+  },
+  {
+   "palabra": "broken",
+   "inicio": 11.925,
+   "dur": 0.32
+  },
+  {
+   "palabra": "leg",
+   "inicio": 12.245,
+   "dur": 0.28
+  },
+  {
+   "palabra": "behind",
+   "inicio": 12.525,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him.",
+   "inicio": 12.805,
+   "dur": 0.36
+  }
+ ]
+}
