@@ -1,0 +1,312 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Le hice caso. Seguí derecho media hora, por la trocha, sin ver a nadie. Y el GPS dijo: ha llegado a su destino. Era mi casa. Mi propia casa, con las luces prendidas. Y en la ventana había alguien igualito a mí... saludándome. Me vibró el celular. Un mensaje de mi propio número: ya llegué. ¿Vos dónde estás?",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.5,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Le",
+   "inicio": 1.323,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hice",
+   "inicio": 1.463,
+   "dur": 0.18
+  },
+  {
+   "palabra": "caso.",
+   "inicio": 1.643,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Seguí",
+   "inicio": 2.573,
+   "dur": 0.4
+  },
+  {
+   "palabra": "derecho",
+   "inicio": 2.973,
+   "dur": 0.2
+  },
+  {
+   "palabra": "media",
+   "inicio": 3.173,
+   "dur": 0.42
+  },
+  {
+   "palabra": "hora,",
+   "inicio": 3.593,
+   "dur": 0.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 4.133,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.233,
+   "dur": 0.12
+  },
+  {
+   "palabra": "trocha,",
+   "inicio": 4.353,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sin",
+   "inicio": 4.993,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ver",
+   "inicio": 5.233,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.473,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 5.593,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 6.542,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.702,
+   "dur": 0.14
+  },
+  {
+   "palabra": "GPS",
+   "inicio": 6.842,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 7.122,
+   "dur": 0.44
+  },
+  {
+   "palabra": "ha",
+   "inicio": 8.122,
+   "dur": 0.16
+  },
+  {
+   "palabra": "llegado",
+   "inicio": 8.282,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.702,
+   "dur": 0.12
+  },
+  {
+   "palabra": "su",
+   "inicio": 8.822,
+   "dur": 0.1
+  },
+  {
+   "palabra": "destino.",
+   "inicio": 8.922,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Era",
+   "inicio": 10.01,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mi",
+   "inicio": 10.21,
+   "dur": 0.14
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 10.35,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Mi",
+   "inicio": 11.257,
+   "dur": 0.16
+  },
+  {
+   "palabra": "propia",
+   "inicio": 11.417,
+   "dur": 0.2
+  },
+  {
+   "palabra": "casa,",
+   "inicio": 11.617,
+   "dur": 0.4
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.337,
+   "dur": 0.1
+  },
+  {
+   "palabra": "las",
+   "inicio": 12.437,
+   "dur": 0.16
+  },
+  {
+   "palabra": "luces",
+   "inicio": 12.597,
+   "dur": 0.28
+  },
+  {
+   "palabra": "prendidas.",
+   "inicio": 12.877,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.022,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.222,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.342,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ventana",
+   "inicio": 14.422,
+   "dur": 0.44
+  },
+  {
+   "palabra": "había",
+   "inicio": 14.862,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 15.102,
+   "dur": 0.3
+  },
+  {
+   "palabra": "igualito",
+   "inicio": 15.402,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.842,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mí...",
+   "inicio": 15.962,
+   "dur": 0.68
+  },
+  {
+   "palabra": "saludándome.",
+   "inicio": 16.642,
+   "dur": 0.82
+  },
+  {
+   "palabra": "Me",
+   "inicio": 18.068,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vibró",
+   "inicio": 18.228,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.568,
+   "dur": 0.12
+  },
+  {
+   "palabra": "celular.",
+   "inicio": 18.688,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Un",
+   "inicio": 19.616,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mensaje",
+   "inicio": 19.776,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.196,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mi",
+   "inicio": 20.316,
+   "dur": 0.12
+  },
+  {
+   "palabra": "propio",
+   "inicio": 20.436,
+   "dur": 0.22
+  },
+  {
+   "palabra": "número:",
+   "inicio": 20.656,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ya",
+   "inicio": 21.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "llegué.",
+   "inicio": 21.82,
+   "dur": 0.28
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 22.7,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 22.96,
+   "dur": 0.18
+  },
+  {
+   "palabra": "estás?",
+   "inicio": 23.14,
+   "dur": 0.26
+  }
+ ]
+}
