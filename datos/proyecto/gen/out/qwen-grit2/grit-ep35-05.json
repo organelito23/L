@@ -1,0 +1,173 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "He has no watch, no phone, no food and no water. On the way back up, alone in the car, it stops between floors. Stage one. The drop.",
+ "lineas": [
+  {
+   "texto": "He has no watch, no phone, no food and no water.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.025
+  },
+  {
+   "texto": "On the way back up, alone in the car, it stops between floors.",
+   "parrafo": 0,
+   "t0": 4.475,
+   "dur": 3.834
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 8.758,
+   "dur": 0.829
+  },
+  {
+   "texto": "The drop.",
+   "parrafo": 1,
+   "t0": 10.037,
+   "dur": 0.772
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "He",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "has",
+   "inicio": 0.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.42,
+   "dur": 0.28
+  },
+  {
+   "palabra": "watch,",
+   "inicio": 0.7,
+   "dur": 0.42
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.42,
+   "dur": 0.18
+  },
+  {
+   "palabra": "phone,",
+   "inicio": 1.6,
+   "dur": 0.44
+  },
+  {
+   "palabra": "no",
+   "inicio": 2.32,
+   "dur": 0.18
+  },
+  {
+   "palabra": "food",
+   "inicio": 2.5,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.96,
+   "dur": 0.3
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.26,
+   "dur": 0.2
+  },
+  {
+   "palabra": "water.",
+   "inicio": 3.46,
+   "dur": 0.3
+  },
+  {
+   "palabra": "On",
+   "inicio": 4.475,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.615,
+   "dur": 0.12
+  },
+  {
+   "palabra": "way",
+   "inicio": 4.735,
+   "dur": 0.2
+  },
+  {
+   "palabra": "back",
+   "inicio": 4.935,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up,",
+   "inicio": 5.175,
+   "dur": 0.26
+  },
+  {
+   "palabra": "alone",
+   "inicio": 5.715,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.015,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.215,
+   "dur": 0.1
+  },
+  {
+   "palabra": "car,",
+   "inicio": 6.315,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.755,
+   "dur": 0.08
+  },
+  {
+   "palabra": "stops",
+   "inicio": 6.835,
+   "dur": 0.3
+  },
+  {
+   "palabra": "between",
+   "inicio": 7.135,
+   "dur": 0.4
+  },
+  {
+   "palabra": "floors.",
+   "inicio": 7.535,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 8.758,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 9.058,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 10.038,
+   "dur": 0.16
+  },
+  {
+   "palabra": "drop.",
+   "inicio": 10.198,
+   "dur": 0.32
+  }
+ ]
+}
