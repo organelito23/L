@@ -1,0 +1,332 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if a tsunami swept you out to sea? Rizal Shahputra really went through it. So we know what it does to a human body. We'll go step by step. The wave.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.694
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.144,
+   "dur": 0.777
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 2.371,
+   "dur": 4.904
+  },
+  {
+   "texto": "Today's question: what would happen if a tsunami swept you out to sea?",
+   "parrafo": 0,
+   "t0": 7.725,
+   "dur": 3.871
+  },
+  {
+   "texto": "Rizal Shahputra really went through it.",
+   "parrafo": 0,
+   "t0": 12.096,
+   "dur": 2.37
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 14.916,
+   "dur": 2.357
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 17.723,
+   "dur": 1.422
+  },
+  {
+   "texto": "The wave.",
+   "parrafo": 0,
+   "t0": 19.595,
+   "dur": 0.778
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.144,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.424,
+   "dur": 0.34
+  },
+  {
+   "palabra": "On",
+   "inicio": 2.371,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.591,
+   "dur": 0.26
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 2.851,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.411,
+   "dur": 0.08
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.491,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.711,
+   "dur": 0.14
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.851,
+   "dur": 0.2
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 4.051,
+   "dur": 0.6
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 4.651,
+   "dur": 0.76
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.731,
+   "dur": 0.14
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.871,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 6.171,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.351,
+   "dur": 0.18
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.531,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.711,
+   "dur": 0.1
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.811,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 7.725,
+   "dur": 0.42
+  },
+  {
+   "palabra": "question:",
+   "inicio": 8.145,
+   "dur": 0.36
+  },
+  {
+   "palabra": "what",
+   "inicio": 8.865,
+   "dur": 0.18
+  },
+  {
+   "palabra": "would",
+   "inicio": 9.045,
+   "dur": 0.14
+  },
+  {
+   "palabra": "happen",
+   "inicio": 9.185,
+   "dur": 0.24
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.425,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.585,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tsunami",
+   "inicio": 9.705,
+   "dur": 0.42
+  },
+  {
+   "palabra": "swept",
+   "inicio": 10.125,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you",
+   "inicio": 10.465,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out",
+   "inicio": 10.725,
+   "dur": 0.14
+  },
+  {
+   "palabra": "to",
+   "inicio": 10.865,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sea?",
+   "inicio": 11.025,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Rizal",
+   "inicio": 12.096,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Shahputra",
+   "inicio": 12.716,
+   "dur": 0.62
+  },
+  {
+   "palabra": "really",
+   "inicio": 13.336,
+   "dur": 0.24
+  },
+  {
+   "palabra": "went",
+   "inicio": 13.576,
+   "dur": 0.28
+  },
+  {
+   "palabra": "through",
+   "inicio": 13.856,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 14.096,
+   "dur": 0.22
+  },
+  {
+   "palabra": "So",
+   "inicio": 14.916,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 15.136,
+   "dur": 0.14
+  },
+  {
+   "palabra": "know",
+   "inicio": 15.276,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 15.476,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 15.636,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 15.756,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.996,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.176,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 16.296,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body.",
+   "inicio": 16.516,
+   "dur": 0.42
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 17.723,
+   "dur": 0.26
+  },
+  {
+   "palabra": "go",
+   "inicio": 17.983,
+   "dur": 0.16
+  },
+  {
+   "palabra": "step",
+   "inicio": 18.143,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 18.463,
+   "dur": 0.26
+  },
+  {
+   "palabra": "step.",
+   "inicio": 18.723,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 19.595,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wave.",
+   "inicio": 19.735,
+   "dur": 0.32
+  }
+ ]
+}
