@@ -1,0 +1,393 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the propellers are red. A propeller that size, turning, is the most dangerous thing in the water. Violet got very, very lucky. For me? I'm so small that the water would just carry me around the blades. Yellow. I'm nearly indestructible. Not completely. Let's look at the scoreboard. The collision. The iceberg. The lifeboat. The mine. The propellers.",
+ "lineas": [
+  {
+   "texto": "For you, the propellers are red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.022
+  },
+  {
+   "texto": "A propeller that size, turning, is the most dangerous thing in the water.",
+   "parrafo": 0,
+   "t0": 2.473,
+   "dur": 4.417
+  },
+  {
+   "texto": "Violet got very, very lucky.",
+   "parrafo": 0,
+   "t0": 7.34,
+   "dur": 2.185
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 9.975,
+   "dur": 0.798
+  },
+  {
+   "texto": "I'm so small that the water would just carry me around the blades.",
+   "parrafo": 0,
+   "t0": 11.273,
+   "dur": 3.47
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 15.192,
+   "dur": 0.847
+  },
+  {
+   "texto": "I'm nearly indestructible.",
+   "parrafo": 0,
+   "t0": 16.489,
+   "dur": 2.006
+  },
+  {
+   "texto": "Not completely.",
+   "parrafo": 0,
+   "t0": 18.946,
+   "dur": 1.009
+  },
+  {
+   "texto": "Let's look at the scoreboard.",
+   "parrafo": 1,
+   "t0": 20.405,
+   "dur": 1.367
+  },
+  {
+   "texto": "The collision.",
+   "parrafo": 1,
+   "t0": 22.222,
+   "dur": 0.937
+  },
+  {
+   "texto": "The iceberg.",
+   "parrafo": 1,
+   "t0": 23.609,
+   "dur": 1.09
+  },
+  {
+   "texto": "The lifeboat.",
+   "parrafo": 1,
+   "t0": 25.149,
+   "dur": 1.337
+  },
+  {
+   "texto": "The mine.",
+   "parrafo": 1,
+   "t0": 26.935,
+   "dur": 0.835
+  },
+  {
+   "texto": "The propellers.",
+   "parrafo": 1,
+   "t0": 28.22,
+   "dur": 0.811
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.6,
+   "dur": 0.08
+  },
+  {
+   "palabra": "propellers",
+   "inicio": 0.68,
+   "dur": 0.5
+  },
+  {
+   "palabra": "are",
+   "inicio": 1.18,
+   "dur": 0.18
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.36,
+   "dur": 0.32
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.472,
+   "dur": 0.14
+  },
+  {
+   "palabra": "propeller",
+   "inicio": 2.613,
+   "dur": 0.62
+  },
+  {
+   "palabra": "that",
+   "inicio": 3.232,
+   "dur": 0.22
+  },
+  {
+   "palabra": "size,",
+   "inicio": 3.452,
+   "dur": 0.46
+  },
+  {
+   "palabra": "turning,",
+   "inicio": 4.033,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.552,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.652,
+   "dur": 0.16
+  },
+  {
+   "palabra": "most",
+   "inicio": 4.812,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dangerous",
+   "inicio": 5.033,
+   "dur": 0.58
+  },
+  {
+   "palabra": "thing",
+   "inicio": 5.613,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.012,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.212,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water.",
+   "inicio": 6.312,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Violet",
+   "inicio": 7.34,
+   "dur": 0.44
+  },
+  {
+   "palabra": "got",
+   "inicio": 7.78,
+   "dur": 0.16
+  },
+  {
+   "palabra": "very,",
+   "inicio": 7.94,
+   "dur": 0.48
+  },
+  {
+   "palabra": "very",
+   "inicio": 8.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lucky.",
+   "inicio": 8.82,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.975,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me?",
+   "inicio": 10.195,
+   "dur": 0.22
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 11.273,
+   "dur": 0.22
+  },
+  {
+   "palabra": "so",
+   "inicio": 11.493,
+   "dur": 0.26
+  },
+  {
+   "palabra": "small",
+   "inicio": 11.753,
+   "dur": 0.36
+  },
+  {
+   "palabra": "that",
+   "inicio": 12.113,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.273,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water",
+   "inicio": 12.413,
+   "dur": 0.24
+  },
+  {
+   "palabra": "would",
+   "inicio": 12.653,
+   "dur": 0.18
+  },
+  {
+   "palabra": "just",
+   "inicio": 12.833,
+   "dur": 0.18
+  },
+  {
+   "palabra": "carry",
+   "inicio": 13.013,
+   "dur": 0.32
+  },
+  {
+   "palabra": "me",
+   "inicio": 13.333,
+   "dur": 0.2
+  },
+  {
+   "palabra": "around",
+   "inicio": 13.533,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.773,
+   "dur": 0.16
+  },
+  {
+   "palabra": "blades.",
+   "inicio": 13.933,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 15.192,
+   "dur": 0.42
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 16.489,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 16.769,
+   "dur": 0.3
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 17.069,
+   "dur": 1.16
+  },
+  {
+   "palabra": "Not",
+   "inicio": 18.946,
+   "dur": 0.26
+  },
+  {
+   "palabra": "completely.",
+   "inicio": 19.206,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 20.405,
+   "dur": 0.3
+  },
+  {
+   "palabra": "look",
+   "inicio": 20.705,
+   "dur": 0.16
+  },
+  {
+   "palabra": "at",
+   "inicio": 20.865,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 20.985,
+   "dur": 0.08
+  },
+  {
+   "palabra": "scoreboard.",
+   "inicio": 21.065,
+   "dur": 0.46
+  },
+  {
+   "palabra": "The",
+   "inicio": 22.222,
+   "dur": 0.14
+  },
+  {
+   "palabra": "collision.",
+   "inicio": 22.362,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 23.609,
+   "dur": 0.14
+  },
+  {
+   "palabra": "iceberg.",
+   "inicio": 23.749,
+   "dur": 0.42
+  },
+  {
+   "palabra": "The",
+   "inicio": 25.149,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lifeboat.",
+   "inicio": 25.269,
+   "dur": 0.82
+  },
+  {
+   "palabra": "The",
+   "inicio": 26.935,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mine.",
+   "inicio": 27.075,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 28.22,
+   "dur": 0.12
+  },
+  {
+   "palabra": "propellers.",
+   "inicio": 28.34,
+   "dur": 0.4
+  }
+ ]
+}
