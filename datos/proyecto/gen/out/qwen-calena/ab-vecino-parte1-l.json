@@ -1,0 +1,502 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Vivo en el último piso del edificio. Arriba de mí solo está la terraza, y la terraza tiene candado. Pero todas las noches, a las tres de la mañana, alguien arrastra muebles justo encima de mi cuarto. Anoche me subí a una silla y puse la oreja en el techo. Los pasos se quedaron quietos, justo encima de mí. Y del otro lado, alguien golpeó tres veces. Como si supiera que yo estaba ahí. ¿Subo a la terraza a ver quién es... o llamo al portero? Comentá A o B, y seguime: la que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Vivo",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "último",
+   "inicio": 0.64,
+   "dur": 0.24
+  },
+  {
+   "palabra": "piso",
+   "inicio": 0.88,
+   "dur": 0.42
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.3,
+   "dur": 0.14
+  },
+  {
+   "palabra": "edificio.",
+   "inicio": 1.44,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Arriba",
+   "inicio": 2.466,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.886,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mí",
+   "inicio": 2.986,
+   "dur": 0.16
+  },
+  {
+   "palabra": "solo",
+   "inicio": 3.146,
+   "dur": 0.26
+  },
+  {
+   "palabra": "está",
+   "inicio": 3.406,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.666,
+   "dur": 0.16
+  },
+  {
+   "palabra": "terraza,",
+   "inicio": 3.826,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.566,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.006,
+   "dur": 0.1
+  },
+  {
+   "palabra": "terraza",
+   "inicio": 5.106,
+   "dur": 0.44
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 5.546,
+   "dur": 0.22
+  },
+  {
+   "palabra": "candado.",
+   "inicio": 5.766,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 6.885,
+   "dur": 0.16
+  },
+  {
+   "palabra": "todas",
+   "inicio": 7.045,
+   "dur": 0.24
+  },
+  {
+   "palabra": "las",
+   "inicio": 7.285,
+   "dur": 0.28
+  },
+  {
+   "palabra": "noches,",
+   "inicio": 7.565,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.285,
+   "dur": 0.08
+  },
+  {
+   "palabra": "las",
+   "inicio": 8.365,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tres",
+   "inicio": 8.505,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.725,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.865,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mañana,",
+   "inicio": 8.945,
+   "dur": 0.36
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 9.865,
+   "dur": 0.32
+  },
+  {
+   "palabra": "arrastra",
+   "inicio": 10.185,
+   "dur": 0.52
+  },
+  {
+   "palabra": "muebles",
+   "inicio": 10.705,
+   "dur": 0.38
+  },
+  {
+   "palabra": "justo",
+   "inicio": 11.085,
+   "dur": 0.24
+  },
+  {
+   "palabra": "encima",
+   "inicio": 11.325,
+   "dur": 0.54
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.865,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mi",
+   "inicio": 12.065,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 12.165,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Anoche",
+   "inicio": 13.144,
+   "dur": 0.42
+  },
+  {
+   "palabra": "me",
+   "inicio": 13.564,
+   "dur": 0.12
+  },
+  {
+   "palabra": "subí",
+   "inicio": 13.684,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.024,
+   "dur": 0.06
+  },
+  {
+   "palabra": "una",
+   "inicio": 14.064,
+   "dur": 0.12
+  },
+  {
+   "palabra": "silla",
+   "inicio": 14.184,
+   "dur": 0.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.584,
+   "dur": 0.18
+  },
+  {
+   "palabra": "puse",
+   "inicio": 14.764,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.084,
+   "dur": 0.1
+  },
+  {
+   "palabra": "oreja",
+   "inicio": 15.184,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.524,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.644,
+   "dur": 0.1
+  },
+  {
+   "palabra": "techo.",
+   "inicio": 15.744,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Los",
+   "inicio": 16.696,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pasos",
+   "inicio": 16.876,
+   "dur": 0.48
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.356,
+   "dur": 0.1
+  },
+  {
+   "palabra": "quedaron",
+   "inicio": 17.456,
+   "dur": 0.34
+  },
+  {
+   "palabra": "quietos,",
+   "inicio": 17.796,
+   "dur": 0.6
+  },
+  {
+   "palabra": "justo",
+   "inicio": 18.536,
+   "dur": 0.2
+  },
+  {
+   "palabra": "encima",
+   "inicio": 18.736,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.116,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mí.",
+   "inicio": 19.316,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20.076,
+   "dur": 0.16
+  },
+  {
+   "palabra": "del",
+   "inicio": 20.241,
+   "dur": 0.06
+  },
+  {
+   "palabra": "otro",
+   "inicio": 20.336,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lado,",
+   "inicio": 20.496,
+   "dur": 0.36
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 21.176,
+   "dur": 0.42
+  },
+  {
+   "palabra": "golpeó",
+   "inicio": 21.596,
+   "dur": 0.52
+  },
+  {
+   "palabra": "tres",
+   "inicio": 22.116,
+   "dur": 0.22
+  },
+  {
+   "palabra": "veces.",
+   "inicio": 22.336,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Como",
+   "inicio": 23.485,
+   "dur": 0.2
+  },
+  {
+   "palabra": "si",
+   "inicio": 23.685,
+   "dur": 0.16
+  },
+  {
+   "palabra": "supiera",
+   "inicio": 23.845,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.265,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yo",
+   "inicio": 24.425,
+   "dur": 0.24
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 24.665,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ahí.",
+   "inicio": 24.985,
+   "dur": 0.32
+  },
+  {
+   "palabra": "¿Subo",
+   "inicio": 25.912,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.372,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.432,
+   "dur": 0.08
+  },
+  {
+   "palabra": "terraza",
+   "inicio": 26.512,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.932,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ver",
+   "inicio": 27.092,
+   "dur": 0.16
+  },
+  {
+   "palabra": "quién",
+   "inicio": 27.252,
+   "dur": 0.22
+  },
+  {
+   "palabra": "es...",
+   "inicio": 27.472,
+   "dur": 0.92
+  },
+  {
+   "palabra": "o",
+   "inicio": 28.392,
+   "dur": 0.42
+  },
+  {
+   "palabra": "llamo",
+   "inicio": 28.812,
+   "dur": 0.26
+  },
+  {
+   "palabra": "al",
+   "inicio": 29.072,
+   "dur": 0.1
+  },
+  {
+   "palabra": "portero?",
+   "inicio": 29.172,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 30.186,
+   "dur": 0.58
+  },
+  {
+   "palabra": "A",
+   "inicio": 30.766,
+   "dur": 0.36
+  },
+  {
+   "palabra": "o",
+   "inicio": 31.126,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B,",
+   "inicio": 31.246,
+   "dur": 0.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.166,
+   "dur": 0.08
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 32.246,
+   "dur": 0.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.286,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 33.506,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gane",
+   "inicio": 33.646,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 33.946,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.126,
+   "dur": 0.1
+  },
+  {
+   "palabra": "parte",
+   "inicio": 34.226,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 34.446,
+   "dur": 0.28
+  }
+ ]
+}
