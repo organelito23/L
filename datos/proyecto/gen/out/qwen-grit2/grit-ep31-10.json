@@ -1,0 +1,278 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "One day, he chases a goat right off the edge of a cliff. They both fall. The goat breaks his fall, but he lies there for about a day before he can move. He also eats wild turnips, the leaves of a cabbage tree, and little red pepper berries.",
+ "lineas": [
+  {
+   "texto": "One day, he chases a goat right off the edge of a cliff.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.262
+  },
+  {
+   "texto": "They both fall.",
+   "parrafo": 0,
+   "t0": 3.712,
+   "dur": 1.059
+  },
+  {
+   "texto": "The goat breaks his fall, but he lies there for about a day before he can move.",
+   "parrafo": 0,
+   "t0": 5.221,
+   "dur": 4.316
+  },
+  {
+   "texto": "He also eats wild turnips, the leaves of a cabbage tree, and little red pepper berries.",
+   "parrafo": 0,
+   "t0": 9.987,
+   "dur": 5.636
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "One",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "day,",
+   "inicio": 0.2,
+   "dur": 0.36
+  },
+  {
+   "palabra": "he",
+   "inicio": 0.74,
+   "dur": 0.08
+  },
+  {
+   "palabra": "chases",
+   "inicio": 0.82,
+   "dur": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.3,
+   "dur": 0.18
+  },
+  {
+   "palabra": "goat",
+   "inicio": 1.48,
+   "dur": 0.24
+  },
+  {
+   "palabra": "right",
+   "inicio": 1.72,
+   "dur": 0.3
+  },
+  {
+   "palabra": "off",
+   "inicio": 2.02,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.24,
+   "dur": 0.22
+  },
+  {
+   "palabra": "edge",
+   "inicio": 2.46,
+   "dur": 0.16
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.62,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.74,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cliff.",
+   "inicio": 2.82,
+   "dur": 0.2
+  },
+  {
+   "palabra": "They",
+   "inicio": 3.712,
+   "dur": 0.16
+  },
+  {
+   "palabra": "both",
+   "inicio": 3.872,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fall.",
+   "inicio": 4.092,
+   "dur": 0.42
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.221,
+   "dur": 0.14
+  },
+  {
+   "palabra": "goat",
+   "inicio": 5.361,
+   "dur": 0.28
+  },
+  {
+   "palabra": "breaks",
+   "inicio": 5.641,
+   "dur": 0.38
+  },
+  {
+   "palabra": "his",
+   "inicio": 6.021,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fall,",
+   "inicio": 6.281,
+   "dur": 0.34
+  },
+  {
+   "palabra": "but",
+   "inicio": 6.741,
+   "dur": 0.1
+  },
+  {
+   "palabra": "he",
+   "inicio": 6.841,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lies",
+   "inicio": 7.001,
+   "dur": 0.3
+  },
+  {
+   "palabra": "there",
+   "inicio": 7.301,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 7.561,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 7.761,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.941,
+   "dur": 0.2
+  },
+  {
+   "palabra": "day",
+   "inicio": 8.141,
+   "dur": 0.22
+  },
+  {
+   "palabra": "before",
+   "inicio": 8.361,
+   "dur": 0.28
+  },
+  {
+   "palabra": "he",
+   "inicio": 8.641,
+   "dur": 0.22
+  },
+  {
+   "palabra": "can",
+   "inicio": 8.861,
+   "dur": 0.18
+  },
+  {
+   "palabra": "move.",
+   "inicio": 9.041,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.987,
+   "dur": 0.14
+  },
+  {
+   "palabra": "also",
+   "inicio": 10.127,
+   "dur": 0.4
+  },
+  {
+   "palabra": "eats",
+   "inicio": 10.527,
+   "dur": 0.36
+  },
+  {
+   "palabra": "wild",
+   "inicio": 10.887,
+   "dur": 0.42
+  },
+  {
+   "palabra": "turnips,",
+   "inicio": 11.307,
+   "dur": 0.66
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.287,
+   "dur": 0.12
+  },
+  {
+   "palabra": "leaves",
+   "inicio": 12.407,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.667,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.867,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cabbage",
+   "inicio": 12.987,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tree,",
+   "inicio": 13.247,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.047,
+   "dur": 0.1
+  },
+  {
+   "palabra": "little",
+   "inicio": 14.147,
+   "dur": 0.26
+  },
+  {
+   "palabra": "red",
+   "inicio": 14.407,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pepper",
+   "inicio": 14.647,
+   "dur": 0.3
+  },
+  {
+   "palabra": "berries.",
+   "inicio": 14.947,
+   "dur": 0.36
+  }
+ ]
+}
