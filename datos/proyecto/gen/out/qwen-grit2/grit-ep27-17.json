@@ -1,0 +1,289 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The propellers. The captain tries to steer the Britannic toward land, so the engines are still running. Some lifeboats go into the water too early. The back of the ship is rising, and the giant propellers are coming out of the sea, still turning. And they're pulling those lifeboats in.",
+ "lineas": [
+  {
+   "texto": "The propellers.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.811
+  },
+  {
+   "texto": "The captain tries to steer the Britannic toward land, so the engines are still running.",
+   "parrafo": 0,
+   "t0": 1.261,
+   "dur": 4.255
+  },
+  {
+   "texto": "Some lifeboats go into the water too early.",
+   "parrafo": 0,
+   "t0": 5.966,
+   "dur": 2.528
+  },
+  {
+   "texto": "The back of the ship is rising, and the giant propellers are coming out of the sea, still turning.",
+   "parrafo": 0,
+   "t0": 8.944,
+   "dur": 5.398
+  },
+  {
+   "texto": "And they're pulling those lifeboats in.",
+   "parrafo": 0,
+   "t0": 14.792,
+   "dur": 2.196
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "propellers.",
+   "inicio": 0.12,
+   "dur": 0.4
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.261,
+   "dur": 0.12
+  },
+  {
+   "palabra": "captain",
+   "inicio": 1.381,
+   "dur": 0.34
+  },
+  {
+   "palabra": "tries",
+   "inicio": 1.721,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.061,
+   "dur": 0.2
+  },
+  {
+   "palabra": "steer",
+   "inicio": 2.261,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.481,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Britannic",
+   "inicio": 2.621,
+   "dur": 0.5
+  },
+  {
+   "palabra": "toward",
+   "inicio": 3.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "land,",
+   "inicio": 3.321,
+   "dur": 0.32
+  },
+  {
+   "palabra": "so",
+   "inicio": 3.801,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.921,
+   "dur": 0.14
+  },
+  {
+   "palabra": "engines",
+   "inicio": 4.061,
+   "dur": 0.3
+  },
+  {
+   "palabra": "are",
+   "inicio": 4.361,
+   "dur": 0.22
+  },
+  {
+   "palabra": "still",
+   "inicio": 4.581,
+   "dur": 0.28
+  },
+  {
+   "palabra": "running.",
+   "inicio": 4.861,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Some",
+   "inicio": 5.966,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lifeboats",
+   "inicio": 6.206,
+   "dur": 0.58
+  },
+  {
+   "palabra": "go",
+   "inicio": 6.786,
+   "dur": 0.16
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.946,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.126,
+   "dur": 0.12
+  },
+  {
+   "palabra": "water",
+   "inicio": 7.246,
+   "dur": 0.24
+  },
+  {
+   "palabra": "too",
+   "inicio": 7.486,
+   "dur": 0.28
+  },
+  {
+   "palabra": "early.",
+   "inicio": 7.766,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.944,
+   "dur": 0.14
+  },
+  {
+   "palabra": "back",
+   "inicio": 9.084,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.384,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.504,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ship",
+   "inicio": 9.624,
+   "dur": 0.18
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.804,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rising,",
+   "inicio": 9.984,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.724,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.784,
+   "dur": 0.12
+  },
+  {
+   "palabra": "giant",
+   "inicio": 10.904,
+   "dur": 0.34
+  },
+  {
+   "palabra": "propellers",
+   "inicio": 11.244,
+   "dur": 0.6
+  },
+  {
+   "palabra": "are",
+   "inicio": 11.844,
+   "dur": 0.16
+  },
+  {
+   "palabra": "coming",
+   "inicio": 12.004,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out",
+   "inicio": 12.224,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.464,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.584,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sea,",
+   "inicio": 12.684,
+   "dur": 0.34
+  },
+  {
+   "palabra": "still",
+   "inicio": 13.344,
+   "dur": 0.24
+  },
+  {
+   "palabra": "turning.",
+   "inicio": 13.584,
+   "dur": 0.38
+  },
+  {
+   "palabra": "And",
+   "inicio": 14.792,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they're",
+   "inicio": 14.952,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pulling",
+   "inicio": 15.152,
+   "dur": 0.34
+  },
+  {
+   "palabra": "those",
+   "inicio": 15.492,
+   "dur": 0.3
+  },
+  {
+   "palabra": "lifeboats",
+   "inicio": 15.792,
+   "dur": 0.78
+  },
+  {
+   "palabra": "in.",
+   "inicio": 16.572,
+   "dur": 0.2
+  }
+ ]
+}
