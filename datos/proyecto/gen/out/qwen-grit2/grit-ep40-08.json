@@ -1,0 +1,182 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The debris. The water is full of wood, cars and pieces of houses. Rizal grabs onto branches, and then onto a palm tree that the wave ripped out of the ground.",
+ "lineas": [
+  {
+   "texto": "The debris.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.773
+  },
+  {
+   "texto": "The water is full of wood, cars and pieces of houses.",
+   "parrafo": 0,
+   "t0": 1.223,
+   "dur": 3.013
+  },
+  {
+   "texto": "Rizal grabs onto branches, and then onto a palm tree that the wave ripped out of the ground.",
+   "parrafo": 0,
+   "t0": 4.686,
+   "dur": 5.382
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "debris.",
+   "inicio": 0.12,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.223,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water",
+   "inicio": 1.323,
+   "dur": 0.26
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.583,
+   "dur": 0.22
+  },
+  {
+   "palabra": "full",
+   "inicio": 1.803,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.003,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wood,",
+   "inicio": 2.163,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cars",
+   "inicio": 2.603,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.903,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pieces",
+   "inicio": 3.123,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.383,
+   "dur": 0.2
+  },
+  {
+   "palabra": "houses.",
+   "inicio": 3.583,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Rizal",
+   "inicio": 4.686,
+   "dur": 0.56
+  },
+  {
+   "palabra": "grabs",
+   "inicio": 5.246,
+   "dur": 0.28
+  },
+  {
+   "palabra": "onto",
+   "inicio": 5.526,
+   "dur": 0.34
+  },
+  {
+   "palabra": "branches,",
+   "inicio": 5.866,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.786,
+   "dur": 0.1
+  },
+  {
+   "palabra": "then",
+   "inicio": 6.886,
+   "dur": 0.14
+  },
+  {
+   "palabra": "onto",
+   "inicio": 7.026,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.286,
+   "dur": 0.16
+  },
+  {
+   "palabra": "palm",
+   "inicio": 7.446,
+   "dur": 0.28
+  },
+  {
+   "palabra": "tree",
+   "inicio": 7.726,
+   "dur": 0.26
+  },
+  {
+   "palabra": "that",
+   "inicio": 7.986,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.186,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wave",
+   "inicio": 8.326,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ripped",
+   "inicio": 8.586,
+   "dur": 0.36
+  },
+  {
+   "palabra": "out",
+   "inicio": 8.946,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.266,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.406,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ground.",
+   "inicio": 9.506,
+   "dur": 0.28
+  }
+ ]
+}
