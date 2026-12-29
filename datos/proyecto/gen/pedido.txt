@@ -1,1 +1,3 @@
-qwen-calena: leyenda-el-basilisco-l
+qwen-calena: ab-camara-parte1-l
+qwen-calena: ab-camara-parte2a-l
+qwen-calena: ab-camara-parte2b-l
