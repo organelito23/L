@@ -1,0 +1,227 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The water keeps rising, so they keep going deeper, looking for higher ground. They end up on a muddy ledge of rock, about four kilometers from the entrance. Outside, people find their bikes by the cave, and the search begins.",
+ "lineas": [
+  {
+   "texto": "The water keeps rising, so they keep going deeper, looking for higher ground.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.105
+  },
+  {
+   "texto": "They end up on a muddy ledge of rock, about four kilometers from the entrance.",
+   "parrafo": 0,
+   "t0": 4.555,
+   "dur": 4.447
+  },
+  {
+   "texto": "Outside, people find their bikes by the cave, and the search begins.",
+   "parrafo": 0,
+   "t0": 9.452,
+   "dur": 3.904
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "water",
+   "inicio": 0.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "keeps",
+   "inicio": 0.4,
+   "dur": 0.32
+  },
+  {
+   "palabra": "rising,",
+   "inicio": 0.72,
+   "dur": 0.48
+  },
+  {
+   "palabra": "so",
+   "inicio": 1.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "they",
+   "inicio": 1.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "keep",
+   "inicio": 1.6,
+   "dur": 0.18
+  },
+  {
+   "palabra": "going",
+   "inicio": 1.78,
+   "dur": 0.24
+  },
+  {
+   "palabra": "deeper,",
+   "inicio": 2.02,
+   "dur": 0.4
+  },
+  {
+   "palabra": "looking",
+   "inicio": 2.66,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 2.9,
+   "dur": 0.24
+  },
+  {
+   "palabra": "higher",
+   "inicio": 3.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ground.",
+   "inicio": 3.4,
+   "dur": 0.42
+  },
+  {
+   "palabra": "They",
+   "inicio": 4.555,
+   "dur": 0.14
+  },
+  {
+   "palabra": "end",
+   "inicio": 4.695,
+   "dur": 0.34
+  },
+  {
+   "palabra": "up",
+   "inicio": 5.035,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.255,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.455,
+   "dur": 0.1
+  },
+  {
+   "palabra": "muddy",
+   "inicio": 5.555,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ledge",
+   "inicio": 5.815,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.095,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rock,",
+   "inicio": 6.255,
+   "dur": 0.34
+  },
+  {
+   "palabra": "about",
+   "inicio": 6.755,
+   "dur": 0.2
+  },
+  {
+   "palabra": "four",
+   "inicio": 6.955,
+   "dur": 0.38
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 7.335,
+   "dur": 0.46
+  },
+  {
+   "palabra": "from",
+   "inicio": 7.795,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.195,
+   "dur": 0.12
+  },
+  {
+   "palabra": "entrance.",
+   "inicio": 8.315,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Outside,",
+   "inicio": 9.452,
+   "dur": 0.48
+  },
+  {
+   "palabra": "people",
+   "inicio": 10.132,
+   "dur": 0.2
+  },
+  {
+   "palabra": "find",
+   "inicio": 10.332,
+   "dur": 0.28
+  },
+  {
+   "palabra": "their",
+   "inicio": 10.612,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bikes",
+   "inicio": 10.772,
+   "dur": 0.24
+  },
+  {
+   "palabra": "by",
+   "inicio": 11.012,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.212,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cave,",
+   "inicio": 11.332,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.892,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.132,
+   "dur": 0.12
+  },
+  {
+   "palabra": "search",
+   "inicio": 12.252,
+   "dur": 0.26
+  },
+  {
+   "palabra": "begins.",
+   "inicio": 12.512,
+   "dur": 0.42
+  }
+ ]
+}
