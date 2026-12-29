@@ -1,0 +1,253 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "At the end of a dive, the ship above is about to lift them out. But the tow rope catches the hatch of the back ball and pulls it open. More than a tonne of water rushes in. The submarine flips over and drops.",
+ "lineas": [
+  {
+   "texto": "At the end of a dive, the ship above is about to lift them out.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.803
+  },
+  {
+   "texto": "But the tow rope catches the hatch of the back ball and pulls it open.",
+   "parrafo": 0,
+   "t0": 4.253,
+   "dur": 3.723
+  },
+  {
+   "texto": "More than a tonne of water rushes in.",
+   "parrafo": 0,
+   "t0": 8.426,
+   "dur": 2.32
+  },
+  {
+   "texto": "The submarine flips over and drops.",
+   "parrafo": 0,
+   "t0": 11.197,
+   "dur": 2.621
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "At",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.18,
+   "dur": 0.16
+  },
+  {
+   "palabra": "end",
+   "inicio": 0.34,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 0.6,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.74,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dive,",
+   "inicio": 0.82,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.5,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 1.6,
+   "dur": 0.22
+  },
+  {
+   "palabra": "above",
+   "inicio": 1.82,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 2.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 2.4,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.58,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lift",
+   "inicio": 2.76,
+   "dur": 0.2
+  },
+  {
+   "palabra": "them",
+   "inicio": 2.96,
+   "dur": 0.18
+  },
+  {
+   "palabra": "out.",
+   "inicio": 3.14,
+   "dur": 0.24
+  },
+  {
+   "palabra": "But",
+   "inicio": 4.253,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.393,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tow",
+   "inicio": 4.533,
+   "dur": 0.32
+  },
+  {
+   "palabra": "rope",
+   "inicio": 4.853,
+   "dur": 0.28
+  },
+  {
+   "palabra": "catches",
+   "inicio": 5.133,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.493,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hatch",
+   "inicio": 5.773,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.993,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.133,
+   "dur": 0.12
+  },
+  {
+   "palabra": "back",
+   "inicio": 6.253,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ball",
+   "inicio": 6.473,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.733,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 6.933,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it",
+   "inicio": 7.253,
+   "dur": 0.2
+  },
+  {
+   "palabra": "open.",
+   "inicio": 7.453,
+   "dur": 0.24
+  },
+  {
+   "palabra": "More",
+   "inicio": 8.426,
+   "dur": 0.26
+  },
+  {
+   "palabra": "than",
+   "inicio": 8.686,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.906,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tonne",
+   "inicio": 9.066,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.406,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water",
+   "inicio": 9.506,
+   "dur": 0.28
+  },
+  {
+   "palabra": "rushes",
+   "inicio": 9.786,
+   "dur": 0.54
+  },
+  {
+   "palabra": "in.",
+   "inicio": 10.326,
+   "dur": 0.18
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.196,
+   "dur": 0.12
+  },
+  {
+   "palabra": "submarine",
+   "inicio": 11.316,
+   "dur": 0.54
+  },
+  {
+   "palabra": "flips",
+   "inicio": 11.856,
+   "dur": 0.5
+  },
+  {
+   "palabra": "over",
+   "inicio": 12.356,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.836,
+   "dur": 0.3
+  },
+  {
+   "palabra": "drops.",
+   "inicio": 13.136,
+   "dur": 0.36
+  }
+ ]
+}
