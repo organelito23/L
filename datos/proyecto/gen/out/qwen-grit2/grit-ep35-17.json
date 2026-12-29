@@ -1,0 +1,269 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A security camera is filming him the whole time. But nobody notices. His coworkers think he just went home for the weekend. Then, on Sunday afternoon, a voice comes over the intercom, asking if anyone is in there. Nick has been stuck for forty one hours.",
+ "lineas": [
+  {
+   "texto": "A security camera is filming him the whole time.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.859
+  },
+  {
+   "texto": "But nobody notices.",
+   "parrafo": 0,
+   "t0": 3.309,
+   "dur": 1.557
+  },
+  {
+   "texto": "His coworkers think he just went home for the weekend.",
+   "parrafo": 0,
+   "t0": 5.315,
+   "dur": 2.737
+  },
+  {
+   "texto": "Then, on Sunday afternoon, a voice comes over the intercom, asking if anyone is in there.",
+   "parrafo": 0,
+   "t0": 8.502,
+   "dur": 5.141
+  },
+  {
+   "texto": "Nick has been stuck for forty one hours.",
+   "parrafo": 0,
+   "t0": 14.093,
+   "dur": 2.674
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "security",
+   "inicio": 0.12,
+   "dur": 0.42
+  },
+  {
+   "palabra": "camera",
+   "inicio": 0.54,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.94,
+   "dur": 0.26
+  },
+  {
+   "palabra": "filming",
+   "inicio": 1.2,
+   "dur": 0.28
+  },
+  {
+   "palabra": "him",
+   "inicio": 1.48,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.74,
+   "dur": 0.18
+  },
+  {
+   "palabra": "whole",
+   "inicio": 1.92,
+   "dur": 0.3
+  },
+  {
+   "palabra": "time.",
+   "inicio": 2.22,
+   "dur": 0.38
+  },
+  {
+   "palabra": "But",
+   "inicio": 3.309,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 3.449,
+   "dur": 0.4
+  },
+  {
+   "palabra": "notices.",
+   "inicio": 3.849,
+   "dur": 0.56
+  },
+  {
+   "palabra": "His",
+   "inicio": 5.315,
+   "dur": 0.18
+  },
+  {
+   "palabra": "coworkers",
+   "inicio": 5.495,
+   "dur": 0.4
+  },
+  {
+   "palabra": "think",
+   "inicio": 5.895,
+   "dur": 0.38
+  },
+  {
+   "palabra": "he",
+   "inicio": 6.275,
+   "dur": 0.16
+  },
+  {
+   "palabra": "just",
+   "inicio": 6.435,
+   "dur": 0.2
+  },
+  {
+   "palabra": "went",
+   "inicio": 6.635,
+   "dur": 0.18
+  },
+  {
+   "palabra": "home",
+   "inicio": 6.815,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 7.075,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.275,
+   "dur": 0.1
+  },
+  {
+   "palabra": "weekend.",
+   "inicio": 7.375,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Then,",
+   "inicio": 8.502,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.982,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Sunday",
+   "inicio": 9.062,
+   "dur": 0.38
+  },
+  {
+   "palabra": "afternoon,",
+   "inicio": 9.442,
+   "dur": 0.66
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.342,
+   "dur": 0.08
+  },
+  {
+   "palabra": "voice",
+   "inicio": 10.422,
+   "dur": 0.3
+  },
+  {
+   "palabra": "comes",
+   "inicio": 10.722,
+   "dur": 0.2
+  },
+  {
+   "palabra": "over",
+   "inicio": 10.922,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.162,
+   "dur": 0.18
+  },
+  {
+   "palabra": "intercom,",
+   "inicio": 11.342,
+   "dur": 0.52
+  },
+  {
+   "palabra": "asking",
+   "inicio": 12.042,
+   "dur": 0.28
+  },
+  {
+   "palabra": "if",
+   "inicio": 12.322,
+   "dur": 0.2
+  },
+  {
+   "palabra": "anyone",
+   "inicio": 12.522,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.862,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.142,
+   "dur": 0.14
+  },
+  {
+   "palabra": "there.",
+   "inicio": 13.282,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Nick",
+   "inicio": 14.093,
+   "dur": 0.22
+  },
+  {
+   "palabra": "has",
+   "inicio": 14.313,
+   "dur": 0.18
+  },
+  {
+   "palabra": "been",
+   "inicio": 14.493,
+   "dur": 0.16
+  },
+  {
+   "palabra": "stuck",
+   "inicio": 14.653,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 14.933,
+   "dur": 0.22
+  },
+  {
+   "palabra": "forty",
+   "inicio": 15.153,
+   "dur": 0.44
+  },
+  {
+   "palabra": "one",
+   "inicio": 15.593,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 15.953,
+   "dur": 0.46
+  }
+ ]
+}
