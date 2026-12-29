@@ -1,0 +1,189 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Every day, she writes in her diary. She writes that she has to stay alive, for her son. Months go by. Summer comes again. And she keeps watching the sea.",
+ "lineas": [
+  {
+   "texto": "Every day, she writes in her diary.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.002
+  },
+  {
+   "texto": "She writes that she has to stay alive, for her son.",
+   "parrafo": 0,
+   "t0": 2.452,
+   "dur": 3.075
+  },
+  {
+   "texto": "Months go by.",
+   "parrafo": 0,
+   "t0": 5.977,
+   "dur": 1.061
+  },
+  {
+   "texto": "Summer comes again.",
+   "parrafo": 0,
+   "t0": 7.488,
+   "dur": 1.167
+  },
+  {
+   "texto": "And she keeps watching the sea.",
+   "parrafo": 0,
+   "t0": 9.105,
+   "dur": 1.781
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Every",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "day,",
+   "inicio": 0.28,
+   "dur": 0.3
+  },
+  {
+   "palabra": "she",
+   "inicio": 0.62,
+   "dur": 0.18
+  },
+  {
+   "palabra": "writes",
+   "inicio": 0.8,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.04,
+   "dur": 0.22
+  },
+  {
+   "palabra": "her",
+   "inicio": 1.26,
+   "dur": 0.14
+  },
+  {
+   "palabra": "diary.",
+   "inicio": 1.4,
+   "dur": 0.24
+  },
+  {
+   "palabra": "She",
+   "inicio": 2.452,
+   "dur": 0.26
+  },
+  {
+   "palabra": "writes",
+   "inicio": 2.712,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 2.992,
+   "dur": 0.28
+  },
+  {
+   "palabra": "she",
+   "inicio": 3.272,
+   "dur": 0.2
+  },
+  {
+   "palabra": "has",
+   "inicio": 3.472,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.732,
+   "dur": 0.2
+  },
+  {
+   "palabra": "stay",
+   "inicio": 3.932,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alive,",
+   "inicio": 4.172,
+   "dur": 0.36
+  },
+  {
+   "palabra": "for",
+   "inicio": 4.692,
+   "dur": 0.12
+  },
+  {
+   "palabra": "her",
+   "inicio": 4.812,
+   "dur": 0.16
+  },
+  {
+   "palabra": "son.",
+   "inicio": 4.972,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Months",
+   "inicio": 5.977,
+   "dur": 0.48
+  },
+  {
+   "palabra": "go",
+   "inicio": 6.457,
+   "dur": 0.1
+  },
+  {
+   "palabra": "by.",
+   "inicio": 6.557,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Summer",
+   "inicio": 7.488,
+   "dur": 0.34
+  },
+  {
+   "palabra": "comes",
+   "inicio": 7.828,
+   "dur": 0.26
+  },
+  {
+   "palabra": "again.",
+   "inicio": 8.088,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 9.105,
+   "dur": 0.18
+  },
+  {
+   "palabra": "she",
+   "inicio": 9.285,
+   "dur": 0.16
+  },
+  {
+   "palabra": "keeps",
+   "inicio": 9.445,
+   "dur": 0.26
+  },
+  {
+   "palabra": "watching",
+   "inicio": 9.705,
+   "dur": 0.4
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.105,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sea.",
+   "inicio": 10.345,
+   "dur": 0.24
+  }
+ ]
+}
