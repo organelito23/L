@@ -1,0 +1,244 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A crevasse is a deep crack in the ice. Snow can cover the top, like a thin lid. Five weeks into the trip, Ninnis walks over one with his sledge and the best dogs. The lid breaks. He's never seen again.",
+ "lineas": [
+  {
+   "texto": "A crevasse is a deep crack in the ice.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.785
+  },
+  {
+   "texto": "Snow can cover the top, like a thin lid.",
+   "parrafo": 0,
+   "t0": 3.236,
+   "dur": 2.379
+  },
+  {
+   "texto": "Five weeks into the trip, Ninnis walks over one with his sledge and the best dogs.",
+   "parrafo": 0,
+   "t0": 6.064,
+   "dur": 4.567
+  },
+  {
+   "texto": "The lid breaks.",
+   "parrafo": 0,
+   "t0": 11.081,
+   "dur": 1.027
+  },
+  {
+   "texto": "He's never seen again.",
+   "parrafo": 0,
+   "t0": 12.557,
+   "dur": 1.25
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crevasse",
+   "inicio": 0.14,
+   "dur": 0.68
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.96,
+   "dur": 0.12
+  },
+  {
+   "palabra": "deep",
+   "inicio": 1.08,
+   "dur": 0.38
+  },
+  {
+   "palabra": "crack",
+   "inicio": 1.46,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.86,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.1,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ice.",
+   "inicio": 2.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Snow",
+   "inicio": 3.236,
+   "dur": 0.3
+  },
+  {
+   "palabra": "can",
+   "inicio": 3.536,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cover",
+   "inicio": 3.776,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.996,
+   "dur": 0.16
+  },
+  {
+   "palabra": "top,",
+   "inicio": 4.156,
+   "dur": 0.26
+  },
+  {
+   "palabra": "like",
+   "inicio": 4.616,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.756,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thin",
+   "inicio": 4.876,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lid.",
+   "inicio": 5.116,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Five",
+   "inicio": 6.064,
+   "dur": 0.28
+  },
+  {
+   "palabra": "weeks",
+   "inicio": 6.344,
+   "dur": 0.32
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.664,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.924,
+   "dur": 0.14
+  },
+  {
+   "palabra": "trip,",
+   "inicio": 7.064,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Ninnis",
+   "inicio": 7.544,
+   "dur": 0.3
+  },
+  {
+   "palabra": "walks",
+   "inicio": 7.844,
+   "dur": 0.2
+  },
+  {
+   "palabra": "over",
+   "inicio": 8.044,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one",
+   "inicio": 8.344,
+   "dur": 0.28
+  },
+  {
+   "palabra": "with",
+   "inicio": 8.624,
+   "dur": 0.22
+  },
+  {
+   "palabra": "his",
+   "inicio": 8.844,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sledge",
+   "inicio": 8.964,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.424,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.604,
+   "dur": 0.12
+  },
+  {
+   "palabra": "best",
+   "inicio": 9.724,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dogs.",
+   "inicio": 9.984,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 11.081,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lid",
+   "inicio": 11.221,
+   "dur": 0.26
+  },
+  {
+   "palabra": "breaks.",
+   "inicio": 11.481,
+   "dur": 0.32
+  },
+  {
+   "palabra": "He's",
+   "inicio": 12.557,
+   "dur": 0.22
+  },
+  {
+   "palabra": "never",
+   "inicio": 12.777,
+   "dur": 0.22
+  },
+  {
+   "palabra": "seen",
+   "inicio": 12.997,
+   "dur": 0.26
+  },
+  {
+   "palabra": "again.",
+   "inicio": 13.257,
+   "dur": 0.28
+  }
+ ]
+}
