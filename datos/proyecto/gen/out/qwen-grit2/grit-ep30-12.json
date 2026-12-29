@@ -1,0 +1,233 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Meanwhile, the air in their chamber is getting worse. Normal air is about twenty one percent oxygen. In the cave, it falls to about fifteen. With that little oxygen, you get headaches, you feel dizzy, and you can't think straight.",
+ "lineas": [
+  {
+   "texto": "Meanwhile, the air in their chamber is getting worse.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.625
+  },
+  {
+   "texto": "Normal air is about twenty one percent oxygen.",
+   "parrafo": 0,
+   "t0": 3.075,
+   "dur": 2.91
+  },
+  {
+   "texto": "In the cave, it falls to about fifteen.",
+   "parrafo": 0,
+   "t0": 6.435,
+   "dur": 2.373
+  },
+  {
+   "texto": "With that little oxygen, you get headaches, you feel dizzy, and you can't think straight.",
+   "parrafo": 0,
+   "t0": 9.259,
+   "dur": 5.104
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Meanwhile,",
+   "inicio": 0.0,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.68,
+   "dur": 0.1
+  },
+  {
+   "palabra": "air",
+   "inicio": 0.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 1.04,
+   "dur": 0.12
+  },
+  {
+   "palabra": "their",
+   "inicio": 1.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "chamber",
+   "inicio": 1.28,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.62,
+   "dur": 0.22
+  },
+  {
+   "palabra": "getting",
+   "inicio": 1.84,
+   "dur": 0.2
+  },
+  {
+   "palabra": "worse.",
+   "inicio": 2.04,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Normal",
+   "inicio": 3.075,
+   "dur": 0.34
+  },
+  {
+   "palabra": "air",
+   "inicio": 3.415,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.815,
+   "dur": 0.18
+  },
+  {
+   "palabra": "about",
+   "inicio": 3.995,
+   "dur": 0.2
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 4.195,
+   "dur": 0.36
+  },
+  {
+   "palabra": "one",
+   "inicio": 4.555,
+   "dur": 0.28
+  },
+  {
+   "palabra": "percent",
+   "inicio": 4.835,
+   "dur": 0.36
+  },
+  {
+   "palabra": "oxygen.",
+   "inicio": 5.195,
+   "dur": 0.42
+  },
+  {
+   "palabra": "In",
+   "inicio": 6.435,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.595,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cave,",
+   "inicio": 6.695,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it",
+   "inicio": 7.095,
+   "dur": 0.1
+  },
+  {
+   "palabra": "falls",
+   "inicio": 7.195,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.415,
+   "dur": 0.24
+  },
+  {
+   "palabra": "about",
+   "inicio": 7.655,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fifteen.",
+   "inicio": 7.855,
+   "dur": 0.46
+  },
+  {
+   "palabra": "With",
+   "inicio": 9.259,
+   "dur": 0.16
+  },
+  {
+   "palabra": "that",
+   "inicio": 9.419,
+   "dur": 0.26
+  },
+  {
+   "palabra": "little",
+   "inicio": 9.679,
+   "dur": 0.3
+  },
+  {
+   "palabra": "oxygen,",
+   "inicio": 9.979,
+   "dur": 0.62
+  },
+  {
+   "palabra": "you",
+   "inicio": 10.839,
+   "dur": 0.06
+  },
+  {
+   "palabra": "get",
+   "inicio": 10.899,
+   "dur": 0.2
+  },
+  {
+   "palabra": "headaches,",
+   "inicio": 11.099,
+   "dur": 0.36
+  },
+  {
+   "palabra": "you",
+   "inicio": 11.699,
+   "dur": 0.06
+  },
+  {
+   "palabra": "feel",
+   "inicio": 11.759,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dizzy,",
+   "inicio": 11.999,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.779,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 12.979,
+   "dur": 0.12
+  },
+  {
+   "palabra": "can't",
+   "inicio": 13.099,
+   "dur": 0.38
+  },
+  {
+   "palabra": "think",
+   "inicio": 13.479,
+   "dur": 0.18
+  },
+  {
+   "palabra": "straight.",
+   "inicio": 13.659,
+   "dur": 0.32
+  }
+ ]
+}
