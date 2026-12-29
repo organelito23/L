@@ -1,0 +1,347 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Subí corriendo las escaleras. La puerta del cuarto estaba abierta, y la cuna se seguía meciendo sola. Mi primito estaba dormido, tranquilo. No había nadie. Respiré. Y entonces miré el monitor que tenía en la mano. En la pantalla se veía el cuarto, la cuna... y a mí, parado al lado. Y detrás de mí, agachada, la cosa flaca. Con un dedo en la boca.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.42,
+   "dur": 0.14
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.56,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Subí",
+   "inicio": 1.278,
+   "dur": 0.44
+  },
+  {
+   "palabra": "corriendo",
+   "inicio": 1.718,
+   "dur": 0.42
+  },
+  {
+   "palabra": "las",
+   "inicio": 2.138,
+   "dur": 0.18
+  },
+  {
+   "palabra": "escaleras.",
+   "inicio": 2.318,
+   "dur": 0.58
+  },
+  {
+   "palabra": "La",
+   "inicio": 3.544,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 3.664,
+   "dur": 0.24
+  },
+  {
+   "palabra": "del",
+   "inicio": 3.904,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 4.164,
+   "dur": 0.3
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 4.464,
+   "dur": 0.36
+  },
+  {
+   "palabra": "abierta,",
+   "inicio": 4.824,
+   "dur": 0.6
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.764,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.024,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuna",
+   "inicio": 6.164,
+   "dur": 0.26
+  },
+  {
+   "palabra": "se",
+   "inicio": 6.424,
+   "dur": 0.16
+  },
+  {
+   "palabra": "seguía",
+   "inicio": 6.584,
+   "dur": 0.3
+  },
+  {
+   "palabra": "meciendo",
+   "inicio": 6.884,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sola.",
+   "inicio": 7.264,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Mi",
+   "inicio": 8.166,
+   "dur": 0.14
+  },
+  {
+   "palabra": "primito",
+   "inicio": 8.306,
+   "dur": 0.32
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 8.626,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dormido,",
+   "inicio": 8.826,
+   "dur": 0.52
+  },
+  {
+   "palabra": "tranquilo.",
+   "inicio": 9.466,
+   "dur": 0.44
+  },
+  {
+   "palabra": "No",
+   "inicio": 10.452,
+   "dur": 0.16
+  },
+  {
+   "palabra": "había",
+   "inicio": 10.612,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 10.752,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Respiré.",
+   "inicio": 11.754,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Y",
+   "inicio": 12.891,
+   "dur": 0.14
+  },
+  {
+   "palabra": "entonces",
+   "inicio": 13.031,
+   "dur": 0.34
+  },
+  {
+   "palabra": "miré",
+   "inicio": 13.371,
+   "dur": 0.44
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.811,
+   "dur": 0.08
+  },
+  {
+   "palabra": "monitor",
+   "inicio": 13.891,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.271,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 14.431,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.711,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.851,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mano.",
+   "inicio": 14.931,
+   "dur": 0.22
+  },
+  {
+   "palabra": "En",
+   "inicio": 15.769,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.909,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pantalla",
+   "inicio": 16.009,
+   "dur": 0.32
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.329,
+   "dur": 0.24
+  },
+  {
+   "palabra": "veía",
+   "inicio": 16.569,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.849,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto,",
+   "inicio": 16.949,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.669,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cuna...",
+   "inicio": 17.749,
+   "dur": 0.76
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.509,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.829,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mí,",
+   "inicio": 18.889,
+   "dur": 0.2
+  },
+  {
+   "palabra": "parado",
+   "inicio": 19.209,
+   "dur": 0.4
+  },
+  {
+   "palabra": "al",
+   "inicio": 19.609,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lado.",
+   "inicio": 19.729,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20.606,
+   "dur": 0.14
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 20.746,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.126,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mí,",
+   "inicio": 21.226,
+   "dur": 0.24
+  },
+  {
+   "palabra": "agachada,",
+   "inicio": 21.906,
+   "dur": 0.54
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.766,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cosa",
+   "inicio": 22.926,
+   "dur": 0.3
+  },
+  {
+   "palabra": "flaca.",
+   "inicio": 23.226,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Con",
+   "inicio": 24.307,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.447,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dedo",
+   "inicio": 24.587,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.867,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.927,
+   "dur": 0.08
+  },
+  {
+   "palabra": "boca.",
+   "inicio": 25.007,
+   "dur": 0.18
+  }
+ ]
+}
