@@ -1,0 +1,315 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "On the fourth morning, a rescue sub finally hooks a strong rope into the open hatch. Then the robot attaches a second one. And slowly, the ship starts to pull them up. They stop twice on the way. At the surface, it takes almost half an hour to open their hatch. Then, fresh air.",
+ "lineas": [
+  {
+   "texto": "On the fourth morning, a rescue sub finally hooks a strong rope into the open hatch.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.303
+  },
+  {
+   "texto": "Then the robot attaches a second one.",
+   "parrafo": 0,
+   "t0": 5.753,
+   "dur": 2.039
+  },
+  {
+   "texto": "And slowly, the ship starts to pull them up.",
+   "parrafo": 0,
+   "t0": 8.242,
+   "dur": 2.548
+  },
+  {
+   "texto": "They stop twice on the way.",
+   "parrafo": 0,
+   "t0": 11.24,
+   "dur": 1.422
+  },
+  {
+   "texto": "At the surface, it takes almost half an hour to open their hatch.",
+   "parrafo": 0,
+   "t0": 13.112,
+   "dur": 3.476
+  },
+  {
+   "texto": "Then, fresh air.",
+   "parrafo": 0,
+   "t0": 17.037,
+   "dur": 1.129
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "On",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fourth",
+   "inicio": 0.32,
+   "dur": 0.34
+  },
+  {
+   "palabra": "morning,",
+   "inicio": 0.66,
+   "dur": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.32,
+   "dur": 0.08
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 1.4,
+   "dur": 0.42
+  },
+  {
+   "palabra": "sub",
+   "inicio": 1.82,
+   "dur": 0.42
+  },
+  {
+   "palabra": "finally",
+   "inicio": 2.24,
+   "dur": 0.5
+  },
+  {
+   "palabra": "hooks",
+   "inicio": 2.74,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.08,
+   "dur": 0.22
+  },
+  {
+   "palabra": "strong",
+   "inicio": 3.3,
+   "dur": 0.38
+  },
+  {
+   "palabra": "rope",
+   "inicio": 3.68,
+   "dur": 0.3
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.98,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "open",
+   "inicio": 4.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hatch.",
+   "inicio": 4.68,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Then",
+   "inicio": 5.753,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.893,
+   "dur": 0.12
+  },
+  {
+   "palabra": "robot",
+   "inicio": 6.013,
+   "dur": 0.28
+  },
+  {
+   "palabra": "attaches",
+   "inicio": 6.293,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.813,
+   "dur": 0.2
+  },
+  {
+   "palabra": "second",
+   "inicio": 7.013,
+   "dur": 0.24
+  },
+  {
+   "palabra": "one.",
+   "inicio": 7.253,
+   "dur": 0.3
+  },
+  {
+   "palabra": "And",
+   "inicio": 8.242,
+   "dur": 0.16
+  },
+  {
+   "palabra": "slowly,",
+   "inicio": 8.402,
+   "dur": 0.44
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.282,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 9.382,
+   "dur": 0.26
+  },
+  {
+   "palabra": "starts",
+   "inicio": 9.642,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 9.982,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pull",
+   "inicio": 10.162,
+   "dur": 0.18
+  },
+  {
+   "palabra": "them",
+   "inicio": 10.342,
+   "dur": 0.18
+  },
+  {
+   "palabra": "up.",
+   "inicio": 10.522,
+   "dur": 0.18
+  },
+  {
+   "palabra": "They",
+   "inicio": 11.24,
+   "dur": 0.16
+  },
+  {
+   "palabra": "stop",
+   "inicio": 11.4,
+   "dur": 0.2
+  },
+  {
+   "palabra": "twice",
+   "inicio": 11.6,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 11.92,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "way.",
+   "inicio": 12.3,
+   "dur": 0.2
+  },
+  {
+   "palabra": "At",
+   "inicio": 13.112,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.292,
+   "dur": 0.16
+  },
+  {
+   "palabra": "surface,",
+   "inicio": 13.452,
+   "dur": 0.38
+  },
+  {
+   "palabra": "it",
+   "inicio": 14.112,
+   "dur": 0.08
+  },
+  {
+   "palabra": "takes",
+   "inicio": 14.192,
+   "dur": 0.24
+  },
+  {
+   "palabra": "almost",
+   "inicio": 14.432,
+   "dur": 0.26
+  },
+  {
+   "palabra": "half",
+   "inicio": 14.692,
+   "dur": 0.34
+  },
+  {
+   "palabra": "an",
+   "inicio": 15.032,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hour",
+   "inicio": 15.192,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.372,
+   "dur": 0.18
+  },
+  {
+   "palabra": "open",
+   "inicio": 15.552,
+   "dur": 0.24
+  },
+  {
+   "palabra": "their",
+   "inicio": 15.792,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hatch.",
+   "inicio": 15.992,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Then,",
+   "inicio": 17.037,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fresh",
+   "inicio": 17.537,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air.",
+   "inicio": 17.657,
+   "dur": 0.32
+  }
+ ]
+}
