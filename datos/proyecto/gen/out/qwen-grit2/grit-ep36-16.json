@@ -1,0 +1,208 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Mawson walks the last hundred and sixty kilometers to his base alone. In February, he finally sees the hut. And he sees his ship, the Aurora, sailing away. It left just a few hours earlier.",
+ "lineas": [
+  {
+   "texto": "Mawson walks the last hundred and sixty kilometers to his base alone.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.157
+  },
+  {
+   "texto": "In February, he finally sees the hut.",
+   "parrafo": 0,
+   "t0": 4.607,
+   "dur": 2.374
+  },
+  {
+   "texto": "And he sees his ship, the Aurora, sailing away.",
+   "parrafo": 0,
+   "t0": 7.432,
+   "dur": 3.02
+  },
+  {
+   "texto": "It left just a few hours earlier.",
+   "parrafo": 0,
+   "t0": 10.902,
+   "dur": 2.124
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Mawson",
+   "inicio": 0.0,
+   "dur": 0.5
+  },
+  {
+   "palabra": "walks",
+   "inicio": 0.5,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.82,
+   "dur": 0.3
+  },
+  {
+   "palabra": "last",
+   "inicio": 1.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 1.4,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.84,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 2.06,
+   "dur": 0.3
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 2.36,
+   "dur": 0.5
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.86,
+   "dur": 0.3
+  },
+  {
+   "palabra": "his",
+   "inicio": 3.16,
+   "dur": 0.16
+  },
+  {
+   "palabra": "base",
+   "inicio": 3.32,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alone.",
+   "inicio": 3.52,
+   "dur": 0.36
+  },
+  {
+   "palabra": "In",
+   "inicio": 4.607,
+   "dur": 0.16
+  },
+  {
+   "palabra": "February,",
+   "inicio": 4.767,
+   "dur": 0.44
+  },
+  {
+   "palabra": "he",
+   "inicio": 5.487,
+   "dur": 0.08
+  },
+  {
+   "palabra": "finally",
+   "inicio": 5.567,
+   "dur": 0.4
+  },
+  {
+   "palabra": "sees",
+   "inicio": 5.967,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.327,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hut.",
+   "inicio": 6.547,
+   "dur": 0.2
+  },
+  {
+   "palabra": "And",
+   "inicio": 7.432,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he",
+   "inicio": 7.592,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sees",
+   "inicio": 7.692,
+   "dur": 0.26
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.952,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ship,",
+   "inicio": 8.212,
+   "dur": 0.32
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.832,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Aurora,",
+   "inicio": 8.932,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sailing",
+   "inicio": 9.572,
+   "dur": 0.26
+  },
+  {
+   "palabra": "away.",
+   "inicio": 9.832,
+   "dur": 0.36
+  },
+  {
+   "palabra": "It",
+   "inicio": 10.902,
+   "dur": 0.16
+  },
+  {
+   "palabra": "left",
+   "inicio": 11.062,
+   "dur": 0.22
+  },
+  {
+   "palabra": "just",
+   "inicio": 11.282,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.562,
+   "dur": 0.2
+  },
+  {
+   "palabra": "few",
+   "inicio": 11.762,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hours",
+   "inicio": 11.962,
+   "dur": 0.26
+  },
+  {
+   "palabra": "earlier.",
+   "inicio": 12.222,
+   "dur": 0.46
+  }
+ ]
+}
