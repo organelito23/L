@@ -1,6 +1,2 @@
-qwen-calena: ab-monitor-parte2b-l
-qwen-calena: leyenda-la-ciguapa-l
-qwen-calena: leyenda-el-coco-l
-qwen-calena: ab-airbnb-parte1-l
-qwen-calena: ab-airbnb-parte2a-l
-qwen-calena: ab-airbnb-parte2b-l
+qwen-calena: leyenda-el-coco-l2
+qwen-calena: ab-airbnb-parte2a-l2
