@@ -1,0 +1,370 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The other twenty two men stay behind. They turn the last two boats upside down and live under them. Shackleton's boat is hit by gales and giant waves. Ice builds up on it, so heavy it could tip the boat over. The men have to climb out and chip it off by hand. They navigate by the Sun, when they can see it at all.",
+ "lineas": [
+  {
+   "texto": "The other twenty two men stay behind.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.084
+  },
+  {
+   "texto": "They turn the last two boats upside down and live under them.",
+   "parrafo": 0,
+   "t0": 2.534,
+   "dur": 3.341
+  },
+  {
+   "texto": "Shackleton's boat is hit by gales and giant waves.",
+   "parrafo": 0,
+   "t0": 6.325,
+   "dur": 3.005
+  },
+  {
+   "texto": "Ice builds up on it, so heavy it could tip the boat over.",
+   "parrafo": 0,
+   "t0": 9.78,
+   "dur": 2.981
+  },
+  {
+   "texto": "The men have to climb out and chip it off by hand.",
+   "parrafo": 0,
+   "t0": 13.211,
+   "dur": 2.84
+  },
+  {
+   "texto": "They navigate by the Sun, when they can see it at all.",
+   "parrafo": 0,
+   "t0": 16.501,
+   "dur": 2.627
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "other",
+   "inicio": 0.12,
+   "dur": 0.16
+  },
+  {
+   "palabra": "twenty",
+   "inicio": 0.28,
+   "dur": 0.36
+  },
+  {
+   "palabra": "two",
+   "inicio": 0.64,
+   "dur": 0.22
+  },
+  {
+   "palabra": "men",
+   "inicio": 0.86,
+   "dur": 0.26
+  },
+  {
+   "palabra": "stay",
+   "inicio": 1.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "behind.",
+   "inicio": 1.44,
+   "dur": 0.3
+  },
+  {
+   "palabra": "They",
+   "inicio": 2.534,
+   "dur": 0.14
+  },
+  {
+   "palabra": "turn",
+   "inicio": 2.674,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.954,
+   "dur": 0.18
+  },
+  {
+   "palabra": "last",
+   "inicio": 3.134,
+   "dur": 0.2
+  },
+  {
+   "palabra": "two",
+   "inicio": 3.334,
+   "dur": 0.22
+  },
+  {
+   "palabra": "boats",
+   "inicio": 3.554,
+   "dur": 0.22
+  },
+  {
+   "palabra": "upside",
+   "inicio": 3.774,
+   "dur": 0.38
+  },
+  {
+   "palabra": "down",
+   "inicio": 4.154,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.554,
+   "dur": 0.24
+  },
+  {
+   "palabra": "live",
+   "inicio": 4.794,
+   "dur": 0.2
+  },
+  {
+   "palabra": "under",
+   "inicio": 4.994,
+   "dur": 0.36
+  },
+  {
+   "palabra": "them.",
+   "inicio": 5.354,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Shackleton's",
+   "inicio": 6.325,
+   "dur": 0.7
+  },
+  {
+   "palabra": "boat",
+   "inicio": 7.025,
+   "dur": 0.18
+  },
+  {
+   "palabra": "is",
+   "inicio": 7.205,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hit",
+   "inicio": 7.345,
+   "dur": 0.16
+  },
+  {
+   "palabra": "by",
+   "inicio": 7.505,
+   "dur": 0.18
+  },
+  {
+   "palabra": "gales",
+   "inicio": 7.685,
+   "dur": 0.48
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.165,
+   "dur": 0.22
+  },
+  {
+   "palabra": "giant",
+   "inicio": 8.385,
+   "dur": 0.3
+  },
+  {
+   "palabra": "waves.",
+   "inicio": 8.685,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Ice",
+   "inicio": 9.78,
+   "dur": 0.2
+  },
+  {
+   "palabra": "builds",
+   "inicio": 9.98,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up",
+   "inicio": 10.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.52,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it,",
+   "inicio": 10.68,
+   "dur": 0.12
+  },
+  {
+   "palabra": "so",
+   "inicio": 10.92,
+   "dur": 0.14
+  },
+  {
+   "palabra": "heavy",
+   "inicio": 11.06,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it",
+   "inicio": 11.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "could",
+   "inicio": 11.56,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tip",
+   "inicio": 11.7,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.86,
+   "dur": 0.2
+  },
+  {
+   "palabra": "boat",
+   "inicio": 12.06,
+   "dur": 0.18
+  },
+  {
+   "palabra": "over.",
+   "inicio": 12.24,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.211,
+   "dur": 0.12
+  },
+  {
+   "palabra": "men",
+   "inicio": 13.331,
+   "dur": 0.3
+  },
+  {
+   "palabra": "have",
+   "inicio": 13.631,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.851,
+   "dur": 0.14
+  },
+  {
+   "palabra": "climb",
+   "inicio": 13.991,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out",
+   "inicio": 14.211,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.511,
+   "dur": 0.14
+  },
+  {
+   "palabra": "chip",
+   "inicio": 14.651,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it",
+   "inicio": 14.871,
+   "dur": 0.14
+  },
+  {
+   "palabra": "off",
+   "inicio": 15.011,
+   "dur": 0.14
+  },
+  {
+   "palabra": "by",
+   "inicio": 15.151,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hand.",
+   "inicio": 15.411,
+   "dur": 0.36
+  },
+  {
+   "palabra": "They",
+   "inicio": 16.501,
+   "dur": 0.14
+  },
+  {
+   "palabra": "navigate",
+   "inicio": 16.641,
+   "dur": 0.42
+  },
+  {
+   "palabra": "by",
+   "inicio": 17.061,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.361,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Sun,",
+   "inicio": 17.501,
+   "dur": 0.28
+  },
+  {
+   "palabra": "when",
+   "inicio": 17.901,
+   "dur": 0.1
+  },
+  {
+   "palabra": "they",
+   "inicio": 18.001,
+   "dur": 0.14
+  },
+  {
+   "palabra": "can",
+   "inicio": 18.141,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 18.321,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 18.501,
+   "dur": 0.12
+  },
+  {
+   "palabra": "at",
+   "inicio": 18.621,
+   "dur": 0.12
+  },
+  {
+   "palabra": "all.",
+   "inicio": 18.741,
+   "dur": 0.2
+  }
+ ]
+}
