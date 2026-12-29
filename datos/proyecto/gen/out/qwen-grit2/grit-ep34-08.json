@@ -1,0 +1,239 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The hunger. The food starts to run out. The men try to hunt, but there isn't enough. So in January, three of them set off on foot across the frozen sea, toward Siberia, to get help. They're never seen again.",
+ "lineas": [
+  {
+   "texto": "The hunger.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.923
+  },
+  {
+   "texto": "The food starts to run out.",
+   "parrafo": 0,
+   "t0": 1.373,
+   "dur": 1.817
+  },
+  {
+   "texto": "The men try to hunt, but there isn't enough.",
+   "parrafo": 0,
+   "t0": 3.64,
+   "dur": 2.674
+  },
+  {
+   "texto": "So in January, three of them set off on foot across the frozen sea, toward Siberia, to get help.",
+   "parrafo": 0,
+   "t0": 6.764,
+   "dur": 6.489
+  },
+  {
+   "texto": "They're never seen again.",
+   "parrafo": 0,
+   "t0": 13.703,
+   "dur": 1.591
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hunger.",
+   "inicio": 0.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.373,
+   "dur": 0.12
+  },
+  {
+   "palabra": "food",
+   "inicio": 1.493,
+   "dur": 0.26
+  },
+  {
+   "palabra": "starts",
+   "inicio": 1.753,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.053,
+   "dur": 0.26
+  },
+  {
+   "palabra": "run",
+   "inicio": 2.313,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out.",
+   "inicio": 2.513,
+   "dur": 0.28
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.64,
+   "dur": 0.14
+  },
+  {
+   "palabra": "men",
+   "inicio": 3.78,
+   "dur": 0.22
+  },
+  {
+   "palabra": "try",
+   "inicio": 4.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.26,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hunt,",
+   "inicio": 4.38,
+   "dur": 0.32
+  },
+  {
+   "palabra": "but",
+   "inicio": 5.08,
+   "dur": 0.22
+  },
+  {
+   "palabra": "there",
+   "inicio": 5.3,
+   "dur": 0.2
+  },
+  {
+   "palabra": "isn't",
+   "inicio": 5.5,
+   "dur": 0.4
+  },
+  {
+   "palabra": "enough.",
+   "inicio": 5.9,
+   "dur": 0.24
+  },
+  {
+   "palabra": "So",
+   "inicio": 6.764,
+   "dur": 0.4
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.164,
+   "dur": 0.34
+  },
+  {
+   "palabra": "January,",
+   "inicio": 7.504,
+   "dur": 0.54
+  },
+  {
+   "palabra": "three",
+   "inicio": 8.444,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.644,
+   "dur": 0.18
+  },
+  {
+   "palabra": "them",
+   "inicio": 8.824,
+   "dur": 0.14
+  },
+  {
+   "palabra": "set",
+   "inicio": 8.964,
+   "dur": 0.22
+  },
+  {
+   "palabra": "off",
+   "inicio": 9.184,
+   "dur": 0.18
+  },
+  {
+   "palabra": "on",
+   "inicio": 9.364,
+   "dur": 0.18
+  },
+  {
+   "palabra": "foot",
+   "inicio": 9.544,
+   "dur": 0.22
+  },
+  {
+   "palabra": "across",
+   "inicio": 9.764,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.044,
+   "dur": 0.26
+  },
+  {
+   "palabra": "frozen",
+   "inicio": 10.304,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sea,",
+   "inicio": 10.604,
+   "dur": 0.5
+  },
+  {
+   "palabra": "toward",
+   "inicio": 11.264,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Siberia,",
+   "inicio": 11.484,
+   "dur": 0.72
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.364,
+   "dur": 0.08
+  },
+  {
+   "palabra": "get",
+   "inicio": 12.444,
+   "dur": 0.16
+  },
+  {
+   "palabra": "help.",
+   "inicio": 12.604,
+   "dur": 0.28
+  },
+  {
+   "palabra": "They're",
+   "inicio": 13.703,
+   "dur": 0.2
+  },
+  {
+   "palabra": "never",
+   "inicio": 13.903,
+   "dur": 0.32
+  },
+  {
+   "palabra": "seen",
+   "inicio": 14.223,
+   "dur": 0.3
+  },
+  {
+   "palabra": "again.",
+   "inicio": 14.523,
+   "dur": 0.36
+  }
+ ]
+}
