@@ -1,0 +1,300 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "From the lifeboat, Violet watches the Titanic go down. A little after two in the morning, it's gone. More than fifteen hundred people die. Most of them in the freezing water. In water that cold, a person can lose consciousness in about fifteen minutes. Violet holds the baby through the night.",
+ "lineas": [
+  {
+   "texto": "From the lifeboat, Violet watches the Titanic go down.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.484
+  },
+  {
+   "texto": "A little after two in the morning, it's gone.",
+   "parrafo": 0,
+   "t0": 3.934,
+   "dur": 2.587
+  },
+  {
+   "texto": "More than fifteen hundred people die.",
+   "parrafo": 0,
+   "t0": 6.972,
+   "dur": 2.408
+  },
+  {
+   "texto": "Most of them in the freezing water.",
+   "parrafo": 0,
+   "t0": 9.83,
+   "dur": 1.877
+  },
+  {
+   "texto": "In water that cold, a person can lose consciousness in about fifteen minutes.",
+   "parrafo": 0,
+   "t0": 12.157,
+   "dur": 3.969
+  },
+  {
+   "texto": "Violet holds the baby through the night.",
+   "parrafo": 0,
+   "t0": 16.576,
+   "dur": 1.935
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "From",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.2,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lifeboat,",
+   "inicio": 0.38,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Violet",
+   "inicio": 1.2,
+   "dur": 0.48
+  },
+  {
+   "palabra": "watches",
+   "inicio": 1.68,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.96,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Titanic",
+   "inicio": 2.2,
+   "dur": 0.42
+  },
+  {
+   "palabra": "go",
+   "inicio": 2.62,
+   "dur": 0.36
+  },
+  {
+   "palabra": "down.",
+   "inicio": 2.98,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 3.934,
+   "dur": 0.16
+  },
+  {
+   "palabra": "little",
+   "inicio": 4.094,
+   "dur": 0.22
+  },
+  {
+   "palabra": "after",
+   "inicio": 4.314,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two",
+   "inicio": 4.634,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.874,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.994,
+   "dur": 0.06
+  },
+  {
+   "palabra": "morning,",
+   "inicio": 5.054,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it's",
+   "inicio": 5.714,
+   "dur": 0.36
+  },
+  {
+   "palabra": "gone.",
+   "inicio": 6.074,
+   "dur": 0.2
+  },
+  {
+   "palabra": "More",
+   "inicio": 6.972,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 7.212,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fifteen",
+   "inicio": 7.452,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 7.852,
+   "dur": 0.48
+  },
+  {
+   "palabra": "people",
+   "inicio": 8.332,
+   "dur": 0.4
+  },
+  {
+   "palabra": "die.",
+   "inicio": 8.732,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Most",
+   "inicio": 9.83,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.13,
+   "dur": 0.2
+  },
+  {
+   "palabra": "them",
+   "inicio": 10.33,
+   "dur": 0.14
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.47,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.57,
+   "dur": 0.1
+  },
+  {
+   "palabra": "freezing",
+   "inicio": 10.67,
+   "dur": 0.3
+  },
+  {
+   "palabra": "water.",
+   "inicio": 10.97,
+   "dur": 0.4
+  },
+  {
+   "palabra": "In",
+   "inicio": 12.157,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water",
+   "inicio": 12.317,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 12.597,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cold,",
+   "inicio": 12.837,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.317,
+   "dur": 0.06
+  },
+  {
+   "palabra": "person",
+   "inicio": 13.337,
+   "dur": 0.26
+  },
+  {
+   "palabra": "can",
+   "inicio": 13.597,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lose",
+   "inicio": 13.797,
+   "dur": 0.18
+  },
+  {
+   "palabra": "consciousness",
+   "inicio": 13.977,
+   "dur": 0.6
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.577,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 14.857,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fifteen",
+   "inicio": 14.997,
+   "dur": 0.42
+  },
+  {
+   "palabra": "minutes.",
+   "inicio": 15.417,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Violet",
+   "inicio": 16.576,
+   "dur": 0.48
+  },
+  {
+   "palabra": "holds",
+   "inicio": 17.056,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.256,
+   "dur": 0.22
+  },
+  {
+   "palabra": "baby",
+   "inicio": 17.476,
+   "dur": 0.22
+  },
+  {
+   "palabra": "through",
+   "inicio": 17.696,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.936,
+   "dur": 0.14
+  },
+  {
+   "palabra": "night.",
+   "inicio": 18.076,
+   "dur": 0.2
+  }
+ ]
+}
