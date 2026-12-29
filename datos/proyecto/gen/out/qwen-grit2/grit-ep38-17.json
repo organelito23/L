@@ -1,0 +1,151 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "On the fifth day, a German shepherd named Bridget picks up her scent through the snow. The searchers start digging right where the dog shows them.",
+ "lineas": [
+  {
+   "texto": "On the fifth day, a German shepherd named Bridget picks up her scent through the snow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.791
+  },
+  {
+   "texto": "The searchers start digging right where the dog shows them.",
+   "parrafo": 0,
+   "t0": 5.241,
+   "dur": 3.077
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "On",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fifth",
+   "inicio": 0.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "day,",
+   "inicio": 0.56,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.08,
+   "dur": 0.06
+  },
+  {
+   "palabra": "German",
+   "inicio": 1.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "shepherd",
+   "inicio": 1.44,
+   "dur": 0.42
+  },
+  {
+   "palabra": "named",
+   "inicio": 1.86,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Bridget",
+   "inicio": 2.2,
+   "dur": 0.6
+  },
+  {
+   "palabra": "picks",
+   "inicio": 2.8,
+   "dur": 0.46
+  },
+  {
+   "palabra": "up",
+   "inicio": 3.26,
+   "dur": 0.2
+  },
+  {
+   "palabra": "her",
+   "inicio": 3.46,
+   "dur": 0.16
+  },
+  {
+   "palabra": "scent",
+   "inicio": 3.62,
+   "dur": 0.24
+  },
+  {
+   "palabra": "through",
+   "inicio": 3.86,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.1,
+   "dur": 0.14
+  },
+  {
+   "palabra": "snow.",
+   "inicio": 4.24,
+   "dur": 0.22
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.241,
+   "dur": 0.12
+  },
+  {
+   "palabra": "searchers",
+   "inicio": 5.361,
+   "dur": 0.46
+  },
+  {
+   "palabra": "start",
+   "inicio": 5.821,
+   "dur": 0.28
+  },
+  {
+   "palabra": "digging",
+   "inicio": 6.101,
+   "dur": 0.3
+  },
+  {
+   "palabra": "right",
+   "inicio": 6.401,
+   "dur": 0.42
+  },
+  {
+   "palabra": "where",
+   "inicio": 6.821,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.041,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dog",
+   "inicio": 7.201,
+   "dur": 0.24
+  },
+  {
+   "palabra": "shows",
+   "inicio": 7.441,
+   "dur": 0.34
+  },
+  {
+   "palabra": "them.",
+   "inicio": 7.781,
+   "dur": 0.3
+  }
+ ]
+}
