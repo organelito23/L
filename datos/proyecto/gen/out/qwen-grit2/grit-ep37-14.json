@@ -1,0 +1,162 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Jean lies there for about six hours. When her friend Wally finds her in the morning, she's stiff as a board. He rushes her to the hospital.",
+ "lineas": [
+  {
+   "texto": "Jean lies there for about six hours.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.638
+  },
+  {
+   "texto": "When her friend Wally finds her in the morning, she's stiff as a board.",
+   "parrafo": 0,
+   "t0": 3.088,
+   "dur": 4.161
+  },
+  {
+   "texto": "He rushes her to the hospital.",
+   "parrafo": 0,
+   "t0": 7.699,
+   "dur": 1.602
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Jean",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "lies",
+   "inicio": 0.36,
+   "dur": 0.36
+  },
+  {
+   "palabra": "there",
+   "inicio": 0.72,
+   "dur": 0.28
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "about",
+   "inicio": 1.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "six",
+   "inicio": 1.36,
+   "dur": 0.32
+  },
+  {
+   "palabra": "hours.",
+   "inicio": 1.68,
+   "dur": 0.4
+  },
+  {
+   "palabra": "When",
+   "inicio": 3.088,
+   "dur": 0.16
+  },
+  {
+   "palabra": "her",
+   "inicio": 3.248,
+   "dur": 0.18
+  },
+  {
+   "palabra": "friend",
+   "inicio": 3.428,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Wally",
+   "inicio": 3.788,
+   "dur": 0.44
+  },
+  {
+   "palabra": "finds",
+   "inicio": 4.228,
+   "dur": 0.36
+  },
+  {
+   "palabra": "her",
+   "inicio": 4.588,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.768,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.868,
+   "dur": 0.08
+  },
+  {
+   "palabra": "morning,",
+   "inicio": 4.948,
+   "dur": 0.32
+  },
+  {
+   "palabra": "she's",
+   "inicio": 5.728,
+   "dur": 0.34
+  },
+  {
+   "palabra": "stiff",
+   "inicio": 6.068,
+   "dur": 0.26
+  },
+  {
+   "palabra": "as",
+   "inicio": 6.328,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.668,
+   "dur": 0.08
+  },
+  {
+   "palabra": "board.",
+   "inicio": 6.748,
+   "dur": 0.26
+  },
+  {
+   "palabra": "He",
+   "inicio": 7.699,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rushes",
+   "inicio": 7.839,
+   "dur": 0.44
+  },
+  {
+   "palabra": "her",
+   "inicio": 8.279,
+   "dur": 0.12
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.399,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.539,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hospital.",
+   "inicio": 8.619,
+   "dur": 0.3
+  }
+ ]
+}
