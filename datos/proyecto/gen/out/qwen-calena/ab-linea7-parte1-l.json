@@ -1,0 +1,692 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "El último bus de la línea siete pasa a las once y cuarenta. Anoche lo cogí. Íbamos seis pasajeros, todos mirando para adelante. Nadie tenía celular. Nadie se movía. El bus pasó por mi paradero... y no paró. Timbré. Nada. Le grité al conductor, y por el espejo vi que no tenía cara. Solo una gorra. Entonces todos los pasajeros voltearon a mirarme. Al mismo tiempo. En el letrero de adelante, la ruta cambió. Ya no decía centro. Decía: paradero cero. El bus frenó en una calle que yo no conocía, y se abrió la puerta. Una señora, sin voltear, me dijo bajito: si te bajás, no volvés. Si te quedás, tampoco. ¿Me bajo en el paradero cero... o me quedo en el bus? Comentá A o B, y seguime: la que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "El",
+   "inicio": 0.0,
+   "dur": 0.46
+  },
+  {
+   "palabra": "último",
+   "inicio": 0.46,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bus",
+   "inicio": 0.72,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.02,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.14,
+   "dur": 0.1
+  },
+  {
+   "palabra": "línea",
+   "inicio": 1.24,
+   "dur": 0.2
+  },
+  {
+   "palabra": "siete",
+   "inicio": 1.44,
+   "dur": 0.36
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 1.8,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "las",
+   "inicio": 2.38,
+   "dur": 0.08
+  },
+  {
+   "palabra": "once",
+   "inicio": 2.46,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.78,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cuarenta.",
+   "inicio": 2.96,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Anoche",
+   "inicio": 3.98,
+   "dur": 0.42
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.4,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cogí.",
+   "inicio": 4.52,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Íbamos",
+   "inicio": 5.368,
+   "dur": 0.42
+  },
+  {
+   "palabra": "seis",
+   "inicio": 5.788,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pasajeros,",
+   "inicio": 6.048,
+   "dur": 0.68
+  },
+  {
+   "palabra": "todos",
+   "inicio": 7.128,
+   "dur": 0.28
+  },
+  {
+   "palabra": "mirando",
+   "inicio": 7.408,
+   "dur": 0.52
+  },
+  {
+   "palabra": "para",
+   "inicio": 7.928,
+   "dur": 0.22
+  },
+  {
+   "palabra": "adelante.",
+   "inicio": 8.148,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Nadie",
+   "inicio": 9.148,
+   "dur": 0.38
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 9.528,
+   "dur": 0.26
+  },
+  {
+   "palabra": "celular.",
+   "inicio": 9.788,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Nadie",
+   "inicio": 10.862,
+   "dur": 0.44
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.302,
+   "dur": 0.08
+  },
+  {
+   "palabra": "movía.",
+   "inicio": 11.382,
+   "dur": 0.44
+  },
+  {
+   "palabra": "El",
+   "inicio": 12.386,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bus",
+   "inicio": 12.566,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pasó",
+   "inicio": 12.766,
+   "dur": 0.32
+  },
+  {
+   "palabra": "por",
+   "inicio": 13.086,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mi",
+   "inicio": 13.326,
+   "dur": 0.12
+  },
+  {
+   "palabra": "paradero...",
+   "inicio": 13.446,
+   "dur": 0.98
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.426,
+   "dur": 0.28
+  },
+  {
+   "palabra": "no",
+   "inicio": 14.706,
+   "dur": 0.18
+  },
+  {
+   "palabra": "paró.",
+   "inicio": 14.886,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Timbré.",
+   "inicio": 15.832,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Nada.",
+   "inicio": 16.834,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Le",
+   "inicio": 17.74,
+   "dur": 0.16
+  },
+  {
+   "palabra": "grité",
+   "inicio": 17.9,
+   "dur": 0.28
+  },
+  {
+   "palabra": "al",
+   "inicio": 18.18,
+   "dur": 0.08
+  },
+  {
+   "palabra": "conductor,",
+   "inicio": 18.26,
+   "dur": 0.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.22,
+   "dur": 0.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 19.58,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.78,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espejo",
+   "inicio": 19.88,
+   "dur": 0.5
+  },
+  {
+   "palabra": "vi",
+   "inicio": 20.38,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.6,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 20.74,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 20.88,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cara.",
+   "inicio": 21.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 22.029,
+   "dur": 0.38
+  },
+  {
+   "palabra": "una",
+   "inicio": 22.409,
+   "dur": 0.2
+  },
+  {
+   "palabra": "gorra.",
+   "inicio": 22.609,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Entonces",
+   "inicio": 23.609,
+   "dur": 0.317
+  },
+  {
+   "palabra": "todos",
+   "inicio": 23.961,
+   "dur": 0.317
+  },
+  {
+   "palabra": "los",
+   "inicio": 24.313,
+   "dur": 0.317
+  },
+  {
+   "palabra": "pasajeros",
+   "inicio": 24.665,
+   "dur": 0.317
+  },
+  {
+   "palabra": "voltearon",
+   "inicio": 25.017,
+   "dur": 0.317
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.369,
+   "dur": 0.317
+  },
+  {
+   "palabra": "mirarme.",
+   "inicio": 25.722,
+   "dur": 0.317
+  },
+  {
+   "palabra": "Al",
+   "inicio": 26.841,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 27.021,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tiempo.",
+   "inicio": 27.221,
+   "dur": 0.34
+  },
+  {
+   "palabra": "En",
+   "inicio": 28.23,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.41,
+   "dur": 0.14
+  },
+  {
+   "palabra": "letrero",
+   "inicio": 28.55,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.99,
+   "dur": 0.12
+  },
+  {
+   "palabra": "adelante,",
+   "inicio": 29.11,
+   "dur": 0.46
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.01,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ruta",
+   "inicio": 30.29,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cambió.",
+   "inicio": 30.59,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Ya",
+   "inicio": 31.583,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 31.823,
+   "dur": 0.16
+  },
+  {
+   "palabra": "decía",
+   "inicio": 31.983,
+   "dur": 0.3
+  },
+  {
+   "palabra": "centro.",
+   "inicio": 32.283,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Decía:",
+   "inicio": 33.319,
+   "dur": 0.54
+  },
+  {
+   "palabra": "paradero",
+   "inicio": 34.219,
+   "dur": 0.5
+  },
+  {
+   "palabra": "cero.",
+   "inicio": 34.719,
+   "dur": 0.34
+  },
+  {
+   "palabra": "El",
+   "inicio": 35.648,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bus",
+   "inicio": 35.808,
+   "dur": 0.2
+  },
+  {
+   "palabra": "frenó",
+   "inicio": 36.008,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 36.408,
+   "dur": 0.1
+  },
+  {
+   "palabra": "una",
+   "inicio": 36.508,
+   "dur": 0.16
+  },
+  {
+   "palabra": "calle",
+   "inicio": 36.668,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 36.968,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yo",
+   "inicio": 37.128,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 37.288,
+   "dur": 0.1
+  },
+  {
+   "palabra": "conocía,",
+   "inicio": 37.388,
+   "dur": 0.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.248,
+   "dur": 0.34
+  },
+  {
+   "palabra": "se",
+   "inicio": 38.588,
+   "dur": 0.1
+  },
+  {
+   "palabra": "abrió",
+   "inicio": 38.688,
+   "dur": 0.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.968,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta.",
+   "inicio": 39.068,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Una",
+   "inicio": 40.06,
+   "dur": 0.2
+  },
+  {
+   "palabra": "señora,",
+   "inicio": 40.26,
+   "dur": 0.4
+  },
+  {
+   "palabra": "sin",
+   "inicio": 40.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "voltear,",
+   "inicio": 40.96,
+   "dur": 0.52
+  },
+  {
+   "palabra": "me",
+   "inicio": 41.74,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dijo",
+   "inicio": 41.92,
+   "dur": 0.2
+  },
+  {
+   "palabra": "bajito:",
+   "inicio": 42.12,
+   "dur": 0.46
+  },
+  {
+   "palabra": "si",
+   "inicio": 43.12,
+   "dur": 0.18
+  },
+  {
+   "palabra": "te",
+   "inicio": 43.3,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bajás,",
+   "inicio": 43.44,
+   "dur": 0.42
+  },
+  {
+   "palabra": "no",
+   "inicio": 44.1,
+   "dur": 0.12
+  },
+  {
+   "palabra": "volvés.",
+   "inicio": 44.22,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Si",
+   "inicio": 45.261,
+   "dur": 0.2
+  },
+  {
+   "palabra": "te",
+   "inicio": 45.461,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quedás,",
+   "inicio": 45.601,
+   "dur": 0.42
+  },
+  {
+   "palabra": "tampoco.",
+   "inicio": 46.181,
+   "dur": 0.2
+  },
+  {
+   "palabra": "¿Me",
+   "inicio": 47.167,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bajo",
+   "inicio": 47.327,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 47.587,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 47.767,
+   "dur": 0.08
+  },
+  {
+   "palabra": "paradero",
+   "inicio": 47.847,
+   "dur": 0.44
+  },
+  {
+   "palabra": "cero...",
+   "inicio": 48.287,
+   "dur": 0.62
+  },
+  {
+   "palabra": "o",
+   "inicio": 48.907,
+   "dur": 0.28
+  },
+  {
+   "palabra": "me",
+   "inicio": 49.187,
+   "dur": 0.16
+  },
+  {
+   "palabra": "quedo",
+   "inicio": 49.347,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 49.647,
+   "dur": 0.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 49.727,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bus?",
+   "inicio": 49.827,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 50.762,
+   "dur": 0.52
+  },
+  {
+   "palabra": "A",
+   "inicio": 51.282,
+   "dur": 0.3
+  },
+  {
+   "palabra": "o",
+   "inicio": 51.582,
+   "dur": 0.1
+  },
+  {
+   "palabra": "B,",
+   "inicio": 51.682,
+   "dur": 0.18
+  },
+  {
+   "palabra": "y",
+   "inicio": 52.262,
+   "dur": 0.06
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 52.322,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 53.162,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 53.342,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gane",
+   "inicio": 53.482,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 53.782,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 53.982,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 54.102,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 54.342,
+   "dur": 0.28
+  }
+ ]
+}
