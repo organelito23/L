@@ -1,0 +1,182 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The doctors thought they might have to cut off her legs. But the color comes back to her skin. In the end, she goes home with just blisters on her toes.",
+ "lineas": [
+  {
+   "texto": "The doctors thought they might have to cut off her legs.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.587
+  },
+  {
+   "texto": "But the color comes back to her skin.",
+   "parrafo": 0,
+   "t0": 3.037,
+   "dur": 2.377
+  },
+  {
+   "texto": "In the end, she goes home with just blisters on her toes.",
+   "parrafo": 0,
+   "t0": 5.864,
+   "dur": 3.337
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "doctors",
+   "inicio": 0.12,
+   "dur": 0.38
+  },
+  {
+   "palabra": "thought",
+   "inicio": 0.5,
+   "dur": 0.26
+  },
+  {
+   "palabra": "they",
+   "inicio": 0.76,
+   "dur": 0.18
+  },
+  {
+   "palabra": "might",
+   "inicio": 0.94,
+   "dur": 0.16
+  },
+  {
+   "palabra": "have",
+   "inicio": 1.1,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.28,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cut",
+   "inicio": 1.42,
+   "dur": 0.18
+  },
+  {
+   "palabra": "off",
+   "inicio": 1.6,
+   "dur": 0.18
+  },
+  {
+   "palabra": "her",
+   "inicio": 1.78,
+   "dur": 0.14
+  },
+  {
+   "palabra": "legs.",
+   "inicio": 1.92,
+   "dur": 0.34
+  },
+  {
+   "palabra": "But",
+   "inicio": 3.037,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.217,
+   "dur": 0.18
+  },
+  {
+   "palabra": "color",
+   "inicio": 3.397,
+   "dur": 0.36
+  },
+  {
+   "palabra": "comes",
+   "inicio": 3.757,
+   "dur": 0.36
+  },
+  {
+   "palabra": "back",
+   "inicio": 4.117,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.437,
+   "dur": 0.2
+  },
+  {
+   "palabra": "her",
+   "inicio": 4.637,
+   "dur": 0.16
+  },
+  {
+   "palabra": "skin.",
+   "inicio": 4.797,
+   "dur": 0.3
+  },
+  {
+   "palabra": "In",
+   "inicio": 5.864,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.024,
+   "dur": 0.16
+  },
+  {
+   "palabra": "end,",
+   "inicio": 6.184,
+   "dur": 0.24
+  },
+  {
+   "palabra": "she",
+   "inicio": 6.604,
+   "dur": 0.12
+  },
+  {
+   "palabra": "goes",
+   "inicio": 6.724,
+   "dur": 0.2
+  },
+  {
+   "palabra": "home",
+   "inicio": 6.924,
+   "dur": 0.32
+  },
+  {
+   "palabra": "with",
+   "inicio": 7.244,
+   "dur": 0.22
+  },
+  {
+   "palabra": "just",
+   "inicio": 7.464,
+   "dur": 0.22
+  },
+  {
+   "palabra": "blisters",
+   "inicio": 7.684,
+   "dur": 0.56
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.244,
+   "dur": 0.22
+  },
+  {
+   "palabra": "her",
+   "inicio": 8.464,
+   "dur": 0.1
+  },
+  {
+   "palabra": "toes.",
+   "inicio": 8.564,
+   "dur": 0.24
+  }
+ ]
+}
