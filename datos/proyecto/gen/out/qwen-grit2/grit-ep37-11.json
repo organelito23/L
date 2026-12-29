@@ -1,0 +1,147 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Jean makes it to her friend's yard. She's almost at the door. And then she falls into the snow, and she doesn't get up.",
+ "lineas": [
+  {
+   "texto": "Jean makes it to her friend's yard.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.734
+  },
+  {
+   "texto": "She's almost at the door.",
+   "parrafo": 0,
+   "t0": 2.184,
+   "dur": 1.531
+  },
+  {
+   "texto": "And then she falls into the snow, and she doesn't get up.",
+   "parrafo": 0,
+   "t0": 4.165,
+   "dur": 3.384
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Jean",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "makes",
+   "inicio": 0.24,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it",
+   "inicio": 0.54,
+   "dur": 0.12
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.66,
+   "dur": 0.14
+  },
+  {
+   "palabra": "her",
+   "inicio": 0.8,
+   "dur": 0.1
+  },
+  {
+   "palabra": "friend's",
+   "inicio": 0.9,
+   "dur": 0.38
+  },
+  {
+   "palabra": "yard.",
+   "inicio": 1.28,
+   "dur": 0.22
+  },
+  {
+   "palabra": "She's",
+   "inicio": 2.184,
+   "dur": 0.36
+  },
+  {
+   "palabra": "almost",
+   "inicio": 2.544,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 2.844,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.144,
+   "dur": 0.1
+  },
+  {
+   "palabra": "door.",
+   "inicio": 3.244,
+   "dur": 0.22
+  },
+  {
+   "palabra": "And",
+   "inicio": 4.165,
+   "dur": 0.18
+  },
+  {
+   "palabra": "then",
+   "inicio": 4.345,
+   "dur": 0.12
+  },
+  {
+   "palabra": "she",
+   "inicio": 4.465,
+   "dur": 0.18
+  },
+  {
+   "palabra": "falls",
+   "inicio": 4.645,
+   "dur": 0.26
+  },
+  {
+   "palabra": "into",
+   "inicio": 4.905,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.165,
+   "dur": 0.16
+  },
+  {
+   "palabra": "snow,",
+   "inicio": 5.325,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 6.005,
+   "dur": 0.18
+  },
+  {
+   "palabra": "she",
+   "inicio": 6.185,
+   "dur": 0.32
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 6.505,
+   "dur": 0.5
+  },
+  {
+   "palabra": "get",
+   "inicio": 7.005,
+   "dur": 0.18
+  },
+  {
+   "palabra": "up.",
+   "inicio": 7.185,
+   "dur": 0.22
+  }
+ ]
+}
