@@ -1,0 +1,270 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The rain. The monsoon is coming. More storms are on the way, and if they hit, the whole cave could fill with water. Pumps pull out more than a billion liters of water. People search the mountain for another way in. They don't find one.",
+ "lineas": [
+  {
+   "texto": "The rain.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.805
+  },
+  {
+   "texto": "The monsoon is coming.",
+   "parrafo": 0,
+   "t0": 1.255,
+   "dur": 1.687
+  },
+  {
+   "texto": "More storms are on the way, and if they hit, the whole cave could fill with water.",
+   "parrafo": 0,
+   "t0": 3.393,
+   "dur": 4.548
+  },
+  {
+   "texto": "Pumps pull out more than a billion liters of water.",
+   "parrafo": 0,
+   "t0": 8.391,
+   "dur": 2.947
+  },
+  {
+   "texto": "People search the mountain for another way in.",
+   "parrafo": 0,
+   "t0": 11.788,
+   "dur": 2.498
+  },
+  {
+   "texto": "They don't find one.",
+   "parrafo": 0,
+   "t0": 14.736,
+   "dur": 1.253
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rain.",
+   "inicio": 0.16,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.255,
+   "dur": 0.12
+  },
+  {
+   "palabra": "monsoon",
+   "inicio": 1.375,
+   "dur": 0.6
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.975,
+   "dur": 0.24
+  },
+  {
+   "palabra": "coming.",
+   "inicio": 2.215,
+   "dur": 0.3
+  },
+  {
+   "palabra": "More",
+   "inicio": 3.393,
+   "dur": 0.28
+  },
+  {
+   "palabra": "storms",
+   "inicio": 3.673,
+   "dur": 0.38
+  },
+  {
+   "palabra": "are",
+   "inicio": 4.053,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.353,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.493,
+   "dur": 0.1
+  },
+  {
+   "palabra": "way,",
+   "inicio": 4.593,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.133,
+   "dur": 0.24
+  },
+  {
+   "palabra": "if",
+   "inicio": 5.373,
+   "dur": 0.16
+  },
+  {
+   "palabra": "they",
+   "inicio": 5.533,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hit,",
+   "inicio": 5.673,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.113,
+   "dur": 0.08
+  },
+  {
+   "palabra": "whole",
+   "inicio": 6.193,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cave",
+   "inicio": 6.413,
+   "dur": 0.34
+  },
+  {
+   "palabra": "could",
+   "inicio": 6.753,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fill",
+   "inicio": 6.993,
+   "dur": 0.22
+  },
+  {
+   "palabra": "with",
+   "inicio": 7.213,
+   "dur": 0.18
+  },
+  {
+   "palabra": "water.",
+   "inicio": 7.393,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Pumps",
+   "inicio": 8.391,
+   "dur": 0.38
+  },
+  {
+   "palabra": "pull",
+   "inicio": 8.771,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out",
+   "inicio": 9.011,
+   "dur": 0.18
+  },
+  {
+   "palabra": "more",
+   "inicio": 9.191,
+   "dur": 0.18
+  },
+  {
+   "palabra": "than",
+   "inicio": 9.371,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.571,
+   "dur": 0.1
+  },
+  {
+   "palabra": "billion",
+   "inicio": 9.671,
+   "dur": 0.42
+  },
+  {
+   "palabra": "liters",
+   "inicio": 10.091,
+   "dur": 0.4
+  },
+  {
+   "palabra": "of",
+   "inicio": 10.491,
+   "dur": 0.28
+  },
+  {
+   "palabra": "water.",
+   "inicio": 10.771,
+   "dur": 0.28
+  },
+  {
+   "palabra": "People",
+   "inicio": 11.788,
+   "dur": 0.3
+  },
+  {
+   "palabra": "search",
+   "inicio": 12.088,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.368,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mountain",
+   "inicio": 12.608,
+   "dur": 0.3
+  },
+  {
+   "palabra": "for",
+   "inicio": 12.908,
+   "dur": 0.26
+  },
+  {
+   "palabra": "another",
+   "inicio": 13.168,
+   "dur": 0.24
+  },
+  {
+   "palabra": "way",
+   "inicio": 13.408,
+   "dur": 0.34
+  },
+  {
+   "palabra": "in.",
+   "inicio": 13.748,
+   "dur": 0.26
+  },
+  {
+   "palabra": "They",
+   "inicio": 14.736,
+   "dur": 0.14
+  },
+  {
+   "palabra": "don't",
+   "inicio": 14.876,
+   "dur": 0.28
+  },
+  {
+   "palabra": "find",
+   "inicio": 15.156,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one.",
+   "inicio": 15.376,
+   "dur": 0.32
+  }
+ ]
+}
