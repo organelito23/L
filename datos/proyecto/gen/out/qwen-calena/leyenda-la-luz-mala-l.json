@@ -1,0 +1,767 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si de noche, en el campo, ves una luz flotando cerquita del suelo... no la sigás. Es la Luz Mala, la leyenda más famosa del campo argentino. Aparece en noches sin luna, a lo lejos, cerca del horizonte. Y a veces, en vez de irse, se te viene encima. Los abuelos dicen que es un alma en pena, un difunto que anda buscando su sepultura. Otros le dicen el farol del Diablo. Pero también dicen que donde se apaga hay un entierro: plata y oro que alguien escondió hace años. Por eso, cuando la ves, hay que rezar, mirar al cielo y morder la vaina del cuchillo. Y al otro día, cavar justo ahí. Pero si cavás sin haber rezado, te pasan cosas terribles. Los científicos dicen que es fósforo, gas de cosas que se pudren bajo la tierra. Pero entonces explicame por qué la luz se mueve... cuando vos te movés.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 0.32,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.98,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "campo,",
+   "inicio": 1.32,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ves",
+   "inicio": 2.04,
+   "dur": 0.26
+  },
+  {
+   "palabra": "una",
+   "inicio": 2.3,
+   "dur": 0.22
+  },
+  {
+   "palabra": "luz",
+   "inicio": 2.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "flotando",
+   "inicio": 2.7,
+   "dur": 0.56
+  },
+  {
+   "palabra": "cerquita",
+   "inicio": 3.26,
+   "dur": 0.5
+  },
+  {
+   "palabra": "del",
+   "inicio": 3.76,
+   "dur": 0.14
+  },
+  {
+   "palabra": "suelo...",
+   "inicio": 3.9,
+   "dur": 1.12
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.02,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.12,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sigás.",
+   "inicio": 5.24,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Es",
+   "inicio": 6.247,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.407,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Luz",
+   "inicio": 6.547,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Mala,",
+   "inicio": 6.747,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.367,
+   "dur": 0.26
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 7.627,
+   "dur": 0.44
+  },
+  {
+   "palabra": "más",
+   "inicio": 8.067,
+   "dur": 0.24
+  },
+  {
+   "palabra": "famosa",
+   "inicio": 8.307,
+   "dur": 0.46
+  },
+  {
+   "palabra": "del",
+   "inicio": 8.767,
+   "dur": 0.16
+  },
+  {
+   "palabra": "campo",
+   "inicio": 8.927,
+   "dur": 0.22
+  },
+  {
+   "palabra": "argentino.",
+   "inicio": 9.147,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Aparece",
+   "inicio": 10.34,
+   "dur": 0.54
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.88,
+   "dur": 0.14
+  },
+  {
+   "palabra": "noches",
+   "inicio": 11.02,
+   "dur": 0.36
+  },
+  {
+   "palabra": "sin",
+   "inicio": 11.38,
+   "dur": 0.14
+  },
+  {
+   "palabra": "luna,",
+   "inicio": 11.52,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lo",
+   "inicio": 12.4,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lejos,",
+   "inicio": 12.5,
+   "dur": 0.44
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 13.34,
+   "dur": 0.3
+  },
+  {
+   "palabra": "del",
+   "inicio": 13.64,
+   "dur": 0.24
+  },
+  {
+   "palabra": "horizonte.",
+   "inicio": 13.88,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Y",
+   "inicio": 15.049,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.229,
+   "dur": 0.06
+  },
+  {
+   "palabra": "veces,",
+   "inicio": 15.289,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.849,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vez",
+   "inicio": 15.949,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.109,
+   "dur": 0.18
+  },
+  {
+   "palabra": "irse,",
+   "inicio": 16.289,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.849,
+   "dur": 0.1
+  },
+  {
+   "palabra": "te",
+   "inicio": 16.949,
+   "dur": 0.12
+  },
+  {
+   "palabra": "viene",
+   "inicio": 17.069,
+   "dur": 0.2
+  },
+  {
+   "palabra": "encima.",
+   "inicio": 17.269,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Los",
+   "inicio": 18.69,
+   "dur": 0.16
+  },
+  {
+   "palabra": "abuelos",
+   "inicio": 18.85,
+   "dur": 0.44
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 19.29,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.55,
+   "dur": 0.16
+  },
+  {
+   "palabra": "es",
+   "inicio": 19.71,
+   "dur": 0.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 19.83,
+   "dur": 0.12
+  },
+  {
+   "palabra": "alma",
+   "inicio": 19.95,
+   "dur": 0.22
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.17,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pena,",
+   "inicio": 20.37,
+   "dur": 0.3
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.09,
+   "dur": 0.24
+  },
+  {
+   "palabra": "difunto",
+   "inicio": 21.33,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.67,
+   "dur": 0.2
+  },
+  {
+   "palabra": "anda",
+   "inicio": 21.87,
+   "dur": 0.16
+  },
+  {
+   "palabra": "buscando",
+   "inicio": 22.03,
+   "dur": 0.32
+  },
+  {
+   "palabra": "su",
+   "inicio": 22.35,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sepultura.",
+   "inicio": 22.69,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Otros",
+   "inicio": 23.933,
+   "dur": 0.34
+  },
+  {
+   "palabra": "le",
+   "inicio": 24.273,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 24.433,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.673,
+   "dur": 0.18
+  },
+  {
+   "palabra": "farol",
+   "inicio": 24.853,
+   "dur": 0.36
+  },
+  {
+   "palabra": "del",
+   "inicio": 25.213,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Diablo.",
+   "inicio": 25.353,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 26.425,
+   "dur": 0.268
+  },
+  {
+   "palabra": "también",
+   "inicio": 26.723,
+   "dur": 0.268
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 27.02,
+   "dur": 0.268
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.318,
+   "dur": 0.268
+  },
+  {
+   "palabra": "donde",
+   "inicio": 27.615,
+   "dur": 0.268
+  },
+  {
+   "palabra": "se",
+   "inicio": 27.913,
+   "dur": 0.268
+  },
+  {
+   "palabra": "apaga",
+   "inicio": 28.21,
+   "dur": 0.268
+  },
+  {
+   "palabra": "hay",
+   "inicio": 28.507,
+   "dur": 0.268
+  },
+  {
+   "palabra": "un",
+   "inicio": 28.805,
+   "dur": 0.268
+  },
+  {
+   "palabra": "entierro:",
+   "inicio": 29.102,
+   "dur": 0.268
+  },
+  {
+   "palabra": "plata",
+   "inicio": 29.4,
+   "dur": 0.268
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.697,
+   "dur": 0.268
+  },
+  {
+   "palabra": "oro",
+   "inicio": 29.994,
+   "dur": 0.268
+  },
+  {
+   "palabra": "que",
+   "inicio": 30.292,
+   "dur": 0.268
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 30.589,
+   "dur": 0.268
+  },
+  {
+   "palabra": "escondió",
+   "inicio": 30.887,
+   "dur": 0.268
+  },
+  {
+   "palabra": "hace",
+   "inicio": 31.184,
+   "dur": 0.268
+  },
+  {
+   "palabra": "años.",
+   "inicio": 31.482,
+   "dur": 0.268
+  },
+  {
+   "palabra": "Por",
+   "inicio": 32.497,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eso,",
+   "inicio": 32.657,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 33.237,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.337,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ves,",
+   "inicio": 33.517,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hay",
+   "inicio": 34.077,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 34.197,
+   "dur": 0.16
+  },
+  {
+   "palabra": "rezar,",
+   "inicio": 34.357,
+   "dur": 0.42
+  },
+  {
+   "palabra": "mirar",
+   "inicio": 35.137,
+   "dur": 0.26
+  },
+  {
+   "palabra": "al",
+   "inicio": 35.397,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cielo",
+   "inicio": 35.517,
+   "dur": 0.26
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.777,
+   "dur": 0.18
+  },
+  {
+   "palabra": "morder",
+   "inicio": 35.957,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.217,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vaina",
+   "inicio": 36.397,
+   "dur": 0.34
+  },
+  {
+   "palabra": "del",
+   "inicio": 36.737,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuchillo.",
+   "inicio": 36.837,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Y",
+   "inicio": 37.868,
+   "dur": 0.16
+  },
+  {
+   "palabra": "al",
+   "inicio": 38.036,
+   "dur": 0.078
+  },
+  {
+   "palabra": "otro",
+   "inicio": 38.123,
+   "dur": 0.078
+  },
+  {
+   "palabra": "día,",
+   "inicio": 38.288,
+   "dur": 0.32
+  },
+  {
+   "palabra": "cavar",
+   "inicio": 39.108,
+   "dur": 0.3
+  },
+  {
+   "palabra": "justo",
+   "inicio": 39.408,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ahí.",
+   "inicio": 39.688,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 40.616,
+   "dur": 0.18
+  },
+  {
+   "palabra": "si",
+   "inicio": 40.796,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cavás",
+   "inicio": 40.996,
+   "dur": 0.44
+  },
+  {
+   "palabra": "sin",
+   "inicio": 41.436,
+   "dur": 0.12
+  },
+  {
+   "palabra": "haber",
+   "inicio": 41.556,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rezado,",
+   "inicio": 41.756,
+   "dur": 0.48
+  },
+  {
+   "palabra": "te",
+   "inicio": 42.296,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pasan",
+   "inicio": 42.396,
+   "dur": 0.34
+  },
+  {
+   "palabra": "cosas",
+   "inicio": 42.736,
+   "dur": 0.24
+  },
+  {
+   "palabra": "terribles.",
+   "inicio": 42.976,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Los",
+   "inicio": 44.216,
+   "dur": 0.2
+  },
+  {
+   "palabra": "científicos",
+   "inicio": 44.416,
+   "dur": 0.64
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 45.056,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 45.256,
+   "dur": 0.2
+  },
+  {
+   "palabra": "es",
+   "inicio": 45.456,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fósforo,",
+   "inicio": 45.596,
+   "dur": 0.52
+  },
+  {
+   "palabra": "gas",
+   "inicio": 46.296,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 46.436,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cosas",
+   "inicio": 46.596,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 46.856,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 47.096,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pudren",
+   "inicio": 47.236,
+   "dur": 0.34
+  },
+  {
+   "palabra": "bajo",
+   "inicio": 47.576,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 47.776,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tierra.",
+   "inicio": 47.936,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 48.845,
+   "dur": 0.16
+  },
+  {
+   "palabra": "entonces",
+   "inicio": 49.005,
+   "dur": 0.36
+  },
+  {
+   "palabra": "explicame",
+   "inicio": 49.365,
+   "dur": 0.78
+  },
+  {
+   "palabra": "por",
+   "inicio": 50.145,
+   "dur": 0.24
+  },
+  {
+   "palabra": "qué",
+   "inicio": 50.385,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 50.545,
+   "dur": 0.14
+  },
+  {
+   "palabra": "luz",
+   "inicio": 50.685,
+   "dur": 0.22
+  },
+  {
+   "palabra": "se",
+   "inicio": 50.905,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mueve...",
+   "inicio": 51.025,
+   "dur": 0.78
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 51.805,
+   "dur": 0.38
+  },
+  {
+   "palabra": "vos",
+   "inicio": 52.185,
+   "dur": 0.28
+  },
+  {
+   "palabra": "te",
+   "inicio": 52.465,
+   "dur": 0.16
+  },
+  {
+   "palabra": "movés.",
+   "inicio": 52.625,
+   "dur": 0.38
+  }
+ ]
+}
