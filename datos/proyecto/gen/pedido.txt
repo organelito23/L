@@ -1,1 +1,2 @@
-qwen-grit2: grit-ep33-01, grit-ep33-02, grit-ep33-03, grit-ep33-04, grit-ep33-05, grit-ep33-06, grit-ep33-07, grit-ep33-08, grit-ep33-09, grit-ep33-10, grit-ep33-11, grit-ep33-12, grit-ep33-13, grit-ep33-14, grit-ep33-15, grit-ep33-16, grit-ep33-17, grit-ep33-18, grit-ep33-19, grit-ep33-20, grit-ep33-21
+# ep34 Ada Blackjack
+qwen-grit2: grit-ep34-01 grit-ep34-02 grit-ep34-03 grit-ep34-04 grit-ep34-05 grit-ep34-06 grit-ep34-07 grit-ep34-08 grit-ep34-09 grit-ep34-10 grit-ep34-11 grit-ep34-12 grit-ep34-13 grit-ep34-14 grit-ep34-15 grit-ep34-16 grit-ep34-17 grit-ep34-18 grit-ep34-19 grit-ep34-20 grit-ep34-21
