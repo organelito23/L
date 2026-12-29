@@ -1,0 +1,457 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Instalé una cámara en la puerta de mi casa. Y todas las noches, a las tres y diecisiete, me llega la misma notificación: persona detectada. En el video hay alguien parado frente a mi puerta. Quieto. Mirando la cámara. Anoche me levanté y miré por el ojo de la puerta. Afuera no había nadie. Pero en el celular, la persona seguía ahí. Y levantó la mano para tocar. ¿Abro la puerta... o reviso la grabación de ayer? Comentá A o B, y seguime: la que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Instalé",
+   "inicio": 0.0,
+   "dur": 0.44
+  },
+  {
+   "palabra": "una",
+   "inicio": 0.44,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cámara",
+   "inicio": 0.64,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 1.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.52,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mi",
+   "inicio": 1.72,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 1.82,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Y",
+   "inicio": 2.733,
+   "dur": 0.18
+  },
+  {
+   "palabra": "todas",
+   "inicio": 2.913,
+   "dur": 0.18
+  },
+  {
+   "palabra": "las",
+   "inicio": 3.093,
+   "dur": 0.26
+  },
+  {
+   "palabra": "noches,",
+   "inicio": 3.353,
+   "dur": 0.66
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.133,
+   "dur": 0.06
+  },
+  {
+   "palabra": "las",
+   "inicio": 4.193,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tres",
+   "inicio": 4.333,
+   "dur": 0.26
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.593,
+   "dur": 0.18
+  },
+  {
+   "palabra": "diecisiete,",
+   "inicio": 4.773,
+   "dur": 0.62
+  },
+  {
+   "palabra": "me",
+   "inicio": 5.953,
+   "dur": 0.14
+  },
+  {
+   "palabra": "llega",
+   "inicio": 6.093,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.293,
+   "dur": 0.2
+  },
+  {
+   "palabra": "misma",
+   "inicio": 6.493,
+   "dur": 0.26
+  },
+  {
+   "palabra": "notificación:",
+   "inicio": 6.753,
+   "dur": 0.78
+  },
+  {
+   "palabra": "persona",
+   "inicio": 8.073,
+   "dur": 0.4
+  },
+  {
+   "palabra": "detectada.",
+   "inicio": 8.473,
+   "dur": 0.7
+  },
+  {
+   "palabra": "En",
+   "inicio": 9.729,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.929,
+   "dur": 0.1
+  },
+  {
+   "palabra": "video",
+   "inicio": 10.029,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hay",
+   "inicio": 10.309,
+   "dur": 0.34
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 10.649,
+   "dur": 0.3
+  },
+  {
+   "palabra": "parado",
+   "inicio": 10.949,
+   "dur": 0.46
+  },
+  {
+   "palabra": "frente",
+   "inicio": 11.409,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.609,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mi",
+   "inicio": 11.869,
+   "dur": 0.08
+  },
+  {
+   "palabra": "puerta.",
+   "inicio": 11.949,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Quieto.",
+   "inicio": 12.948,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Mirando",
+   "inicio": 13.93,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.35,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cámara.",
+   "inicio": 14.49,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Anoche",
+   "inicio": 15.488,
+   "dur": 0.38
+  },
+  {
+   "palabra": "me",
+   "inicio": 15.868,
+   "dur": 0.08
+  },
+  {
+   "palabra": "levanté",
+   "inicio": 15.948,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.468,
+   "dur": 0.18
+  },
+  {
+   "palabra": "miré",
+   "inicio": 16.648,
+   "dur": 0.3
+  },
+  {
+   "palabra": "por",
+   "inicio": 16.948,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.088,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ojo",
+   "inicio": 17.228,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.428,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.508,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta.",
+   "inicio": 17.608,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Afuera",
+   "inicio": 18.55,
+   "dur": 0.42
+  },
+  {
+   "palabra": "no",
+   "inicio": 18.97,
+   "dur": 0.14
+  },
+  {
+   "palabra": "había",
+   "inicio": 19.11,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 19.33,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 20.399,
+   "dur": 0.273
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.702,
+   "dur": 0.273
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.006,
+   "dur": 0.273
+  },
+  {
+   "palabra": "celular,",
+   "inicio": 21.309,
+   "dur": 0.273
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.613,
+   "dur": 0.273
+  },
+  {
+   "palabra": "persona",
+   "inicio": 21.916,
+   "dur": 0.273
+  },
+  {
+   "palabra": "seguía",
+   "inicio": 22.22,
+   "dur": 0.273
+  },
+  {
+   "palabra": "ahí.",
+   "inicio": 22.523,
+   "dur": 0.273
+  },
+  {
+   "palabra": "Y",
+   "inicio": 23.55,
+   "dur": 0.14
+  },
+  {
+   "palabra": "levantó",
+   "inicio": 23.69,
+   "dur": 0.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.17,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mano",
+   "inicio": 24.29,
+   "dur": 0.3
+  },
+  {
+   "palabra": "para",
+   "inicio": 24.59,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tocar.",
+   "inicio": 24.79,
+   "dur": 0.24
+  },
+  {
+   "palabra": "¿Abro",
+   "inicio": 25.712,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.012,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puerta...",
+   "inicio": 26.132,
+   "dur": 0.34
+  },
+  {
+   "palabra": "o",
+   "inicio": 26.472,
+   "dur": 0.72
+  },
+  {
+   "palabra": "reviso",
+   "inicio": 27.192,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.632,
+   "dur": 0.12
+  },
+  {
+   "palabra": "grabación",
+   "inicio": 27.752,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.232,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ayer?",
+   "inicio": 28.372,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 29.201,
+   "dur": 0.6
+  },
+  {
+   "palabra": "A",
+   "inicio": 29.801,
+   "dur": 0.4
+  },
+  {
+   "palabra": "o",
+   "inicio": 30.201,
+   "dur": 0.14
+  },
+  {
+   "palabra": "B,",
+   "inicio": 30.341,
+   "dur": 0.22
+  },
+  {
+   "palabra": "y",
+   "inicio": 31.061,
+   "dur": 0.06
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 31.121,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.061,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 32.241,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gane",
+   "inicio": 32.381,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 32.721,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.981,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 33.101,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 33.341,
+   "dur": 0.26
+  }
+ ]
+}
