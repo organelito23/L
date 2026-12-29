@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The boys are given medicine that puts them to sleep, so they won't panic underwater. Each one wears a mask that covers his whole face, and is tied to a diver. Then the divers swim them out, one at a time, through the dark, pushing them through gaps barely wide enough.",
+ "lineas": [
+  {
+   "texto": "The boys are given medicine that puts them to sleep, so they won't panic underwater.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.837
+  },
+  {
+   "texto": "Each one wears a mask that covers his whole face, and is tied to a diver.",
+   "parrafo": 0,
+   "t0": 4.287,
+   "dur": 4.473
+  },
+  {
+   "texto": "Then the divers swim them out, one at a time, through the dark, pushing them through gaps barely wide enough.",
+   "parrafo": 0,
+   "t0": 9.211,
+   "dur": 5.969
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boys",
+   "inicio": 0.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "are",
+   "inicio": 0.32,
+   "dur": 0.22
+  },
+  {
+   "palabra": "given",
+   "inicio": 0.54,
+   "dur": 0.18
+  },
+  {
+   "palabra": "medicine",
+   "inicio": 0.72,
+   "dur": 0.46
+  },
+  {
+   "palabra": "that",
+   "inicio": 1.18,
+   "dur": 0.18
+  },
+  {
+   "palabra": "puts",
+   "inicio": 1.36,
+   "dur": 0.18
+  },
+  {
+   "palabra": "them",
+   "inicio": 1.54,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 1.76,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sleep,",
+   "inicio": 1.88,
+   "dur": 0.32
+  },
+  {
+   "palabra": "so",
+   "inicio": 2.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "they",
+   "inicio": 2.46,
+   "dur": 0.1
+  },
+  {
+   "palabra": "won't",
+   "inicio": 2.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "panic",
+   "inicio": 2.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "underwater.",
+   "inicio": 3.08,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Each",
+   "inicio": 4.287,
+   "dur": 0.26
+  },
+  {
+   "palabra": "one",
+   "inicio": 4.547,
+   "dur": 0.3
+  },
+  {
+   "palabra": "wears",
+   "inicio": 4.847,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.067,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mask",
+   "inicio": 5.227,
+   "dur": 0.44
+  },
+  {
+   "palabra": "that",
+   "inicio": 5.667,
+   "dur": 0.22
+  },
+  {
+   "palabra": "covers",
+   "inicio": 5.887,
+   "dur": 0.34
+  },
+  {
+   "palabra": "his",
+   "inicio": 6.227,
+   "dur": 0.2
+  },
+  {
+   "palabra": "whole",
+   "inicio": 6.427,
+   "dur": 0.26
+  },
+  {
+   "palabra": "face,",
+   "inicio": 6.687,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.287,
+   "dur": 0.08
+  },
+  {
+   "palabra": "is",
+   "inicio": 7.367,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tied",
+   "inicio": 7.487,
+   "dur": 0.32
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.807,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.047,
+   "dur": 0.1
+  },
+  {
+   "palabra": "diver.",
+   "inicio": 8.147,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Then",
+   "inicio": 9.211,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.391,
+   "dur": 0.14
+  },
+  {
+   "palabra": "divers",
+   "inicio": 9.531,
+   "dur": 0.32
+  },
+  {
+   "palabra": "swim",
+   "inicio": 9.851,
+   "dur": 0.4
+  },
+  {
+   "palabra": "them",
+   "inicio": 10.251,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out,",
+   "inicio": 10.491,
+   "dur": 0.26
+  },
+  {
+   "palabra": "one",
+   "inicio": 10.991,
+   "dur": 0.16
+  },
+  {
+   "palabra": "at",
+   "inicio": 11.151,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.291,
+   "dur": 0.1
+  },
+  {
+   "palabra": "time,",
+   "inicio": 11.391,
+   "dur": 0.32
+  },
+  {
+   "palabra": "through",
+   "inicio": 11.851,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.951,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dark,",
+   "inicio": 12.091,
+   "dur": 0.32
+  },
+  {
+   "palabra": "pushing",
+   "inicio": 12.631,
+   "dur": 0.36
+  },
+  {
+   "palabra": "them",
+   "inicio": 12.991,
+   "dur": 0.22
+  },
+  {
+   "palabra": "through",
+   "inicio": 13.211,
+   "dur": 0.2
+  },
+  {
+   "palabra": "gaps",
+   "inicio": 13.411,
+   "dur": 0.32
+  },
+  {
+   "palabra": "barely",
+   "inicio": 13.731,
+   "dur": 0.5
+  },
+  {
+   "palabra": "wide",
+   "inicio": 14.231,
+   "dur": 0.44
+  },
+  {
+   "palabra": "enough.",
+   "inicio": 14.671,
+   "dur": 0.3
+  }
+ ]
+}
