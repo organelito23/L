@@ -1,0 +1,196 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the thaw is yellow. Most people who get that cold never wake up. For me? Warming up is the easy part. Green. I'm nearly indestructible. Not completely.",
+ "lineas": [
+  {
+   "texto": "For you, the thaw is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.153
+  },
+  {
+   "texto": "Most people who get that cold never wake up.",
+   "parrafo": 0,
+   "t0": 2.603,
+   "dur": 2.662
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 5.715,
+   "dur": 0.708
+  },
+  {
+   "texto": "Warming up is the easy part.",
+   "parrafo": 0,
+   "t0": 6.922,
+   "dur": 1.701
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 9.074,
+   "dur": 0.798
+  },
+  {
+   "texto": "I'm nearly indestructible.",
+   "parrafo": 1,
+   "t0": 10.322,
+   "dur": 1.768
+  },
+  {
+   "texto": "Not completely.",
+   "parrafo": 1,
+   "t0": 12.54,
+   "dur": 1.098
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.96,
+   "dur": 0.1
+  },
+  {
+   "palabra": "thaw",
+   "inicio": 1.06,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.42,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.58,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Most",
+   "inicio": 2.603,
+   "dur": 0.36
+  },
+  {
+   "palabra": "people",
+   "inicio": 2.963,
+   "dur": 0.34
+  },
+  {
+   "palabra": "who",
+   "inicio": 3.303,
+   "dur": 0.22
+  },
+  {
+   "palabra": "get",
+   "inicio": 3.523,
+   "dur": 0.18
+  },
+  {
+   "palabra": "that",
+   "inicio": 3.703,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cold",
+   "inicio": 3.883,
+   "dur": 0.28
+  },
+  {
+   "palabra": "never",
+   "inicio": 4.163,
+   "dur": 0.34
+  },
+  {
+   "palabra": "wake",
+   "inicio": 4.503,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up.",
+   "inicio": 4.803,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.715,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 5.895,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Warming",
+   "inicio": 6.922,
+   "dur": 0.38
+  },
+  {
+   "palabra": "up",
+   "inicio": 7.302,
+   "dur": 0.18
+  },
+  {
+   "palabra": "is",
+   "inicio": 7.482,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.622,
+   "dur": 0.18
+  },
+  {
+   "palabra": "easy",
+   "inicio": 7.802,
+   "dur": 0.28
+  },
+  {
+   "palabra": "part.",
+   "inicio": 8.082,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 9.074,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 10.322,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 10.602,
+   "dur": 0.4
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 11.002,
+   "dur": 0.9
+  },
+  {
+   "palabra": "Not",
+   "inicio": 12.54,
+   "dur": 0.26
+  },
+  {
+   "palabra": "completely.",
+   "inicio": 12.8,
+   "dur": 0.4
+  }
+ ]
+}
