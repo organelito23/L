@@ -1,1 +1,1 @@
-qwen-calena: leyenda-el-nahual-l
+qwen-calena: ab-linea7-parte1-l, ab-linea7-parte2a-l, ab-linea7-parte2b-l
