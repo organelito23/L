@@ -1,3 +1,1 @@
-qwen-calena: ab-monitor-parte1-l
-qwen-calena: ab-monitor-parte2a-l
-qwen-calena: ab-monitor-parte2b-l
+qwen-calena: fix-chupa-gota-l
