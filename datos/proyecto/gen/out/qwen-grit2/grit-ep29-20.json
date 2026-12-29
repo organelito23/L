@@ -1,0 +1,387 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, four yellows and a red. For me, four greens and a red. And the crew? They splashed down on the seventeenth of April, nineteen seventy, almost six days after they left. All three made it home. They never landed on the Moon. But people called Apollo thirteen a successful failure. It showed that a good team can fix almost anything, even with duct tape.",
+ "lineas": [
+  {
+   "texto": "For you, four yellows and a red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.371
+  },
+  {
+   "texto": "For me, four greens and a red.",
+   "parrafo": 0,
+   "t0": 2.821,
+   "dur": 2.509
+  },
+  {
+   "texto": "And the crew?",
+   "parrafo": 0,
+   "t0": 5.779,
+   "dur": 0.651
+  },
+  {
+   "texto": "They splashed down on the seventeenth of April, nineteen seventy, almost six days after they left.",
+   "parrafo": 0,
+   "t0": 6.93,
+   "dur": 5.501
+  },
+  {
+   "texto": "All three made it home.",
+   "parrafo": 0,
+   "t0": 12.881,
+   "dur": 1.351
+  },
+  {
+   "texto": "They never landed on the Moon.",
+   "parrafo": 0,
+   "t0": 14.682,
+   "dur": 1.581
+  },
+  {
+   "texto": "But people called Apollo thirteen a successful failure.",
+   "parrafo": 0,
+   "t0": 16.713,
+   "dur": 3.385
+  },
+  {
+   "texto": "It showed that a good team can fix almost anything, even with duct tape.",
+   "parrafo": 0,
+   "t0": 20.548,
+   "dur": 4.506
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 0.84,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 1.1,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.72,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.82,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.92,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 2.821,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.021,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four",
+   "inicio": 3.661,
+   "dur": 0.36
+  },
+  {
+   "palabra": "greens",
+   "inicio": 4.021,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.441,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.801,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 4.901,
+   "dur": 0.22
+  },
+  {
+   "palabra": "And",
+   "inicio": 5.779,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.939,
+   "dur": 0.1
+  },
+  {
+   "palabra": "crew?",
+   "inicio": 6.039,
+   "dur": 0.2
+  },
+  {
+   "palabra": "They",
+   "inicio": 6.93,
+   "dur": 0.14
+  },
+  {
+   "palabra": "splashed",
+   "inicio": 7.07,
+   "dur": 0.68
+  },
+  {
+   "palabra": "down",
+   "inicio": 7.75,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 8.01,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.21,
+   "dur": 0.12
+  },
+  {
+   "palabra": "seventeenth",
+   "inicio": 8.33,
+   "dur": 0.64
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.97,
+   "dur": 0.08
+  },
+  {
+   "palabra": "April,",
+   "inicio": 9.05,
+   "dur": 0.32
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 9.55,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seventy,",
+   "inicio": 9.73,
+   "dur": 0.56
+  },
+  {
+   "palabra": "almost",
+   "inicio": 10.53,
+   "dur": 0.18
+  },
+  {
+   "palabra": "six",
+   "inicio": 10.71,
+   "dur": 0.4
+  },
+  {
+   "palabra": "days",
+   "inicio": 11.11,
+   "dur": 0.24
+  },
+  {
+   "palabra": "after",
+   "inicio": 11.35,
+   "dur": 0.38
+  },
+  {
+   "palabra": "they",
+   "inicio": 11.73,
+   "dur": 0.2
+  },
+  {
+   "palabra": "left.",
+   "inicio": 11.93,
+   "dur": 0.28
+  },
+  {
+   "palabra": "All",
+   "inicio": 12.881,
+   "dur": 0.2
+  },
+  {
+   "palabra": "three",
+   "inicio": 13.081,
+   "dur": 0.24
+  },
+  {
+   "palabra": "made",
+   "inicio": 13.321,
+   "dur": 0.26
+  },
+  {
+   "palabra": "it",
+   "inicio": 13.581,
+   "dur": 0.12
+  },
+  {
+   "palabra": "home.",
+   "inicio": 13.701,
+   "dur": 0.24
+  },
+  {
+   "palabra": "They",
+   "inicio": 14.682,
+   "dur": 0.14
+  },
+  {
+   "palabra": "never",
+   "inicio": 14.822,
+   "dur": 0.3
+  },
+  {
+   "palabra": "landed",
+   "inicio": 15.122,
+   "dur": 0.38
+  },
+  {
+   "palabra": "on",
+   "inicio": 15.502,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.702,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Moon.",
+   "inicio": 15.802,
+   "dur": 0.2
+  },
+  {
+   "palabra": "But",
+   "inicio": 16.713,
+   "dur": 0.18
+  },
+  {
+   "palabra": "people",
+   "inicio": 16.893,
+   "dur": 0.36
+  },
+  {
+   "palabra": "called",
+   "inicio": 17.253,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Apollo",
+   "inicio": 17.573,
+   "dur": 0.42
+  },
+  {
+   "palabra": "thirteen",
+   "inicio": 17.993,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.533,
+   "dur": 0.26
+  },
+  {
+   "palabra": "successful",
+   "inicio": 18.793,
+   "dur": 0.5
+  },
+  {
+   "palabra": "failure.",
+   "inicio": 19.293,
+   "dur": 0.54
+  },
+  {
+   "palabra": "It",
+   "inicio": 20.548,
+   "dur": 0.16
+  },
+  {
+   "palabra": "showed",
+   "inicio": 20.708,
+   "dur": 0.3
+  },
+  {
+   "palabra": "that",
+   "inicio": 21.008,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.208,
+   "dur": 0.1
+  },
+  {
+   "palabra": "good",
+   "inicio": 21.308,
+   "dur": 0.22
+  },
+  {
+   "palabra": "team",
+   "inicio": 21.528,
+   "dur": 0.38
+  },
+  {
+   "palabra": "can",
+   "inicio": 21.908,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fix",
+   "inicio": 22.108,
+   "dur": 0.24
+  },
+  {
+   "palabra": "almost",
+   "inicio": 22.348,
+   "dur": 0.32
+  },
+  {
+   "palabra": "anything,",
+   "inicio": 22.668,
+   "dur": 0.7
+  },
+  {
+   "palabra": "even",
+   "inicio": 23.828,
+   "dur": 0.24
+  },
+  {
+   "palabra": "with",
+   "inicio": 24.068,
+   "dur": 0.22
+  },
+  {
+   "palabra": "duct",
+   "inicio": 24.288,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tape.",
+   "inicio": 24.528,
+   "dur": 0.3
+  }
+ ]
+}
