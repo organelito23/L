@@ -1,0 +1,417 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Me salí del grupo. Bloqueé el número de Camilo, y apagué el celular. A las tres y diez, el celular se prendió solito. Tenía una notificación: Camilo te agregó al grupo. Me volví a salir. Y otra vez: Camilo te agregó al grupo. Y el nombre del grupo había cambiado. Ya no decía noveno B. Decía: los que estaban en el río. Abajo, en los participantes, ya no eran treinta y dos. Solo había dos personas. Camilo... y yo.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Me",
+   "inicio": 1.163,
+   "dur": 0.14
+  },
+  {
+   "palabra": "salí",
+   "inicio": 1.303,
+   "dur": 0.32
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.623,
+   "dur": 0.1
+  },
+  {
+   "palabra": "grupo.",
+   "inicio": 1.723,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Bloqueé",
+   "inicio": 2.63,
+   "dur": 0.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.11,
+   "dur": 0.1
+  },
+  {
+   "palabra": "número",
+   "inicio": 3.21,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.45,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Camilo,",
+   "inicio": 3.63,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.45,
+   "dur": 0.06
+  },
+  {
+   "palabra": "apagué",
+   "inicio": 4.47,
+   "dur": 0.42
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.89,
+   "dur": 0.12
+  },
+  {
+   "palabra": "celular.",
+   "inicio": 5.01,
+   "dur": 0.4
+  },
+  {
+   "palabra": "A",
+   "inicio": 6.782,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 6.902,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tres",
+   "inicio": 7.062,
+   "dur": 0.26
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.322,
+   "dur": 0.18
+  },
+  {
+   "palabra": "diez,",
+   "inicio": 7.502,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.262,
+   "dur": 0.08
+  },
+  {
+   "palabra": "celular",
+   "inicio": 8.342,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.722,
+   "dur": 0.16
+  },
+  {
+   "palabra": "prendió",
+   "inicio": 8.882,
+   "dur": 0.42
+  },
+  {
+   "palabra": "solito.",
+   "inicio": 9.302,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Tenía",
+   "inicio": 10.331,
+   "dur": 0.3
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.631,
+   "dur": 0.14
+  },
+  {
+   "palabra": "notificación:",
+   "inicio": 10.771,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Camilo",
+   "inicio": 11.991,
+   "dur": 0.48
+  },
+  {
+   "palabra": "te",
+   "inicio": 12.471,
+   "dur": 0.16
+  },
+  {
+   "palabra": "agregó",
+   "inicio": 12.631,
+   "dur": 0.32
+  },
+  {
+   "palabra": "al",
+   "inicio": 12.951,
+   "dur": 0.1
+  },
+  {
+   "palabra": "grupo.",
+   "inicio": 13.051,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Me",
+   "inicio": 13.955,
+   "dur": 0.14
+  },
+  {
+   "palabra": "volví",
+   "inicio": 14.095,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.435,
+   "dur": 0.06
+  },
+  {
+   "palabra": "salir.",
+   "inicio": 14.495,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Y",
+   "inicio": 15.343,
+   "dur": 0.22
+  },
+  {
+   "palabra": "otra",
+   "inicio": 15.563,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vez:",
+   "inicio": 15.743,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Camilo",
+   "inicio": 16.403,
+   "dur": 0.44
+  },
+  {
+   "palabra": "te",
+   "inicio": 16.843,
+   "dur": 0.16
+  },
+  {
+   "palabra": "agregó",
+   "inicio": 17.003,
+   "dur": 0.34
+  },
+  {
+   "palabra": "al",
+   "inicio": 17.343,
+   "dur": 0.1
+  },
+  {
+   "palabra": "grupo.",
+   "inicio": 17.443,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.429,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.569,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nombre",
+   "inicio": 18.669,
+   "dur": 0.26
+  },
+  {
+   "palabra": "del",
+   "inicio": 18.929,
+   "dur": 0.14
+  },
+  {
+   "palabra": "grupo",
+   "inicio": 19.069,
+   "dur": 0.32
+  },
+  {
+   "palabra": "había",
+   "inicio": 19.389,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cambiado.",
+   "inicio": 19.609,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Ya",
+   "inicio": 20.745,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 20.965,
+   "dur": 0.12
+  },
+  {
+   "palabra": "decía",
+   "inicio": 21.085,
+   "dur": 0.3
+  },
+  {
+   "palabra": "noveno",
+   "inicio": 21.385,
+   "dur": 0.56
+  },
+  {
+   "palabra": "B.",
+   "inicio": 21.945,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Decía:",
+   "inicio": 22.741,
+   "dur": 0.48
+  },
+  {
+   "palabra": "los",
+   "inicio": 23.741,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.901,
+   "dur": 0.14
+  },
+  {
+   "palabra": "estaban",
+   "inicio": 24.041,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.341,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.541,
+   "dur": 0.14
+  },
+  {
+   "palabra": "río.",
+   "inicio": 24.681,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Abajo,",
+   "inicio": 25.523,
+   "dur": 0.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.363,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 26.483,
+   "dur": 0.1
+  },
+  {
+   "palabra": "participantes,",
+   "inicio": 26.583,
+   "dur": 0.84
+  },
+  {
+   "palabra": "ya",
+   "inicio": 27.503,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 27.683,
+   "dur": 0.18
+  },
+  {
+   "palabra": "eran",
+   "inicio": 27.863,
+   "dur": 0.26
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 28.123,
+   "dur": 0.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.523,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 28.643,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 29.496,
+   "dur": 0.46
+  },
+  {
+   "palabra": "había",
+   "inicio": 29.956,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos",
+   "inicio": 30.196,
+   "dur": 0.24
+  },
+  {
+   "palabra": "personas.",
+   "inicio": 30.436,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Camilo...",
+   "inicio": 31.636,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.096,
+   "dur": 0.46
+  },
+  {
+   "palabra": "yo.",
+   "inicio": 32.556,
+   "dur": 0.18
+  }
+ ]
+}
