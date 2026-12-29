@@ -1,0 +1,146 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The earthquake pushes up a giant wave. In some parts of Aceh, the water rises higher than a ten-story building, and it rushes far inland.",
+ "lineas": [
+  {
+   "texto": "The earthquake pushes up a giant wave.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.455
+  },
+  {
+   "texto": "In some parts of Aceh, the water rises higher than a ten-story building, and it rushes far inland.",
+   "parrafo": 0,
+   "t0": 2.905,
+   "dur": 6.139
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "earthquake",
+   "inicio": 0.12,
+   "dur": 0.5
+  },
+  {
+   "palabra": "pushes",
+   "inicio": 0.62,
+   "dur": 0.44
+  },
+  {
+   "palabra": "up",
+   "inicio": 1.06,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.36,
+   "dur": 0.12
+  },
+  {
+   "palabra": "giant",
+   "inicio": 1.48,
+   "dur": 0.34
+  },
+  {
+   "palabra": "wave.",
+   "inicio": 1.82,
+   "dur": 0.4
+  },
+  {
+   "palabra": "In",
+   "inicio": 2.905,
+   "dur": 0.18
+  },
+  {
+   "palabra": "some",
+   "inicio": 3.085,
+   "dur": 0.24
+  },
+  {
+   "palabra": "parts",
+   "inicio": 3.325,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.625,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Aceh,",
+   "inicio": 3.805,
+   "dur": 0.5
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.545,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water",
+   "inicio": 4.685,
+   "dur": 0.26
+  },
+  {
+   "palabra": "rises",
+   "inicio": 4.945,
+   "dur": 0.46
+  },
+  {
+   "palabra": "higher",
+   "inicio": 5.405,
+   "dur": 0.32
+  },
+  {
+   "palabra": "than",
+   "inicio": 5.725,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.965,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ten-story",
+   "inicio": 6.072,
+   "dur": 0.243
+  },
+  {
+   "palabra": "building,",
+   "inicio": 6.585,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.385,
+   "dur": 0.08
+  },
+  {
+   "palabra": "it",
+   "inicio": 7.465,
+   "dur": 0.1
+  },
+  {
+   "palabra": "rushes",
+   "inicio": 7.565,
+   "dur": 0.46
+  },
+  {
+   "palabra": "far",
+   "inicio": 8.025,
+   "dur": 0.3
+  },
+  {
+   "palabra": "inland.",
+   "inicio": 8.325,
+   "dur": 0.34
+  }
+ ]
+}
