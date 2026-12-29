@@ -1,0 +1,697 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Camilo me escribió anoche en el grupo del salón. Camilo se murió en noveno. Eran las tres de la mañana. El grupo tiene treinta y dos personas, y nadie escribía nada desde el grado. El mensaje decía: ¿se acuerdan del paseo? Y mandó una foto. Era la foto del paseo de noveno, en el río. Estábamos todos. Y él también, en la orilla. Pero en la foto había algo más. Detrás de cada uno de nosotros... una sombra. Y la mía era la única que miraba a la cámara. Nadie contestó. Treinta y dos personas, y todos dejaron el visto. Después Camilo me escribió solo a mí: vos sí te acordás, ¿cierto? Y empezó a llamarme. Videollamada. ¿Contesto la videollamada... o me salgo del grupo? Comentá A o B, y seguime: la que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Camilo",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "me",
+   "inicio": 0.36,
+   "dur": 0.14
+  },
+  {
+   "palabra": "escribió",
+   "inicio": 0.5,
+   "dur": 0.38
+  },
+  {
+   "palabra": "anoche",
+   "inicio": 0.88,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.26,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.38,
+   "dur": 0.1
+  },
+  {
+   "palabra": "grupo",
+   "inicio": 1.48,
+   "dur": 0.2
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.68,
+   "dur": 0.22
+  },
+  {
+   "palabra": "salón.",
+   "inicio": 1.9,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Camilo",
+   "inicio": 2.835,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 3.215,
+   "dur": 0.16
+  },
+  {
+   "palabra": "murió",
+   "inicio": 3.375,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.655,
+   "dur": 0.1
+  },
+  {
+   "palabra": "noveno.",
+   "inicio": 3.755,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Eran",
+   "inicio": 4.737,
+   "dur": 0.26
+  },
+  {
+   "palabra": "las",
+   "inicio": 4.997,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tres",
+   "inicio": 5.117,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.317,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.457,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mañana.",
+   "inicio": 5.557,
+   "dur": 0.2
+  },
+  {
+   "palabra": "El",
+   "inicio": 6.525,
+   "dur": 0.16
+  },
+  {
+   "palabra": "grupo",
+   "inicio": 6.685,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 6.885,
+   "dur": 0.34
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 7.225,
+   "dur": 0.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.625,
+   "dur": 0.06
+  },
+  {
+   "palabra": "dos",
+   "inicio": 7.685,
+   "dur": 0.14
+  },
+  {
+   "palabra": "personas,",
+   "inicio": 7.825,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.665,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 8.905,
+   "dur": 0.26
+  },
+  {
+   "palabra": "escribía",
+   "inicio": 9.165,
+   "dur": 0.56
+  },
+  {
+   "palabra": "nada",
+   "inicio": 9.725,
+   "dur": 0.28
+  },
+  {
+   "palabra": "desde",
+   "inicio": 10.005,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.245,
+   "dur": 0.2
+  },
+  {
+   "palabra": "grado.",
+   "inicio": 10.445,
+   "dur": 0.26
+  },
+  {
+   "palabra": "El",
+   "inicio": 11.25,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mensaje",
+   "inicio": 11.39,
+   "dur": 0.42
+  },
+  {
+   "palabra": "decía:",
+   "inicio": 11.81,
+   "dur": 0.44
+  },
+  {
+   "palabra": "¿se",
+   "inicio": 12.25,
+   "dur": 0.72
+  },
+  {
+   "palabra": "acuerdan",
+   "inicio": 12.97,
+   "dur": 0.42
+  },
+  {
+   "palabra": "del",
+   "inicio": 13.39,
+   "dur": 0.14
+  },
+  {
+   "palabra": "paseo?",
+   "inicio": 13.53,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.623,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mandó",
+   "inicio": 14.783,
+   "dur": 0.42
+  },
+  {
+   "palabra": "una",
+   "inicio": 15.203,
+   "dur": 0.14
+  },
+  {
+   "palabra": "foto.",
+   "inicio": 15.343,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Era",
+   "inicio": 16.372,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.612,
+   "dur": 0.12
+  },
+  {
+   "palabra": "foto",
+   "inicio": 16.732,
+   "dur": 0.24
+  },
+  {
+   "palabra": "del",
+   "inicio": 16.972,
+   "dur": 0.18
+  },
+  {
+   "palabra": "paseo",
+   "inicio": 17.152,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.592,
+   "dur": 0.06
+  },
+  {
+   "palabra": "noveno,",
+   "inicio": 17.652,
+   "dur": 0.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.412,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.532,
+   "dur": 0.14
+  },
+  {
+   "palabra": "río.",
+   "inicio": 18.672,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Estábamos",
+   "inicio": 19.445,
+   "dur": 0.52
+  },
+  {
+   "palabra": "todos.",
+   "inicio": 19.965,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20.901,
+   "dur": 0.18
+  },
+  {
+   "palabra": "él",
+   "inicio": 21.081,
+   "dur": 0.1
+  },
+  {
+   "palabra": "también,",
+   "inicio": 21.181,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.781,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.861,
+   "dur": 0.14
+  },
+  {
+   "palabra": "orilla.",
+   "inicio": 22.001,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 22.916,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 23.096,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.196,
+   "dur": 0.08
+  },
+  {
+   "palabra": "foto",
+   "inicio": 23.276,
+   "dur": 0.28
+  },
+  {
+   "palabra": "había",
+   "inicio": 23.556,
+   "dur": 0.3
+  },
+  {
+   "palabra": "algo",
+   "inicio": 23.856,
+   "dur": 0.32
+  },
+  {
+   "palabra": "más.",
+   "inicio": 24.176,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Detrás",
+   "inicio": 25.103,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.583,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cada",
+   "inicio": 25.703,
+   "dur": 0.16
+  },
+  {
+   "palabra": "uno",
+   "inicio": 25.863,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.143,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nosotros...",
+   "inicio": 26.283,
+   "dur": 1.26
+  },
+  {
+   "palabra": "una",
+   "inicio": 27.543,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sombra.",
+   "inicio": 27.683,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Y",
+   "inicio": 28.747,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.867,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mía",
+   "inicio": 29.007,
+   "dur": 0.26
+  },
+  {
+   "palabra": "era",
+   "inicio": 29.267,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.407,
+   "dur": 0.12
+  },
+  {
+   "palabra": "única",
+   "inicio": 29.527,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.747,
+   "dur": 0.2
+  },
+  {
+   "palabra": "miraba",
+   "inicio": 29.947,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.287,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.387,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cámara.",
+   "inicio": 30.427,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Nadie",
+   "inicio": 31.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "contestó.",
+   "inicio": 31.68,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Treinta",
+   "inicio": 32.854,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.374,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dos",
+   "inicio": 33.454,
+   "dur": 0.18
+  },
+  {
+   "palabra": "personas,",
+   "inicio": 33.634,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.613,
+   "dur": 0.06
+  },
+  {
+   "palabra": "todos",
+   "inicio": 34.653,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dejaron",
+   "inicio": 34.874,
+   "dur": 0.54
+  },
+  {
+   "palabra": "el",
+   "inicio": 35.414,
+   "dur": 0.12
+  },
+  {
+   "palabra": "visto.",
+   "inicio": 35.534,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Después",
+   "inicio": 36.5,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Camilo",
+   "inicio": 36.88,
+   "dur": 0.5
+  },
+  {
+   "palabra": "me",
+   "inicio": 37.38,
+   "dur": 0.16
+  },
+  {
+   "palabra": "escribió",
+   "inicio": 37.54,
+   "dur": 0.44
+  },
+  {
+   "palabra": "solo",
+   "inicio": 37.98,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 38.2,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mí:",
+   "inicio": 38.38,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vos",
+   "inicio": 39.1,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sí",
+   "inicio": 39.34,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.48,
+   "dur": 0.1
+  },
+  {
+   "palabra": "acordás,",
+   "inicio": 39.58,
+   "dur": 0.42
+  },
+  {
+   "palabra": "¿cierto?",
+   "inicio": 40.08,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 41.028,
+   "dur": 0.14
+  },
+  {
+   "palabra": "empezó",
+   "inicio": 41.168,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 41.608,
+   "dur": 0.06
+  },
+  {
+   "palabra": "llamarme.",
+   "inicio": 41.668,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Videollamada.",
+   "inicio": 42.705,
+   "dur": 0.448
+  },
+  {
+   "palabra": "¿Contesto",
+   "inicio": 44.101,
+   "dur": 0.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 44.581,
+   "dur": 0.16
+  },
+  {
+   "palabra": "videollamada...",
+   "inicio": 44.741,
+   "dur": 1.16
+  },
+  {
+   "palabra": "o",
+   "inicio": 45.901,
+   "dur": 0.06
+  },
+  {
+   "palabra": "me",
+   "inicio": 45.941,
+   "dur": 0.2
+  },
+  {
+   "palabra": "salgo",
+   "inicio": 46.141,
+   "dur": 0.36
+  },
+  {
+   "palabra": "del",
+   "inicio": 46.501,
+   "dur": 0.12
+  },
+  {
+   "palabra": "grupo?",
+   "inicio": 46.621,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 47.594,
+   "dur": 0.6
+  },
+  {
+   "palabra": "A",
+   "inicio": 48.194,
+   "dur": 0.4
+  },
+  {
+   "palabra": "o",
+   "inicio": 48.594,
+   "dur": 0.14
+  },
+  {
+   "palabra": "B,",
+   "inicio": 48.734,
+   "dur": 0.22
+  },
+  {
+   "palabra": "y",
+   "inicio": 49.454,
+   "dur": 0.06
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 49.514,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 50.454,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 50.634,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gane",
+   "inicio": 50.774,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 51.114,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 51.374,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 51.494,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 51.734,
+   "dur": 0.26
+  }
+ ]
+}
