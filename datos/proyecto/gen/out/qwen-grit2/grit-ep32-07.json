@@ -1,0 +1,225 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It falls almost five hundred meters, and hits the seabed at about sixty five kilometers an hour. Upside down. But the front ball holds. Water doesn't get in. They're alive. For you, the crash is yellow.",
+ "lineas": [
+  {
+   "texto": "It falls almost five hundred meters, and hits the seabed at about sixty five kilometers an hour.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 5.54
+  },
+  {
+   "texto": "Upside down.",
+   "parrafo": 0,
+   "t0": 5.99,
+   "dur": 1.208
+  },
+  {
+   "texto": "But the front ball holds.",
+   "parrafo": 0,
+   "t0": 7.648,
+   "dur": 1.736
+  },
+  {
+   "texto": "Water doesn't get in.",
+   "parrafo": 0,
+   "t0": 9.834,
+   "dur": 1.168
+  },
+  {
+   "texto": "They're alive.",
+   "parrafo": 0,
+   "t0": 11.452,
+   "dur": 1.169
+  },
+  {
+   "texto": "For you, the crash is yellow.",
+   "parrafo": 1,
+   "t0": 13.071,
+   "dur": 1.905
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "falls",
+   "inicio": 0.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "almost",
+   "inicio": 0.4,
+   "dur": 0.38
+  },
+  {
+   "palabra": "five",
+   "inicio": 0.78,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 1.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "meters,",
+   "inicio": 1.54,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.14,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hits",
+   "inicio": 2.22,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.46,
+   "dur": 0.2
+  },
+  {
+   "palabra": "seabed",
+   "inicio": 2.66,
+   "dur": 0.5
+  },
+  {
+   "palabra": "at",
+   "inicio": 3.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "about",
+   "inicio": 3.36,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sixty",
+   "inicio": 3.54,
+   "dur": 0.4
+  },
+  {
+   "palabra": "five",
+   "inicio": 3.94,
+   "dur": 0.36
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 4.3,
+   "dur": 0.46
+  },
+  {
+   "palabra": "an",
+   "inicio": 4.76,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hour.",
+   "inicio": 5.04,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Upside",
+   "inicio": 5.99,
+   "dur": 0.48
+  },
+  {
+   "palabra": "down.",
+   "inicio": 6.47,
+   "dur": 0.4
+  },
+  {
+   "palabra": "But",
+   "inicio": 7.648,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.828,
+   "dur": 0.16
+  },
+  {
+   "palabra": "front",
+   "inicio": 7.988,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ball",
+   "inicio": 8.348,
+   "dur": 0.34
+  },
+  {
+   "palabra": "holds.",
+   "inicio": 8.688,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Water",
+   "inicio": 9.834,
+   "dur": 0.3
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 10.134,
+   "dur": 0.4
+  },
+  {
+   "palabra": "get",
+   "inicio": 10.534,
+   "dur": 0.14
+  },
+  {
+   "palabra": "in.",
+   "inicio": 10.674,
+   "dur": 0.2
+  },
+  {
+   "palabra": "They're",
+   "inicio": 11.452,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 11.692,
+   "dur": 0.38
+  },
+  {
+   "palabra": "For",
+   "inicio": 13.071,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 13.251,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.671,
+   "dur": 0.06
+  },
+  {
+   "palabra": "crash",
+   "inicio": 13.731,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 14.071,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 14.271,
+   "dur": 0.3
+  }
+ ]
+}
