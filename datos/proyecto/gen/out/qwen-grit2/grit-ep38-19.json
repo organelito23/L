@@ -1,0 +1,247 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the rescue is yellow. Without that dog, nobody would have found her in time. For me? No dog can smell something half a millimeter long. Nobody would ever find me. Yellow. I'm nearly indestructible. Not completely.",
+ "lineas": [
+  {
+   "texto": "For you, the rescue is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.872
+  },
+  {
+   "texto": "Without that dog, nobody would have found her in time.",
+   "parrafo": 0,
+   "t0": 2.322,
+   "dur": 3.171
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 5.943,
+   "dur": 0.562
+  },
+  {
+   "texto": "No dog can smell something half a millimeter long.",
+   "parrafo": 0,
+   "t0": 7.005,
+   "dur": 2.768
+  },
+  {
+   "texto": "Nobody would ever find me.",
+   "parrafo": 0,
+   "t0": 10.223,
+   "dur": 1.67
+  },
+  {
+   "texto": "Yellow.",
+   "parrafo": 0,
+   "t0": 12.343,
+   "dur": 0.642
+  },
+  {
+   "texto": "I'm nearly indestructible.",
+   "parrafo": 1,
+   "t0": 13.436,
+   "dur": 1.938
+  },
+  {
+   "texto": "Not completely.",
+   "parrafo": 1,
+   "t0": 15.823,
+   "dur": 1.119
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.5,
+   "dur": 0.08
+  },
+  {
+   "palabra": "rescue",
+   "inicio": 0.58,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.94,
+   "dur": 0.26
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Without",
+   "inicio": 2.322,
+   "dur": 0.28
+  },
+  {
+   "palabra": "that",
+   "inicio": 2.602,
+   "dur": 0.36
+  },
+  {
+   "palabra": "dog,",
+   "inicio": 2.962,
+   "dur": 0.42
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 3.722,
+   "dur": 0.32
+  },
+  {
+   "palabra": "would",
+   "inicio": 4.042,
+   "dur": 0.24
+  },
+  {
+   "palabra": "have",
+   "inicio": 4.282,
+   "dur": 0.12
+  },
+  {
+   "palabra": "found",
+   "inicio": 4.402,
+   "dur": 0.26
+  },
+  {
+   "palabra": "her",
+   "inicio": 4.662,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 4.882,
+   "dur": 0.1
+  },
+  {
+   "palabra": "time.",
+   "inicio": 4.982,
+   "dur": 0.28
+  },
+  {
+   "palabra": "For",
+   "inicio": 5.943,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 6.103,
+   "dur": 0.16
+  },
+  {
+   "palabra": "No",
+   "inicio": 7.005,
+   "dur": 0.3
+  },
+  {
+   "palabra": "dog",
+   "inicio": 7.305,
+   "dur": 0.34
+  },
+  {
+   "palabra": "can",
+   "inicio": 7.645,
+   "dur": 0.22
+  },
+  {
+   "palabra": "smell",
+   "inicio": 7.865,
+   "dur": 0.24
+  },
+  {
+   "palabra": "something",
+   "inicio": 8.105,
+   "dur": 0.34
+  },
+  {
+   "palabra": "half",
+   "inicio": 8.445,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.705,
+   "dur": 0.1
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 8.805,
+   "dur": 0.32
+  },
+  {
+   "palabra": "long.",
+   "inicio": 9.125,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 10.223,
+   "dur": 0.4
+  },
+  {
+   "palabra": "would",
+   "inicio": 10.623,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ever",
+   "inicio": 10.863,
+   "dur": 0.34
+  },
+  {
+   "palabra": "find",
+   "inicio": 11.203,
+   "dur": 0.32
+  },
+  {
+   "palabra": "me.",
+   "inicio": 11.523,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Yellow.",
+   "inicio": 12.343,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 13.436,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 13.696,
+   "dur": 0.34
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 14.036,
+   "dur": 1.12
+  },
+  {
+   "palabra": "Not",
+   "inicio": 15.823,
+   "dur": 0.28
+  },
+  {
+   "palabra": "completely.",
+   "inicio": 16.103,
+   "dur": 0.42
+  }
+ ]
+}
