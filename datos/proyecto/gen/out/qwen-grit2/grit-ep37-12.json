@@ -1,0 +1,102 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It's the middle of the night. Everyone inside is asleep. Nobody knows she's out there.",
+ "lineas": [
+  {
+   "texto": "It's the middle of the night.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.377
+  },
+  {
+   "texto": "Everyone inside is asleep.",
+   "parrafo": 0,
+   "t0": 1.827,
+   "dur": 2.221
+  },
+  {
+   "texto": "Nobody knows she's out there.",
+   "parrafo": 0,
+   "t0": 4.498,
+   "dur": 1.735
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It's",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.26,
+   "dur": 0.1
+  },
+  {
+   "palabra": "middle",
+   "inicio": 0.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 0.58,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.76,
+   "dur": 0.1
+  },
+  {
+   "palabra": "night.",
+   "inicio": 0.86,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Everyone",
+   "inicio": 1.826,
+   "dur": 0.54
+  },
+  {
+   "palabra": "inside",
+   "inicio": 2.367,
+   "dur": 0.66
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.026,
+   "dur": 0.42
+  },
+  {
+   "palabra": "asleep.",
+   "inicio": 3.447,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 4.498,
+   "dur": 0.4
+  },
+  {
+   "palabra": "knows",
+   "inicio": 4.898,
+   "dur": 0.34
+  },
+  {
+   "palabra": "she's",
+   "inicio": 5.238,
+   "dur": 0.36
+  },
+  {
+   "palabra": "out",
+   "inicio": 5.598,
+   "dur": 0.14
+  },
+  {
+   "palabra": "there.",
+   "inicio": 5.738,
+   "dur": 0.26
+  }
+ ]
+}
