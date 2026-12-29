@@ -1,0 +1,290 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The mountains. They land on the wrong side of South Georgia. The whaling station, with people, is on the other side. In between are mountains and glaciers that nobody had ever crossed. Three of the men are too weak to go on. So Shackleton and two others go alone.",
+ "lineas": [
+  {
+   "texto": "The mountains.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.265
+  },
+  {
+   "texto": "They land on the wrong side of South Georgia.",
+   "parrafo": 0,
+   "t0": 1.715,
+   "dur": 2.214
+  },
+  {
+   "texto": "The whaling station, with people, is on the other side.",
+   "parrafo": 0,
+   "t0": 4.379,
+   "dur": 3.186
+  },
+  {
+   "texto": "In between are mountains and glaciers that nobody had ever crossed.",
+   "parrafo": 0,
+   "t0": 8.015,
+   "dur": 3.667
+  },
+  {
+   "texto": "Three of the men are too weak to go on.",
+   "parrafo": 0,
+   "t0": 12.132,
+   "dur": 2.13
+  },
+  {
+   "texto": "So Shackleton and two others go alone.",
+   "parrafo": 0,
+   "t0": 14.712,
+   "dur": 2.478
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mountains.",
+   "inicio": 0.1,
+   "dur": 0.42
+  },
+  {
+   "palabra": "They",
+   "inicio": 1.715,
+   "dur": 0.14
+  },
+  {
+   "palabra": "land",
+   "inicio": 1.855,
+   "dur": 0.28
+  },
+  {
+   "palabra": "on",
+   "inicio": 2.135,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.315,
+   "dur": 0.14
+  },
+  {
+   "palabra": "wrong",
+   "inicio": 2.455,
+   "dur": 0.18
+  },
+  {
+   "palabra": "side",
+   "inicio": 2.635,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 2.895,
+   "dur": 0.12
+  },
+  {
+   "palabra": "South",
+   "inicio": 3.015,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Georgia.",
+   "inicio": 3.235,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.379,
+   "dur": 0.14
+  },
+  {
+   "palabra": "whaling",
+   "inicio": 4.519,
+   "dur": 0.42
+  },
+  {
+   "palabra": "station,",
+   "inicio": 4.939,
+   "dur": 0.44
+  },
+  {
+   "palabra": "with",
+   "inicio": 5.559,
+   "dur": 0.12
+  },
+  {
+   "palabra": "people,",
+   "inicio": 5.679,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.279,
+   "dur": 0.12
+  },
+  {
+   "palabra": "on",
+   "inicio": 6.399,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.559,
+   "dur": 0.14
+  },
+  {
+   "palabra": "other",
+   "inicio": 6.699,
+   "dur": 0.14
+  },
+  {
+   "palabra": "side.",
+   "inicio": 6.839,
+   "dur": 0.42
+  },
+  {
+   "palabra": "In",
+   "inicio": 8.015,
+   "dur": 0.16
+  },
+  {
+   "palabra": "between",
+   "inicio": 8.175,
+   "dur": 0.26
+  },
+  {
+   "palabra": "are",
+   "inicio": 8.435,
+   "dur": 0.28
+  },
+  {
+   "palabra": "mountains",
+   "inicio": 8.715,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.155,
+   "dur": 0.26
+  },
+  {
+   "palabra": "glaciers",
+   "inicio": 9.415,
+   "dur": 0.46
+  },
+  {
+   "palabra": "that",
+   "inicio": 9.875,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 10.075,
+   "dur": 0.38
+  },
+  {
+   "palabra": "had",
+   "inicio": 10.455,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ever",
+   "inicio": 10.715,
+   "dur": 0.26
+  },
+  {
+   "palabra": "crossed.",
+   "inicio": 10.975,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Three",
+   "inicio": 12.132,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.432,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.612,
+   "dur": 0.1
+  },
+  {
+   "palabra": "men",
+   "inicio": 12.712,
+   "dur": 0.2
+  },
+  {
+   "palabra": "are",
+   "inicio": 12.912,
+   "dur": 0.18
+  },
+  {
+   "palabra": "too",
+   "inicio": 13.092,
+   "dur": 0.2
+  },
+  {
+   "palabra": "weak",
+   "inicio": 13.292,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.512,
+   "dur": 0.16
+  },
+  {
+   "palabra": "go",
+   "inicio": 13.672,
+   "dur": 0.14
+  },
+  {
+   "palabra": "on.",
+   "inicio": 13.812,
+   "dur": 0.22
+  },
+  {
+   "palabra": "So",
+   "inicio": 14.712,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Shackleton",
+   "inicio": 14.952,
+   "dur": 0.56
+  },
+  {
+   "palabra": "and",
+   "inicio": 15.512,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 15.732,
+   "dur": 0.24
+  },
+  {
+   "palabra": "others",
+   "inicio": 15.972,
+   "dur": 0.3
+  },
+  {
+   "palabra": "go",
+   "inicio": 16.272,
+   "dur": 0.28
+  },
+  {
+   "palabra": "alone.",
+   "inicio": 16.552,
+   "dur": 0.34
+  }
+ ]
+}
