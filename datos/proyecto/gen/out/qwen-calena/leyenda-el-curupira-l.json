@@ -1,0 +1,567 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si estás en la selva de Brasil, y ves unas huellas en el barro, no las sigás. Porque las huellas del Curupira van al revés. Es un niño de pelo rojo como el fuego, y tiene los pies volteados para atrás. Dicen que cuida la selva, y que a los cazadores y a los que cortan árboles los pierde para siempre. Silba, te llama con la voz de alguien que conocés, y te lleva cada vez más adentro. Pero tiene un punto débil: es muy curioso. Si hacés una bola de bejuco y escondés la punta, se queda tratando de desenredarla, y vos tenés tiempo de escapar. ¿Vos conocías esta leyenda? Contame.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "estás",
+   "inicio": 0.32,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.6,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.76,
+   "dur": 0.1
+  },
+  {
+   "palabra": "selva",
+   "inicio": 0.86,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.16,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Brasil,",
+   "inicio": 1.26,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ves",
+   "inicio": 2.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "unas",
+   "inicio": 2.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "huellas",
+   "inicio": 2.56,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.96,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.08,
+   "dur": 0.1
+  },
+  {
+   "palabra": "barro,",
+   "inicio": 3.18,
+   "dur": 0.4
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.82,
+   "dur": 0.1
+  },
+  {
+   "palabra": "las",
+   "inicio": 3.92,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sigás.",
+   "inicio": 4.1,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Porque",
+   "inicio": 5.093,
+   "dur": 0.06
+  },
+  {
+   "palabra": "las",
+   "inicio": 5.093,
+   "dur": 0.36
+  },
+  {
+   "palabra": "huellas",
+   "inicio": 5.453,
+   "dur": 0.46
+  },
+  {
+   "palabra": "del",
+   "inicio": 5.913,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Curupira",
+   "inicio": 6.013,
+   "dur": 0.54
+  },
+  {
+   "palabra": "van",
+   "inicio": 6.553,
+   "dur": 0.18
+  },
+  {
+   "palabra": "al",
+   "inicio": 6.733,
+   "dur": 0.18
+  },
+  {
+   "palabra": "revés.",
+   "inicio": 6.913,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Es",
+   "inicio": 7.972,
+   "dur": 0.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 8.172,
+   "dur": 0.12
+  },
+  {
+   "palabra": "niño",
+   "inicio": 8.292,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.512,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pelo",
+   "inicio": 8.692,
+   "dur": 0.22
+  },
+  {
+   "palabra": "rojo",
+   "inicio": 8.912,
+   "dur": 0.42
+  },
+  {
+   "palabra": "como",
+   "inicio": 9.332,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.512,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fuego,",
+   "inicio": 9.632,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.312,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 10.552,
+   "dur": 0.24
+  },
+  {
+   "palabra": "los",
+   "inicio": 10.792,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pies",
+   "inicio": 10.972,
+   "dur": 0.24
+  },
+  {
+   "palabra": "volteados",
+   "inicio": 11.212,
+   "dur": 0.52
+  },
+  {
+   "palabra": "para",
+   "inicio": 11.732,
+   "dur": 0.24
+  },
+  {
+   "palabra": "atrás.",
+   "inicio": 11.972,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 12.938,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.298,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuida",
+   "inicio": 13.438,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.738,
+   "dur": 0.1
+  },
+  {
+   "palabra": "selva,",
+   "inicio": 13.838,
+   "dur": 0.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.638,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.858,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.958,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 15.038,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cazadores",
+   "inicio": 15.138,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.658,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.998,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 16.078,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.198,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cortan",
+   "inicio": 16.318,
+   "dur": 0.38
+  },
+  {
+   "palabra": "árboles",
+   "inicio": 16.698,
+   "dur": 0.38
+  },
+  {
+   "palabra": "los",
+   "inicio": 17.078,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pierde",
+   "inicio": 17.238,
+   "dur": 0.36
+  },
+  {
+   "palabra": "para",
+   "inicio": 17.598,
+   "dur": 0.18
+  },
+  {
+   "palabra": "siempre.",
+   "inicio": 17.778,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Silba,",
+   "inicio": 18.682,
+   "dur": 0.5
+  },
+  {
+   "palabra": "te",
+   "inicio": 19.442,
+   "dur": 0.22
+  },
+  {
+   "palabra": "llama",
+   "inicio": 19.662,
+   "dur": 0.24
+  },
+  {
+   "palabra": "con",
+   "inicio": 19.902,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.122,
+   "dur": 0.12
+  },
+  {
+   "palabra": "voz",
+   "inicio": 20.242,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.462,
+   "dur": 0.14
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 20.602,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.842,
+   "dur": 0.2
+  },
+  {
+   "palabra": "conocés,",
+   "inicio": 21.042,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.842,
+   "dur": 0.2
+  },
+  {
+   "palabra": "te",
+   "inicio": 22.042,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 22.142,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cada",
+   "inicio": 22.382,
+   "dur": 0.26
+  },
+  {
+   "palabra": "vez",
+   "inicio": 22.642,
+   "dur": 0.28
+  },
+  {
+   "palabra": "más",
+   "inicio": 22.922,
+   "dur": 0.24
+  },
+  {
+   "palabra": "adentro.",
+   "inicio": 23.162,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 24.285,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 24.445,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.725,
+   "dur": 0.12
+  },
+  {
+   "palabra": "punto",
+   "inicio": 24.845,
+   "dur": 0.32
+  },
+  {
+   "palabra": "débil:",
+   "inicio": 25.165,
+   "dur": 0.42
+  },
+  {
+   "palabra": "es",
+   "inicio": 26.085,
+   "dur": 0.4
+  },
+  {
+   "palabra": "muy",
+   "inicio": 26.485,
+   "dur": 0.26
+  },
+  {
+   "palabra": "curioso.",
+   "inicio": 26.745,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Si",
+   "inicio": 27.756,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hacés",
+   "inicio": 27.936,
+   "dur": 0.26
+  },
+  {
+   "palabra": "una",
+   "inicio": 28.196,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bola",
+   "inicio": 28.336,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.576,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bejuco",
+   "inicio": 28.736,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.196,
+   "dur": 0.16
+  },
+  {
+   "palabra": "escondés",
+   "inicio": 29.356,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.776,
+   "dur": 0.12
+  },
+  {
+   "palabra": "punta,",
+   "inicio": 29.896,
+   "dur": 0.4
+  },
+  {
+   "palabra": "se",
+   "inicio": 30.516,
+   "dur": 0.26
+  },
+  {
+   "palabra": "queda",
+   "inicio": 30.776,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tratando",
+   "inicio": 30.996,
+   "dur": 0.54
+  },
+  {
+   "palabra": "de",
+   "inicio": 31.536,
+   "dur": 0.1
+  },
+  {
+   "palabra": "desenredarla,",
+   "inicio": 31.636,
+   "dur": 0.74
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.856,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vos",
+   "inicio": 32.956,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tenés",
+   "inicio": 33.076,
+   "dur": 0.36
+  },
+  {
+   "palabra": "tiempo",
+   "inicio": 33.436,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.736,
+   "dur": 0.18
+  },
+  {
+   "palabra": "escapar.",
+   "inicio": 33.916,
+   "dur": 0.46
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 34.852,
+   "dur": 0.3
+  },
+  {
+   "palabra": "conocías",
+   "inicio": 35.152,
+   "dur": 0.48
+  },
+  {
+   "palabra": "esta",
+   "inicio": 35.632,
+   "dur": 0.26
+  },
+  {
+   "palabra": "leyenda?",
+   "inicio": 35.892,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 36.989,
+   "dur": 0.42
+  }
+ ]
+}
