@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And next to you, me. A tardigrade. Half a millimeter long. Let's see who does better. First, the men. Ernest Shackleton was an explorer from Ireland. In nineteen fourteen, he set out to do something nobody had ever done. Walk all the way across Antarctica.",
+ "lineas": [
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.786
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 2.236,
+   "dur": 1.194
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 3.88,
+   "dur": 1.828
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 6.157,
+   "dur": 1.381
+  },
+  {
+   "texto": "First, the men.",
+   "parrafo": 1,
+   "t0": 7.988,
+   "dur": 1.49
+  },
+  {
+   "texto": "Ernest Shackleton was an explorer from Ireland.",
+   "parrafo": 1,
+   "t0": 9.928,
+   "dur": 2.957
+  },
+  {
+   "texto": "In nineteen fourteen, he set out to do something nobody had ever done.",
+   "parrafo": 1,
+   "t0": 13.335,
+   "dur": 3.874
+  },
+  {
+   "texto": "Walk all the way across Antarctica.",
+   "parrafo": 1,
+   "t0": 17.659,
+   "dur": 2.398
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me.",
+   "inicio": 1.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.236,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.396,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Half",
+   "inicio": 3.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 4.44,
+   "dur": 0.38
+  },
+  {
+   "palabra": "long.",
+   "inicio": 4.82,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 6.157,
+   "dur": 0.32
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.477,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.637,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 6.757,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 6.977,
+   "dur": 0.28
+  },
+  {
+   "palabra": "First,",
+   "inicio": 7.988,
+   "dur": 0.46
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.728,
+   "dur": 0.18
+  },
+  {
+   "palabra": "men.",
+   "inicio": 8.908,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Ernest",
+   "inicio": 9.928,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Shackleton",
+   "inicio": 10.348,
+   "dur": 0.46
+  },
+  {
+   "palabra": "was",
+   "inicio": 10.808,
+   "dur": 0.24
+  },
+  {
+   "palabra": "an",
+   "inicio": 11.048,
+   "dur": 0.12
+  },
+  {
+   "palabra": "explorer",
+   "inicio": 11.168,
+   "dur": 0.52
+  },
+  {
+   "palabra": "from",
+   "inicio": 11.688,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Ireland.",
+   "inicio": 12.048,
+   "dur": 0.36
+  },
+  {
+   "palabra": "In",
+   "inicio": 13.335,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 13.495,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fourteen,",
+   "inicio": 13.795,
+   "dur": 0.5
+  },
+  {
+   "palabra": "he",
+   "inicio": 14.835,
+   "dur": 0.1
+  },
+  {
+   "palabra": "set",
+   "inicio": 14.935,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out",
+   "inicio": 15.175,
+   "dur": 0.14
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.315,
+   "dur": 0.16
+  },
+  {
+   "palabra": "do",
+   "inicio": 15.475,
+   "dur": 0.12
+  },
+  {
+   "palabra": "something",
+   "inicio": 15.595,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nobody",
+   "inicio": 15.815,
+   "dur": 0.52
+  },
+  {
+   "palabra": "had",
+   "inicio": 16.335,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ever",
+   "inicio": 16.555,
+   "dur": 0.16
+  },
+  {
+   "palabra": "done.",
+   "inicio": 16.715,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Walk",
+   "inicio": 17.659,
+   "dur": 0.24
+  },
+  {
+   "palabra": "all",
+   "inicio": 17.899,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.259,
+   "dur": 0.16
+  },
+  {
+   "palabra": "way",
+   "inicio": 18.419,
+   "dur": 0.18
+  },
+  {
+   "palabra": "across",
+   "inicio": 18.599,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Antarctica.",
+   "inicio": 18.939,
+   "dur": 0.38
+  }
+ ]
+}
