@@ -1,0 +1,291 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Days go by. They take turns digging at the wall, hoping to find a way out. Nobody outside knows if they're alive. Then, nine days after they went in, a light appears in the water. Two British cave divers come up and count them. Thirteen. Everyone is alive.",
+ "lineas": [
+  {
+   "texto": "Days go by.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.94
+  },
+  {
+   "texto": "They take turns digging at the wall, hoping to find a way out.",
+   "parrafo": 0,
+   "t0": 1.39,
+   "dur": 3.41
+  },
+  {
+   "texto": "Nobody outside knows if they're alive.",
+   "parrafo": 0,
+   "t0": 5.25,
+   "dur": 2.319
+  },
+  {
+   "texto": "Then, nine days after they went in, a light appears in the water.",
+   "parrafo": 0,
+   "t0": 8.019,
+   "dur": 3.618
+  },
+  {
+   "texto": "Two British cave divers come up and count them.",
+   "parrafo": 0,
+   "t0": 12.087,
+   "dur": 2.38
+  },
+  {
+   "texto": "Thirteen.",
+   "parrafo": 0,
+   "t0": 14.916,
+   "dur": 0.777
+  },
+  {
+   "texto": "Everyone is alive.",
+   "parrafo": 0,
+   "t0": 16.144,
+   "dur": 1.574
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Days",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "go",
+   "inicio": 0.24,
+   "dur": 0.22
+  },
+  {
+   "palabra": "by.",
+   "inicio": 0.46,
+   "dur": 0.26
+  },
+  {
+   "palabra": "They",
+   "inicio": 1.39,
+   "dur": 0.14
+  },
+  {
+   "palabra": "take",
+   "inicio": 1.53,
+   "dur": 0.26
+  },
+  {
+   "palabra": "turns",
+   "inicio": 1.79,
+   "dur": 0.42
+  },
+  {
+   "palabra": "digging",
+   "inicio": 2.21,
+   "dur": 0.34
+  },
+  {
+   "palabra": "at",
+   "inicio": 2.55,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.81,
+   "dur": 0.12
+  },
+  {
+   "palabra": "wall,",
+   "inicio": 2.93,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hoping",
+   "inicio": 3.37,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.59,
+   "dur": 0.22
+  },
+  {
+   "palabra": "find",
+   "inicio": 3.81,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.01,
+   "dur": 0.1
+  },
+  {
+   "palabra": "way",
+   "inicio": 4.11,
+   "dur": 0.18
+  },
+  {
+   "palabra": "out.",
+   "inicio": 4.29,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 5.25,
+   "dur": 0.4
+  },
+  {
+   "palabra": "outside",
+   "inicio": 5.65,
+   "dur": 0.38
+  },
+  {
+   "palabra": "knows",
+   "inicio": 6.03,
+   "dur": 0.48
+  },
+  {
+   "palabra": "if",
+   "inicio": 6.51,
+   "dur": 0.18
+  },
+  {
+   "palabra": "they're",
+   "inicio": 6.69,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 6.93,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Then,",
+   "inicio": 8.02,
+   "dur": 0.06
+  },
+  {
+   "palabra": "nine",
+   "inicio": 8.038,
+   "dur": 0.06
+  },
+  {
+   "palabra": "days",
+   "inicio": 8.056,
+   "dur": 0.06
+  },
+  {
+   "palabra": "after",
+   "inicio": 8.074,
+   "dur": 0.06
+  },
+  {
+   "palabra": "they",
+   "inicio": 8.092,
+   "dur": 0.06
+  },
+  {
+   "palabra": "went",
+   "inicio": 8.109,
+   "dur": 0.06
+  },
+  {
+   "palabra": "in,",
+   "inicio": 8.127,
+   "dur": 0.06
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.145,
+   "dur": 0.06
+  },
+  {
+   "palabra": "light",
+   "inicio": 8.179,
+   "dur": 0.4
+  },
+  {
+   "palabra": "appears",
+   "inicio": 8.579,
+   "dur": 2.16
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.739,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.999,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water.",
+   "inicio": 11.099,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Two",
+   "inicio": 12.087,
+   "dur": 0.22
+  },
+  {
+   "palabra": "British",
+   "inicio": 12.307,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cave",
+   "inicio": 12.607,
+   "dur": 0.34
+  },
+  {
+   "palabra": "divers",
+   "inicio": 12.947,
+   "dur": 0.36
+  },
+  {
+   "palabra": "come",
+   "inicio": 13.307,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up",
+   "inicio": 13.587,
+   "dur": 0.14
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.727,
+   "dur": 0.14
+  },
+  {
+   "palabra": "count",
+   "inicio": 13.867,
+   "dur": 0.2
+  },
+  {
+   "palabra": "them.",
+   "inicio": 14.067,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Thirteen.",
+   "inicio": 14.916,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Everyone",
+   "inicio": 16.144,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 16.524,
+   "dur": 0.3
+  },
+  {
+   "palabra": "alive.",
+   "inicio": 16.824,
+   "dur": 0.32
+  }
+ ]
+}
