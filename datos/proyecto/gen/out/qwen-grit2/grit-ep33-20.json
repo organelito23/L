@@ -1,0 +1,321 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, four yellows and a red. For me, four greens and a red. And Joe Simpson? He crawled for almost four days. He reached base camp at night, just a few hours before Simon was going to leave. He needed six operations on his leg. And two years later, he was climbing again.",
+ "lineas": [
+  {
+   "texto": "For you, four yellows and a red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.823
+  },
+  {
+   "texto": "For me, four greens and a red.",
+   "parrafo": 0,
+   "t0": 3.273,
+   "dur": 2.363
+  },
+  {
+   "texto": "And Joe Simpson?",
+   "parrafo": 0,
+   "t0": 6.086,
+   "dur": 1.165
+  },
+  {
+   "texto": "He crawled for almost four days.",
+   "parrafo": 0,
+   "t0": 7.75,
+   "dur": 2.296
+  },
+  {
+   "texto": "He reached base camp at night, just a few hours before Simon was going to leave.",
+   "parrafo": 0,
+   "t0": 10.496,
+   "dur": 4.296
+  },
+  {
+   "texto": "He needed six operations on his leg.",
+   "parrafo": 0,
+   "t0": 15.242,
+   "dur": 2.093
+  },
+  {
+   "texto": "And two years later, he was climbing again.",
+   "parrafo": 0,
+   "t0": 17.785,
+   "dur": 2.377
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.34
+  },
+  {
+   "palabra": "four",
+   "inicio": 1.1,
+   "dur": 0.42
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 1.52,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.26,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 2.36,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.273,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.453,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 4.033,
+   "dur": 0.34
+  },
+  {
+   "palabra": "greens",
+   "inicio": 4.373,
+   "dur": 0.42
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.793,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.113,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 5.213,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 6.086,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Joe",
+   "inicio": 6.246,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Simpson?",
+   "inicio": 6.486,
+   "dur": 0.38
+  },
+  {
+   "palabra": "He",
+   "inicio": 7.75,
+   "dur": 0.14
+  },
+  {
+   "palabra": "crawled",
+   "inicio": 7.89,
+   "dur": 0.5
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.39,
+   "dur": 0.14
+  },
+  {
+   "palabra": "almost",
+   "inicio": 8.53,
+   "dur": 0.34
+  },
+  {
+   "palabra": "four",
+   "inicio": 8.87,
+   "dur": 0.42
+  },
+  {
+   "palabra": "days.",
+   "inicio": 9.29,
+   "dur": 0.4
+  },
+  {
+   "palabra": "He",
+   "inicio": 10.496,
+   "dur": 0.14
+  },
+  {
+   "palabra": "reached",
+   "inicio": 10.636,
+   "dur": 0.32
+  },
+  {
+   "palabra": "base",
+   "inicio": 10.956,
+   "dur": 0.26
+  },
+  {
+   "palabra": "camp",
+   "inicio": 11.216,
+   "dur": 0.3
+  },
+  {
+   "palabra": "at",
+   "inicio": 11.516,
+   "dur": 0.18
+  },
+  {
+   "palabra": "night,",
+   "inicio": 11.696,
+   "dur": 0.28
+  },
+  {
+   "palabra": "just",
+   "inicio": 12.116,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.236,
+   "dur": 0.18
+  },
+  {
+   "palabra": "few",
+   "inicio": 12.416,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hours",
+   "inicio": 12.596,
+   "dur": 0.26
+  },
+  {
+   "palabra": "before",
+   "inicio": 12.856,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Simon",
+   "inicio": 13.196,
+   "dur": 0.42
+  },
+  {
+   "palabra": "was",
+   "inicio": 13.616,
+   "dur": 0.28
+  },
+  {
+   "palabra": "going",
+   "inicio": 13.896,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.096,
+   "dur": 0.2
+  },
+  {
+   "palabra": "leave.",
+   "inicio": 14.296,
+   "dur": 0.22
+  },
+  {
+   "palabra": "He",
+   "inicio": 15.242,
+   "dur": 0.18
+  },
+  {
+   "palabra": "needed",
+   "inicio": 15.422,
+   "dur": 0.24
+  },
+  {
+   "palabra": "six",
+   "inicio": 15.662,
+   "dur": 0.26
+  },
+  {
+   "palabra": "operations",
+   "inicio": 15.922,
+   "dur": 0.6
+  },
+  {
+   "palabra": "on",
+   "inicio": 16.522,
+   "dur": 0.3
+  },
+  {
+   "palabra": "his",
+   "inicio": 16.822,
+   "dur": 0.12
+  },
+  {
+   "palabra": "leg.",
+   "inicio": 16.942,
+   "dur": 0.2
+  },
+  {
+   "palabra": "And",
+   "inicio": 17.785,
+   "dur": 0.18
+  },
+  {
+   "palabra": "two",
+   "inicio": 17.965,
+   "dur": 0.26
+  },
+  {
+   "palabra": "years",
+   "inicio": 18.225,
+   "dur": 0.2
+  },
+  {
+   "palabra": "later,",
+   "inicio": 18.425,
+   "dur": 0.32
+  },
+  {
+   "palabra": "he",
+   "inicio": 18.945,
+   "dur": 0.1
+  },
+  {
+   "palabra": "was",
+   "inicio": 19.045,
+   "dur": 0.16
+  },
+  {
+   "palabra": "climbing",
+   "inicio": 19.205,
+   "dur": 0.32
+  },
+  {
+   "palabra": "again.",
+   "inicio": 19.525,
+   "dur": 0.44
+  }
+ ]
+}
