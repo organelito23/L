@@ -1,0 +1,137 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It's pitch black and freezing. She has no coat, no hat and no gloves. Just her jeans, and a pack of matches.",
+ "lineas": [
+  {
+   "texto": "It's pitch black and freezing.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.303
+  },
+  {
+   "texto": "She has no coat, no hat and no gloves.",
+   "parrafo": 0,
+   "t0": 2.753,
+   "dur": 2.925
+  },
+  {
+   "texto": "Just her jeans, and a pack of matches.",
+   "parrafo": 0,
+   "t0": 6.127,
+   "dur": 2.541
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It's",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pitch",
+   "inicio": 0.28,
+   "dur": 0.36
+  },
+  {
+   "palabra": "black",
+   "inicio": 0.64,
+   "dur": 0.52
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "freezing.",
+   "inicio": 1.48,
+   "dur": 0.42
+  },
+  {
+   "palabra": "She",
+   "inicio": 2.753,
+   "dur": 0.22
+  },
+  {
+   "palabra": "has",
+   "inicio": 2.973,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.213,
+   "dur": 0.26
+  },
+  {
+   "palabra": "coat,",
+   "inicio": 3.473,
+   "dur": 0.28
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.973,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hat",
+   "inicio": 4.133,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.453,
+   "dur": 0.28
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.733,
+   "dur": 0.26
+  },
+  {
+   "palabra": "gloves.",
+   "inicio": 4.993,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Just",
+   "inicio": 6.127,
+   "dur": 0.2
+  },
+  {
+   "palabra": "her",
+   "inicio": 6.327,
+   "dur": 0.2
+  },
+  {
+   "palabra": "jeans,",
+   "inicio": 6.527,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.247,
+   "dur": 0.1
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.347,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pack",
+   "inicio": 7.447,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.687,
+   "dur": 0.14
+  },
+  {
+   "palabra": "matches.",
+   "inicio": 7.827,
+   "dur": 0.38
+  }
+ ]
+}
