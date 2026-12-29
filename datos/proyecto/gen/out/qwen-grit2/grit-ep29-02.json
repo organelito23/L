@@ -1,0 +1,362 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if your spaceship broke down on the way to the Moon? The crew of Apollo thirteen really went through it. So we know what it does to a human body. We'll go step by step. The explosion.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.608
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.058,
+   "dur": 0.631
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 2.138,
+   "dur": 5.073
+  },
+  {
+   "texto": "Today's question: what would happen if your spaceship broke down on the way to the Moon?",
+   "parrafo": 0,
+   "t0": 7.661,
+   "dur": 4.352
+  },
+  {
+   "texto": "The crew of Apollo thirteen really went through it.",
+   "parrafo": 0,
+   "t0": 12.514,
+   "dur": 3.014
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 15.978,
+   "dur": 2.459
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 18.887,
+   "dur": 1.237
+  },
+  {
+   "texto": "The explosion.",
+   "parrafo": 0,
+   "t0": 20.574,
+   "dur": 0.97
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.058,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.298,
+   "dur": 0.28
+  },
+  {
+   "palabra": "On",
+   "inicio": 2.138,
+   "dur": 0.18
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.318,
+   "dur": 0.22
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 2.538,
+   "dur": 0.5
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.338,
+   "dur": 0.24
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.578,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.818,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.938,
+   "dur": 0.18
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 4.118,
+   "dur": 0.54
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 4.658,
+   "dur": 0.8
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.698,
+   "dur": 0.28
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.978,
+   "dur": 0.24
+  },
+  {
+   "palabra": "if",
+   "inicio": 6.218,
+   "dur": 0.12
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.338,
+   "dur": 0.14
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.478,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.658,
+   "dur": 0.12
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.778,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 7.661,
+   "dur": 0.4
+  },
+  {
+   "palabra": "question:",
+   "inicio": 8.061,
+   "dur": 0.3
+  },
+  {
+   "palabra": "what",
+   "inicio": 8.781,
+   "dur": 0.24
+  },
+  {
+   "palabra": "would",
+   "inicio": 9.021,
+   "dur": 0.18
+  },
+  {
+   "palabra": "happen",
+   "inicio": 9.201,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.501,
+   "dur": 0.26
+  },
+  {
+   "palabra": "your",
+   "inicio": 9.761,
+   "dur": 0.1
+  },
+  {
+   "palabra": "spaceship",
+   "inicio": 9.861,
+   "dur": 0.4
+  },
+  {
+   "palabra": "broke",
+   "inicio": 10.261,
+   "dur": 0.32
+  },
+  {
+   "palabra": "down",
+   "inicio": 10.581,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.901,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.081,
+   "dur": 0.1
+  },
+  {
+   "palabra": "way",
+   "inicio": 11.181,
+   "dur": 0.12
+  },
+  {
+   "palabra": "to",
+   "inicio": 11.301,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.421,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Moon?",
+   "inicio": 11.501,
+   "dur": 0.24
+  },
+  {
+   "palabra": "The",
+   "inicio": 12.514,
+   "dur": 0.12
+  },
+  {
+   "palabra": "crew",
+   "inicio": 12.634,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.934,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Apollo",
+   "inicio": 13.114,
+   "dur": 0.32
+  },
+  {
+   "palabra": "thirteen",
+   "inicio": 13.434,
+   "dur": 0.58
+  },
+  {
+   "palabra": "really",
+   "inicio": 14.014,
+   "dur": 0.64
+  },
+  {
+   "palabra": "went",
+   "inicio": 14.654,
+   "dur": 0.28
+  },
+  {
+   "palabra": "through",
+   "inicio": 14.934,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it.",
+   "inicio": 15.234,
+   "dur": 0.2
+  },
+  {
+   "palabra": "So",
+   "inicio": 15.978,
+   "dur": 0.34
+  },
+  {
+   "palabra": "we",
+   "inicio": 16.318,
+   "dur": 0.2
+  },
+  {
+   "palabra": "know",
+   "inicio": 16.518,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 16.718,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 16.898,
+   "dur": 0.1
+  },
+  {
+   "palabra": "does",
+   "inicio": 16.998,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.258,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.458,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 17.578,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body.",
+   "inicio": 17.798,
+   "dur": 0.4
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 18.887,
+   "dur": 0.2
+  },
+  {
+   "palabra": "go",
+   "inicio": 19.087,
+   "dur": 0.1
+  },
+  {
+   "palabra": "step",
+   "inicio": 19.187,
+   "dur": 0.24
+  },
+  {
+   "palabra": "by",
+   "inicio": 19.427,
+   "dur": 0.2
+  },
+  {
+   "palabra": "step.",
+   "inicio": 19.627,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 20.574,
+   "dur": 0.12
+  },
+  {
+   "palabra": "explosion.",
+   "inicio": 20.694,
+   "dur": 0.36
+  }
+ ]
+}
