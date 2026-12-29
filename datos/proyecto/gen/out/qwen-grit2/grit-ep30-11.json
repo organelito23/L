@@ -1,0 +1,239 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The air. Finding them was the easy part. Getting them out is much harder. The way out is kilometers of flooded tunnels, so dark and muddy that divers can't see their own hands. And the boys have never dived before.",
+ "lineas": [
+  {
+   "texto": "The air.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.891
+  },
+  {
+   "texto": "Finding them was the easy part.",
+   "parrafo": 0,
+   "t0": 1.341,
+   "dur": 2.116
+  },
+  {
+   "texto": "Getting them out is much harder.",
+   "parrafo": 0,
+   "t0": 3.907,
+   "dur": 1.671
+  },
+  {
+   "texto": "The way out is kilometers of flooded tunnels, so dark and muddy that divers can't see their own hands.",
+   "parrafo": 0,
+   "t0": 6.028,
+   "dur": 6.183
+  },
+  {
+   "texto": "And the boys have never dived before.",
+   "parrafo": 0,
+   "t0": 12.661,
+   "dur": 2.08
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "air.",
+   "inicio": 0.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Finding",
+   "inicio": 1.341,
+   "dur": 0.38
+  },
+  {
+   "palabra": "them",
+   "inicio": 1.721,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 2.021,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.261,
+   "dur": 0.18
+  },
+  {
+   "palabra": "easy",
+   "inicio": 2.441,
+   "dur": 0.3
+  },
+  {
+   "palabra": "part.",
+   "inicio": 2.741,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Getting",
+   "inicio": 3.907,
+   "dur": 0.22
+  },
+  {
+   "palabra": "them",
+   "inicio": 4.127,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out",
+   "inicio": 4.327,
+   "dur": 0.2
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.527,
+   "dur": 0.18
+  },
+  {
+   "palabra": "much",
+   "inicio": 4.707,
+   "dur": 0.22
+  },
+  {
+   "palabra": "harder.",
+   "inicio": 4.927,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.028,
+   "dur": 0.14
+  },
+  {
+   "palabra": "way",
+   "inicio": 6.168,
+   "dur": 0.18
+  },
+  {
+   "palabra": "out",
+   "inicio": 6.348,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 6.688,
+   "dur": 0.24
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 6.928,
+   "dur": 0.54
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.468,
+   "dur": 0.34
+  },
+  {
+   "palabra": "flooded",
+   "inicio": 7.808,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tunnels,",
+   "inicio": 8.128,
+   "dur": 0.44
+  },
+  {
+   "palabra": "so",
+   "inicio": 9.048,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dark",
+   "inicio": 9.188,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.548,
+   "dur": 0.18
+  },
+  {
+   "palabra": "muddy",
+   "inicio": 9.728,
+   "dur": 0.26
+  },
+  {
+   "palabra": "that",
+   "inicio": 9.988,
+   "dur": 0.22
+  },
+  {
+   "palabra": "divers",
+   "inicio": 10.208,
+   "dur": 0.26
+  },
+  {
+   "palabra": "can't",
+   "inicio": 10.468,
+   "dur": 0.52
+  },
+  {
+   "palabra": "see",
+   "inicio": 10.988,
+   "dur": 0.14
+  },
+  {
+   "palabra": "their",
+   "inicio": 11.128,
+   "dur": 0.18
+  },
+  {
+   "palabra": "own",
+   "inicio": 11.308,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hands.",
+   "inicio": 11.428,
+   "dur": 0.32
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.661,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.821,
+   "dur": 0.1
+  },
+  {
+   "palabra": "boys",
+   "inicio": 12.921,
+   "dur": 0.24
+  },
+  {
+   "palabra": "have",
+   "inicio": 13.161,
+   "dur": 0.22
+  },
+  {
+   "palabra": "never",
+   "inicio": 13.381,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dived",
+   "inicio": 13.661,
+   "dur": 0.42
+  },
+  {
+   "palabra": "before.",
+   "inicio": 14.081,
+   "dur": 0.32
+  }
+ ]
+}
