@@ -1,0 +1,231 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And next to you, me. A tardigrade. Half a millimeter long. Let's see who does better. First, Jean. She's nineteen. Around midnight, she's driving home from town in her dad's car, on an icy gravel road.",
+ "lineas": [
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.916
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 2.366,
+   "dur": 1.025
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 3.842,
+   "dur": 1.414
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 5.706,
+   "dur": 1.379
+  },
+  {
+   "texto": "First, Jean.",
+   "parrafo": 1,
+   "t0": 7.535,
+   "dur": 0.922
+  },
+  {
+   "texto": "She's nineteen.",
+   "parrafo": 1,
+   "t0": 8.907,
+   "dur": 1.176
+  },
+  {
+   "texto": "Around midnight, she's driving home from town in her dad's car, on an icy gravel road.",
+   "parrafo": 1,
+   "t0": 10.533,
+   "dur": 4.967
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.18,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.68,
+   "dur": 0.26
+  },
+  {
+   "palabra": "me.",
+   "inicio": 1.24,
+   "dur": 0.32
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.366,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.526,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Half",
+   "inicio": 3.842,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.102,
+   "dur": 0.16
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 4.262,
+   "dur": 0.3
+  },
+  {
+   "palabra": "long.",
+   "inicio": 4.562,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 5.706,
+   "dur": 0.32
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.026,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.186,
+   "dur": 0.16
+  },
+  {
+   "palabra": "does",
+   "inicio": 6.346,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 6.566,
+   "dur": 0.26
+  },
+  {
+   "palabra": "First,",
+   "inicio": 7.535,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Jean.",
+   "inicio": 8.015,
+   "dur": 0.2
+  },
+  {
+   "palabra": "She's",
+   "inicio": 8.907,
+   "dur": 0.38
+  },
+  {
+   "palabra": "nineteen.",
+   "inicio": 9.287,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Around",
+   "inicio": 10.533,
+   "dur": 0.3
+  },
+  {
+   "palabra": "midnight,",
+   "inicio": 10.833,
+   "dur": 0.5
+  },
+  {
+   "palabra": "she's",
+   "inicio": 11.553,
+   "dur": 0.24
+  },
+  {
+   "palabra": "driving",
+   "inicio": 11.793,
+   "dur": 0.26
+  },
+  {
+   "palabra": "home",
+   "inicio": 12.053,
+   "dur": 0.32
+  },
+  {
+   "palabra": "from",
+   "inicio": 12.373,
+   "dur": 0.18
+  },
+  {
+   "palabra": "town",
+   "inicio": 12.553,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.833,
+   "dur": 0.14
+  },
+  {
+   "palabra": "her",
+   "inicio": 12.973,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dad's",
+   "inicio": 13.133,
+   "dur": 0.4
+  },
+  {
+   "palabra": "car,",
+   "inicio": 13.533,
+   "dur": 0.32
+  },
+  {
+   "palabra": "on",
+   "inicio": 13.973,
+   "dur": 0.14
+  },
+  {
+   "palabra": "an",
+   "inicio": 14.113,
+   "dur": 0.12
+  },
+  {
+   "palabra": "icy",
+   "inicio": 14.233,
+   "dur": 0.36
+  },
+  {
+   "palabra": "gravel",
+   "inicio": 14.593,
+   "dur": 0.36
+  },
+  {
+   "palabra": "road.",
+   "inicio": 14.953,
+   "dur": 0.38
+  }
+ ]
+}
