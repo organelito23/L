@@ -1,0 +1,637 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si vas solo de noche por un camino de los Andes, y se te acerca un forastero con un cuchillo largo, no te pares a hablarle. En Perú y en Bolivia le dicen el Pishtaco. Dicen que sale solo de noche, y que busca a los que viajan solos. Te tira un polvo en la cara, te quedás dormido, y te saca la grasa del cuerpo, sin dejarte ni una herida. Te despertás como si nada. Pero en los días siguientes te vas poniendo débil, cada vez más débil. Y dicen que con esa grasa engrasaban las campanas de las iglesias, para que sonaran mejor. Así que si esta noche escuchás una campana que suena demasiado bonito, no preguntés por qué. ¿Vos conocías esta leyenda? Contame.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vas",
+   "inicio": 0.18,
+   "dur": 0.18
+  },
+  {
+   "palabra": "solo",
+   "inicio": 0.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "noche",
+   "inicio": 0.74,
+   "dur": 0.24
+  },
+  {
+   "palabra": "por",
+   "inicio": 0.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.22,
+   "dur": 0.1
+  },
+  {
+   "palabra": "camino",
+   "inicio": 1.32,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.58,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 1.76,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Andes,",
+   "inicio": 1.88,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.5,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "te",
+   "inicio": 2.64,
+   "dur": 0.1
+  },
+  {
+   "palabra": "acerca",
+   "inicio": 2.74,
+   "dur": 0.26
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "forastero",
+   "inicio": 3.16,
+   "dur": 0.54
+  },
+  {
+   "palabra": "con",
+   "inicio": 3.7,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.84,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuchillo",
+   "inicio": 3.94,
+   "dur": 0.34
+  },
+  {
+   "palabra": "largo,",
+   "inicio": 4.28,
+   "dur": 0.32
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.02,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 5.16,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pares",
+   "inicio": 5.32,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.62,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hablarle.",
+   "inicio": 5.72,
+   "dur": 0.38
+  },
+  {
+   "palabra": "En",
+   "inicio": 6.674,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Perú",
+   "inicio": 6.854,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.194,
+   "dur": 0.14
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.334,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Bolivia",
+   "inicio": 7.434,
+   "dur": 0.44
+  },
+  {
+   "palabra": "le",
+   "inicio": 7.874,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 8.014,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.354,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Pishtaco.",
+   "inicio": 8.534,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 9.639,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.039,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sale",
+   "inicio": 10.159,
+   "dur": 0.22
+  },
+  {
+   "palabra": "solo",
+   "inicio": 10.379,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.659,
+   "dur": 0.18
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 10.839,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.439,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.799,
+   "dur": 0.12
+  },
+  {
+   "palabra": "busca",
+   "inicio": 11.919,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.199,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 12.399,
+   "dur": 0.1
+  },
+  {
+   "palabra": "que",
+   "inicio": 12.499,
+   "dur": 0.14
+  },
+  {
+   "palabra": "viajan",
+   "inicio": 12.639,
+   "dur": 0.38
+  },
+  {
+   "palabra": "solos.",
+   "inicio": 13.019,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Te",
+   "inicio": 14.004,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tira",
+   "inicio": 14.124,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 14.364,
+   "dur": 0.14
+  },
+  {
+   "palabra": "polvo",
+   "inicio": 14.504,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.864,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.944,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cara,",
+   "inicio": 15.024,
+   "dur": 0.28
+  },
+  {
+   "palabra": "te",
+   "inicio": 15.744,
+   "dur": 0.2
+  },
+  {
+   "palabra": "quedás",
+   "inicio": 15.944,
+   "dur": 0.3
+  },
+  {
+   "palabra": "dormido,",
+   "inicio": 16.244,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.984,
+   "dur": 0.22
+  },
+  {
+   "palabra": "te",
+   "inicio": 17.204,
+   "dur": 0.1
+  },
+  {
+   "palabra": "saca",
+   "inicio": 17.304,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.604,
+   "dur": 0.08
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 17.684,
+   "dur": 0.3
+  },
+  {
+   "palabra": "del",
+   "inicio": 17.984,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuerpo,",
+   "inicio": 18.124,
+   "dur": 0.42
+  },
+  {
+   "palabra": "sin",
+   "inicio": 18.924,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dejarte",
+   "inicio": 19.104,
+   "dur": 0.58
+  },
+  {
+   "palabra": "ni",
+   "inicio": 19.684,
+   "dur": 0.26
+  },
+  {
+   "palabra": "una",
+   "inicio": 19.944,
+   "dur": 0.24
+  },
+  {
+   "palabra": "herida.",
+   "inicio": 20.184,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Te",
+   "inicio": 21.106,
+   "dur": 0.1
+  },
+  {
+   "palabra": "despertás",
+   "inicio": 21.206,
+   "dur": 0.6
+  },
+  {
+   "palabra": "como",
+   "inicio": 21.806,
+   "dur": 0.18
+  },
+  {
+   "palabra": "si",
+   "inicio": 21.986,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 22.146,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 23.08,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 23.24,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 23.36,
+   "dur": 0.12
+  },
+  {
+   "palabra": "días",
+   "inicio": 23.48,
+   "dur": 0.2
+  },
+  {
+   "palabra": "siguientes",
+   "inicio": 23.68,
+   "dur": 0.54
+  },
+  {
+   "palabra": "te",
+   "inicio": 24.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vas",
+   "inicio": 24.4,
+   "dur": 0.16
+  },
+  {
+   "palabra": "poniendo",
+   "inicio": 24.56,
+   "dur": 0.4
+  },
+  {
+   "palabra": "débil,",
+   "inicio": 24.96,
+   "dur": 0.38
+  },
+  {
+   "palabra": "cada",
+   "inicio": 25.7,
+   "dur": 0.28
+  },
+  {
+   "palabra": "vez",
+   "inicio": 25.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "más",
+   "inicio": 26.22,
+   "dur": 0.2
+  },
+  {
+   "palabra": "débil.",
+   "inicio": 26.42,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 27.272,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 27.412,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.652,
+   "dur": 0.18
+  },
+  {
+   "palabra": "con",
+   "inicio": 27.832,
+   "dur": 0.2
+  },
+  {
+   "palabra": "esa",
+   "inicio": 28.032,
+   "dur": 0.14
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 28.172,
+   "dur": 0.36
+  },
+  {
+   "palabra": "engrasaban",
+   "inicio": 28.532,
+   "dur": 0.52
+  },
+  {
+   "palabra": "las",
+   "inicio": 29.052,
+   "dur": 0.14
+  },
+  {
+   "palabra": "campanas",
+   "inicio": 29.192,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.672,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 29.792,
+   "dur": 0.12
+  },
+  {
+   "palabra": "iglesias,",
+   "inicio": 29.912,
+   "dur": 0.96
+  },
+  {
+   "palabra": "para",
+   "inicio": 30.872,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 31.212,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sonaran",
+   "inicio": 31.352,
+   "dur": 0.34
+  },
+  {
+   "palabra": "mejor.",
+   "inicio": 31.692,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Así",
+   "inicio": 32.757,
+   "dur": 1.017
+  },
+  {
+   "palabra": "que",
+   "inicio": 34.904,
+   "dur": 0.06
+  },
+  {
+   "palabra": "si",
+   "inicio": 34.963,
+   "dur": 0.168
+  },
+  {
+   "palabra": "esta",
+   "inicio": 35.15,
+   "dur": 0.168
+  },
+  {
+   "palabra": "noche",
+   "inicio": 35.336,
+   "dur": 0.168
+  },
+  {
+   "palabra": "escuchás",
+   "inicio": 35.522,
+   "dur": 0.168
+  },
+  {
+   "palabra": "una",
+   "inicio": 35.709,
+   "dur": 0.168
+  },
+  {
+   "palabra": "campana",
+   "inicio": 35.895,
+   "dur": 0.168
+  },
+  {
+   "palabra": "que",
+   "inicio": 36.082,
+   "dur": 0.168
+  },
+  {
+   "palabra": "suena",
+   "inicio": 36.268,
+   "dur": 0.168
+  },
+  {
+   "palabra": "demasiado",
+   "inicio": 36.455,
+   "dur": 0.168
+  },
+  {
+   "palabra": "bonito,",
+   "inicio": 36.641,
+   "dur": 0.168
+  },
+  {
+   "palabra": "no",
+   "inicio": 36.828,
+   "dur": 0.168
+  },
+  {
+   "palabra": "preguntés",
+   "inicio": 37.014,
+   "dur": 0.168
+  },
+  {
+   "palabra": "por",
+   "inicio": 37.201,
+   "dur": 0.168
+  },
+  {
+   "palabra": "qué.",
+   "inicio": 37.387,
+   "dur": 0.168
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 38.192,
+   "dur": 0.28
+  },
+  {
+   "palabra": "conocías",
+   "inicio": 38.472,
+   "dur": 0.48
+  },
+  {
+   "palabra": "esta",
+   "inicio": 38.952,
+   "dur": 0.22
+  },
+  {
+   "palabra": "leyenda?",
+   "inicio": 39.172,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 40.279,
+   "dur": 0.44
+  }
+ ]
+}
