@@ -1,0 +1,366 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Back on Earth, engineers gather the same things the crew has on board, and work out how to fit a square filter into a round hole. Plastic bags. A hose from a spacesuit. A card from the flight plan. And a lot of duct tape. They read the steps to the crew, and the crew builds it. The carbon dioxide starts to drop.",
+ "lineas": [
+  {
+   "texto": "Back on Earth, engineers gather the same things the crew has on board, and work out how to fit a square filter into a round hole.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 6.872
+  },
+  {
+   "texto": "Plastic bags.",
+   "parrafo": 0,
+   "t0": 7.322,
+   "dur": 1.098
+  },
+  {
+   "texto": "A hose from a spacesuit.",
+   "parrafo": 0,
+   "t0": 8.87,
+   "dur": 1.49
+  },
+  {
+   "texto": "A card from the flight plan.",
+   "parrafo": 0,
+   "t0": 10.81,
+   "dur": 1.65
+  },
+  {
+   "texto": "And a lot of duct tape.",
+   "parrafo": 0,
+   "t0": 12.91,
+   "dur": 1.323
+  },
+  {
+   "texto": "They read the steps to the crew, and the crew builds it.",
+   "parrafo": 0,
+   "t0": 14.683,
+   "dur": 2.924
+  },
+  {
+   "texto": "The carbon dioxide starts to drop.",
+   "parrafo": 0,
+   "t0": 18.057,
+   "dur": 2.139
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Back",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "on",
+   "inicio": 0.18,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Earth,",
+   "inicio": 0.44,
+   "dur": 0.32
+  },
+  {
+   "palabra": "engineers",
+   "inicio": 0.96,
+   "dur": 0.38
+  },
+  {
+   "palabra": "gather",
+   "inicio": 1.34,
+   "dur": 0.44
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.78,
+   "dur": 0.24
+  },
+  {
+   "palabra": "same",
+   "inicio": 2.02,
+   "dur": 0.28
+  },
+  {
+   "palabra": "things",
+   "inicio": 2.3,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.58,
+   "dur": 0.2
+  },
+  {
+   "palabra": "crew",
+   "inicio": 2.78,
+   "dur": 0.2
+  },
+  {
+   "palabra": "has",
+   "inicio": 2.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "on",
+   "inicio": 3.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "board,",
+   "inicio": 3.44,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.86,
+   "dur": 0.08
+  },
+  {
+   "palabra": "work",
+   "inicio": 3.94,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out",
+   "inicio": 4.16,
+   "dur": 0.18
+  },
+  {
+   "palabra": "how",
+   "inicio": 4.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.54,
+   "dur": 0.08
+  },
+  {
+   "palabra": "fit",
+   "inicio": 4.62,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.82,
+   "dur": 0.12
+  },
+  {
+   "palabra": "square",
+   "inicio": 4.94,
+   "dur": 0.24
+  },
+  {
+   "palabra": "filter",
+   "inicio": 5.18,
+   "dur": 0.48
+  },
+  {
+   "palabra": "into",
+   "inicio": 5.66,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.94,
+   "dur": 0.2
+  },
+  {
+   "palabra": "round",
+   "inicio": 6.14,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hole.",
+   "inicio": 6.36,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Plastic",
+   "inicio": 7.322,
+   "dur": 0.38
+  },
+  {
+   "palabra": "bags.",
+   "inicio": 7.702,
+   "dur": 0.34
+  },
+  {
+   "palabra": "A",
+   "inicio": 8.87,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hose",
+   "inicio": 9.05,
+   "dur": 0.2
+  },
+  {
+   "palabra": "from",
+   "inicio": 9.25,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.49,
+   "dur": 0.12
+  },
+  {
+   "palabra": "spacesuit.",
+   "inicio": 9.61,
+   "dur": 0.6
+  },
+  {
+   "palabra": "A",
+   "inicio": 10.81,
+   "dur": 0.14
+  },
+  {
+   "palabra": "card",
+   "inicio": 10.95,
+   "dur": 0.32
+  },
+  {
+   "palabra": "from",
+   "inicio": 11.27,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.51,
+   "dur": 0.12
+  },
+  {
+   "palabra": "flight",
+   "inicio": 11.63,
+   "dur": 0.26
+  },
+  {
+   "palabra": "plan.",
+   "inicio": 11.89,
+   "dur": 0.34
+  },
+  {
+   "palabra": "And",
+   "inicio": 12.91,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.07,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lot",
+   "inicio": 13.21,
+   "dur": 0.14
+  },
+  {
+   "palabra": "of",
+   "inicio": 13.35,
+   "dur": 0.1
+  },
+  {
+   "palabra": "duct",
+   "inicio": 13.45,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tape.",
+   "inicio": 13.67,
+   "dur": 0.32
+  },
+  {
+   "palabra": "They",
+   "inicio": 14.683,
+   "dur": 0.16
+  },
+  {
+   "palabra": "read",
+   "inicio": 14.843,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.043,
+   "dur": 0.2
+  },
+  {
+   "palabra": "steps",
+   "inicio": 15.243,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.503,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.743,
+   "dur": 0.12
+  },
+  {
+   "palabra": "crew,",
+   "inicio": 15.863,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 16.443,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.623,
+   "dur": 0.1
+  },
+  {
+   "palabra": "crew",
+   "inicio": 16.723,
+   "dur": 0.24
+  },
+  {
+   "palabra": "builds",
+   "inicio": 16.963,
+   "dur": 0.36
+  },
+  {
+   "palabra": "it.",
+   "inicio": 17.323,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.057,
+   "dur": 0.12
+  },
+  {
+   "palabra": "carbon",
+   "inicio": 18.177,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dioxide",
+   "inicio": 18.457,
+   "dur": 0.5
+  },
+  {
+   "palabra": "starts",
+   "inicio": 18.957,
+   "dur": 0.48
+  },
+  {
+   "palabra": "to",
+   "inicio": 19.437,
+   "dur": 0.28
+  },
+  {
+   "palabra": "drop.",
+   "inicio": 19.717,
+   "dur": 0.24
+  }
+ ]
+}
