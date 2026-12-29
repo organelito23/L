@@ -1,0 +1,807 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Mirá, ya tengo dientes. Eso es lo último que oís antes de correr. Si en una quebrada oís llorar a un bebé, solito, de noche... no te acerqués. Porque cuando llegás, el bebé deja de llorar, te mira... y te dice: mirá, ya tengo dientes. Es el Tunjo, una leyenda del Tolima y el Huila. Se aparece en caminos solos, en quebradas y entre ruinas, como un bebé que llora para que alguien lo cargue. Dicen que si lo cargás y te persignás, se vuelve un muñequito de oro... y te hace rico. Pero tenés que guardarlo en una caja y darle de comer todos los días, unas semillitas del monte. Y el día que se te olvide... arma vendavales, inundaciones y crecientes para soltarse e irse con otro dueño. Y a vos te deja en la ruina. ¿Vos lo cargarías? Porque si oís llorar a un bebé en la quebrada... ya sabés lo que te va a decir: mirá...",
+ "palabras": [
+  {
+   "palabra": "Mirá,",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ya",
+   "inicio": 0.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tengo",
+   "inicio": 0.96,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dientes.",
+   "inicio": 1.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Eso",
+   "inicio": 2.294,
+   "dur": 0.172
+  },
+  {
+   "palabra": "es",
+   "inicio": 2.486,
+   "dur": 0.172
+  },
+  {
+   "palabra": "lo",
+   "inicio": 2.677,
+   "dur": 0.172
+  },
+  {
+   "palabra": "último",
+   "inicio": 2.868,
+   "dur": 0.172
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.059,
+   "dur": 0.172
+  },
+  {
+   "palabra": "oís",
+   "inicio": 3.25,
+   "dur": 0.172
+  },
+  {
+   "palabra": "antes",
+   "inicio": 3.442,
+   "dur": 0.172
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.633,
+   "dur": 0.172
+  },
+  {
+   "palabra": "correr.",
+   "inicio": 3.824,
+   "dur": 0.172
+  },
+  {
+   "palabra": "Si",
+   "inicio": 4.638,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.818,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.938,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quebrada",
+   "inicio": 5.078,
+   "dur": 0.42
+  },
+  {
+   "palabra": "oís",
+   "inicio": 5.498,
+   "dur": 0.4
+  },
+  {
+   "palabra": "llorar",
+   "inicio": 5.898,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.198,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.338,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bebé,",
+   "inicio": 6.458,
+   "dur": 0.32
+  },
+  {
+   "palabra": "solito,",
+   "inicio": 6.878,
+   "dur": 0.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.678,
+   "dur": 0.06
+  },
+  {
+   "palabra": "noche...",
+   "inicio": 7.738,
+   "dur": 0.8
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.538,
+   "dur": 0.26
+  },
+  {
+   "palabra": "te",
+   "inicio": 8.798,
+   "dur": 0.12
+  },
+  {
+   "palabra": "acerqués.",
+   "inicio": 8.918,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Porque",
+   "inicio": 9.991,
+   "dur": 0.135
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 10.276,
+   "dur": 0.06
+  },
+  {
+   "palabra": "llegás,",
+   "inicio": 10.276,
+   "dur": 0.7
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.136,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bebé",
+   "inicio": 11.236,
+   "dur": 0.32
+  },
+  {
+   "palabra": "deja",
+   "inicio": 11.556,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.816,
+   "dur": 0.16
+  },
+  {
+   "palabra": "llorar,",
+   "inicio": 11.976,
+   "dur": 0.44
+  },
+  {
+   "palabra": "te",
+   "inicio": 12.616,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mira...",
+   "inicio": 12.776,
+   "dur": 0.7
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.476,
+   "dur": 0.06
+  },
+  {
+   "palabra": "te",
+   "inicio": 13.536,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dice:",
+   "inicio": 13.636,
+   "dur": 0.66
+  },
+  {
+   "palabra": "mirá,",
+   "inicio": 14.296,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ya",
+   "inicio": 14.916,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tengo",
+   "inicio": 15.036,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dientes.",
+   "inicio": 15.256,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Es",
+   "inicio": 16.314,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.494,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Tunjo,",
+   "inicio": 16.614,
+   "dur": 0.38
+  },
+  {
+   "palabra": "una",
+   "inicio": 17.354,
+   "dur": 0.32
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 17.674,
+   "dur": 0.4
+  },
+  {
+   "palabra": "del",
+   "inicio": 18.074,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Tolima",
+   "inicio": 18.214,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.674,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.854,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Huila.",
+   "inicio": 18.934,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Se",
+   "inicio": 20.19,
+   "dur": 0.18
+  },
+  {
+   "palabra": "aparece",
+   "inicio": 20.37,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.75,
+   "dur": 0.16
+  },
+  {
+   "palabra": "caminos",
+   "inicio": 20.91,
+   "dur": 0.34
+  },
+  {
+   "palabra": "solos,",
+   "inicio": 21.25,
+   "dur": 0.56
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.91,
+   "dur": 0.08
+  },
+  {
+   "palabra": "quebradas",
+   "inicio": 21.99,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.47,
+   "dur": 0.18
+  },
+  {
+   "palabra": "entre",
+   "inicio": 22.65,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ruinas,",
+   "inicio": 22.81,
+   "dur": 0.56
+  },
+  {
+   "palabra": "como",
+   "inicio": 23.73,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 23.87,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bebé",
+   "inicio": 24.05,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.35,
+   "dur": 0.1
+  },
+  {
+   "palabra": "llora",
+   "inicio": 24.45,
+   "dur": 0.36
+  },
+  {
+   "palabra": "para",
+   "inicio": 24.81,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.01,
+   "dur": 0.16
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 25.17,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lo",
+   "inicio": 25.41,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cargue.",
+   "inicio": 25.57,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 26.501,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.861,
+   "dur": 0.12
+  },
+  {
+   "palabra": "si",
+   "inicio": 26.981,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lo",
+   "inicio": 27.101,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cargás",
+   "inicio": 27.221,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.701,
+   "dur": 0.2
+  },
+  {
+   "palabra": "te",
+   "inicio": 27.901,
+   "dur": 0.14
+  },
+  {
+   "palabra": "persignás,",
+   "inicio": 28.041,
+   "dur": 0.66
+  },
+  {
+   "palabra": "se",
+   "inicio": 29.061,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 29.261,
+   "dur": 0.3
+  },
+  {
+   "palabra": "un",
+   "inicio": 29.561,
+   "dur": 0.12
+  },
+  {
+   "palabra": "muñequito",
+   "inicio": 29.681,
+   "dur": 0.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.201,
+   "dur": 0.12
+  },
+  {
+   "palabra": "oro...",
+   "inicio": 30.321,
+   "dur": 0.76
+  },
+  {
+   "palabra": "y",
+   "inicio": 31.081,
+   "dur": 0.22
+  },
+  {
+   "palabra": "te",
+   "inicio": 31.301,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hace",
+   "inicio": 31.421,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rico.",
+   "inicio": 31.601,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 32.513,
+   "dur": 0.241
+  },
+  {
+   "palabra": "tenés",
+   "inicio": 32.781,
+   "dur": 0.241
+  },
+  {
+   "palabra": "que",
+   "inicio": 33.049,
+   "dur": 0.241
+  },
+  {
+   "palabra": "guardarlo",
+   "inicio": 33.317,
+   "dur": 0.241
+  },
+  {
+   "palabra": "en",
+   "inicio": 33.585,
+   "dur": 0.241
+  },
+  {
+   "palabra": "una",
+   "inicio": 33.853,
+   "dur": 0.241
+  },
+  {
+   "palabra": "caja",
+   "inicio": 34.121,
+   "dur": 0.241
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.389,
+   "dur": 0.241
+  },
+  {
+   "palabra": "darle",
+   "inicio": 34.657,
+   "dur": 0.241
+  },
+  {
+   "palabra": "de",
+   "inicio": 34.925,
+   "dur": 0.241
+  },
+  {
+   "palabra": "comer",
+   "inicio": 35.193,
+   "dur": 0.241
+  },
+  {
+   "palabra": "todos",
+   "inicio": 35.461,
+   "dur": 0.241
+  },
+  {
+   "palabra": "los",
+   "inicio": 35.729,
+   "dur": 0.241
+  },
+  {
+   "palabra": "días,",
+   "inicio": 35.997,
+   "dur": 0.241
+  },
+  {
+   "palabra": "unas",
+   "inicio": 36.507,
+   "dur": 0.64
+  },
+  {
+   "palabra": "semillitas",
+   "inicio": 37.147,
+   "dur": 0.52
+  },
+  {
+   "palabra": "del",
+   "inicio": 37.667,
+   "dur": 0.16
+  },
+  {
+   "palabra": "monte.",
+   "inicio": 37.827,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Y",
+   "inicio": 38.758,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 38.918,
+   "dur": 0.14
+  },
+  {
+   "palabra": "día",
+   "inicio": 39.058,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 39.278,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 39.478,
+   "dur": 0.12
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.598,
+   "dur": 0.12
+  },
+  {
+   "palabra": "olvide...",
+   "inicio": 39.718,
+   "dur": 1.0
+  },
+  {
+   "palabra": "arma",
+   "inicio": 40.718,
+   "dur": 0.3
+  },
+  {
+   "palabra": "vendavales,",
+   "inicio": 41.018,
+   "dur": 0.64
+  },
+  {
+   "palabra": "inundaciones",
+   "inicio": 42.138,
+   "dur": 0.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 42.778,
+   "dur": 0.34
+  },
+  {
+   "palabra": "crecientes",
+   "inicio": 43.118,
+   "dur": 0.58
+  },
+  {
+   "palabra": "para",
+   "inicio": 43.698,
+   "dur": 0.18
+  },
+  {
+   "palabra": "soltarse",
+   "inicio": 43.878,
+   "dur": 0.62
+  },
+  {
+   "palabra": "e",
+   "inicio": 44.498,
+   "dur": 0.32
+  },
+  {
+   "palabra": "irse",
+   "inicio": 44.818,
+   "dur": 0.38
+  },
+  {
+   "palabra": "con",
+   "inicio": 45.198,
+   "dur": 0.18
+  },
+  {
+   "palabra": "otro",
+   "inicio": 45.378,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dueño.",
+   "inicio": 45.578,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Y",
+   "inicio": 46.485,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 46.685,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vos",
+   "inicio": 46.805,
+   "dur": 0.18
+  },
+  {
+   "palabra": "te",
+   "inicio": 46.985,
+   "dur": 0.26
+  },
+  {
+   "palabra": "deja",
+   "inicio": 47.245,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 47.545,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 47.625,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ruina.",
+   "inicio": 47.725,
+   "dur": 0.34
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 48.71,
+   "dur": 0.3
+  },
+  {
+   "palabra": "lo",
+   "inicio": 49.01,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cargarías?",
+   "inicio": 49.13,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Porque",
+   "inicio": 50.282,
+   "dur": 0.06
+  },
+  {
+   "palabra": "si",
+   "inicio": 50.322,
+   "dur": 0.06
+  },
+  {
+   "palabra": "oís",
+   "inicio": 50.362,
+   "dur": 0.06
+  },
+  {
+   "palabra": "llorar",
+   "inicio": 50.402,
+   "dur": 0.06
+  },
+  {
+   "palabra": "a",
+   "inicio": 50.442,
+   "dur": 0.06
+  },
+  {
+   "palabra": "un",
+   "inicio": 50.482,
+   "dur": 0.06
+  },
+  {
+   "palabra": "bebé",
+   "inicio": 50.522,
+   "dur": 0.06
+  },
+  {
+   "palabra": "en",
+   "inicio": 50.562,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 50.602,
+   "dur": 0.06
+  },
+  {
+   "palabra": "quebrada...",
+   "inicio": 50.642,
+   "dur": 0.06
+  },
+  {
+   "palabra": "ya",
+   "inicio": 50.718,
+   "dur": 1.58
+  },
+  {
+   "palabra": "sabés",
+   "inicio": 52.298,
+   "dur": 1.14
+  },
+  {
+   "palabra": "lo",
+   "inicio": 53.438,
+   "dur": 0.1
+  },
+  {
+   "palabra": "que",
+   "inicio": 53.538,
+   "dur": 0.1
+  },
+  {
+   "palabra": "te",
+   "inicio": 53.638,
+   "dur": 0.12
+  },
+  {
+   "palabra": "va",
+   "inicio": 53.758,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 53.878,
+   "dur": 0.06
+  },
+  {
+   "palabra": "decir:",
+   "inicio": 53.938,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mirá...",
+   "inicio": 54.658,
+   "dur": 0.44
+  }
+ ]
+}
