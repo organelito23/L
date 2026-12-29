@@ -1,0 +1,261 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the years after are yellow. Phineas lives almost twelve more years, but the damage never goes away. For me? Twelve years is longer than most tardigrades ever live, if you don't count my naps. Green. I'm nearly indestructible. Not completely.",
+ "lineas": [
+  {
+   "texto": "For you, the years after are yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.19
+  },
+  {
+   "texto": "Phineas lives almost twelve more years, but the damage never goes away.",
+   "parrafo": 0,
+   "t0": 2.64,
+   "dur": 5.069
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 8.159,
+   "dur": 0.562
+  },
+  {
+   "texto": "Twelve years is longer than most tardigrades ever live, if you don't count my naps.",
+   "parrafo": 0,
+   "t0": 9.221,
+   "dur": 4.38
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 14.051,
+   "dur": 0.729
+  },
+  {
+   "texto": "I'm nearly indestructible.",
+   "parrafo": 1,
+   "t0": 15.23,
+   "dur": 1.938
+  },
+  {
+   "texto": "Not completely.",
+   "parrafo": 1,
+   "t0": 17.618,
+   "dur": 1.119
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.58,
+   "dur": 0.12
+  },
+  {
+   "palabra": "years",
+   "inicio": 0.7,
+   "dur": 0.2
+  },
+  {
+   "palabra": "after",
+   "inicio": 0.9,
+   "dur": 0.38
+  },
+  {
+   "palabra": "are",
+   "inicio": 1.28,
+   "dur": 0.2
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.48,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Phineas",
+   "inicio": 2.64,
+   "dur": 0.66
+  },
+  {
+   "palabra": "lives",
+   "inicio": 3.3,
+   "dur": 0.22
+  },
+  {
+   "palabra": "almost",
+   "inicio": 3.52,
+   "dur": 0.38
+  },
+  {
+   "palabra": "twelve",
+   "inicio": 3.9,
+   "dur": 0.52
+  },
+  {
+   "palabra": "more",
+   "inicio": 4.42,
+   "dur": 0.4
+  },
+  {
+   "palabra": "years,",
+   "inicio": 4.82,
+   "dur": 0.44
+  },
+  {
+   "palabra": "but",
+   "inicio": 5.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.74,
+   "dur": 0.16
+  },
+  {
+   "palabra": "damage",
+   "inicio": 5.9,
+   "dur": 0.42
+  },
+  {
+   "palabra": "never",
+   "inicio": 6.32,
+   "dur": 0.38
+  },
+  {
+   "palabra": "goes",
+   "inicio": 6.7,
+   "dur": 0.32
+  },
+  {
+   "palabra": "away.",
+   "inicio": 7.02,
+   "dur": 0.44
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.159,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 8.319,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Twelve",
+   "inicio": 9.221,
+   "dur": 0.26
+  },
+  {
+   "palabra": "years",
+   "inicio": 9.481,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.821,
+   "dur": 0.18
+  },
+  {
+   "palabra": "longer",
+   "inicio": 10.001,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 10.241,
+   "dur": 0.24
+  },
+  {
+   "palabra": "most",
+   "inicio": 10.481,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tardigrades",
+   "inicio": 10.741,
+   "dur": 0.52
+  },
+  {
+   "palabra": "ever",
+   "inicio": 11.261,
+   "dur": 0.26
+  },
+  {
+   "palabra": "live,",
+   "inicio": 11.521,
+   "dur": 0.36
+  },
+  {
+   "palabra": "if",
+   "inicio": 12.161,
+   "dur": 0.1
+  },
+  {
+   "palabra": "you",
+   "inicio": 12.261,
+   "dur": 0.1
+  },
+  {
+   "palabra": "don't",
+   "inicio": 12.361,
+   "dur": 0.22
+  },
+  {
+   "palabra": "count",
+   "inicio": 12.581,
+   "dur": 0.2
+  },
+  {
+   "palabra": "my",
+   "inicio": 12.781,
+   "dur": 0.18
+  },
+  {
+   "palabra": "naps.",
+   "inicio": 12.961,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 14.051,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 15.23,
+   "dur": 0.26
+  },
+  {
+   "palabra": "nearly",
+   "inicio": 15.49,
+   "dur": 0.34
+  },
+  {
+   "palabra": "indestructible.",
+   "inicio": 15.83,
+   "dur": 1.12
+  },
+  {
+   "palabra": "Not",
+   "inicio": 17.618,
+   "dur": 0.28
+  },
+  {
+   "palabra": "completely.",
+   "inicio": 17.898,
+   "dur": 0.42
+  }
+ ]
+}
