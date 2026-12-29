@@ -1,0 +1,327 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Llamé a la mamá. Contestó al primer timbre, y me dijo: tranquilo, ya estoy en la casa. Estoy en el sótano, con los niños. Le pregunté: ¿con los dos? Y me dijo que sí. Que los dos estaban con ella, abajo. Colgué. Y la niña que estaba al lado mío, en el sofá, me dijo: no le contés que estoy aquí.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.3,
+   "dur": 0.1
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Llamé",
+   "inicio": 1.122,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.502,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.582,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mamá.",
+   "inicio": 1.642,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Contestó",
+   "inicio": 2.498,
+   "dur": 0.58
+  },
+  {
+   "palabra": "al",
+   "inicio": 3.078,
+   "dur": 0.1
+  },
+  {
+   "palabra": "primer",
+   "inicio": 3.178,
+   "dur": 0.22
+  },
+  {
+   "palabra": "timbre,",
+   "inicio": 3.398,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.518,
+   "dur": 0.06
+  },
+  {
+   "palabra": "me",
+   "inicio": 4.578,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 4.698,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tranquilo,",
+   "inicio": 5.578,
+   "dur": 0.74
+  },
+  {
+   "palabra": "ya",
+   "inicio": 6.658,
+   "dur": 0.1
+  },
+  {
+   "palabra": "estoy",
+   "inicio": 6.758,
+   "dur": 0.22
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.978,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.118,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 7.218,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Estoy",
+   "inicio": 8.154,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.394,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.554,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sótano,",
+   "inicio": 8.654,
+   "dur": 0.48
+  },
+  {
+   "palabra": "con",
+   "inicio": 9.394,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 9.554,
+   "dur": 0.14
+  },
+  {
+   "palabra": "niños.",
+   "inicio": 9.694,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Le",
+   "inicio": 10.787,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pregunté:",
+   "inicio": 10.927,
+   "dur": 0.58
+  },
+  {
+   "palabra": "¿con",
+   "inicio": 11.507,
+   "dur": 0.7
+  },
+  {
+   "palabra": "los",
+   "inicio": 12.207,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dos?",
+   "inicio": 12.407,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Y",
+   "inicio": 13.387,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me",
+   "inicio": 13.607,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dijo",
+   "inicio": 13.827,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.047,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sí.",
+   "inicio": 14.207,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Que",
+   "inicio": 14.997,
+   "dur": 0.1
+  },
+  {
+   "palabra": "los",
+   "inicio": 15.097,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dos",
+   "inicio": 15.237,
+   "dur": 0.16
+  },
+  {
+   "palabra": "estaban",
+   "inicio": 15.397,
+   "dur": 0.3
+  },
+  {
+   "palabra": "con",
+   "inicio": 15.697,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ella,",
+   "inicio": 15.937,
+   "dur": 0.24
+  },
+  {
+   "palabra": "abajo.",
+   "inicio": 16.277,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Colgué.",
+   "inicio": 17.229,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.253,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.393,
+   "dur": 0.14
+  },
+  {
+   "palabra": "niña",
+   "inicio": 18.533,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.893,
+   "dur": 0.12
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 19.013,
+   "dur": 0.3
+  },
+  {
+   "palabra": "al",
+   "inicio": 19.313,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lado",
+   "inicio": 19.493,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mío,",
+   "inicio": 19.633,
+   "dur": 0.56
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.293,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.393,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sofá,",
+   "inicio": 20.493,
+   "dur": 0.42
+  },
+  {
+   "palabra": "me",
+   "inicio": 21.053,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 21.133,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 22.053,
+   "dur": 0.26
+  },
+  {
+   "palabra": "le",
+   "inicio": 22.313,
+   "dur": 0.16
+  },
+  {
+   "palabra": "contés",
+   "inicio": 22.473,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.933,
+   "dur": 0.1
+  },
+  {
+   "palabra": "estoy",
+   "inicio": 23.033,
+   "dur": 0.2
+  },
+  {
+   "palabra": "aquí.",
+   "inicio": 23.233,
+   "dur": 0.26
+  }
+ ]
+}
