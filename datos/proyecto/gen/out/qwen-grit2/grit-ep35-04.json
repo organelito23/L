@@ -1,0 +1,287 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And next to you, me. A tardigrade. Half a millimeter long. Let's see who does better. First, Nick. He's thirty four, and he works for a business magazine. That night, he's working late. Around eleven, he takes the elevator down to the lobby for a cigarette.",
+ "lineas": [
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.786
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 2.236,
+   "dur": 1.194
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 3.88,
+   "dur": 1.828
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 6.157,
+   "dur": 1.381
+  },
+  {
+   "texto": "First, Nick.",
+   "parrafo": 1,
+   "t0": 7.988,
+   "dur": 1.075
+  },
+  {
+   "texto": "He's thirty four, and he works for a business magazine.",
+   "parrafo": 1,
+   "t0": 9.513,
+   "dur": 2.842
+  },
+  {
+   "texto": "That night, he's working late.",
+   "parrafo": 1,
+   "t0": 12.805,
+   "dur": 1.576
+  },
+  {
+   "texto": "Around eleven, he takes the elevator down to the lobby for a cigarette.",
+   "parrafo": 1,
+   "t0": 14.831,
+   "dur": 3.778
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me.",
+   "inicio": 1.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.236,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.396,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Half",
+   "inicio": 3.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 4.44,
+   "dur": 0.38
+  },
+  {
+   "palabra": "long.",
+   "inicio": 4.82,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 6.157,
+   "dur": 0.32
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.477,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.637,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 6.757,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 6.977,
+   "dur": 0.28
+  },
+  {
+   "palabra": "First,",
+   "inicio": 7.988,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Nick.",
+   "inicio": 8.608,
+   "dur": 0.22
+  },
+  {
+   "palabra": "He's",
+   "inicio": 9.513,
+   "dur": 0.26
+  },
+  {
+   "palabra": "thirty",
+   "inicio": 9.773,
+   "dur": 0.2
+  },
+  {
+   "palabra": "four,",
+   "inicio": 9.973,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.493,
+   "dur": 0.06
+  },
+  {
+   "palabra": "he",
+   "inicio": 10.553,
+   "dur": 0.12
+  },
+  {
+   "palabra": "works",
+   "inicio": 10.673,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 10.913,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.153,
+   "dur": 0.1
+  },
+  {
+   "palabra": "business",
+   "inicio": 11.253,
+   "dur": 0.24
+  },
+  {
+   "palabra": "magazine.",
+   "inicio": 11.493,
+   "dur": 0.46
+  },
+  {
+   "palabra": "That",
+   "inicio": 12.805,
+   "dur": 0.2
+  },
+  {
+   "palabra": "night,",
+   "inicio": 13.005,
+   "dur": 0.22
+  },
+  {
+   "palabra": "he's",
+   "inicio": 13.365,
+   "dur": 0.2
+  },
+  {
+   "palabra": "working",
+   "inicio": 13.565,
+   "dur": 0.24
+  },
+  {
+   "palabra": "late.",
+   "inicio": 13.805,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Around",
+   "inicio": 14.831,
+   "dur": 0.26
+  },
+  {
+   "palabra": "eleven,",
+   "inicio": 15.091,
+   "dur": 0.46
+  },
+  {
+   "palabra": "he",
+   "inicio": 15.751,
+   "dur": 0.08
+  },
+  {
+   "palabra": "takes",
+   "inicio": 15.831,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 16.051,
+   "dur": 0.2
+  },
+  {
+   "palabra": "elevator",
+   "inicio": 16.251,
+   "dur": 0.4
+  },
+  {
+   "palabra": "down",
+   "inicio": 16.651,
+   "dur": 0.36
+  },
+  {
+   "palabra": "to",
+   "inicio": 17.011,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.171,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lobby",
+   "inicio": 17.291,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 17.531,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.791,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cigarette.",
+   "inicio": 17.891,
+   "dur": 0.26
+  }
+ ]
+}
