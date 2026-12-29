@@ -1,0 +1,812 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Un hacendado del Llano hizo un trato con el diablo... y todavía lo está pagando. Es Juan Machete, una leyenda de La Macarena, en el Meta. Quería ser el más rico del Llano, y le vendió al diablo su alma, y la de su mujer y sus hijos. Un Jueves Santo, a medianoche, enterró vivos un sapo y una gallina negra. Y el diablo le cumplió: tierras, vacas que parían gemelos y plata por montones. Pero en la finca apareció un toro negro, enorme, que bramaba y no se iba. Juan se volvió el más abusivo de la región, hasta que llegó una sequía y se murió todo el ganado... menos el toro negro. La familia lo dejó, la casa se quemó, y él escondió la plata en una cueva del monte. Dicen que todavía la cuida: vomita fuego y persigue con el machete al que se acerque. Así que si en el Llano te encontrás un tesoro enterrado... dejalo quieto.",
+ "palabras": [
+  {
+   "palabra": "Un",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hacendado",
+   "inicio": 0.2,
+   "dur": 0.52
+  },
+  {
+   "palabra": "del",
+   "inicio": 0.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Llano",
+   "inicio": 0.94,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hizo",
+   "inicio": 1.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.46,
+   "dur": 0.16
+  },
+  {
+   "palabra": "trato",
+   "inicio": 1.62,
+   "dur": 0.32
+  },
+  {
+   "palabra": "con",
+   "inicio": 1.94,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.1,
+   "dur": 0.12
+  },
+  {
+   "palabra": "diablo...",
+   "inicio": 2.22,
+   "dur": 0.78
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 3.32,
+   "dur": 0.3
+  },
+  {
+   "palabra": "lo",
+   "inicio": 3.62,
+   "dur": 0.22
+  },
+  {
+   "palabra": "está",
+   "inicio": 3.84,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pagando.",
+   "inicio": 4.0,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Es",
+   "inicio": 4.999,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Juan",
+   "inicio": 5.159,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Machete,",
+   "inicio": 5.339,
+   "dur": 0.48
+  },
+  {
+   "palabra": "una",
+   "inicio": 6.219,
+   "dur": 0.22
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 6.439,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.839,
+   "dur": 0.16
+  },
+  {
+   "palabra": "La",
+   "inicio": 6.999,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Macarena,",
+   "inicio": 7.099,
+   "dur": 0.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.099,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.199,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Meta.",
+   "inicio": 8.319,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Quería",
+   "inicio": 9.232,
+   "dur": 0.32
+  },
+  {
+   "palabra": "ser",
+   "inicio": 9.552,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.772,
+   "dur": 0.12
+  },
+  {
+   "palabra": "más",
+   "inicio": 9.892,
+   "dur": 0.22
+  },
+  {
+   "palabra": "rico",
+   "inicio": 10.112,
+   "dur": 0.28
+  },
+  {
+   "palabra": "del",
+   "inicio": 10.392,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Llano,",
+   "inicio": 10.592,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.172,
+   "dur": 0.3
+  },
+  {
+   "palabra": "le",
+   "inicio": 11.472,
+   "dur": 0.08
+  },
+  {
+   "palabra": "vendió",
+   "inicio": 11.552,
+   "dur": 0.34
+  },
+  {
+   "palabra": "al",
+   "inicio": 11.892,
+   "dur": 0.08
+  },
+  {
+   "palabra": "diablo",
+   "inicio": 11.972,
+   "dur": 0.28
+  },
+  {
+   "palabra": "su",
+   "inicio": 12.252,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alma,",
+   "inicio": 12.432,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.052,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.292,
+   "dur": 0.1
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.392,
+   "dur": 0.14
+  },
+  {
+   "palabra": "su",
+   "inicio": 13.532,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 13.672,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.012,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sus",
+   "inicio": 14.172,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hijos.",
+   "inicio": 14.372,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Un",
+   "inicio": 15.307,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Jueves",
+   "inicio": 15.447,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Santo,",
+   "inicio": 15.747,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.267,
+   "dur": 0.1
+  },
+  {
+   "palabra": "medianoche,",
+   "inicio": 16.367,
+   "dur": 0.66
+  },
+  {
+   "palabra": "enterró",
+   "inicio": 17.327,
+   "dur": 0.48
+  },
+  {
+   "palabra": "vivos",
+   "inicio": 17.807,
+   "dur": 0.3
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.107,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sapo",
+   "inicio": 18.227,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.667,
+   "dur": 0.1
+  },
+  {
+   "palabra": "una",
+   "inicio": 18.767,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gallina",
+   "inicio": 18.927,
+   "dur": 0.38
+  },
+  {
+   "palabra": "negra.",
+   "inicio": 19.307,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20.193,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.353,
+   "dur": 0.12
+  },
+  {
+   "palabra": "diablo",
+   "inicio": 20.473,
+   "dur": 0.34
+  },
+  {
+   "palabra": "le",
+   "inicio": 20.813,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cumplió:",
+   "inicio": 20.933,
+   "dur": 0.46
+  },
+  {
+   "palabra": "tierras,",
+   "inicio": 21.913,
+   "dur": 0.58
+  },
+  {
+   "palabra": "vacas",
+   "inicio": 22.773,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.153,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parían",
+   "inicio": 23.273,
+   "dur": 0.34
+  },
+  {
+   "palabra": "gemelos",
+   "inicio": 23.613,
+   "dur": 0.62
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.233,
+   "dur": 0.16
+  },
+  {
+   "palabra": "plata",
+   "inicio": 24.393,
+   "dur": 0.34
+  },
+  {
+   "palabra": "por",
+   "inicio": 24.733,
+   "dur": 0.22
+  },
+  {
+   "palabra": "montones.",
+   "inicio": 24.953,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 26.156,
+   "dur": 0.298
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.487,
+   "dur": 0.298
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.819,
+   "dur": 0.298
+  },
+  {
+   "palabra": "finca",
+   "inicio": 27.151,
+   "dur": 0.298
+  },
+  {
+   "palabra": "apareció",
+   "inicio": 27.482,
+   "dur": 0.298
+  },
+  {
+   "palabra": "un",
+   "inicio": 27.814,
+   "dur": 0.298
+  },
+  {
+   "palabra": "toro",
+   "inicio": 28.146,
+   "dur": 0.298
+  },
+  {
+   "palabra": "negro,",
+   "inicio": 28.477,
+   "dur": 0.298
+  },
+  {
+   "palabra": "enorme,",
+   "inicio": 28.809,
+   "dur": 0.298
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.14,
+   "dur": 0.298
+  },
+  {
+   "palabra": "bramaba",
+   "inicio": 29.472,
+   "dur": 0.298
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.804,
+   "dur": 0.298
+  },
+  {
+   "palabra": "no",
+   "inicio": 30.135,
+   "dur": 0.298
+  },
+  {
+   "palabra": "se",
+   "inicio": 30.467,
+   "dur": 0.298
+  },
+  {
+   "palabra": "iba.",
+   "inicio": 30.799,
+   "dur": 0.298
+  },
+  {
+   "palabra": "Juan",
+   "inicio": 31.879,
+   "dur": 0.16
+  },
+  {
+   "palabra": "se",
+   "inicio": 32.039,
+   "dur": 0.16
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 32.199,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 32.579,
+   "dur": 0.1
+  },
+  {
+   "palabra": "más",
+   "inicio": 32.679,
+   "dur": 0.18
+  },
+  {
+   "palabra": "abusivo",
+   "inicio": 32.859,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.319,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.459,
+   "dur": 0.12
+  },
+  {
+   "palabra": "región,",
+   "inicio": 33.579,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 34.299,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 34.639,
+   "dur": 0.18
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 34.819,
+   "dur": 0.2
+  },
+  {
+   "palabra": "una",
+   "inicio": 35.019,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sequía",
+   "inicio": 35.199,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.699,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 36.079,
+   "dur": 0.1
+  },
+  {
+   "palabra": "murió",
+   "inicio": 36.179,
+   "dur": 0.34
+  },
+  {
+   "palabra": "todo",
+   "inicio": 36.519,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 36.739,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ganado...",
+   "inicio": 36.939,
+   "dur": 0.86
+  },
+  {
+   "palabra": "menos",
+   "inicio": 37.799,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 38.179,
+   "dur": 0.26
+  },
+  {
+   "palabra": "toro",
+   "inicio": 38.439,
+   "dur": 0.22
+  },
+  {
+   "palabra": "negro.",
+   "inicio": 38.659,
+   "dur": 0.22
+  },
+  {
+   "palabra": "La",
+   "inicio": 39.581,
+   "dur": 0.14
+  },
+  {
+   "palabra": "familia",
+   "inicio": 39.721,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lo",
+   "inicio": 40.101,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dejó,",
+   "inicio": 40.261,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 41.061,
+   "dur": 0.12
+  },
+  {
+   "palabra": "casa",
+   "inicio": 41.181,
+   "dur": 0.26
+  },
+  {
+   "palabra": "se",
+   "inicio": 41.441,
+   "dur": 0.18
+  },
+  {
+   "palabra": "quemó,",
+   "inicio": 41.621,
+   "dur": 0.66
+  },
+  {
+   "palabra": "y",
+   "inicio": 42.401,
+   "dur": 0.08
+  },
+  {
+   "palabra": "él",
+   "inicio": 42.481,
+   "dur": 0.1
+  },
+  {
+   "palabra": "escondió",
+   "inicio": 42.581,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 43.001,
+   "dur": 0.12
+  },
+  {
+   "palabra": "plata",
+   "inicio": 43.121,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 43.521,
+   "dur": 0.2
+  },
+  {
+   "palabra": "una",
+   "inicio": 43.721,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cueva",
+   "inicio": 43.881,
+   "dur": 0.36
+  },
+  {
+   "palabra": "del",
+   "inicio": 44.241,
+   "dur": 0.14
+  },
+  {
+   "palabra": "monte.",
+   "inicio": 44.381,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 45.297,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 45.737,
+   "dur": 0.12
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 45.857,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 46.197,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cuida:",
+   "inicio": 46.397,
+   "dur": 0.34
+  },
+  {
+   "palabra": "vomita",
+   "inicio": 47.197,
+   "dur": 0.48
+  },
+  {
+   "palabra": "fuego",
+   "inicio": 47.677,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 47.997,
+   "dur": 0.48
+  },
+  {
+   "palabra": "persigue",
+   "inicio": 48.477,
+   "dur": 0.44
+  },
+  {
+   "palabra": "con",
+   "inicio": 48.917,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 49.097,
+   "dur": 0.12
+  },
+  {
+   "palabra": "machete",
+   "inicio": 49.217,
+   "dur": 0.44
+  },
+  {
+   "palabra": "al",
+   "inicio": 49.657,
+   "dur": 0.14
+  },
+  {
+   "palabra": "que",
+   "inicio": 49.797,
+   "dur": 0.14
+  },
+  {
+   "palabra": "se",
+   "inicio": 49.937,
+   "dur": 0.12
+  },
+  {
+   "palabra": "acerque.",
+   "inicio": 50.057,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Así",
+   "inicio": 51.052,
+   "dur": 0.706
+  },
+  {
+   "palabra": "que",
+   "inicio": 51.837,
+   "dur": 0.706
+  },
+  {
+   "palabra": "si",
+   "inicio": 52.622,
+   "dur": 0.706
+  },
+  {
+   "palabra": "en",
+   "inicio": 54.114,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 54.241,
+   "dur": 0.071
+  },
+  {
+   "palabra": "Llano",
+   "inicio": 54.321,
+   "dur": 0.071
+  },
+  {
+   "palabra": "te",
+   "inicio": 54.4,
+   "dur": 0.071
+  },
+  {
+   "palabra": "encontrás",
+   "inicio": 54.48,
+   "dur": 0.071
+  },
+  {
+   "palabra": "un",
+   "inicio": 54.559,
+   "dur": 0.071
+  },
+  {
+   "palabra": "tesoro",
+   "inicio": 54.639,
+   "dur": 0.071
+  },
+  {
+   "palabra": "enterrado...",
+   "inicio": 54.718,
+   "dur": 0.071
+  },
+  {
+   "palabra": "dejalo",
+   "inicio": 54.798,
+   "dur": 0.071
+  },
+  {
+   "palabra": "quieto.",
+   "inicio": 54.877,
+   "dur": 0.071
+  }
+ ]
+}
