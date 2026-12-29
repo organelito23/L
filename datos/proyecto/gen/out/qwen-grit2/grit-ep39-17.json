@@ -1,0 +1,172 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "About ten weeks after the accident, Phineas goes home. His friends say he's no longer the same man. He swears a lot more, and he's harder to work with.",
+ "lineas": [
+  {
+   "texto": "About ten weeks after the accident, Phineas goes home.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.401
+  },
+  {
+   "texto": "His friends say he's no longer the same man.",
+   "parrafo": 0,
+   "t0": 3.851,
+   "dur": 2.633
+  },
+  {
+   "texto": "He swears a lot more, and he's harder to work with.",
+   "parrafo": 0,
+   "t0": 6.934,
+   "dur": 2.936
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "About",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ten",
+   "inicio": 0.3,
+   "dur": 0.42
+  },
+  {
+   "palabra": "weeks",
+   "inicio": 0.72,
+   "dur": 0.28
+  },
+  {
+   "palabra": "after",
+   "inicio": 1.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.34,
+   "dur": 0.2
+  },
+  {
+   "palabra": "accident,",
+   "inicio": 1.54,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Phineas",
+   "inicio": 2.24,
+   "dur": 0.4
+  },
+  {
+   "palabra": "goes",
+   "inicio": 2.64,
+   "dur": 0.22
+  },
+  {
+   "palabra": "home.",
+   "inicio": 2.86,
+   "dur": 0.32
+  },
+  {
+   "palabra": "His",
+   "inicio": 3.851,
+   "dur": 0.16
+  },
+  {
+   "palabra": "friends",
+   "inicio": 4.011,
+   "dur": 0.3
+  },
+  {
+   "palabra": "say",
+   "inicio": 4.311,
+   "dur": 0.24
+  },
+  {
+   "palabra": "he's",
+   "inicio": 4.551,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.791,
+   "dur": 0.16
+  },
+  {
+   "palabra": "longer",
+   "inicio": 4.951,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.231,
+   "dur": 0.22
+  },
+  {
+   "palabra": "same",
+   "inicio": 5.451,
+   "dur": 0.24
+  },
+  {
+   "palabra": "man.",
+   "inicio": 5.691,
+   "dur": 0.4
+  },
+  {
+   "palabra": "He",
+   "inicio": 6.934,
+   "dur": 0.16
+  },
+  {
+   "palabra": "swears",
+   "inicio": 7.094,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.514,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lot",
+   "inicio": 7.634,
+   "dur": 0.2
+  },
+  {
+   "palabra": "more,",
+   "inicio": 7.834,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.414,
+   "dur": 0.14
+  },
+  {
+   "palabra": "he's",
+   "inicio": 8.554,
+   "dur": 0.18
+  },
+  {
+   "palabra": "harder",
+   "inicio": 8.734,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.974,
+   "dur": 0.2
+  },
+  {
+   "palabra": "work",
+   "inicio": 9.174,
+   "dur": 0.22
+  },
+  {
+   "palabra": "with.",
+   "inicio": 9.394,
+   "dur": 0.24
+  }
+ ]
+}
