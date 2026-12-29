@@ -1,0 +1,300 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The ship is old, and it's full of leaks. Selkirk argues with the captain, and says he'd rather stay on land than sail on in it. Stage one. The island. It's a small island in the Pacific Ocean, more than six hundred kilometers off the coast of Chile. Nobody lives there.",
+ "lineas": [
+  {
+   "texto": "The ship is old, and it's full of leaks.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.213
+  },
+  {
+   "texto": "Selkirk argues with the captain, and says he'd rather stay on land than sail on in it.",
+   "parrafo": 0,
+   "t0": 2.663,
+   "dur": 4.353
+  },
+  {
+   "texto": "Stage one.",
+   "parrafo": 1,
+   "t0": 7.466,
+   "dur": 0.829
+  },
+  {
+   "texto": "The island.",
+   "parrafo": 1,
+   "t0": 8.745,
+   "dur": 0.773
+  },
+  {
+   "texto": "It's a small island in the Pacific Ocean, more than six hundred kilometers off the coast of Chile.",
+   "parrafo": 1,
+   "t0": 9.968,
+   "dur": 5.063
+  },
+  {
+   "texto": "Nobody lives there.",
+   "parrafo": 1,
+   "t0": 15.482,
+   "dur": 1.384
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ship",
+   "inicio": 0.1,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.32,
+   "dur": 0.2
+  },
+  {
+   "palabra": "old,",
+   "inicio": 0.52,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 0.9,
+   "dur": 0.06
+  },
+  {
+   "palabra": "it's",
+   "inicio": 0.94,
+   "dur": 0.22
+  },
+  {
+   "palabra": "full",
+   "inicio": 1.16,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 1.38,
+   "dur": 0.16
+  },
+  {
+   "palabra": "leaks.",
+   "inicio": 1.54,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Selkirk",
+   "inicio": 2.663,
+   "dur": 0.58
+  },
+  {
+   "palabra": "argues",
+   "inicio": 3.243,
+   "dur": 0.4
+  },
+  {
+   "palabra": "with",
+   "inicio": 3.643,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.883,
+   "dur": 0.12
+  },
+  {
+   "palabra": "captain,",
+   "inicio": 4.003,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.523,
+   "dur": 0.06
+  },
+  {
+   "palabra": "says",
+   "inicio": 4.543,
+   "dur": 0.16
+  },
+  {
+   "palabra": "he'd",
+   "inicio": 4.703,
+   "dur": 0.3
+  },
+  {
+   "palabra": "rather",
+   "inicio": 5.003,
+   "dur": 0.24
+  },
+  {
+   "palabra": "stay",
+   "inicio": 5.243,
+   "dur": 0.28
+  },
+  {
+   "palabra": "on",
+   "inicio": 5.523,
+   "dur": 0.2
+  },
+  {
+   "palabra": "land",
+   "inicio": 5.723,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 5.963,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sail",
+   "inicio": 6.183,
+   "dur": 0.26
+  },
+  {
+   "palabra": "on",
+   "inicio": 6.443,
+   "dur": 0.26
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.703,
+   "dur": 0.12
+  },
+  {
+   "palabra": "it.",
+   "inicio": 6.823,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 7.466,
+   "dur": 0.3
+  },
+  {
+   "palabra": "one.",
+   "inicio": 7.766,
+   "dur": 0.32
+  },
+  {
+   "palabra": "The",
+   "inicio": 8.745,
+   "dur": 0.12
+  },
+  {
+   "palabra": "island.",
+   "inicio": 8.865,
+   "dur": 0.32
+  },
+  {
+   "palabra": "It's",
+   "inicio": 9.968,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.188,
+   "dur": 0.08
+  },
+  {
+   "palabra": "small",
+   "inicio": 10.268,
+   "dur": 0.24
+  },
+  {
+   "palabra": "island",
+   "inicio": 10.508,
+   "dur": 0.44
+  },
+  {
+   "palabra": "in",
+   "inicio": 10.948,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.108,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Pacific",
+   "inicio": 11.208,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Ocean,",
+   "inicio": 11.468,
+   "dur": 0.48
+  },
+  {
+   "palabra": "more",
+   "inicio": 12.288,
+   "dur": 0.2
+  },
+  {
+   "palabra": "than",
+   "inicio": 12.488,
+   "dur": 0.22
+  },
+  {
+   "palabra": "six",
+   "inicio": 12.708,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 12.968,
+   "dur": 0.32
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 13.288,
+   "dur": 0.46
+  },
+  {
+   "palabra": "off",
+   "inicio": 13.748,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.028,
+   "dur": 0.12
+  },
+  {
+   "palabra": "coast",
+   "inicio": 14.148,
+   "dur": 0.18
+  },
+  {
+   "palabra": "of",
+   "inicio": 14.328,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Chile.",
+   "inicio": 14.508,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 15.482,
+   "dur": 0.42
+  },
+  {
+   "palabra": "lives",
+   "inicio": 15.902,
+   "dur": 0.36
+  },
+  {
+   "palabra": "there.",
+   "inicio": 16.262,
+   "dur": 0.36
+  }
+ ]
+}
