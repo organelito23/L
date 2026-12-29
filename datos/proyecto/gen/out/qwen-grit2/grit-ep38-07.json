@@ -1,0 +1,256 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the storm is yellow. Snow by itself won't hurt you, but it loads the mountain like a trap. For me? A blizzard is just a lot of tiny ice. I'd curl up and wait it out. Green. Stage two.",
+ "lineas": [
+  {
+   "texto": "For you, the storm is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.808
+  },
+  {
+   "texto": "Snow by itself won't hurt you, but it loads the mountain like a trap.",
+   "parrafo": 0,
+   "t0": 2.258,
+   "dur": 4.612
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 7.32,
+   "dur": 0.562
+  },
+  {
+   "texto": "A blizzard is just a lot of tiny ice.",
+   "parrafo": 0,
+   "t0": 8.382,
+   "dur": 2.591
+  },
+  {
+   "texto": "I'd curl up and wait it out.",
+   "parrafo": 0,
+   "t0": 11.423,
+   "dur": 1.813
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 13.686,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 14.866,
+   "dur": 0.795
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.62,
+   "dur": 0.1
+  },
+  {
+   "palabra": "storm",
+   "inicio": 0.72,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.02,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Snow",
+   "inicio": 2.258,
+   "dur": 0.36
+  },
+  {
+   "palabra": "by",
+   "inicio": 2.618,
+   "dur": 0.28
+  },
+  {
+   "palabra": "itself",
+   "inicio": 2.898,
+   "dur": 0.4
+  },
+  {
+   "palabra": "won't",
+   "inicio": 3.298,
+   "dur": 0.46
+  },
+  {
+   "palabra": "hurt",
+   "inicio": 3.758,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you,",
+   "inicio": 3.958,
+   "dur": 0.3
+  },
+  {
+   "palabra": "but",
+   "inicio": 4.638,
+   "dur": 0.1
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.738,
+   "dur": 0.14
+  },
+  {
+   "palabra": "loads",
+   "inicio": 4.878,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.238,
+   "dur": 0.28
+  },
+  {
+   "palabra": "mountain",
+   "inicio": 5.518,
+   "dur": 0.24
+  },
+  {
+   "palabra": "like",
+   "inicio": 5.758,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.038,
+   "dur": 0.14
+  },
+  {
+   "palabra": "trap.",
+   "inicio": 6.178,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.32,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 7.48,
+   "dur": 0.16
+  },
+  {
+   "palabra": "A",
+   "inicio": 8.382,
+   "dur": 0.16
+  },
+  {
+   "palabra": "blizzard",
+   "inicio": 8.542,
+   "dur": 0.48
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.022,
+   "dur": 0.2
+  },
+  {
+   "palabra": "just",
+   "inicio": 9.222,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.462,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lot",
+   "inicio": 9.682,
+   "dur": 0.14
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.822,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 9.982,
+   "dur": 0.28
+  },
+  {
+   "palabra": "ice.",
+   "inicio": 10.262,
+   "dur": 0.38
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 11.423,
+   "dur": 0.28
+  },
+  {
+   "palabra": "curl",
+   "inicio": 11.703,
+   "dur": 0.26
+  },
+  {
+   "palabra": "up",
+   "inicio": 11.963,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 12.243,
+   "dur": 0.22
+  },
+  {
+   "palabra": "wait",
+   "inicio": 12.463,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 12.663,
+   "dur": 0.16
+  },
+  {
+   "palabra": "out.",
+   "inicio": 12.823,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 13.686,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 14.866,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 15.186,
+   "dur": 0.3
+  }
+ ]
+}
