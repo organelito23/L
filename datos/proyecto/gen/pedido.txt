@@ -1,1 +1,2 @@
-qwen-calena: ab-ninera-parte2b-l2
+qwen-calena: ab-ninera-parte1-l2
+qwen-calena: ab-ninera-parte2a-l2
