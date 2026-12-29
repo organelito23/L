@@ -1,0 +1,192 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Her skin is so hard, the doctors can't get a needle into her arm. Her body is so cold, the thermometer can't even read it. One doctor says he thought she was dead.",
+ "lineas": [
+  {
+   "texto": "Her skin is so hard, the doctors can't get a needle into her arm.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.743
+  },
+  {
+   "texto": "Her body is so cold, the thermometer can't even read it.",
+   "parrafo": 0,
+   "t0": 4.193,
+   "dur": 3.681
+  },
+  {
+   "texto": "One doctor says he thought she was dead.",
+   "parrafo": 0,
+   "t0": 8.324,
+   "dur": 2.134
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Her",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "skin",
+   "inicio": 0.18,
+   "dur": 0.3
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.48,
+   "dur": 0.18
+  },
+  {
+   "palabra": "so",
+   "inicio": 0.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "hard,",
+   "inicio": 0.96,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.42,
+   "dur": 0.08
+  },
+  {
+   "palabra": "doctors",
+   "inicio": 1.5,
+   "dur": 0.28
+  },
+  {
+   "palabra": "can't",
+   "inicio": 1.78,
+   "dur": 0.38
+  },
+  {
+   "palabra": "get",
+   "inicio": 2.16,
+   "dur": 0.06
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.22,
+   "dur": 0.12
+  },
+  {
+   "palabra": "needle",
+   "inicio": 2.34,
+   "dur": 0.22
+  },
+  {
+   "palabra": "into",
+   "inicio": 2.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "her",
+   "inicio": 2.8,
+   "dur": 0.16
+  },
+  {
+   "palabra": "arm.",
+   "inicio": 2.96,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Her",
+   "inicio": 4.193,
+   "dur": 0.06
+  },
+  {
+   "palabra": "body",
+   "inicio": 4.193,
+   "dur": 0.06
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.193,
+   "dur": 0.06
+  },
+  {
+   "palabra": "so",
+   "inicio": 4.193,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cold,",
+   "inicio": 4.193,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.193,
+   "dur": 0.82
+  },
+  {
+   "palabra": "thermometer",
+   "inicio": 5.013,
+   "dur": 1.62
+  },
+  {
+   "palabra": "can't",
+   "inicio": 6.633,
+   "dur": 0.54
+  },
+  {
+   "palabra": "even",
+   "inicio": 7.173,
+   "dur": 0.08
+  },
+  {
+   "palabra": "read",
+   "inicio": 7.253,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it.",
+   "inicio": 7.573,
+   "dur": 0.18
+  },
+  {
+   "palabra": "One",
+   "inicio": 8.324,
+   "dur": 0.22
+  },
+  {
+   "palabra": "doctor",
+   "inicio": 8.544,
+   "dur": 0.36
+  },
+  {
+   "palabra": "says",
+   "inicio": 8.904,
+   "dur": 0.3
+  },
+  {
+   "palabra": "he",
+   "inicio": 9.204,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thought",
+   "inicio": 9.424,
+   "dur": 0.18
+  },
+  {
+   "palabra": "she",
+   "inicio": 9.604,
+   "dur": 0.2
+  },
+  {
+   "palabra": "was",
+   "inicio": 9.804,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dead.",
+   "inicio": 9.964,
+   "dur": 0.24
+  }
+ ]
+}
