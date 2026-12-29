@@ -1,0 +1,502 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Me asomé debajo de la cama, con la linterna del celular. No había nada. Solo polvo, una media... y mi celular viejo, el que perdí hace un año. Estaba prendido. Con la pantalla rota. Y tenía una llamada en curso... a mi número. Llevaba dos horas. Me lo puse en la oreja. Y escuché mi propia respiración, como si me estuviera grabando. Me tapé la boca. Pero la respiración siguió. Ahí entendí que no era la mía. Y que no venía del teléfono. Venía de la cama. De arriba. Donde yo estaba acostado hace un minuto.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Me",
+   "inicio": 1.163,
+   "dur": 0.14
+  },
+  {
+   "palabra": "asomé",
+   "inicio": 1.303,
+   "dur": 0.38
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 1.683,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.003,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.123,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cama,",
+   "inicio": 2.243,
+   "dur": 0.34
+  },
+  {
+   "palabra": "con",
+   "inicio": 2.923,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.163,
+   "dur": 0.14
+  },
+  {
+   "palabra": "linterna",
+   "inicio": 3.303,
+   "dur": 0.46
+  },
+  {
+   "palabra": "del",
+   "inicio": 3.763,
+   "dur": 0.14
+  },
+  {
+   "palabra": "celular.",
+   "inicio": 3.903,
+   "dur": 0.34
+  },
+  {
+   "palabra": "No",
+   "inicio": 4.942,
+   "dur": 0.14
+  },
+  {
+   "palabra": "había",
+   "inicio": 5.082,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 5.262,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 6.207,
+   "dur": 0.36
+  },
+  {
+   "palabra": "polvo,",
+   "inicio": 6.567,
+   "dur": 0.62
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.467,
+   "dur": 0.14
+  },
+  {
+   "palabra": "media...",
+   "inicio": 7.607,
+   "dur": 0.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.407,
+   "dur": 0.34
+  },
+  {
+   "palabra": "mi",
+   "inicio": 8.747,
+   "dur": 0.08
+  },
+  {
+   "palabra": "celular",
+   "inicio": 8.827,
+   "dur": 0.34
+  },
+  {
+   "palabra": "viejo,",
+   "inicio": 9.167,
+   "dur": 0.56
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.887,
+   "dur": 0.08
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.967,
+   "dur": 0.14
+  },
+  {
+   "palabra": "perdí",
+   "inicio": 10.107,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hace",
+   "inicio": 10.467,
+   "dur": 0.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 10.587,
+   "dur": 0.18
+  },
+  {
+   "palabra": "año.",
+   "inicio": 10.767,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Estaba",
+   "inicio": 11.613,
+   "dur": 0.36
+  },
+  {
+   "palabra": "prendido.",
+   "inicio": 11.973,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Con",
+   "inicio": 13.072,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.232,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pantalla",
+   "inicio": 13.352,
+   "dur": 0.4
+  },
+  {
+   "palabra": "rota.",
+   "inicio": 13.752,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.75,
+   "dur": 0.22
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 14.97,
+   "dur": 0.28
+  },
+  {
+   "palabra": "una",
+   "inicio": 15.25,
+   "dur": 0.1
+  },
+  {
+   "palabra": "llamada",
+   "inicio": 15.35,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.75,
+   "dur": 0.12
+  },
+  {
+   "palabra": "curso...",
+   "inicio": 15.87,
+   "dur": 0.64
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.51,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mi",
+   "inicio": 16.77,
+   "dur": 0.1
+  },
+  {
+   "palabra": "número.",
+   "inicio": 16.87,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Llevaba",
+   "inicio": 17.801,
+   "dur": 0.42
+  },
+  {
+   "palabra": "dos",
+   "inicio": 18.221,
+   "dur": 0.22
+  },
+  {
+   "palabra": "horas.",
+   "inicio": 18.441,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Me",
+   "inicio": 19.483,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lo",
+   "inicio": 19.623,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puse",
+   "inicio": 19.743,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.083,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.183,
+   "dur": 0.1
+  },
+  {
+   "palabra": "oreja.",
+   "inicio": 20.283,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Y",
+   "inicio": 21.113,
+   "dur": 0.14
+  },
+  {
+   "palabra": "escuché",
+   "inicio": 21.253,
+   "dur": 0.38
+  },
+  {
+   "palabra": "mi",
+   "inicio": 21.633,
+   "dur": 0.08
+  },
+  {
+   "palabra": "propia",
+   "inicio": 21.713,
+   "dur": 0.26
+  },
+  {
+   "palabra": "respiración,",
+   "inicio": 21.973,
+   "dur": 0.8
+  },
+  {
+   "palabra": "como",
+   "inicio": 23.233,
+   "dur": 0.16
+  },
+  {
+   "palabra": "si",
+   "inicio": 23.393,
+   "dur": 0.12
+  },
+  {
+   "palabra": "me",
+   "inicio": 23.513,
+   "dur": 0.1
+  },
+  {
+   "palabra": "estuviera",
+   "inicio": 23.613,
+   "dur": 0.3
+  },
+  {
+   "palabra": "grabando.",
+   "inicio": 23.913,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Me",
+   "inicio": 25.007,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tapé",
+   "inicio": 25.167,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.467,
+   "dur": 0.06
+  },
+  {
+   "palabra": "boca.",
+   "inicio": 25.527,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 26.408,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.568,
+   "dur": 0.16
+  },
+  {
+   "palabra": "respiración",
+   "inicio": 26.728,
+   "dur": 0.62
+  },
+  {
+   "palabra": "siguió.",
+   "inicio": 27.348,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Ahí",
+   "inicio": 28.317,
+   "dur": 0.48
+  },
+  {
+   "palabra": "entendí",
+   "inicio": 28.797,
+   "dur": 0.58
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.377,
+   "dur": 0.1
+  },
+  {
+   "palabra": "no",
+   "inicio": 29.477,
+   "dur": 0.24
+  },
+  {
+   "palabra": "era",
+   "inicio": 29.717,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.877,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mía.",
+   "inicio": 30.017,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Y",
+   "inicio": 30.91,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 31.03,
+   "dur": 0.12
+  },
+  {
+   "palabra": "no",
+   "inicio": 31.15,
+   "dur": 0.18
+  },
+  {
+   "palabra": "venía",
+   "inicio": 31.33,
+   "dur": 0.32
+  },
+  {
+   "palabra": "del",
+   "inicio": 31.65,
+   "dur": 0.12
+  },
+  {
+   "palabra": "teléfono.",
+   "inicio": 31.77,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Venía",
+   "inicio": 32.85,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.29,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.39,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cama.",
+   "inicio": 33.53,
+   "dur": 0.24
+  },
+  {
+   "palabra": "De",
+   "inicio": 34.467,
+   "dur": 0.22
+  },
+  {
+   "palabra": "arriba.",
+   "inicio": 34.687,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Donde",
+   "inicio": 35.68,
+   "dur": 0.24
+  },
+  {
+   "palabra": "yo",
+   "inicio": 35.92,
+   "dur": 0.18
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 36.1,
+   "dur": 0.24
+  },
+  {
+   "palabra": "acostado",
+   "inicio": 36.34,
+   "dur": 0.56
+  },
+  {
+   "palabra": "hace",
+   "inicio": 36.9,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 37.08,
+   "dur": 0.18
+  },
+  {
+   "palabra": "minuto.",
+   "inicio": 37.26,
+   "dur": 0.36
+  }
+ ]
+}
