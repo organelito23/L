@@ -1,0 +1,341 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "In the morning, a ship called the Carpathia arrives and picks up the lifeboats. On board, a woman runs up, takes the baby from Violet's arms, and leaves without a word. For you, the lifeboat is yellow. You're cold and scared. But out of the water, you live. For me? A night in a cold boat is nothing.",
+ "lineas": [
+  {
+   "texto": "In the morning, a ship called the Carpathia arrives and picks up the lifeboats.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.377
+  },
+  {
+   "texto": "On board, a woman runs up, takes the baby from Violet's arms, and leaves without a word.",
+   "parrafo": 0,
+   "t0": 4.827,
+   "dur": 4.99
+  },
+  {
+   "texto": "For you, the lifeboat is yellow.",
+   "parrafo": 0,
+   "t0": 10.267,
+   "dur": 2.503
+  },
+  {
+   "texto": "You're cold and scared.",
+   "parrafo": 0,
+   "t0": 13.22,
+   "dur": 1.502
+  },
+  {
+   "texto": "But out of the water, you live.",
+   "parrafo": 0,
+   "t0": 15.172,
+   "dur": 2.258
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 17.88,
+   "dur": 0.562
+  },
+  {
+   "texto": "A night in a cold boat is nothing.",
+   "parrafo": 0,
+   "t0": 18.942,
+   "dur": 2.304
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "In",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.16,
+   "dur": 0.08
+  },
+  {
+   "palabra": "morning,",
+   "inicio": 0.24,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.8,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ship",
+   "inicio": 0.88,
+   "dur": 0.26
+  },
+  {
+   "palabra": "called",
+   "inicio": 1.14,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.42,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Carpathia",
+   "inicio": 1.58,
+   "dur": 0.68
+  },
+  {
+   "palabra": "arrives",
+   "inicio": 2.26,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.66,
+   "dur": 0.3
+  },
+  {
+   "palabra": "picks",
+   "inicio": 2.96,
+   "dur": 0.24
+  },
+  {
+   "palabra": "up",
+   "inicio": 3.2,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.42,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lifeboats.",
+   "inicio": 3.56,
+   "dur": 0.62
+  },
+  {
+   "palabra": "On",
+   "inicio": 4.827,
+   "dur": 0.22
+  },
+  {
+   "palabra": "board,",
+   "inicio": 5.047,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.487,
+   "dur": 0.08
+  },
+  {
+   "palabra": "woman",
+   "inicio": 5.567,
+   "dur": 0.24
+  },
+  {
+   "palabra": "runs",
+   "inicio": 5.807,
+   "dur": 0.3
+  },
+  {
+   "palabra": "up,",
+   "inicio": 6.107,
+   "dur": 0.26
+  },
+  {
+   "palabra": "takes",
+   "inicio": 6.527,
+   "dur": 0.16
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.687,
+   "dur": 0.2
+  },
+  {
+   "palabra": "baby",
+   "inicio": 6.887,
+   "dur": 0.22
+  },
+  {
+   "palabra": "from",
+   "inicio": 7.107,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Violet's",
+   "inicio": 7.347,
+   "dur": 0.48
+  },
+  {
+   "palabra": "arms,",
+   "inicio": 7.827,
+   "dur": 0.22
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.447,
+   "dur": 0.08
+  },
+  {
+   "palabra": "leaves",
+   "inicio": 8.527,
+   "dur": 0.3
+  },
+  {
+   "palabra": "without",
+   "inicio": 8.827,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.227,
+   "dur": 0.16
+  },
+  {
+   "palabra": "word.",
+   "inicio": 9.387,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 10.267,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 10.447,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.087,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lifeboat",
+   "inicio": 11.307,
+   "dur": 0.54
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.847,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 12.127,
+   "dur": 0.32
+  },
+  {
+   "palabra": "You're",
+   "inicio": 13.22,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cold",
+   "inicio": 13.48,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.84,
+   "dur": 0.2
+  },
+  {
+   "palabra": "scared.",
+   "inicio": 14.04,
+   "dur": 0.32
+  },
+  {
+   "palabra": "But",
+   "inicio": 15.172,
+   "dur": 0.16
+  },
+  {
+   "palabra": "out",
+   "inicio": 15.332,
+   "dur": 0.26
+  },
+  {
+   "palabra": "of",
+   "inicio": 15.592,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.732,
+   "dur": 0.1
+  },
+  {
+   "palabra": "water,",
+   "inicio": 15.832,
+   "dur": 0.32
+  },
+  {
+   "palabra": "you",
+   "inicio": 16.452,
+   "dur": 0.26
+  },
+  {
+   "palabra": "live.",
+   "inicio": 16.712,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 17.88,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 18.04,
+   "dur": 0.16
+  },
+  {
+   "palabra": "A",
+   "inicio": 18.942,
+   "dur": 0.16
+  },
+  {
+   "palabra": "night",
+   "inicio": 19.102,
+   "dur": 0.22
+  },
+  {
+   "palabra": "in",
+   "inicio": 19.322,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.582,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cold",
+   "inicio": 19.682,
+   "dur": 0.28
+  },
+  {
+   "palabra": "boat",
+   "inicio": 19.962,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 20.302,
+   "dur": 0.3
+  },
+  {
+   "palabra": "nothing.",
+   "inicio": 20.602,
+   "dur": 0.32
+  }
+ ]
+}
