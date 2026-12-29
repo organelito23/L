@@ -1,1 +1,1 @@
-qwen-calena: ab-gps-parte2a-l, ab-cinta-parte2a-l
+qwen-calena: leyenda-la-siguanaba-l, ab-grupo-parte1-l, ab-grupo-parte2a-l, ab-grupo-parte2b-l
