@@ -1,0 +1,182 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And that's lucky. People have died trying to climb out of a stuck elevator, when it suddenly started moving again. Experts say the safest place to be is inside the car.",
+ "lineas": [
+  {
+   "texto": "And that's lucky.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.22
+  },
+  {
+   "texto": "People have died trying to climb out of a stuck elevator, when it suddenly started moving again.",
+   "parrafo": 0,
+   "t0": 1.67,
+   "dur": 4.973
+  },
+  {
+   "texto": "Experts say the safest place to be is inside the car.",
+   "parrafo": 0,
+   "t0": 7.092,
+   "dur": 3.307
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "that's",
+   "inicio": 0.2,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lucky.",
+   "inicio": 0.54,
+   "dur": 0.34
+  },
+  {
+   "palabra": "People",
+   "inicio": 1.67,
+   "dur": 0.3
+  },
+  {
+   "palabra": "have",
+   "inicio": 1.97,
+   "dur": 0.28
+  },
+  {
+   "palabra": "died",
+   "inicio": 2.25,
+   "dur": 0.42
+  },
+  {
+   "palabra": "trying",
+   "inicio": 2.67,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 3.01,
+   "dur": 0.16
+  },
+  {
+   "palabra": "climb",
+   "inicio": 3.17,
+   "dur": 0.22
+  },
+  {
+   "palabra": "out",
+   "inicio": 3.39,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.63,
+   "dur": 0.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.71,
+   "dur": 0.1
+  },
+  {
+   "palabra": "stuck",
+   "inicio": 3.81,
+   "dur": 0.16
+  },
+  {
+   "palabra": "elevator,",
+   "inicio": 3.97,
+   "dur": 0.5
+  },
+  {
+   "palabra": "when",
+   "inicio": 4.65,
+   "dur": 0.1
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.75,
+   "dur": 0.12
+  },
+  {
+   "palabra": "suddenly",
+   "inicio": 4.87,
+   "dur": 0.38
+  },
+  {
+   "palabra": "started",
+   "inicio": 5.25,
+   "dur": 0.38
+  },
+  {
+   "palabra": "moving",
+   "inicio": 5.63,
+   "dur": 0.36
+  },
+  {
+   "palabra": "again.",
+   "inicio": 5.99,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Experts",
+   "inicio": 7.092,
+   "dur": 0.62
+  },
+  {
+   "palabra": "say",
+   "inicio": 7.712,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.852,
+   "dur": 0.14
+  },
+  {
+   "palabra": "safest",
+   "inicio": 7.992,
+   "dur": 0.34
+  },
+  {
+   "palabra": "place",
+   "inicio": 8.332,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.592,
+   "dur": 0.22
+  },
+  {
+   "palabra": "be",
+   "inicio": 8.812,
+   "dur": 0.18
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.992,
+   "dur": 0.2
+  },
+  {
+   "palabra": "inside",
+   "inicio": 9.192,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.572,
+   "dur": 0.22
+  },
+  {
+   "palabra": "car.",
+   "inicio": 9.792,
+   "dur": 0.32
+  }
+ ]
+}
