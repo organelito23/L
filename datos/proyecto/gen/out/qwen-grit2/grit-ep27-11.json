@@ -1,0 +1,304 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The lifeboat. Violet is told to go up on deck and set an example, so other people stay calm. Then she's put into lifeboat number sixteen. As it's lowered, an officer hands her a baby, and asks her to look after it. The boat reaches the water, and rows away from the ship.",
+ "lineas": [
+  {
+   "texto": "The lifeboat.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.808
+  },
+  {
+   "texto": "Violet is told to go up on deck and set an example, so other people stay calm.",
+   "parrafo": 0,
+   "t0": 1.258,
+   "dur": 4.541
+  },
+  {
+   "texto": "Then she's put into lifeboat number sixteen.",
+   "parrafo": 0,
+   "t0": 6.249,
+   "dur": 2.373
+  },
+  {
+   "texto": "As it's lowered, an officer hands her a baby, and asks her to look after it.",
+   "parrafo": 0,
+   "t0": 9.072,
+   "dur": 3.828
+  },
+  {
+   "texto": "The boat reaches the water, and rows away from the ship.",
+   "parrafo": 0,
+   "t0": 13.35,
+   "dur": 3.262
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lifeboat.",
+   "inicio": 0.14,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Violet",
+   "inicio": 1.258,
+   "dur": 0.46
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.718,
+   "dur": 0.12
+  },
+  {
+   "palabra": "told",
+   "inicio": 1.838,
+   "dur": 0.2
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.038,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 2.218,
+   "dur": 0.14
+  },
+  {
+   "palabra": "up",
+   "inicio": 2.358,
+   "dur": 0.16
+  },
+  {
+   "palabra": "on",
+   "inicio": 2.518,
+   "dur": 0.18
+  },
+  {
+   "palabra": "deck",
+   "inicio": 2.698,
+   "dur": 0.24
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.938,
+   "dur": 0.24
+  },
+  {
+   "palabra": "set",
+   "inicio": 3.178,
+   "dur": 0.2
+  },
+  {
+   "palabra": "an",
+   "inicio": 3.378,
+   "dur": 0.14
+  },
+  {
+   "palabra": "example,",
+   "inicio": 3.518,
+   "dur": 0.46
+  },
+  {
+   "palabra": "so",
+   "inicio": 4.178,
+   "dur": 0.14
+  },
+  {
+   "palabra": "other",
+   "inicio": 4.318,
+   "dur": 0.26
+  },
+  {
+   "palabra": "people",
+   "inicio": 4.578,
+   "dur": 0.32
+  },
+  {
+   "palabra": "stay",
+   "inicio": 4.898,
+   "dur": 0.28
+  },
+  {
+   "palabra": "calm.",
+   "inicio": 5.178,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Then",
+   "inicio": 6.249,
+   "dur": 0.18
+  },
+  {
+   "palabra": "she's",
+   "inicio": 6.429,
+   "dur": 0.26
+  },
+  {
+   "palabra": "put",
+   "inicio": 6.689,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 6.809,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lifeboat",
+   "inicio": 7.009,
+   "dur": 0.52
+  },
+  {
+   "palabra": "number",
+   "inicio": 7.529,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sixteen.",
+   "inicio": 7.749,
+   "dur": 0.44
+  },
+  {
+   "palabra": "As",
+   "inicio": 9.072,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it's",
+   "inicio": 9.292,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lowered,",
+   "inicio": 9.492,
+   "dur": 0.28
+  },
+  {
+   "palabra": "an",
+   "inicio": 10.012,
+   "dur": 0.1
+  },
+  {
+   "palabra": "officer",
+   "inicio": 10.112,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hands",
+   "inicio": 10.452,
+   "dur": 0.38
+  },
+  {
+   "palabra": "her",
+   "inicio": 10.832,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.992,
+   "dur": 0.08
+  },
+  {
+   "palabra": "baby,",
+   "inicio": 11.072,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.492,
+   "dur": 0.06
+  },
+  {
+   "palabra": "asks",
+   "inicio": 11.552,
+   "dur": 0.3
+  },
+  {
+   "palabra": "her",
+   "inicio": 11.852,
+   "dur": 0.18
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.032,
+   "dur": 0.12
+  },
+  {
+   "palabra": "look",
+   "inicio": 12.152,
+   "dur": 0.12
+  },
+  {
+   "palabra": "after",
+   "inicio": 12.272,
+   "dur": 0.32
+  },
+  {
+   "palabra": "it.",
+   "inicio": 12.592,
+   "dur": 0.2
+  },
+  {
+   "palabra": "The",
+   "inicio": 13.35,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boat",
+   "inicio": 13.47,
+   "dur": 0.28
+  },
+  {
+   "palabra": "reaches",
+   "inicio": 13.75,
+   "dur": 0.38
+  },
+  {
+   "palabra": "the",
+   "inicio": 14.13,
+   "dur": 0.24
+  },
+  {
+   "palabra": "water,",
+   "inicio": 14.37,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.97,
+   "dur": 0.08
+  },
+  {
+   "palabra": "rows",
+   "inicio": 15.05,
+   "dur": 0.3
+  },
+  {
+   "palabra": "away",
+   "inicio": 15.35,
+   "dur": 0.32
+  },
+  {
+   "palabra": "from",
+   "inicio": 15.67,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 15.87,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ship.",
+   "inicio": 16.01,
+   "dur": 0.24
+  }
+ ]
+}
