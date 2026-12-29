@@ -1,0 +1,224 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "But Aquarius only has enough filters for two people, for two days. The main ship has plenty of spares. There's just one problem. The main ship's filters are square. And the holes in the lander are round.",
+ "lineas": [
+  {
+   "texto": "But Aquarius only has enough filters for two people, for two days.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 4.377
+  },
+  {
+   "texto": "The main ship has plenty of spares.",
+   "parrafo": 0,
+   "t0": 4.827,
+   "dur": 2.289
+  },
+  {
+   "texto": "There's just one problem.",
+   "parrafo": 0,
+   "t0": 7.566,
+   "dur": 1.659
+  },
+  {
+   "texto": "The main ship's filters are square.",
+   "parrafo": 0,
+   "t0": 9.674,
+   "dur": 1.773
+  },
+  {
+   "texto": "And the holes in the lander are round.",
+   "parrafo": 0,
+   "t0": 11.898,
+   "dur": 1.854
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "But",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Aquarius",
+   "inicio": 0.18,
+   "dur": 0.52
+  },
+  {
+   "palabra": "only",
+   "inicio": 0.7,
+   "dur": 0.34
+  },
+  {
+   "palabra": "has",
+   "inicio": 1.04,
+   "dur": 0.26
+  },
+  {
+   "palabra": "enough",
+   "inicio": 1.3,
+   "dur": 0.26
+  },
+  {
+   "palabra": "filters",
+   "inicio": 1.56,
+   "dur": 0.42
+  },
+  {
+   "palabra": "for",
+   "inicio": 1.98,
+   "dur": 0.24
+  },
+  {
+   "palabra": "two",
+   "inicio": 2.22,
+   "dur": 0.26
+  },
+  {
+   "palabra": "people,",
+   "inicio": 2.48,
+   "dur": 0.38
+  },
+  {
+   "palabra": "for",
+   "inicio": 3.12,
+   "dur": 0.22
+  },
+  {
+   "palabra": "two",
+   "inicio": 3.34,
+   "dur": 0.34
+  },
+  {
+   "palabra": "days.",
+   "inicio": 3.68,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 4.827,
+   "dur": 0.12
+  },
+  {
+   "palabra": "main",
+   "inicio": 4.947,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ship",
+   "inicio": 5.247,
+   "dur": 0.28
+  },
+  {
+   "palabra": "has",
+   "inicio": 5.527,
+   "dur": 0.22
+  },
+  {
+   "palabra": "plenty",
+   "inicio": 5.747,
+   "dur": 0.4
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.147,
+   "dur": 0.2
+  },
+  {
+   "palabra": "spares.",
+   "inicio": 6.347,
+   "dur": 0.5
+  },
+  {
+   "palabra": "There's",
+   "inicio": 7.566,
+   "dur": 0.26
+  },
+  {
+   "palabra": "just",
+   "inicio": 7.826,
+   "dur": 0.22
+  },
+  {
+   "palabra": "one",
+   "inicio": 8.046,
+   "dur": 0.38
+  },
+  {
+   "palabra": "problem.",
+   "inicio": 8.426,
+   "dur": 0.48
+  },
+  {
+   "palabra": "The",
+   "inicio": 9.674,
+   "dur": 0.1
+  },
+  {
+   "palabra": "main",
+   "inicio": 9.774,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ship's",
+   "inicio": 9.994,
+   "dur": 0.38
+  },
+  {
+   "palabra": "filters",
+   "inicio": 10.374,
+   "dur": 0.28
+  },
+  {
+   "palabra": "are",
+   "inicio": 10.654,
+   "dur": 0.22
+  },
+  {
+   "palabra": "square.",
+   "inicio": 10.874,
+   "dur": 0.26
+  },
+  {
+   "palabra": "And",
+   "inicio": 11.898,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.098,
+   "dur": 0.12
+  },
+  {
+   "palabra": "holes",
+   "inicio": 12.218,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 12.398,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.578,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lander",
+   "inicio": 12.678,
+   "dur": 0.36
+  },
+  {
+   "palabra": "are",
+   "inicio": 13.038,
+   "dur": 0.14
+  },
+  {
+   "palabra": "round.",
+   "inicio": 13.178,
+   "dur": 0.28
+  }
+ ]
+}
