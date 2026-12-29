@@ -1,0 +1,225 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the wave is red. Water moving that fast can crush buildings, and it pulls people out to sea. For me? I'm so small that the water would just carry me along. Green. Stage two.",
+ "lineas": [
+  {
+   "texto": "For you, the wave is red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.724
+  },
+  {
+   "texto": "Water moving that fast can crush buildings, and it pulls people out to sea.",
+   "parrafo": 0,
+   "t0": 2.174,
+   "dur": 4.326
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 6.95,
+   "dur": 0.562
+  },
+  {
+   "texto": "I'm so small that the water would just carry me along.",
+   "parrafo": 0,
+   "t0": 8.012,
+   "dur": 3.288
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 11.75,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 12.929,
+   "dur": 0.795
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.5,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wave",
+   "inicio": 0.6,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.82,
+   "dur": 0.2
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.02,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Water",
+   "inicio": 2.174,
+   "dur": 0.24
+  },
+  {
+   "palabra": "moving",
+   "inicio": 2.414,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that",
+   "inicio": 2.734,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fast",
+   "inicio": 2.994,
+   "dur": 0.32
+  },
+  {
+   "palabra": "can",
+   "inicio": 3.314,
+   "dur": 0.24
+  },
+  {
+   "palabra": "crush",
+   "inicio": 3.554,
+   "dur": 0.34
+  },
+  {
+   "palabra": "buildings,",
+   "inicio": 3.894,
+   "dur": 0.44
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.674,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.874,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pulls",
+   "inicio": 4.994,
+   "dur": 0.28
+  },
+  {
+   "palabra": "people",
+   "inicio": 5.274,
+   "dur": 0.36
+  },
+  {
+   "palabra": "out",
+   "inicio": 5.634,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.854,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sea.",
+   "inicio": 6.034,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 6.95,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 7.11,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 8.012,
+   "dur": 0.24
+  },
+  {
+   "palabra": "so",
+   "inicio": 8.252,
+   "dur": 0.34
+  },
+  {
+   "palabra": "small",
+   "inicio": 8.592,
+   "dur": 0.46
+  },
+  {
+   "palabra": "that",
+   "inicio": 9.052,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.272,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water",
+   "inicio": 9.432,
+   "dur": 0.28
+  },
+  {
+   "palabra": "would",
+   "inicio": 9.712,
+   "dur": 0.2
+  },
+  {
+   "palabra": "just",
+   "inicio": 9.912,
+   "dur": 0.18
+  },
+  {
+   "palabra": "carry",
+   "inicio": 10.092,
+   "dur": 0.32
+  },
+  {
+   "palabra": "me",
+   "inicio": 10.412,
+   "dur": 0.22
+  },
+  {
+   "palabra": "along.",
+   "inicio": 10.632,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 11.75,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 12.929,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 13.249,
+   "dur": 0.3
+  }
+ ]
+}
