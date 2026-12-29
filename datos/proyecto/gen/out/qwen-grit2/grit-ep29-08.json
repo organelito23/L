@@ -1,0 +1,289 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The cold. The crew moves into the lander, Aquarius, and uses it as a lifeboat. They turn off the main ship, to save its last power for the trip home. But Aquarius was built for two people, for two days. Now it has to keep three people alive for four.",
+ "lineas": [
+  {
+   "texto": "The cold.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.722
+  },
+  {
+   "texto": "The crew moves into the lander, Aquarius, and uses it as a lifeboat.",
+   "parrafo": 0,
+   "t0": 1.172,
+   "dur": 4.105
+  },
+  {
+   "texto": "They turn off the main ship, to save its last power for the trip home.",
+   "parrafo": 0,
+   "t0": 5.727,
+   "dur": 4.14
+  },
+  {
+   "texto": "But Aquarius was built for two people, for two days.",
+   "parrafo": 0,
+   "t0": 10.317,
+   "dur": 3.556
+  },
+  {
+   "texto": "Now it has to keep three people alive for four.",
+   "parrafo": 0,
+   "t0": 14.323,
+   "dur": 2.666
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 0.14,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 1.172,
+   "dur": 0.12
+  },
+  {
+   "palabra": "crew",
+   "inicio": 1.292,
+   "dur": 0.28
+  },
+  {
+   "palabra": "moves",
+   "inicio": 1.572,
+   "dur": 0.38
+  },
+  {
+   "palabra": "into",
+   "inicio": 1.952,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.212,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lander,",
+   "inicio": 2.352,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Aquarius,",
+   "inicio": 2.912,
+   "dur": 0.54
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.752,
+   "dur": 0.08
+  },
+  {
+   "palabra": "uses",
+   "inicio": 3.832,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.132,
+   "dur": 0.24
+  },
+  {
+   "palabra": "as",
+   "inicio": 4.372,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.512,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lifeboat.",
+   "inicio": 4.612,
+   "dur": 0.46
+  },
+  {
+   "palabra": "They",
+   "inicio": 5.727,
+   "dur": 0.14
+  },
+  {
+   "palabra": "turn",
+   "inicio": 5.867,
+   "dur": 0.28
+  },
+  {
+   "palabra": "off",
+   "inicio": 6.147,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.387,
+   "dur": 0.2
+  },
+  {
+   "palabra": "main",
+   "inicio": 6.587,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ship,",
+   "inicio": 6.787,
+   "dur": 0.38
+  },
+  {
+   "palabra": "to",
+   "inicio": 7.367,
+   "dur": 0.24
+  },
+  {
+   "palabra": "save",
+   "inicio": 7.607,
+   "dur": 0.24
+  },
+  {
+   "palabra": "its",
+   "inicio": 7.847,
+   "dur": 0.18
+  },
+  {
+   "palabra": "last",
+   "inicio": 8.027,
+   "dur": 0.28
+  },
+  {
+   "palabra": "power",
+   "inicio": 8.307,
+   "dur": 0.5
+  },
+  {
+   "palabra": "for",
+   "inicio": 8.807,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.987,
+   "dur": 0.12
+  },
+  {
+   "palabra": "trip",
+   "inicio": 9.107,
+   "dur": 0.2
+  },
+  {
+   "palabra": "home.",
+   "inicio": 9.307,
+   "dur": 0.32
+  },
+  {
+   "palabra": "But",
+   "inicio": 10.317,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Aquarius",
+   "inicio": 10.497,
+   "dur": 0.6
+  },
+  {
+   "palabra": "was",
+   "inicio": 11.097,
+   "dur": 0.3
+  },
+  {
+   "palabra": "built",
+   "inicio": 11.397,
+   "dur": 0.26
+  },
+  {
+   "palabra": "for",
+   "inicio": 11.657,
+   "dur": 0.24
+  },
+  {
+   "palabra": "two",
+   "inicio": 11.897,
+   "dur": 0.28
+  },
+  {
+   "palabra": "people,",
+   "inicio": 12.177,
+   "dur": 0.44
+  },
+  {
+   "palabra": "for",
+   "inicio": 12.857,
+   "dur": 0.1
+  },
+  {
+   "palabra": "two",
+   "inicio": 12.957,
+   "dur": 0.26
+  },
+  {
+   "palabra": "days.",
+   "inicio": 13.217,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Now",
+   "inicio": 14.323,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it",
+   "inicio": 14.623,
+   "dur": 0.18
+  },
+  {
+   "palabra": "has",
+   "inicio": 14.803,
+   "dur": 0.16
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.963,
+   "dur": 0.12
+  },
+  {
+   "palabra": "keep",
+   "inicio": 15.083,
+   "dur": 0.16
+  },
+  {
+   "palabra": "three",
+   "inicio": 15.243,
+   "dur": 0.24
+  },
+  {
+   "palabra": "people",
+   "inicio": 15.483,
+   "dur": 0.32
+  },
+  {
+   "palabra": "alive",
+   "inicio": 15.803,
+   "dur": 0.38
+  },
+  {
+   "palabra": "for",
+   "inicio": 16.183,
+   "dur": 0.24
+  },
+  {
+   "palabra": "four.",
+   "inicio": 16.423,
+   "dur": 0.26
+  }
+ ]
+}
