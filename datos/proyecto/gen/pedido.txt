@@ -1,1 +1,3 @@
-qwen-calena: leyenda-el-curupira-l
+qwen-calena: ab-ninera-parte1-l
+qwen-calena: ab-ninera-parte2a-l
+qwen-calena: ab-ninera-parte2b-l
