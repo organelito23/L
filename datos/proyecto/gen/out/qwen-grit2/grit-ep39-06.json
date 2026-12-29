@@ -1,0 +1,167 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Phineas taps the powder down. The iron scrapes the rock, and a spark sets it off. The blast fires the bar out of the hole like a bullet.",
+ "lineas": [
+  {
+   "texto": "Phineas taps the powder down.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.925
+  },
+  {
+   "texto": "The iron scrapes the rock, and a spark sets it off.",
+   "parrafo": 0,
+   "t0": 2.375,
+   "dur": 2.93
+  },
+  {
+   "texto": "The blast fires the bar out of the hole like a bullet.",
+   "parrafo": 0,
+   "t0": 5.755,
+   "dur": 2.969
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Phineas",
+   "inicio": 0.0,
+   "dur": 0.54
+  },
+  {
+   "palabra": "taps",
+   "inicio": 0.54,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.78,
+   "dur": 0.24
+  },
+  {
+   "palabra": "powder",
+   "inicio": 1.02,
+   "dur": 0.26
+  },
+  {
+   "palabra": "down.",
+   "inicio": 1.28,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 2.375,
+   "dur": 0.1
+  },
+  {
+   "palabra": "iron",
+   "inicio": 2.475,
+   "dur": 0.4
+  },
+  {
+   "palabra": "scrapes",
+   "inicio": 2.875,
+   "dur": 0.54
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.415,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rock,",
+   "inicio": 3.555,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.995,
+   "dur": 0.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.075,
+   "dur": 0.08
+  },
+  {
+   "palabra": "spark",
+   "inicio": 4.155,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sets",
+   "inicio": 4.455,
+   "dur": 0.3
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.755,
+   "dur": 0.2
+  },
+  {
+   "palabra": "off.",
+   "inicio": 4.955,
+   "dur": 0.16
+  },
+  {
+   "palabra": "The",
+   "inicio": 5.754,
+   "dur": 0.1
+  },
+  {
+   "palabra": "blast",
+   "inicio": 5.854,
+   "dur": 0.34
+  },
+  {
+   "palabra": "fires",
+   "inicio": 6.195,
+   "dur": 0.42
+  },
+  {
+   "palabra": "the",
+   "inicio": 6.615,
+   "dur": 0.22
+  },
+  {
+   "palabra": "bar",
+   "inicio": 6.834,
+   "dur": 0.2
+  },
+  {
+   "palabra": "out",
+   "inicio": 7.034,
+   "dur": 0.34
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.374,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.514,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hole",
+   "inicio": 7.634,
+   "dur": 0.24
+  },
+  {
+   "palabra": "like",
+   "inicio": 7.874,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.174,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bullet.",
+   "inicio": 8.294,
+   "dur": 0.22
+  }
+ ]
+}
