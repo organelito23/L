@@ -1,0 +1,337 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if you got stuck alone on a deserted island? Alexander Selkirk really went through it. So we know what it does to a human body. We'll go step by step. The island.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.553
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.003,
+   "dur": 0.54
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 1.992,
+   "dur": 4.896
+  },
+  {
+   "texto": "Today's question: what would happen if you got stuck alone on a deserted island?",
+   "parrafo": 0,
+   "t0": 7.338,
+   "dur": 4.401
+  },
+  {
+   "texto": "Alexander Selkirk really went through it.",
+   "parrafo": 0,
+   "t0": 12.24,
+   "dur": 2.789
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 15.479,
+   "dur": 2.197
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 18.126,
+   "dur": 1.569
+  },
+  {
+   "texto": "The island.",
+   "parrafo": 0,
+   "t0": 20.146,
+   "dur": 0.914
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.003,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.243,
+   "dur": 0.24
+  },
+  {
+   "palabra": "On",
+   "inicio": 1.992,
+   "dur": 0.2
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.192,
+   "dur": 0.24
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 2.432,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.112,
+   "dur": 0.12
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.232,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.412,
+   "dur": 0.12
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.532,
+   "dur": 0.16
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 3.692,
+   "dur": 0.64
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 4.332,
+   "dur": 0.78
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.412,
+   "dur": 0.18
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.592,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 5.892,
+   "dur": 0.16
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.052,
+   "dur": 0.16
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.212,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.372,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.512,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 7.338,
+   "dur": 0.44
+  },
+  {
+   "palabra": "question:",
+   "inicio": 7.778,
+   "dur": 0.34
+  },
+  {
+   "palabra": "what",
+   "inicio": 8.598,
+   "dur": 0.2
+  },
+  {
+   "palabra": "would",
+   "inicio": 8.798,
+   "dur": 0.16
+  },
+  {
+   "palabra": "happen",
+   "inicio": 8.958,
+   "dur": 0.32
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.278,
+   "dur": 0.2
+  },
+  {
+   "palabra": "you",
+   "inicio": 9.478,
+   "dur": 0.08
+  },
+  {
+   "palabra": "got",
+   "inicio": 9.558,
+   "dur": 0.18
+  },
+  {
+   "palabra": "stuck",
+   "inicio": 9.738,
+   "dur": 0.28
+  },
+  {
+   "palabra": "alone",
+   "inicio": 10.018,
+   "dur": 0.36
+  },
+  {
+   "palabra": "on",
+   "inicio": 10.378,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.558,
+   "dur": 0.12
+  },
+  {
+   "palabra": "deserted",
+   "inicio": 10.678,
+   "dur": 0.34
+  },
+  {
+   "palabra": "island?",
+   "inicio": 11.018,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Alexander",
+   "inicio": 12.24,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Selkirk",
+   "inicio": 12.78,
+   "dur": 0.82
+  },
+  {
+   "palabra": "really",
+   "inicio": 13.6,
+   "dur": 0.5
+  },
+  {
+   "palabra": "went",
+   "inicio": 14.1,
+   "dur": 0.3
+  },
+  {
+   "palabra": "through",
+   "inicio": 14.4,
+   "dur": 0.24
+  },
+  {
+   "palabra": "it.",
+   "inicio": 14.64,
+   "dur": 0.26
+  },
+  {
+   "palabra": "So",
+   "inicio": 15.479,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 15.699,
+   "dur": 0.16
+  },
+  {
+   "palabra": "know",
+   "inicio": 15.859,
+   "dur": 0.16
+  },
+  {
+   "palabra": "what",
+   "inicio": 16.019,
+   "dur": 0.14
+  },
+  {
+   "palabra": "it",
+   "inicio": 16.159,
+   "dur": 0.08
+  },
+  {
+   "palabra": "does",
+   "inicio": 16.239,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.459,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.639,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 16.759,
+   "dur": 0.2
+  },
+  {
+   "palabra": "body.",
+   "inicio": 16.959,
+   "dur": 0.38
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 18.126,
+   "dur": 0.18
+  },
+  {
+   "palabra": "go",
+   "inicio": 18.306,
+   "dur": 0.14
+  },
+  {
+   "palabra": "step",
+   "inicio": 18.446,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 18.766,
+   "dur": 0.24
+  },
+  {
+   "palabra": "step.",
+   "inicio": 19.006,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 20.146,
+   "dur": 0.12
+  },
+  {
+   "palabra": "island.",
+   "inicio": 20.266,
+   "dur": 0.44
+  }
+ ]
+}
