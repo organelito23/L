@@ -1,0 +1,167 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "But he keeps going. He moves to Chile, and spends about seven years driving a stagecoach. He dies in eighteen sixty, at thirty-six, after a series of seizures.",
+ "lineas": [
+  {
+   "texto": "But he keeps going.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.159
+  },
+  {
+   "texto": "He moves to Chile, and spends about seven years driving a stagecoach.",
+   "parrafo": 0,
+   "t0": 1.609,
+   "dur": 3.977
+  },
+  {
+   "texto": "He dies in eighteen sixty, at thirty-six, after a series of seizures.",
+   "parrafo": 0,
+   "t0": 6.036,
+   "dur": 4.298
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "But",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "he",
+   "inicio": 0.18,
+   "dur": 0.1
+  },
+  {
+   "palabra": "keeps",
+   "inicio": 0.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "going.",
+   "inicio": 0.52,
+   "dur": 0.34
+  },
+  {
+   "palabra": "He",
+   "inicio": 1.609,
+   "dur": 0.18
+  },
+  {
+   "palabra": "moves",
+   "inicio": 1.789,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 2.029,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Chile,",
+   "inicio": 2.309,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.909,
+   "dur": 0.08
+  },
+  {
+   "palabra": "spends",
+   "inicio": 2.989,
+   "dur": 0.28
+  },
+  {
+   "palabra": "about",
+   "inicio": 3.269,
+   "dur": 0.22
+  },
+  {
+   "palabra": "seven",
+   "inicio": 3.489,
+   "dur": 0.4
+  },
+  {
+   "palabra": "years",
+   "inicio": 3.889,
+   "dur": 0.3
+  },
+  {
+   "palabra": "driving",
+   "inicio": 4.189,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.569,
+   "dur": 0.16
+  },
+  {
+   "palabra": "stagecoach.",
+   "inicio": 4.729,
+   "dur": 0.74
+  },
+  {
+   "palabra": "He",
+   "inicio": 6.036,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dies",
+   "inicio": 6.156,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 6.436,
+   "dur": 0.22
+  },
+  {
+   "palabra": "eighteen",
+   "inicio": 6.656,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sixty,",
+   "inicio": 6.956,
+   "dur": 0.58
+  },
+  {
+   "palabra": "at",
+   "inicio": 7.816,
+   "dur": 0.12
+  },
+  {
+   "palabra": "thirty-six,",
+   "inicio": 7.975,
+   "dur": 0.351
+  },
+  {
+   "palabra": "after",
+   "inicio": 8.716,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.936,
+   "dur": 0.18
+  },
+  {
+   "palabra": "series",
+   "inicio": 9.116,
+   "dur": 0.32
+  },
+  {
+   "palabra": "of",
+   "inicio": 9.436,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seizures.",
+   "inicio": 9.616,
+   "dur": 0.3
+  }
+ ]
+}
