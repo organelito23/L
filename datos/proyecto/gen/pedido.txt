@@ -1,4 +1,1 @@
-qwen-calena: leyenda-el-pombero-l
-qwen-calena: ab-escondidas-parte1-l
-qwen-calena: ab-escondidas-parte2a-l
-qwen-calena: ab-escondidas-parte2b-l
+qwen-calena: leyenda-el-pombero-l2
