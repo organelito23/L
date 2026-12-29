@@ -1,0 +1,612 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si de noche, en un ingenio de azúcar, escuchás cadenas que se arrastran... no te des la vuelta. En Tucumán, Argentina, le dicen el Familiar. Es un perro negro enorme, con ojos de fuego y uñas largas, que arrastra cadenas. Dicen que los dueños de los ingenios hacían un pacto con el diablo: el ingenio se llenaba de plata, y a cambio, en cada zafra, le entregaban un peón al Familiar. Vive en los sótanos, escondido entre los costales de azúcar, siempre cerca del patrón. Las balas no le hacen nada. Los machetes tampoco. Lo único que lo hace retroceder es la cruz que forma un puñal. Así que si de noche escuchás cadenas... sacá el cuchillo, y mostrale la cruz.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 0.32,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.02,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.24,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ingenio",
+   "inicio": 1.34,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.78,
+   "dur": 0.06
+  },
+  {
+   "palabra": "azúcar,",
+   "inicio": 1.84,
+   "dur": 0.44
+  },
+  {
+   "palabra": "escuchás",
+   "inicio": 2.64,
+   "dur": 0.64
+  },
+  {
+   "palabra": "cadenas",
+   "inicio": 3.28,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.7,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 3.88,
+   "dur": 0.14
+  },
+  {
+   "palabra": "arrastran...",
+   "inicio": 4.02,
+   "dur": 0.92
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.94,
+   "dur": 0.28
+  },
+  {
+   "palabra": "te",
+   "inicio": 5.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "des",
+   "inicio": 5.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.56,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vuelta.",
+   "inicio": 5.68,
+   "dur": 0.16
+  },
+  {
+   "palabra": "En",
+   "inicio": 6.656,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Tucumán,",
+   "inicio": 6.856,
+   "dur": 0.68
+  },
+  {
+   "palabra": "Argentina,",
+   "inicio": 7.876,
+   "dur": 0.64
+  },
+  {
+   "palabra": "le",
+   "inicio": 8.976,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 9.156,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.436,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Familiar.",
+   "inicio": 9.616,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Es",
+   "inicio": 10.634,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 10.854,
+   "dur": 0.14
+  },
+  {
+   "palabra": "perro",
+   "inicio": 10.994,
+   "dur": 0.34
+  },
+  {
+   "palabra": "negro",
+   "inicio": 11.334,
+   "dur": 0.24
+  },
+  {
+   "palabra": "enorme,",
+   "inicio": 11.574,
+   "dur": 0.44
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.474,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 12.714,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.954,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fuego",
+   "inicio": 13.134,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.434,
+   "dur": 0.28
+  },
+  {
+   "palabra": "uñas",
+   "inicio": 13.714,
+   "dur": 0.32
+  },
+  {
+   "palabra": "largas,",
+   "inicio": 14.034,
+   "dur": 0.62
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.974,
+   "dur": 0.08
+  },
+  {
+   "palabra": "arrastra",
+   "inicio": 15.054,
+   "dur": 0.44
+  },
+  {
+   "palabra": "cadenas.",
+   "inicio": 15.494,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 16.488,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.828,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 16.948,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dueños",
+   "inicio": 17.088,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.488,
+   "dur": 0.1
+  },
+  {
+   "palabra": "los",
+   "inicio": 17.588,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ingenios",
+   "inicio": 17.688,
+   "dur": 0.56
+  },
+  {
+   "palabra": "hacían",
+   "inicio": 18.248,
+   "dur": 0.34
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.588,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pacto",
+   "inicio": 18.688,
+   "dur": 0.46
+  },
+  {
+   "palabra": "con",
+   "inicio": 19.148,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.288,
+   "dur": 0.14
+  },
+  {
+   "palabra": "diablo:",
+   "inicio": 19.428,
+   "dur": 0.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.508,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ingenio",
+   "inicio": 20.648,
+   "dur": 0.44
+  },
+  {
+   "palabra": "se",
+   "inicio": 21.088,
+   "dur": 0.08
+  },
+  {
+   "palabra": "llenaba",
+   "inicio": 21.168,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.528,
+   "dur": 0.14
+  },
+  {
+   "palabra": "plata,",
+   "inicio": 21.668,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.308,
+   "dur": 0.06
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.348,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cambio,",
+   "inicio": 22.448,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 23.188,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cada",
+   "inicio": 23.268,
+   "dur": 0.18
+  },
+  {
+   "palabra": "zafra,",
+   "inicio": 23.448,
+   "dur": 0.48
+  },
+  {
+   "palabra": "le",
+   "inicio": 24.008,
+   "dur": 0.12
+  },
+  {
+   "palabra": "entregaban",
+   "inicio": 24.128,
+   "dur": 0.48
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.608,
+   "dur": 0.12
+  },
+  {
+   "palabra": "peón",
+   "inicio": 24.728,
+   "dur": 0.42
+  },
+  {
+   "palabra": "al",
+   "inicio": 25.148,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Familiar.",
+   "inicio": 25.248,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Vive",
+   "inicio": 26.286,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.546,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 26.726,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sótanos,",
+   "inicio": 26.846,
+   "dur": 0.62
+  },
+  {
+   "palabra": "escondido",
+   "inicio": 27.726,
+   "dur": 0.62
+  },
+  {
+   "palabra": "entre",
+   "inicio": 28.346,
+   "dur": 0.22
+  },
+  {
+   "palabra": "los",
+   "inicio": 28.566,
+   "dur": 0.18
+  },
+  {
+   "palabra": "costales",
+   "inicio": 28.746,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.226,
+   "dur": 0.14
+  },
+  {
+   "palabra": "azúcar,",
+   "inicio": 29.366,
+   "dur": 0.44
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 30.326,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 30.626,
+   "dur": 0.4
+  },
+  {
+   "palabra": "del",
+   "inicio": 31.026,
+   "dur": 0.24
+  },
+  {
+   "palabra": "patrón.",
+   "inicio": 31.266,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Las",
+   "inicio": 32.204,
+   "dur": 0.16
+  },
+  {
+   "palabra": "balas",
+   "inicio": 32.364,
+   "dur": 0.44
+  },
+  {
+   "palabra": "no",
+   "inicio": 32.804,
+   "dur": 0.18
+  },
+  {
+   "palabra": "le",
+   "inicio": 32.984,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hacen",
+   "inicio": 33.144,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 33.364,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Los",
+   "inicio": 34.307,
+   "dur": 0.14
+  },
+  {
+   "palabra": "machetes",
+   "inicio": 34.447,
+   "dur": 0.46
+  },
+  {
+   "palabra": "tampoco.",
+   "inicio": 34.907,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 36.03,
+   "dur": 0.18
+  },
+  {
+   "palabra": "único",
+   "inicio": 36.21,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 36.49,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lo",
+   "inicio": 36.71,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hace",
+   "inicio": 36.83,
+   "dur": 0.18
+  },
+  {
+   "palabra": "retroceder",
+   "inicio": 37.01,
+   "dur": 0.7
+  },
+  {
+   "palabra": "es",
+   "inicio": 37.71,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.09,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cruz",
+   "inicio": 38.25,
+   "dur": 0.32
+  },
+  {
+   "palabra": "que",
+   "inicio": 38.57,
+   "dur": 0.1
+  },
+  {
+   "palabra": "forma",
+   "inicio": 38.67,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 38.91,
+   "dur": 0.2
+  },
+  {
+   "palabra": "puñal.",
+   "inicio": 39.11,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Así",
+   "inicio": 40.04,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 40.46,
+   "dur": 0.2
+  },
+  {
+   "palabra": "si",
+   "inicio": 40.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 40.84,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noche",
+   "inicio": 40.96,
+   "dur": 0.22
+  },
+  {
+   "palabra": "escuchás",
+   "inicio": 41.18,
+   "dur": 0.56
+  },
+  {
+   "palabra": "cadenas...",
+   "inicio": 41.74,
+   "dur": 1.12
+  },
+  {
+   "palabra": "sacá",
+   "inicio": 42.86,
+   "dur": 0.44
+  },
+  {
+   "palabra": "el",
+   "inicio": 43.3,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuchillo,",
+   "inicio": 43.42,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 44.3,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mostrale",
+   "inicio": 44.36,
+   "dur": 0.46
+  },
+  {
+   "palabra": "la",
+   "inicio": 44.82,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cruz.",
+   "inicio": 45.0,
+   "dur": 0.34
+  }
+ ]
+}
