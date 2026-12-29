@@ -1,0 +1,281 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the wait is red. Five days in the cold, with no water, is right at the edge of what a human body can take. For me? I'd dry out into a tiny ball and stop needing anything at all. Green. Stage five. The rescue.",
+ "lineas": [
+  {
+   "texto": "For you, the wait is red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.792
+  },
+  {
+   "texto": "Five days in the cold, with no water, is right at the edge of what a human body can take.",
+   "parrafo": 0,
+   "t0": 2.242,
+   "dur": 5.36
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 8.052,
+   "dur": 0.708
+  },
+  {
+   "texto": "I'd dry out into a tiny ball and stop needing anything at all.",
+   "parrafo": 0,
+   "t0": 9.26,
+   "dur": 3.899
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 13.609,
+   "dur": 0.798
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 14.857,
+   "dur": 0.886
+  },
+  {
+   "texto": "The rescue.",
+   "parrafo": 1,
+   "t0": 16.193,
+   "dur": 0.998
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.26,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.82,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wait",
+   "inicio": 0.92,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.14,
+   "dur": 0.18
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.32,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Five",
+   "inicio": 2.242,
+   "dur": 0.4
+  },
+  {
+   "palabra": "days",
+   "inicio": 2.642,
+   "dur": 0.36
+  },
+  {
+   "palabra": "in",
+   "inicio": 3.002,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.242,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cold,",
+   "inicio": 3.322,
+   "dur": 0.36
+  },
+  {
+   "palabra": "with",
+   "inicio": 3.822,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.962,
+   "dur": 0.28
+  },
+  {
+   "palabra": "water,",
+   "inicio": 4.242,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.822,
+   "dur": 0.12
+  },
+  {
+   "palabra": "right",
+   "inicio": 4.942,
+   "dur": 0.28
+  },
+  {
+   "palabra": "at",
+   "inicio": 5.222,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.402,
+   "dur": 0.14
+  },
+  {
+   "palabra": "edge",
+   "inicio": 5.542,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 5.842,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 6.042,
+   "dur": 0.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.182,
+   "dur": 0.1
+  },
+  {
+   "palabra": "human",
+   "inicio": 6.282,
+   "dur": 0.26
+  },
+  {
+   "palabra": "body",
+   "inicio": 6.542,
+   "dur": 0.36
+  },
+  {
+   "palabra": "can",
+   "inicio": 6.902,
+   "dur": 0.26
+  },
+  {
+   "palabra": "take.",
+   "inicio": 7.162,
+   "dur": 0.26
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.052,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me?",
+   "inicio": 8.232,
+   "dur": 0.26
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 9.26,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dry",
+   "inicio": 9.52,
+   "dur": 0.26
+  },
+  {
+   "palabra": "out",
+   "inicio": 9.78,
+   "dur": 0.26
+  },
+  {
+   "palabra": "into",
+   "inicio": 10.04,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.28,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tiny",
+   "inicio": 10.44,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ball",
+   "inicio": 10.74,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.1,
+   "dur": 0.24
+  },
+  {
+   "palabra": "stop",
+   "inicio": 11.34,
+   "dur": 0.32
+  },
+  {
+   "palabra": "needing",
+   "inicio": 11.66,
+   "dur": 0.32
+  },
+  {
+   "palabra": "anything",
+   "inicio": 11.98,
+   "dur": 0.52
+  },
+  {
+   "palabra": "at",
+   "inicio": 12.5,
+   "dur": 0.3
+  },
+  {
+   "palabra": "all.",
+   "inicio": 12.8,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 13.609,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 14.857,
+   "dur": 0.3
+  },
+  {
+   "palabra": "five.",
+   "inicio": 15.157,
+   "dur": 0.36
+  },
+  {
+   "palabra": "The",
+   "inicio": 16.193,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rescue.",
+   "inicio": 16.333,
+   "dur": 0.44
+  }
+ ]
+}
