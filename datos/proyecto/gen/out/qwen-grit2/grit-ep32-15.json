@@ -1,0 +1,244 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "They decide to save them. Eating and drinking would make them breathe harder. So for three days, they don't touch them. For you, the hunger is yellow. Three days without water is awful, but your body can just about take it.",
+ "lineas": [
+  {
+   "texto": "They decide to save them.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.399
+  },
+  {
+   "texto": "Eating and drinking would make them breathe harder.",
+   "parrafo": 0,
+   "t0": 1.849,
+   "dur": 3.128
+  },
+  {
+   "texto": "So for three days, they don't touch them.",
+   "parrafo": 0,
+   "t0": 5.428,
+   "dur": 2.205
+  },
+  {
+   "texto": "For you, the hunger is yellow.",
+   "parrafo": 1,
+   "t0": 8.083,
+   "dur": 2.596
+  },
+  {
+   "texto": "Three days without water is awful, but your body can just about take it.",
+   "parrafo": 1,
+   "t0": 11.129,
+   "dur": 3.865
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "They",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "decide",
+   "inicio": 0.12,
+   "dur": 0.34
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.46,
+   "dur": 0.18
+  },
+  {
+   "palabra": "save",
+   "inicio": 0.64,
+   "dur": 0.22
+  },
+  {
+   "palabra": "them.",
+   "inicio": 0.86,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Eating",
+   "inicio": 1.849,
+   "dur": 0.46
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.309,
+   "dur": 0.3
+  },
+  {
+   "palabra": "drinking",
+   "inicio": 2.609,
+   "dur": 0.34
+  },
+  {
+   "palabra": "would",
+   "inicio": 2.949,
+   "dur": 0.28
+  },
+  {
+   "palabra": "make",
+   "inicio": 3.229,
+   "dur": 0.2
+  },
+  {
+   "palabra": "them",
+   "inicio": 3.429,
+   "dur": 0.22
+  },
+  {
+   "palabra": "breathe",
+   "inicio": 3.649,
+   "dur": 0.44
+  },
+  {
+   "palabra": "harder.",
+   "inicio": 4.089,
+   "dur": 0.5
+  },
+  {
+   "palabra": "So",
+   "inicio": 5.428,
+   "dur": 0.24
+  },
+  {
+   "palabra": "for",
+   "inicio": 5.668,
+   "dur": 0.18
+  },
+  {
+   "palabra": "three",
+   "inicio": 5.848,
+   "dur": 0.26
+  },
+  {
+   "palabra": "days,",
+   "inicio": 6.108,
+   "dur": 0.26
+  },
+  {
+   "palabra": "they",
+   "inicio": 6.528,
+   "dur": 0.1
+  },
+  {
+   "palabra": "don't",
+   "inicio": 6.628,
+   "dur": 0.3
+  },
+  {
+   "palabra": "touch",
+   "inicio": 6.928,
+   "dur": 0.24
+  },
+  {
+   "palabra": "them.",
+   "inicio": 7.168,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 8.083,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 8.303,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.023,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hunger",
+   "inicio": 9.223,
+   "dur": 0.36
+  },
+  {
+   "palabra": "is",
+   "inicio": 9.583,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 9.863,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Three",
+   "inicio": 11.129,
+   "dur": 0.3
+  },
+  {
+   "palabra": "days",
+   "inicio": 11.429,
+   "dur": 0.32
+  },
+  {
+   "palabra": "without",
+   "inicio": 11.749,
+   "dur": 0.3
+  },
+  {
+   "palabra": "water",
+   "inicio": 12.049,
+   "dur": 0.38
+  },
+  {
+   "palabra": "is",
+   "inicio": 12.429,
+   "dur": 0.3
+  },
+  {
+   "palabra": "awful,",
+   "inicio": 12.729,
+   "dur": 0.38
+  },
+  {
+   "palabra": "but",
+   "inicio": 13.289,
+   "dur": 0.1
+  },
+  {
+   "palabra": "your",
+   "inicio": 13.389,
+   "dur": 0.1
+  },
+  {
+   "palabra": "body",
+   "inicio": 13.489,
+   "dur": 0.28
+  },
+  {
+   "palabra": "can",
+   "inicio": 13.769,
+   "dur": 0.2
+  },
+  {
+   "palabra": "just",
+   "inicio": 13.969,
+   "dur": 0.24
+  },
+  {
+   "palabra": "about",
+   "inicio": 14.209,
+   "dur": 0.2
+  },
+  {
+   "palabra": "take",
+   "inicio": 14.409,
+   "dur": 0.28
+  },
+  {
+   "palabra": "it.",
+   "inicio": 14.689,
+   "dur": 0.18
+  }
+ ]
+}
