@@ -1,0 +1,612 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si de noche escuchás a un bebé llorando afuera de tu casa... no salgas a buscarlo. En México y en el sur de Texas le dicen la Lechuza. Dicen que es una bruja que se convierte en una lechuza gigante, con la cara de una vieja. Se para en los árboles, en los techos, y se asoma por las ventanas. Y para que salgás, imita el llanto de un bebé. Dicen que se lleva a los niños que andan solos de noche. Por eso, en muchas casas, las abuelas todavía dejan sal en la puerta, y rezan. Así que si esta noche escuchás un bebé llorando en el techo... no le abras la ventana. ¿En tu casa también dejan sal? Contame.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "noche",
+   "inicio": 0.32,
+   "dur": 0.22
+  },
+  {
+   "palabra": "escuchás",
+   "inicio": 0.54,
+   "dur": 0.6
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.14,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.28,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bebé",
+   "inicio": 1.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "llorando",
+   "inicio": 1.66,
+   "dur": 0.36
+  },
+  {
+   "palabra": "afuera",
+   "inicio": 2.02,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tu",
+   "inicio": 2.46,
+   "dur": 0.12
+  },
+  {
+   "palabra": "casa...",
+   "inicio": 2.58,
+   "dur": 1.1
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.68,
+   "dur": 0.1
+  },
+  {
+   "palabra": "salgas",
+   "inicio": 3.78,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "buscarlo.",
+   "inicio": 4.3,
+   "dur": 0.44
+  },
+  {
+   "palabra": "En",
+   "inicio": 5.312,
+   "dur": 0.4
+  },
+  {
+   "palabra": "México",
+   "inicio": 5.712,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.072,
+   "dur": 0.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.392,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.512,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sur",
+   "inicio": 6.612,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.792,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Texas",
+   "inicio": 6.952,
+   "dur": 0.36
+  },
+  {
+   "palabra": "le",
+   "inicio": 7.312,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 7.532,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.772,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Lechuza.",
+   "inicio": 7.932,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 9.03,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.45,
+   "dur": 0.12
+  },
+  {
+   "palabra": "es",
+   "inicio": 9.57,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 9.69,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bruja",
+   "inicio": 9.81,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.19,
+   "dur": 0.1
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.29,
+   "dur": 0.14
+  },
+  {
+   "palabra": "convierte",
+   "inicio": 10.43,
+   "dur": 0.46
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.89,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 11.03,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lechuza",
+   "inicio": 11.15,
+   "dur": 0.44
+  },
+  {
+   "palabra": "gigante,",
+   "inicio": 11.59,
+   "dur": 0.54
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.35,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.73,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cara",
+   "inicio": 12.85,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.09,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 13.23,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vieja.",
+   "inicio": 13.35,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Se",
+   "inicio": 14.358,
+   "dur": 0.2
+  },
+  {
+   "palabra": "para",
+   "inicio": 14.558,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.798,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 14.958,
+   "dur": 0.12
+  },
+  {
+   "palabra": "árboles,",
+   "inicio": 15.078,
+   "dur": 0.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.838,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 15.898,
+   "dur": 0.16
+  },
+  {
+   "palabra": "techos,",
+   "inicio": 16.058,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.878,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.078,
+   "dur": 0.08
+  },
+  {
+   "palabra": "asoma",
+   "inicio": 17.158,
+   "dur": 0.3
+  },
+  {
+   "palabra": "por",
+   "inicio": 17.458,
+   "dur": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 17.618,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ventanas.",
+   "inicio": 17.758,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.814,
+   "dur": 0.14
+  },
+  {
+   "palabra": "para",
+   "inicio": 18.954,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.134,
+   "dur": 0.14
+  },
+  {
+   "palabra": "salgás,",
+   "inicio": 19.274,
+   "dur": 0.56
+  },
+  {
+   "palabra": "imita",
+   "inicio": 20.374,
+   "dur": 0.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.734,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llanto",
+   "inicio": 20.854,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.194,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.334,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bebé.",
+   "inicio": 21.454,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 22.296,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.636,
+   "dur": 0.1
+  },
+  {
+   "palabra": "se",
+   "inicio": 22.736,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 22.876,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.096,
+   "dur": 0.1
+  },
+  {
+   "palabra": "los",
+   "inicio": 23.196,
+   "dur": 0.12
+  },
+  {
+   "palabra": "niños",
+   "inicio": 23.316,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.576,
+   "dur": 0.26
+  },
+  {
+   "palabra": "andan",
+   "inicio": 23.836,
+   "dur": 0.32
+  },
+  {
+   "palabra": "solos",
+   "inicio": 24.156,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.596,
+   "dur": 0.08
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 24.676,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Por",
+   "inicio": 25.48,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eso,",
+   "inicio": 25.64,
+   "dur": 0.22
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.04,
+   "dur": 0.08
+  },
+  {
+   "palabra": "muchas",
+   "inicio": 26.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "casas,",
+   "inicio": 26.32,
+   "dur": 0.52
+  },
+  {
+   "palabra": "las",
+   "inicio": 26.94,
+   "dur": 0.1
+  },
+  {
+   "palabra": "abuelas",
+   "inicio": 27.04,
+   "dur": 0.42
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 27.46,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dejan",
+   "inicio": 27.74,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sal",
+   "inicio": 28.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 28.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.44,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta,",
+   "inicio": 28.54,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.4,
+   "dur": 0.06
+  },
+  {
+   "palabra": "rezan.",
+   "inicio": 29.46,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Así",
+   "inicio": 30.486,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 30.486,
+   "dur": 0.06
+  },
+  {
+   "palabra": "si",
+   "inicio": 30.486,
+   "dur": 0.06
+  },
+  {
+   "palabra": "esta",
+   "inicio": 30.486,
+   "dur": 0.06
+  },
+  {
+   "palabra": "noche",
+   "inicio": 30.486,
+   "dur": 0.06
+  },
+  {
+   "palabra": "escuchás",
+   "inicio": 30.486,
+   "dur": 0.06
+  },
+  {
+   "palabra": "un",
+   "inicio": 30.486,
+   "dur": 0.06
+  },
+  {
+   "palabra": "bebé",
+   "inicio": 30.486,
+   "dur": 0.06
+  },
+  {
+   "palabra": "llorando",
+   "inicio": 30.486,
+   "dur": 0.06
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.486,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.486,
+   "dur": 0.06
+  },
+  {
+   "palabra": "techo...",
+   "inicio": 30.486,
+   "dur": 0.06
+  },
+  {
+   "palabra": "no",
+   "inicio": 30.486,
+   "dur": 1.12
+  },
+  {
+   "palabra": "le",
+   "inicio": 31.606,
+   "dur": 3.22
+  },
+  {
+   "palabra": "abras",
+   "inicio": 34.826,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.986,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ventana.",
+   "inicio": 35.186,
+   "dur": 0.38
+  },
+  {
+   "palabra": "¿En",
+   "inicio": 36.176,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tu",
+   "inicio": 36.316,
+   "dur": 0.12
+  },
+  {
+   "palabra": "casa",
+   "inicio": 36.436,
+   "dur": 0.28
+  },
+  {
+   "palabra": "también",
+   "inicio": 36.716,
+   "dur": 0.36
+  },
+  {
+   "palabra": "dejan",
+   "inicio": 37.076,
+   "dur": 0.36
+  },
+  {
+   "palabra": "sal?",
+   "inicio": 37.436,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 38.352,
+   "dur": 0.42
+  }
+ ]
+}
