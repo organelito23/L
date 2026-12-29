@@ -1,0 +1,288 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "So they do it the old way. They line up the window with the edge of the Earth, and with the Sun, and fire the engine by hand, for about fifteen seconds. They get it right. And behind the Moon, they went farther from Earth than any humans had ever gone.",
+ "lineas": [
+  {
+   "texto": "So they do it the old way.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.416
+  },
+  {
+   "texto": "They line up the window with the edge of the Earth, and with the Sun, and fire the engine by hand, for about fifteen seconds.",
+   "parrafo": 0,
+   "t0": 1.866,
+   "dur": 6.706
+  },
+  {
+   "texto": "They get it right.",
+   "parrafo": 0,
+   "t0": 9.022,
+   "dur": 0.988
+  },
+  {
+   "texto": "And behind the Moon, they went farther from Earth than any humans had ever gone.",
+   "parrafo": 0,
+   "t0": 10.46,
+   "dur": 5.373
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "So",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "they",
+   "inicio": 0.22,
+   "dur": 0.14
+  },
+  {
+   "palabra": "do",
+   "inicio": 0.36,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 0.52,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.64,
+   "dur": 0.14
+  },
+  {
+   "palabra": "old",
+   "inicio": 0.78,
+   "dur": 0.18
+  },
+  {
+   "palabra": "way.",
+   "inicio": 0.96,
+   "dur": 0.24
+  },
+  {
+   "palabra": "They",
+   "inicio": 1.866,
+   "dur": 0.14
+  },
+  {
+   "palabra": "line",
+   "inicio": 2.006,
+   "dur": 0.28
+  },
+  {
+   "palabra": "up",
+   "inicio": 2.286,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.426,
+   "dur": 0.14
+  },
+  {
+   "palabra": "window",
+   "inicio": 2.566,
+   "dur": 0.22
+  },
+  {
+   "palabra": "with",
+   "inicio": 2.786,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.006,
+   "dur": 0.12
+  },
+  {
+   "palabra": "edge",
+   "inicio": 3.126,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.346,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.466,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Earth,",
+   "inicio": 3.566,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.126,
+   "dur": 0.08
+  },
+  {
+   "palabra": "with",
+   "inicio": 4.206,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 4.346,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Sun,",
+   "inicio": 4.486,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.006,
+   "dur": 0.06
+  },
+  {
+   "palabra": "fire",
+   "inicio": 5.066,
+   "dur": 0.34
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.406,
+   "dur": 0.22
+  },
+  {
+   "palabra": "engine",
+   "inicio": 5.626,
+   "dur": 0.26
+  },
+  {
+   "palabra": "by",
+   "inicio": 5.886,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hand,",
+   "inicio": 6.106,
+   "dur": 0.4
+  },
+  {
+   "palabra": "for",
+   "inicio": 6.746,
+   "dur": 0.22
+  },
+  {
+   "palabra": "about",
+   "inicio": 6.966,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fifteen",
+   "inicio": 7.206,
+   "dur": 0.48
+  },
+  {
+   "palabra": "seconds.",
+   "inicio": 7.686,
+   "dur": 0.5
+  },
+  {
+   "palabra": "They",
+   "inicio": 9.022,
+   "dur": 0.14
+  },
+  {
+   "palabra": "get",
+   "inicio": 9.162,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 9.342,
+   "dur": 0.1
+  },
+  {
+   "palabra": "right.",
+   "inicio": 9.442,
+   "dur": 0.24
+  },
+  {
+   "palabra": "And",
+   "inicio": 10.46,
+   "dur": 0.18
+  },
+  {
+   "palabra": "behind",
+   "inicio": 10.64,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.9,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Moon,",
+   "inicio": 11.12,
+   "dur": 0.36
+  },
+  {
+   "palabra": "they",
+   "inicio": 11.8,
+   "dur": 0.12
+  },
+  {
+   "palabra": "went",
+   "inicio": 11.92,
+   "dur": 0.22
+  },
+  {
+   "palabra": "farther",
+   "inicio": 12.14,
+   "dur": 0.48
+  },
+  {
+   "palabra": "from",
+   "inicio": 12.62,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Earth",
+   "inicio": 12.96,
+   "dur": 0.32
+  },
+  {
+   "palabra": "than",
+   "inicio": 13.28,
+   "dur": 0.32
+  },
+  {
+   "palabra": "any",
+   "inicio": 13.6,
+   "dur": 0.48
+  },
+  {
+   "palabra": "humans",
+   "inicio": 14.08,
+   "dur": 0.48
+  },
+  {
+   "palabra": "had",
+   "inicio": 14.56,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ever",
+   "inicio": 14.78,
+   "dur": 0.38
+  },
+  {
+   "palabra": "gone.",
+   "inicio": 15.16,
+   "dur": 0.42
+  }
+ ]
+}
