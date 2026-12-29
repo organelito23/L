@@ -1,0 +1,266 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "And next to you, me. A tardigrade. Half a millimeter long. Let's see who does better. First, Anna. She's twenty-two, and she runs a ski lift at Alpine Meadows, in California. For four days, a blizzard has been dumping snow on the mountain.",
+ "lineas": [
+  {
+   "texto": "And next to you, me.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.786
+  },
+  {
+   "texto": "A tardigrade.",
+   "parrafo": 0,
+   "t0": 2.236,
+   "dur": 1.194
+  },
+  {
+   "texto": "Half a millimeter long.",
+   "parrafo": 0,
+   "t0": 3.88,
+   "dur": 1.828
+  },
+  {
+   "texto": "Let's see who does better.",
+   "parrafo": 0,
+   "t0": 6.157,
+   "dur": 1.381
+  },
+  {
+   "texto": "First, Anna.",
+   "parrafo": 1,
+   "t0": 7.988,
+   "dur": 0.996
+  },
+  {
+   "texto": "She's twenty-two, and she runs a ski lift at Alpine Meadows, in California.",
+   "parrafo": 1,
+   "t0": 9.434,
+   "dur": 5.07
+  },
+  {
+   "texto": "For four days, a blizzard has been dumping snow on the mountain.",
+   "parrafo": 1,
+   "t0": 14.954,
+   "dur": 3.591
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "And",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "next",
+   "inicio": 0.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 0.42,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me.",
+   "inicio": 1.12,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.236,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tardigrade.",
+   "inicio": 2.396,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Half",
+   "inicio": 3.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.22,
+   "dur": 0.22
+  },
+  {
+   "palabra": "millimeter",
+   "inicio": 4.44,
+   "dur": 0.38
+  },
+  {
+   "palabra": "long.",
+   "inicio": 4.82,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Let's",
+   "inicio": 6.157,
+   "dur": 0.32
+  },
+  {
+   "palabra": "see",
+   "inicio": 6.477,
+   "dur": 0.16
+  },
+  {
+   "palabra": "who",
+   "inicio": 6.637,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 6.757,
+   "dur": 0.22
+  },
+  {
+   "palabra": "better.",
+   "inicio": 6.977,
+   "dur": 0.28
+  },
+  {
+   "palabra": "First,",
+   "inicio": 7.988,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Anna.",
+   "inicio": 8.508,
+   "dur": 0.2
+  },
+  {
+   "palabra": "She's",
+   "inicio": 9.434,
+   "dur": 0.32
+  },
+  {
+   "palabra": "twenty-two,",
+   "inicio": 9.8,
+   "dur": 0.414
+  },
+  {
+   "palabra": "and",
+   "inicio": 10.674,
+   "dur": 0.06
+  },
+  {
+   "palabra": "she",
+   "inicio": 10.694,
+   "dur": 0.18
+  },
+  {
+   "palabra": "runs",
+   "inicio": 10.874,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.094,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ski",
+   "inicio": 11.254,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lift",
+   "inicio": 11.514,
+   "dur": 0.4
+  },
+  {
+   "palabra": "at",
+   "inicio": 11.914,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Alpine",
+   "inicio": 12.154,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Meadows,",
+   "inicio": 12.694,
+   "dur": 0.48
+  },
+  {
+   "palabra": "in",
+   "inicio": 13.414,
+   "dur": 0.14
+  },
+  {
+   "palabra": "California.",
+   "inicio": 13.554,
+   "dur": 0.34
+  },
+  {
+   "palabra": "For",
+   "inicio": 14.954,
+   "dur": 0.16
+  },
+  {
+   "palabra": "four",
+   "inicio": 15.114,
+   "dur": 0.36
+  },
+  {
+   "palabra": "days,",
+   "inicio": 15.474,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.074,
+   "dur": 0.08
+  },
+  {
+   "palabra": "blizzard",
+   "inicio": 16.154,
+   "dur": 0.4
+  },
+  {
+   "palabra": "has",
+   "inicio": 16.554,
+   "dur": 0.22
+  },
+  {
+   "palabra": "been",
+   "inicio": 16.774,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dumping",
+   "inicio": 16.934,
+   "dur": 0.3
+  },
+  {
+   "palabra": "snow",
+   "inicio": 17.234,
+   "dur": 0.34
+  },
+  {
+   "palabra": "on",
+   "inicio": 17.574,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 17.814,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mountain.",
+   "inicio": 17.894,
+   "dur": 0.32
+  }
+ ]
+}
