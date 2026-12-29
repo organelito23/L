@@ -1,0 +1,317 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Hi. I'm Grit. On this channel, we put you into impossible situations, and see if you'd make it out. Today's question: what would happen if your body froze stiff? Jean Hilliard really went through it. So we know what it does to a human body. We'll go step by step. The cold.",
+ "lineas": [
+  {
+   "texto": "Hi.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.694
+  },
+  {
+   "texto": "I'm Grit.",
+   "parrafo": 0,
+   "t0": 1.144,
+   "dur": 0.777
+  },
+  {
+   "texto": "On this channel, we put you into impossible situations, and see if you'd make it out.",
+   "parrafo": 0,
+   "t0": 2.371,
+   "dur": 4.904
+  },
+  {
+   "texto": "Today's question: what would happen if your body froze stiff?",
+   "parrafo": 0,
+   "t0": 7.725,
+   "dur": 3.309
+  },
+  {
+   "texto": "Jean Hilliard really went through it.",
+   "parrafo": 0,
+   "t0": 11.535,
+   "dur": 2.05
+  },
+  {
+   "texto": "So we know what it does to a human body.",
+   "parrafo": 0,
+   "t0": 14.035,
+   "dur": 2.357
+  },
+  {
+   "texto": "We'll go step by step.",
+   "parrafo": 0,
+   "t0": 16.842,
+   "dur": 1.422
+  },
+  {
+   "texto": "The cold.",
+   "parrafo": 0,
+   "t0": 18.714,
+   "dur": 0.693
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hi.",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 1.144,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Grit.",
+   "inicio": 1.424,
+   "dur": 0.34
+  },
+  {
+   "palabra": "On",
+   "inicio": 2.371,
+   "dur": 0.22
+  },
+  {
+   "palabra": "this",
+   "inicio": 2.591,
+   "dur": 0.26
+  },
+  {
+   "palabra": "channel,",
+   "inicio": 2.851,
+   "dur": 0.4
+  },
+  {
+   "palabra": "we",
+   "inicio": 3.411,
+   "dur": 0.08
+  },
+  {
+   "palabra": "put",
+   "inicio": 3.491,
+   "dur": 0.22
+  },
+  {
+   "palabra": "you",
+   "inicio": 3.711,
+   "dur": 0.14
+  },
+  {
+   "palabra": "into",
+   "inicio": 3.851,
+   "dur": 0.2
+  },
+  {
+   "palabra": "impossible",
+   "inicio": 4.051,
+   "dur": 0.6
+  },
+  {
+   "palabra": "situations,",
+   "inicio": 4.651,
+   "dur": 0.76
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.731,
+   "dur": 0.14
+  },
+  {
+   "palabra": "see",
+   "inicio": 5.871,
+   "dur": 0.3
+  },
+  {
+   "palabra": "if",
+   "inicio": 6.171,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you'd",
+   "inicio": 6.351,
+   "dur": 0.18
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.531,
+   "dur": 0.18
+  },
+  {
+   "palabra": "it",
+   "inicio": 6.711,
+   "dur": 0.1
+  },
+  {
+   "palabra": "out.",
+   "inicio": 6.811,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Today's",
+   "inicio": 7.725,
+   "dur": 0.44
+  },
+  {
+   "palabra": "question:",
+   "inicio": 8.165,
+   "dur": 0.32
+  },
+  {
+   "palabra": "what",
+   "inicio": 8.885,
+   "dur": 0.2
+  },
+  {
+   "palabra": "would",
+   "inicio": 9.085,
+   "dur": 0.16
+  },
+  {
+   "palabra": "happen",
+   "inicio": 9.245,
+   "dur": 0.26
+  },
+  {
+   "palabra": "if",
+   "inicio": 9.505,
+   "dur": 0.2
+  },
+  {
+   "palabra": "your",
+   "inicio": 9.705,
+   "dur": 0.12
+  },
+  {
+   "palabra": "body",
+   "inicio": 9.825,
+   "dur": 0.28
+  },
+  {
+   "palabra": "froze",
+   "inicio": 10.105,
+   "dur": 0.32
+  },
+  {
+   "palabra": "stiff?",
+   "inicio": 10.425,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Jean",
+   "inicio": 11.535,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Hilliard",
+   "inicio": 11.835,
+   "dur": 0.54
+  },
+  {
+   "palabra": "really",
+   "inicio": 12.375,
+   "dur": 0.32
+  },
+  {
+   "palabra": "went",
+   "inicio": 12.695,
+   "dur": 0.26
+  },
+  {
+   "palabra": "through",
+   "inicio": 12.955,
+   "dur": 0.22
+  },
+  {
+   "palabra": "it.",
+   "inicio": 13.175,
+   "dur": 0.24
+  },
+  {
+   "palabra": "So",
+   "inicio": 14.035,
+   "dur": 0.22
+  },
+  {
+   "palabra": "we",
+   "inicio": 14.255,
+   "dur": 0.14
+  },
+  {
+   "palabra": "know",
+   "inicio": 14.395,
+   "dur": 0.2
+  },
+  {
+   "palabra": "what",
+   "inicio": 14.595,
+   "dur": 0.16
+  },
+  {
+   "palabra": "it",
+   "inicio": 14.755,
+   "dur": 0.12
+  },
+  {
+   "palabra": "does",
+   "inicio": 14.875,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 15.115,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.295,
+   "dur": 0.12
+  },
+  {
+   "palabra": "human",
+   "inicio": 15.415,
+   "dur": 0.22
+  },
+  {
+   "palabra": "body.",
+   "inicio": 15.635,
+   "dur": 0.42
+  },
+  {
+   "palabra": "We'll",
+   "inicio": 16.842,
+   "dur": 0.26
+  },
+  {
+   "palabra": "go",
+   "inicio": 17.102,
+   "dur": 0.16
+  },
+  {
+   "palabra": "step",
+   "inicio": 17.262,
+   "dur": 0.32
+  },
+  {
+   "palabra": "by",
+   "inicio": 17.582,
+   "dur": 0.26
+  },
+  {
+   "palabra": "step.",
+   "inicio": 17.842,
+   "dur": 0.26
+  },
+  {
+   "palabra": "The",
+   "inicio": 18.714,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cold.",
+   "inicio": 18.854,
+   "dur": 0.28
+  }
+ ]
+}
