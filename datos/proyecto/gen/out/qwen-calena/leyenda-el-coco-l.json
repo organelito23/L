@@ -1,0 +1,797 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Duérmete niño, que viene el Coco... ¿alguna vez te cantaron eso? Esa canción tiene más de cuatrocientos años, y el Coco no se lo inventó tu mamá. Nació en el norte de Portugal y en Galicia, en España. Y con los barcos llegó a toda Latinoamérica. En México le dicen el Cucuy. En otros países, el Cuco. Y en Brasil, la Cuca. Nadie sabe cómo es. Dicen que no tiene forma: puede ser cualquier sombra oscura del cuarto. Se esconde en el clóset o debajo de la cama, y espera a los niños que no se quieren dormir. Lo que da miedo no es cómo se ve... es lo que hace. Se los lleva a un lugar de donde no se vuelve. Por eso las mamás lo cantan bajito, para que uno se duerma rápido. Pero fijate bien en la letra: esa canción no es para asustarte a vos. Es para avisarle a él... que todavía estás despierto.",
+ "palabras": [
+  {
+   "palabra": "Duérmete",
+   "inicio": 0.0,
+   "dur": 0.48
+  },
+  {
+   "palabra": "niño,",
+   "inicio": 0.48,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.02,
+   "dur": 0.1
+  },
+  {
+   "palabra": "viene",
+   "inicio": 1.12,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.36,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Coco...",
+   "inicio": 1.52,
+   "dur": 0.46
+  },
+  {
+   "palabra": "¿alguna",
+   "inicio": 2.714,
+   "dur": 0.34
+  },
+  {
+   "palabra": "vez",
+   "inicio": 3.054,
+   "dur": 0.16
+  },
+  {
+   "palabra": "te",
+   "inicio": 3.214,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cantaron",
+   "inicio": 3.374,
+   "dur": 0.4
+  },
+  {
+   "palabra": "eso?",
+   "inicio": 3.774,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Esa",
+   "inicio": 4.754,
+   "dur": 0.26
+  },
+  {
+   "palabra": "canción",
+   "inicio": 5.014,
+   "dur": 0.3
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 5.313,
+   "dur": 0.3
+  },
+  {
+   "palabra": "más",
+   "inicio": 5.614,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.813,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cuatrocientos",
+   "inicio": 5.974,
+   "dur": 0.72
+  },
+  {
+   "palabra": "años,",
+   "inicio": 6.694,
+   "dur": 0.22
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.374,
+   "dur": 0.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.854,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Coco",
+   "inicio": 7.994,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.253,
+   "dur": 0.34
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.593,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lo",
+   "inicio": 8.753,
+   "dur": 0.1
+  },
+  {
+   "palabra": "inventó",
+   "inicio": 8.854,
+   "dur": 0.44
+  },
+  {
+   "palabra": "tu",
+   "inicio": 9.294,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mamá.",
+   "inicio": 9.414,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Nació",
+   "inicio": 10.314,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.674,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.854,
+   "dur": 0.12
+  },
+  {
+   "palabra": "norte",
+   "inicio": 10.974,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.254,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Portugal",
+   "inicio": 11.414,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.854,
+   "dur": 0.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.174,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Galicia,",
+   "inicio": 12.274,
+   "dur": 0.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.274,
+   "dur": 0.08
+  },
+  {
+   "palabra": "España.",
+   "inicio": 13.354,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.341,
+   "dur": 0.14
+  },
+  {
+   "palabra": "con",
+   "inicio": 14.481,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 14.641,
+   "dur": 0.14
+  },
+  {
+   "palabra": "barcos",
+   "inicio": 14.781,
+   "dur": 0.38
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 15.161,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.421,
+   "dur": 0.2
+  },
+  {
+   "palabra": "toda",
+   "inicio": 15.621,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Latinoamérica.",
+   "inicio": 15.901,
+   "dur": 0.88
+  },
+  {
+   "palabra": "En",
+   "inicio": 17.422,
+   "dur": 0.18
+  },
+  {
+   "palabra": "México",
+   "inicio": 17.602,
+   "dur": 0.4
+  },
+  {
+   "palabra": "le",
+   "inicio": 18.002,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 18.282,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.522,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cucuy.",
+   "inicio": 18.702,
+   "dur": 0.38
+  },
+  {
+   "palabra": "En",
+   "inicio": 19.7,
+   "dur": 0.16
+  },
+  {
+   "palabra": "otros",
+   "inicio": 19.86,
+   "dur": 0.22
+  },
+  {
+   "palabra": "países,",
+   "inicio": 20.08,
+   "dur": 0.54
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.88,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Cuco.",
+   "inicio": 20.96,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Y",
+   "inicio": 21.946,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.106,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Brasil,",
+   "inicio": 22.206,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.006,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Cuca.",
+   "inicio": 23.086,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Nadie",
+   "inicio": 24.085,
+   "dur": 0.36
+  },
+  {
+   "palabra": "sabe",
+   "inicio": 24.445,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 24.645,
+   "dur": 0.28
+  },
+  {
+   "palabra": "es.",
+   "inicio": 24.925,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 25.802,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.202,
+   "dur": 0.1
+  },
+  {
+   "palabra": "no",
+   "inicio": 26.302,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 26.422,
+   "dur": 0.18
+  },
+  {
+   "palabra": "forma:",
+   "inicio": 26.602,
+   "dur": 0.4
+  },
+  {
+   "palabra": "puede",
+   "inicio": 27.282,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ser",
+   "inicio": 27.442,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cualquier",
+   "inicio": 27.682,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sombra",
+   "inicio": 27.922,
+   "dur": 0.54
+  },
+  {
+   "palabra": "oscura",
+   "inicio": 28.462,
+   "dur": 0.34
+  },
+  {
+   "palabra": "del",
+   "inicio": 28.802,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 28.942,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Se",
+   "inicio": 29.81,
+   "dur": 0.52
+  },
+  {
+   "palabra": "esconde",
+   "inicio": 30.33,
+   "dur": 0.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.77,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.89,
+   "dur": 0.12
+  },
+  {
+   "palabra": "clóset",
+   "inicio": 31.01,
+   "dur": 0.5
+  },
+  {
+   "palabra": "o",
+   "inicio": 31.51,
+   "dur": 0.24
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 31.75,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 32.11,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.23,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cama,",
+   "inicio": 32.35,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.05,
+   "dur": 0.24
+  },
+  {
+   "palabra": "espera",
+   "inicio": 33.29,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 33.57,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 33.69,
+   "dur": 0.1
+  },
+  {
+   "palabra": "niños",
+   "inicio": 33.79,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 34.09,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 34.31,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 34.51,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quieren",
+   "inicio": 34.65,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dormir.",
+   "inicio": 34.87,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 35.829,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 35.989,
+   "dur": 0.16
+  },
+  {
+   "palabra": "da",
+   "inicio": 36.149,
+   "dur": 0.14
+  },
+  {
+   "palabra": "miedo",
+   "inicio": 36.289,
+   "dur": 0.3
+  },
+  {
+   "palabra": "no",
+   "inicio": 36.589,
+   "dur": 0.28
+  },
+  {
+   "palabra": "es",
+   "inicio": 36.869,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 37.029,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 37.269,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ve...",
+   "inicio": 37.469,
+   "dur": 0.62
+  },
+  {
+   "palabra": "es",
+   "inicio": 38.089,
+   "dur": 0.44
+  },
+  {
+   "palabra": "lo",
+   "inicio": 38.529,
+   "dur": 0.14
+  },
+  {
+   "palabra": "que",
+   "inicio": 38.669,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hace.",
+   "inicio": 38.789,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Se",
+   "inicio": 39.642,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 39.822,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 39.982,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 40.222,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 40.382,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lugar",
+   "inicio": 40.462,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 40.722,
+   "dur": 0.2
+  },
+  {
+   "palabra": "donde",
+   "inicio": 40.922,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 41.122,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 41.402,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vuelve.",
+   "inicio": 41.562,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Por",
+   "inicio": 42.417,
+   "dur": 0.06
+  },
+  {
+   "palabra": "eso",
+   "inicio": 42.417,
+   "dur": 0.06
+  },
+  {
+   "palabra": "las",
+   "inicio": 42.417,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mamás",
+   "inicio": 42.417,
+   "dur": 0.06
+  },
+  {
+   "palabra": "lo",
+   "inicio": 42.417,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cantan",
+   "inicio": 42.417,
+   "dur": 0.06
+  },
+  {
+   "palabra": "bajito,",
+   "inicio": 42.417,
+   "dur": 0.06
+  },
+  {
+   "palabra": "para",
+   "inicio": 42.417,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 42.597,
+   "dur": 2.34
+  },
+  {
+   "palabra": "uno",
+   "inicio": 44.937,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 45.117,
+   "dur": 0.18
+  },
+  {
+   "palabra": "duerma",
+   "inicio": 45.297,
+   "dur": 0.32
+  },
+  {
+   "palabra": "rápido.",
+   "inicio": 45.617,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 46.568,
+   "dur": 0.242
+  },
+  {
+   "palabra": "fijate",
+   "inicio": 46.837,
+   "dur": 0.242
+  },
+  {
+   "palabra": "bien",
+   "inicio": 47.106,
+   "dur": 0.242
+  },
+  {
+   "palabra": "en",
+   "inicio": 47.376,
+   "dur": 0.242
+  },
+  {
+   "palabra": "la",
+   "inicio": 47.645,
+   "dur": 0.242
+  },
+  {
+   "palabra": "letra:",
+   "inicio": 47.914,
+   "dur": 0.242
+  },
+  {
+   "palabra": "esa",
+   "inicio": 48.183,
+   "dur": 0.242
+  },
+  {
+   "palabra": "canción",
+   "inicio": 48.452,
+   "dur": 0.242
+  },
+  {
+   "palabra": "no",
+   "inicio": 48.721,
+   "dur": 0.242
+  },
+  {
+   "palabra": "es",
+   "inicio": 48.99,
+   "dur": 0.242
+  },
+  {
+   "palabra": "para",
+   "inicio": 49.259,
+   "dur": 0.242
+  },
+  {
+   "palabra": "asustarte",
+   "inicio": 49.528,
+   "dur": 0.242
+  },
+  {
+   "palabra": "a",
+   "inicio": 49.797,
+   "dur": 0.242
+  },
+  {
+   "palabra": "vos.",
+   "inicio": 50.066,
+   "dur": 0.242
+  },
+  {
+   "palabra": "Es",
+   "inicio": 51.061,
+   "dur": 0.302
+  },
+  {
+   "palabra": "para",
+   "inicio": 51.396,
+   "dur": 0.302
+  },
+  {
+   "palabra": "avisarle",
+   "inicio": 51.731,
+   "dur": 0.302
+  },
+  {
+   "palabra": "a",
+   "inicio": 52.067,
+   "dur": 0.302
+  },
+  {
+   "palabra": "él...",
+   "inicio": 52.402,
+   "dur": 0.302
+  },
+  {
+   "palabra": "que",
+   "inicio": 52.738,
+   "dur": 0.302
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 53.073,
+   "dur": 0.302
+  },
+  {
+   "palabra": "estás",
+   "inicio": 53.409,
+   "dur": 0.302
+  },
+  {
+   "palabra": "despierto.",
+   "inicio": 53.744,
+   "dur": 0.302
+  }
+ ]
+}
