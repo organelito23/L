@@ -1,0 +1,253 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Divers start carrying air tanks into the cave. On one of those trips, a former Thai Navy SEAL named Saman Kunan runs out of air on his way back, and dies. He was a volunteer. Today there's a statue of him near the cave.",
+ "lineas": [
+  {
+   "texto": "Divers start carrying air tanks into the cave.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.571
+  },
+  {
+   "texto": "On one of those trips, a former Thai Navy SEAL named Saman Kunan runs out of air on his way back, and dies.",
+   "parrafo": 0,
+   "t0": 3.021,
+   "dur": 6.441
+  },
+  {
+   "texto": "He was a volunteer.",
+   "parrafo": 0,
+   "t0": 9.912,
+   "dur": 1.083
+  },
+  {
+   "texto": "Today there's a statue of him near the cave.",
+   "parrafo": 0,
+   "t0": 11.445,
+   "dur": 2.451
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Divers",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "start",
+   "inicio": 0.38,
+   "dur": 0.26
+  },
+  {
+   "palabra": "carrying",
+   "inicio": 0.64,
+   "dur": 0.36
+  },
+  {
+   "palabra": "air",
+   "inicio": 1.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "tanks",
+   "inicio": 1.28,
+   "dur": 0.26
+  },
+  {
+   "palabra": "into",
+   "inicio": 1.54,
+   "dur": 0.36
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.9,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cave.",
+   "inicio": 2.06,
+   "dur": 0.24
+  },
+  {
+   "palabra": "On",
+   "inicio": 3.021,
+   "dur": 0.16
+  },
+  {
+   "palabra": "one",
+   "inicio": 3.181,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.401,
+   "dur": 0.1
+  },
+  {
+   "palabra": "those",
+   "inicio": 3.501,
+   "dur": 0.22
+  },
+  {
+   "palabra": "trips,",
+   "inicio": 3.721,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.401,
+   "dur": 0.1
+  },
+  {
+   "palabra": "former",
+   "inicio": 4.501,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Thai",
+   "inicio": 4.741,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Navy",
+   "inicio": 5.081,
+   "dur": 0.28
+  },
+  {
+   "palabra": "SEAL",
+   "inicio": 5.361,
+   "dur": 0.38
+  },
+  {
+   "palabra": "named",
+   "inicio": 5.741,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Saman",
+   "inicio": 5.961,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Kunan",
+   "inicio": 6.441,
+   "dur": 0.4
+  },
+  {
+   "palabra": "runs",
+   "inicio": 6.841,
+   "dur": 0.24
+  },
+  {
+   "palabra": "out",
+   "inicio": 7.081,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 7.301,
+   "dur": 0.12
+  },
+  {
+   "palabra": "air",
+   "inicio": 7.421,
+   "dur": 0.18
+  },
+  {
+   "palabra": "on",
+   "inicio": 7.601,
+   "dur": 0.18
+  },
+  {
+   "palabra": "his",
+   "inicio": 7.781,
+   "dur": 0.12
+  },
+  {
+   "palabra": "way",
+   "inicio": 7.901,
+   "dur": 0.18
+  },
+  {
+   "palabra": "back,",
+   "inicio": 8.081,
+   "dur": 0.26
+  },
+  {
+   "palabra": "and",
+   "inicio": 8.701,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dies.",
+   "inicio": 8.801,
+   "dur": 0.28
+  },
+  {
+   "palabra": "He",
+   "inicio": 9.912,
+   "dur": 0.14
+  },
+  {
+   "palabra": "was",
+   "inicio": 10.052,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.212,
+   "dur": 0.08
+  },
+  {
+   "palabra": "volunteer.",
+   "inicio": 10.292,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Today",
+   "inicio": 11.445,
+   "dur": 0.24
+  },
+  {
+   "palabra": "there's",
+   "inicio": 11.685,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.025,
+   "dur": 0.08
+  },
+  {
+   "palabra": "statue",
+   "inicio": 12.105,
+   "dur": 0.38
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.485,
+   "dur": 0.26
+  },
+  {
+   "palabra": "him",
+   "inicio": 12.745,
+   "dur": 0.16
+  },
+  {
+   "palabra": "near",
+   "inicio": 12.905,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 13.165,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cave.",
+   "inicio": 13.325,
+   "dur": 0.24
+  }
+ ]
+}
