@@ -1,0 +1,335 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "A navy warship called the Hawke is sailing close by. The two ships get too close. The water between two big ships can pull them toward each other. And the Hawke turns straight into the side of the Olympic. Its front was built to ram other ships. It tears a huge hole near the back of the Olympic.",
+ "lineas": [
+  {
+   "texto": "A navy warship called the Hawke is sailing close by.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 3.331
+  },
+  {
+   "texto": "The two ships get too close.",
+   "parrafo": 0,
+   "t0": 3.781,
+   "dur": 2.027
+  },
+  {
+   "texto": "The water between two big ships can pull them toward each other.",
+   "parrafo": 0,
+   "t0": 6.258,
+   "dur": 3.399
+  },
+  {
+   "texto": "And the Hawke turns straight into the side of the Olympic.",
+   "parrafo": 0,
+   "t0": 10.106,
+   "dur": 2.996
+  },
+  {
+   "texto": "Its front was built to ram other ships.",
+   "parrafo": 0,
+   "t0": 13.553,
+   "dur": 2.583
+  },
+  {
+   "texto": "It tears a huge hole near the back of the Olympic.",
+   "parrafo": 0,
+   "t0": 16.585,
+   "dur": 2.683
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "navy",
+   "inicio": 0.14,
+   "dur": 0.32
+  },
+  {
+   "palabra": "warship",
+   "inicio": 0.46,
+   "dur": 0.6
+  },
+  {
+   "palabra": "called",
+   "inicio": 1.06,
+   "dur": 0.26
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.32,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Hawke",
+   "inicio": 1.54,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 1.86,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sailing",
+   "inicio": 2.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "close",
+   "inicio": 2.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "by.",
+   "inicio": 2.68,
+   "dur": 0.38
+  },
+  {
+   "palabra": "The",
+   "inicio": 3.781,
+   "dur": 0.14
+  },
+  {
+   "palabra": "two",
+   "inicio": 3.921,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ships",
+   "inicio": 4.161,
+   "dur": 0.32
+  },
+  {
+   "palabra": "get",
+   "inicio": 4.481,
+   "dur": 0.32
+  },
+  {
+   "palabra": "too",
+   "inicio": 4.801,
+   "dur": 0.26
+  },
+  {
+   "palabra": "close.",
+   "inicio": 5.061,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 6.258,
+   "dur": 0.14
+  },
+  {
+   "palabra": "water",
+   "inicio": 6.398,
+   "dur": 0.32
+  },
+  {
+   "palabra": "between",
+   "inicio": 6.718,
+   "dur": 0.38
+  },
+  {
+   "palabra": "two",
+   "inicio": 7.098,
+   "dur": 0.36
+  },
+  {
+   "palabra": "big",
+   "inicio": 7.458,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ships",
+   "inicio": 7.638,
+   "dur": 0.34
+  },
+  {
+   "palabra": "can",
+   "inicio": 7.978,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pull",
+   "inicio": 8.218,
+   "dur": 0.3
+  },
+  {
+   "palabra": "them",
+   "inicio": 8.518,
+   "dur": 0.18
+  },
+  {
+   "palabra": "toward",
+   "inicio": 8.698,
+   "dur": 0.26
+  },
+  {
+   "palabra": "each",
+   "inicio": 8.958,
+   "dur": 0.26
+  },
+  {
+   "palabra": "other.",
+   "inicio": 9.218,
+   "dur": 0.2
+  },
+  {
+   "palabra": "And",
+   "inicio": 10.106,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.286,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Hawke",
+   "inicio": 10.406,
+   "dur": 0.38
+  },
+  {
+   "palabra": "turns",
+   "inicio": 10.786,
+   "dur": 0.26
+  },
+  {
+   "palabra": "straight",
+   "inicio": 11.046,
+   "dur": 0.4
+  },
+  {
+   "palabra": "into",
+   "inicio": 11.446,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 11.726,
+   "dur": 0.18
+  },
+  {
+   "palabra": "side",
+   "inicio": 11.906,
+   "dur": 0.28
+  },
+  {
+   "palabra": "of",
+   "inicio": 12.186,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.326,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Olympic.",
+   "inicio": 12.446,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Its",
+   "inicio": 13.553,
+   "dur": 0.18
+  },
+  {
+   "palabra": "front",
+   "inicio": 13.733,
+   "dur": 0.3
+  },
+  {
+   "palabra": "was",
+   "inicio": 14.033,
+   "dur": 0.22
+  },
+  {
+   "palabra": "built",
+   "inicio": 14.253,
+   "dur": 0.22
+  },
+  {
+   "palabra": "to",
+   "inicio": 14.473,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ram",
+   "inicio": 14.733,
+   "dur": 0.26
+  },
+  {
+   "palabra": "other",
+   "inicio": 14.993,
+   "dur": 0.38
+  },
+  {
+   "palabra": "ships.",
+   "inicio": 15.373,
+   "dur": 0.36
+  },
+  {
+   "palabra": "It",
+   "inicio": 16.585,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tears",
+   "inicio": 16.725,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.085,
+   "dur": 0.22
+  },
+  {
+   "palabra": "huge",
+   "inicio": 17.305,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hole",
+   "inicio": 17.565,
+   "dur": 0.34
+  },
+  {
+   "palabra": "near",
+   "inicio": 17.905,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.105,
+   "dur": 0.16
+  },
+  {
+   "palabra": "back",
+   "inicio": 18.265,
+   "dur": 0.2
+  },
+  {
+   "palabra": "of",
+   "inicio": 18.465,
+   "dur": 0.12
+  },
+  {
+   "palabra": "the",
+   "inicio": 18.585,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Olympic.",
+   "inicio": 18.685,
+   "dur": 0.26
+  }
+ ]
+}
