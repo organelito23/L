@@ -1,0 +1,72 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Y la gente decía que no les quedaba ni una gota de sangre.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.12,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gente",
+   "inicio": 0.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "decía",
+   "inicio": 0.48,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.92,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.1,
+   "dur": 0.12
+  },
+  {
+   "palabra": "les",
+   "inicio": 1.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "quedaba",
+   "inicio": 1.38,
+   "dur": 0.38
+  },
+  {
+   "palabra": "ni",
+   "inicio": 1.76,
+   "dur": 0.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 1.92,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gota",
+   "inicio": 2.08,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.46,
+   "dur": 0.06
+  },
+  {
+   "palabra": "sangre.",
+   "inicio": 2.52,
+   "dur": 0.22
+  }
+ ]
+}
