@@ -1,0 +1,300 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, four yellows and a red. For me, four greens and a yellow. And Ada Blackjack? She was the only person from the expedition who made it home. She used her pay to take her son to a hospital in Seattle for treatment. And she lived to be eighty five.",
+ "lineas": [
+  {
+   "texto": "For you, four yellows and a red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.823
+  },
+  {
+   "texto": "For me, four greens and a yellow.",
+   "parrafo": 0,
+   "t0": 3.273,
+   "dur": 2.406
+  },
+  {
+   "texto": "And Ada Blackjack?",
+   "parrafo": 0,
+   "t0": 6.129,
+   "dur": 1.258
+  },
+  {
+   "texto": "She was the only person from the expedition who made it home.",
+   "parrafo": 0,
+   "t0": 7.887,
+   "dur": 3.412
+  },
+  {
+   "texto": "She used her pay to take her son to a hospital in Seattle for treatment.",
+   "parrafo": 0,
+   "t0": 11.749,
+   "dur": 3.873
+  },
+  {
+   "texto": "And she lived to be eighty five.",
+   "parrafo": 0,
+   "t0": 16.073,
+   "dur": 2.004
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.34
+  },
+  {
+   "palabra": "four",
+   "inicio": 1.1,
+   "dur": 0.42
+  },
+  {
+   "palabra": "yellows",
+   "inicio": 1.52,
+   "dur": 0.62
+  },
+  {
+   "palabra": "and",
+   "inicio": 2.14,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.26,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 2.36,
+   "dur": 0.24
+  },
+  {
+   "palabra": "For",
+   "inicio": 3.273,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me,",
+   "inicio": 3.453,
+   "dur": 0.22
+  },
+  {
+   "palabra": "four",
+   "inicio": 4.073,
+   "dur": 0.32
+  },
+  {
+   "palabra": "greens",
+   "inicio": 4.393,
+   "dur": 0.4
+  },
+  {
+   "palabra": "and",
+   "inicio": 4.793,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.013,
+   "dur": 0.12
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 5.133,
+   "dur": 0.28
+  },
+  {
+   "palabra": "And",
+   "inicio": 6.129,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Ada",
+   "inicio": 6.309,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Blackjack?",
+   "inicio": 6.549,
+   "dur": 0.6
+  },
+  {
+   "palabra": "She",
+   "inicio": 7.887,
+   "dur": 0.24
+  },
+  {
+   "palabra": "was",
+   "inicio": 8.127,
+   "dur": 0.18
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.307,
+   "dur": 0.18
+  },
+  {
+   "palabra": "only",
+   "inicio": 8.487,
+   "dur": 0.4
+  },
+  {
+   "palabra": "person",
+   "inicio": 8.887,
+   "dur": 0.4
+  },
+  {
+   "palabra": "from",
+   "inicio": 9.287,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 9.527,
+   "dur": 0.12
+  },
+  {
+   "palabra": "expedition",
+   "inicio": 9.647,
+   "dur": 0.5
+  },
+  {
+   "palabra": "who",
+   "inicio": 10.147,
+   "dur": 0.32
+  },
+  {
+   "palabra": "made",
+   "inicio": 10.467,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 10.667,
+   "dur": 0.12
+  },
+  {
+   "palabra": "home.",
+   "inicio": 10.787,
+   "dur": 0.26
+  },
+  {
+   "palabra": "She",
+   "inicio": 11.749,
+   "dur": 0.22
+  },
+  {
+   "palabra": "used",
+   "inicio": 11.969,
+   "dur": 0.34
+  },
+  {
+   "palabra": "her",
+   "inicio": 12.309,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pay",
+   "inicio": 12.489,
+   "dur": 0.24
+  },
+  {
+   "palabra": "to",
+   "inicio": 12.729,
+   "dur": 0.16
+  },
+  {
+   "palabra": "take",
+   "inicio": 12.889,
+   "dur": 0.2
+  },
+  {
+   "palabra": "her",
+   "inicio": 13.089,
+   "dur": 0.1
+  },
+  {
+   "palabra": "son",
+   "inicio": 13.189,
+   "dur": 0.3
+  },
+  {
+   "palabra": "to",
+   "inicio": 13.489,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.669,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hospital",
+   "inicio": 13.769,
+   "dur": 0.38
+  },
+  {
+   "palabra": "in",
+   "inicio": 14.149,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Seattle",
+   "inicio": 14.449,
+   "dur": 0.34
+  },
+  {
+   "palabra": "for",
+   "inicio": 14.789,
+   "dur": 0.24
+  },
+  {
+   "palabra": "treatment.",
+   "inicio": 15.029,
+   "dur": 0.22
+  },
+  {
+   "palabra": "And",
+   "inicio": 16.073,
+   "dur": 0.18
+  },
+  {
+   "palabra": "she",
+   "inicio": 16.253,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lived",
+   "inicio": 16.413,
+   "dur": 0.26
+  },
+  {
+   "palabra": "to",
+   "inicio": 16.673,
+   "dur": 0.26
+  },
+  {
+   "palabra": "be",
+   "inicio": 16.933,
+   "dur": 0.14
+  },
+  {
+   "palabra": "eighty",
+   "inicio": 17.073,
+   "dur": 0.26
+  },
+  {
+   "palabra": "five.",
+   "inicio": 17.333,
+   "dur": 0.34
+  }
+ ]
+}
