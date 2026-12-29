@@ -1,0 +1,582 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si vas solo por un camino de noche, y escuchás espuelas detrás de vos... no te des la vuelta. En México le dicen el Charro Negro. Viste un traje negro con botones de oro, un sombrero enorme, y monta un caballo con los ojos de fuego. Dicen que era un hombre pobre, que le vendió el alma al diablo para ser rico. Y cuando el diablo vino a cobrar, lo condenó a vagar para siempre. Por eso el Charro te ofrece una bolsa de monedas de oro. Y si la agarrás... vos tomás su lugar. Así que si esta noche alguien te ofrece oro en un camino solo... no lo agarres. ¿Vos lo agarrarías? Contame.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "vas",
+   "inicio": 0.32,
+   "dur": 0.16
+  },
+  {
+   "palabra": "solo",
+   "inicio": 0.48,
+   "dur": 0.22
+  },
+  {
+   "palabra": "por",
+   "inicio": 0.7,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.94,
+   "dur": 0.08
+  },
+  {
+   "palabra": "camino",
+   "inicio": 1.02,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 1.46,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.1,
+   "dur": 0.06
+  },
+  {
+   "palabra": "escuchás",
+   "inicio": 2.14,
+   "dur": 0.48
+  },
+  {
+   "palabra": "espuelas",
+   "inicio": 2.62,
+   "dur": 0.46
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 3.08,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.44,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vos...",
+   "inicio": 3.58,
+   "dur": 0.92
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.5,
+   "dur": 0.08
+  },
+  {
+   "palabra": "te",
+   "inicio": 4.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "des",
+   "inicio": 4.74,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.92,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vuelta.",
+   "inicio": 5.06,
+   "dur": 0.2
+  },
+  {
+   "palabra": "En",
+   "inicio": 6.025,
+   "dur": 0.44
+  },
+  {
+   "palabra": "México",
+   "inicio": 6.465,
+   "dur": 0.3
+  },
+  {
+   "palabra": "le",
+   "inicio": 6.765,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 7.045,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.285,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Charro",
+   "inicio": 7.445,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Negro.",
+   "inicio": 7.825,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Viste",
+   "inicio": 8.713,
+   "dur": 0.34
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.053,
+   "dur": 0.12
+  },
+  {
+   "palabra": "traje",
+   "inicio": 9.173,
+   "dur": 0.3
+  },
+  {
+   "palabra": "negro",
+   "inicio": 9.473,
+   "dur": 0.28
+  },
+  {
+   "palabra": "con",
+   "inicio": 9.753,
+   "dur": 0.28
+  },
+  {
+   "palabra": "botones",
+   "inicio": 10.033,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.393,
+   "dur": 0.16
+  },
+  {
+   "palabra": "oro,",
+   "inicio": 10.553,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 11.453,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sombrero",
+   "inicio": 11.613,
+   "dur": 0.44
+  },
+  {
+   "palabra": "enorme,",
+   "inicio": 12.053,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.013,
+   "dur": 0.06
+  },
+  {
+   "palabra": "monta",
+   "inicio": 13.053,
+   "dur": 0.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 13.373,
+   "dur": 0.08
+  },
+  {
+   "palabra": "caballo",
+   "inicio": 13.453,
+   "dur": 0.36
+  },
+  {
+   "palabra": "con",
+   "inicio": 13.813,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 13.973,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 14.093,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.313,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fuego.",
+   "inicio": 14.473,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 15.381,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 15.821,
+   "dur": 0.14
+  },
+  {
+   "palabra": "era",
+   "inicio": 15.961,
+   "dur": 0.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 16.081,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hombre",
+   "inicio": 16.241,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pobre,",
+   "inicio": 16.441,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.061,
+   "dur": 0.24
+  },
+  {
+   "palabra": "le",
+   "inicio": 17.301,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vendió",
+   "inicio": 17.421,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.761,
+   "dur": 0.12
+  },
+  {
+   "palabra": "alma",
+   "inicio": 17.881,
+   "dur": 0.18
+  },
+  {
+   "palabra": "al",
+   "inicio": 18.061,
+   "dur": 0.16
+  },
+  {
+   "palabra": "diablo",
+   "inicio": 18.221,
+   "dur": 0.34
+  },
+  {
+   "palabra": "para",
+   "inicio": 18.561,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ser",
+   "inicio": 18.741,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rico.",
+   "inicio": 18.941,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20.109,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 20.229,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.429,
+   "dur": 0.16
+  },
+  {
+   "palabra": "diablo",
+   "inicio": 20.589,
+   "dur": 0.3
+  },
+  {
+   "palabra": "vino",
+   "inicio": 20.889,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.089,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cobrar,",
+   "inicio": 21.229,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lo",
+   "inicio": 21.849,
+   "dur": 0.22
+  },
+  {
+   "palabra": "condenó",
+   "inicio": 22.069,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.509,
+   "dur": 0.06
+  },
+  {
+   "palabra": "vagar",
+   "inicio": 22.569,
+   "dur": 0.3
+  },
+  {
+   "palabra": "para",
+   "inicio": 22.869,
+   "dur": 0.18
+  },
+  {
+   "palabra": "siempre.",
+   "inicio": 23.049,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Por",
+   "inicio": 24.081,
+   "dur": 0.14
+  },
+  {
+   "palabra": "eso",
+   "inicio": 24.221,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.461,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Charro",
+   "inicio": 24.661,
+   "dur": 0.34
+  },
+  {
+   "palabra": "te",
+   "inicio": 25.001,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ofrece",
+   "inicio": 25.081,
+   "dur": 0.4
+  },
+  {
+   "palabra": "una",
+   "inicio": 25.481,
+   "dur": 0.24
+  },
+  {
+   "palabra": "bolsa",
+   "inicio": 25.721,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.101,
+   "dur": 0.1
+  },
+  {
+   "palabra": "monedas",
+   "inicio": 26.201,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.601,
+   "dur": 0.12
+  },
+  {
+   "palabra": "oro.",
+   "inicio": 26.721,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Y",
+   "inicio": 27.5,
+   "dur": 0.14
+  },
+  {
+   "palabra": "si",
+   "inicio": 27.64,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.72,
+   "dur": 0.14
+  },
+  {
+   "palabra": "agarrás...",
+   "inicio": 27.86,
+   "dur": 1.18
+  },
+  {
+   "palabra": "vos",
+   "inicio": 29.04,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tomás",
+   "inicio": 29.14,
+   "dur": 0.46
+  },
+  {
+   "palabra": "su",
+   "inicio": 29.6,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lugar.",
+   "inicio": 29.68,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Así",
+   "inicio": 30.6,
+   "dur": 0.138
+  },
+  {
+   "palabra": "que",
+   "inicio": 30.754,
+   "dur": 0.138
+  },
+  {
+   "palabra": "si",
+   "inicio": 31.045,
+   "dur": 0.26
+  },
+  {
+   "palabra": "esta",
+   "inicio": 31.305,
+   "dur": 0.42
+  },
+  {
+   "palabra": "noche",
+   "inicio": 31.725,
+   "dur": 0.28
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 32.005,
+   "dur": 0.42
+  },
+  {
+   "palabra": "te",
+   "inicio": 32.425,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ofrece",
+   "inicio": 32.645,
+   "dur": 0.38
+  },
+  {
+   "palabra": "oro",
+   "inicio": 33.025,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 33.305,
+   "dur": 0.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 33.505,
+   "dur": 0.12
+  },
+  {
+   "palabra": "camino",
+   "inicio": 33.625,
+   "dur": 0.26
+  },
+  {
+   "palabra": "solo...",
+   "inicio": 33.885,
+   "dur": 0.84
+  },
+  {
+   "palabra": "no",
+   "inicio": 34.725,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lo",
+   "inicio": 34.985,
+   "dur": 0.12
+  },
+  {
+   "palabra": "agarres.",
+   "inicio": 35.105,
+   "dur": 0.46
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 36.275,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lo",
+   "inicio": 36.615,
+   "dur": 0.12
+  },
+  {
+   "palabra": "agarrarías?",
+   "inicio": 36.735,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 37.974,
+   "dur": 0.42
+  }
+ ]
+}
