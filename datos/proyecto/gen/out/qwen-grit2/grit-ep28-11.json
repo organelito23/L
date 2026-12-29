@@ -1,0 +1,284 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "The boats. For more than five months, they drift on the ice. They eat seals and penguins to make their food last. Then, in April, nineteen sixteen, the ice breaks up. They climb into the three little lifeboats, and row and sail through freezing waves for almost a week.",
+ "lineas": [
+  {
+   "texto": "The boats.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 0.756
+  },
+  {
+   "texto": "For more than five months, they drift on the ice.",
+   "parrafo": 0,
+   "t0": 1.206,
+   "dur": 2.907
+  },
+  {
+   "texto": "They eat seals and penguins to make their food last.",
+   "parrafo": 0,
+   "t0": 4.564,
+   "dur": 2.728
+  },
+  {
+   "texto": "Then, in April, nineteen sixteen, the ice breaks up.",
+   "parrafo": 0,
+   "t0": 7.742,
+   "dur": 3.496
+  },
+  {
+   "texto": "They climb into the three little lifeboats, and row and sail through freezing waves for almost a week.",
+   "parrafo": 0,
+   "t0": 11.688,
+   "dur": 5.502
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "The",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "boats.",
+   "inicio": 0.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "For",
+   "inicio": 1.206,
+   "dur": 0.16
+  },
+  {
+   "palabra": "more",
+   "inicio": 1.366,
+   "dur": 0.24
+  },
+  {
+   "palabra": "than",
+   "inicio": 1.606,
+   "dur": 0.22
+  },
+  {
+   "palabra": "five",
+   "inicio": 1.826,
+   "dur": 0.28
+  },
+  {
+   "palabra": "months,",
+   "inicio": 2.106,
+   "dur": 0.3
+  },
+  {
+   "palabra": "they",
+   "inicio": 2.606,
+   "dur": 0.14
+  },
+  {
+   "palabra": "drift",
+   "inicio": 2.746,
+   "dur": 0.3
+  },
+  {
+   "palabra": "on",
+   "inicio": 3.046,
+   "dur": 0.28
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.326,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ice.",
+   "inicio": 3.446,
+   "dur": 0.3
+  },
+  {
+   "palabra": "They",
+   "inicio": 4.564,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eat",
+   "inicio": 4.724,
+   "dur": 0.22
+  },
+  {
+   "palabra": "seals",
+   "inicio": 4.944,
+   "dur": 0.36
+  },
+  {
+   "palabra": "and",
+   "inicio": 5.304,
+   "dur": 0.22
+  },
+  {
+   "palabra": "penguins",
+   "inicio": 5.524,
+   "dur": 0.4
+  },
+  {
+   "palabra": "to",
+   "inicio": 5.924,
+   "dur": 0.18
+  },
+  {
+   "palabra": "make",
+   "inicio": 6.104,
+   "dur": 0.14
+  },
+  {
+   "palabra": "their",
+   "inicio": 6.244,
+   "dur": 0.16
+  },
+  {
+   "palabra": "food",
+   "inicio": 6.404,
+   "dur": 0.28
+  },
+  {
+   "palabra": "last.",
+   "inicio": 6.684,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Then,",
+   "inicio": 7.742,
+   "dur": 0.24
+  },
+  {
+   "palabra": "in",
+   "inicio": 8.122,
+   "dur": 0.1
+  },
+  {
+   "palabra": "April,",
+   "inicio": 8.222,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nineteen",
+   "inicio": 8.922,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sixteen,",
+   "inicio": 9.142,
+   "dur": 0.52
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.202,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ice",
+   "inicio": 10.302,
+   "dur": 0.26
+  },
+  {
+   "palabra": "breaks",
+   "inicio": 10.562,
+   "dur": 0.34
+  },
+  {
+   "palabra": "up.",
+   "inicio": 10.902,
+   "dur": 0.22
+  },
+  {
+   "palabra": "They",
+   "inicio": 11.688,
+   "dur": 0.14
+  },
+  {
+   "palabra": "climb",
+   "inicio": 11.828,
+   "dur": 0.34
+  },
+  {
+   "palabra": "into",
+   "inicio": 12.168,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 12.408,
+   "dur": 0.18
+  },
+  {
+   "palabra": "three",
+   "inicio": 12.588,
+   "dur": 0.26
+  },
+  {
+   "palabra": "little",
+   "inicio": 12.848,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lifeboats,",
+   "inicio": 13.108,
+   "dur": 0.68
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.068,
+   "dur": 0.08
+  },
+  {
+   "palabra": "row",
+   "inicio": 14.148,
+   "dur": 0.3
+  },
+  {
+   "palabra": "and",
+   "inicio": 14.448,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sail",
+   "inicio": 14.628,
+   "dur": 0.3
+  },
+  {
+   "palabra": "through",
+   "inicio": 14.928,
+   "dur": 0.24
+  },
+  {
+   "palabra": "freezing",
+   "inicio": 15.168,
+   "dur": 0.44
+  },
+  {
+   "palabra": "waves",
+   "inicio": 15.608,
+   "dur": 0.46
+  },
+  {
+   "palabra": "for",
+   "inicio": 16.068,
+   "dur": 0.2
+  },
+  {
+   "palabra": "almost",
+   "inicio": 16.268,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.548,
+   "dur": 0.2
+  },
+  {
+   "palabra": "week.",
+   "inicio": 16.748,
+   "dur": 0.2
+  }
+ ]
+}
