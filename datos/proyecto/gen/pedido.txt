@@ -1,1 +1,1 @@
-qwen-calena: ab-gps-parte2a-l, ab-cinta-parte2a-l, ab-grupo-parte1-l, leyenda-la-sayona-l
+qwen-calena: leyenda-el-nahual-l
