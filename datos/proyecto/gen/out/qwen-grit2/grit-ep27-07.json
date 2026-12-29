@@ -1,0 +1,325 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "Water pours in. But the Olympic stays afloat, and makes it back to port on its own. Nobody dies. For you, the collision is green. You'd feel a big bang, and maybe fall over. That's it. For me? I live in moss. A bump doesn't even register. Green. Stage two.",
+ "lineas": [
+  {
+   "texto": "Water pours in.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.34
+  },
+  {
+   "texto": "But the Olympic stays afloat, and makes it back to port on its own.",
+   "parrafo": 0,
+   "t0": 1.79,
+   "dur": 3.79
+  },
+  {
+   "texto": "Nobody dies.",
+   "parrafo": 0,
+   "t0": 6.03,
+   "dur": 1.133
+  },
+  {
+   "texto": "For you, the collision is green.",
+   "parrafo": 0,
+   "t0": 7.613,
+   "dur": 1.821
+  },
+  {
+   "texto": "You'd feel a big bang, and maybe fall over.",
+   "parrafo": 0,
+   "t0": 9.884,
+   "dur": 2.477
+  },
+  {
+   "texto": "That's it.",
+   "parrafo": 0,
+   "t0": 12.81,
+   "dur": 0.738
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 13.998,
+   "dur": 0.562
+  },
+  {
+   "texto": "I live in moss.",
+   "parrafo": 0,
+   "t0": 15.06,
+   "dur": 1.185
+  },
+  {
+   "texto": "A bump doesn't even register.",
+   "parrafo": 0,
+   "t0": 16.695,
+   "dur": 1.857
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 19.002,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage two.",
+   "parrafo": 1,
+   "t0": 20.182,
+   "dur": 0.795
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Water",
+   "inicio": 0.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pours",
+   "inicio": 0.28,
+   "dur": 0.44
+  },
+  {
+   "palabra": "in.",
+   "inicio": 0.72,
+   "dur": 0.14
+  },
+  {
+   "palabra": "But",
+   "inicio": 1.79,
+   "dur": 0.06
+  },
+  {
+   "palabra": "the",
+   "inicio": 1.79,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Olympic",
+   "inicio": 2.01,
+   "dur": 0.48
+  },
+  {
+   "palabra": "stays",
+   "inicio": 2.49,
+   "dur": 0.4
+  },
+  {
+   "palabra": "afloat,",
+   "inicio": 2.89,
+   "dur": 0.72
+  },
+  {
+   "palabra": "and",
+   "inicio": 3.77,
+   "dur": 0.06
+  },
+  {
+   "palabra": "makes",
+   "inicio": 3.81,
+   "dur": 0.2
+  },
+  {
+   "palabra": "it",
+   "inicio": 4.01,
+   "dur": 0.18
+  },
+  {
+   "palabra": "back",
+   "inicio": 4.19,
+   "dur": 0.14
+  },
+  {
+   "palabra": "to",
+   "inicio": 4.33,
+   "dur": 0.16
+  },
+  {
+   "palabra": "port",
+   "inicio": 4.49,
+   "dur": 0.22
+  },
+  {
+   "palabra": "on",
+   "inicio": 4.71,
+   "dur": 0.18
+  },
+  {
+   "palabra": "its",
+   "inicio": 4.89,
+   "dur": 0.16
+  },
+  {
+   "palabra": "own.",
+   "inicio": 5.05,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Nobody",
+   "inicio": 6.03,
+   "dur": 0.4
+  },
+  {
+   "palabra": "dies.",
+   "inicio": 6.43,
+   "dur": 0.38
+  },
+  {
+   "palabra": "For",
+   "inicio": 7.613,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 7.793,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.073,
+   "dur": 0.08
+  },
+  {
+   "palabra": "collision",
+   "inicio": 8.153,
+   "dur": 0.4
+  },
+  {
+   "palabra": "is",
+   "inicio": 8.553,
+   "dur": 0.22
+  },
+  {
+   "palabra": "green.",
+   "inicio": 8.773,
+   "dur": 0.32
+  },
+  {
+   "palabra": "You'd",
+   "inicio": 9.884,
+   "dur": 0.24
+  },
+  {
+   "palabra": "feel",
+   "inicio": 10.124,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.324,
+   "dur": 0.12
+  },
+  {
+   "palabra": "big",
+   "inicio": 10.444,
+   "dur": 0.16
+  },
+  {
+   "palabra": "bang,",
+   "inicio": 10.604,
+   "dur": 0.34
+  },
+  {
+   "palabra": "and",
+   "inicio": 11.164,
+   "dur": 0.08
+  },
+  {
+   "palabra": "maybe",
+   "inicio": 11.244,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fall",
+   "inicio": 11.544,
+   "dur": 0.28
+  },
+  {
+   "palabra": "over.",
+   "inicio": 11.824,
+   "dur": 0.3
+  },
+  {
+   "palabra": "That's",
+   "inicio": 12.81,
+   "dur": 0.36
+  },
+  {
+   "palabra": "it.",
+   "inicio": 13.17,
+   "dur": 0.14
+  },
+  {
+   "palabra": "For",
+   "inicio": 13.998,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 14.158,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 15.06,
+   "dur": 0.18
+  },
+  {
+   "palabra": "live",
+   "inicio": 15.24,
+   "dur": 0.18
+  },
+  {
+   "palabra": "in",
+   "inicio": 15.42,
+   "dur": 0.14
+  },
+  {
+   "palabra": "moss.",
+   "inicio": 15.56,
+   "dur": 0.34
+  },
+  {
+   "palabra": "A",
+   "inicio": 16.695,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bump",
+   "inicio": 16.835,
+   "dur": 0.24
+  },
+  {
+   "palabra": "doesn't",
+   "inicio": 17.075,
+   "dur": 0.5
+  },
+  {
+   "palabra": "even",
+   "inicio": 17.575,
+   "dur": 0.12
+  },
+  {
+   "palabra": "register.",
+   "inicio": 17.695,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 19.002,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 20.182,
+   "dur": 0.32
+  },
+  {
+   "palabra": "two.",
+   "inicio": 20.502,
+   "dur": 0.3
+  }
+ ]
+}
