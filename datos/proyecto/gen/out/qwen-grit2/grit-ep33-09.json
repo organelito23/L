@@ -1,0 +1,198 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "It gets dark, and a storm comes in. Simon can't see Joe anymore. Then the rope goes tight. Joe has slid over the edge of a cliff, and he's hanging in the air.",
+ "lineas": [
+  {
+   "texto": "It gets dark, and a storm comes in.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.31
+  },
+  {
+   "texto": "Simon can't see Joe anymore.",
+   "parrafo": 0,
+   "t0": 2.76,
+   "dur": 1.9
+  },
+  {
+   "texto": "Then the rope goes tight.",
+   "parrafo": 0,
+   "t0": 5.11,
+   "dur": 1.276
+  },
+  {
+   "texto": "Joe has slid over the edge of a cliff, and he's hanging in the air.",
+   "parrafo": 0,
+   "t0": 6.836,
+   "dur": 3.832
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "It",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gets",
+   "inicio": 0.12,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dark,",
+   "inicio": 0.36,
+   "dur": 0.32
+  },
+  {
+   "palabra": "and",
+   "inicio": 1.02,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "storm",
+   "inicio": 1.32,
+   "dur": 0.28
+  },
+  {
+   "palabra": "comes",
+   "inicio": 1.6,
+   "dur": 0.3
+  },
+  {
+   "palabra": "in.",
+   "inicio": 1.9,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Simon",
+   "inicio": 2.76,
+   "dur": 0.34
+  },
+  {
+   "palabra": "can't",
+   "inicio": 3.1,
+   "dur": 0.44
+  },
+  {
+   "palabra": "see",
+   "inicio": 3.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Joe",
+   "inicio": 3.64,
+   "dur": 0.26
+  },
+  {
+   "palabra": "anymore.",
+   "inicio": 3.9,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Then",
+   "inicio": 5.11,
+   "dur": 0.14
+  },
+  {
+   "palabra": "the",
+   "inicio": 5.25,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rope",
+   "inicio": 5.39,
+   "dur": 0.2
+  },
+  {
+   "palabra": "goes",
+   "inicio": 5.59,
+   "dur": 0.28
+  },
+  {
+   "palabra": "tight.",
+   "inicio": 5.87,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Joe",
+   "inicio": 6.836,
+   "dur": 0.26
+  },
+  {
+   "palabra": "has",
+   "inicio": 7.096,
+   "dur": 0.24
+  },
+  {
+   "palabra": "slid",
+   "inicio": 7.336,
+   "dur": 0.38
+  },
+  {
+   "palabra": "over",
+   "inicio": 7.716,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 7.956,
+   "dur": 0.2
+  },
+  {
+   "palabra": "edge",
+   "inicio": 8.156,
+   "dur": 0.3
+  },
+  {
+   "palabra": "of",
+   "inicio": 8.456,
+   "dur": 0.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.576,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cliff,",
+   "inicio": 8.656,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 9.356,
+   "dur": 0.06
+  },
+  {
+   "palabra": "he's",
+   "inicio": 9.396,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hanging",
+   "inicio": 9.576,
+   "dur": 0.28
+  },
+  {
+   "palabra": "in",
+   "inicio": 9.856,
+   "dur": 0.24
+  },
+  {
+   "palabra": "the",
+   "inicio": 10.096,
+   "dur": 0.14
+  },
+  {
+   "palabra": "air.",
+   "inicio": 10.236,
+   "dur": 0.24
+  }
+ ]
+}
