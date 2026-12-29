@@ -1,0 +1,261 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the escape is red. Climbing out between floors is one of the most dangerous things you can do. For me? If I fell down the shaft, I'm so light I'd just drift down like dust. Green. Stage four. The thirst.",
+ "lineas": [
+  {
+   "texto": "For you, the escape is red.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.724
+  },
+  {
+   "texto": "Climbing out between floors is one of the most dangerous things you can do.",
+   "parrafo": 0,
+   "t0": 2.174,
+   "dur": 3.754
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 6.378,
+   "dur": 0.562
+  },
+  {
+   "texto": "If I fell down the shaft, I'm so light I'd just drift down like dust.",
+   "parrafo": 0,
+   "t0": 7.44,
+   "dur": 4.143
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 12.033,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage four.",
+   "parrafo": 1,
+   "t0": 13.212,
+   "dur": 0.869
+  },
+  {
+   "texto": "The thirst.",
+   "parrafo": 1,
+   "t0": 14.531,
+   "dur": 0.768
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.54,
+   "dur": 0.08
+  },
+  {
+   "palabra": "escape",
+   "inicio": 0.62,
+   "dur": 0.34
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.96,
+   "dur": 0.24
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.2,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Climbing",
+   "inicio": 2.174,
+   "dur": 0.38
+  },
+  {
+   "palabra": "out",
+   "inicio": 2.554,
+   "dur": 0.12
+  },
+  {
+   "palabra": "between",
+   "inicio": 2.674,
+   "dur": 0.26
+  },
+  {
+   "palabra": "floors",
+   "inicio": 2.934,
+   "dur": 0.44
+  },
+  {
+   "palabra": "is",
+   "inicio": 3.374,
+   "dur": 0.28
+  },
+  {
+   "palabra": "one",
+   "inicio": 3.654,
+   "dur": 0.22
+  },
+  {
+   "palabra": "of",
+   "inicio": 3.874,
+   "dur": 0.1
+  },
+  {
+   "palabra": "the",
+   "inicio": 3.974,
+   "dur": 0.1
+  },
+  {
+   "palabra": "most",
+   "inicio": 4.074,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dangerous",
+   "inicio": 4.234,
+   "dur": 0.48
+  },
+  {
+   "palabra": "things",
+   "inicio": 4.714,
+   "dur": 0.42
+  },
+  {
+   "palabra": "you",
+   "inicio": 5.134,
+   "dur": 0.18
+  },
+  {
+   "palabra": "can",
+   "inicio": 5.314,
+   "dur": 0.18
+  },
+  {
+   "palabra": "do.",
+   "inicio": 5.494,
+   "dur": 0.22
+  },
+  {
+   "palabra": "For",
+   "inicio": 6.378,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 6.538,
+   "dur": 0.16
+  },
+  {
+   "palabra": "If",
+   "inicio": 7.44,
+   "dur": 0.16
+  },
+  {
+   "palabra": "I",
+   "inicio": 7.6,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fell",
+   "inicio": 7.7,
+   "dur": 0.2
+  },
+  {
+   "palabra": "down",
+   "inicio": 7.9,
+   "dur": 0.22
+  },
+  {
+   "palabra": "the",
+   "inicio": 8.12,
+   "dur": 0.16
+  },
+  {
+   "palabra": "shaft,",
+   "inicio": 8.28,
+   "dur": 0.3
+  },
+  {
+   "palabra": "I'm",
+   "inicio": 8.74,
+   "dur": 0.14
+  },
+  {
+   "palabra": "so",
+   "inicio": 8.88,
+   "dur": 0.28
+  },
+  {
+   "palabra": "light",
+   "inicio": 9.16,
+   "dur": 0.32
+  },
+  {
+   "palabra": "I'd",
+   "inicio": 9.48,
+   "dur": 0.42
+  },
+  {
+   "palabra": "just",
+   "inicio": 9.9,
+   "dur": 0.2
+  },
+  {
+   "palabra": "drift",
+   "inicio": 10.1,
+   "dur": 0.2
+  },
+  {
+   "palabra": "down",
+   "inicio": 10.3,
+   "dur": 0.34
+  },
+  {
+   "palabra": "like",
+   "inicio": 10.64,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dust.",
+   "inicio": 10.86,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 12.033,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 13.212,
+   "dur": 0.34
+  },
+  {
+   "palabra": "four.",
+   "inicio": 13.552,
+   "dur": 0.3
+  },
+  {
+   "palabra": "The",
+   "inicio": 14.531,
+   "dur": 0.14
+  },
+  {
+   "palabra": "thirst.",
+   "inicio": 14.671,
+   "dur": 0.32
+  }
+ ]
+}
