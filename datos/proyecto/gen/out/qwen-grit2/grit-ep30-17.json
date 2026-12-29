@@ -1,0 +1,242 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "For you, the rain is yellow. As long as the water stays below your ledge, you're okay. But one big storm could change that. For me? A puddle is my favorite place. Green. Stage five. The dive.",
+ "lineas": [
+  {
+   "texto": "For you, the rain is yellow.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 1.851
+  },
+  {
+   "texto": "As long as the water stays below your ledge, you're okay.",
+   "parrafo": 0,
+   "t0": 2.301,
+   "dur": 3.764
+  },
+  {
+   "texto": "But one big storm could change that.",
+   "parrafo": 0,
+   "t0": 6.515,
+   "dur": 2.425
+  },
+  {
+   "texto": "For me?",
+   "parrafo": 0,
+   "t0": 9.39,
+   "dur": 0.562
+  },
+  {
+   "texto": "A puddle is my favorite place.",
+   "parrafo": 0,
+   "t0": 10.452,
+   "dur": 1.999
+  },
+  {
+   "texto": "Green.",
+   "parrafo": 0,
+   "t0": 12.901,
+   "dur": 0.729
+  },
+  {
+   "texto": "Stage five.",
+   "parrafo": 1,
+   "t0": 14.08,
+   "dur": 0.866
+  },
+  {
+   "texto": "The dive.",
+   "parrafo": 1,
+   "t0": 15.396,
+   "dur": 0.725
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "For",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "you,",
+   "inicio": 0.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 0.5,
+   "dur": 0.1
+  },
+  {
+   "palabra": "rain",
+   "inicio": 0.6,
+   "dur": 0.22
+  },
+  {
+   "palabra": "is",
+   "inicio": 0.82,
+   "dur": 0.22
+  },
+  {
+   "palabra": "yellow.",
+   "inicio": 1.04,
+   "dur": 0.3
+  },
+  {
+   "palabra": "As",
+   "inicio": 2.301,
+   "dur": 0.18
+  },
+  {
+   "palabra": "long",
+   "inicio": 2.481,
+   "dur": 0.24
+  },
+  {
+   "palabra": "as",
+   "inicio": 2.721,
+   "dur": 0.2
+  },
+  {
+   "palabra": "the",
+   "inicio": 2.921,
+   "dur": 0.12
+  },
+  {
+   "palabra": "water",
+   "inicio": 3.041,
+   "dur": 0.26
+  },
+  {
+   "palabra": "stays",
+   "inicio": 3.301,
+   "dur": 0.42
+  },
+  {
+   "palabra": "below",
+   "inicio": 3.721,
+   "dur": 0.32
+  },
+  {
+   "palabra": "your",
+   "inicio": 4.041,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ledge,",
+   "inicio": 4.281,
+   "dur": 0.34
+  },
+  {
+   "palabra": "you're",
+   "inicio": 5.121,
+   "dur": 0.26
+  },
+  {
+   "palabra": "okay.",
+   "inicio": 5.381,
+   "dur": 0.28
+  },
+  {
+   "palabra": "But",
+   "inicio": 6.515,
+   "dur": 0.18
+  },
+  {
+   "palabra": "one",
+   "inicio": 6.695,
+   "dur": 0.4
+  },
+  {
+   "palabra": "big",
+   "inicio": 7.095,
+   "dur": 0.28
+  },
+  {
+   "palabra": "storm",
+   "inicio": 7.375,
+   "dur": 0.42
+  },
+  {
+   "palabra": "could",
+   "inicio": 7.795,
+   "dur": 0.22
+  },
+  {
+   "palabra": "change",
+   "inicio": 8.015,
+   "dur": 0.32
+  },
+  {
+   "palabra": "that.",
+   "inicio": 8.335,
+   "dur": 0.32
+  },
+  {
+   "palabra": "For",
+   "inicio": 9.39,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me?",
+   "inicio": 9.55,
+   "dur": 0.16
+  },
+  {
+   "palabra": "A",
+   "inicio": 10.452,
+   "dur": 0.14
+  },
+  {
+   "palabra": "puddle",
+   "inicio": 10.592,
+   "dur": 0.46
+  },
+  {
+   "palabra": "is",
+   "inicio": 11.052,
+   "dur": 0.14
+  },
+  {
+   "palabra": "my",
+   "inicio": 11.192,
+   "dur": 0.16
+  },
+  {
+   "palabra": "favorite",
+   "inicio": 11.352,
+   "dur": 0.34
+  },
+  {
+   "palabra": "place.",
+   "inicio": 11.692,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Green.",
+   "inicio": 12.901,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Stage",
+   "inicio": 14.08,
+   "dur": 0.3
+  },
+  {
+   "palabra": "five.",
+   "inicio": 14.38,
+   "dur": 0.34
+  },
+  {
+   "palabra": "The",
+   "inicio": 15.396,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dive.",
+   "inicio": 15.556,
+   "dur": 0.3
+  }
+ ]
+}
