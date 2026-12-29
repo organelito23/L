@@ -1,0 +1,268 @@
+{
+ "motor": "qwen-grit2",
+ "semilla": 11,
+ "texto": "December, two thousand four. Indonesia. A young man is cleaning a mosque when a wall of water rushes in and sweeps him out to sea. Eight days later, a ship spots a man waving from a floating tree, more than a hundred and fifty kilometers from land.",
+ "lineas": [
+  {
+   "texto": "December, two thousand four.",
+   "parrafo": 0,
+   "t0": 0.0,
+   "dur": 2.164
+  },
+  {
+   "texto": "Indonesia.",
+   "parrafo": 0,
+   "t0": 2.614,
+   "dur": 0.915
+  },
+  {
+   "texto": "A young man is cleaning a mosque when a wall of water rushes in and sweeps him out to sea.",
+   "parrafo": 0,
+   "t0": 3.979,
+   "dur": 5.174
+  },
+  {
+   "texto": "Eight days later, a ship spots a man waving from a floating tree, more than a hundred and fifty kilometers from land.",
+   "parrafo": 0,
+   "t0": 9.602,
+   "dur": 6.028
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "December,",
+   "inicio": 0.0,
+   "dur": 0.58
+  },
+  {
+   "palabra": "two",
+   "inicio": 0.82,
+   "dur": 0.22
+  },
+  {
+   "palabra": "thousand",
+   "inicio": 1.04,
+   "dur": 0.4
+  },
+  {
+   "palabra": "four.",
+   "inicio": 1.44,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Indonesia.",
+   "inicio": 2.614,
+   "dur": 0.3
+  },
+  {
+   "palabra": "A",
+   "inicio": 3.979,
+   "dur": 0.14
+  },
+  {
+   "palabra": "young",
+   "inicio": 4.118,
+   "dur": 0.24
+  },
+  {
+   "palabra": "man",
+   "inicio": 4.358,
+   "dur": 0.32
+  },
+  {
+   "palabra": "is",
+   "inicio": 4.679,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cleaning",
+   "inicio": 4.959,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.238,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mosque",
+   "inicio": 5.438,
+   "dur": 0.4
+  },
+  {
+   "palabra": "when",
+   "inicio": 5.839,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.078,
+   "dur": 0.1
+  },
+  {
+   "palabra": "wall",
+   "inicio": 6.179,
+   "dur": 0.24
+  },
+  {
+   "palabra": "of",
+   "inicio": 6.418,
+   "dur": 0.16
+  },
+  {
+   "palabra": "water",
+   "inicio": 6.578,
+   "dur": 0.34
+  },
+  {
+   "palabra": "rushes",
+   "inicio": 6.918,
+   "dur": 0.48
+  },
+  {
+   "palabra": "in",
+   "inicio": 7.398,
+   "dur": 0.2
+  },
+  {
+   "palabra": "and",
+   "inicio": 7.599,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sweeps",
+   "inicio": 7.799,
+   "dur": 0.44
+  },
+  {
+   "palabra": "him",
+   "inicio": 8.238,
+   "dur": 0.14
+  },
+  {
+   "palabra": "out",
+   "inicio": 8.378,
+   "dur": 0.14
+  },
+  {
+   "palabra": "to",
+   "inicio": 8.518,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sea.",
+   "inicio": 8.678,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Eight",
+   "inicio": 9.602,
+   "dur": 0.18
+  },
+  {
+   "palabra": "days",
+   "inicio": 9.782,
+   "dur": 0.26
+  },
+  {
+   "palabra": "later,",
+   "inicio": 10.042,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.522,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ship",
+   "inicio": 10.602,
+   "dur": 0.18
+  },
+  {
+   "palabra": "spots",
+   "inicio": 10.782,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.082,
+   "dur": 0.22
+  },
+  {
+   "palabra": "man",
+   "inicio": 11.302,
+   "dur": 0.22
+  },
+  {
+   "palabra": "waving",
+   "inicio": 11.522,
+   "dur": 0.36
+  },
+  {
+   "palabra": "from",
+   "inicio": 11.882,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.142,
+   "dur": 0.12
+  },
+  {
+   "palabra": "floating",
+   "inicio": 12.262,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tree,",
+   "inicio": 12.522,
+   "dur": 0.42
+  },
+  {
+   "palabra": "more",
+   "inicio": 13.202,
+   "dur": 0.16
+  },
+  {
+   "palabra": "than",
+   "inicio": 13.362,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.542,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hundred",
+   "inicio": 13.642,
+   "dur": 0.28
+  },
+  {
+   "palabra": "and",
+   "inicio": 13.922,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fifty",
+   "inicio": 14.102,
+   "dur": 0.2
+  },
+  {
+   "palabra": "kilometers",
+   "inicio": 14.302,
+   "dur": 0.48
+  },
+  {
+   "palabra": "from",
+   "inicio": 14.782,
+   "dur": 0.36
+  },
+  {
+   "palabra": "land.",
+   "inicio": 15.142,
+   "dur": 0.28
+  }
+ ]
+}
