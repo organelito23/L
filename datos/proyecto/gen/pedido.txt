@@ -1,2 +1,1 @@
-qwen-calena: ab-muneca-parte2b-l3
-qwen-calena: leyenda-la-planchada-l
+qwen-calena: leyenda-la-planchada-l2
