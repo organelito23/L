@@ -1,0 +1,752 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "No la vean de noche. Eso decía la cinta. La encontraron en una finca del Huila, dentro de una caja de galletas. En la etiqueta: vereda La Esperanza, mil novecientos ochenta y siete. Graba un muchacho. Va con la cámara por un potrero, de noche, y se le oye la respiración. Dice: aquí fue donde lo vieron. Se ve una casa sin luz. Y en la ventana, una vela prendida. El muchacho susurra: esa casa está sola desde el invierno. La vela se apaga. La imagen se daña, como si alguien pasara la mano por encima. Y cuando vuelve, la cámara ya está adentro de la casa. Y él no dice nada. Al final, alguien escribió con marcador: no dejen que siga grabando. La cinta tiene dos lados. ¿Pongo el lado A... o el lado B? Comentá A o B, y seguime: el que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "No",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vean",
+   "inicio": 0.3,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 0.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Eso",
+   "inicio": 1.523,
+   "dur": 0.22
+  },
+  {
+   "palabra": "decía",
+   "inicio": 1.743,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.063,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cinta.",
+   "inicio": 2.183,
+   "dur": 0.32
+  },
+  {
+   "palabra": "La",
+   "inicio": 3.152,
+   "dur": 0.42
+  },
+  {
+   "palabra": "encontraron",
+   "inicio": 3.572,
+   "dur": 0.7
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.272,
+   "dur": 0.1
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.372,
+   "dur": 0.16
+  },
+  {
+   "palabra": "finca",
+   "inicio": 4.532,
+   "dur": 0.42
+  },
+  {
+   "palabra": "del",
+   "inicio": 4.952,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Huila,",
+   "inicio": 5.072,
+   "dur": 0.42
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 5.852,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.152,
+   "dur": 0.28
+  },
+  {
+   "palabra": "una",
+   "inicio": 6.432,
+   "dur": 0.16
+  },
+  {
+   "palabra": "caja",
+   "inicio": 6.592,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.972,
+   "dur": 0.1
+  },
+  {
+   "palabra": "galletas.",
+   "inicio": 7.072,
+   "dur": 0.4
+  },
+  {
+   "palabra": "En",
+   "inicio": 8.18,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.34,
+   "dur": 0.08
+  },
+  {
+   "palabra": "etiqueta:",
+   "inicio": 8.42,
+   "dur": 0.7
+  },
+  {
+   "palabra": "vereda",
+   "inicio": 9.16,
+   "dur": 0.68
+  },
+  {
+   "palabra": "La",
+   "inicio": 9.84,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Esperanza,",
+   "inicio": 10.1,
+   "dur": 0.6
+  },
+  {
+   "palabra": "mil",
+   "inicio": 11.2,
+   "dur": 0.18
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 11.38,
+   "dur": 0.66
+  },
+  {
+   "palabra": "ochenta",
+   "inicio": 12.04,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.36,
+   "dur": 0.08
+  },
+  {
+   "palabra": "siete.",
+   "inicio": 12.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Graba",
+   "inicio": 13.365,
+   "dur": 0.4
+  },
+  {
+   "palabra": "un",
+   "inicio": 13.765,
+   "dur": 0.12
+  },
+  {
+   "palabra": "muchacho.",
+   "inicio": 13.885,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Va",
+   "inicio": 14.942,
+   "dur": 0.18
+  },
+  {
+   "palabra": "con",
+   "inicio": 15.122,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.282,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cámara",
+   "inicio": 15.402,
+   "dur": 0.24
+  },
+  {
+   "palabra": "por",
+   "inicio": 15.642,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 15.882,
+   "dur": 0.08
+  },
+  {
+   "palabra": "potrero,",
+   "inicio": 15.962,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.642,
+   "dur": 0.08
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 16.722,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.522,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.582,
+   "dur": 0.1
+  },
+  {
+   "palabra": "le",
+   "inicio": 17.682,
+   "dur": 0.14
+  },
+  {
+   "palabra": "oye",
+   "inicio": 17.822,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.042,
+   "dur": 0.1
+  },
+  {
+   "palabra": "respiración.",
+   "inicio": 18.142,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Dice:",
+   "inicio": 19.332,
+   "dur": 0.42
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 20.212,
+   "dur": 0.3
+  },
+  {
+   "palabra": "fue",
+   "inicio": 20.512,
+   "dur": 0.22
+  },
+  {
+   "palabra": "donde",
+   "inicio": 20.732,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lo",
+   "inicio": 20.912,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vieron.",
+   "inicio": 21.092,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Se",
+   "inicio": 22.053,
+   "dur": 0.38
+  },
+  {
+   "palabra": "ve",
+   "inicio": 22.433,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 22.573,
+   "dur": 0.14
+  },
+  {
+   "palabra": "casa",
+   "inicio": 22.713,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sin",
+   "inicio": 22.953,
+   "dur": 0.24
+  },
+  {
+   "palabra": "luz.",
+   "inicio": 23.193,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 24.152,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.312,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.412,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ventana,",
+   "inicio": 24.492,
+   "dur": 0.48
+  },
+  {
+   "palabra": "una",
+   "inicio": 25.452,
+   "dur": 0.32
+  },
+  {
+   "palabra": "vela",
+   "inicio": 25.772,
+   "dur": 0.34
+  },
+  {
+   "palabra": "prendida.",
+   "inicio": 26.112,
+   "dur": 0.46
+  },
+  {
+   "palabra": "El",
+   "inicio": 27.189,
+   "dur": 0.48
+  },
+  {
+   "palabra": "muchacho",
+   "inicio": 27.669,
+   "dur": 0.42
+  },
+  {
+   "palabra": "susurra:",
+   "inicio": 28.089,
+   "dur": 0.54
+  },
+  {
+   "palabra": "esa",
+   "inicio": 29.149,
+   "dur": 0.38
+  },
+  {
+   "palabra": "casa",
+   "inicio": 29.529,
+   "dur": 0.2
+  },
+  {
+   "palabra": "está",
+   "inicio": 29.729,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sola",
+   "inicio": 29.989,
+   "dur": 0.28
+  },
+  {
+   "palabra": "desde",
+   "inicio": 30.269,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.509,
+   "dur": 0.16
+  },
+  {
+   "palabra": "invierno.",
+   "inicio": 30.669,
+   "dur": 0.32
+  },
+  {
+   "palabra": "La",
+   "inicio": 31.616,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vela",
+   "inicio": 31.796,
+   "dur": 0.3
+  },
+  {
+   "palabra": "se",
+   "inicio": 32.096,
+   "dur": 0.12
+  },
+  {
+   "palabra": "apaga.",
+   "inicio": 32.216,
+   "dur": 0.38
+  },
+  {
+   "palabra": "La",
+   "inicio": 33.254,
+   "dur": 0.16
+  },
+  {
+   "palabra": "imagen",
+   "inicio": 33.414,
+   "dur": 0.32
+  },
+  {
+   "palabra": "se",
+   "inicio": 33.734,
+   "dur": 0.24
+  },
+  {
+   "palabra": "daña,",
+   "inicio": 33.974,
+   "dur": 0.46
+  },
+  {
+   "palabra": "como",
+   "inicio": 34.714,
+   "dur": 0.32
+  },
+  {
+   "palabra": "si",
+   "inicio": 35.034,
+   "dur": 0.16
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 35.194,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pasara",
+   "inicio": 35.454,
+   "dur": 0.46
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.914,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mano",
+   "inicio": 36.034,
+   "dur": 0.26
+  },
+  {
+   "palabra": "por",
+   "inicio": 36.294,
+   "dur": 0.18
+  },
+  {
+   "palabra": "encima.",
+   "inicio": 36.474,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Y",
+   "inicio": 37.494,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 37.634,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vuelve,",
+   "inicio": 37.814,
+   "dur": 0.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.634,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cámara",
+   "inicio": 38.814,
+   "dur": 0.3
+  },
+  {
+   "palabra": "ya",
+   "inicio": 39.114,
+   "dur": 0.2
+  },
+  {
+   "palabra": "está",
+   "inicio": 39.314,
+   "dur": 0.24
+  },
+  {
+   "palabra": "adentro",
+   "inicio": 39.554,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 39.974,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 40.054,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 40.154,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 41.097,
+   "dur": 0.32
+  },
+  {
+   "palabra": "él",
+   "inicio": 41.417,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 41.597,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dice",
+   "inicio": 41.757,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 41.977,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Al",
+   "inicio": 42.901,
+   "dur": 0.16
+  },
+  {
+   "palabra": "final,",
+   "inicio": 43.061,
+   "dur": 0.32
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 43.821,
+   "dur": 0.5
+  },
+  {
+   "palabra": "escribió",
+   "inicio": 44.321,
+   "dur": 0.5
+  },
+  {
+   "palabra": "con",
+   "inicio": 44.821,
+   "dur": 0.1
+  },
+  {
+   "palabra": "marcador:",
+   "inicio": 44.921,
+   "dur": 0.46
+  },
+  {
+   "palabra": "no",
+   "inicio": 45.901,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dejen",
+   "inicio": 46.101,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 46.401,
+   "dur": 0.12
+  },
+  {
+   "palabra": "siga",
+   "inicio": 46.521,
+   "dur": 0.32
+  },
+  {
+   "palabra": "grabando.",
+   "inicio": 46.841,
+   "dur": 0.42
+  },
+  {
+   "palabra": "La",
+   "inicio": 47.832,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cinta",
+   "inicio": 47.972,
+   "dur": 0.38
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 48.352,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dos",
+   "inicio": 48.632,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lados.",
+   "inicio": 48.872,
+   "dur": 0.28
+  },
+  {
+   "palabra": "¿Pongo",
+   "inicio": 49.935,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 50.155,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lado",
+   "inicio": 50.295,
+   "dur": 0.16
+  },
+  {
+   "palabra": "A...",
+   "inicio": 50.455,
+   "dur": 0.9
+  },
+  {
+   "palabra": "o",
+   "inicio": 51.355,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 51.575,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lado",
+   "inicio": 51.735,
+   "dur": 0.16
+  },
+  {
+   "palabra": "B?",
+   "inicio": 51.895,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 52.765,
+   "dur": 0.56
+  },
+  {
+   "palabra": "A",
+   "inicio": 53.325,
+   "dur": 0.34
+  },
+  {
+   "palabra": "o",
+   "inicio": 53.665,
+   "dur": 0.1
+  },
+  {
+   "palabra": "B,",
+   "inicio": 53.765,
+   "dur": 0.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 54.405,
+   "dur": 0.08
+  },
+  {
+   "palabra": "seguime:",
+   "inicio": 54.485,
+   "dur": 0.42
+  },
+  {
+   "palabra": "el",
+   "inicio": 55.265,
+   "dur": 0.14
+  },
+  {
+   "palabra": "que",
+   "inicio": 55.405,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gane",
+   "inicio": 55.545,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 55.845,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 56.045,
+   "dur": 0.1
+  },
+  {
+   "palabra": "parte",
+   "inicio": 56.145,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 56.365,
+   "dur": 0.28
+  }
+ ]
+}
