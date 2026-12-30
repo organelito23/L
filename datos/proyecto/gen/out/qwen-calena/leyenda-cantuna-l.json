@@ -1,0 +1,517 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En Quito, Ecuador, hay una iglesia a la que todavía le falta una piedra. Cantuña tenía que construirla en seis meses. Pero se le acabó el tiempo, y la iglesia no estaba lista. Entonces hizo un pacto con el diablo. Si la iglesia quedaba completa antes del amanecer, el diablo se quedaba con su alma. Miles de diablitos trabajaron toda la noche. Y al amanecer, la iglesia estaba lista. Pero Cantuña sonrió. Había escondido una piedra. Y como faltaba una sola, el diablo se fue sin nada. Dicen que esa piedra todavía no la han puesto. Y vos, ¿te la jugarías? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Quito,",
+   "inicio": 0.18,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Ecuador,",
+   "inicio": 0.82,
+   "dur": 0.42
+  },
+  {
+   "palabra": "hay",
+   "inicio": 1.88,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 2.02,
+   "dur": 0.14
+  },
+  {
+   "palabra": "iglesia",
+   "inicio": 2.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.52,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.64,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.66,
+   "dur": 0.14
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 2.8,
+   "dur": 0.34
+  },
+  {
+   "palabra": "le",
+   "inicio": 3.14,
+   "dur": 0.16
+  },
+  {
+   "palabra": "falta",
+   "inicio": 3.3,
+   "dur": 0.24
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.54,
+   "dur": 0.2
+  },
+  {
+   "palabra": "piedra.",
+   "inicio": 3.74,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Cantuña",
+   "inicio": 4.657,
+   "dur": 0.46
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 5.117,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.377,
+   "dur": 0.18
+  },
+  {
+   "palabra": "construirla",
+   "inicio": 5.557,
+   "dur": 0.68
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.237,
+   "dur": 0.18
+  },
+  {
+   "palabra": "seis",
+   "inicio": 6.417,
+   "dur": 0.22
+  },
+  {
+   "palabra": "meses.",
+   "inicio": 6.637,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 7.746,
+   "dur": 0.225
+  },
+  {
+   "palabra": "se",
+   "inicio": 7.997,
+   "dur": 0.225
+  },
+  {
+   "palabra": "le",
+   "inicio": 8.247,
+   "dur": 0.225
+  },
+  {
+   "palabra": "acabó",
+   "inicio": 8.498,
+   "dur": 0.225
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.748,
+   "dur": 0.225
+  },
+  {
+   "palabra": "tiempo,",
+   "inicio": 8.999,
+   "dur": 0.225
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.249,
+   "dur": 0.225
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.5,
+   "dur": 0.225
+  },
+  {
+   "palabra": "iglesia",
+   "inicio": 9.75,
+   "dur": 0.225
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.001,
+   "dur": 0.225
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 10.251,
+   "dur": 0.225
+  },
+  {
+   "palabra": "lista.",
+   "inicio": 10.502,
+   "dur": 0.225
+  },
+  {
+   "palabra": "Entonces",
+   "inicio": 11.428,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hizo",
+   "inicio": 11.788,
+   "dur": 0.38
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.168,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pacto",
+   "inicio": 12.308,
+   "dur": 0.42
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.728,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.848,
+   "dur": 0.14
+  },
+  {
+   "palabra": "diablo.",
+   "inicio": 12.988,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Si",
+   "inicio": 13.909,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.309,
+   "dur": 0.1
+  },
+  {
+   "palabra": "iglesia",
+   "inicio": 14.409,
+   "dur": 0.3
+  },
+  {
+   "palabra": "quedaba",
+   "inicio": 14.709,
+   "dur": 0.38
+  },
+  {
+   "palabra": "completa",
+   "inicio": 15.089,
+   "dur": 0.46
+  },
+  {
+   "palabra": "antes",
+   "inicio": 15.549,
+   "dur": 0.34
+  },
+  {
+   "palabra": "del",
+   "inicio": 15.889,
+   "dur": 0.22
+  },
+  {
+   "palabra": "amanecer,",
+   "inicio": 16.109,
+   "dur": 0.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.109,
+   "dur": 0.1
+  },
+  {
+   "palabra": "diablo",
+   "inicio": 17.209,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.589,
+   "dur": 0.16
+  },
+  {
+   "palabra": "quedaba",
+   "inicio": 17.749,
+   "dur": 0.32
+  },
+  {
+   "palabra": "con",
+   "inicio": 18.069,
+   "dur": 0.18
+  },
+  {
+   "palabra": "su",
+   "inicio": 18.249,
+   "dur": 0.16
+  },
+  {
+   "palabra": "alma.",
+   "inicio": 18.409,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Miles",
+   "inicio": 19.222,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.502,
+   "dur": 0.3
+  },
+  {
+   "palabra": "diablitos",
+   "inicio": 19.802,
+   "dur": 0.5
+  },
+  {
+   "palabra": "trabajaron",
+   "inicio": 20.302,
+   "dur": 0.58
+  },
+  {
+   "palabra": "toda",
+   "inicio": 20.882,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.082,
+   "dur": 0.2
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 21.282,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 22.127,
+   "dur": 0.18
+  },
+  {
+   "palabra": "al",
+   "inicio": 22.307,
+   "dur": 0.12
+  },
+  {
+   "palabra": "amanecer,",
+   "inicio": 22.427,
+   "dur": 0.62
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.427,
+   "dur": 0.24
+  },
+  {
+   "palabra": "iglesia",
+   "inicio": 23.667,
+   "dur": 0.36
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 24.027,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lista.",
+   "inicio": 24.287,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 25.251,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Cantuña",
+   "inicio": 25.431,
+   "dur": 0.52
+  },
+  {
+   "palabra": "sonrió.",
+   "inicio": 25.951,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Había",
+   "inicio": 27.032,
+   "dur": 0.3
+  },
+  {
+   "palabra": "escondido",
+   "inicio": 27.332,
+   "dur": 0.48
+  },
+  {
+   "palabra": "una",
+   "inicio": 27.812,
+   "dur": 0.14
+  },
+  {
+   "palabra": "piedra.",
+   "inicio": 27.952,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 28.936,
+   "dur": 0.12
+  },
+  {
+   "palabra": "como",
+   "inicio": 29.056,
+   "dur": 0.18
+  },
+  {
+   "palabra": "faltaba",
+   "inicio": 29.236,
+   "dur": 0.44
+  },
+  {
+   "palabra": "una",
+   "inicio": 29.676,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sola,",
+   "inicio": 29.836,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.716,
+   "dur": 0.32
+  },
+  {
+   "palabra": "diablo",
+   "inicio": 31.036,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 31.416,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fue",
+   "inicio": 31.576,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sin",
+   "inicio": 31.796,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 31.976,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 32.92,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 33.32,
+   "dur": 0.14
+  },
+  {
+   "palabra": "esa",
+   "inicio": 33.46,
+   "dur": 0.16
+  },
+  {
+   "palabra": "piedra",
+   "inicio": 33.62,
+   "dur": 0.4
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 34.02,
+   "dur": 0.36
+  },
+  {
+   "palabra": "no",
+   "inicio": 34.38,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.68,
+   "dur": 0.14
+  },
+  {
+   "palabra": "han",
+   "inicio": 34.82,
+   "dur": 0.14
+  },
+  {
+   "palabra": "puesto.",
+   "inicio": 34.96,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 36.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vos,",
+   "inicio": 36.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "¿te",
+   "inicio": 36.64,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.72,
+   "dur": 0.1
+  },
+  {
+   "palabra": "jugarías?",
+   "inicio": 36.82,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 38.067,
+   "dur": 0.42
+  }
+ ]
+}
