@@ -1,0 +1,452 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En Guayaquil, Ecuador, dicen que de noche camina la Dama Tapada. Es una mujer alta, vestida de negro, con un velo que le tapa la cara. Se les aparece a los hombres borrachos que andan por la calle. Ella camina adelante, y por más que la sigan, nunca la alcanzan. Los lleva por callejones oscuros, lejos del centro. Y cuando se voltea, y se quita el velo, tiene una calavera. Dicen que el que la ve, pierde el juicio, o amanece con el pelo blanco. Vos, la seguirías? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Guayaquil,",
+   "inicio": 0.2,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Ecuador,",
+   "inicio": 0.98,
+   "dur": 0.38
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 1.92,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.38,
+   "dur": 0.1
+  },
+  {
+   "palabra": "noche",
+   "inicio": 2.48,
+   "dur": 0.22
+  },
+  {
+   "palabra": "camina",
+   "inicio": 2.7,
+   "dur": 0.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.2,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Dama",
+   "inicio": 3.34,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Tapada.",
+   "inicio": 3.66,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Es",
+   "inicio": 4.7,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.88,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 5.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alta,",
+   "inicio": 5.24,
+   "dur": 0.38
+  },
+  {
+   "palabra": "vestida",
+   "inicio": 5.94,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.28,
+   "dur": 0.12
+  },
+  {
+   "palabra": "negro,",
+   "inicio": 6.4,
+   "dur": 0.26
+  },
+  {
+   "palabra": "con",
+   "inicio": 7.02,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.24,
+   "dur": 0.14
+  },
+  {
+   "palabra": "velo",
+   "inicio": 7.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.66,
+   "dur": 0.1
+  },
+  {
+   "palabra": "le",
+   "inicio": 7.76,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tapa",
+   "inicio": 7.88,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.1,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cara.",
+   "inicio": 8.24,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Se",
+   "inicio": 9.116,
+   "dur": 0.44
+  },
+  {
+   "palabra": "les",
+   "inicio": 9.556,
+   "dur": 0.12
+  },
+  {
+   "palabra": "aparece",
+   "inicio": 9.676,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.076,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 10.216,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hombres",
+   "inicio": 10.296,
+   "dur": 0.3
+  },
+  {
+   "palabra": "borrachos",
+   "inicio": 10.596,
+   "dur": 0.62
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.216,
+   "dur": 0.16
+  },
+  {
+   "palabra": "andan",
+   "inicio": 11.376,
+   "dur": 0.32
+  },
+  {
+   "palabra": "por",
+   "inicio": 11.696,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.816,
+   "dur": 0.14
+  },
+  {
+   "palabra": "calle.",
+   "inicio": 11.956,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Ella",
+   "inicio": 12.824,
+   "dur": 0.24
+  },
+  {
+   "palabra": "camina",
+   "inicio": 13.064,
+   "dur": 0.36
+  },
+  {
+   "palabra": "adelante,",
+   "inicio": 13.424,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.404,
+   "dur": 0.08
+  },
+  {
+   "palabra": "por",
+   "inicio": 14.484,
+   "dur": 0.14
+  },
+  {
+   "palabra": "más",
+   "inicio": 14.624,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.864,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.984,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sigan,",
+   "inicio": 15.104,
+   "dur": 0.44
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 15.804,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.924,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alcanzan.",
+   "inicio": 16.124,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Los",
+   "inicio": 17.178,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 17.338,
+   "dur": 0.26
+  },
+  {
+   "palabra": "por",
+   "inicio": 17.598,
+   "dur": 0.22
+  },
+  {
+   "palabra": "callejones",
+   "inicio": 17.818,
+   "dur": 0.52
+  },
+  {
+   "palabra": "oscuros,",
+   "inicio": 18.338,
+   "dur": 0.58
+  },
+  {
+   "palabra": "lejos",
+   "inicio": 19.298,
+   "dur": 0.4
+  },
+  {
+   "palabra": "del",
+   "inicio": 19.698,
+   "dur": 0.18
+  },
+  {
+   "palabra": "centro.",
+   "inicio": 19.878,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20.893,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 21.033,
+   "dur": 0.16
+  },
+  {
+   "palabra": "se",
+   "inicio": 21.193,
+   "dur": 0.16
+  },
+  {
+   "palabra": "voltea,",
+   "inicio": 21.353,
+   "dur": 0.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.153,
+   "dur": 0.22
+  },
+  {
+   "palabra": "se",
+   "inicio": 22.373,
+   "dur": 0.12
+  },
+  {
+   "palabra": "quita",
+   "inicio": 22.493,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.713,
+   "dur": 0.1
+  },
+  {
+   "palabra": "velo,",
+   "inicio": 22.813,
+   "dur": 0.3
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 23.413,
+   "dur": 0.28
+  },
+  {
+   "palabra": "una",
+   "inicio": 23.693,
+   "dur": 0.18
+  },
+  {
+   "palabra": "calavera.",
+   "inicio": 23.873,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 24.932,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.332,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.492,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.612,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.752,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ve,",
+   "inicio": 25.892,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pierde",
+   "inicio": 26.412,
+   "dur": 0.38
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.792,
+   "dur": 0.1
+  },
+  {
+   "palabra": "juicio,",
+   "inicio": 26.892,
+   "dur": 0.46
+  },
+  {
+   "palabra": "o",
+   "inicio": 27.612,
+   "dur": 0.22
+  },
+  {
+   "palabra": "amanece",
+   "inicio": 27.832,
+   "dur": 0.42
+  },
+  {
+   "palabra": "con",
+   "inicio": 28.252,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.412,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pelo",
+   "inicio": 28.552,
+   "dur": 0.18
+  },
+  {
+   "palabra": "blanco.",
+   "inicio": 28.732,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 29.741,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.381,
+   "dur": 0.06
+  },
+  {
+   "palabra": "seguirías?",
+   "inicio": 30.441,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 31.603,
+   "dur": 0.42
+  }
+ ]
+}
