@@ -1,1 +1,1 @@
-qwen-calena: ab-ubic-parte2a-l2
+qwen-calena: ab-ubic-parte2b-l
