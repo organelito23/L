@@ -1,1 +1,1 @@
-qwen-calena: ab-audio-parte2a-l
+qwen-calena: ab-audio-parte2b-l
