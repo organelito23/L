@@ -1,0 +1,522 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Este hombre fue tan malo, que ni la tierra lo quiso. En el sur de Brasil le dicen el Corpo Seco. En vida, maltrataba a su propia mamá. Cuando murió, lo enterraron. Pero al otro día, el cuerpo estaba afuera de la tumba. Lo volvieron a enterrar, y la tierra lo volvió a sacar. Ni el cielo ni el infierno lo recibieron. Se fue secando, hasta quedar en puro hueso y pellejo, con las uñas y el pelo creciendo sin parar. Y dicen que todavía camina de noche, por los cruces de caminos. Vos, ¿cómo tratás a tu mamá? Contame en los comentarios.",
+ "palabras": [
+  {
+   "palabra": "Este",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hombre",
+   "inicio": 0.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fue",
+   "inicio": 0.48,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tan",
+   "inicio": 0.68,
+   "dur": 0.2
+  },
+  {
+   "palabra": "malo,",
+   "inicio": 0.88,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.46,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ni",
+   "inicio": 1.54,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.7,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tierra",
+   "inicio": 1.86,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lo",
+   "inicio": 2.08,
+   "dur": 0.18
+  },
+  {
+   "palabra": "quiso.",
+   "inicio": 2.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "En",
+   "inicio": 3.21,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.39,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sur",
+   "inicio": 3.49,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.67,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Brasil",
+   "inicio": 3.81,
+   "dur": 0.38
+  },
+  {
+   "palabra": "le",
+   "inicio": 4.19,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 4.47,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.73,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Corpo",
+   "inicio": 4.89,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Seco.",
+   "inicio": 5.21,
+   "dur": 0.34
+  },
+  {
+   "palabra": "En",
+   "inicio": 6.142,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vida,",
+   "inicio": 6.322,
+   "dur": 0.24
+  },
+  {
+   "palabra": "maltrataba",
+   "inicio": 6.722,
+   "dur": 0.56
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.282,
+   "dur": 0.1
+  },
+  {
+   "palabra": "su",
+   "inicio": 7.382,
+   "dur": 0.1
+  },
+  {
+   "palabra": "propia",
+   "inicio": 7.482,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mamá.",
+   "inicio": 7.722,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 8.683,
+   "dur": 0.18
+  },
+  {
+   "palabra": "murió,",
+   "inicio": 8.863,
+   "dur": 0.46
+  },
+  {
+   "palabra": "lo",
+   "inicio": 9.643,
+   "dur": 0.28
+  },
+  {
+   "palabra": "enterraron.",
+   "inicio": 9.923,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 11.074,
+   "dur": 0.06
+  },
+  {
+   "palabra": "al",
+   "inicio": 11.074,
+   "dur": 0.06
+  },
+  {
+   "palabra": "otro",
+   "inicio": 11.074,
+   "dur": 0.06
+  },
+  {
+   "palabra": "día,",
+   "inicio": 11.074,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.074,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 11.334,
+   "dur": 1.38
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 12.714,
+   "dur": 0.36
+  },
+  {
+   "palabra": "afuera",
+   "inicio": 13.074,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.554,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.674,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tumba.",
+   "inicio": 13.774,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 14.724,
+   "dur": 0.14
+  },
+  {
+   "palabra": "volvieron",
+   "inicio": 14.864,
+   "dur": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.344,
+   "dur": 0.14
+  },
+  {
+   "palabra": "enterrar,",
+   "inicio": 15.484,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.244,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.664,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tierra",
+   "inicio": 16.804,
+   "dur": 0.26
+  },
+  {
+   "palabra": "lo",
+   "inicio": 17.064,
+   "dur": 0.22
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 17.284,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.704,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sacar.",
+   "inicio": 17.784,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Ni",
+   "inicio": 18.682,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.882,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cielo",
+   "inicio": 19.002,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ni",
+   "inicio": 19.262,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.542,
+   "dur": 0.08
+  },
+  {
+   "palabra": "infierno",
+   "inicio": 19.622,
+   "dur": 0.46
+  },
+  {
+   "palabra": "lo",
+   "inicio": 20.082,
+   "dur": 0.16
+  },
+  {
+   "palabra": "recibieron.",
+   "inicio": 20.242,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Se",
+   "inicio": 21.402,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fue",
+   "inicio": 21.602,
+   "dur": 0.18
+  },
+  {
+   "palabra": "secando,",
+   "inicio": 21.782,
+   "dur": 0.54
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 22.562,
+   "dur": 0.36
+  },
+  {
+   "palabra": "quedar",
+   "inicio": 22.922,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 23.202,
+   "dur": 0.2
+  },
+  {
+   "palabra": "puro",
+   "inicio": 23.402,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hueso",
+   "inicio": 23.682,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.062,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pellejo,",
+   "inicio": 24.122,
+   "dur": 0.46
+  },
+  {
+   "palabra": "con",
+   "inicio": 25.102,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 25.242,
+   "dur": 0.18
+  },
+  {
+   "palabra": "uñas",
+   "inicio": 25.422,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.762,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.882,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pelo",
+   "inicio": 25.982,
+   "dur": 0.2
+  },
+  {
+   "palabra": "creciendo",
+   "inicio": 26.182,
+   "dur": 0.52
+  },
+  {
+   "palabra": "sin",
+   "inicio": 26.702,
+   "dur": 0.2
+  },
+  {
+   "palabra": "parar.",
+   "inicio": 26.902,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 27.826,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 27.986,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.266,
+   "dur": 0.16
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 28.426,
+   "dur": 0.32
+  },
+  {
+   "palabra": "camina",
+   "inicio": 28.746,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.226,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 29.346,
+   "dur": 0.32
+  },
+  {
+   "palabra": "por",
+   "inicio": 29.966,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 30.126,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cruces",
+   "inicio": 30.266,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.686,
+   "dur": 0.14
+  },
+  {
+   "palabra": "caminos.",
+   "inicio": 30.826,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 31.948,
+   "dur": 0.36
+  },
+  {
+   "palabra": "¿cómo",
+   "inicio": 32.748,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tratás",
+   "inicio": 32.908,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 33.348,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tu",
+   "inicio": 33.428,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mamá?",
+   "inicio": 33.548,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Contame",
+   "inicio": 34.505,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 34.985,
+   "dur": 0.1
+  },
+  {
+   "palabra": "los",
+   "inicio": 35.085,
+   "dur": 0.08
+  },
+  {
+   "palabra": "comentarios.",
+   "inicio": 35.165,
+   "dur": 0.4
+  }
+ ]
+}
