@@ -1,0 +1,432 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En San Juan, Puerto Rico, hay una garita del año 1634, encima del mar. Le dicen la Garita del Diablo. De noche, los soldados se gritaban de garita en garita: ¡Soldado, alerta! Una noche, el soldado Sánchez no contestó. Y como nadie se atrevió a bajar, esperaron al amanecer. En la garita solo encontraron su uniforme y su fusil. Unos dicen que se lo llevó el diablo. Otros dicen que se fugó con una muchacha. ¿Vos qué creés? A, el diablo. B, la muchacha. Comentá.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "San",
+   "inicio": 0.18,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Juan,",
+   "inicio": 0.38,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Puerto",
+   "inicio": 0.98,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Rico,",
+   "inicio": 1.14,
+   "dur": 0.42
+  },
+  {
+   "palabra": "hay",
+   "inicio": 2.06,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 2.2,
+   "dur": 0.14
+  },
+  {
+   "palabra": "garita",
+   "inicio": 2.34,
+   "dur": 0.4
+  },
+  {
+   "palabra": "del",
+   "inicio": 2.74,
+   "dur": 0.16
+  },
+  {
+   "palabra": "año",
+   "inicio": 2.9,
+   "dur": 0.14
+  },
+  {
+   "palabra": "1634,",
+   "inicio": 3.04,
+   "dur": 1.6
+  },
+  {
+   "palabra": "encima",
+   "inicio": 5.02,
+   "dur": 0.3
+  },
+  {
+   "palabra": "del",
+   "inicio": 5.32,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mar.",
+   "inicio": 5.54,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Le",
+   "inicio": 6.269,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 6.449,
+   "dur": 0.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.729,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Garita",
+   "inicio": 6.929,
+   "dur": 0.42
+  },
+  {
+   "palabra": "del",
+   "inicio": 7.349,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Diablo.",
+   "inicio": 7.549,
+   "dur": 0.32
+  },
+  {
+   "palabra": "De",
+   "inicio": 8.482,
+   "dur": 0.18
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 8.662,
+   "dur": 0.26
+  },
+  {
+   "palabra": "los",
+   "inicio": 9.362,
+   "dur": 0.22
+  },
+  {
+   "palabra": "soldados",
+   "inicio": 9.582,
+   "dur": 0.42
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.002,
+   "dur": 0.18
+  },
+  {
+   "palabra": "gritaban",
+   "inicio": 10.182,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.602,
+   "dur": 0.2
+  },
+  {
+   "palabra": "garita",
+   "inicio": 10.802,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.142,
+   "dur": 0.12
+  },
+  {
+   "palabra": "garita:",
+   "inicio": 11.262,
+   "dur": 0.4
+  },
+  {
+   "palabra": "¡Soldado,",
+   "inicio": 12.342,
+   "dur": 0.5
+  },
+  {
+   "palabra": "alerta!",
+   "inicio": 12.882,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Una",
+   "inicio": 13.886,
+   "dur": 0.2
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 14.086,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.886,
+   "dur": 0.16
+  },
+  {
+   "palabra": "soldado",
+   "inicio": 15.046,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Sánchez",
+   "inicio": 15.486,
+   "dur": 0.4
+  },
+  {
+   "palabra": "no",
+   "inicio": 15.886,
+   "dur": 0.22
+  },
+  {
+   "palabra": "contestó.",
+   "inicio": 16.106,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Y",
+   "inicio": 17.737,
+   "dur": 0.12
+  },
+  {
+   "palabra": "como",
+   "inicio": 17.857,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 18.057,
+   "dur": 0.32
+  },
+  {
+   "palabra": "se",
+   "inicio": 18.377,
+   "dur": 0.2
+  },
+  {
+   "palabra": "atrevió",
+   "inicio": 18.577,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.977,
+   "dur": 0.06
+  },
+  {
+   "palabra": "bajar,",
+   "inicio": 18.997,
+   "dur": 0.5
+  },
+  {
+   "palabra": "esperaron",
+   "inicio": 19.697,
+   "dur": 0.68
+  },
+  {
+   "palabra": "al",
+   "inicio": 20.377,
+   "dur": 0.14
+  },
+  {
+   "palabra": "amanecer.",
+   "inicio": 20.517,
+   "dur": 0.46
+  },
+  {
+   "palabra": "En",
+   "inicio": 21.603,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.723,
+   "dur": 0.1
+  },
+  {
+   "palabra": "garita",
+   "inicio": 21.823,
+   "dur": 0.3
+  },
+  {
+   "palabra": "solo",
+   "inicio": 22.123,
+   "dur": 0.24
+  },
+  {
+   "palabra": "encontraron",
+   "inicio": 22.363,
+   "dur": 0.6
+  },
+  {
+   "palabra": "su",
+   "inicio": 22.963,
+   "dur": 0.14
+  },
+  {
+   "palabra": "uniforme",
+   "inicio": 23.103,
+   "dur": 0.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.663,
+   "dur": 0.1
+  },
+  {
+   "palabra": "su",
+   "inicio": 23.763,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fusil.",
+   "inicio": 23.883,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Unos",
+   "inicio": 24.866,
+   "dur": 0.32
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 25.186,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.446,
+   "dur": 0.16
+  },
+  {
+   "palabra": "se",
+   "inicio": 25.606,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lo",
+   "inicio": 25.726,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llevó",
+   "inicio": 25.846,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.106,
+   "dur": 0.1
+  },
+  {
+   "palabra": "diablo.",
+   "inicio": 26.206,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Otros",
+   "inicio": 27.141,
+   "dur": 0.36
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 27.501,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.861,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 28.041,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fugó",
+   "inicio": 28.181,
+   "dur": 0.38
+  },
+  {
+   "palabra": "con",
+   "inicio": 28.561,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 28.741,
+   "dur": 0.16
+  },
+  {
+   "palabra": "muchacha.",
+   "inicio": 28.901,
+   "dur": 0.48
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 29.919,
+   "dur": 0.28
+  },
+  {
+   "palabra": "qué",
+   "inicio": 30.199,
+   "dur": 0.14
+  },
+  {
+   "palabra": "creés?",
+   "inicio": 30.339,
+   "dur": 0.34
+  },
+  {
+   "palabra": "A,",
+   "inicio": 31.35,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 31.85,
+   "dur": 0.14
+  },
+  {
+   "palabra": "diablo.",
+   "inicio": 31.99,
+   "dur": 0.36
+  },
+  {
+   "palabra": "B,",
+   "inicio": 32.96,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.42,
+   "dur": 0.14
+  },
+  {
+   "palabra": "muchacha.",
+   "inicio": 33.56,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Comentá.",
+   "inicio": 35.141,
+   "dur": 0.4
+  }
+ ]
+}
