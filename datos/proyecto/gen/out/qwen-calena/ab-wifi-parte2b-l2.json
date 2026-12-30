@@ -1,0 +1,237 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Me conecté a la red. En el celular se abrió una página sola. Era una cámara en vivo de mi cuarto, vista desde arriba. Me vi a mí mismo, mirando el celular. Y en la imagen, detrás de mí, alguien me estaba mirando.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.3,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.42,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Me",
+   "inicio": 1.147,
+   "dur": 0.12
+  },
+  {
+   "palabra": "conecté",
+   "inicio": 1.267,
+   "dur": 0.46
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.727,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.787,
+   "dur": 0.1
+  },
+  {
+   "palabra": "red.",
+   "inicio": 1.887,
+   "dur": 0.2
+  },
+  {
+   "palabra": "En",
+   "inicio": 2.854,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.014,
+   "dur": 0.1
+  },
+  {
+   "palabra": "celular",
+   "inicio": 3.114,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 3.494,
+   "dur": 0.24
+  },
+  {
+   "palabra": "abrió",
+   "inicio": 3.734,
+   "dur": 0.26
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.994,
+   "dur": 0.16
+  },
+  {
+   "palabra": "página",
+   "inicio": 4.154,
+   "dur": 0.32
+  },
+  {
+   "palabra": "sola.",
+   "inicio": 4.474,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Era",
+   "inicio": 6.022,
+   "dur": 0.48
+  },
+  {
+   "palabra": "una",
+   "inicio": 6.502,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cámara",
+   "inicio": 6.722,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.062,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vivo",
+   "inicio": 7.262,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.462,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mi",
+   "inicio": 7.642,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto,",
+   "inicio": 7.742,
+   "dur": 0.36
+  },
+  {
+   "palabra": "vista",
+   "inicio": 8.522,
+   "dur": 0.42
+  },
+  {
+   "palabra": "desde",
+   "inicio": 8.942,
+   "dur": 0.28
+  },
+  {
+   "palabra": "arriba.",
+   "inicio": 9.222,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Me",
+   "inicio": 10.288,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vi",
+   "inicio": 10.508,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.668,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mí",
+   "inicio": 10.768,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mismo,",
+   "inicio": 10.888,
+   "dur": 0.36
+  },
+  {
+   "palabra": "mirando",
+   "inicio": 11.588,
+   "dur": 0.42
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.008,
+   "dur": 0.1
+  },
+  {
+   "palabra": "celular.",
+   "inicio": 12.108,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Y",
+   "inicio": 13.072,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.232,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.332,
+   "dur": 0.1
+  },
+  {
+   "palabra": "imagen,",
+   "inicio": 13.432,
+   "dur": 0.38
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 14.252,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.592,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mí,",
+   "inicio": 14.692,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 15.292,
+   "dur": 0.26
+  },
+  {
+   "palabra": "me",
+   "inicio": 15.552,
+   "dur": 0.16
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 15.712,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mirando.",
+   "inicio": 15.932,
+   "dur": 0.42
+  }
+ ]
+}
