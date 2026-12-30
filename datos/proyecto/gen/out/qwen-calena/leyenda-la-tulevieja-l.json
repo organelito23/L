@@ -1,0 +1,487 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si estás en las montañas de Escazú, en Costa Rica, y alguien te invita a bailar en medio del monte, no aceptés. Puede ser la Tulevieja. Tiene cara de vieja, y cuerpo de pájaro, con unas alas enormes. Dicen que por donde pasa, la sigue una fila de hormigas. Vive escondida en el Pico Blanco, y baja de la montaña a buscar gente. Pero tiene una debilidad. Le encanta bailar. Cuentan que un hombre la amarró con un bejuco, y se la llevó a bailar a la fiesta del pueblo. Vos, bailarías con la Tulevieja? Contame.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "estás",
+   "inicio": 0.18,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.44,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 0.56,
+   "dur": 0.1
+  },
+  {
+   "palabra": "montañas",
+   "inicio": 0.66,
+   "dur": 0.54
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Escazú,",
+   "inicio": 1.32,
+   "dur": 0.46
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.28,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Costa",
+   "inicio": 2.36,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Rica,",
+   "inicio": 2.54,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.62,
+   "dur": 0.1
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 3.72,
+   "dur": 0.28
+  },
+  {
+   "palabra": "te",
+   "inicio": 4.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "invita",
+   "inicio": 4.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.54,
+   "dur": 0.06
+  },
+  {
+   "palabra": "bailar",
+   "inicio": 4.6,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.96,
+   "dur": 0.1
+  },
+  {
+   "palabra": "medio",
+   "inicio": 5.06,
+   "dur": 0.2
+  },
+  {
+   "palabra": "del",
+   "inicio": 5.26,
+   "dur": 0.2
+  },
+  {
+   "palabra": "monte,",
+   "inicio": 5.46,
+   "dur": 0.3
+  },
+  {
+   "palabra": "no",
+   "inicio": 6.26,
+   "dur": 0.2
+  },
+  {
+   "palabra": "aceptés.",
+   "inicio": 6.46,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Puede",
+   "inicio": 7.648,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ser",
+   "inicio": 7.888,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.108,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Tulevieja.",
+   "inicio": 8.268,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Tiene",
+   "inicio": 9.446,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cara",
+   "inicio": 9.666,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.926,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vieja,",
+   "inicio": 10.086,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.046,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 11.066,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.386,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pájaro,",
+   "inicio": 11.546,
+   "dur": 0.48
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.486,
+   "dur": 0.18
+  },
+  {
+   "palabra": "unas",
+   "inicio": 12.666,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alas",
+   "inicio": 12.866,
+   "dur": 0.32
+  },
+  {
+   "palabra": "enormes.",
+   "inicio": 13.186,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 14.405,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.805,
+   "dur": 0.16
+  },
+  {
+   "palabra": "por",
+   "inicio": 14.965,
+   "dur": 0.22
+  },
+  {
+   "palabra": "donde",
+   "inicio": 15.185,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pasa,",
+   "inicio": 15.365,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.165,
+   "dur": 0.26
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 16.425,
+   "dur": 0.26
+  },
+  {
+   "palabra": "una",
+   "inicio": 16.685,
+   "dur": 0.22
+  },
+  {
+   "palabra": "fila",
+   "inicio": 16.905,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.265,
+   "dur": 0.06
+  },
+  {
+   "palabra": "hormigas.",
+   "inicio": 17.325,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Vive",
+   "inicio": 18.511,
+   "dur": 0.28
+  },
+  {
+   "palabra": "escondida",
+   "inicio": 18.791,
+   "dur": 0.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.391,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.491,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Pico",
+   "inicio": 19.591,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Blanco,",
+   "inicio": 19.851,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.551,
+   "dur": 0.18
+  },
+  {
+   "palabra": "baja",
+   "inicio": 20.731,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.951,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.131,
+   "dur": 0.1
+  },
+  {
+   "palabra": "montaña",
+   "inicio": 21.231,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.751,
+   "dur": 0.08
+  },
+  {
+   "palabra": "buscar",
+   "inicio": 21.831,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gente.",
+   "inicio": 21.991,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 23.104,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 23.284,
+   "dur": 0.3
+  },
+  {
+   "palabra": "una",
+   "inicio": 23.584,
+   "dur": 0.2
+  },
+  {
+   "palabra": "debilidad.",
+   "inicio": 23.784,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Le",
+   "inicio": 24.987,
+   "dur": 0.16
+  },
+  {
+   "palabra": "encanta",
+   "inicio": 25.147,
+   "dur": 0.3
+  },
+  {
+   "palabra": "bailar.",
+   "inicio": 25.447,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Cuentan",
+   "inicio": 26.428,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.788,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 26.928,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hombre",
+   "inicio": 27.088,
+   "dur": 0.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.368,
+   "dur": 0.24
+  },
+  {
+   "palabra": "amarró",
+   "inicio": 27.608,
+   "dur": 0.44
+  },
+  {
+   "palabra": "con",
+   "inicio": 28.048,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 28.188,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bejuco,",
+   "inicio": 28.288,
+   "dur": 0.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.228,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 29.468,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.548,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llevó",
+   "inicio": 29.668,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.968,
+   "dur": 0.06
+  },
+  {
+   "palabra": "bailar",
+   "inicio": 30.008,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.408,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.448,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fiesta",
+   "inicio": 30.548,
+   "dur": 0.38
+  },
+  {
+   "palabra": "del",
+   "inicio": 30.928,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pueblo.",
+   "inicio": 31.088,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 32.006,
+   "dur": 0.42
+  },
+  {
+   "palabra": "bailarías",
+   "inicio": 32.626,
+   "dur": 0.4
+  },
+  {
+   "palabra": "con",
+   "inicio": 33.026,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.166,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Tulevieja?",
+   "inicio": 33.286,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 34.448,
+   "dur": 0.42
+  }
+ ]
+}
