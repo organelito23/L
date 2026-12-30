@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Me fui de campamento con mis amigos. A medianoche, alguien abrió el cierre de mi carpa, un poquito. Una voz me dijo, salí, vení a ver esto. Era la voz de Mateo. Pero en ese momento, Mateo me escribió al celular. Decía, yo no estoy ahí. Estoy en mi carpa, y alguien está caminando entre las carpas. Abro la carpa, o me quedo callado. Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Me",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fui",
+   "inicio": 0.14,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.3,
+   "dur": 0.14
+  },
+  {
+   "palabra": "campamento",
+   "inicio": 0.44,
+   "dur": 0.5
+  },
+  {
+   "palabra": "con",
+   "inicio": 0.94,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mis",
+   "inicio": 1.14,
+   "dur": 0.14
+  },
+  {
+   "palabra": "amigos.",
+   "inicio": 1.28,
+   "dur": 0.32
+  },
+  {
+   "palabra": "A",
+   "inicio": 2.346,
+   "dur": 0.12
+  },
+  {
+   "palabra": "medianoche,",
+   "inicio": 2.466,
+   "dur": 0.64
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 3.366,
+   "dur": 0.36
+  },
+  {
+   "palabra": "abrió",
+   "inicio": 3.726,
+   "dur": 0.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.086,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cierre",
+   "inicio": 4.186,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.546,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mi",
+   "inicio": 4.606,
+   "dur": 0.1
+  },
+  {
+   "palabra": "carpa,",
+   "inicio": 4.706,
+   "dur": 0.42
+  },
+  {
+   "palabra": "un",
+   "inicio": 5.426,
+   "dur": 0.1
+  },
+  {
+   "palabra": "poquito.",
+   "inicio": 5.526,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Una",
+   "inicio": 6.535,
+   "dur": 0.2
+  },
+  {
+   "palabra": "voz",
+   "inicio": 6.735,
+   "dur": 0.22
+  },
+  {
+   "palabra": "me",
+   "inicio": 6.955,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dijo,",
+   "inicio": 7.095,
+   "dur": 0.24
+  },
+  {
+   "palabra": "salí,",
+   "inicio": 7.795,
+   "dur": 0.44
+  },
+  {
+   "palabra": "vení",
+   "inicio": 8.615,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.955,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ver",
+   "inicio": 9.035,
+   "dur": 0.14
+  },
+  {
+   "palabra": "esto.",
+   "inicio": 9.175,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Era",
+   "inicio": 10.02,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.26,
+   "dur": 0.12
+  },
+  {
+   "palabra": "voz",
+   "inicio": 10.38,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.62,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Mateo.",
+   "inicio": 10.74,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 11.655,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.815,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ese",
+   "inicio": 11.995,
+   "dur": 0.16
+  },
+  {
+   "palabra": "momento,",
+   "inicio": 12.155,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Mateo",
+   "inicio": 12.595,
+   "dur": 0.38
+  },
+  {
+   "palabra": "me",
+   "inicio": 12.975,
+   "dur": 0.12
+  },
+  {
+   "palabra": "escribió",
+   "inicio": 13.095,
+   "dur": 0.4
+  },
+  {
+   "palabra": "al",
+   "inicio": 13.495,
+   "dur": 0.06
+  },
+  {
+   "palabra": "celular.",
+   "inicio": 13.555,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Decía,",
+   "inicio": 14.524,
+   "dur": 0.52
+  },
+  {
+   "palabra": "yo",
+   "inicio": 15.384,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 15.644,
+   "dur": 0.2
+  },
+  {
+   "palabra": "estoy",
+   "inicio": 15.844,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ahí.",
+   "inicio": 16.044,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Estoy",
+   "inicio": 16.967,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.227,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mi",
+   "inicio": 17.367,
+   "dur": 0.12
+  },
+  {
+   "palabra": "carpa,",
+   "inicio": 17.487,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.227,
+   "dur": 0.24
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 18.467,
+   "dur": 0.24
+  },
+  {
+   "palabra": "está",
+   "inicio": 18.707,
+   "dur": 0.22
+  },
+  {
+   "palabra": "caminando",
+   "inicio": 18.927,
+   "dur": 0.5
+  },
+  {
+   "palabra": "entre",
+   "inicio": 19.427,
+   "dur": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 19.587,
+   "dur": 0.18
+  },
+  {
+   "palabra": "carpas.",
+   "inicio": 19.767,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Abro",
+   "inicio": 20.825,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.125,
+   "dur": 0.12
+  },
+  {
+   "palabra": "carpa,",
+   "inicio": 21.245,
+   "dur": 0.42
+  },
+  {
+   "palabra": "o",
+   "inicio": 22.065,
+   "dur": 0.06
+  },
+  {
+   "palabra": "me",
+   "inicio": 22.105,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quedo",
+   "inicio": 22.245,
+   "dur": 0.24
+  },
+  {
+   "palabra": "callado.",
+   "inicio": 22.485,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 23.502,
+   "dur": 0.5
+  },
+  {
+   "palabra": "A",
+   "inicio": 24.002,
+   "dur": 0.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 24.562,
+   "dur": 0.18
+  },
+  {
+   "palabra": "B.",
+   "inicio": 24.742,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 25.628,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.788,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 25.948,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 26.288,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.608,
+   "dur": 0.16
+  },
+  {
+   "palabra": "parte",
+   "inicio": 26.768,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 27.008,
+   "dur": 0.26
+  }
+ ]
+}
