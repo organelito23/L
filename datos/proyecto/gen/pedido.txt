@@ -1,1 +1,1 @@
-qwen-calena: ab-envivo-parte2a-l2
+qwen-calena: leyenda-la-calchona-l
