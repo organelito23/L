@@ -1,1 +1,1 @@
-qwen-calena: ab-probador-parte2a-l
+qwen-calena: ab-probador-parte2b-l
