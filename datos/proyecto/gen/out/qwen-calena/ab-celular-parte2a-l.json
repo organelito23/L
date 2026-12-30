@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Borré todas las fotos. La galería quedó vacía. Esa noche dejé el celular en la mesa de noche, y apagué la luz. A las tres me despertó el flash. El celular estaba prendido, apuntándome. Y en la galería había una foto nueva. Era yo, despierto, mirando el celular. Y detrás de mí, había alguien.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Borré",
+   "inicio": 1.281,
+   "dur": 0.44
+  },
+  {
+   "palabra": "todas",
+   "inicio": 1.721,
+   "dur": 0.28
+  },
+  {
+   "palabra": "las",
+   "inicio": 2.001,
+   "dur": 0.34
+  },
+  {
+   "palabra": "fotos.",
+   "inicio": 2.341,
+   "dur": 0.28
+  },
+  {
+   "palabra": "La",
+   "inicio": 3.439,
+   "dur": 0.16
+  },
+  {
+   "palabra": "galería",
+   "inicio": 3.599,
+   "dur": 0.46
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 4.059,
+   "dur": 0.3
+  },
+  {
+   "palabra": "vacía.",
+   "inicio": 4.359,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Esa",
+   "inicio": 5.41,
+   "dur": 0.64
+  },
+  {
+   "palabra": "noche",
+   "inicio": 6.05,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dejé",
+   "inicio": 6.29,
+   "dur": 0.42
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.71,
+   "dur": 0.06
+  },
+  {
+   "palabra": "celular",
+   "inicio": 6.77,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.17,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.37,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mesa",
+   "inicio": 7.45,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.69,
+   "dur": 0.16
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 7.85,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.53,
+   "dur": 0.24
+  },
+  {
+   "palabra": "apagué",
+   "inicio": 8.77,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.13,
+   "dur": 0.1
+  },
+  {
+   "palabra": "luz.",
+   "inicio": 9.23,
+   "dur": 0.2
+  },
+  {
+   "palabra": "A",
+   "inicio": 10.172,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 10.292,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tres",
+   "inicio": 10.432,
+   "dur": 0.28
+  },
+  {
+   "palabra": "me",
+   "inicio": 10.712,
+   "dur": 0.2
+  },
+  {
+   "palabra": "despertó",
+   "inicio": 10.912,
+   "dur": 0.54
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.452,
+   "dur": 0.1
+  },
+  {
+   "palabra": "flash.",
+   "inicio": 11.552,
+   "dur": 0.24
+  },
+  {
+   "palabra": "El",
+   "inicio": 12.576,
+   "dur": 0.16
+  },
+  {
+   "palabra": "celular",
+   "inicio": 12.736,
+   "dur": 0.36
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 13.096,
+   "dur": 0.32
+  },
+  {
+   "palabra": "prendido,",
+   "inicio": 13.416,
+   "dur": 0.6
+  },
+  {
+   "palabra": "apuntándome.",
+   "inicio": 14.236,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Y",
+   "inicio": 15.36,
+   "dur": 0.22
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.58,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.68,
+   "dur": 0.1
+  },
+  {
+   "palabra": "galería",
+   "inicio": 15.78,
+   "dur": 0.5
+  },
+  {
+   "palabra": "había",
+   "inicio": 16.28,
+   "dur": 0.28
+  },
+  {
+   "palabra": "una",
+   "inicio": 16.56,
+   "dur": 0.32
+  },
+  {
+   "palabra": "foto",
+   "inicio": 16.88,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nueva.",
+   "inicio": 17.12,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Era",
+   "inicio": 18.109,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yo,",
+   "inicio": 18.289,
+   "dur": 0.26
+  },
+  {
+   "palabra": "despierto,",
+   "inicio": 18.669,
+   "dur": 0.56
+  },
+  {
+   "palabra": "mirando",
+   "inicio": 19.489,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.829,
+   "dur": 0.12
+  },
+  {
+   "palabra": "celular.",
+   "inicio": 19.949,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20.937,
+   "dur": 0.16
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 21.097,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.497,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mí,",
+   "inicio": 21.597,
+   "dur": 0.2
+  },
+  {
+   "palabra": "había",
+   "inicio": 21.977,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alguien.",
+   "inicio": 22.157,
+   "dur": 0.48
+  }
+ ]
+}
