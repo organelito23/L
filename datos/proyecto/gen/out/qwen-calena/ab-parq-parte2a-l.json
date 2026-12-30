@@ -1,0 +1,202 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Me subí y arranqué. Por el retrovisor, el asiento de atrás estaba vacío. Pero el vidrio se empañó otra vez, desde adentro. Como si alguien estuviera respirando. Y en el vaho apareció otro mensaje. Te dije.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Me",
+   "inicio": 1.281,
+   "dur": 0.16
+  },
+  {
+   "palabra": "subí",
+   "inicio": 1.441,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.881,
+   "dur": 0.22
+  },
+  {
+   "palabra": "arranqué.",
+   "inicio": 2.101,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Por",
+   "inicio": 3.17,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.31,
+   "dur": 0.12
+  },
+  {
+   "palabra": "retrovisor,",
+   "inicio": 3.43,
+   "dur": 0.54
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.59,
+   "dur": 0.12
+  },
+  {
+   "palabra": "asiento",
+   "inicio": 4.71,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.05,
+   "dur": 0.16
+  },
+  {
+   "palabra": "atrás",
+   "inicio": 5.21,
+   "dur": 0.26
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 5.47,
+   "dur": 0.34
+  },
+  {
+   "palabra": "vacío.",
+   "inicio": 5.81,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 6.839,
+   "dur": 0.072
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.991,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vidrio",
+   "inicio": 7.111,
+   "dur": 0.4
+  },
+  {
+   "palabra": "se",
+   "inicio": 7.511,
+   "dur": 0.14
+  },
+  {
+   "palabra": "empañó",
+   "inicio": 7.651,
+   "dur": 0.44
+  },
+  {
+   "palabra": "otra",
+   "inicio": 8.091,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vez,",
+   "inicio": 8.231,
+   "dur": 0.32
+  },
+  {
+   "palabra": "desde",
+   "inicio": 9.051,
+   "dur": 0.26
+  },
+  {
+   "palabra": "adentro.",
+   "inicio": 9.311,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Como",
+   "inicio": 10.383,
+   "dur": 0.18
+  },
+  {
+   "palabra": "si",
+   "inicio": 10.563,
+   "dur": 0.16
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 10.723,
+   "dur": 0.24
+  },
+  {
+   "palabra": "estuviera",
+   "inicio": 10.963,
+   "dur": 0.48
+  },
+  {
+   "palabra": "respirando.",
+   "inicio": 11.443,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Y",
+   "inicio": 12.687,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.887,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.987,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vaho",
+   "inicio": 13.087,
+   "dur": 0.3
+  },
+  {
+   "palabra": "apareció",
+   "inicio": 13.387,
+   "dur": 0.56
+  },
+  {
+   "palabra": "otro",
+   "inicio": 13.947,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mensaje.",
+   "inicio": 14.147,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Te",
+   "inicio": 15.24,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dije.",
+   "inicio": 15.36,
+   "dur": 0.24
+  }
+ ]
+}
