@@ -1,0 +1,322 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Bajé al sótano. Y ahí estaba la niña, sentada en el piso, jugando sola. Me miró, y me dijo muy bajito. La que está arriba no soy yo. Desde ayer se parece a mí. Subí corriendo con ella de la mano. El sofá estaba vacío. Y en mi celular, tenía un mensaje nuevo de la mamá. Decía, por qué subiste.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Bajé",
+   "inicio": 1.281,
+   "dur": 0.44
+  },
+  {
+   "palabra": "al",
+   "inicio": 1.721,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sótano.",
+   "inicio": 1.821,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Y",
+   "inicio": 2.814,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 3.034,
+   "dur": 0.2
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 3.234,
+   "dur": 0.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.514,
+   "dur": 0.2
+  },
+  {
+   "palabra": "niña,",
+   "inicio": 3.714,
+   "dur": 0.44
+  },
+  {
+   "palabra": "sentada",
+   "inicio": 4.394,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.874,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.034,
+   "dur": 0.12
+  },
+  {
+   "palabra": "piso,",
+   "inicio": 5.154,
+   "dur": 0.38
+  },
+  {
+   "palabra": "jugando",
+   "inicio": 5.794,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sola.",
+   "inicio": 6.174,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Me",
+   "inicio": 7.164,
+   "dur": 0.16
+  },
+  {
+   "palabra": "miró,",
+   "inicio": 7.324,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.824,
+   "dur": 0.28
+  },
+  {
+   "palabra": "me",
+   "inicio": 8.104,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dijo",
+   "inicio": 8.224,
+   "dur": 0.18
+  },
+  {
+   "palabra": "muy",
+   "inicio": 8.404,
+   "dur": 0.22
+  },
+  {
+   "palabra": "bajito.",
+   "inicio": 8.624,
+   "dur": 0.44
+  },
+  {
+   "palabra": "La",
+   "inicio": 9.68,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.84,
+   "dur": 0.16
+  },
+  {
+   "palabra": "está",
+   "inicio": 10.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "arriba",
+   "inicio": 10.18,
+   "dur": 0.3
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.48,
+   "dur": 0.22
+  },
+  {
+   "palabra": "soy",
+   "inicio": 10.7,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yo.",
+   "inicio": 10.88,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Desde",
+   "inicio": 11.66,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ayer",
+   "inicio": 12.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.34,
+   "dur": 0.18
+  },
+  {
+   "palabra": "parece",
+   "inicio": 12.52,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.74,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mí.",
+   "inicio": 12.98,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Subí",
+   "inicio": 13.818,
+   "dur": 0.38
+  },
+  {
+   "palabra": "corriendo",
+   "inicio": 14.198,
+   "dur": 0.46
+  },
+  {
+   "palabra": "con",
+   "inicio": 14.658,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ella",
+   "inicio": 14.858,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.078,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.198,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mano.",
+   "inicio": 15.318,
+   "dur": 0.26
+  },
+  {
+   "palabra": "El",
+   "inicio": 16.203,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sofá",
+   "inicio": 16.363,
+   "dur": 0.36
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 16.723,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vacío.",
+   "inicio": 16.943,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.018,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.178,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mi",
+   "inicio": 18.298,
+   "dur": 0.1
+  },
+  {
+   "palabra": "celular,",
+   "inicio": 18.398,
+   "dur": 0.42
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 19.178,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 19.398,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mensaje",
+   "inicio": 19.578,
+   "dur": 0.38
+  },
+  {
+   "palabra": "nuevo",
+   "inicio": 19.958,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.178,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.378,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mamá.",
+   "inicio": 20.478,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Decía,",
+   "inicio": 21.34,
+   "dur": 0.58
+  },
+  {
+   "palabra": "por",
+   "inicio": 22.2,
+   "dur": 0.16
+  },
+  {
+   "palabra": "qué",
+   "inicio": 22.36,
+   "dur": 0.14
+  },
+  {
+   "palabra": "subiste.",
+   "inicio": 22.5,
+   "dur": 0.44
+  }
+ ]
+}
