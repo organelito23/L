@@ -1,0 +1,537 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En Lima, Perú, hay una casa tan famosa, que tiene nombre propio: la Casa Matusita. Dicen que en el segundo piso pasan cosas que nadie aguanta. Cuentan que ahí vivió una mujer acusada de bruja, y que antes de morir en la hoguera, maldijo la casa. En los años setenta, un presentador de televisión apostó que se quedaba siete días en el segundo piso. Dicen que salió a las dos horas, y que nunca volvió a ser el mismo. Pero años después, él mismo contó que todo fue para subir el rating. Y en 2016, el segundo piso lo demolieron. ¿Vos te quedarías una noche? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Lima,",
+   "inicio": 0.18,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Perú,",
+   "inicio": 0.64,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hay",
+   "inicio": 1.42,
+   "dur": 0.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 1.58,
+   "dur": 0.14
+  },
+  {
+   "palabra": "casa",
+   "inicio": 1.72,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tan",
+   "inicio": 1.96,
+   "dur": 0.26
+  },
+  {
+   "palabra": "famosa,",
+   "inicio": 2.22,
+   "dur": 0.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.92,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 3.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nombre",
+   "inicio": 3.22,
+   "dur": 0.28
+  },
+  {
+   "palabra": "propio:",
+   "inicio": 3.5,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.44,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Casa",
+   "inicio": 4.54,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Matusita.",
+   "inicio": 4.78,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 6.012,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.412,
+   "dur": 0.14
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.552,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.672,
+   "dur": 0.1
+  },
+  {
+   "palabra": "segundo",
+   "inicio": 6.772,
+   "dur": 0.28
+  },
+  {
+   "palabra": "piso",
+   "inicio": 7.052,
+   "dur": 0.44
+  },
+  {
+   "palabra": "pasan",
+   "inicio": 7.492,
+   "dur": 0.36
+  },
+  {
+   "palabra": "cosas",
+   "inicio": 7.852,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.112,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 8.332,
+   "dur": 0.26
+  },
+  {
+   "palabra": "aguanta.",
+   "inicio": 8.592,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Cuentan",
+   "inicio": 9.618,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.998,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 10.138,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vivió",
+   "inicio": 10.298,
+   "dur": 0.36
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.658,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 10.818,
+   "dur": 0.28
+  },
+  {
+   "palabra": "acusada",
+   "inicio": 11.098,
+   "dur": 0.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.618,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bruja,",
+   "inicio": 11.758,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.378,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 12.758,
+   "dur": 0.1
+  },
+  {
+   "palabra": "antes",
+   "inicio": 12.858,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.058,
+   "dur": 0.16
+  },
+  {
+   "palabra": "morir",
+   "inicio": 13.218,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.498,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.598,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hoguera,",
+   "inicio": 13.698,
+   "dur": 0.32
+  },
+  {
+   "palabra": "maldijo",
+   "inicio": 14.358,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.798,
+   "dur": 0.14
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 14.938,
+   "dur": 0.24
+  },
+  {
+   "palabra": "En",
+   "inicio": 15.848,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 15.988,
+   "dur": 0.1
+  },
+  {
+   "palabra": "años",
+   "inicio": 16.088,
+   "dur": 0.22
+  },
+  {
+   "palabra": "setenta,",
+   "inicio": 16.308,
+   "dur": 0.5
+  },
+  {
+   "palabra": "un",
+   "inicio": 17.188,
+   "dur": 0.1
+  },
+  {
+   "palabra": "presentador",
+   "inicio": 17.288,
+   "dur": 0.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.808,
+   "dur": 0.12
+  },
+  {
+   "palabra": "televisión",
+   "inicio": 17.928,
+   "dur": 0.6
+  },
+  {
+   "palabra": "apostó",
+   "inicio": 18.528,
+   "dur": 0.56
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.088,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.128,
+   "dur": 0.12
+  },
+  {
+   "palabra": "quedaba",
+   "inicio": 19.248,
+   "dur": 0.28
+  },
+  {
+   "palabra": "siete",
+   "inicio": 19.528,
+   "dur": 0.28
+  },
+  {
+   "palabra": "días",
+   "inicio": 19.808,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.148,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.368,
+   "dur": 0.1
+  },
+  {
+   "palabra": "segundo",
+   "inicio": 20.468,
+   "dur": 0.26
+  },
+  {
+   "palabra": "piso.",
+   "inicio": 20.728,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 21.636,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.076,
+   "dur": 0.12
+  },
+  {
+   "palabra": "salió",
+   "inicio": 22.196,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.556,
+   "dur": 0.08
+  },
+  {
+   "palabra": "las",
+   "inicio": 22.636,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dos",
+   "inicio": 22.776,
+   "dur": 0.2
+  },
+  {
+   "palabra": "horas,",
+   "inicio": 22.976,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.676,
+   "dur": 0.06
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.736,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 23.856,
+   "dur": 0.2
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 24.056,
+   "dur": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.536,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ser",
+   "inicio": 24.636,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.796,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mismo.",
+   "inicio": 24.916,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 25.723,
+   "dur": 0.22
+  },
+  {
+   "palabra": "años",
+   "inicio": 25.943,
+   "dur": 0.24
+  },
+  {
+   "palabra": "después,",
+   "inicio": 26.183,
+   "dur": 0.44
+  },
+  {
+   "palabra": "él",
+   "inicio": 26.943,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 27.043,
+   "dur": 0.28
+  },
+  {
+   "palabra": "contó",
+   "inicio": 27.323,
+   "dur": 0.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.763,
+   "dur": 0.1
+  },
+  {
+   "palabra": "todo",
+   "inicio": 27.863,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fue",
+   "inicio": 28.123,
+   "dur": 0.32
+  },
+  {
+   "palabra": "para",
+   "inicio": 28.443,
+   "dur": 0.2
+  },
+  {
+   "palabra": "subir",
+   "inicio": 28.643,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.883,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rating.",
+   "inicio": 29.063,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Y",
+   "inicio": 30.042,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.302,
+   "dur": 0.16
+  },
+  {
+   "palabra": "2016,",
+   "inicio": 30.462,
+   "dur": 0.76
+  },
+  {
+   "palabra": "el",
+   "inicio": 31.542,
+   "dur": 0.24
+  },
+  {
+   "palabra": "segundo",
+   "inicio": 31.782,
+   "dur": 0.26
+  },
+  {
+   "palabra": "piso",
+   "inicio": 32.042,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lo",
+   "inicio": 32.382,
+   "dur": 0.1
+  },
+  {
+   "palabra": "demolieron.",
+   "inicio": 32.482,
+   "dur": 0.48
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 33.599,
+   "dur": 0.3
+  },
+  {
+   "palabra": "te",
+   "inicio": 33.899,
+   "dur": 0.08
+  },
+  {
+   "palabra": "quedarías",
+   "inicio": 33.979,
+   "dur": 0.42
+  },
+  {
+   "palabra": "una",
+   "inicio": 34.399,
+   "dur": 0.14
+  },
+  {
+   "palabra": "noche?",
+   "inicio": 34.539,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 35.407,
+   "dur": 0.42
+  }
+ ]
+}
