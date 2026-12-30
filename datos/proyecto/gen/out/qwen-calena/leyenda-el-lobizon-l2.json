@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En el campo de Argentina, dicen que el séptimo hijo varón se convierte en lobizón. En las noches de luna llena, a la medianoche, se transforma en un perro enorme y peludo, con orejas grandes y ojos de fuego. Anda por el campo y los cementerios, y al amanecer vuelve a ser hombre. Y aunque no lo creás, en Argentina el presidente es padrino de los séptimos hijos. Vos, qué número de hijo sos? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "campo",
+   "inicio": 0.28,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.54,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Argentina,",
+   "inicio": 0.7,
+   "dur": 0.52
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 1.64,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "séptimo",
+   "inicio": 2.3,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hijo",
+   "inicio": 2.7,
+   "dur": 0.2
+  },
+  {
+   "palabra": "varón",
+   "inicio": 2.9,
+   "dur": 0.42
+  },
+  {
+   "palabra": "se",
+   "inicio": 3.32,
+   "dur": 0.14
+  },
+  {
+   "palabra": "convierte",
+   "inicio": 3.46,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.88,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lobizón.",
+   "inicio": 3.98,
+   "dur": 0.46
+  },
+  {
+   "palabra": "En",
+   "inicio": 4.998,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 5.138,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noches",
+   "inicio": 5.258,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.678,
+   "dur": 0.1
+  },
+  {
+   "palabra": "luna",
+   "inicio": 5.778,
+   "dur": 0.24
+  },
+  {
+   "palabra": "llena,",
+   "inicio": 6.018,
+   "dur": 0.68
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.718,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.938,
+   "dur": 0.1
+  },
+  {
+   "palabra": "medianoche,",
+   "inicio": 7.038,
+   "dur": 0.74
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.158,
+   "dur": 0.16
+  },
+  {
+   "palabra": "transforma",
+   "inicio": 8.318,
+   "dur": 0.64
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.958,
+   "dur": 0.1
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.058,
+   "dur": 0.12
+  },
+  {
+   "palabra": "perro",
+   "inicio": 9.178,
+   "dur": 0.4
+  },
+  {
+   "palabra": "enorme",
+   "inicio": 9.578,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.998,
+   "dur": 0.12
+  },
+  {
+   "palabra": "peludo,",
+   "inicio": 10.118,
+   "dur": 0.46
+  },
+  {
+   "palabra": "con",
+   "inicio": 10.958,
+   "dur": 0.32
+  },
+  {
+   "palabra": "orejas",
+   "inicio": 11.278,
+   "dur": 0.34
+  },
+  {
+   "palabra": "grandes",
+   "inicio": 11.618,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.998,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 12.258,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.418,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fuego.",
+   "inicio": 12.618,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Anda",
+   "inicio": 13.596,
+   "dur": 0.22
+  },
+  {
+   "palabra": "por",
+   "inicio": 13.816,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.056,
+   "dur": 0.12
+  },
+  {
+   "palabra": "campo",
+   "inicio": 14.176,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.516,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 14.676,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cementerios,",
+   "inicio": 14.796,
+   "dur": 0.68
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.776,
+   "dur": 0.2
+  },
+  {
+   "palabra": "al",
+   "inicio": 15.976,
+   "dur": 0.1
+  },
+  {
+   "palabra": "amanecer",
+   "inicio": 16.076,
+   "dur": 0.48
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 16.556,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.976,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ser",
+   "inicio": 17.056,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hombre.",
+   "inicio": 17.196,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.07,
+   "dur": 0.2
+  },
+  {
+   "palabra": "aunque",
+   "inicio": 18.27,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 18.43,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lo",
+   "inicio": 18.65,
+   "dur": 0.1
+  },
+  {
+   "palabra": "creás,",
+   "inicio": 18.75,
+   "dur": 0.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.57,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Argentina",
+   "inicio": 19.79,
+   "dur": 0.42
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.21,
+   "dur": 0.2
+  },
+  {
+   "palabra": "presidente",
+   "inicio": 20.41,
+   "dur": 0.44
+  },
+  {
+   "palabra": "es",
+   "inicio": 20.85,
+   "dur": 0.26
+  },
+  {
+   "palabra": "padrino",
+   "inicio": 21.11,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.51,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 21.63,
+   "dur": 0.12
+  },
+  {
+   "palabra": "séptimos",
+   "inicio": 21.75,
+   "dur": 0.46
+  },
+  {
+   "palabra": "hijos.",
+   "inicio": 22.21,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 23.15,
+   "dur": 0.44
+  },
+  {
+   "palabra": "qué",
+   "inicio": 23.97,
+   "dur": 0.1
+  },
+  {
+   "palabra": "número",
+   "inicio": 24.07,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.29,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hijo",
+   "inicio": 24.53,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sos?",
+   "inicio": 24.67,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 25.592,
+   "dur": 0.44
+  }
+ ]
+}
