@@ -1,0 +1,372 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Mi perro, todas las noches a las tres, se sienta a mirar la misma esquina de mi cuarto. Y le gruñe. Anoche dejé el celular grabando. En el video, mi perro mira la esquina. Y desde la esquina, alguien lo mira a él. Agachado. Esta noche, mi perro no está. Lo busco en la esquina, o salgo a buscarlo a la calle. Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Mi",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "perro,",
+   "inicio": 0.18,
+   "dur": 0.52
+  },
+  {
+   "palabra": "todas",
+   "inicio": 1.24,
+   "dur": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 1.4,
+   "dur": 0.26
+  },
+  {
+   "palabra": "noches",
+   "inicio": 1.66,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.02,
+   "dur": 0.1
+  },
+  {
+   "palabra": "las",
+   "inicio": 2.12,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tres,",
+   "inicio": 2.24,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 3.02,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sienta",
+   "inicio": 3.22,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.6,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mirar",
+   "inicio": 3.64,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.94,
+   "dur": 0.08
+  },
+  {
+   "palabra": "misma",
+   "inicio": 4.02,
+   "dur": 0.26
+  },
+  {
+   "palabra": "esquina",
+   "inicio": 4.28,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.74,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 4.84,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 4.94,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Y",
+   "inicio": 5.842,
+   "dur": 0.16
+  },
+  {
+   "palabra": "le",
+   "inicio": 6.002,
+   "dur": 0.1
+  },
+  {
+   "palabra": "gruñe.",
+   "inicio": 6.102,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Anoche",
+   "inicio": 7.05,
+   "dur": 0.44
+  },
+  {
+   "palabra": "dejé",
+   "inicio": 7.49,
+   "dur": 0.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.81,
+   "dur": 0.06
+  },
+  {
+   "palabra": "celular",
+   "inicio": 7.87,
+   "dur": 0.4
+  },
+  {
+   "palabra": "grabando.",
+   "inicio": 8.27,
+   "dur": 0.56
+  },
+  {
+   "palabra": "En",
+   "inicio": 9.458,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.618,
+   "dur": 0.12
+  },
+  {
+   "palabra": "video,",
+   "inicio": 9.738,
+   "dur": 0.3
+  },
+  {
+   "palabra": "mi",
+   "inicio": 10.498,
+   "dur": 0.2
+  },
+  {
+   "palabra": "perro",
+   "inicio": 10.698,
+   "dur": 0.34
+  },
+  {
+   "palabra": "mira",
+   "inicio": 11.038,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.238,
+   "dur": 0.18
+  },
+  {
+   "palabra": "esquina.",
+   "inicio": 11.418,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Y",
+   "inicio": 12.456,
+   "dur": 0.12
+  },
+  {
+   "palabra": "desde",
+   "inicio": 12.576,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.756,
+   "dur": 0.2
+  },
+  {
+   "palabra": "esquina,",
+   "inicio": 12.956,
+   "dur": 0.46
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 13.856,
+   "dur": 0.4
+  },
+  {
+   "palabra": "lo",
+   "inicio": 14.256,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mira",
+   "inicio": 14.436,
+   "dur": 0.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.636,
+   "dur": 0.22
+  },
+  {
+   "palabra": "él.",
+   "inicio": 14.856,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Agachado.",
+   "inicio": 15.621,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Esta",
+   "inicio": 16.803,
+   "dur": 0.26
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 17.063,
+   "dur": 0.32
+  },
+  {
+   "palabra": "mi",
+   "inicio": 17.743,
+   "dur": 0.1
+  },
+  {
+   "palabra": "perro",
+   "inicio": 17.843,
+   "dur": 0.36
+  },
+  {
+   "palabra": "no",
+   "inicio": 18.203,
+   "dur": 0.12
+  },
+  {
+   "palabra": "está.",
+   "inicio": 18.323,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 19.159,
+   "dur": 0.38
+  },
+  {
+   "palabra": "busco",
+   "inicio": 19.539,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.919,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.999,
+   "dur": 0.08
+  },
+  {
+   "palabra": "esquina,",
+   "inicio": 20.079,
+   "dur": 0.62
+  },
+  {
+   "palabra": "o",
+   "inicio": 20.779,
+   "dur": 0.06
+  },
+  {
+   "palabra": "salgo",
+   "inicio": 20.839,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.219,
+   "dur": 0.06
+  },
+  {
+   "palabra": "buscarlo",
+   "inicio": 21.259,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.799,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.879,
+   "dur": 0.08
+  },
+  {
+   "palabra": "calle.",
+   "inicio": 21.959,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 22.793,
+   "dur": 0.42
+  },
+  {
+   "palabra": "A",
+   "inicio": 23.213,
+   "dur": 0.32
+  },
+  {
+   "palabra": "o",
+   "inicio": 23.533,
+   "dur": 0.2
+  },
+  {
+   "palabra": "B.",
+   "inicio": 23.733,
+   "dur": 0.16
+  },
+  {
+   "palabra": "La",
+   "inicio": 24.844,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.004,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 25.164,
+   "dur": 0.32
+  },
+  {
+   "palabra": "es",
+   "inicio": 25.484,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.724,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 25.844,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 26.104,
+   "dur": 0.3
+  }
+ ]
+}
