@@ -1,0 +1,487 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si estás en la selva del Amazonas, en Brasil, y escuchás un grito como de cazador, no le contestés. Puede ser el Mapinguarí. Un gigante peludo, de pelo rojizo, con un solo ojo en la frente. Tiene garras enormes, y lo peor, la boca no la tiene en la cara. La tiene en la barriga. Dicen que grita y grita por la selva, y que si le contestás, viene derechito a donde estás. Algunos científicos creen que la leyenda viene de un perezoso gigante, que vivió hace miles de años. Vos, le contestarías el grito? Contame.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "estás",
+   "inicio": 0.16,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.6,
+   "dur": 0.1
+  },
+  {
+   "palabra": "selva",
+   "inicio": 0.7,
+   "dur": 0.34
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.04,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Amazonas,",
+   "inicio": 1.16,
+   "dur": 0.72
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.02,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Brasil,",
+   "inicio": 2.1,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.12,
+   "dur": 0.06
+  },
+  {
+   "palabra": "escuchás",
+   "inicio": 3.16,
+   "dur": 0.42
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.58,
+   "dur": 0.14
+  },
+  {
+   "palabra": "grito",
+   "inicio": 3.72,
+   "dur": 0.3
+  },
+  {
+   "palabra": "como",
+   "inicio": 4.02,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.2,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cazador,",
+   "inicio": 4.36,
+   "dur": 0.52
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.36,
+   "dur": 0.14
+  },
+  {
+   "palabra": "le",
+   "inicio": 5.5,
+   "dur": 0.12
+  },
+  {
+   "palabra": "contestés.",
+   "inicio": 5.62,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Puede",
+   "inicio": 6.881,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ser",
+   "inicio": 7.121,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.361,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Mapinguarí.",
+   "inicio": 7.501,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Un",
+   "inicio": 8.671,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gigante",
+   "inicio": 8.831,
+   "dur": 0.44
+  },
+  {
+   "palabra": "peludo,",
+   "inicio": 9.271,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.951,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pelo",
+   "inicio": 10.151,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rojizo,",
+   "inicio": 10.351,
+   "dur": 0.5
+  },
+  {
+   "palabra": "con",
+   "inicio": 11.211,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 11.351,
+   "dur": 0.12
+  },
+  {
+   "palabra": "solo",
+   "inicio": 11.471,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ojo",
+   "inicio": 11.711,
+   "dur": 0.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.031,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.131,
+   "dur": 0.08
+  },
+  {
+   "palabra": "frente.",
+   "inicio": 12.211,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Tiene",
+   "inicio": 13.081,
+   "dur": 0.2
+  },
+  {
+   "palabra": "garras",
+   "inicio": 13.281,
+   "dur": 0.38
+  },
+  {
+   "palabra": "enormes,",
+   "inicio": 13.661,
+   "dur": 0.9
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.561,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lo",
+   "inicio": 14.761,
+   "dur": 0.12
+  },
+  {
+   "palabra": "peor,",
+   "inicio": 14.881,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.581,
+   "dur": 0.18
+  },
+  {
+   "palabra": "boca",
+   "inicio": 15.761,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 15.981,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.201,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 16.301,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.541,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.701,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cara.",
+   "inicio": 16.801,
+   "dur": 0.2
+  },
+  {
+   "palabra": "La",
+   "inicio": 17.639,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 17.799,
+   "dur": 0.22
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.019,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.159,
+   "dur": 0.08
+  },
+  {
+   "palabra": "barriga.",
+   "inicio": 18.239,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 19.243,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.663,
+   "dur": 0.14
+  },
+  {
+   "palabra": "grita",
+   "inicio": 19.803,
+   "dur": 0.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.203,
+   "dur": 0.12
+  },
+  {
+   "palabra": "grita",
+   "inicio": 20.323,
+   "dur": 0.3
+  },
+  {
+   "palabra": "por",
+   "inicio": 20.623,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.783,
+   "dur": 0.14
+  },
+  {
+   "palabra": "selva,",
+   "inicio": 20.923,
+   "dur": 0.74
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.663,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.903,
+   "dur": 0.1
+  },
+  {
+   "palabra": "si",
+   "inicio": 22.003,
+   "dur": 0.14
+  },
+  {
+   "palabra": "le",
+   "inicio": 22.143,
+   "dur": 0.12
+  },
+  {
+   "palabra": "contestás,",
+   "inicio": 22.263,
+   "dur": 0.64
+  },
+  {
+   "palabra": "viene",
+   "inicio": 23.163,
+   "dur": 0.34
+  },
+  {
+   "palabra": "derechito",
+   "inicio": 23.503,
+   "dur": 0.64
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.143,
+   "dur": 0.1
+  },
+  {
+   "palabra": "donde",
+   "inicio": 24.243,
+   "dur": 0.12
+  },
+  {
+   "palabra": "estás.",
+   "inicio": 24.363,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Algunos",
+   "inicio": 25.409,
+   "dur": 0.42
+  },
+  {
+   "palabra": "científicos",
+   "inicio": 25.829,
+   "dur": 0.64
+  },
+  {
+   "palabra": "creen",
+   "inicio": 26.469,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.769,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.869,
+   "dur": 0.1
+  },
+  {
+   "palabra": "leyenda",
+   "inicio": 26.969,
+   "dur": 0.48
+  },
+  {
+   "palabra": "viene",
+   "inicio": 27.449,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.709,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 27.929,
+   "dur": 0.1
+  },
+  {
+   "palabra": "perezoso",
+   "inicio": 28.029,
+   "dur": 0.42
+  },
+  {
+   "palabra": "gigante,",
+   "inicio": 28.449,
+   "dur": 0.64
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.529,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vivió",
+   "inicio": 29.689,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hace",
+   "inicio": 30.069,
+   "dur": 0.22
+  },
+  {
+   "palabra": "miles",
+   "inicio": 30.289,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.589,
+   "dur": 0.22
+  },
+  {
+   "palabra": "años.",
+   "inicio": 30.809,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 31.7,
+   "dur": 0.44
+  },
+  {
+   "palabra": "le",
+   "inicio": 32.48,
+   "dur": 0.18
+  },
+  {
+   "palabra": "contestarías",
+   "inicio": 32.66,
+   "dur": 0.62
+  },
+  {
+   "palabra": "el",
+   "inicio": 33.28,
+   "dur": 0.16
+  },
+  {
+   "palabra": "grito?",
+   "inicio": 33.44,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 34.459,
+   "dur": 0.42
+  }
+ ]
+}
