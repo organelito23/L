@@ -1,1 +1,1 @@
-qwen-calena: ab-litera-parte2a-l
+qwen-calena: ab-litera-parte2b-l
