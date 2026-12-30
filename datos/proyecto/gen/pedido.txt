@@ -1,1 +1,1 @@
-qwen-calena: ab-carpa-parte2a-l
+qwen-calena: ab-carpa-parte2b-l
