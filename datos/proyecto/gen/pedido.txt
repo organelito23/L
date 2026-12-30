@@ -1,1 +1,1 @@
-qwen-calena: ab-parq-parte1-l
+qwen-calena: ab-parq-parte2a-l
