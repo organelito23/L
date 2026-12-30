@@ -1,0 +1,2 @@
+voz: qwen-calena
+Ganó la A. Cerré la puerta con llave. Los sensores se apagaron. Silencio. Y entonces, la app dijo: movimiento en tu cuarto.
