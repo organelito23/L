@@ -1,0 +1,292 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Me quedé dormido en el salón, y cuando me desperté, el colegio estaba oscuro y vacío. Entonces sonó el parlante, y dijo mi nombre: Dospelos, por favor acercarse a coordinación. A esa hora ya no hay nadie. ¿Voy a coordinación, o me escondo en el salón? Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Me",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quedé",
+   "inicio": 0.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dormido",
+   "inicio": 0.4,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.76,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.88,
+   "dur": 0.1
+  },
+  {
+   "palabra": "salón,",
+   "inicio": 0.98,
+   "dur": 0.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.78,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 1.92,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me",
+   "inicio": 2.08,
+   "dur": 0.18
+  },
+  {
+   "palabra": "desperté,",
+   "inicio": 2.26,
+   "dur": 0.56
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.98,
+   "dur": 0.08
+  },
+  {
+   "palabra": "colegio",
+   "inicio": 3.06,
+   "dur": 0.44
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 3.5,
+   "dur": 0.2
+  },
+  {
+   "palabra": "oscuro",
+   "inicio": 3.7,
+   "dur": 0.58
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.28,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vacío.",
+   "inicio": 4.4,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Entonces",
+   "inicio": 5.303,
+   "dur": 0.38
+  },
+  {
+   "palabra": "sonó",
+   "inicio": 5.683,
+   "dur": 0.46
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.143,
+   "dur": 0.08
+  },
+  {
+   "palabra": "parlante,",
+   "inicio": 6.223,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.103,
+   "dur": 0.06
+  },
+  {
+   "palabra": "dijo",
+   "inicio": 7.143,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mi",
+   "inicio": 7.363,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nombre:",
+   "inicio": 7.503,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Dospelos,",
+   "inicio": 8.363,
+   "dur": 0.68
+  },
+  {
+   "palabra": "por",
+   "inicio": 9.243,
+   "dur": 0.06
+  },
+  {
+   "palabra": "favor",
+   "inicio": 9.303,
+   "dur": 0.28
+  },
+  {
+   "palabra": "acercarse",
+   "inicio": 9.583,
+   "dur": 0.62
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.203,
+   "dur": 0.12
+  },
+  {
+   "palabra": "coordinación.",
+   "inicio": 10.323,
+   "dur": 0.6
+  },
+  {
+   "palabra": "A",
+   "inicio": 11.588,
+   "dur": 0.36
+  },
+  {
+   "palabra": "esa",
+   "inicio": 11.948,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hora",
+   "inicio": 12.088,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ya",
+   "inicio": 12.308,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 12.488,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hay",
+   "inicio": 12.628,
+   "dur": 0.08
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 12.708,
+   "dur": 0.24
+  },
+  {
+   "palabra": "¿Voy",
+   "inicio": 13.615,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.935,
+   "dur": 0.1
+  },
+  {
+   "palabra": "coordinación,",
+   "inicio": 14.035,
+   "dur": 0.72
+  },
+  {
+   "palabra": "o",
+   "inicio": 15.055,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me",
+   "inicio": 15.255,
+   "dur": 0.12
+  },
+  {
+   "palabra": "escondo",
+   "inicio": 15.375,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.715,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.835,
+   "dur": 0.1
+  },
+  {
+   "palabra": "salón?",
+   "inicio": 15.935,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 16.937,
+   "dur": 0.5
+  },
+  {
+   "palabra": "A",
+   "inicio": 17.437,
+   "dur": 0.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 17.997,
+   "dur": 0.18
+  },
+  {
+   "palabra": "B.",
+   "inicio": 18.177,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 19.062,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.222,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 19.382,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 19.722,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.042,
+   "dur": 0.16
+  },
+  {
+   "palabra": "parte",
+   "inicio": 20.202,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 20.442,
+   "dur": 0.26
+  }
+ ]
+}
