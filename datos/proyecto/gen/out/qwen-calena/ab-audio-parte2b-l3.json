@@ -1,0 +1,217 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Le respondí al audio. Le escribí, quién sos. Me llegó otro audio con mi voz. Soy vos. A mí ya me pasó. Y atrás, en el audio, se escuchaba alguien respirando. Al lado de mi cama. Igual que ahora.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.3,
+   "dur": 0.1
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Le",
+   "inicio": 1.122,
+   "dur": 0.16
+  },
+  {
+   "palabra": "respondí",
+   "inicio": 1.282,
+   "dur": 0.52
+  },
+  {
+   "palabra": "al",
+   "inicio": 1.802,
+   "dur": 0.1
+  },
+  {
+   "palabra": "audio.",
+   "inicio": 1.902,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Le",
+   "inicio": 2.721,
+   "dur": 0.18
+  },
+  {
+   "palabra": "escribí,",
+   "inicio": 2.901,
+   "dur": 0.54
+  },
+  {
+   "palabra": "quién",
+   "inicio": 3.601,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sos.",
+   "inicio": 3.761,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Me",
+   "inicio": 4.701,
+   "dur": 0.16
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 4.861,
+   "dur": 0.2
+  },
+  {
+   "palabra": "otro",
+   "inicio": 5.061,
+   "dur": 0.32
+  },
+  {
+   "palabra": "audio",
+   "inicio": 5.381,
+   "dur": 0.3
+  },
+  {
+   "palabra": "con",
+   "inicio": 5.681,
+   "dur": 0.28
+  },
+  {
+   "palabra": "mi",
+   "inicio": 5.961,
+   "dur": 0.1
+  },
+  {
+   "palabra": "voz.",
+   "inicio": 6.061,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Soy",
+   "inicio": 6.961,
+   "dur": 0.32
+  },
+  {
+   "palabra": "vos.",
+   "inicio": 7.281,
+   "dur": 0.24
+  },
+  {
+   "palabra": "A",
+   "inicio": 8.267,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mí",
+   "inicio": 8.387,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ya",
+   "inicio": 8.567,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me",
+   "inicio": 8.747,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pasó.",
+   "inicio": 8.867,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Y",
+   "inicio": 9.815,
+   "dur": 0.2
+  },
+  {
+   "palabra": "atrás,",
+   "inicio": 10.015,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.735,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.935,
+   "dur": 0.12
+  },
+  {
+   "palabra": "audio,",
+   "inicio": 11.055,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.795,
+   "dur": 0.18
+  },
+  {
+   "palabra": "escuchaba",
+   "inicio": 11.975,
+   "dur": 0.48
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 12.455,
+   "dur": 0.26
+  },
+  {
+   "palabra": "respirando.",
+   "inicio": 12.715,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Al",
+   "inicio": 13.986,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lado",
+   "inicio": 14.206,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.386,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mi",
+   "inicio": 14.546,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cama.",
+   "inicio": 14.646,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Igual",
+   "inicio": 15.55,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 15.93,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ahora.",
+   "inicio": 16.07,
+   "dur": 0.22
+  }
+ ]
+}
