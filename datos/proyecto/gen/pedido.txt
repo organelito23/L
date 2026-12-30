@@ -1,1 +1,1 @@
-qwen-calena: ab-cine-parte2a-l
+qwen-calena: ab-cine-parte2b-l
