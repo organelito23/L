@@ -1,0 +1,477 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En Galicia, España, dicen que a la medianoche pasa la Santa Compaña: una fila de almas con capucha y velas encendidas. Casi nadie las ve. Solo se siente el olor a cera. Adelante va un vivo, cargando una cruz. No se acuerda de nada, pero amanece cansado. Y si te la cruzás, te entrega la cruz, y desde esa noche, el que la carga sos vos. Para salvarte, dicen que hay que hacer un círculo en el suelo, o tirarse boca abajo hasta que pase. ¿Vos te tirarías al suelo, o saldrías corriendo? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Galicia,",
+   "inicio": 0.18,
+   "dur": 0.48
+  },
+  {
+   "palabra": "España,",
+   "inicio": 0.8,
+   "dur": 0.36
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 1.7,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.88,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.06,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.14,
+   "dur": 0.06
+  },
+  {
+   "palabra": "medianoche",
+   "inicio": 2.18,
+   "dur": 0.58
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 2.76,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.02,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Santa",
+   "inicio": 3.2,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Compaña:",
+   "inicio": 3.44,
+   "dur": 0.58
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.44,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fila",
+   "inicio": 4.64,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "almas",
+   "inicio": 5.1,
+   "dur": 0.32
+  },
+  {
+   "palabra": "con",
+   "inicio": 5.42,
+   "dur": 0.18
+  },
+  {
+   "palabra": "capucha",
+   "inicio": 5.6,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.14,
+   "dur": 0.14
+  },
+  {
+   "palabra": "velas",
+   "inicio": 6.28,
+   "dur": 0.32
+  },
+  {
+   "palabra": "encendidas.",
+   "inicio": 6.6,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Casi",
+   "inicio": 7.698,
+   "dur": 0.34
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 8.038,
+   "dur": 0.28
+  },
+  {
+   "palabra": "las",
+   "inicio": 8.318,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ve.",
+   "inicio": 8.518,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 9.648,
+   "dur": 0.44
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.088,
+   "dur": 0.18
+  },
+  {
+   "palabra": "siente",
+   "inicio": 10.268,
+   "dur": 0.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.628,
+   "dur": 0.16
+  },
+  {
+   "palabra": "olor",
+   "inicio": 10.788,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.088,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cera.",
+   "inicio": 11.168,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Adelante",
+   "inicio": 11.97,
+   "dur": 0.5
+  },
+  {
+   "palabra": "va",
+   "inicio": 12.47,
+   "dur": 0.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.67,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vivo,",
+   "inicio": 12.77,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cargando",
+   "inicio": 13.53,
+   "dur": 0.5
+  },
+  {
+   "palabra": "una",
+   "inicio": 14.03,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cruz.",
+   "inicio": 14.23,
+   "dur": 0.44
+  },
+  {
+   "palabra": "No",
+   "inicio": 15.261,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 15.461,
+   "dur": 0.12
+  },
+  {
+   "palabra": "acuerda",
+   "inicio": 15.581,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.961,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nada,",
+   "inicio": 16.061,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pero",
+   "inicio": 16.701,
+   "dur": 0.12
+  },
+  {
+   "palabra": "amanece",
+   "inicio": 16.821,
+   "dur": 0.42
+  },
+  {
+   "palabra": "cansado.",
+   "inicio": 17.241,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.225,
+   "dur": 0.14
+  },
+  {
+   "palabra": "si",
+   "inicio": 18.365,
+   "dur": 0.1
+  },
+  {
+   "palabra": "te",
+   "inicio": 18.465,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.565,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cruzás,",
+   "inicio": 18.705,
+   "dur": 0.4
+  },
+  {
+   "palabra": "te",
+   "inicio": 19.365,
+   "dur": 0.14
+  },
+  {
+   "palabra": "entrega",
+   "inicio": 19.505,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.885,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cruz,",
+   "inicio": 19.965,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.805,
+   "dur": 0.08
+  },
+  {
+   "palabra": "desde",
+   "inicio": 20.885,
+   "dur": 0.18
+  },
+  {
+   "palabra": "esa",
+   "inicio": 21.065,
+   "dur": 0.26
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 21.325,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.865,
+   "dur": 0.08
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.945,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.065,
+   "dur": 0.14
+  },
+  {
+   "palabra": "carga",
+   "inicio": 22.205,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sos",
+   "inicio": 22.405,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vos.",
+   "inicio": 22.625,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Para",
+   "inicio": 23.593,
+   "dur": 0.18
+  },
+  {
+   "palabra": "salvarte,",
+   "inicio": 23.773,
+   "dur": 0.54
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 24.533,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.773,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hay",
+   "inicio": 24.973,
+   "dur": 0.1
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.073,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hacer",
+   "inicio": 25.153,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 25.313,
+   "dur": 0.16
+  },
+  {
+   "palabra": "círculo",
+   "inicio": 25.473,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.873,
+   "dur": 0.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.953,
+   "dur": 0.12
+  },
+  {
+   "palabra": "suelo,",
+   "inicio": 26.073,
+   "dur": 0.36
+  },
+  {
+   "palabra": "o",
+   "inicio": 26.733,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tirarse",
+   "inicio": 26.973,
+   "dur": 0.38
+  },
+  {
+   "palabra": "boca",
+   "inicio": 27.353,
+   "dur": 0.2
+  },
+  {
+   "palabra": "abajo",
+   "inicio": 27.553,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 27.933,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.153,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pase.",
+   "inicio": 28.313,
+   "dur": 0.26
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 29.247,
+   "dur": 0.32
+  },
+  {
+   "palabra": "te",
+   "inicio": 29.567,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tirarías",
+   "inicio": 29.667,
+   "dur": 0.48
+  },
+  {
+   "palabra": "al",
+   "inicio": 30.147,
+   "dur": 0.14
+  },
+  {
+   "palabra": "suelo,",
+   "inicio": 30.287,
+   "dur": 0.38
+  },
+  {
+   "palabra": "o",
+   "inicio": 30.907,
+   "dur": 0.12
+  },
+  {
+   "palabra": "saldrías",
+   "inicio": 31.027,
+   "dur": 0.46
+  },
+  {
+   "palabra": "corriendo?",
+   "inicio": 31.487,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 32.66,
+   "dur": 0.42
+  }
+ ]
+}
