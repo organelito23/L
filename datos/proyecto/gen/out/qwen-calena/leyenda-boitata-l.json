@@ -1,0 +1,457 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En Brasil cuentan que en el monte vive el Boitatá: una serpiente de fuego, con ojos como dos antorchas. Dicen que hubo una noche que no se acababa, y después un diluvio que mató a muchos animales. Una serpiente despertó con hambre, y se comió los ojos de los animales muertos. Con tanta luz adentro, se volvió de fuego. Desde entonces cuida el monte, y al que le prende fuego, lo persigue convertida en un tronco en llamas. Pero cuidado: si la mirás fijo, quedás ciego. ¿Vos la mirarías? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Brasil",
+   "inicio": 0.48,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 0.76,
+   "dur": 0.5
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.26,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.42,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.52,
+   "dur": 0.1
+  },
+  {
+   "palabra": "monte",
+   "inicio": 1.62,
+   "dur": 0.28
+  },
+  {
+   "palabra": "vive",
+   "inicio": 1.9,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.2,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Boitatá:",
+   "inicio": 2.34,
+   "dur": 0.56
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.26,
+   "dur": 0.22
+  },
+  {
+   "palabra": "serpiente",
+   "inicio": 3.48,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.96,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fuego,",
+   "inicio": 4.1,
+   "dur": 0.3
+  },
+  {
+   "palabra": "con",
+   "inicio": 5.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 5.16,
+   "dur": 0.22
+  },
+  {
+   "palabra": "como",
+   "inicio": 5.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dos",
+   "inicio": 5.66,
+   "dur": 0.18
+  },
+  {
+   "palabra": "antorchas.",
+   "inicio": 5.84,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 7.1,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.46,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hubo",
+   "inicio": 7.58,
+   "dur": 0.26
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.84,
+   "dur": 0.16
+  },
+  {
+   "palabra": "noche",
+   "inicio": 8.0,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.6,
+   "dur": 0.12
+  },
+  {
+   "palabra": "acababa,",
+   "inicio": 8.72,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.4,
+   "dur": 0.24
+  },
+  {
+   "palabra": "después",
+   "inicio": 9.64,
+   "dur": 0.3
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.94,
+   "dur": 0.34
+  },
+  {
+   "palabra": "diluvio",
+   "inicio": 10.28,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.74,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mató",
+   "inicio": 10.88,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.22,
+   "dur": 0.08
+  },
+  {
+   "palabra": "muchos",
+   "inicio": 11.3,
+   "dur": 0.24
+  },
+  {
+   "palabra": "animales.",
+   "inicio": 11.54,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Una",
+   "inicio": 12.764,
+   "dur": 0.2
+  },
+  {
+   "palabra": "serpiente",
+   "inicio": 12.964,
+   "dur": 0.52
+  },
+  {
+   "palabra": "despertó",
+   "inicio": 13.484,
+   "dur": 0.52
+  },
+  {
+   "palabra": "con",
+   "inicio": 14.004,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hambre,",
+   "inicio": 14.144,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.784,
+   "dur": 0.22
+  },
+  {
+   "palabra": "se",
+   "inicio": 15.004,
+   "dur": 0.1
+  },
+  {
+   "palabra": "comió",
+   "inicio": 15.104,
+   "dur": 0.32
+  },
+  {
+   "palabra": "los",
+   "inicio": 15.424,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 15.564,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.824,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 16.024,
+   "dur": 0.12
+  },
+  {
+   "palabra": "animales",
+   "inicio": 16.144,
+   "dur": 0.34
+  },
+  {
+   "palabra": "muertos.",
+   "inicio": 16.484,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Con",
+   "inicio": 17.711,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tanta",
+   "inicio": 17.851,
+   "dur": 0.28
+  },
+  {
+   "palabra": "luz",
+   "inicio": 18.131,
+   "dur": 0.28
+  },
+  {
+   "palabra": "adentro,",
+   "inicio": 18.411,
+   "dur": 0.8
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.351,
+   "dur": 0.18
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 19.531,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.891,
+   "dur": 0.08
+  },
+  {
+   "palabra": "fuego.",
+   "inicio": 19.971,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Desde",
+   "inicio": 20.96,
+   "dur": 0.263
+  },
+  {
+   "palabra": "entonces",
+   "inicio": 21.253,
+   "dur": 0.263
+  },
+  {
+   "palabra": "cuida",
+   "inicio": 21.546,
+   "dur": 0.263
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.839,
+   "dur": 0.263
+  },
+  {
+   "palabra": "monte,",
+   "inicio": 22.131,
+   "dur": 0.263
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.424,
+   "dur": 0.263
+  },
+  {
+   "palabra": "al",
+   "inicio": 22.717,
+   "dur": 0.263
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.01,
+   "dur": 0.263
+  },
+  {
+   "palabra": "le",
+   "inicio": 23.302,
+   "dur": 0.263
+  },
+  {
+   "palabra": "prende",
+   "inicio": 23.595,
+   "dur": 0.263
+  },
+  {
+   "palabra": "fuego,",
+   "inicio": 23.888,
+   "dur": 0.263
+  },
+  {
+   "palabra": "lo",
+   "inicio": 24.181,
+   "dur": 0.263
+  },
+  {
+   "palabra": "persigue",
+   "inicio": 24.473,
+   "dur": 0.263
+  },
+  {
+   "palabra": "convertida",
+   "inicio": 24.766,
+   "dur": 0.263
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.059,
+   "dur": 0.263
+  },
+  {
+   "palabra": "un",
+   "inicio": 25.352,
+   "dur": 0.263
+  },
+  {
+   "palabra": "tronco",
+   "inicio": 25.645,
+   "dur": 0.263
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.937,
+   "dur": 0.263
+  },
+  {
+   "palabra": "llamas.",
+   "inicio": 26.23,
+   "dur": 0.263
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 27.271,
+   "dur": 0.308
+  },
+  {
+   "palabra": "cuidado:",
+   "inicio": 27.613,
+   "dur": 0.308
+  },
+  {
+   "palabra": "si",
+   "inicio": 27.956,
+   "dur": 0.308
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.298,
+   "dur": 0.308
+  },
+  {
+   "palabra": "mirás",
+   "inicio": 28.641,
+   "dur": 0.308
+  },
+  {
+   "palabra": "fijo,",
+   "inicio": 28.983,
+   "dur": 0.308
+  },
+  {
+   "palabra": "quedás",
+   "inicio": 29.326,
+   "dur": 0.308
+  },
+  {
+   "palabra": "ciego.",
+   "inicio": 29.668,
+   "dur": 0.308
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 30.769,
+   "dur": 0.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 31.049,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mirarías?",
+   "inicio": 31.169,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 32.364,
+   "dur": 0.44
+  }
+ ]
+}
