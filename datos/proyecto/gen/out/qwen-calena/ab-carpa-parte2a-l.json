@@ -1,0 +1,232 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Abrí la carpa. Afuera estaba Mateo, sonriendo. Me dijo, vení, mirá. Y me señaló las otras carpas. Todas estaban abiertas. Y en cada una, había alguien igualito a Mateo, sonriendo. Y en mi celular, entró otro mensaje de Mateo. Por qué saliste.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.5,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Abrí",
+   "inicio": 1.323,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.663,
+   "dur": 0.08
+  },
+  {
+   "palabra": "carpa.",
+   "inicio": 1.743,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Afuera",
+   "inicio": 2.687,
+   "dur": 0.4
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 3.087,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Mateo,",
+   "inicio": 3.327,
+   "dur": 0.58
+  },
+  {
+   "palabra": "sonriendo.",
+   "inicio": 3.987,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Me",
+   "inicio": 5.165,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dijo,",
+   "inicio": 5.305,
+   "dur": 0.3
+  },
+  {
+   "palabra": "vení,",
+   "inicio": 5.945,
+   "dur": 0.5
+  },
+  {
+   "palabra": "mirá.",
+   "inicio": 6.765,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Y",
+   "inicio": 7.645,
+   "dur": 0.14
+  },
+  {
+   "palabra": "me",
+   "inicio": 7.785,
+   "dur": 0.1
+  },
+  {
+   "palabra": "señaló",
+   "inicio": 7.885,
+   "dur": 0.42
+  },
+  {
+   "palabra": "las",
+   "inicio": 8.305,
+   "dur": 0.14
+  },
+  {
+   "palabra": "otras",
+   "inicio": 8.445,
+   "dur": 0.22
+  },
+  {
+   "palabra": "carpas.",
+   "inicio": 8.665,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Todas",
+   "inicio": 9.759,
+   "dur": 0.3
+  },
+  {
+   "palabra": "estaban",
+   "inicio": 10.059,
+   "dur": 0.26
+  },
+  {
+   "palabra": "abiertas.",
+   "inicio": 10.319,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Y",
+   "inicio": 11.487,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.647,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cada",
+   "inicio": 11.787,
+   "dur": 0.2
+  },
+  {
+   "palabra": "una,",
+   "inicio": 11.987,
+   "dur": 0.36
+  },
+  {
+   "palabra": "había",
+   "inicio": 12.847,
+   "dur": 0.28
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 13.127,
+   "dur": 0.3
+  },
+  {
+   "palabra": "igualito",
+   "inicio": 13.427,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.867,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Mateo,",
+   "inicio": 13.967,
+   "dur": 0.5
+  },
+  {
+   "palabra": "sonriendo.",
+   "inicio": 14.747,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Y",
+   "inicio": 15.959,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.119,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 16.219,
+   "dur": 0.1
+  },
+  {
+   "palabra": "celular,",
+   "inicio": 16.319,
+   "dur": 0.38
+  },
+  {
+   "palabra": "entró",
+   "inicio": 17.099,
+   "dur": 0.48
+  },
+  {
+   "palabra": "otro",
+   "inicio": 17.579,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mensaje",
+   "inicio": 17.779,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.219,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Mateo.",
+   "inicio": 18.339,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Por",
+   "inicio": 19.281,
+   "dur": 0.16
+  },
+  {
+   "palabra": "qué",
+   "inicio": 19.441,
+   "dur": 0.14
+  },
+  {
+   "palabra": "saliste.",
+   "inicio": 19.581,
+   "dur": 0.44
+  }
+ ]
+}
