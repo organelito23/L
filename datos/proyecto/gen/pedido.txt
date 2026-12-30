@@ -1,1 +1,1 @@
-qwen-calena: ab-wifi-parte2b-l
+qwen-calena: ab-wifi-parte2b-l2
