@@ -1,0 +1,127 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Me quedé quieto, sin respirar. El reloj volvió a vibrar. Ahora decía, un solo ritmo cardíaco. Y no era el mío.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.5,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Me",
+   "inicio": 1.323,
+   "dur": 0.12
+  },
+  {
+   "palabra": "quedé",
+   "inicio": 1.443,
+   "dur": 0.24
+  },
+  {
+   "palabra": "quieto,",
+   "inicio": 1.683,
+   "dur": 0.5
+  },
+  {
+   "palabra": "sin",
+   "inicio": 2.343,
+   "dur": 0.14
+  },
+  {
+   "palabra": "respirar.",
+   "inicio": 2.483,
+   "dur": 0.5
+  },
+  {
+   "palabra": "El",
+   "inicio": 3.497,
+   "dur": 0.16
+  },
+  {
+   "palabra": "reloj",
+   "inicio": 3.657,
+   "dur": 0.38
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 4.037,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.417,
+   "dur": 0.08
+  },
+  {
+   "palabra": "vibrar.",
+   "inicio": 4.497,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Ahora",
+   "inicio": 5.436,
+   "dur": 0.32
+  },
+  {
+   "palabra": "decía,",
+   "inicio": 5.756,
+   "dur": 0.46
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.856,
+   "dur": 0.14
+  },
+  {
+   "palabra": "solo",
+   "inicio": 6.996,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ritmo",
+   "inicio": 7.216,
+   "dur": 0.42
+  },
+  {
+   "palabra": "cardíaco.",
+   "inicio": 7.636,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Y",
+   "inicio": 8.863,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 9.063,
+   "dur": 0.18
+  },
+  {
+   "palabra": "era",
+   "inicio": 9.243,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.483,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mío.",
+   "inicio": 9.643,
+   "dur": 0.28
+  }
+ ]
+}
