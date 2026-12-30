@@ -1,0 +1,567 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En Guanajuato, México, hay un callejón tan angosto que dos enamorados se besaban de balcón a balcón. Ella era la única hija de un papá muy estricto, que la quería casar con un español rico. Pero ella se enamoró de un minero pobre. Cuando el papá se enteró, la encerró en su cuarto. Entonces el minero alquiló la casa de enfrente. Los balcones quedaban a menos de un metro. Y todos los días se veían en secreto. Hasta que un día, el papá los encontró. Y le clavó una daga en el pecho. Hoy dicen que si te besás en el tercer escalón, tenés suerte en el amor. ¿A quién llevarías? Etiquetalo.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Guanajuato,",
+   "inicio": 0.16,
+   "dur": 0.62
+  },
+  {
+   "palabra": "México,",
+   "inicio": 1.12,
+   "dur": 0.44
+  },
+  {
+   "palabra": "hay",
+   "inicio": 2.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "callejón",
+   "inicio": 2.5,
+   "dur": 0.44
+  },
+  {
+   "palabra": "tan",
+   "inicio": 2.94,
+   "dur": 0.2
+  },
+  {
+   "palabra": "angosto",
+   "inicio": 3.14,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.54,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dos",
+   "inicio": 3.74,
+   "dur": 0.2
+  },
+  {
+   "palabra": "enamorados",
+   "inicio": 3.94,
+   "dur": 0.58
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "besaban",
+   "inicio": 4.7,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.1,
+   "dur": 0.14
+  },
+  {
+   "palabra": "balcón",
+   "inicio": 5.24,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.64,
+   "dur": 0.08
+  },
+  {
+   "palabra": "balcón.",
+   "inicio": 5.72,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Ella",
+   "inicio": 6.732,
+   "dur": 0.56
+  },
+  {
+   "palabra": "era",
+   "inicio": 7.292,
+   "dur": 0.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.572,
+   "dur": 0.16
+  },
+  {
+   "palabra": "única",
+   "inicio": 7.732,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hija",
+   "inicio": 8.012,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.452,
+   "dur": 0.08
+  },
+  {
+   "palabra": "un",
+   "inicio": 8.532,
+   "dur": 0.1
+  },
+  {
+   "palabra": "papá",
+   "inicio": 8.632,
+   "dur": 0.32
+  },
+  {
+   "palabra": "muy",
+   "inicio": 8.952,
+   "dur": 0.22
+  },
+  {
+   "palabra": "estricto,",
+   "inicio": 9.172,
+   "dur": 0.68
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.032,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.232,
+   "dur": 0.1
+  },
+  {
+   "palabra": "quería",
+   "inicio": 10.332,
+   "dur": 0.24
+  },
+  {
+   "palabra": "casar",
+   "inicio": 10.572,
+   "dur": 0.46
+  },
+  {
+   "palabra": "con",
+   "inicio": 11.032,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 11.172,
+   "dur": 0.1
+  },
+  {
+   "palabra": "español",
+   "inicio": 11.272,
+   "dur": 0.28
+  },
+  {
+   "palabra": "rico.",
+   "inicio": 11.552,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 12.501,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ella",
+   "inicio": 12.681,
+   "dur": 0.3
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.981,
+   "dur": 0.22
+  },
+  {
+   "palabra": "enamoró",
+   "inicio": 13.201,
+   "dur": 0.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.721,
+   "dur": 0.08
+  },
+  {
+   "palabra": "un",
+   "inicio": 13.801,
+   "dur": 0.14
+  },
+  {
+   "palabra": "minero",
+   "inicio": 13.941,
+   "dur": 0.36
+  },
+  {
+   "palabra": "pobre.",
+   "inicio": 14.301,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 15.205,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.405,
+   "dur": 0.14
+  },
+  {
+   "palabra": "papá",
+   "inicio": 15.545,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 15.925,
+   "dur": 0.08
+  },
+  {
+   "palabra": "enteró,",
+   "inicio": 16.005,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.785,
+   "dur": 0.26
+  },
+  {
+   "palabra": "encerró",
+   "inicio": 17.045,
+   "dur": 0.46
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.505,
+   "dur": 0.12
+  },
+  {
+   "palabra": "su",
+   "inicio": 17.625,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 17.725,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Entonces",
+   "inicio": 18.701,
+   "dur": 0.46
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.161,
+   "dur": 0.32
+  },
+  {
+   "palabra": "minero",
+   "inicio": 19.481,
+   "dur": 0.38
+  },
+  {
+   "palabra": "alquiló",
+   "inicio": 19.861,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.281,
+   "dur": 0.12
+  },
+  {
+   "palabra": "casa",
+   "inicio": 20.401,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.661,
+   "dur": 0.16
+  },
+  {
+   "palabra": "enfrente.",
+   "inicio": 20.821,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Los",
+   "inicio": 21.804,
+   "dur": 0.14
+  },
+  {
+   "palabra": "balcones",
+   "inicio": 21.944,
+   "dur": 0.54
+  },
+  {
+   "palabra": "quedaban",
+   "inicio": 22.484,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.884,
+   "dur": 0.1
+  },
+  {
+   "palabra": "menos",
+   "inicio": 22.984,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.144,
+   "dur": 0.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 23.344,
+   "dur": 0.1
+  },
+  {
+   "palabra": "metro.",
+   "inicio": 23.444,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 24.337,
+   "dur": 0.14
+  },
+  {
+   "palabra": "todos",
+   "inicio": 24.477,
+   "dur": 0.24
+  },
+  {
+   "palabra": "los",
+   "inicio": 24.717,
+   "dur": 0.28
+  },
+  {
+   "palabra": "días",
+   "inicio": 24.997,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 25.277,
+   "dur": 0.26
+  },
+  {
+   "palabra": "veían",
+   "inicio": 25.537,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.937,
+   "dur": 0.12
+  },
+  {
+   "palabra": "secreto.",
+   "inicio": 26.057,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Hasta",
+   "inicio": 27.087,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.327,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 27.487,
+   "dur": 0.12
+  },
+  {
+   "palabra": "día,",
+   "inicio": 27.607,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.047,
+   "dur": 0.08
+  },
+  {
+   "palabra": "papá",
+   "inicio": 28.127,
+   "dur": 0.3
+  },
+  {
+   "palabra": "los",
+   "inicio": 28.427,
+   "dur": 0.08
+  },
+  {
+   "palabra": "encontró.",
+   "inicio": 28.507,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Y",
+   "inicio": 29.557,
+   "dur": 0.14
+  },
+  {
+   "palabra": "le",
+   "inicio": 29.697,
+   "dur": 0.12
+  },
+  {
+   "palabra": "clavó",
+   "inicio": 29.817,
+   "dur": 0.32
+  },
+  {
+   "palabra": "una",
+   "inicio": 30.137,
+   "dur": 0.12
+  },
+  {
+   "palabra": "daga",
+   "inicio": 30.257,
+   "dur": 0.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.577,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.677,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pecho.",
+   "inicio": 30.797,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Hoy",
+   "inicio": 31.64,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 31.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 32.08,
+   "dur": 0.14
+  },
+  {
+   "palabra": "si",
+   "inicio": 32.22,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 32.36,
+   "dur": 0.14
+  },
+  {
+   "palabra": "besás",
+   "inicio": 32.5,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 32.84,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 33.0,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tercer",
+   "inicio": 33.1,
+   "dur": 0.2
+  },
+  {
+   "palabra": "escalón,",
+   "inicio": 33.3,
+   "dur": 0.64
+  },
+  {
+   "palabra": "tenés",
+   "inicio": 34.26,
+   "dur": 0.34
+  },
+  {
+   "palabra": "suerte",
+   "inicio": 34.6,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 34.98,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 35.12,
+   "dur": 0.08
+  },
+  {
+   "palabra": "amor.",
+   "inicio": 35.2,
+   "dur": 0.2
+  },
+  {
+   "palabra": "¿A",
+   "inicio": 36.037,
+   "dur": 0.16
+  },
+  {
+   "palabra": "quién",
+   "inicio": 36.197,
+   "dur": 0.14
+  },
+  {
+   "palabra": "llevarías?",
+   "inicio": 36.337,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Etiquetalo.",
+   "inicio": 37.501,
+   "dur": 0.68
+  }
+ ]
+}
