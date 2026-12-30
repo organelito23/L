@@ -1,0 +1,477 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En Chiloé, Chile, de noche y con neblina, aparece un barco lleno de luces y música. Se llama el Caleuche. Adentro hay una fiesta, pero la tripulación son brujos. Puede navegar debajo del agua, y si lo perseguís, se convierte en una roca o en un tronco. Dicen que con su música atrae a los marineros, y el que se sube, se queda en el barco para siempre. Y si alguien del pueblo se hace rico de la nada, dicen que hizo un pacto con el Caleuche. ¿Vos te subirías a la fiesta? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Chiloé,",
+   "inicio": 0.2,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Chile,",
+   "inicio": 0.86,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.44,
+   "dur": 0.06
+  },
+  {
+   "palabra": "noche",
+   "inicio": 1.46,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.82,
+   "dur": 0.3
+  },
+  {
+   "palabra": "con",
+   "inicio": 2.12,
+   "dur": 0.2
+  },
+  {
+   "palabra": "neblina,",
+   "inicio": 2.32,
+   "dur": 0.5
+  },
+  {
+   "palabra": "aparece",
+   "inicio": 3.14,
+   "dur": 0.5
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.64,
+   "dur": 0.18
+  },
+  {
+   "palabra": "barco",
+   "inicio": 3.82,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lleno",
+   "inicio": 4.2,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.48,
+   "dur": 0.08
+  },
+  {
+   "palabra": "luces",
+   "inicio": 4.56,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.04,
+   "dur": 0.2
+  },
+  {
+   "palabra": "música.",
+   "inicio": 5.24,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Se",
+   "inicio": 6.29,
+   "dur": 0.18
+  },
+  {
+   "palabra": "llama",
+   "inicio": 6.47,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.71,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Caleuche.",
+   "inicio": 6.89,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Adentro",
+   "inicio": 8.038,
+   "dur": 0.48
+  },
+  {
+   "palabra": "hay",
+   "inicio": 8.518,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 8.658,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fiesta,",
+   "inicio": 8.778,
+   "dur": 0.46
+  },
+  {
+   "palabra": "pero",
+   "inicio": 9.518,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.658,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tripulación",
+   "inicio": 9.838,
+   "dur": 0.54
+  },
+  {
+   "palabra": "son",
+   "inicio": 10.378,
+   "dur": 0.18
+  },
+  {
+   "palabra": "brujos.",
+   "inicio": 10.558,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Puede",
+   "inicio": 11.596,
+   "dur": 0.24
+  },
+  {
+   "palabra": "navegar",
+   "inicio": 11.836,
+   "dur": 0.4
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 12.236,
+   "dur": 0.34
+  },
+  {
+   "palabra": "del",
+   "inicio": 12.576,
+   "dur": 0.18
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 12.756,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.376,
+   "dur": 0.24
+  },
+  {
+   "palabra": "si",
+   "inicio": 13.616,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lo",
+   "inicio": 13.696,
+   "dur": 0.14
+  },
+  {
+   "palabra": "perseguís,",
+   "inicio": 13.836,
+   "dur": 0.6
+  },
+  {
+   "palabra": "se",
+   "inicio": 14.736,
+   "dur": 0.18
+  },
+  {
+   "palabra": "convierte",
+   "inicio": 14.916,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.316,
+   "dur": 0.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 15.476,
+   "dur": 0.12
+  },
+  {
+   "palabra": "roca",
+   "inicio": 15.596,
+   "dur": 0.44
+  },
+  {
+   "palabra": "o",
+   "inicio": 16.036,
+   "dur": 0.22
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.256,
+   "dur": 0.1
+  },
+  {
+   "palabra": "un",
+   "inicio": 16.356,
+   "dur": 0.1
+  },
+  {
+   "palabra": "tronco.",
+   "inicio": 16.456,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 17.437,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.797,
+   "dur": 0.12
+  },
+  {
+   "palabra": "con",
+   "inicio": 17.917,
+   "dur": 0.18
+  },
+  {
+   "palabra": "su",
+   "inicio": 18.097,
+   "dur": 0.12
+  },
+  {
+   "palabra": "música",
+   "inicio": 18.217,
+   "dur": 0.38
+  },
+  {
+   "palabra": "atrae",
+   "inicio": 18.597,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.997,
+   "dur": 0.06
+  },
+  {
+   "palabra": "los",
+   "inicio": 19.037,
+   "dur": 0.14
+  },
+  {
+   "palabra": "marineros,",
+   "inicio": 19.177,
+   "dur": 0.94
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.117,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.377,
+   "dur": 0.14
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.517,
+   "dur": 0.1
+  },
+  {
+   "palabra": "se",
+   "inicio": 20.617,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sube,",
+   "inicio": 20.757,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 21.497,
+   "dur": 0.12
+  },
+  {
+   "palabra": "queda",
+   "inicio": 21.617,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.797,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.957,
+   "dur": 0.1
+  },
+  {
+   "palabra": "barco",
+   "inicio": 22.057,
+   "dur": 0.3
+  },
+  {
+   "palabra": "para",
+   "inicio": 22.357,
+   "dur": 0.18
+  },
+  {
+   "palabra": "siempre.",
+   "inicio": 22.537,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Y",
+   "inicio": 23.538,
+   "dur": 0.14
+  },
+  {
+   "palabra": "si",
+   "inicio": 23.678,
+   "dur": 0.14
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 23.818,
+   "dur": 0.26
+  },
+  {
+   "palabra": "del",
+   "inicio": 24.078,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pueblo",
+   "inicio": 24.258,
+   "dur": 0.34
+  },
+  {
+   "palabra": "se",
+   "inicio": 24.598,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hace",
+   "inicio": 24.798,
+   "dur": 0.18
+  },
+  {
+   "palabra": "rico",
+   "inicio": 24.978,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.298,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.478,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nada,",
+   "inicio": 25.578,
+   "dur": 0.3
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 26.298,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.578,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hizo",
+   "inicio": 26.778,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 26.998,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pacto",
+   "inicio": 27.178,
+   "dur": 0.42
+  },
+  {
+   "palabra": "con",
+   "inicio": 27.598,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 27.738,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Caleuche.",
+   "inicio": 27.858,
+   "dur": 0.42
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 28.923,
+   "dur": 0.3
+  },
+  {
+   "palabra": "te",
+   "inicio": 29.223,
+   "dur": 0.08
+  },
+  {
+   "palabra": "subirías",
+   "inicio": 29.303,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.723,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.823,
+   "dur": 0.08
+  },
+  {
+   "palabra": "fiesta?",
+   "inicio": 29.903,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 30.919,
+   "dur": 0.42
+  }
+ ]
+}
