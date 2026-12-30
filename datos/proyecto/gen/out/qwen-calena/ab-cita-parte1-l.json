@@ -1,0 +1,322 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Hice match con alguien en una aplicación de citas. Hablamos toda la semana, y quedamos de vernos el sábado. Pero hoy, a medianoche, me escribió. Ya llegué. Y me mandó una foto. Era mi casa, desde afuera. Yo nunca le di mi dirección. Salgo a ver, o le escribo que se vaya. Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Hice",
+   "inicio": 0.0,
+   "dur": 0.26
+  },
+  {
+   "palabra": "match",
+   "inicio": 0.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "con",
+   "inicio": 0.56,
+   "dur": 0.28
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 0.84,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.12,
+   "dur": 0.26
+  },
+  {
+   "palabra": "una",
+   "inicio": 1.38,
+   "dur": 0.16
+  },
+  {
+   "palabra": "aplicación",
+   "inicio": 1.54,
+   "dur": 0.54
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.08,
+   "dur": 0.12
+  },
+  {
+   "palabra": "citas.",
+   "inicio": 2.2,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Hablamos",
+   "inicio": 3.167,
+   "dur": 0.38
+  },
+  {
+   "palabra": "toda",
+   "inicio": 3.547,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.747,
+   "dur": 0.16
+  },
+  {
+   "palabra": "semana,",
+   "inicio": 3.907,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.607,
+   "dur": 0.28
+  },
+  {
+   "palabra": "quedamos",
+   "inicio": 4.887,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.247,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vernos",
+   "inicio": 5.387,
+   "dur": 0.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.707,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sábado.",
+   "inicio": 5.847,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 6.822,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hoy,",
+   "inicio": 7.002,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.362,
+   "dur": 0.4
+  },
+  {
+   "palabra": "medianoche,",
+   "inicio": 7.762,
+   "dur": 0.58
+  },
+  {
+   "palabra": "me",
+   "inicio": 8.502,
+   "dur": 0.1
+  },
+  {
+   "palabra": "escribió.",
+   "inicio": 8.602,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Ya",
+   "inicio": 9.749,
+   "dur": 0.28
+  },
+  {
+   "palabra": "llegué.",
+   "inicio": 10.029,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Y",
+   "inicio": 10.832,
+   "dur": 0.14
+  },
+  {
+   "palabra": "me",
+   "inicio": 10.972,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mandó",
+   "inicio": 11.112,
+   "dur": 0.36
+  },
+  {
+   "palabra": "una",
+   "inicio": 11.472,
+   "dur": 0.12
+  },
+  {
+   "palabra": "foto.",
+   "inicio": 11.592,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Era",
+   "inicio": 13.155,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mi",
+   "inicio": 13.355,
+   "dur": 0.16
+  },
+  {
+   "palabra": "casa,",
+   "inicio": 13.515,
+   "dur": 0.34
+  },
+  {
+   "palabra": "desde",
+   "inicio": 14.195,
+   "dur": 0.24
+  },
+  {
+   "palabra": "afuera.",
+   "inicio": 14.435,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Yo",
+   "inicio": 15.516,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 15.796,
+   "dur": 0.26
+  },
+  {
+   "palabra": "le",
+   "inicio": 16.056,
+   "dur": 0.22
+  },
+  {
+   "palabra": "di",
+   "inicio": 16.276,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mi",
+   "inicio": 16.436,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dirección.",
+   "inicio": 16.556,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Salgo",
+   "inicio": 17.677,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.037,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ver,",
+   "inicio": 18.117,
+   "dur": 0.24
+  },
+  {
+   "palabra": "o",
+   "inicio": 18.617,
+   "dur": 0.26
+  },
+  {
+   "palabra": "le",
+   "inicio": 18.877,
+   "dur": 0.1
+  },
+  {
+   "palabra": "escribo",
+   "inicio": 18.977,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.377,
+   "dur": 0.1
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.477,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vaya.",
+   "inicio": 19.597,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 20.474,
+   "dur": 0.5
+  },
+  {
+   "palabra": "A",
+   "inicio": 20.974,
+   "dur": 0.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 21.534,
+   "dur": 0.18
+  },
+  {
+   "palabra": "B.",
+   "inicio": 21.714,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 22.6,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.76,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 22.92,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 23.26,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "parte",
+   "inicio": 23.74,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 23.98,
+   "dur": 0.26
+  }
+ ]
+}
