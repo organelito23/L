@@ -1,0 +1,247 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Le escribí que se fuera. Me contestó, bueno, ya me voy. Me asomé a la ventana para verla irse. Y la vi salir. Pero no venía de la calle. Venía de mi casa. Bajó las escaleras de mi casa, abrió la puerta, y se fue.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Le",
+   "inicio": 1.163,
+   "dur": 0.2
+  },
+  {
+   "palabra": "escribí",
+   "inicio": 1.363,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.783,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.843,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fuera.",
+   "inicio": 1.963,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Me",
+   "inicio": 2.903,
+   "dur": 0.12
+  },
+  {
+   "palabra": "contestó,",
+   "inicio": 3.023,
+   "dur": 0.56
+  },
+  {
+   "palabra": "bueno,",
+   "inicio": 3.723,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ya",
+   "inicio": 4.043,
+   "dur": 0.08
+  },
+  {
+   "palabra": "me",
+   "inicio": 4.123,
+   "dur": 0.14
+  },
+  {
+   "palabra": "voy.",
+   "inicio": 4.263,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Me",
+   "inicio": 5.08,
+   "dur": 0.14
+  },
+  {
+   "palabra": "asomé",
+   "inicio": 5.235,
+   "dur": 0.138
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.388,
+   "dur": 0.138
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.68,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ventana",
+   "inicio": 5.76,
+   "dur": 0.44
+  },
+  {
+   "palabra": "para",
+   "inicio": 6.2,
+   "dur": 0.2
+  },
+  {
+   "palabra": "verla",
+   "inicio": 6.4,
+   "dur": 0.34
+  },
+  {
+   "palabra": "irse.",
+   "inicio": 6.74,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Y",
+   "inicio": 7.695,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.875,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vi",
+   "inicio": 7.995,
+   "dur": 0.14
+  },
+  {
+   "palabra": "salir.",
+   "inicio": 8.135,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 9.098,
+   "dur": 0.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 9.258,
+   "dur": 0.2
+  },
+  {
+   "palabra": "venía",
+   "inicio": 9.458,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.798,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.878,
+   "dur": 0.12
+  },
+  {
+   "palabra": "calle.",
+   "inicio": 9.998,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Venía",
+   "inicio": 10.885,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.245,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mi",
+   "inicio": 11.365,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 11.465,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Bajó",
+   "inicio": 12.404,
+   "dur": 0.34
+  },
+  {
+   "palabra": "las",
+   "inicio": 12.744,
+   "dur": 0.14
+  },
+  {
+   "palabra": "escaleras",
+   "inicio": 12.884,
+   "dur": 0.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.384,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 13.484,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa,",
+   "inicio": 13.584,
+   "dur": 0.3
+  },
+  {
+   "palabra": "abrió",
+   "inicio": 14.444,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.644,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puerta,",
+   "inicio": 14.764,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.424,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 15.444,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fue.",
+   "inicio": 15.564,
+   "dur": 0.18
+  }
+ ]
+}
