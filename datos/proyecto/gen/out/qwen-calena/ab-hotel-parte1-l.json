@@ -1,0 +1,287 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En el hotel, a las tres de la mañana, tocaron la puerta: servicio a la habitación. Yo no pedí nada. Miré por la mirilla, y no había nadie. Pero el carrito estaba ahí, al frente de mi puerta. ¿Abro la puerta, o llamo a recepción? Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hotel,",
+   "inicio": 0.28,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.86,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 1.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tres",
+   "inicio": 1.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.36,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.48,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mañana,",
+   "inicio": 1.58,
+   "dur": 0.4
+  },
+  {
+   "palabra": "tocaron",
+   "inicio": 2.22,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.6,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta:",
+   "inicio": 2.7,
+   "dur": 0.3
+  },
+  {
+   "palabra": "servicio",
+   "inicio": 3.72,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.08,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.18,
+   "dur": 0.06
+  },
+  {
+   "palabra": "habitación.",
+   "inicio": 4.24,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Yo",
+   "inicio": 5.318,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.538,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pedí",
+   "inicio": 5.658,
+   "dur": 0.3
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 5.958,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Miré",
+   "inicio": 6.812,
+   "dur": 0.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 7.172,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.312,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mirilla,",
+   "inicio": 7.452,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.172,
+   "dur": 0.08
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.252,
+   "dur": 0.16
+  },
+  {
+   "palabra": "había",
+   "inicio": 8.412,
+   "dur": 0.22
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 8.632,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 9.614,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.774,
+   "dur": 0.14
+  },
+  {
+   "palabra": "carrito",
+   "inicio": 9.914,
+   "dur": 0.36
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 10.274,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ahí,",
+   "inicio": 10.534,
+   "dur": 0.3
+  },
+  {
+   "palabra": "al",
+   "inicio": 11.334,
+   "dur": 0.2
+  },
+  {
+   "palabra": "frente",
+   "inicio": 11.534,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.834,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mi",
+   "inicio": 12.034,
+   "dur": 0.08
+  },
+  {
+   "palabra": "puerta.",
+   "inicio": 12.114,
+   "dur": 0.28
+  },
+  {
+   "palabra": "¿Abro",
+   "inicio": 13.088,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.348,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puerta,",
+   "inicio": 13.468,
+   "dur": 0.32
+  },
+  {
+   "palabra": "o",
+   "inicio": 14.228,
+   "dur": 0.26
+  },
+  {
+   "palabra": "llamo",
+   "inicio": 14.488,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.708,
+   "dur": 0.06
+  },
+  {
+   "palabra": "recepción?",
+   "inicio": 14.748,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 15.903,
+   "dur": 0.5
+  },
+  {
+   "palabra": "A",
+   "inicio": 16.403,
+   "dur": 0.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 16.963,
+   "dur": 0.18
+  },
+  {
+   "palabra": "B.",
+   "inicio": 17.143,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 18.029,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.189,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 18.349,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 18.689,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.009,
+   "dur": 0.16
+  },
+  {
+   "palabra": "parte",
+   "inicio": 19.169,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 19.409,
+   "dur": 0.26
+  }
+ ]
+}
