@@ -1,0 +1,192 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Abrí la cortina. No había nadie. Solo un espejo. Pero en el espejo, yo seguía adentro de mi probador, de espaldas. Y mi reflejo se volteó, me sonrió, y me preguntó, cómo te queda.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Abrí",
+   "inicio": 1.281,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.601,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cortina.",
+   "inicio": 1.661,
+   "dur": 0.42
+  },
+  {
+   "palabra": "No",
+   "inicio": 2.697,
+   "dur": 0.16
+  },
+  {
+   "palabra": "había",
+   "inicio": 2.857,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 3.017,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 4.027,
+   "dur": 0.34
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.367,
+   "dur": 0.2
+  },
+  {
+   "palabra": "espejo.",
+   "inicio": 4.567,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 5.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.74,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.88,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espejo,",
+   "inicio": 5.98,
+   "dur": 0.52
+  },
+  {
+   "palabra": "yo",
+   "inicio": 6.72,
+   "dur": 0.2
+  },
+  {
+   "palabra": "seguía",
+   "inicio": 6.92,
+   "dur": 0.36
+  },
+  {
+   "palabra": "adentro",
+   "inicio": 7.28,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.7,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mi",
+   "inicio": 7.78,
+   "dur": 0.1
+  },
+  {
+   "palabra": "probador,",
+   "inicio": 7.88,
+   "dur": 0.54
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.68,
+   "dur": 0.08
+  },
+  {
+   "palabra": "espaldas.",
+   "inicio": 8.76,
+   "dur": 0.6
+  },
+  {
+   "palabra": "Y",
+   "inicio": 10.002,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mi",
+   "inicio": 10.142,
+   "dur": 0.1
+  },
+  {
+   "palabra": "reflejo",
+   "inicio": 10.242,
+   "dur": 0.44
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.682,
+   "dur": 0.14
+  },
+  {
+   "palabra": "volteó,",
+   "inicio": 10.822,
+   "dur": 0.42
+  },
+  {
+   "palabra": "me",
+   "inicio": 11.522,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sonrió,",
+   "inicio": 11.602,
+   "dur": 0.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.302,
+   "dur": 0.32
+  },
+  {
+   "palabra": "me",
+   "inicio": 12.622,
+   "dur": 0.1
+  },
+  {
+   "palabra": "preguntó,",
+   "inicio": 12.722,
+   "dur": 0.54
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 13.662,
+   "dur": 0.28
+  },
+  {
+   "palabra": "te",
+   "inicio": 13.942,
+   "dur": 0.16
+  },
+  {
+   "palabra": "queda.",
+   "inicio": 14.102,
+   "dur": 0.22
+  }
+ ]
+}
