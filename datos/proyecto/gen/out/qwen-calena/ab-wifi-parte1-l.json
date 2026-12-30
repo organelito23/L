@@ -1,0 +1,317 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Anoche, en mi celular, apareció una red de wifi nueva. Se llamaba, te veo desde la ventana. Pensé que era un chiste del vecino. Pero a los cinco minutos, cambió de nombre. Lindo saco azul. Y yo tenía puesto mi saco azul. Cierro la cortina, o me conecto a la red. Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Anoche,",
+   "inicio": 0.0,
+   "dur": 0.5
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.56,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 0.66,
+   "dur": 0.08
+  },
+  {
+   "palabra": "celular,",
+   "inicio": 0.74,
+   "dur": 0.38
+  },
+  {
+   "palabra": "apareció",
+   "inicio": 1.7,
+   "dur": 0.66
+  },
+  {
+   "palabra": "una",
+   "inicio": 2.36,
+   "dur": 0.2
+  },
+  {
+   "palabra": "red",
+   "inicio": 2.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.82,
+   "dur": 0.16
+  },
+  {
+   "palabra": "wifi",
+   "inicio": 2.98,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nueva.",
+   "inicio": 3.26,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Se",
+   "inicio": 4.268,
+   "dur": 0.18
+  },
+  {
+   "palabra": "llamaba,",
+   "inicio": 4.448,
+   "dur": 0.44
+  },
+  {
+   "palabra": "te",
+   "inicio": 5.228,
+   "dur": 0.16
+  },
+  {
+   "palabra": "veo",
+   "inicio": 5.388,
+   "dur": 0.18
+  },
+  {
+   "palabra": "desde",
+   "inicio": 5.568,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.748,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ventana.",
+   "inicio": 5.928,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Pensé",
+   "inicio": 6.928,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.288,
+   "dur": 0.12
+  },
+  {
+   "palabra": "era",
+   "inicio": 7.408,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.548,
+   "dur": 0.12
+  },
+  {
+   "palabra": "chiste",
+   "inicio": 7.668,
+   "dur": 0.32
+  },
+  {
+   "palabra": "del",
+   "inicio": 7.988,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vecino.",
+   "inicio": 8.148,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 9.123,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.303,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 9.443,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 9.563,
+   "dur": 0.24
+  },
+  {
+   "palabra": "minutos,",
+   "inicio": 9.803,
+   "dur": 0.42
+  },
+  {
+   "palabra": "cambió",
+   "inicio": 10.543,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.963,
+   "dur": 0.1
+  },
+  {
+   "palabra": "nombre.",
+   "inicio": 11.063,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Lindo",
+   "inicio": 11.902,
+   "dur": 0.36
+  },
+  {
+   "palabra": "saco",
+   "inicio": 12.262,
+   "dur": 0.42
+  },
+  {
+   "palabra": "azul.",
+   "inicio": 12.682,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Y",
+   "inicio": 13.576,
+   "dur": 0.18
+  },
+  {
+   "palabra": "yo",
+   "inicio": 13.756,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 13.876,
+   "dur": 0.26
+  },
+  {
+   "palabra": "puesto",
+   "inicio": 14.136,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mi",
+   "inicio": 14.376,
+   "dur": 0.32
+  },
+  {
+   "palabra": "saco",
+   "inicio": 14.696,
+   "dur": 0.38
+  },
+  {
+   "palabra": "azul.",
+   "inicio": 15.076,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Cierro",
+   "inicio": 15.927,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.287,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cortina,",
+   "inicio": 16.387,
+   "dur": 0.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 17.187,
+   "dur": 0.06
+  },
+  {
+   "palabra": "me",
+   "inicio": 17.247,
+   "dur": 0.12
+  },
+  {
+   "palabra": "conecto",
+   "inicio": 17.367,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.767,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.827,
+   "dur": 0.08
+  },
+  {
+   "palabra": "red.",
+   "inicio": 17.907,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 18.623,
+   "dur": 0.5
+  },
+  {
+   "palabra": "A",
+   "inicio": 19.123,
+   "dur": 0.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 19.683,
+   "dur": 0.18
+  },
+  {
+   "palabra": "B.",
+   "inicio": 19.863,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 20.749,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.909,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 21.069,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 21.409,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.729,
+   "dur": 0.16
+  },
+  {
+   "palabra": "parte",
+   "inicio": 21.889,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 22.129,
+   "dur": 0.26
+  }
+ ]
+}
