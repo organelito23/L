@@ -1,0 +1,647 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si estás cerca de un lago en México, y escuchás un bebé llorando en el agua, no te acerqués. Los mexicas le decían el ahuízotl. Es como un perrito negro, con el pelo mojado y parado, como espinas. Y en la punta de la cola, tiene una mano. Una mano como de persona. Dicen que llora como un bebé, para que te acerqués a la orilla. Y que hace saltar los peces, para que los pescadores se asomen. Y cuando te asomás, la mano de la cola te agarra, y te jala al fondo. Y dicen que se queda con tus ojos, tus uñas y tus dientes. Así que si esta noche escuchás un bebé llorando en el lago, no es un bebé. ¿Vos conocías esta leyenda? Contame.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "estás",
+   "inicio": 0.16,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 0.42,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.74,
+   "dur": 0.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.94,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lago",
+   "inicio": 1.04,
+   "dur": 0.22
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.26,
+   "dur": 0.14
+  },
+  {
+   "palabra": "México,",
+   "inicio": 1.4,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.14,
+   "dur": 0.06
+  },
+  {
+   "palabra": "escuchás",
+   "inicio": 2.16,
+   "dur": 0.52
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.68,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bebé",
+   "inicio": 2.8,
+   "dur": 0.3
+  },
+  {
+   "palabra": "llorando",
+   "inicio": 3.1,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.44,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.56,
+   "dur": 0.12
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 3.68,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.36,
+   "dur": 0.1
+  },
+  {
+   "palabra": "te",
+   "inicio": 4.46,
+   "dur": 0.12
+  },
+  {
+   "palabra": "acerqués.",
+   "inicio": 4.58,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Los",
+   "inicio": 5.748,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mexicas",
+   "inicio": 5.928,
+   "dur": 0.48
+  },
+  {
+   "palabra": "le",
+   "inicio": 6.408,
+   "dur": 0.2
+  },
+  {
+   "palabra": "decían",
+   "inicio": 6.608,
+   "dur": 0.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.968,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ahuízotl.",
+   "inicio": 7.088,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Es",
+   "inicio": 8.263,
+   "dur": 0.18
+  },
+  {
+   "palabra": "como",
+   "inicio": 8.443,
+   "dur": 0.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 8.643,
+   "dur": 0.16
+  },
+  {
+   "palabra": "perrito",
+   "inicio": 8.803,
+   "dur": 0.32
+  },
+  {
+   "palabra": "negro,",
+   "inicio": 9.123,
+   "dur": 0.34
+  },
+  {
+   "palabra": "con",
+   "inicio": 9.803,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.063,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pelo",
+   "inicio": 10.183,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mojado",
+   "inicio": 10.383,
+   "dur": 0.54
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.923,
+   "dur": 0.1
+  },
+  {
+   "palabra": "parado,",
+   "inicio": 11.023,
+   "dur": 0.46
+  },
+  {
+   "palabra": "como",
+   "inicio": 11.903,
+   "dur": 0.18
+  },
+  {
+   "palabra": "espinas.",
+   "inicio": 12.083,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Y",
+   "inicio": 13.181,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.381,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.521,
+   "dur": 0.1
+  },
+  {
+   "palabra": "punta",
+   "inicio": 13.621,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.001,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.101,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cola,",
+   "inicio": 14.201,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 14.821,
+   "dur": 0.22
+  },
+  {
+   "palabra": "una",
+   "inicio": 15.041,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mano.",
+   "inicio": 15.201,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Una",
+   "inicio": 16.101,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mano",
+   "inicio": 16.321,
+   "dur": 0.26
+  },
+  {
+   "palabra": "como",
+   "inicio": 16.581,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.801,
+   "dur": 0.14
+  },
+  {
+   "palabra": "persona.",
+   "inicio": 16.941,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 17.878,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.278,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llora",
+   "inicio": 18.398,
+   "dur": 0.3
+  },
+  {
+   "palabra": "como",
+   "inicio": 18.698,
+   "dur": 0.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.898,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bebé,",
+   "inicio": 19.078,
+   "dur": 0.4
+  },
+  {
+   "palabra": "para",
+   "inicio": 19.578,
+   "dur": 0.14
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.718,
+   "dur": 0.16
+  },
+  {
+   "palabra": "te",
+   "inicio": 19.878,
+   "dur": 0.14
+  },
+  {
+   "palabra": "acerqués",
+   "inicio": 20.018,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.438,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.538,
+   "dur": 0.08
+  },
+  {
+   "palabra": "orilla.",
+   "inicio": 20.618,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Y",
+   "inicio": 21.596,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.716,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hace",
+   "inicio": 21.836,
+   "dur": 0.22
+  },
+  {
+   "palabra": "saltar",
+   "inicio": 22.056,
+   "dur": 0.42
+  },
+  {
+   "palabra": "los",
+   "inicio": 22.476,
+   "dur": 0.08
+  },
+  {
+   "palabra": "peces,",
+   "inicio": 22.556,
+   "dur": 0.44
+  },
+  {
+   "palabra": "para",
+   "inicio": 23.216,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.476,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 23.596,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pescadores",
+   "inicio": 23.716,
+   "dur": 0.48
+  },
+  {
+   "palabra": "se",
+   "inicio": 24.196,
+   "dur": 0.16
+  },
+  {
+   "palabra": "asomen.",
+   "inicio": 24.356,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Y",
+   "inicio": 25.314,
+   "dur": 0.3
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 25.614,
+   "dur": 0.2
+  },
+  {
+   "palabra": "te",
+   "inicio": 25.814,
+   "dur": 0.2
+  },
+  {
+   "palabra": "asomás,",
+   "inicio": 26.014,
+   "dur": 0.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.734,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mano",
+   "inicio": 26.894,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.074,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.234,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cola",
+   "inicio": 27.334,
+   "dur": 0.22
+  },
+  {
+   "palabra": "te",
+   "inicio": 27.554,
+   "dur": 0.18
+  },
+  {
+   "palabra": "agarra,",
+   "inicio": 27.734,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.354,
+   "dur": 0.06
+  },
+  {
+   "palabra": "te",
+   "inicio": 28.394,
+   "dur": 0.14
+  },
+  {
+   "palabra": "jala",
+   "inicio": 28.534,
+   "dur": 0.24
+  },
+  {
+   "palabra": "al",
+   "inicio": 28.774,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fondo.",
+   "inicio": 28.874,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 29.786,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 29.926,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 30.186,
+   "dur": 0.16
+  },
+  {
+   "palabra": "se",
+   "inicio": 30.346,
+   "dur": 0.12
+  },
+  {
+   "palabra": "queda",
+   "inicio": 30.466,
+   "dur": 0.18
+  },
+  {
+   "palabra": "con",
+   "inicio": 30.646,
+   "dur": 0.2
+  },
+  {
+   "palabra": "tus",
+   "inicio": 30.846,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ojos,",
+   "inicio": 30.986,
+   "dur": 0.36
+  },
+  {
+   "palabra": "tus",
+   "inicio": 31.646,
+   "dur": 0.06
+  },
+  {
+   "palabra": "uñas",
+   "inicio": 31.686,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.066,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tus",
+   "inicio": 32.226,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dientes.",
+   "inicio": 32.366,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Así",
+   "inicio": 33.404,
+   "dur": 0.22
+  },
+  {
+   "palabra": "que",
+   "inicio": 33.624,
+   "dur": 0.18
+  },
+  {
+   "palabra": "si",
+   "inicio": 33.804,
+   "dur": 0.16
+  },
+  {
+   "palabra": "esta",
+   "inicio": 33.964,
+   "dur": 0.24
+  },
+  {
+   "palabra": "noche",
+   "inicio": 34.204,
+   "dur": 0.22
+  },
+  {
+   "palabra": "escuchás",
+   "inicio": 34.424,
+   "dur": 0.56
+  },
+  {
+   "palabra": "un",
+   "inicio": 34.984,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bebé",
+   "inicio": 35.124,
+   "dur": 0.24
+  },
+  {
+   "palabra": "llorando",
+   "inicio": 35.364,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 35.724,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 35.824,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lago,",
+   "inicio": 35.944,
+   "dur": 0.32
+  },
+  {
+   "palabra": "no",
+   "inicio": 36.684,
+   "dur": 0.22
+  },
+  {
+   "palabra": "es",
+   "inicio": 36.904,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 37.124,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bebé.",
+   "inicio": 37.264,
+   "dur": 0.26
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 38.092,
+   "dur": 0.3
+  },
+  {
+   "palabra": "conocías",
+   "inicio": 38.392,
+   "dur": 0.54
+  },
+  {
+   "palabra": "esta",
+   "inicio": 38.932,
+   "dur": 0.24
+  },
+  {
+   "palabra": "leyenda?",
+   "inicio": 39.172,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 40.304,
+   "dur": 0.42
+  }
+ ]
+}
