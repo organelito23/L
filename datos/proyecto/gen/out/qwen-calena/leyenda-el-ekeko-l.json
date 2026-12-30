@@ -1,0 +1,417 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En Bolivia hay un hombrecito que te cumple lo que querés. Se llama el Ekeko. Es bajito, con bigote y poncho, y anda cargado de todo, comida, plata, casitas, y hasta carros. Cada veinticuatro de enero, en La Paz, empieza la feria de Alasitas. Ahí la gente compra todo en miniatura, billetes, casas y carros chiquitos, para que el Ekeko se los haga realidad en el año. Y esa feria es patrimonio de la humanidad. Vos, qué le comprarías en miniatura? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Bolivia",
+   "inicio": 0.16,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hay",
+   "inicio": 0.56,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.7,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hombrecito",
+   "inicio": 0.8,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.26,
+   "dur": 0.18
+  },
+  {
+   "palabra": "te",
+   "inicio": 1.44,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cumple",
+   "inicio": 1.58,
+   "dur": 0.3
+  },
+  {
+   "palabra": "lo",
+   "inicio": 1.88,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "querés.",
+   "inicio": 2.12,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Se",
+   "inicio": 3.183,
+   "dur": 0.18
+  },
+  {
+   "palabra": "llama",
+   "inicio": 3.363,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.643,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Ekeko.",
+   "inicio": 3.983,
+   "dur": 0.66
+  },
+  {
+   "palabra": "Es",
+   "inicio": 5.286,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bajito,",
+   "inicio": 5.466,
+   "dur": 0.5
+  },
+  {
+   "palabra": "con",
+   "inicio": 6.186,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bigote",
+   "inicio": 6.306,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.686,
+   "dur": 0.14
+  },
+  {
+   "palabra": "poncho,",
+   "inicio": 6.826,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.506,
+   "dur": 0.2
+  },
+  {
+   "palabra": "anda",
+   "inicio": 7.706,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cargado",
+   "inicio": 7.886,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.346,
+   "dur": 0.16
+  },
+  {
+   "palabra": "todo,",
+   "inicio": 8.506,
+   "dur": 0.24
+  },
+  {
+   "palabra": "comida,",
+   "inicio": 9.086,
+   "dur": 0.4
+  },
+  {
+   "palabra": "plata,",
+   "inicio": 9.826,
+   "dur": 0.3
+  },
+  {
+   "palabra": "casitas,",
+   "inicio": 10.446,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.206,
+   "dur": 0.06
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 11.246,
+   "dur": 0.18
+  },
+  {
+   "palabra": "carros.",
+   "inicio": 11.426,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 12.536,
+   "dur": 0.2
+  },
+  {
+   "palabra": "veinticuatro",
+   "inicio": 12.736,
+   "dur": 0.74
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.476,
+   "dur": 0.18
+  },
+  {
+   "palabra": "enero,",
+   "inicio": 13.656,
+   "dur": 0.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.416,
+   "dur": 0.12
+  },
+  {
+   "palabra": "La",
+   "inicio": 14.536,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Paz,",
+   "inicio": 14.656,
+   "dur": 0.44
+  },
+  {
+   "palabra": "empieza",
+   "inicio": 15.416,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.816,
+   "dur": 0.18
+  },
+  {
+   "palabra": "feria",
+   "inicio": 15.996,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.356,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Alasitas.",
+   "inicio": 16.476,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Ahí",
+   "inicio": 17.7,
+   "dur": 0.22
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.92,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gente",
+   "inicio": 18.04,
+   "dur": 0.24
+  },
+  {
+   "palabra": "compra",
+   "inicio": 18.28,
+   "dur": 0.38
+  },
+  {
+   "palabra": "todo",
+   "inicio": 18.66,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.92,
+   "dur": 0.16
+  },
+  {
+   "palabra": "miniatura,",
+   "inicio": 19.08,
+   "dur": 0.56
+  },
+  {
+   "palabra": "billetes,",
+   "inicio": 20.0,
+   "dur": 0.56
+  },
+  {
+   "palabra": "casas",
+   "inicio": 20.76,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "carros",
+   "inicio": 21.32,
+   "dur": 0.28
+  },
+  {
+   "palabra": "chiquitos,",
+   "inicio": 21.6,
+   "dur": 0.54
+  },
+  {
+   "palabra": "para",
+   "inicio": 22.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.66,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.8,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Ekeko",
+   "inicio": 22.92,
+   "dur": 0.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 23.28,
+   "dur": 0.14
+  },
+  {
+   "palabra": "los",
+   "inicio": 23.42,
+   "dur": 0.1
+  },
+  {
+   "palabra": "haga",
+   "inicio": 23.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "realidad",
+   "inicio": 23.7,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.22,
+   "dur": 0.12
+  },
+  {
+   "palabra": "año.",
+   "inicio": 24.34,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Y",
+   "inicio": 25.147,
+   "dur": 0.4
+  },
+  {
+   "palabra": "esa",
+   "inicio": 25.547,
+   "dur": 0.18
+  },
+  {
+   "palabra": "feria",
+   "inicio": 25.727,
+   "dur": 0.4
+  },
+  {
+   "palabra": "es",
+   "inicio": 26.127,
+   "dur": 0.14
+  },
+  {
+   "palabra": "patrimonio",
+   "inicio": 26.267,
+   "dur": 0.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.867,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.947,
+   "dur": 0.1
+  },
+  {
+   "palabra": "humanidad.",
+   "inicio": 27.047,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 28.024,
+   "dur": 0.38
+  },
+  {
+   "palabra": "qué",
+   "inicio": 28.924,
+   "dur": 0.14
+  },
+  {
+   "palabra": "le",
+   "inicio": 29.064,
+   "dur": 0.1
+  },
+  {
+   "palabra": "comprarías",
+   "inicio": 29.164,
+   "dur": 0.54
+  },
+  {
+   "palabra": "en",
+   "inicio": 29.704,
+   "dur": 0.1
+  },
+  {
+   "palabra": "miniatura?",
+   "inicio": 29.804,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 30.927,
+   "dur": 0.42
+  }
+ ]
+}
