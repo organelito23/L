@@ -1,0 +1,187 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Me fui sin mirar. Llegué a mi casa, y me probé la camisa otra vez. En el bolsillo había un papelito. Decía, a mí me queda mejor. Y la letra era la mía.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Me",
+   "inicio": 1.163,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fui",
+   "inicio": 1.303,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sin",
+   "inicio": 1.483,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mirar.",
+   "inicio": 1.683,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Llegué",
+   "inicio": 2.585,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.965,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mi",
+   "inicio": 3.045,
+   "dur": 0.12
+  },
+  {
+   "palabra": "casa,",
+   "inicio": 3.165,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.785,
+   "dur": 0.06
+  },
+  {
+   "palabra": "me",
+   "inicio": 3.805,
+   "dur": 0.12
+  },
+  {
+   "palabra": "probé",
+   "inicio": 3.925,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.245,
+   "dur": 0.08
+  },
+  {
+   "palabra": "camisa",
+   "inicio": 4.325,
+   "dur": 0.38
+  },
+  {
+   "palabra": "otra",
+   "inicio": 4.705,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vez.",
+   "inicio": 4.905,
+   "dur": 0.32
+  },
+  {
+   "palabra": "En",
+   "inicio": 5.862,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.022,
+   "dur": 0.1
+  },
+  {
+   "palabra": "bolsillo",
+   "inicio": 6.122,
+   "dur": 0.48
+  },
+  {
+   "palabra": "había",
+   "inicio": 6.602,
+   "dur": 0.22
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.822,
+   "dur": 0.22
+  },
+  {
+   "palabra": "papelito.",
+   "inicio": 7.042,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Decía,",
+   "inicio": 8.132,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.972,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mí",
+   "inicio": 9.112,
+   "dur": 0.12
+  },
+  {
+   "palabra": "me",
+   "inicio": 9.232,
+   "dur": 0.14
+  },
+  {
+   "palabra": "queda",
+   "inicio": 9.372,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mejor.",
+   "inicio": 9.532,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Y",
+   "inicio": 10.562,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.722,
+   "dur": 0.12
+  },
+  {
+   "palabra": "letra",
+   "inicio": 10.842,
+   "dur": 0.36
+  },
+  {
+   "palabra": "era",
+   "inicio": 11.202,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.402,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mía.",
+   "inicio": 11.562,
+   "dur": 0.3
+  }
+ ]
+}
