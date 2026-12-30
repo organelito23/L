@@ -1,0 +1,202 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Busqué en mi cuarto. En el clóset no había nada. Debajo de la cama, tampoco. Volví a mirar el mapa, y el puntito se movió. Ahora estaba en la puerta de mi cuarto. Y alguien tocó.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Busqué",
+   "inicio": 1.163,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.583,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 1.683,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 1.783,
+   "dur": 0.3
+  },
+  {
+   "palabra": "En",
+   "inicio": 2.775,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.955,
+   "dur": 0.12
+  },
+  {
+   "palabra": "clóset",
+   "inicio": 3.075,
+   "dur": 0.48
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.555,
+   "dur": 0.26
+  },
+  {
+   "palabra": "había",
+   "inicio": 3.815,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 3.975,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Debajo",
+   "inicio": 4.896,
+   "dur": 0.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.396,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.456,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cama,",
+   "inicio": 5.556,
+   "dur": 0.3
+  },
+  {
+   "palabra": "tampoco.",
+   "inicio": 6.036,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Volví",
+   "inicio": 6.992,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.412,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mirar",
+   "inicio": 7.472,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.812,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mapa,",
+   "inicio": 7.892,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.532,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.752,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puntito",
+   "inicio": 8.852,
+   "dur": 0.4
+  },
+  {
+   "palabra": "se",
+   "inicio": 9.252,
+   "dur": 0.14
+  },
+  {
+   "palabra": "movió.",
+   "inicio": 9.392,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Ahora",
+   "inicio": 10.347,
+   "dur": 0.34
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 10.687,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.967,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.107,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 11.207,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.487,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mi",
+   "inicio": 11.707,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 11.807,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Y",
+   "inicio": 12.818,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 13.018,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tocó.",
+   "inicio": 13.278,
+   "dur": 0.32
+  }
+ ]
+}
