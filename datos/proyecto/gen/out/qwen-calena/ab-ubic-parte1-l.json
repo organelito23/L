@@ -1,0 +1,332 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Mi amigo Santi me compartió su ubicación, porque se iba de viaje. A las tres de la mañana, me llegó una notificación. Santi está cerca. Abrí el mapa, y el puntito estaba en mi casa. Justo en mi cuarto. Pero Santi estaba en otra ciudad. Le marco a Santi, o busco en mi cuarto. Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Mi",
+   "inicio": 0.0,
+   "dur": 0.14
+  },
+  {
+   "palabra": "amigo",
+   "inicio": 0.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Santi",
+   "inicio": 0.4,
+   "dur": 0.38
+  },
+  {
+   "palabra": "me",
+   "inicio": 0.78,
+   "dur": 0.18
+  },
+  {
+   "palabra": "compartió",
+   "inicio": 0.96,
+   "dur": 0.54
+  },
+  {
+   "palabra": "su",
+   "inicio": 1.5,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ubicación,",
+   "inicio": 1.68,
+   "dur": 0.54
+  },
+  {
+   "palabra": "porque",
+   "inicio": 2.56,
+   "dur": 0.34
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.9,
+   "dur": 0.2
+  },
+  {
+   "palabra": "iba",
+   "inicio": 3.1,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.28,
+   "dur": 0.14
+  },
+  {
+   "palabra": "viaje.",
+   "inicio": 3.42,
+   "dur": 0.28
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.368,
+   "dur": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 4.528,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tres",
+   "inicio": 4.648,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.908,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.028,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mañana,",
+   "inicio": 5.128,
+   "dur": 0.4
+  },
+  {
+   "palabra": "me",
+   "inicio": 5.888,
+   "dur": 0.22
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 6.108,
+   "dur": 0.26
+  },
+  {
+   "palabra": "una",
+   "inicio": 6.368,
+   "dur": 0.22
+  },
+  {
+   "palabra": "notificación.",
+   "inicio": 6.588,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Santi",
+   "inicio": 7.944,
+   "dur": 0.5
+  },
+  {
+   "palabra": "está",
+   "inicio": 8.444,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cerca.",
+   "inicio": 8.664,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Abrí",
+   "inicio": 9.564,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.904,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mapa,",
+   "inicio": 10.004,
+   "dur": 0.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.564,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.624,
+   "dur": 0.12
+  },
+  {
+   "palabra": "puntito",
+   "inicio": 10.744,
+   "dur": 0.4
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 11.144,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.404,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mi",
+   "inicio": 11.644,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 11.744,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Justo",
+   "inicio": 12.621,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.041,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mi",
+   "inicio": 13.081,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 13.181,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 14.044,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Santi",
+   "inicio": 14.224,
+   "dur": 0.34
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 14.564,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.944,
+   "dur": 0.2
+  },
+  {
+   "palabra": "otra",
+   "inicio": 15.144,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ciudad.",
+   "inicio": 15.284,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Le",
+   "inicio": 16.151,
+   "dur": 0.16
+  },
+  {
+   "palabra": "marco",
+   "inicio": 16.311,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.651,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Santi,",
+   "inicio": 16.751,
+   "dur": 0.3
+  },
+  {
+   "palabra": "o",
+   "inicio": 17.351,
+   "dur": 0.06
+  },
+  {
+   "palabra": "busco",
+   "inicio": 17.371,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.731,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mi",
+   "inicio": 17.811,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 17.911,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 18.903,
+   "dur": 0.5
+  },
+  {
+   "palabra": "A",
+   "inicio": 19.403,
+   "dur": 0.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 19.963,
+   "dur": 0.18
+  },
+  {
+   "palabra": "B.",
+   "inicio": 20.143,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 21.029,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.189,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 21.349,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 21.689,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.009,
+   "dur": 0.16
+  },
+  {
+   "palabra": "parte",
+   "inicio": 22.169,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 22.409,
+   "dur": 0.26
+  }
+ ]
+}
