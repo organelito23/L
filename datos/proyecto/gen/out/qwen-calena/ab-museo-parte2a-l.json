@@ -1,0 +1,297 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Me volteé. Era un vigilante, con mi mismo uniforme. Pero tenía la cara de piedra, la cara de la estatua que faltaba. Me dijo, muy despacio: ahora te toca a vos quedarte quieto. Esta mañana abrieron el museo, y la sala de las estatuas tiene una estatua nueva. Tiene mi uniforme, y tiene mi cara.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Me",
+   "inicio": 1.281,
+   "dur": 0.14
+  },
+  {
+   "palabra": "volteé.",
+   "inicio": 1.421,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Era",
+   "inicio": 2.514,
+   "dur": 0.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.714,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vigilante,",
+   "inicio": 2.854,
+   "dur": 0.58
+  },
+  {
+   "palabra": "con",
+   "inicio": 3.734,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mi",
+   "inicio": 3.854,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 4.014,
+   "dur": 0.28
+  },
+  {
+   "palabra": "uniforme.",
+   "inicio": 4.294,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 5.484,
+   "dur": 0.237
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 5.748,
+   "dur": 0.237
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.011,
+   "dur": 0.237
+  },
+  {
+   "palabra": "cara",
+   "inicio": 6.275,
+   "dur": 0.237
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.538,
+   "dur": 0.237
+  },
+  {
+   "palabra": "piedra,",
+   "inicio": 6.802,
+   "dur": 0.237
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.066,
+   "dur": 0.237
+  },
+  {
+   "palabra": "cara",
+   "inicio": 7.329,
+   "dur": 0.237
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.593,
+   "dur": 0.237
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.856,
+   "dur": 0.237
+  },
+  {
+   "palabra": "estatua",
+   "inicio": 8.12,
+   "dur": 0.237
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.384,
+   "dur": 0.237
+  },
+  {
+   "palabra": "faltaba.",
+   "inicio": 8.647,
+   "dur": 0.237
+  },
+  {
+   "palabra": "Me",
+   "inicio": 9.598,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dijo,",
+   "inicio": 9.758,
+   "dur": 0.28
+  },
+  {
+   "palabra": "muy",
+   "inicio": 10.278,
+   "dur": 0.12
+  },
+  {
+   "palabra": "despacio:",
+   "inicio": 10.398,
+   "dur": 0.56
+  },
+  {
+   "palabra": "ahora",
+   "inicio": 11.598,
+   "dur": 0.2
+  },
+  {
+   "palabra": "te",
+   "inicio": 11.798,
+   "dur": 0.22
+  },
+  {
+   "palabra": "toca",
+   "inicio": 12.018,
+   "dur": 0.22
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.238,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vos",
+   "inicio": 12.398,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quedarte",
+   "inicio": 12.538,
+   "dur": 0.46
+  },
+  {
+   "palabra": "quieto.",
+   "inicio": 12.998,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Esta",
+   "inicio": 14.025,
+   "dur": 0.108
+  },
+  {
+   "palabra": "mañana",
+   "inicio": 14.145,
+   "dur": 0.108
+  },
+  {
+   "palabra": "abrieron",
+   "inicio": 14.265,
+   "dur": 0.108
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.493,
+   "dur": 0.38
+  },
+  {
+   "palabra": "museo,",
+   "inicio": 15.373,
+   "dur": 0.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.79,
+   "dur": 0.153
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.113,
+   "dur": 0.36
+  },
+  {
+   "palabra": "sala",
+   "inicio": 16.473,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.733,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 16.873,
+   "dur": 0.14
+  },
+  {
+   "palabra": "estatuas",
+   "inicio": 17.013,
+   "dur": 0.58
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 17.593,
+   "dur": 0.24
+  },
+  {
+   "palabra": "una",
+   "inicio": 17.833,
+   "dur": 0.18
+  },
+  {
+   "palabra": "estatua",
+   "inicio": 18.013,
+   "dur": 0.42
+  },
+  {
+   "palabra": "nueva.",
+   "inicio": 18.433,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Tiene",
+   "inicio": 19.322,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mi",
+   "inicio": 19.562,
+   "dur": 0.14
+  },
+  {
+   "palabra": "uniforme,",
+   "inicio": 19.702,
+   "dur": 0.72
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.522,
+   "dur": 0.06
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 20.542,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mi",
+   "inicio": 20.782,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cara.",
+   "inicio": 20.942,
+   "dur": 0.24
+  }
+ ]
+}
