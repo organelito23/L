@@ -1,0 +1,342 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Compré un celular usado por internet. Bien barato. Cuando lo prendí, en la galería había fotos. Muchas fotos de una persona durmiendo. Las fui pasando, y en la última, reconocí el cuarto. Era mi cuarto. Y la persona dormida era yo. La foto es de anoche. Borro las fotos, o llamo al vendedor. Vos qué harías. Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Compré",
+   "inicio": 0.0,
+   "dur": 0.46
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.46,
+   "dur": 0.1
+  },
+  {
+   "palabra": "celular",
+   "inicio": 0.56,
+   "dur": 0.4
+  },
+  {
+   "palabra": "usado",
+   "inicio": 0.96,
+   "dur": 0.46
+  },
+  {
+   "palabra": "por",
+   "inicio": 1.42,
+   "dur": 0.2
+  },
+  {
+   "palabra": "internet.",
+   "inicio": 1.62,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Bien",
+   "inicio": 2.722,
+   "dur": 0.24
+  },
+  {
+   "palabra": "barato.",
+   "inicio": 2.963,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 3.929,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.129,
+   "dur": 0.16
+  },
+  {
+   "palabra": "prendí,",
+   "inicio": 4.289,
+   "dur": 0.5
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.969,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.229,
+   "dur": 0.1
+  },
+  {
+   "palabra": "galería",
+   "inicio": 5.329,
+   "dur": 0.44
+  },
+  {
+   "palabra": "había",
+   "inicio": 5.769,
+   "dur": 0.18
+  },
+  {
+   "palabra": "fotos.",
+   "inicio": 5.949,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Muchas",
+   "inicio": 7.07,
+   "dur": 0.26
+  },
+  {
+   "palabra": "fotos",
+   "inicio": 7.33,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.67,
+   "dur": 0.22
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.89,
+   "dur": 0.1
+  },
+  {
+   "palabra": "persona",
+   "inicio": 7.99,
+   "dur": 0.38
+  },
+  {
+   "palabra": "durmiendo.",
+   "inicio": 8.37,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Las",
+   "inicio": 9.546,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fui",
+   "inicio": 9.686,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pasando,",
+   "inicio": 9.906,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.706,
+   "dur": 0.06
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.766,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.866,
+   "dur": 0.08
+  },
+  {
+   "palabra": "última,",
+   "inicio": 10.946,
+   "dur": 0.38
+  },
+  {
+   "palabra": "reconocí",
+   "inicio": 11.506,
+   "dur": 0.5
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.006,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 12.106,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Era",
+   "inicio": 12.97,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mi",
+   "inicio": 13.19,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 13.33,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.311,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.451,
+   "dur": 0.1
+  },
+  {
+   "palabra": "persona",
+   "inicio": 14.551,
+   "dur": 0.3
+  },
+  {
+   "palabra": "dormida",
+   "inicio": 14.851,
+   "dur": 0.54
+  },
+  {
+   "palabra": "era",
+   "inicio": 15.391,
+   "dur": 0.28
+  },
+  {
+   "palabra": "yo.",
+   "inicio": 15.671,
+   "dur": 0.22
+  },
+  {
+   "palabra": "La",
+   "inicio": 16.516,
+   "dur": 0.16
+  },
+  {
+   "palabra": "foto",
+   "inicio": 16.676,
+   "dur": 0.3
+  },
+  {
+   "palabra": "es",
+   "inicio": 16.976,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.296,
+   "dur": 0.12
+  },
+  {
+   "palabra": "anoche.",
+   "inicio": 17.416,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Borro",
+   "inicio": 18.405,
+   "dur": 0.34
+  },
+  {
+   "palabra": "las",
+   "inicio": 18.745,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fotos,",
+   "inicio": 18.885,
+   "dur": 0.38
+  },
+  {
+   "palabra": "o",
+   "inicio": 19.645,
+   "dur": 0.08
+  },
+  {
+   "palabra": "llamo",
+   "inicio": 19.725,
+   "dur": 0.28
+  },
+  {
+   "palabra": "al",
+   "inicio": 20.005,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vendedor.",
+   "inicio": 20.105,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Vos",
+   "inicio": 21.042,
+   "dur": 0.26
+  },
+  {
+   "palabra": "qué",
+   "inicio": 21.302,
+   "dur": 0.14
+  },
+  {
+   "palabra": "harías.",
+   "inicio": 21.442,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 22.479,
+   "dur": 0.42
+  },
+  {
+   "palabra": "A",
+   "inicio": 22.899,
+   "dur": 0.32
+  },
+  {
+   "palabra": "o",
+   "inicio": 23.219,
+   "dur": 0.2
+  },
+  {
+   "palabra": "B.",
+   "inicio": 23.419,
+   "dur": 0.16
+  },
+  {
+   "palabra": "La",
+   "inicio": 24.53,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.69,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 24.85,
+   "dur": 0.32
+  },
+  {
+   "palabra": "es",
+   "inicio": 25.17,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.41,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 25.53,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 25.79,
+   "dur": 0.3
+  }
+ ]
+}
