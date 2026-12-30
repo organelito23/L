@@ -1,0 +1,462 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En San Juan, Argentina, hay un santuario lleno de botellas de agua. Es de la Difunta Correa. Por el año 1840, a su esposo se lo llevaron a la guerra a la fuerza. Y ella salió a buscarlo por el desierto, con su bebé en brazos. Pero se le acabó el agua, y murió de sed. Después, unos arrieros la encontraron. Y el bebé seguía vivo, tomando pecho de su mamá. Por eso hoy la gente le deja agua, para que nunca más tenga sed. ¿Vos le dejarías una botella? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "San",
+   "inicio": 0.18,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Juan,",
+   "inicio": 0.36,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Argentina,",
+   "inicio": 1.14,
+   "dur": 0.6
+  },
+  {
+   "palabra": "hay",
+   "inicio": 2.12,
+   "dur": 0.3
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "santuario",
+   "inicio": 2.54,
+   "dur": 0.52
+  },
+  {
+   "palabra": "lleno",
+   "inicio": 3.06,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.46,
+   "dur": 0.08
+  },
+  {
+   "palabra": "botellas",
+   "inicio": 3.54,
+   "dur": 0.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.04,
+   "dur": 0.1
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 4.14,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Es",
+   "inicio": 4.972,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.172,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.292,
+   "dur": 0.08
+  },
+  {
+   "palabra": "Difunta",
+   "inicio": 5.372,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Correa.",
+   "inicio": 5.732,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Por",
+   "inicio": 6.757,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.897,
+   "dur": 0.14
+  },
+  {
+   "palabra": "año",
+   "inicio": 7.037,
+   "dur": 0.2
+  },
+  {
+   "palabra": "1840,",
+   "inicio": 7.237,
+   "dur": 1.14
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.557,
+   "dur": 0.32
+  },
+  {
+   "palabra": "su",
+   "inicio": 8.877,
+   "dur": 0.12
+  },
+  {
+   "palabra": "esposo",
+   "inicio": 8.997,
+   "dur": 0.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 9.357,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lo",
+   "inicio": 9.477,
+   "dur": 0.1
+  },
+  {
+   "palabra": "llevaron",
+   "inicio": 9.577,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.977,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.037,
+   "dur": 0.12
+  },
+  {
+   "palabra": "guerra",
+   "inicio": 10.157,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.437,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.617,
+   "dur": 0.06
+  },
+  {
+   "palabra": "fuerza.",
+   "inicio": 10.677,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 11.695,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ella",
+   "inicio": 11.855,
+   "dur": 0.26
+  },
+  {
+   "palabra": "salió",
+   "inicio": 12.115,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.495,
+   "dur": 0.08
+  },
+  {
+   "palabra": "buscarlo",
+   "inicio": 12.575,
+   "dur": 0.52
+  },
+  {
+   "palabra": "por",
+   "inicio": 13.095,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.295,
+   "dur": 0.12
+  },
+  {
+   "palabra": "desierto,",
+   "inicio": 13.415,
+   "dur": 0.54
+  },
+  {
+   "palabra": "con",
+   "inicio": 14.195,
+   "dur": 0.12
+  },
+  {
+   "palabra": "su",
+   "inicio": 14.315,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bebé",
+   "inicio": 14.455,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.755,
+   "dur": 0.1
+  },
+  {
+   "palabra": "brazos.",
+   "inicio": 14.855,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 15.942,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.122,
+   "dur": 0.16
+  },
+  {
+   "palabra": "le",
+   "inicio": 16.282,
+   "dur": 0.1
+  },
+  {
+   "palabra": "acabó",
+   "inicio": 16.382,
+   "dur": 0.3
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.682,
+   "dur": 0.1
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 16.782,
+   "dur": 0.26
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.542,
+   "dur": 0.06
+  },
+  {
+   "palabra": "murió",
+   "inicio": 17.582,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.882,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sed.",
+   "inicio": 18.002,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Después,",
+   "inicio": 18.837,
+   "dur": 0.44
+  },
+  {
+   "palabra": "unos",
+   "inicio": 19.757,
+   "dur": 0.14
+  },
+  {
+   "palabra": "arrieros",
+   "inicio": 19.897,
+   "dur": 0.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.377,
+   "dur": 0.16
+  },
+  {
+   "palabra": "encontraron.",
+   "inicio": 20.537,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Y",
+   "inicio": 21.639,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.779,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bebé",
+   "inicio": 21.899,
+   "dur": 0.26
+  },
+  {
+   "palabra": "seguía",
+   "inicio": 22.159,
+   "dur": 0.32
+  },
+  {
+   "palabra": "vivo,",
+   "inicio": 22.479,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tomando",
+   "inicio": 22.979,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pecho",
+   "inicio": 23.239,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.579,
+   "dur": 0.12
+  },
+  {
+   "palabra": "su",
+   "inicio": 23.699,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mamá.",
+   "inicio": 23.799,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Por",
+   "inicio": 24.668,
+   "dur": 0.17
+  },
+  {
+   "palabra": "eso",
+   "inicio": 24.857,
+   "dur": 0.17
+  },
+  {
+   "palabra": "hoy",
+   "inicio": 25.046,
+   "dur": 0.17
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.235,
+   "dur": 0.17
+  },
+  {
+   "palabra": "gente",
+   "inicio": 25.424,
+   "dur": 0.17
+  },
+  {
+   "palabra": "le",
+   "inicio": 25.613,
+   "dur": 0.17
+  },
+  {
+   "palabra": "deja",
+   "inicio": 25.802,
+   "dur": 0.17
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 25.991,
+   "dur": 0.17
+  },
+  {
+   "palabra": "para",
+   "inicio": 26.35,
+   "dur": 0.6
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.95,
+   "dur": 0.36
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 27.31,
+   "dur": 0.24
+  },
+  {
+   "palabra": "más",
+   "inicio": 27.55,
+   "dur": 0.4
+  },
+  {
+   "palabra": "tenga",
+   "inicio": 27.95,
+   "dur": 0.14
+  },
+  {
+   "palabra": "sed.",
+   "inicio": 28.09,
+   "dur": 0.24
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 28.969,
+   "dur": 0.28
+  },
+  {
+   "palabra": "le",
+   "inicio": 29.249,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dejarías",
+   "inicio": 29.369,
+   "dur": 0.4
+  },
+  {
+   "palabra": "una",
+   "inicio": 29.769,
+   "dur": 0.16
+  },
+  {
+   "palabra": "botella?",
+   "inicio": 29.929,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 31.018,
+   "dur": 0.42
+  }
+ ]
+}
