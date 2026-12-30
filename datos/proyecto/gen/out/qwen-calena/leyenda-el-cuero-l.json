@@ -1,0 +1,557 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si vas a bañarte en un lago del sur de Chile, y ves un cuero de vaca flotando, no lo toqués. Dicen que es el Cuero. Un animal del agua, de la mitología mapuche. Parece un cuero estirado, pero tiene garras en los bordes, y unos ojos rojos que te miran. Se queda quieto en el fondo, esperando. Cuando alguien entra al agua, el Cuero lo envuelve, como una manta, y lo arrastra hasta el fondo del lago. Pero tiene un punto débil. Si le tirás ramas con espinas, el Cuero las abraza creyendo que es una persona, y las espinas lo atraviesan. Vos, te meterías a ese lago? Contame.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vas",
+   "inicio": 0.22,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bañarte",
+   "inicio": 0.5,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.9,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.04,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lago",
+   "inicio": 1.16,
+   "dur": 0.22
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.38,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sur",
+   "inicio": 1.56,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.78,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Chile,",
+   "inicio": 1.92,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.88,
+   "dur": 0.06
+  },
+  {
+   "palabra": "ves",
+   "inicio": 2.94,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.08,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cuero",
+   "inicio": 3.3,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.56,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vaca",
+   "inicio": 3.68,
+   "dur": 0.32
+  },
+  {
+   "palabra": "flotando,",
+   "inicio": 4.0,
+   "dur": 0.56
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.06,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lo",
+   "inicio": 5.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "toqués.",
+   "inicio": 5.28,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 6.39,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.85,
+   "dur": 0.18
+  },
+  {
+   "palabra": "es",
+   "inicio": 7.03,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.17,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Cuero.",
+   "inicio": 7.29,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Un",
+   "inicio": 8.185,
+   "dur": 0.22
+  },
+  {
+   "palabra": "animal",
+   "inicio": 8.405,
+   "dur": 0.26
+  },
+  {
+   "palabra": "del",
+   "inicio": 8.665,
+   "dur": 0.26
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 8.925,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.585,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.645,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mitología",
+   "inicio": 9.745,
+   "dur": 0.54
+  },
+  {
+   "palabra": "mapuche.",
+   "inicio": 10.285,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Parece",
+   "inicio": 11.497,
+   "dur": 0.174
+  },
+  {
+   "palabra": "un",
+   "inicio": 11.69,
+   "dur": 0.174
+  },
+  {
+   "palabra": "cuero",
+   "inicio": 12.057,
+   "dur": 0.34
+  },
+  {
+   "palabra": "estirado,",
+   "inicio": 12.432,
+   "dur": 0.315
+  },
+  {
+   "palabra": "pero",
+   "inicio": 13.097,
+   "dur": 0.36
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 13.457,
+   "dur": 0.22
+  },
+  {
+   "palabra": "garras",
+   "inicio": 13.677,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.077,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 14.157,
+   "dur": 0.12
+  },
+  {
+   "palabra": "bordes,",
+   "inicio": 14.277,
+   "dur": 0.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.957,
+   "dur": 0.24
+  },
+  {
+   "palabra": "unos",
+   "inicio": 15.197,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 15.357,
+   "dur": 0.3
+  },
+  {
+   "palabra": "rojos",
+   "inicio": 15.657,
+   "dur": 0.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.177,
+   "dur": 0.16
+  },
+  {
+   "palabra": "te",
+   "inicio": 16.337,
+   "dur": 0.1
+  },
+  {
+   "palabra": "miran.",
+   "inicio": 16.437,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Se",
+   "inicio": 17.299,
+   "dur": 0.18
+  },
+  {
+   "palabra": "queda",
+   "inicio": 17.479,
+   "dur": 0.22
+  },
+  {
+   "palabra": "quieto",
+   "inicio": 17.699,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.119,
+   "dur": 0.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.199,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fondo,",
+   "inicio": 18.319,
+   "dur": 0.38
+  },
+  {
+   "palabra": "esperando.",
+   "inicio": 19.159,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 20.475,
+   "dur": 0.16
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 20.635,
+   "dur": 0.38
+  },
+  {
+   "palabra": "entra",
+   "inicio": 21.015,
+   "dur": 0.28
+  },
+  {
+   "palabra": "al",
+   "inicio": 21.295,
+   "dur": 0.2
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 21.495,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.275,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cuero",
+   "inicio": 22.375,
+   "dur": 0.28
+  },
+  {
+   "palabra": "lo",
+   "inicio": 22.655,
+   "dur": 0.16
+  },
+  {
+   "palabra": "envuelve,",
+   "inicio": 22.815,
+   "dur": 0.58
+  },
+  {
+   "palabra": "como",
+   "inicio": 23.655,
+   "dur": 0.22
+  },
+  {
+   "palabra": "una",
+   "inicio": 23.875,
+   "dur": 0.22
+  },
+  {
+   "palabra": "manta,",
+   "inicio": 24.095,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.995,
+   "dur": 0.06
+  },
+  {
+   "palabra": "lo",
+   "inicio": 25.035,
+   "dur": 0.12
+  },
+  {
+   "palabra": "arrastra",
+   "inicio": 25.155,
+   "dur": 0.46
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 25.615,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.795,
+   "dur": 0.16
+  },
+  {
+   "palabra": "fondo",
+   "inicio": 25.955,
+   "dur": 0.26
+  },
+  {
+   "palabra": "del",
+   "inicio": 26.215,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lago.",
+   "inicio": 26.435,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 27.3,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 27.46,
+   "dur": 0.26
+  },
+  {
+   "palabra": "un",
+   "inicio": 27.72,
+   "dur": 0.14
+  },
+  {
+   "palabra": "punto",
+   "inicio": 27.86,
+   "dur": 0.26
+  },
+  {
+   "palabra": "débil.",
+   "inicio": 28.12,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Si",
+   "inicio": 29.133,
+   "dur": 0.18
+  },
+  {
+   "palabra": "le",
+   "inicio": 29.313,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tirás",
+   "inicio": 29.453,
+   "dur": 0.34
+  },
+  {
+   "palabra": "ramas",
+   "inicio": 29.793,
+   "dur": 0.4
+  },
+  {
+   "palabra": "con",
+   "inicio": 30.193,
+   "dur": 0.14
+  },
+  {
+   "palabra": "espinas,",
+   "inicio": 30.333,
+   "dur": 0.42
+  },
+  {
+   "palabra": "el",
+   "inicio": 31.253,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Cuero",
+   "inicio": 31.373,
+   "dur": 0.32
+  },
+  {
+   "palabra": "las",
+   "inicio": 31.693,
+   "dur": 0.14
+  },
+  {
+   "palabra": "abraza",
+   "inicio": 31.833,
+   "dur": 0.44
+  },
+  {
+   "palabra": "creyendo",
+   "inicio": 32.273,
+   "dur": 0.5
+  },
+  {
+   "palabra": "que",
+   "inicio": 32.773,
+   "dur": 0.16
+  },
+  {
+   "palabra": "es",
+   "inicio": 32.933,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 33.053,
+   "dur": 0.12
+  },
+  {
+   "palabra": "persona,",
+   "inicio": 33.173,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.053,
+   "dur": 0.2
+  },
+  {
+   "palabra": "las",
+   "inicio": 34.253,
+   "dur": 0.16
+  },
+  {
+   "palabra": "espinas",
+   "inicio": 34.413,
+   "dur": 0.38
+  },
+  {
+   "palabra": "lo",
+   "inicio": 34.793,
+   "dur": 0.16
+  },
+  {
+   "palabra": "atraviesan.",
+   "inicio": 34.953,
+   "dur": 0.64
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 36.119,
+   "dur": 0.44
+  },
+  {
+   "palabra": "te",
+   "inicio": 36.819,
+   "dur": 0.2
+  },
+  {
+   "palabra": "meterías",
+   "inicio": 37.019,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 37.439,
+   "dur": 0.14
+  },
+  {
+   "palabra": "ese",
+   "inicio": 37.579,
+   "dur": 0.14
+  },
+  {
+   "palabra": "lago?",
+   "inicio": 37.719,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 38.647,
+   "dur": 0.42
+  }
+ ]
+}
