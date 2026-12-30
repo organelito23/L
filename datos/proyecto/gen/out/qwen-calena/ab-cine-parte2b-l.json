@@ -1,0 +1,122 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Salí sin mirar. En la entrada, el de la taquilla me preguntó: ¿y su amigo no sale? Yo entré solo.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Salí",
+   "inicio": 1.163,
+   "dur": 0.46
+  },
+  {
+   "palabra": "sin",
+   "inicio": 1.623,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mirar.",
+   "inicio": 1.743,
+   "dur": 0.36
+  },
+  {
+   "palabra": "En",
+   "inicio": 2.665,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.785,
+   "dur": 0.08
+  },
+  {
+   "palabra": "entrada,",
+   "inicio": 2.865,
+   "dur": 0.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.625,
+   "dur": 0.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.745,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.825,
+   "dur": 0.1
+  },
+  {
+   "palabra": "taquilla",
+   "inicio": 3.925,
+   "dur": 0.38
+  },
+  {
+   "palabra": "me",
+   "inicio": 4.305,
+   "dur": 0.14
+  },
+  {
+   "palabra": "preguntó:",
+   "inicio": 4.445,
+   "dur": 0.52
+  },
+  {
+   "palabra": "¿y",
+   "inicio": 4.965,
+   "dur": 0.58
+  },
+  {
+   "palabra": "su",
+   "inicio": 5.545,
+   "dur": 0.08
+  },
+  {
+   "palabra": "amigo",
+   "inicio": 5.625,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.805,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sale?",
+   "inicio": 5.965,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Yo",
+   "inicio": 6.926,
+   "dur": 0.26
+  },
+  {
+   "palabra": "entré",
+   "inicio": 7.186,
+   "dur": 0.4
+  },
+  {
+   "palabra": "solo.",
+   "inicio": 7.586,
+   "dur": 0.14
+  }
+ ]
+}
