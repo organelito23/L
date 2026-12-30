@@ -1,0 +1,132 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Prendí la luz. No había nadie. Respiré. Pero el reloj volvió a vibrar. Decía, la otra persona está debajo de la cama.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Prendí",
+   "inicio": 1.163,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.483,
+   "dur": 0.12
+  },
+  {
+   "palabra": "luz.",
+   "inicio": 1.603,
+   "dur": 0.16
+  },
+  {
+   "palabra": "No",
+   "inicio": 2.525,
+   "dur": 0.16
+  },
+  {
+   "palabra": "había",
+   "inicio": 2.685,
+   "dur": 0.16
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 2.845,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Respiré.",
+   "inicio": 3.855,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 4.977,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.157,
+   "dur": 0.16
+  },
+  {
+   "palabra": "reloj",
+   "inicio": 5.317,
+   "dur": 0.4
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 5.717,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.137,
+   "dur": 0.06
+  },
+  {
+   "palabra": "vibrar.",
+   "inicio": 6.197,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Decía,",
+   "inicio": 7.147,
+   "dur": 0.52
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.007,
+   "dur": 0.24
+  },
+  {
+   "palabra": "otra",
+   "inicio": 8.247,
+   "dur": 0.2
+  },
+  {
+   "palabra": "persona",
+   "inicio": 8.447,
+   "dur": 0.5
+  },
+  {
+   "palabra": "está",
+   "inicio": 8.947,
+   "dur": 0.24
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 9.187,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.627,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.767,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cama.",
+   "inicio": 9.867,
+   "dur": 0.24
+  }
+ ]
+}
