@@ -1,0 +1,497 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En Brasil vive el Saci. Es un niño de una sola pierna, con un gorro rojo que le da poderes mágicos. Anda saltando, y aparece adentro de los remolinos de viento. Esconde las cosas, quema la comida, y de noche les enreda las crines a los caballos. Si lo querés atrapar, tirale un cedazo al remolino. Y si le quitás el gorro, queda en tu poder, y te tiene que cumplir un deseo. Y en Brasil, el treinta y uno de octubre, el mismo día de Halloween, celebran el Día del Saci. Vos, qué deseo le pedirías? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Brasil",
+   "inicio": 0.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "vive",
+   "inicio": 0.52,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.78,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Saci.",
+   "inicio": 0.98,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Es",
+   "inicio": 1.971,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.151,
+   "dur": 0.14
+  },
+  {
+   "palabra": "niño",
+   "inicio": 2.291,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.531,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 2.711,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sola",
+   "inicio": 2.891,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pierna,",
+   "inicio": 3.111,
+   "dur": 0.54
+  },
+  {
+   "palabra": "con",
+   "inicio": 3.911,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.151,
+   "dur": 0.14
+  },
+  {
+   "palabra": "gorro",
+   "inicio": 4.291,
+   "dur": 0.28
+  },
+  {
+   "palabra": "rojo",
+   "inicio": 4.571,
+   "dur": 0.32
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.891,
+   "dur": 0.16
+  },
+  {
+   "palabra": "le",
+   "inicio": 5.051,
+   "dur": 0.12
+  },
+  {
+   "palabra": "da",
+   "inicio": 5.171,
+   "dur": 0.16
+  },
+  {
+   "palabra": "poderes",
+   "inicio": 5.331,
+   "dur": 0.46
+  },
+  {
+   "palabra": "mágicos.",
+   "inicio": 5.791,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Anda",
+   "inicio": 6.906,
+   "dur": 0.22
+  },
+  {
+   "palabra": "saltando,",
+   "inicio": 7.126,
+   "dur": 0.58
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.026,
+   "dur": 0.36
+  },
+  {
+   "palabra": "aparece",
+   "inicio": 8.386,
+   "dur": 0.38
+  },
+  {
+   "palabra": "adentro",
+   "inicio": 8.766,
+   "dur": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.246,
+   "dur": 0.1
+  },
+  {
+   "palabra": "los",
+   "inicio": 9.346,
+   "dur": 0.12
+  },
+  {
+   "palabra": "remolinos",
+   "inicio": 9.466,
+   "dur": 0.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.026,
+   "dur": 0.12
+  },
+  {
+   "palabra": "viento.",
+   "inicio": 10.146,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Esconde",
+   "inicio": 11.073,
+   "dur": 0.38
+  },
+  {
+   "palabra": "las",
+   "inicio": 11.453,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cosas,",
+   "inicio": 11.613,
+   "dur": 0.38
+  },
+  {
+   "palabra": "quema",
+   "inicio": 12.373,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.553,
+   "dur": 0.1
+  },
+  {
+   "palabra": "comida,",
+   "inicio": 12.653,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.453,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.673,
+   "dur": 0.08
+  },
+  {
+   "palabra": "noche",
+   "inicio": 13.753,
+   "dur": 0.22
+  },
+  {
+   "palabra": "les",
+   "inicio": 13.973,
+   "dur": 0.22
+  },
+  {
+   "palabra": "enreda",
+   "inicio": 14.193,
+   "dur": 0.44
+  },
+  {
+   "palabra": "las",
+   "inicio": 14.633,
+   "dur": 0.16
+  },
+  {
+   "palabra": "crines",
+   "inicio": 14.793,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.153,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 15.273,
+   "dur": 0.12
+  },
+  {
+   "palabra": "caballos.",
+   "inicio": 15.393,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Si",
+   "inicio": 16.47,
+   "dur": 0.36
+  },
+  {
+   "palabra": "lo",
+   "inicio": 16.83,
+   "dur": 0.14
+  },
+  {
+   "palabra": "querés",
+   "inicio": 16.97,
+   "dur": 0.3
+  },
+  {
+   "palabra": "atrapar,",
+   "inicio": 17.27,
+   "dur": 0.52
+  },
+  {
+   "palabra": "tirale",
+   "inicio": 18.07,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.35,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cedazo",
+   "inicio": 18.47,
+   "dur": 0.38
+  },
+  {
+   "palabra": "al",
+   "inicio": 18.85,
+   "dur": 0.16
+  },
+  {
+   "palabra": "remolino.",
+   "inicio": 19.01,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20.063,
+   "dur": 0.14
+  },
+  {
+   "palabra": "si",
+   "inicio": 20.203,
+   "dur": 0.1
+  },
+  {
+   "palabra": "le",
+   "inicio": 20.303,
+   "dur": 0.12
+  },
+  {
+   "palabra": "quitás",
+   "inicio": 20.423,
+   "dur": 0.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.743,
+   "dur": 0.12
+  },
+  {
+   "palabra": "gorro,",
+   "inicio": 20.863,
+   "dur": 0.42
+  },
+  {
+   "palabra": "queda",
+   "inicio": 21.483,
+   "dur": 0.22
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.703,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tu",
+   "inicio": 21.883,
+   "dur": 0.1
+  },
+  {
+   "palabra": "poder,",
+   "inicio": 21.983,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.763,
+   "dur": 0.28
+  },
+  {
+   "palabra": "te",
+   "inicio": 23.043,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 23.163,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.403,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cumplir",
+   "inicio": 23.523,
+   "dur": 0.48
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.003,
+   "dur": 0.1
+  },
+  {
+   "palabra": "deseo.",
+   "inicio": 24.103,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Y",
+   "inicio": 25.118,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.298,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Brasil,",
+   "inicio": 25.418,
+   "dur": 0.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.198,
+   "dur": 0.22
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 26.418,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.778,
+   "dur": 0.16
+  },
+  {
+   "palabra": "uno",
+   "inicio": 26.938,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.078,
+   "dur": 0.14
+  },
+  {
+   "palabra": "octubre,",
+   "inicio": 27.218,
+   "dur": 0.46
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.178,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 28.258,
+   "dur": 0.32
+  },
+  {
+   "palabra": "día",
+   "inicio": 28.578,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.858,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Halloween,",
+   "inicio": 28.998,
+   "dur": 0.48
+  },
+  {
+   "palabra": "celebran",
+   "inicio": 29.898,
+   "dur": 0.56
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.458,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Día",
+   "inicio": 30.558,
+   "dur": 0.22
+  },
+  {
+   "palabra": "del",
+   "inicio": 30.778,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Saci.",
+   "inicio": 30.918,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 31.872,
+   "dur": 0.42
+  },
+  {
+   "palabra": "qué",
+   "inicio": 32.692,
+   "dur": 0.16
+  },
+  {
+   "palabra": "deseo",
+   "inicio": 32.852,
+   "dur": 0.44
+  },
+  {
+   "palabra": "le",
+   "inicio": 33.292,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pedirías?",
+   "inicio": 33.352,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 34.564,
+   "dur": 0.42
+  }
+ ]
+}
