@@ -1,1 +1,3 @@
-qwen-calena: leyenda-el-ahuizotl-l
+qwen-calena: ab-museo-parte1-l
+qwen-calena: ab-museo-parte2a-l
+qwen-calena: ab-museo-parte2b-l
