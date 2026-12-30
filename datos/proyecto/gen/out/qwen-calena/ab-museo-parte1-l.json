@@ -1,0 +1,562 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Conseguí trabajo de vigilante de noche en un museo. El primer día me dieron una hoja con tres reglas. Uno, a las tres de la mañana, no entrés a la sala de las estatuas. Dos, si una estatua no está en su lugar, no la busqués. Tres, si alguien te dice que es el otro vigilante, no le creás. Vos sos el único. Anoche, a las tres, pasé por la sala, y faltaba una estatua. Y de repente, alguien me puso la mano en el hombro, y me dijo: tranquilo, soy el otro vigilante. ¿Me volteo, o no me volteo? Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Conseguí",
+   "inicio": 0.0,
+   "dur": 0.5
+  },
+  {
+   "palabra": "trabajo",
+   "inicio": 0.5,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.8,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vigilante",
+   "inicio": 1.02,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.48,
+   "dur": 0.14
+  },
+  {
+   "palabra": "noche",
+   "inicio": 1.62,
+   "dur": 0.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.94,
+   "dur": 0.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.14,
+   "dur": 0.1
+  },
+  {
+   "palabra": "museo.",
+   "inicio": 2.24,
+   "dur": 0.5
+  },
+  {
+   "palabra": "El",
+   "inicio": 3.262,
+   "dur": 0.16
+  },
+  {
+   "palabra": "primer",
+   "inicio": 3.422,
+   "dur": 0.24
+  },
+  {
+   "palabra": "día",
+   "inicio": 3.662,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me",
+   "inicio": 3.902,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dieron",
+   "inicio": 4.102,
+   "dur": 0.24
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.342,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hoja",
+   "inicio": 4.582,
+   "dur": 0.28
+  },
+  {
+   "palabra": "con",
+   "inicio": 4.862,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tres",
+   "inicio": 5.022,
+   "dur": 0.2
+  },
+  {
+   "palabra": "reglas.",
+   "inicio": 5.222,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Uno,",
+   "inicio": 6.324,
+   "dur": 0.243
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.837,
+   "dur": 0.26
+  },
+  {
+   "palabra": "las",
+   "inicio": 7.097,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tres",
+   "inicio": 7.237,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.477,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.617,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mañana,",
+   "inicio": 7.697,
+   "dur": 0.36
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.457,
+   "dur": 0.28
+  },
+  {
+   "palabra": "entrés",
+   "inicio": 8.737,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.117,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.217,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sala",
+   "inicio": 9.317,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.517,
+   "dur": 0.18
+  },
+  {
+   "palabra": "las",
+   "inicio": 9.697,
+   "dur": 0.14
+  },
+  {
+   "palabra": "estatuas.",
+   "inicio": 9.837,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Dos,",
+   "inicio": 11.019,
+   "dur": 0.28
+  },
+  {
+   "palabra": "si",
+   "inicio": 11.879,
+   "dur": 0.14
+  },
+  {
+   "palabra": "una",
+   "inicio": 12.019,
+   "dur": 0.16
+  },
+  {
+   "palabra": "estatua",
+   "inicio": 12.179,
+   "dur": 0.44
+  },
+  {
+   "palabra": "no",
+   "inicio": 12.619,
+   "dur": 0.14
+  },
+  {
+   "palabra": "está",
+   "inicio": 12.759,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.959,
+   "dur": 0.12
+  },
+  {
+   "palabra": "su",
+   "inicio": 13.079,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lugar,",
+   "inicio": 13.179,
+   "dur": 0.32
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.959,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.079,
+   "dur": 0.12
+  },
+  {
+   "palabra": "busqués.",
+   "inicio": 14.199,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Tres,",
+   "inicio": 15.268,
+   "dur": 0.28
+  },
+  {
+   "palabra": "si",
+   "inicio": 15.988,
+   "dur": 0.1
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 16.088,
+   "dur": 0.24
+  },
+  {
+   "palabra": "te",
+   "inicio": 16.328,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dice",
+   "inicio": 16.488,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.728,
+   "dur": 0.16
+  },
+  {
+   "palabra": "es",
+   "inicio": 16.888,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.008,
+   "dur": 0.1
+  },
+  {
+   "palabra": "otro",
+   "inicio": 17.108,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vigilante,",
+   "inicio": 17.268,
+   "dur": 0.58
+  },
+  {
+   "palabra": "no",
+   "inicio": 18.128,
+   "dur": 0.1
+  },
+  {
+   "palabra": "le",
+   "inicio": 18.228,
+   "dur": 0.12
+  },
+  {
+   "palabra": "creás.",
+   "inicio": 18.348,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Vos",
+   "inicio": 19.378,
+   "dur": 0.36
+  },
+  {
+   "palabra": "sos",
+   "inicio": 19.738,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.878,
+   "dur": 0.16
+  },
+  {
+   "palabra": "único.",
+   "inicio": 20.038,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Anoche,",
+   "inicio": 20.959,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.559,
+   "dur": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 21.719,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tres,",
+   "inicio": 21.879,
+   "dur": 0.22
+  },
+  {
+   "palabra": "pasé",
+   "inicio": 22.519,
+   "dur": 0.3
+  },
+  {
+   "palabra": "por",
+   "inicio": 22.819,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.959,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sala,",
+   "inicio": 23.079,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.839,
+   "dur": 0.06
+  },
+  {
+   "palabra": "faltaba",
+   "inicio": 23.899,
+   "dur": 0.44
+  },
+  {
+   "palabra": "una",
+   "inicio": 24.339,
+   "dur": 0.18
+  },
+  {
+   "palabra": "estatua.",
+   "inicio": 24.519,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Y",
+   "inicio": 25.649,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.829,
+   "dur": 0.1
+  },
+  {
+   "palabra": "repente,",
+   "inicio": 25.929,
+   "dur": 0.4
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 26.769,
+   "dur": 0.4
+  },
+  {
+   "palabra": "me",
+   "inicio": 27.169,
+   "dur": 0.14
+  },
+  {
+   "palabra": "puso",
+   "inicio": 27.309,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.629,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mano",
+   "inicio": 27.749,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 28.009,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.109,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hombro,",
+   "inicio": 28.249,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.969,
+   "dur": 0.06
+  },
+  {
+   "palabra": "me",
+   "inicio": 29.009,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 29.109,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tranquilo,",
+   "inicio": 30.089,
+   "dur": 0.7
+  },
+  {
+   "palabra": "soy",
+   "inicio": 31.089,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 31.369,
+   "dur": 0.18
+  },
+  {
+   "palabra": "otro",
+   "inicio": 31.549,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vigilante.",
+   "inicio": 31.669,
+   "dur": 0.56
+  },
+  {
+   "palabra": "¿Me",
+   "inicio": 32.799,
+   "dur": 0.12
+  },
+  {
+   "palabra": "volteo,",
+   "inicio": 32.919,
+   "dur": 0.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 33.759,
+   "dur": 0.06
+  },
+  {
+   "palabra": "no",
+   "inicio": 33.819,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me",
+   "inicio": 34.059,
+   "dur": 0.12
+  },
+  {
+   "palabra": "volteo?",
+   "inicio": 34.179,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 35.189,
+   "dur": 0.42
+  },
+  {
+   "palabra": "A",
+   "inicio": 35.609,
+   "dur": 0.32
+  },
+  {
+   "palabra": "o",
+   "inicio": 35.929,
+   "dur": 0.2
+  },
+  {
+   "palabra": "B.",
+   "inicio": 36.129,
+   "dur": 0.16
+  },
+  {
+   "palabra": "La",
+   "inicio": 37.241,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 37.401,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 37.561,
+   "dur": 0.32
+  },
+  {
+   "palabra": "es",
+   "inicio": 37.881,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.121,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 38.241,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 38.501,
+   "dur": 0.3
+  }
+ ]
+}
