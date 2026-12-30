@@ -1,0 +1,252 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Llamé al vendedor. Timbró una vez. Y escuché un celular sonando, debajo de mi cama. Me quedé quieto. El celular dejó de sonar. Y alguien contestó. Desde abajo de la cama, y desde el teléfono, escuché la misma voz. No te lo vendí. Te lo presté.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Llamé",
+   "inicio": 1.163,
+   "dur": 0.4
+  },
+  {
+   "palabra": "al",
+   "inicio": 1.563,
+   "dur": 0.08
+  },
+  {
+   "palabra": "vendedor.",
+   "inicio": 1.643,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Timbró",
+   "inicio": 2.605,
+   "dur": 0.42
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.025,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vez.",
+   "inicio": 3.185,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Y",
+   "inicio": 4.094,
+   "dur": 0.14
+  },
+  {
+   "palabra": "escuché",
+   "inicio": 4.234,
+   "dur": 0.44
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.674,
+   "dur": 0.1
+  },
+  {
+   "palabra": "celular",
+   "inicio": 4.774,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sonando,",
+   "inicio": 5.114,
+   "dur": 0.52
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 6.014,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.414,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mi",
+   "inicio": 6.534,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cama.",
+   "inicio": 6.614,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Me",
+   "inicio": 7.476,
+   "dur": 0.12
+  },
+  {
+   "palabra": "quedé",
+   "inicio": 7.596,
+   "dur": 0.26
+  },
+  {
+   "palabra": "quieto.",
+   "inicio": 7.856,
+   "dur": 0.36
+  },
+  {
+   "palabra": "El",
+   "inicio": 8.782,
+   "dur": 0.16
+  },
+  {
+   "palabra": "celular",
+   "inicio": 8.942,
+   "dur": 0.38
+  },
+  {
+   "palabra": "dejó",
+   "inicio": 9.322,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.742,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sonar.",
+   "inicio": 9.842,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Y",
+   "inicio": 10.746,
+   "dur": 0.18
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 10.926,
+   "dur": 0.24
+  },
+  {
+   "palabra": "contestó.",
+   "inicio": 11.166,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Desde",
+   "inicio": 12.289,
+   "dur": 0.28
+  },
+  {
+   "palabra": "abajo",
+   "inicio": 12.569,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.909,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.069,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cama,",
+   "inicio": 13.169,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.929,
+   "dur": 0.26
+  },
+  {
+   "palabra": "desde",
+   "inicio": 14.189,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.389,
+   "dur": 0.18
+  },
+  {
+   "palabra": "teléfono,",
+   "inicio": 14.569,
+   "dur": 0.58
+  },
+  {
+   "palabra": "escuché",
+   "inicio": 15.549,
+   "dur": 0.54
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.089,
+   "dur": 0.08
+  },
+  {
+   "palabra": "misma",
+   "inicio": 16.169,
+   "dur": 0.2
+  },
+  {
+   "palabra": "voz.",
+   "inicio": 16.369,
+   "dur": 0.26
+  },
+  {
+   "palabra": "No",
+   "inicio": 17.394,
+   "dur": 0.18
+  },
+  {
+   "palabra": "te",
+   "inicio": 17.574,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lo",
+   "inicio": 17.694,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vendí.",
+   "inicio": 17.794,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Te",
+   "inicio": 18.727,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lo",
+   "inicio": 18.827,
+   "dur": 0.1
+  },
+  {
+   "palabra": "presté.",
+   "inicio": 18.927,
+   "dur": 0.36
+  }
+ ]
+}
