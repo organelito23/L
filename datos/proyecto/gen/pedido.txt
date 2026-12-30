@@ -1,1 +1,1 @@
-qwen-calena: ab-envivo-parte2a-l3
+qwen-calena: ab-envivo-parte2b-l
