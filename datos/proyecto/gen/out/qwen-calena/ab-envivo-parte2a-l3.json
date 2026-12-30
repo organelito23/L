@@ -1,0 +1,197 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Apagué el en vivo. Me quedé en silencio. Y el celular vibró. Me llegó un mensaje, de un número que no conozco. Era una foto mía, de hace un segundo. Tomada desde detrás de mí.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Apagué",
+   "inicio": 1.281,
+   "dur": 0.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.761,
+   "dur": 0.1
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.861,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vivo.",
+   "inicio": 1.961,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Me",
+   "inicio": 2.815,
+   "dur": 0.12
+  },
+  {
+   "palabra": "quedé",
+   "inicio": 2.935,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.215,
+   "dur": 0.08
+  },
+  {
+   "palabra": "silencio.",
+   "inicio": 3.295,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Y",
+   "inicio": 4.283,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.423,
+   "dur": 0.14
+  },
+  {
+   "palabra": "celular",
+   "inicio": 4.563,
+   "dur": 0.4
+  },
+  {
+   "palabra": "vibró.",
+   "inicio": 4.963,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Me",
+   "inicio": 6.128,
+   "dur": 0.16
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 6.288,
+   "dur": 0.26
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.548,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mensaje,",
+   "inicio": 6.748,
+   "dur": 0.54
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.528,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.808,
+   "dur": 0.14
+  },
+  {
+   "palabra": "número",
+   "inicio": 7.948,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.188,
+   "dur": 0.22
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.408,
+   "dur": 0.14
+  },
+  {
+   "palabra": "conozco.",
+   "inicio": 8.548,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Era",
+   "inicio": 9.579,
+   "dur": 0.22
+  },
+  {
+   "palabra": "una",
+   "inicio": 9.799,
+   "dur": 0.18
+  },
+  {
+   "palabra": "foto",
+   "inicio": 9.979,
+   "dur": 0.24
+  },
+  {
+   "palabra": "mía,",
+   "inicio": 10.219,
+   "dur": 0.66
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.879,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hace",
+   "inicio": 11.059,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 11.239,
+   "dur": 0.16
+  },
+  {
+   "palabra": "segundo.",
+   "inicio": 11.399,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Tomada",
+   "inicio": 12.349,
+   "dur": 0.38
+  },
+  {
+   "palabra": "desde",
+   "inicio": 12.729,
+   "dur": 0.2
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 12.929,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.389,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mí.",
+   "inicio": 13.529,
+   "dur": 0.14
+  }
+ ]
+}
