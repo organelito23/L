@@ -1,0 +1,507 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Anoche me tocó cuidar a dos niños, mientras su mamá salía. A las once me escribió. Ya casi llego, por favor no los dejés bajar al sótano. Los niños ya estaban dormidos. La niña estaba acostada al lado mío, en el sofá. Y de repente, desde el sótano, escuché una voz. La voz de la niña. Me estaba llamando por mi nombre, pidiendo que bajara. Miré al sofá, y la niña seguía ahí, al lado mío, con los ojos abiertos, mirándome. ¿Bajo al sótano, o llamo a la mamá? Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Anoche",
+   "inicio": 0.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "me",
+   "inicio": 0.4,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tocó",
+   "inicio": 0.52,
+   "dur": 0.32
+  },
+  {
+   "palabra": "cuidar",
+   "inicio": 0.84,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.2,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dos",
+   "inicio": 1.28,
+   "dur": 0.16
+  },
+  {
+   "palabra": "niños,",
+   "inicio": 1.44,
+   "dur": 0.32
+  },
+  {
+   "palabra": "mientras",
+   "inicio": 2.22,
+   "dur": 0.3
+  },
+  {
+   "palabra": "su",
+   "inicio": 2.52,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mamá",
+   "inicio": 2.78,
+   "dur": 0.32
+  },
+  {
+   "palabra": "salía.",
+   "inicio": 3.1,
+   "dur": 0.36
+  },
+  {
+   "palabra": "A",
+   "inicio": 4.064,
+   "dur": 0.14
+  },
+  {
+   "palabra": "las",
+   "inicio": 4.204,
+   "dur": 0.1
+  },
+  {
+   "palabra": "once",
+   "inicio": 4.304,
+   "dur": 0.28
+  },
+  {
+   "palabra": "me",
+   "inicio": 4.584,
+   "dur": 0.22
+  },
+  {
+   "palabra": "escribió.",
+   "inicio": 4.804,
+   "dur": 0.56
+  },
+  {
+   "palabra": "Ya",
+   "inicio": 6.01,
+   "dur": 0.06
+  },
+  {
+   "palabra": "casi",
+   "inicio": 6.07,
+   "dur": 0.28
+  },
+  {
+   "palabra": "llego,",
+   "inicio": 6.35,
+   "dur": 0.38
+  },
+  {
+   "palabra": "por",
+   "inicio": 7.091,
+   "dur": 0.16
+  },
+  {
+   "palabra": "favor",
+   "inicio": 7.251,
+   "dur": 0.3
+  },
+  {
+   "palabra": "no",
+   "inicio": 7.55,
+   "dur": 0.24
+  },
+  {
+   "palabra": "los",
+   "inicio": 7.79,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dejés",
+   "inicio": 7.911,
+   "dur": 0.38
+  },
+  {
+   "palabra": "bajar",
+   "inicio": 8.29,
+   "dur": 0.32
+  },
+  {
+   "palabra": "al",
+   "inicio": 8.61,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sótano.",
+   "inicio": 8.69,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Los",
+   "inicio": 9.669,
+   "dur": 0.16
+  },
+  {
+   "palabra": "niños",
+   "inicio": 9.829,
+   "dur": 0.36
+  },
+  {
+   "palabra": "ya",
+   "inicio": 10.189,
+   "dur": 0.28
+  },
+  {
+   "palabra": "estaban",
+   "inicio": 10.469,
+   "dur": 0.32
+  },
+  {
+   "palabra": "dormidos.",
+   "inicio": 10.789,
+   "dur": 0.44
+  },
+  {
+   "palabra": "La",
+   "inicio": 11.927,
+   "dur": 0.14
+  },
+  {
+   "palabra": "niña",
+   "inicio": 12.067,
+   "dur": 0.36
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 12.427,
+   "dur": 0.24
+  },
+  {
+   "palabra": "acostada",
+   "inicio": 12.667,
+   "dur": 0.58
+  },
+  {
+   "palabra": "al",
+   "inicio": 13.247,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lado",
+   "inicio": 13.367,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mío,",
+   "inicio": 13.487,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.087,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.187,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sofá.",
+   "inicio": 14.287,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Y",
+   "inicio": 15.276,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.476,
+   "dur": 0.1
+  },
+  {
+   "palabra": "repente,",
+   "inicio": 15.576,
+   "dur": 0.42
+  },
+  {
+   "palabra": "desde",
+   "inicio": 16.336,
+   "dur": 0.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.616,
+   "dur": 0.22
+  },
+  {
+   "palabra": "sótano,",
+   "inicio": 16.836,
+   "dur": 0.52
+  },
+  {
+   "palabra": "escuché",
+   "inicio": 17.736,
+   "dur": 0.4
+  },
+  {
+   "palabra": "una",
+   "inicio": 18.136,
+   "dur": 0.1
+  },
+  {
+   "palabra": "voz.",
+   "inicio": 18.236,
+   "dur": 0.22
+  },
+  {
+   "palabra": "La",
+   "inicio": 19.145,
+   "dur": 0.2
+  },
+  {
+   "palabra": "voz",
+   "inicio": 19.345,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.525,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.685,
+   "dur": 0.08
+  },
+  {
+   "palabra": "niña.",
+   "inicio": 19.765,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Me",
+   "inicio": 20.656,
+   "dur": 0.16
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 20.816,
+   "dur": 0.24
+  },
+  {
+   "palabra": "llamando",
+   "inicio": 21.056,
+   "dur": 0.44
+  },
+  {
+   "palabra": "por",
+   "inicio": 21.496,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mi",
+   "inicio": 21.656,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nombre,",
+   "inicio": 21.796,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pidiendo",
+   "inicio": 22.416,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.816,
+   "dur": 0.14
+  },
+  {
+   "palabra": "bajara.",
+   "inicio": 22.956,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Miré",
+   "inicio": 23.933,
+   "dur": 0.38
+  },
+  {
+   "palabra": "al",
+   "inicio": 24.313,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sofá,",
+   "inicio": 24.413,
+   "dur": 0.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.013,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.333,
+   "dur": 0.14
+  },
+  {
+   "palabra": "niña",
+   "inicio": 25.473,
+   "dur": 0.28
+  },
+  {
+   "palabra": "seguía",
+   "inicio": 25.753,
+   "dur": 0.48
+  },
+  {
+   "palabra": "ahí,",
+   "inicio": 26.233,
+   "dur": 0.28
+  },
+  {
+   "palabra": "al",
+   "inicio": 26.953,
+   "dur": 0.12
+  },
+  {
+   "palabra": "lado",
+   "inicio": 27.073,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mío,",
+   "inicio": 27.253,
+   "dur": 0.7
+  },
+  {
+   "palabra": "con",
+   "inicio": 28.153,
+   "dur": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 28.233,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 28.413,
+   "dur": 0.22
+  },
+  {
+   "palabra": "abiertos,",
+   "inicio": 28.633,
+   "dur": 0.72
+  },
+  {
+   "palabra": "mirándome.",
+   "inicio": 29.613,
+   "dur": 0.52
+  },
+  {
+   "palabra": "¿Bajo",
+   "inicio": 30.692,
+   "dur": 0.32
+  },
+  {
+   "palabra": "al",
+   "inicio": 31.012,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sótano,",
+   "inicio": 31.172,
+   "dur": 0.52
+  },
+  {
+   "palabra": "o",
+   "inicio": 31.932,
+   "dur": 0.1
+  },
+  {
+   "palabra": "llamo",
+   "inicio": 32.032,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 32.312,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.432,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mamá?",
+   "inicio": 32.432,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 33.409,
+   "dur": 0.42
+  },
+  {
+   "palabra": "A",
+   "inicio": 33.829,
+   "dur": 0.32
+  },
+  {
+   "palabra": "o",
+   "inicio": 34.149,
+   "dur": 0.2
+  },
+  {
+   "palabra": "B.",
+   "inicio": 34.349,
+   "dur": 0.16
+  },
+  {
+   "palabra": "La",
+   "inicio": 35.46,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 35.62,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 35.78,
+   "dur": 0.32
+  },
+  {
+   "palabra": "es",
+   "inicio": 36.1,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 36.46,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 36.72,
+   "dur": 0.3
+  }
+ ]
+}
