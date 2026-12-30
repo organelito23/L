@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En Costa Rica, de noche, por los caminos del campo, se oye una carreta. Traca, taca, traca. Pero no tiene bueyes, ni nadie que la maneje. Dicen que un hombre se robó la madera que era para hacer la iglesia, y con esa madera hizo su carreta. Cuando se murió, quedó condenado a andar en ella para siempre. Por eso, si de noche oís una carreta sin bueyes, no la mirés. Vos, te asomarías? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Costa",
+   "inicio": 0.16,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Rica,",
+   "inicio": 0.38,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.94,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 1.06,
+   "dur": 0.24
+  },
+  {
+   "palabra": "por",
+   "inicio": 1.6,
+   "dur": 0.1
+  },
+  {
+   "palabra": "los",
+   "inicio": 1.7,
+   "dur": 0.16
+  },
+  {
+   "palabra": "caminos",
+   "inicio": 1.86,
+   "dur": 0.36
+  },
+  {
+   "palabra": "del",
+   "inicio": 2.22,
+   "dur": 0.14
+  },
+  {
+   "palabra": "campo,",
+   "inicio": 2.36,
+   "dur": 0.34
+  },
+  {
+   "palabra": "se",
+   "inicio": 3.16,
+   "dur": 0.22
+  },
+  {
+   "palabra": "oye",
+   "inicio": 3.38,
+   "dur": 0.28
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.66,
+   "dur": 0.14
+  },
+  {
+   "palabra": "carreta.",
+   "inicio": 3.8,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Traca,",
+   "inicio": 4.841,
+   "dur": 0.36
+  },
+  {
+   "palabra": "taca,",
+   "inicio": 5.461,
+   "dur": 0.26
+  },
+  {
+   "palabra": "traca.",
+   "inicio": 5.821,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 6.726,
+   "dur": 0.09
+  },
+  {
+   "palabra": "no",
+   "inicio": 6.916,
+   "dur": 0.12
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 7.036,
+   "dur": 0.26
+  },
+  {
+   "palabra": "bueyes,",
+   "inicio": 7.296,
+   "dur": 0.58
+  },
+  {
+   "palabra": "ni",
+   "inicio": 8.136,
+   "dur": 0.4
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 8.536,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.876,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.036,
+   "dur": 0.12
+  },
+  {
+   "palabra": "maneje.",
+   "inicio": 9.156,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 10.122,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.522,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 10.682,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hombre",
+   "inicio": 10.862,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.142,
+   "dur": 0.22
+  },
+  {
+   "palabra": "robó",
+   "inicio": 11.362,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.702,
+   "dur": 0.1
+  },
+  {
+   "palabra": "madera",
+   "inicio": 11.802,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 12.142,
+   "dur": 0.2
+  },
+  {
+   "palabra": "era",
+   "inicio": 12.342,
+   "dur": 0.18
+  },
+  {
+   "palabra": "para",
+   "inicio": 12.522,
+   "dur": 0.22
+  },
+  {
+   "palabra": "hacer",
+   "inicio": 12.742,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.942,
+   "dur": 0.12
+  },
+  {
+   "palabra": "iglesia,",
+   "inicio": 13.062,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.882,
+   "dur": 0.24
+  },
+  {
+   "palabra": "con",
+   "inicio": 14.122,
+   "dur": 0.14
+  },
+  {
+   "palabra": "esa",
+   "inicio": 14.262,
+   "dur": 0.16
+  },
+  {
+   "palabra": "madera",
+   "inicio": 14.422,
+   "dur": 0.38
+  },
+  {
+   "palabra": "hizo",
+   "inicio": 14.802,
+   "dur": 0.2
+  },
+  {
+   "palabra": "su",
+   "inicio": 15.002,
+   "dur": 0.18
+  },
+  {
+   "palabra": "carreta.",
+   "inicio": 15.182,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 16.195,
+   "dur": 0.18
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.375,
+   "dur": 0.18
+  },
+  {
+   "palabra": "murió,",
+   "inicio": 16.555,
+   "dur": 0.42
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 17.115,
+   "dur": 0.28
+  },
+  {
+   "palabra": "condenado",
+   "inicio": 17.395,
+   "dur": 0.6
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.995,
+   "dur": 0.1
+  },
+  {
+   "palabra": "andar",
+   "inicio": 18.095,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.295,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ella",
+   "inicio": 18.475,
+   "dur": 0.24
+  },
+  {
+   "palabra": "para",
+   "inicio": 18.715,
+   "dur": 0.24
+  },
+  {
+   "palabra": "siempre.",
+   "inicio": 18.955,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Por",
+   "inicio": 20.028,
+   "dur": 0.14
+  },
+  {
+   "palabra": "eso,",
+   "inicio": 20.168,
+   "dur": 0.22
+  },
+  {
+   "palabra": "si",
+   "inicio": 20.648,
+   "dur": 0.1
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.748,
+   "dur": 0.14
+  },
+  {
+   "palabra": "noche",
+   "inicio": 20.888,
+   "dur": 0.26
+  },
+  {
+   "palabra": "oís",
+   "inicio": 21.148,
+   "dur": 0.42
+  },
+  {
+   "palabra": "una",
+   "inicio": 21.568,
+   "dur": 0.16
+  },
+  {
+   "palabra": "carreta",
+   "inicio": 21.728,
+   "dur": 0.46
+  },
+  {
+   "palabra": "sin",
+   "inicio": 22.188,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bueyes,",
+   "inicio": 22.368,
+   "dur": 0.48
+  },
+  {
+   "palabra": "no",
+   "inicio": 23.128,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.308,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mirés.",
+   "inicio": 23.428,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 24.349,
+   "dur": 0.38
+  },
+  {
+   "palabra": "te",
+   "inicio": 25.089,
+   "dur": 0.08
+  },
+  {
+   "palabra": "asomarías?",
+   "inicio": 25.169,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 26.348,
+   "dur": 0.42
+  }
+ ]
+}
