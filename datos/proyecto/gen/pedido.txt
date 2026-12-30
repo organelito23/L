@@ -1,3 +1,1 @@
-qwen-calena: ab-celular-parte1-l
-qwen-calena: ab-celular-parte2a-l
-qwen-calena: ab-celular-parte2b-l
+qwen-calena: leyenda-el-tio-l2
