@@ -1,0 +1,547 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En México hay una isla llena de muñecas colgadas de los árboles, y dicen que te siguen con los ojos. Está en los canales de Xochimilco. Ahí vivía solo un señor llamado Julián Santana. Dicen que un día encontró en el canal a una niña que se había ahogado, y después, una muñeca flotando en el mismo lugar. Para calmar el espíritu de la niña, la colgó de un árbol, y siguió colgando muñecas por años. En el año dos mil uno, lo encontraron muerto en el mismo lugar donde apareció la niña. Hoy los que van dicen que escuchan susurros entre los árboles. ¿Vos irías de noche?",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "México",
+   "inicio": 0.16,
+   "dur": 0.36
+  },
+  {
+   "palabra": "hay",
+   "inicio": 0.52,
+   "dur": 0.32
+  },
+  {
+   "palabra": "una",
+   "inicio": 0.84,
+   "dur": 0.18
+  },
+  {
+   "palabra": "isla",
+   "inicio": 1.02,
+   "dur": 0.4
+  },
+  {
+   "palabra": "llena",
+   "inicio": 1.42,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.74,
+   "dur": 0.1
+  },
+  {
+   "palabra": "muñecas",
+   "inicio": 1.84,
+   "dur": 0.52
+  },
+  {
+   "palabra": "colgadas",
+   "inicio": 2.36,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.78,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 2.96,
+   "dur": 0.1
+  },
+  {
+   "palabra": "árboles,",
+   "inicio": 3.06,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.02,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 4.26,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.56,
+   "dur": 0.22
+  },
+  {
+   "palabra": "te",
+   "inicio": 4.78,
+   "dur": 0.14
+  },
+  {
+   "palabra": "siguen",
+   "inicio": 4.92,
+   "dur": 0.38
+  },
+  {
+   "palabra": "con",
+   "inicio": 5.3,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 5.42,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ojos.",
+   "inicio": 5.58,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Está",
+   "inicio": 7.057,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.317,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 7.497,
+   "dur": 0.12
+  },
+  {
+   "palabra": "canales",
+   "inicio": 7.617,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.997,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Xochimilco.",
+   "inicio": 8.157,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Ahí",
+   "inicio": 9.304,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vivía",
+   "inicio": 9.524,
+   "dur": 0.4
+  },
+  {
+   "palabra": "solo",
+   "inicio": 9.924,
+   "dur": 0.26
+  },
+  {
+   "palabra": "un",
+   "inicio": 10.184,
+   "dur": 0.22
+  },
+  {
+   "palabra": "señor",
+   "inicio": 10.404,
+   "dur": 0.3
+  },
+  {
+   "palabra": "llamado",
+   "inicio": 10.704,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Julián",
+   "inicio": 11.124,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Santana.",
+   "inicio": 11.644,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 12.694,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.114,
+   "dur": 0.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 13.234,
+   "dur": 0.16
+  },
+  {
+   "palabra": "día",
+   "inicio": 13.394,
+   "dur": 0.2
+  },
+  {
+   "palabra": "encontró",
+   "inicio": 13.594,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.074,
+   "dur": 0.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.154,
+   "dur": 0.1
+  },
+  {
+   "palabra": "canal",
+   "inicio": 14.254,
+   "dur": 0.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.534,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 14.714,
+   "dur": 0.18
+  },
+  {
+   "palabra": "niña",
+   "inicio": 14.894,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 15.274,
+   "dur": 0.14
+  },
+  {
+   "palabra": "se",
+   "inicio": 15.414,
+   "dur": 0.12
+  },
+  {
+   "palabra": "había",
+   "inicio": 15.534,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ahogado,",
+   "inicio": 15.754,
+   "dur": 0.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.554,
+   "dur": 0.08
+  },
+  {
+   "palabra": "después,",
+   "inicio": 16.634,
+   "dur": 0.32
+  },
+  {
+   "palabra": "una",
+   "inicio": 17.434,
+   "dur": 0.24
+  },
+  {
+   "palabra": "muñeca",
+   "inicio": 17.674,
+   "dur": 0.48
+  },
+  {
+   "palabra": "flotando",
+   "inicio": 18.154,
+   "dur": 0.5
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.654,
+   "dur": 0.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.774,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 18.874,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lugar.",
+   "inicio": 19.074,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Para",
+   "inicio": 19.999,
+   "dur": 0.18
+  },
+  {
+   "palabra": "calmar",
+   "inicio": 20.179,
+   "dur": 0.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.579,
+   "dur": 0.12
+  },
+  {
+   "palabra": "espíritu",
+   "inicio": 20.699,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.159,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.219,
+   "dur": 0.12
+  },
+  {
+   "palabra": "niña,",
+   "inicio": 21.339,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.959,
+   "dur": 0.34
+  },
+  {
+   "palabra": "colgó",
+   "inicio": 22.299,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.659,
+   "dur": 0.08
+  },
+  {
+   "palabra": "un",
+   "inicio": 22.739,
+   "dur": 0.16
+  },
+  {
+   "palabra": "árbol,",
+   "inicio": 22.899,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.619,
+   "dur": 0.36
+  },
+  {
+   "palabra": "siguió",
+   "inicio": 23.979,
+   "dur": 0.32
+  },
+  {
+   "palabra": "colgando",
+   "inicio": 24.299,
+   "dur": 0.4
+  },
+  {
+   "palabra": "muñecas",
+   "inicio": 24.699,
+   "dur": 0.48
+  },
+  {
+   "palabra": "por",
+   "inicio": 25.179,
+   "dur": 0.18
+  },
+  {
+   "palabra": "años.",
+   "inicio": 25.359,
+   "dur": 0.18
+  },
+  {
+   "palabra": "En",
+   "inicio": 26.272,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.432,
+   "dur": 0.12
+  },
+  {
+   "palabra": "año",
+   "inicio": 26.552,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dos",
+   "inicio": 26.732,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mil",
+   "inicio": 26.892,
+   "dur": 0.2
+  },
+  {
+   "palabra": "uno,",
+   "inicio": 27.092,
+   "dur": 0.34
+  },
+  {
+   "palabra": "lo",
+   "inicio": 27.612,
+   "dur": 0.26
+  },
+  {
+   "palabra": "encontraron",
+   "inicio": 27.872,
+   "dur": 0.54
+  },
+  {
+   "palabra": "muerto",
+   "inicio": 28.412,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 28.832,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.972,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 29.092,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lugar",
+   "inicio": 29.312,
+   "dur": 0.3
+  },
+  {
+   "palabra": "donde",
+   "inicio": 29.612,
+   "dur": 0.2
+  },
+  {
+   "palabra": "apareció",
+   "inicio": 29.812,
+   "dur": 0.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.292,
+   "dur": 0.12
+  },
+  {
+   "palabra": "niña.",
+   "inicio": 30.412,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Hoy",
+   "inicio": 31.273,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 31.473,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 31.633,
+   "dur": 0.12
+  },
+  {
+   "palabra": "van",
+   "inicio": 31.753,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 31.913,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 32.253,
+   "dur": 0.2
+  },
+  {
+   "palabra": "escuchan",
+   "inicio": 32.453,
+   "dur": 0.54
+  },
+  {
+   "palabra": "susurros",
+   "inicio": 32.993,
+   "dur": 0.6
+  },
+  {
+   "palabra": "entre",
+   "inicio": 33.593,
+   "dur": 0.26
+  },
+  {
+   "palabra": "los",
+   "inicio": 33.853,
+   "dur": 0.2
+  },
+  {
+   "palabra": "árboles.",
+   "inicio": 34.053,
+   "dur": 0.46
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 35.203,
+   "dur": 0.3
+  },
+  {
+   "palabra": "irías",
+   "inicio": 35.503,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 35.803,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noche?",
+   "inicio": 35.923,
+   "dur": 0.16
+  }
+ ]
+}
