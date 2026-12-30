@@ -1,0 +1,347 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Anoche hice un en vivo, solo en mi casa, a las tres de la mañana. De la nada, alguien comentó, quién es el que está detrás de vos? Me volteé, y no había nadie. Pero empezaron a llegar más comentarios. Todos decían lo mismo. Ahora está más cerca. Apago el en vivo, o les pregunto dónde está. Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Anoche",
+   "inicio": 0.0,
+   "dur": 0.44
+  },
+  {
+   "palabra": "hice",
+   "inicio": 0.44,
+   "dur": 0.26
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.7,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.88,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vivo,",
+   "inicio": 1.02,
+   "dur": 0.24
+  },
+  {
+   "palabra": "solo",
+   "inicio": 1.64,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mi",
+   "inicio": 2.18,
+   "dur": 0.12
+  },
+  {
+   "palabra": "casa,",
+   "inicio": 2.3,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.92,
+   "dur": 0.26
+  },
+  {
+   "palabra": "las",
+   "inicio": 3.18,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tres",
+   "inicio": 3.32,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.5,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.64,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mañana.",
+   "inicio": 3.72,
+   "dur": 0.22
+  },
+  {
+   "palabra": "De",
+   "inicio": 4.668,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.848,
+   "dur": 0.12
+  },
+  {
+   "palabra": "nada,",
+   "inicio": 4.968,
+   "dur": 0.3
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 5.568,
+   "dur": 0.16
+  },
+  {
+   "palabra": "comentó,",
+   "inicio": 5.728,
+   "dur": 0.58
+  },
+  {
+   "palabra": "quién",
+   "inicio": 6.828,
+   "dur": 0.16
+  },
+  {
+   "palabra": "es",
+   "inicio": 6.988,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.168,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.288,
+   "dur": 0.12
+  },
+  {
+   "palabra": "está",
+   "inicio": 7.408,
+   "dur": 0.26
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 7.668,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.068,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vos?",
+   "inicio": 8.168,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Me",
+   "inicio": 9.124,
+   "dur": 0.16
+  },
+  {
+   "palabra": "volteé,",
+   "inicio": 9.284,
+   "dur": 0.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.124,
+   "dur": 0.18
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.304,
+   "dur": 0.14
+  },
+  {
+   "palabra": "había",
+   "inicio": 10.444,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 10.644,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 11.644,
+   "dur": 0.16
+  },
+  {
+   "palabra": "empezaron",
+   "inicio": 11.804,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.304,
+   "dur": 0.1
+  },
+  {
+   "palabra": "llegar",
+   "inicio": 12.404,
+   "dur": 0.2
+  },
+  {
+   "palabra": "más",
+   "inicio": 12.604,
+   "dur": 0.3
+  },
+  {
+   "palabra": "comentarios.",
+   "inicio": 12.904,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Todos",
+   "inicio": 14.226,
+   "dur": 0.2
+  },
+  {
+   "palabra": "decían",
+   "inicio": 14.426,
+   "dur": 0.54
+  },
+  {
+   "palabra": "lo",
+   "inicio": 14.966,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mismo.",
+   "inicio": 15.066,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Ahora",
+   "inicio": 15.953,
+   "dur": 0.34
+  },
+  {
+   "palabra": "está",
+   "inicio": 16.293,
+   "dur": 0.26
+  },
+  {
+   "palabra": "más",
+   "inicio": 16.553,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cerca.",
+   "inicio": 16.733,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Apago",
+   "inicio": 17.763,
+   "dur": 0.44
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.203,
+   "dur": 0.12
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.323,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vivo,",
+   "inicio": 18.463,
+   "dur": 0.24
+  },
+  {
+   "palabra": "o",
+   "inicio": 19.023,
+   "dur": 0.22
+  },
+  {
+   "palabra": "les",
+   "inicio": 19.243,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pregunto",
+   "inicio": 19.343,
+   "dur": 0.48
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 19.823,
+   "dur": 0.18
+  },
+  {
+   "palabra": "está.",
+   "inicio": 20.003,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 21.006,
+   "dur": 0.56
+  },
+  {
+   "palabra": "A",
+   "inicio": 21.566,
+   "dur": 0.26
+  },
+  {
+   "palabra": "o",
+   "inicio": 21.826,
+   "dur": 0.14
+  },
+  {
+   "palabra": "B.",
+   "inicio": 21.966,
+   "dur": 0.12
+  },
+  {
+   "palabra": "La",
+   "inicio": 22.726,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.906,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 23.066,
+   "dur": 0.26
+  },
+  {
+   "palabra": "es",
+   "inicio": 23.326,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.486,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 23.606,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 23.806,
+   "dur": 0.26
+  }
+ ]
+}
