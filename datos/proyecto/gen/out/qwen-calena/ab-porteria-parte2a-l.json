@@ -1,0 +1,132 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Bajé a la portería. El celador estaba solo, mirando la puerta del ascensor. Me dijo: ya subió, señor. Usted mismo le abrió.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.36,
+   "dur": 0.2
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.56,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Bajé",
+   "inicio": 1.255,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.695,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.775,
+   "dur": 0.06
+  },
+  {
+   "palabra": "portería.",
+   "inicio": 1.835,
+   "dur": 0.56
+  },
+  {
+   "palabra": "El",
+   "inicio": 2.988,
+   "dur": 0.16
+  },
+  {
+   "palabra": "celador",
+   "inicio": 3.148,
+   "dur": 0.36
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 3.508,
+   "dur": 0.28
+  },
+  {
+   "palabra": "solo,",
+   "inicio": 3.788,
+   "dur": 0.46
+  },
+  {
+   "palabra": "mirando",
+   "inicio": 4.588,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.908,
+   "dur": 0.16
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 5.068,
+   "dur": 0.24
+  },
+  {
+   "palabra": "del",
+   "inicio": 5.308,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ascensor.",
+   "inicio": 5.568,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Me",
+   "inicio": 6.685,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 6.845,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ya",
+   "inicio": 7.565,
+   "dur": 0.26
+  },
+  {
+   "palabra": "subió,",
+   "inicio": 7.825,
+   "dur": 0.46
+  },
+  {
+   "palabra": "señor.",
+   "inicio": 8.285,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Usted",
+   "inicio": 9.245,
+   "dur": 0.34
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 9.585,
+   "dur": 0.24
+  },
+  {
+   "palabra": "le",
+   "inicio": 9.825,
+   "dur": 0.28
+  },
+  {
+   "palabra": "abrió.",
+   "inicio": 10.105,
+   "dur": 0.26
+  }
+ ]
+}
