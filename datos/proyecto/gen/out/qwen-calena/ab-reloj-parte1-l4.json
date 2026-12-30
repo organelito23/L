@@ -1,0 +1,252 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "A las tres de la mañana, mi reloj empezó a vibrar. En la pantalla decía: se detectaron dos ritmos cardíacos. Pero yo vivo solo. Y uno de los dos estaba acelerado. Me quedo quieto, o prendo la luz? Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0.0,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 0.12,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tres",
+   "inicio": 0.26,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.48,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.6,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mañana,",
+   "inicio": 0.7,
+   "dur": 0.36
+  },
+  {
+   "palabra": "mi",
+   "inicio": 1.5,
+   "dur": 0.3
+  },
+  {
+   "palabra": "reloj",
+   "inicio": 1.8,
+   "dur": 0.44
+  },
+  {
+   "palabra": "empezó",
+   "inicio": 2.24,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.68,
+   "dur": 0.06
+  },
+  {
+   "palabra": "vibrar.",
+   "inicio": 2.74,
+   "dur": 0.3
+  },
+  {
+   "palabra": "En",
+   "inicio": 3.581,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.721,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pantalla",
+   "inicio": 3.801,
+   "dur": 0.34
+  },
+  {
+   "palabra": "decía:",
+   "inicio": 4.141,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 5.281,
+   "dur": 0.34
+  },
+  {
+   "palabra": "detectaron",
+   "inicio": 5.621,
+   "dur": 0.62
+  },
+  {
+   "palabra": "dos",
+   "inicio": 6.241,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ritmos",
+   "inicio": 6.441,
+   "dur": 0.48
+  },
+  {
+   "palabra": "cardíacos.",
+   "inicio": 6.921,
+   "dur": 0.8
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 8.312,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yo",
+   "inicio": 8.472,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vivo",
+   "inicio": 8.632,
+   "dur": 0.16
+  },
+  {
+   "palabra": "solo.",
+   "inicio": 8.792,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 9.718,
+   "dur": 0.24
+  },
+  {
+   "palabra": "uno",
+   "inicio": 9.958,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.138,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 10.258,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dos",
+   "inicio": 10.398,
+   "dur": 0.26
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 10.658,
+   "dur": 0.52
+  },
+  {
+   "palabra": "acelerado.",
+   "inicio": 11.178,
+   "dur": 0.64
+  },
+  {
+   "palabra": "Me",
+   "inicio": 12.415,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quedo",
+   "inicio": 12.555,
+   "dur": 0.26
+  },
+  {
+   "palabra": "quieto,",
+   "inicio": 12.815,
+   "dur": 0.62
+  },
+  {
+   "palabra": "o",
+   "inicio": 13.575,
+   "dur": 0.06
+  },
+  {
+   "palabra": "prendo",
+   "inicio": 13.635,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.935,
+   "dur": 0.08
+  },
+  {
+   "palabra": "luz?",
+   "inicio": 14.015,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 14.949,
+   "dur": 0.5
+  },
+  {
+   "palabra": "A",
+   "inicio": 15.449,
+   "dur": 0.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 16.009,
+   "dur": 0.18
+  },
+  {
+   "palabra": "B.",
+   "inicio": 16.189,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 17.075,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.235,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 17.395,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 17.735,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.055,
+   "dur": 0.16
+  },
+  {
+   "palabra": "parte",
+   "inicio": 18.215,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 18.455,
+   "dur": 0.26
+  }
+ ]
+}
