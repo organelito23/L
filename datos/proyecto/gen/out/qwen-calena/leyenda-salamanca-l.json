@@ -1,0 +1,472 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En el monte de Santiago del Estero, Argentina, dicen que hay una cueva escondida: la Salamanca. Adentro, el diablo, al que llaman Supay, enseña lo que vos quieras: tocar la guitarra, bailar, domar caballos. Pero para entrar, tenés que pasar tres pruebas. Aguantar a un chivo de ojos rojos. Dejar que te apriete una serpiente peluda. Y aguantarle la mirada a un basilisco. Si pasás, sos el mejor en lo que pediste. Pero el pacto no tiene vuelta atrás, y dicen que el que se arrepiente, sale loco. ¿Vos qué arte pedirías? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.16,
+   "dur": 0.12
+  },
+  {
+   "palabra": "monte",
+   "inicio": 0.28,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Santiago",
+   "inicio": 0.7,
+   "dur": 0.38
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.08,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Estero,",
+   "inicio": 1.28,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Argentina,",
+   "inicio": 1.84,
+   "dur": 0.56
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 3.08,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.28,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hay",
+   "inicio": 3.46,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.58,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cueva",
+   "inicio": 3.74,
+   "dur": 0.38
+  },
+  {
+   "palabra": "escondida:",
+   "inicio": 4.12,
+   "dur": 0.56
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.16,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Salamanca.",
+   "inicio": 5.3,
+   "dur": 0.62
+  },
+  {
+   "palabra": "Adentro,",
+   "inicio": 6.494,
+   "dur": 0.58
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.414,
+   "dur": 0.1
+  },
+  {
+   "palabra": "diablo,",
+   "inicio": 7.514,
+   "dur": 0.36
+  },
+  {
+   "palabra": "al",
+   "inicio": 7.914,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.194,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llaman",
+   "inicio": 8.314,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Supay,",
+   "inicio": 8.634,
+   "dur": 0.52
+  },
+  {
+   "palabra": "enseña",
+   "inicio": 9.714,
+   "dur": 0.44
+  },
+  {
+   "palabra": "lo",
+   "inicio": 10.154,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.274,
+   "dur": 0.1
+  },
+  {
+   "palabra": "vos",
+   "inicio": 10.374,
+   "dur": 0.16
+  },
+  {
+   "palabra": "quieras:",
+   "inicio": 10.534,
+   "dur": 0.5
+  },
+  {
+   "palabra": "tocar",
+   "inicio": 11.534,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.794,
+   "dur": 0.2
+  },
+  {
+   "palabra": "guitarra,",
+   "inicio": 11.994,
+   "dur": 0.52
+  },
+  {
+   "palabra": "bailar,",
+   "inicio": 12.674,
+   "dur": 0.48
+  },
+  {
+   "palabra": "domar",
+   "inicio": 13.474,
+   "dur": 0.26
+  },
+  {
+   "palabra": "caballos.",
+   "inicio": 13.734,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 14.843,
+   "dur": 0.06
+  },
+  {
+   "palabra": "para",
+   "inicio": 14.843,
+   "dur": 0.22
+  },
+  {
+   "palabra": "entrar,",
+   "inicio": 15.063,
+   "dur": 0.4
+  },
+  {
+   "palabra": "tenés",
+   "inicio": 15.943,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.203,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pasar",
+   "inicio": 16.283,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tres",
+   "inicio": 16.543,
+   "dur": 0.3
+  },
+  {
+   "palabra": "pruebas.",
+   "inicio": 16.843,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Aguantar",
+   "inicio": 17.914,
+   "dur": 0.5
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.414,
+   "dur": 0.1
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.514,
+   "dur": 0.12
+  },
+  {
+   "palabra": "chivo",
+   "inicio": 18.634,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.914,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 19.034,
+   "dur": 0.2
+  },
+  {
+   "palabra": "rojos.",
+   "inicio": 19.234,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Dejar",
+   "inicio": 20.342,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.682,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 20.822,
+   "dur": 0.1
+  },
+  {
+   "palabra": "apriete",
+   "inicio": 20.922,
+   "dur": 0.42
+  },
+  {
+   "palabra": "una",
+   "inicio": 21.342,
+   "dur": 0.14
+  },
+  {
+   "palabra": "serpiente",
+   "inicio": 21.482,
+   "dur": 0.5
+  },
+  {
+   "palabra": "peluda.",
+   "inicio": 21.982,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 23.022,
+   "dur": 0.16
+  },
+  {
+   "palabra": "aguantarle",
+   "inicio": 23.182,
+   "dur": 0.62
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.802,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mirada",
+   "inicio": 23.962,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.402,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.642,
+   "dur": 0.14
+  },
+  {
+   "palabra": "basilisco.",
+   "inicio": 24.782,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Si",
+   "inicio": 26.006,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pasás,",
+   "inicio": 26.206,
+   "dur": 0.5
+  },
+  {
+   "palabra": "sos",
+   "inicio": 26.966,
+   "dur": 0.34
+  },
+  {
+   "palabra": "el",
+   "inicio": 27.306,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mejor",
+   "inicio": 27.486,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 27.786,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lo",
+   "inicio": 27.946,
+   "dur": 0.08
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.026,
+   "dur": 0.1
+  },
+  {
+   "palabra": "pediste.",
+   "inicio": 28.126,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 29.198,
+   "dur": 0.06
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.198,
+   "dur": 0.36
+  },
+  {
+   "palabra": "pacto",
+   "inicio": 29.558,
+   "dur": 0.48
+  },
+  {
+   "palabra": "no",
+   "inicio": 30.038,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 30.198,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vuelta",
+   "inicio": 30.418,
+   "dur": 0.26
+  },
+  {
+   "palabra": "atrás,",
+   "inicio": 30.678,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 31.618,
+   "dur": 0.06
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 31.678,
+   "dur": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 31.878,
+   "dur": 0.26
+  },
+  {
+   "palabra": "el",
+   "inicio": 32.138,
+   "dur": 0.14
+  },
+  {
+   "palabra": "que",
+   "inicio": 32.278,
+   "dur": 0.12
+  },
+  {
+   "palabra": "se",
+   "inicio": 32.398,
+   "dur": 0.14
+  },
+  {
+   "palabra": "arrepiente,",
+   "inicio": 32.538,
+   "dur": 0.56
+  },
+  {
+   "palabra": "sale",
+   "inicio": 33.598,
+   "dur": 0.18
+  },
+  {
+   "palabra": "loco.",
+   "inicio": 33.778,
+   "dur": 0.36
+  },
+  {
+   "palabra": "¿Vos",
+   "inicio": 34.708,
+   "dur": 0.32
+  },
+  {
+   "palabra": "qué",
+   "inicio": 35.028,
+   "dur": 0.16
+  },
+  {
+   "palabra": "arte",
+   "inicio": 35.188,
+   "dur": 0.26
+  },
+  {
+   "palabra": "pedirías?",
+   "inicio": 35.448,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 36.757,
+   "dur": 0.42
+  }
+ ]
+}
