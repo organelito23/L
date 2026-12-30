@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En Yucatán, México, dicen que debajo de las ceibas aparece la Shtabái. Es una mujer hermosísima, de pelo largo, que se sienta a peinarse de noche. A los hombres borrachos que pasan, los llama. Y el que se le acerca y la abraza, siente que ella se convierte en un cactus lleno de espinas. Por eso los abuelos dicen, no andés solo de noche, que se te aparece la Shtabái. Vos, la abrazarías? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Yucatán,",
+   "inicio": 0.2,
+   "dur": 0.56
+  },
+  {
+   "palabra": "México,",
+   "inicio": 0.88,
+   "dur": 0.38
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 1.52,
+   "dur": 0.18
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.7,
+   "dur": 0.16
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 1.86,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.2,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 2.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ceibas",
+   "inicio": 2.44,
+   "dur": 0.46
+  },
+  {
+   "palabra": "aparece",
+   "inicio": 2.9,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.28,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Shtabái.",
+   "inicio": 3.58,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Es",
+   "inicio": 4.594,
+   "dur": 0.18
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.774,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mujer",
+   "inicio": 4.914,
+   "dur": 0.26
+  },
+  {
+   "palabra": "hermosísima,",
+   "inicio": 5.174,
+   "dur": 0.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.314,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pelo",
+   "inicio": 6.494,
+   "dur": 0.18
+  },
+  {
+   "palabra": "largo,",
+   "inicio": 6.674,
+   "dur": 0.38
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.454,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 7.514,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sienta",
+   "inicio": 7.614,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.974,
+   "dur": 0.1
+  },
+  {
+   "palabra": "peinarse",
+   "inicio": 8.074,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.514,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 8.634,
+   "dur": 0.16
+  },
+  {
+   "palabra": "A",
+   "inicio": 9.436,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 9.556,
+   "dur": 0.14
+  },
+  {
+   "palabra": "hombres",
+   "inicio": 9.696,
+   "dur": 0.26
+  },
+  {
+   "palabra": "borrachos",
+   "inicio": 9.956,
+   "dur": 0.58
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.536,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pasan,",
+   "inicio": 10.656,
+   "dur": 0.46
+  },
+  {
+   "palabra": "los",
+   "inicio": 11.296,
+   "dur": 0.22
+  },
+  {
+   "palabra": "llama.",
+   "inicio": 11.516,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 12.506,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.646,
+   "dur": 0.1
+  },
+  {
+   "palabra": "que",
+   "inicio": 12.746,
+   "dur": 0.12
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.866,
+   "dur": 0.14
+  },
+  {
+   "palabra": "le",
+   "inicio": 13.006,
+   "dur": 0.12
+  },
+  {
+   "palabra": "acerca",
+   "inicio": 13.126,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.506,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.686,
+   "dur": 0.14
+  },
+  {
+   "palabra": "abraza,",
+   "inicio": 13.826,
+   "dur": 0.44
+  },
+  {
+   "palabra": "siente",
+   "inicio": 14.526,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.926,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ella",
+   "inicio": 15.126,
+   "dur": 0.14
+  },
+  {
+   "palabra": "se",
+   "inicio": 15.266,
+   "dur": 0.16
+  },
+  {
+   "palabra": "convierte",
+   "inicio": 15.426,
+   "dur": 0.5
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.926,
+   "dur": 0.14
+  },
+  {
+   "palabra": "un",
+   "inicio": 16.066,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cactus",
+   "inicio": 16.166,
+   "dur": 0.32
+  },
+  {
+   "palabra": "lleno",
+   "inicio": 16.486,
+   "dur": 0.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.926,
+   "dur": 0.1
+  },
+  {
+   "palabra": "espinas.",
+   "inicio": 17.026,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Por",
+   "inicio": 18.171,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eso",
+   "inicio": 18.331,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.531,
+   "dur": 0.18
+  },
+  {
+   "palabra": "abuelos",
+   "inicio": 18.711,
+   "dur": 0.44
+  },
+  {
+   "palabra": "dicen,",
+   "inicio": 19.151,
+   "dur": 0.32
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.851,
+   "dur": 0.18
+  },
+  {
+   "palabra": "andés",
+   "inicio": 20.031,
+   "dur": 0.3
+  },
+  {
+   "palabra": "solo",
+   "inicio": 20.331,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.571,
+   "dur": 0.18
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 20.751,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.511,
+   "dur": 0.08
+  },
+  {
+   "palabra": "se",
+   "inicio": 21.591,
+   "dur": 0.14
+  },
+  {
+   "palabra": "te",
+   "inicio": 21.731,
+   "dur": 0.1
+  },
+  {
+   "palabra": "aparece",
+   "inicio": 21.831,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.211,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Shtabái.",
+   "inicio": 22.371,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 23.336,
+   "dur": 0.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.016,
+   "dur": 0.08
+  },
+  {
+   "palabra": "abrazarías?",
+   "inicio": 24.096,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 25.34,
+   "dur": 0.42
+  }
+ ]
+}
