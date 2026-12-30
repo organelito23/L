@@ -1,0 +1,497 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En Quito, Ecuador, había un cura que todas las noches se escapaba del convento para irse de fiesta. Se llamaba el Padre Almeida. Para salir, se subía por la estatua de Cristo, hasta una ventana alta. Y cada vez, la estatua le preguntaba: ¿Hasta cuándo, Padre Almeida? Y él le contestaba: ¡Hasta la vuelta, Señor! Pero una madrugada, volviendo borracho, se encontró a seis hombres de negro cargando un ataúd. Se asomó a ver quién era el muerto. Y el muerto era él. Desde ese día, nunca más volvió a salir de fiesta. Y vos, ¿hasta cuándo? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Quito,",
+   "inicio": 0.18,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Ecuador,",
+   "inicio": 0.82,
+   "dur": 0.44
+  },
+  {
+   "palabra": "había",
+   "inicio": 1.82,
+   "dur": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.98,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cura",
+   "inicio": 2.16,
+   "dur": 0.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.44,
+   "dur": 0.12
+  },
+  {
+   "palabra": "todas",
+   "inicio": 2.56,
+   "dur": 0.26
+  },
+  {
+   "palabra": "las",
+   "inicio": 2.82,
+   "dur": 0.28
+  },
+  {
+   "palabra": "noches",
+   "inicio": 3.1,
+   "dur": 0.4
+  },
+  {
+   "palabra": "se",
+   "inicio": 3.5,
+   "dur": 0.12
+  },
+  {
+   "palabra": "escapaba",
+   "inicio": 3.62,
+   "dur": 0.46
+  },
+  {
+   "palabra": "del",
+   "inicio": 4.08,
+   "dur": 0.14
+  },
+  {
+   "palabra": "convento",
+   "inicio": 4.22,
+   "dur": 0.58
+  },
+  {
+   "palabra": "para",
+   "inicio": 4.8,
+   "dur": 0.18
+  },
+  {
+   "palabra": "irse",
+   "inicio": 4.98,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.36,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fiesta.",
+   "inicio": 5.46,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Se",
+   "inicio": 6.427,
+   "dur": 0.18
+  },
+  {
+   "palabra": "llamaba",
+   "inicio": 6.607,
+   "dur": 0.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.007,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Padre",
+   "inicio": 7.167,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Almeida.",
+   "inicio": 7.607,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Para",
+   "inicio": 8.65,
+   "dur": 0.18
+  },
+  {
+   "palabra": "salir,",
+   "inicio": 8.83,
+   "dur": 0.34
+  },
+  {
+   "palabra": "se",
+   "inicio": 9.55,
+   "dur": 0.16
+  },
+  {
+   "palabra": "subía",
+   "inicio": 9.71,
+   "dur": 0.34
+  },
+  {
+   "palabra": "por",
+   "inicio": 10.05,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.21,
+   "dur": 0.12
+  },
+  {
+   "palabra": "estatua",
+   "inicio": 10.33,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.75,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Cristo,",
+   "inicio": 10.85,
+   "dur": 0.4
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 11.63,
+   "dur": 0.28
+  },
+  {
+   "palabra": "una",
+   "inicio": 11.91,
+   "dur": 0.18
+  },
+  {
+   "palabra": "ventana",
+   "inicio": 12.09,
+   "dur": 0.42
+  },
+  {
+   "palabra": "alta.",
+   "inicio": 12.51,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Y",
+   "inicio": 13.495,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cada",
+   "inicio": 13.635,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vez,",
+   "inicio": 13.815,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.395,
+   "dur": 0.1
+  },
+  {
+   "palabra": "estatua",
+   "inicio": 14.495,
+   "dur": 0.4
+  },
+  {
+   "palabra": "le",
+   "inicio": 14.895,
+   "dur": 0.08
+  },
+  {
+   "palabra": "preguntaba:",
+   "inicio": 14.975,
+   "dur": 0.56
+  },
+  {
+   "palabra": "¿Hasta",
+   "inicio": 15.535,
+   "dur": 0.82
+  },
+  {
+   "palabra": "cuándo,",
+   "inicio": 16.355,
+   "dur": 0.5
+  },
+  {
+   "palabra": "Padre",
+   "inicio": 17.075,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Almeida?",
+   "inicio": 17.395,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.442,
+   "dur": 0.16
+  },
+  {
+   "palabra": "él",
+   "inicio": 18.602,
+   "dur": 0.12
+  },
+  {
+   "palabra": "le",
+   "inicio": 18.722,
+   "dur": 0.1
+  },
+  {
+   "palabra": "contestaba:",
+   "inicio": 18.822,
+   "dur": 1.3
+  },
+  {
+   "palabra": "¡Hasta",
+   "inicio": 20.122,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.322,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vuelta,",
+   "inicio": 20.462,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Señor!",
+   "inicio": 20.802,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 21.694,
+   "dur": 0.304
+  },
+  {
+   "palabra": "una",
+   "inicio": 22.032,
+   "dur": 0.304
+  },
+  {
+   "palabra": "madrugada,",
+   "inicio": 22.37,
+   "dur": 0.304
+  },
+  {
+   "palabra": "volviendo",
+   "inicio": 22.707,
+   "dur": 0.304
+  },
+  {
+   "palabra": "borracho,",
+   "inicio": 23.045,
+   "dur": 0.304
+  },
+  {
+   "palabra": "se",
+   "inicio": 23.383,
+   "dur": 0.304
+  },
+  {
+   "palabra": "encontró",
+   "inicio": 23.72,
+   "dur": 0.304
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.058,
+   "dur": 0.304
+  },
+  {
+   "palabra": "seis",
+   "inicio": 24.396,
+   "dur": 0.304
+  },
+  {
+   "palabra": "hombres",
+   "inicio": 24.733,
+   "dur": 0.304
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.071,
+   "dur": 0.304
+  },
+  {
+   "palabra": "negro",
+   "inicio": 25.409,
+   "dur": 0.304
+  },
+  {
+   "palabra": "cargando",
+   "inicio": 25.746,
+   "dur": 0.304
+  },
+  {
+   "palabra": "un",
+   "inicio": 26.084,
+   "dur": 0.304
+  },
+  {
+   "palabra": "ataúd.",
+   "inicio": 26.422,
+   "dur": 0.304
+  },
+  {
+   "palabra": "Se",
+   "inicio": 27.513,
+   "dur": 0.16
+  },
+  {
+   "palabra": "asomó",
+   "inicio": 27.673,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.093,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ver",
+   "inicio": 28.173,
+   "dur": 0.16
+  },
+  {
+   "palabra": "quién",
+   "inicio": 28.333,
+   "dur": 0.2
+  },
+  {
+   "palabra": "era",
+   "inicio": 28.533,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.753,
+   "dur": 0.1
+  },
+  {
+   "palabra": "muerto.",
+   "inicio": 28.853,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 29.656,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.856,
+   "dur": 0.12
+  },
+  {
+   "palabra": "muerto",
+   "inicio": 29.976,
+   "dur": 0.46
+  },
+  {
+   "palabra": "era",
+   "inicio": 30.436,
+   "dur": 0.26
+  },
+  {
+   "palabra": "él.",
+   "inicio": 30.696,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Desde",
+   "inicio": 31.536,
+   "dur": 0.26
+  },
+  {
+   "palabra": "ese",
+   "inicio": 31.796,
+   "dur": 0.24
+  },
+  {
+   "palabra": "día,",
+   "inicio": 32.036,
+   "dur": 0.28
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 32.676,
+   "dur": 0.14
+  },
+  {
+   "palabra": "más",
+   "inicio": 32.816,
+   "dur": 0.34
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 33.156,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 33.536,
+   "dur": 0.06
+  },
+  {
+   "palabra": "salir",
+   "inicio": 33.576,
+   "dur": 0.26
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.836,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fiesta.",
+   "inicio": 33.976,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Y",
+   "inicio": 34.921,
+   "dur": 0.2
+  },
+  {
+   "palabra": "vos,",
+   "inicio": 35.121,
+   "dur": 0.2
+  },
+  {
+   "palabra": "¿hasta",
+   "inicio": 35.681,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cuándo?",
+   "inicio": 35.881,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 36.943,
+   "dur": 0.42
+  }
+ ]
+}
