@@ -1,0 +1,232 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Salí a ver. No había nadie en la calle. Solo había un ramo de flores en el piso, con una tarjeta. La tarjeta decía, gracias por abrirme. Y detrás de mí, la puerta de mi casa se cerró. Con llave. Desde adentro.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.5,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Salí",
+   "inicio": 1.323,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.703,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ver.",
+   "inicio": 1.783,
+   "dur": 0.16
+  },
+  {
+   "palabra": "No",
+   "inicio": 2.55,
+   "dur": 0.14
+  },
+  {
+   "palabra": "había",
+   "inicio": 2.69,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 2.87,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.21,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.35,
+   "dur": 0.08
+  },
+  {
+   "palabra": "calle.",
+   "inicio": 3.43,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 4.37,
+   "dur": 0.3
+  },
+  {
+   "palabra": "había",
+   "inicio": 4.67,
+   "dur": 0.3
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.97,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ramo",
+   "inicio": 5.13,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.45,
+   "dur": 0.06
+  },
+  {
+   "palabra": "flores",
+   "inicio": 5.51,
+   "dur": 0.34
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.85,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.99,
+   "dur": 0.12
+  },
+  {
+   "palabra": "piso,",
+   "inicio": 6.11,
+   "dur": 0.34
+  },
+  {
+   "palabra": "con",
+   "inicio": 6.77,
+   "dur": 0.22
+  },
+  {
+   "palabra": "una",
+   "inicio": 6.99,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tarjeta.",
+   "inicio": 7.17,
+   "dur": 0.5
+  },
+  {
+   "palabra": "La",
+   "inicio": 8.231,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tarjeta",
+   "inicio": 8.371,
+   "dur": 0.5
+  },
+  {
+   "palabra": "decía,",
+   "inicio": 8.871,
+   "dur": 0.3
+  },
+  {
+   "palabra": "gracias",
+   "inicio": 9.651,
+   "dur": 0.42
+  },
+  {
+   "palabra": "por",
+   "inicio": 10.071,
+   "dur": 0.36
+  },
+  {
+   "palabra": "abrirme.",
+   "inicio": 10.431,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Y",
+   "inicio": 11.357,
+   "dur": 0.14
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 11.497,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.877,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mí,",
+   "inicio": 11.997,
+   "dur": 0.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.537,
+   "dur": 0.2
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 12.737,
+   "dur": 0.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.017,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mi",
+   "inicio": 13.237,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa",
+   "inicio": 13.337,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 13.617,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cerró.",
+   "inicio": 13.797,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Con",
+   "inicio": 14.734,
+   "dur": 0.2
+  },
+  {
+   "palabra": "llave.",
+   "inicio": 14.934,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Desde",
+   "inicio": 15.844,
+   "dur": 0.3
+  },
+  {
+   "palabra": "adentro.",
+   "inicio": 16.144,
+   "dur": 0.56
+  }
+ ]
+}
