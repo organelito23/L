@@ -1,0 +1,472 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En el campo de Chile, dicen que vivía la Calchona. Era una bruja que de noche se echaba unas pociones, y se volvía oveja negra. Una noche, sus hijos la vieron, se echaron las pociones, y se volvieron zorritos. El papá los salvó, botó las pociones al río, y se fue con ellos. A ella solo le alcanzó para volver la cara y las manos. Y se quedó así. Por eso, cuando en el campo se oye una oveja balando de noche, le dejan un plato de comida. Vos, se lo dejarías? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.16,
+   "dur": 0.1
+  },
+  {
+   "palabra": "campo",
+   "inicio": 0.26,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.48,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Chile,",
+   "inicio": 0.64,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 1.24,
+   "dur": 0.32
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.56,
+   "dur": 0.16
+  },
+  {
+   "palabra": "vivía",
+   "inicio": 1.72,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.02,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Calchona.",
+   "inicio": 2.12,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Era",
+   "inicio": 3.151,
+   "dur": 0.2
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.351,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bruja",
+   "inicio": 3.531,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.931,
+   "dur": 0.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.051,
+   "dur": 0.1
+  },
+  {
+   "palabra": "noche",
+   "inicio": 4.151,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.431,
+   "dur": 0.24
+  },
+  {
+   "palabra": "echaba",
+   "inicio": 4.671,
+   "dur": 0.34
+  },
+  {
+   "palabra": "unas",
+   "inicio": 5.011,
+   "dur": 0.2
+  },
+  {
+   "palabra": "pociones,",
+   "inicio": 5.211,
+   "dur": 0.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.151,
+   "dur": 0.38
+  },
+  {
+   "palabra": "se",
+   "inicio": 6.531,
+   "dur": 0.1
+  },
+  {
+   "palabra": "volvía",
+   "inicio": 6.631,
+   "dur": 0.42
+  },
+  {
+   "palabra": "oveja",
+   "inicio": 7.051,
+   "dur": 0.4
+  },
+  {
+   "palabra": "negra.",
+   "inicio": 7.451,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Una",
+   "inicio": 8.388,
+   "dur": 0.2
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 8.588,
+   "dur": 0.32
+  },
+  {
+   "palabra": "sus",
+   "inicio": 9.208,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hijos",
+   "inicio": 9.328,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.628,
+   "dur": 0.24
+  },
+  {
+   "palabra": "vieron,",
+   "inicio": 9.868,
+   "dur": 0.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.728,
+   "dur": 0.18
+  },
+  {
+   "palabra": "echaron",
+   "inicio": 10.908,
+   "dur": 0.3
+  },
+  {
+   "palabra": "las",
+   "inicio": 11.208,
+   "dur": 0.16
+  },
+  {
+   "palabra": "pociones,",
+   "inicio": 11.368,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.468,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.508,
+   "dur": 0.12
+  },
+  {
+   "palabra": "volvieron",
+   "inicio": 12.628,
+   "dur": 0.42
+  },
+  {
+   "palabra": "zorritos.",
+   "inicio": 13.048,
+   "dur": 0.46
+  },
+  {
+   "palabra": "El",
+   "inicio": 14.246,
+   "dur": 0.14
+  },
+  {
+   "palabra": "papá",
+   "inicio": 14.386,
+   "dur": 0.3
+  },
+  {
+   "palabra": "los",
+   "inicio": 14.686,
+   "dur": 0.08
+  },
+  {
+   "palabra": "salvó,",
+   "inicio": 14.766,
+   "dur": 0.4
+  },
+  {
+   "palabra": "botó",
+   "inicio": 15.466,
+   "dur": 0.26
+  },
+  {
+   "palabra": "las",
+   "inicio": 15.726,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pociones",
+   "inicio": 15.866,
+   "dur": 0.38
+  },
+  {
+   "palabra": "al",
+   "inicio": 16.246,
+   "dur": 0.26
+  },
+  {
+   "palabra": "río,",
+   "inicio": 16.506,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.246,
+   "dur": 0.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.306,
+   "dur": 0.1
+  },
+  {
+   "palabra": "fue",
+   "inicio": 17.406,
+   "dur": 0.16
+  },
+  {
+   "palabra": "con",
+   "inicio": 17.566,
+   "dur": 0.22
+  },
+  {
+   "palabra": "ellos.",
+   "inicio": 17.786,
+   "dur": 0.2
+  },
+  {
+   "palabra": "A",
+   "inicio": 18.8,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ella",
+   "inicio": 18.96,
+   "dur": 0.24
+  },
+  {
+   "palabra": "solo",
+   "inicio": 19.2,
+   "dur": 0.36
+  },
+  {
+   "palabra": "le",
+   "inicio": 19.56,
+   "dur": 0.2
+  },
+  {
+   "palabra": "alcanzó",
+   "inicio": 19.76,
+   "dur": 0.54
+  },
+  {
+   "palabra": "para",
+   "inicio": 20.3,
+   "dur": 0.18
+  },
+  {
+   "palabra": "volver",
+   "inicio": 20.48,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.74,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cara",
+   "inicio": 21.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.3,
+   "dur": 0.26
+  },
+  {
+   "palabra": "las",
+   "inicio": 21.56,
+   "dur": 0.16
+  },
+  {
+   "palabra": "manos.",
+   "inicio": 21.72,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Y",
+   "inicio": 22.73,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 22.93,
+   "dur": 0.12
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 23.05,
+   "dur": 0.34
+  },
+  {
+   "palabra": "así.",
+   "inicio": 23.39,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Por",
+   "inicio": 24.199,
+   "dur": 0.16
+  },
+  {
+   "palabra": "eso,",
+   "inicio": 24.359,
+   "dur": 0.22
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 24.899,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.099,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.299,
+   "dur": 0.12
+  },
+  {
+   "palabra": "campo",
+   "inicio": 25.419,
+   "dur": 0.32
+  },
+  {
+   "palabra": "se",
+   "inicio": 25.739,
+   "dur": 0.26
+  },
+  {
+   "palabra": "oye",
+   "inicio": 25.999,
+   "dur": 0.26
+  },
+  {
+   "palabra": "una",
+   "inicio": 26.259,
+   "dur": 0.14
+  },
+  {
+   "palabra": "oveja",
+   "inicio": 26.399,
+   "dur": 0.38
+  },
+  {
+   "palabra": "balando",
+   "inicio": 26.779,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.159,
+   "dur": 0.14
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 27.299,
+   "dur": 0.28
+  },
+  {
+   "palabra": "le",
+   "inicio": 28.219,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dejan",
+   "inicio": 28.379,
+   "dur": 0.3
+  },
+  {
+   "palabra": "un",
+   "inicio": 28.679,
+   "dur": 0.12
+  },
+  {
+   "palabra": "plato",
+   "inicio": 28.799,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.119,
+   "dur": 0.1
+  },
+  {
+   "palabra": "comida.",
+   "inicio": 29.219,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 30.084,
+   "dur": 0.44
+  },
+  {
+   "palabra": "se",
+   "inicio": 30.664,
+   "dur": 0.2
+  },
+  {
+   "palabra": "lo",
+   "inicio": 30.864,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dejarías?",
+   "inicio": 30.964,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 32.25,
+   "dur": 0.42
+  }
+ ]
+}
