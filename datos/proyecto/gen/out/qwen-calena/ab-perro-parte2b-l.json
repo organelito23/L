@@ -1,0 +1,212 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Salí a la calle, gritando su nombre. Lo encontré en la esquina de la cuadra, sentado, mirando mi casa. Le gruñía a mi ventana. Miré para arriba. Y en la ventana de mi cuarto, había alguien agachado, saludándome.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.3,
+   "dur": 0.1
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Salí",
+   "inicio": 1.122,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.502,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.562,
+   "dur": 0.1
+  },
+  {
+   "palabra": "calle,",
+   "inicio": 1.662,
+   "dur": 0.28
+  },
+  {
+   "palabra": "gritando",
+   "inicio": 2.202,
+   "dur": 0.36
+  },
+  {
+   "palabra": "su",
+   "inicio": 2.562,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nombre.",
+   "inicio": 2.702,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 3.573,
+   "dur": 0.46
+  },
+  {
+   "palabra": "encontré",
+   "inicio": 4.033,
+   "dur": 0.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.513,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.613,
+   "dur": 0.1
+  },
+  {
+   "palabra": "esquina",
+   "inicio": 4.713,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.053,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.133,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuadra,",
+   "inicio": 5.253,
+   "dur": 0.48
+  },
+  {
+   "palabra": "sentado,",
+   "inicio": 5.953,
+   "dur": 0.62
+  },
+  {
+   "palabra": "mirando",
+   "inicio": 7.053,
+   "dur": 0.42
+  },
+  {
+   "palabra": "mi",
+   "inicio": 7.473,
+   "dur": 0.14
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 7.613,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Le",
+   "inicio": 8.576,
+   "dur": 0.18
+  },
+  {
+   "palabra": "gruñía",
+   "inicio": 8.756,
+   "dur": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.236,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 9.336,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ventana.",
+   "inicio": 9.416,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Miré",
+   "inicio": 10.455,
+   "dur": 0.36
+  },
+  {
+   "palabra": "para",
+   "inicio": 10.815,
+   "dur": 0.14
+  },
+  {
+   "palabra": "arriba.",
+   "inicio": 10.955,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Y",
+   "inicio": 11.894,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.074,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.194,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ventana",
+   "inicio": 12.294,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.694,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mi",
+   "inicio": 12.794,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuarto,",
+   "inicio": 12.914,
+   "dur": 0.34
+  },
+  {
+   "palabra": "había",
+   "inicio": 13.554,
+   "dur": 0.22
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 13.774,
+   "dur": 0.4
+  },
+  {
+   "palabra": "agachado,",
+   "inicio": 14.174,
+   "dur": 0.56
+  },
+  {
+   "palabra": "saludándome.",
+   "inicio": 15.074,
+   "dur": 0.72
+  }
+ ]
+}
