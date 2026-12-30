@@ -1,0 +1,182 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Les escribí, dónde está? Y todos contestaron lo mismo. Al lado tuyo. Miré a mi lado, y no había nada. Pero en la pantalla, alguien me tenía la mano en el hombro.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.3,
+   "dur": 0.1
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Les",
+   "inicio": 1.122,
+   "dur": 0.16
+  },
+  {
+   "palabra": "escribí,",
+   "inicio": 1.282,
+   "dur": 0.56
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 2.022,
+   "dur": 0.24
+  },
+  {
+   "palabra": "está?",
+   "inicio": 2.262,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Y",
+   "inicio": 3.194,
+   "dur": 0.14
+  },
+  {
+   "palabra": "todos",
+   "inicio": 3.334,
+   "dur": 0.2
+  },
+  {
+   "palabra": "contestaron",
+   "inicio": 3.534,
+   "dur": 0.68
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.214,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mismo.",
+   "inicio": 4.334,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Al",
+   "inicio": 5.251,
+   "dur": 0.18
+  },
+  {
+   "palabra": "lado",
+   "inicio": 5.431,
+   "dur": 0.18
+  },
+  {
+   "palabra": "tuyo.",
+   "inicio": 5.611,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Miré",
+   "inicio": 6.594,
+   "dur": 0.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.954,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mi",
+   "inicio": 7.034,
+   "dur": 0.08
+  },
+  {
+   "palabra": "lado,",
+   "inicio": 7.114,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.794,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.034,
+   "dur": 0.16
+  },
+  {
+   "palabra": "había",
+   "inicio": 8.194,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 8.374,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 9.314,
+   "dur": 0.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.474,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.574,
+   "dur": 0.06
+  },
+  {
+   "palabra": "pantalla,",
+   "inicio": 9.634,
+   "dur": 0.42
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 10.274,
+   "dur": 0.26
+  },
+  {
+   "palabra": "me",
+   "inicio": 10.534,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 10.694,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.934,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mano",
+   "inicio": 11.094,
+   "dur": 0.26
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.354,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.494,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hombro.",
+   "inicio": 11.614,
+   "dur": 0.28
+  }
+ ]
+}
