@@ -1,0 +1,377 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En toda Latinoamérica, a los niños nos asustaban con el mismo señor. El viejo del costal. Un viejo flaco, con un costal enorme en la espalda. Y se lleva a los niños que se portan mal. En Chile y Argentina dicen que pasa a la hora de la comida, y se lleva al que no está en la casa. Y nadie sabe para dónde los lleva. A vos también te asustaban con él? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "toda",
+   "inicio": 0.18,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Latinoamérica,",
+   "inicio": 0.36,
+   "dur": 0.84
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.5,
+   "dur": 0.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 1.7,
+   "dur": 0.12
+  },
+  {
+   "palabra": "niños",
+   "inicio": 1.82,
+   "dur": 0.24
+  },
+  {
+   "palabra": "nos",
+   "inicio": 2.06,
+   "dur": 0.26
+  },
+  {
+   "palabra": "asustaban",
+   "inicio": 2.32,
+   "dur": 0.56
+  },
+  {
+   "palabra": "con",
+   "inicio": 2.88,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.06,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 3.2,
+   "dur": 0.26
+  },
+  {
+   "palabra": "señor.",
+   "inicio": 3.46,
+   "dur": 0.28
+  },
+  {
+   "palabra": "El",
+   "inicio": 4.438,
+   "dur": 0.16
+  },
+  {
+   "palabra": "viejo",
+   "inicio": 4.598,
+   "dur": 0.3
+  },
+  {
+   "palabra": "del",
+   "inicio": 4.898,
+   "dur": 0.1
+  },
+  {
+   "palabra": "costal.",
+   "inicio": 4.998,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Un",
+   "inicio": 6.029,
+   "dur": 0.16
+  },
+  {
+   "palabra": "viejo",
+   "inicio": 6.189,
+   "dur": 0.34
+  },
+  {
+   "palabra": "flaco,",
+   "inicio": 6.529,
+   "dur": 0.44
+  },
+  {
+   "palabra": "con",
+   "inicio": 7.189,
+   "dur": 0.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.309,
+   "dur": 0.1
+  },
+  {
+   "palabra": "costal",
+   "inicio": 7.409,
+   "dur": 0.38
+  },
+  {
+   "palabra": "enorme",
+   "inicio": 7.789,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.169,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.329,
+   "dur": 0.08
+  },
+  {
+   "palabra": "espalda.",
+   "inicio": 8.409,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 9.847,
+   "dur": 0.14
+  },
+  {
+   "palabra": "se",
+   "inicio": 9.987,
+   "dur": 0.16
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 10.147,
+   "dur": 0.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.387,
+   "dur": 0.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 10.507,
+   "dur": 0.1
+  },
+  {
+   "palabra": "niños",
+   "inicio": 10.607,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.907,
+   "dur": 0.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.107,
+   "dur": 0.14
+  },
+  {
+   "palabra": "portan",
+   "inicio": 11.247,
+   "dur": 0.34
+  },
+  {
+   "palabra": "mal.",
+   "inicio": 11.587,
+   "dur": 0.22
+  },
+  {
+   "palabra": "En",
+   "inicio": 12.498,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Chile",
+   "inicio": 12.898,
+   "dur": 0.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.098,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Argentina",
+   "inicio": 13.258,
+   "dur": 0.46
+  },
+  {
+   "palabra": "dicen",
+   "inicio": 13.718,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.018,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 14.198,
+   "dur": 0.26
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.458,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.618,
+   "dur": 0.06
+  },
+  {
+   "palabra": "hora",
+   "inicio": 14.658,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.838,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.938,
+   "dur": 0.1
+  },
+  {
+   "palabra": "comida,",
+   "inicio": 15.038,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.638,
+   "dur": 0.22
+  },
+  {
+   "palabra": "se",
+   "inicio": 15.858,
+   "dur": 0.1
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 15.958,
+   "dur": 0.22
+  },
+  {
+   "palabra": "al",
+   "inicio": 16.178,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.298,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 16.438,
+   "dur": 0.24
+  },
+  {
+   "palabra": "está",
+   "inicio": 16.678,
+   "dur": 0.22
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.898,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.998,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 17.098,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Y",
+   "inicio": 17.991,
+   "dur": 0.14
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 18.131,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sabe",
+   "inicio": 18.331,
+   "dur": 0.32
+  },
+  {
+   "palabra": "para",
+   "inicio": 18.651,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 18.911,
+   "dur": 0.24
+  },
+  {
+   "palabra": "los",
+   "inicio": 19.151,
+   "dur": 0.24
+  },
+  {
+   "palabra": "lleva.",
+   "inicio": 19.391,
+   "dur": 0.24
+  },
+  {
+   "palabra": "A",
+   "inicio": 20.289,
+   "dur": 0.14
+  },
+  {
+   "palabra": "vos",
+   "inicio": 20.429,
+   "dur": 0.14
+  },
+  {
+   "palabra": "también",
+   "inicio": 20.569,
+   "dur": 0.3
+  },
+  {
+   "palabra": "te",
+   "inicio": 20.869,
+   "dur": 0.2
+  },
+  {
+   "palabra": "asustaban",
+   "inicio": 21.069,
+   "dur": 0.46
+  },
+  {
+   "palabra": "con",
+   "inicio": 21.529,
+   "dur": 0.16
+  },
+  {
+   "palabra": "él?",
+   "inicio": 21.689,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 22.449,
+   "dur": 0.42
+  }
+ ]
+}
