@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Yo duermo en la cama de abajo, y mi hermano en la de arriba. Anoche, desde arriba, me susurró: ¿escuchaste eso? Le dije que no, y me volví a dormir. Pero a los cinco minutos, mi hermano me escribió: no voy a llegar, me quedé donde mi novia. ¿Me hago el dormido, o miro la cama de arriba? Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Yo",
+   "inicio": 0.0,
+   "dur": 0.2
+  },
+  {
+   "palabra": "duermo",
+   "inicio": 0.2,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.58,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.7,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cama",
+   "inicio": 0.78,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.02,
+   "dur": 0.14
+  },
+  {
+   "palabra": "abajo,",
+   "inicio": 1.16,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.68,
+   "dur": 0.26
+  },
+  {
+   "palabra": "mi",
+   "inicio": 1.94,
+   "dur": 0.1
+  },
+  {
+   "palabra": "hermano",
+   "inicio": 2.04,
+   "dur": 0.38
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.42,
+   "dur": 0.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.5,
+   "dur": 0.1
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.6,
+   "dur": 0.12
+  },
+  {
+   "palabra": "arriba.",
+   "inicio": 2.72,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Anoche,",
+   "inicio": 3.636,
+   "dur": 0.52
+  },
+  {
+   "palabra": "desde",
+   "inicio": 4.376,
+   "dur": 0.14
+  },
+  {
+   "palabra": "arriba,",
+   "inicio": 4.516,
+   "dur": 0.36
+  },
+  {
+   "palabra": "me",
+   "inicio": 5.056,
+   "dur": 0.12
+  },
+  {
+   "palabra": "susurró:",
+   "inicio": 5.176,
+   "dur": 0.5
+  },
+  {
+   "palabra": "¿escuchaste",
+   "inicio": 6.356,
+   "dur": 0.48
+  },
+  {
+   "palabra": "eso?",
+   "inicio": 6.836,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Le",
+   "inicio": 7.758,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dije",
+   "inicio": 7.898,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.158,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no,",
+   "inicio": 8.358,
+   "dur": 0.26
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.938,
+   "dur": 0.24
+  },
+  {
+   "palabra": "me",
+   "inicio": 9.178,
+   "dur": 0.12
+  },
+  {
+   "palabra": "volví",
+   "inicio": 9.298,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.678,
+   "dur": 0.08
+  },
+  {
+   "palabra": "dormir.",
+   "inicio": 9.758,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 10.804,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.964,
+   "dur": 0.1
+  },
+  {
+   "palabra": "los",
+   "inicio": 11.064,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 11.184,
+   "dur": 0.22
+  },
+  {
+   "palabra": "minutos,",
+   "inicio": 11.404,
+   "dur": 0.44
+  },
+  {
+   "palabra": "mi",
+   "inicio": 12.084,
+   "dur": 0.08
+  },
+  {
+   "palabra": "hermano",
+   "inicio": 12.164,
+   "dur": 0.34
+  },
+  {
+   "palabra": "me",
+   "inicio": 12.504,
+   "dur": 0.08
+  },
+  {
+   "palabra": "escribió:",
+   "inicio": 12.584,
+   "dur": 0.52
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.744,
+   "dur": 0.26
+  },
+  {
+   "palabra": "voy",
+   "inicio": 14.004,
+   "dur": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.164,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llegar,",
+   "inicio": 14.284,
+   "dur": 0.26
+  },
+  {
+   "palabra": "me",
+   "inicio": 15.104,
+   "dur": 0.08
+  },
+  {
+   "palabra": "quedé",
+   "inicio": 15.184,
+   "dur": 0.26
+  },
+  {
+   "palabra": "donde",
+   "inicio": 15.444,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mi",
+   "inicio": 15.584,
+   "dur": 0.26
+  },
+  {
+   "palabra": "novia.",
+   "inicio": 15.844,
+   "dur": 0.28
+  },
+  {
+   "palabra": "¿Me",
+   "inicio": 16.69,
+   "dur": 0.2
+  },
+  {
+   "palabra": "hago",
+   "inicio": 16.89,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.07,
+   "dur": 0.12
+  },
+  {
+   "palabra": "dormido,",
+   "inicio": 17.19,
+   "dur": 0.44
+  },
+  {
+   "palabra": "o",
+   "inicio": 18.09,
+   "dur": 0.3
+  },
+  {
+   "palabra": "miro",
+   "inicio": 18.39,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.63,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cama",
+   "inicio": 18.77,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.97,
+   "dur": 0.16
+  },
+  {
+   "palabra": "arriba?",
+   "inicio": 19.13,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 20.093,
+   "dur": 0.42
+  },
+  {
+   "palabra": "A",
+   "inicio": 20.513,
+   "dur": 0.32
+  },
+  {
+   "palabra": "o",
+   "inicio": 20.833,
+   "dur": 0.2
+  },
+  {
+   "palabra": "B.",
+   "inicio": 21.033,
+   "dur": 0.16
+  },
+  {
+   "palabra": "La",
+   "inicio": 22.144,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.304,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 22.464,
+   "dur": 0.32
+  },
+  {
+   "palabra": "es",
+   "inicio": 22.784,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.024,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 23.144,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 23.404,
+   "dur": 0.3
+  }
+ ]
+}
