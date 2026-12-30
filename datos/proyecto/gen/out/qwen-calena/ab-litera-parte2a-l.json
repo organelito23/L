@@ -1,0 +1,132 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Me hice el dormido. La cama de arriba crujió. Algo empezó a bajar por la escalera. Y se acostó a mi lado.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Me",
+   "inicio": 1.281,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hice",
+   "inicio": 1.461,
+   "dur": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.701,
+   "dur": 0.14
+  },
+  {
+   "palabra": "dormido.",
+   "inicio": 1.841,
+   "dur": 0.42
+  },
+  {
+   "palabra": "La",
+   "inicio": 2.828,
+   "dur": 0.16
+  },
+  {
+   "palabra": "cama",
+   "inicio": 2.988,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.228,
+   "dur": 0.16
+  },
+  {
+   "palabra": "arriba",
+   "inicio": 3.388,
+   "dur": 0.22
+  },
+  {
+   "palabra": "crujió.",
+   "inicio": 3.608,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Algo",
+   "inicio": 4.728,
+   "dur": 0.38
+  },
+  {
+   "palabra": "empezó",
+   "inicio": 5.108,
+   "dur": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.508,
+   "dur": 0.06
+  },
+  {
+   "palabra": "bajar",
+   "inicio": 5.568,
+   "dur": 0.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 5.928,
+   "dur": 0.14
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.068,
+   "dur": 0.12
+  },
+  {
+   "palabra": "escalera.",
+   "inicio": 6.188,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Y",
+   "inicio": 7.194,
+   "dur": 0.16
+  },
+  {
+   "palabra": "se",
+   "inicio": 7.354,
+   "dur": 0.12
+  },
+  {
+   "palabra": "acostó",
+   "inicio": 7.474,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.894,
+   "dur": 0.06
+  },
+  {
+   "palabra": "mi",
+   "inicio": 7.954,
+   "dur": 0.06
+  },
+  {
+   "palabra": "lado.",
+   "inicio": 8.014,
+   "dur": 0.26
+  }
+ ]
+}
