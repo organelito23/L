@@ -1,0 +1,207 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Le marqué a Santi. Me contestó medio dormido, desde el hotel. Le pregunté por el celular. Me dijo, se me perdió hace tres días. Y en ese momento, debajo de mi cama, empezó a sonar un celular.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.36,
+   "dur": 0.2
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.56,
+   "dur": 0.1
+  },
+  {
+   "palabra": "Le",
+   "inicio": 1.255,
+   "dur": 0.16
+  },
+  {
+   "palabra": "marqué",
+   "inicio": 1.415,
+   "dur": 0.34
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.755,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Santi.",
+   "inicio": 1.895,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Me",
+   "inicio": 2.774,
+   "dur": 0.12
+  },
+  {
+   "palabra": "contestó",
+   "inicio": 2.894,
+   "dur": 0.5
+  },
+  {
+   "palabra": "medio",
+   "inicio": 3.394,
+   "dur": 0.2
+  },
+  {
+   "palabra": "dormido,",
+   "inicio": 3.594,
+   "dur": 0.58
+  },
+  {
+   "palabra": "desde",
+   "inicio": 4.314,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.534,
+   "dur": 0.18
+  },
+  {
+   "palabra": "hotel.",
+   "inicio": 4.714,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Le",
+   "inicio": 5.591,
+   "dur": 0.14
+  },
+  {
+   "palabra": "pregunté",
+   "inicio": 5.731,
+   "dur": 0.46
+  },
+  {
+   "palabra": "por",
+   "inicio": 6.191,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.331,
+   "dur": 0.1
+  },
+  {
+   "palabra": "celular.",
+   "inicio": 6.431,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Me",
+   "inicio": 7.35,
+   "dur": 0.16
+  },
+  {
+   "palabra": "dijo,",
+   "inicio": 7.51,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.21,
+   "dur": 0.18
+  },
+  {
+   "palabra": "me",
+   "inicio": 8.39,
+   "dur": 0.12
+  },
+  {
+   "palabra": "perdió",
+   "inicio": 8.51,
+   "dur": 0.44
+  },
+  {
+   "palabra": "hace",
+   "inicio": 8.95,
+   "dur": 0.16
+  },
+  {
+   "palabra": "tres",
+   "inicio": 9.11,
+   "dur": 0.28
+  },
+  {
+   "palabra": "días.",
+   "inicio": 9.39,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Y",
+   "inicio": 10.394,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.574,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ese",
+   "inicio": 10.694,
+   "dur": 0.16
+  },
+  {
+   "palabra": "momento,",
+   "inicio": 10.854,
+   "dur": 0.46
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 11.454,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.754,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mi",
+   "inicio": 11.894,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cama,",
+   "inicio": 11.974,
+   "dur": 0.32
+  },
+  {
+   "palabra": "empezó",
+   "inicio": 12.674,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.114,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sonar",
+   "inicio": 13.194,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 13.474,
+   "dur": 0.08
+  },
+  {
+   "palabra": "celular.",
+   "inicio": 13.554,
+   "dur": 0.28
+  }
+ ]
+}
