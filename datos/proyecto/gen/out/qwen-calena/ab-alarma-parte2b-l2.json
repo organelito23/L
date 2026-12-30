@@ -1,0 +1,152 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Salí al pasillo con la linterna. No había nadie. Y en la app, se prendió el sensor de mi cuarto. Pero yo ya no estaba ahí.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.3,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.42,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Salí",
+   "inicio": 1.147,
+   "dur": 0.68
+  },
+  {
+   "palabra": "al",
+   "inicio": 1.827,
+   "dur": 0.08
+  },
+  {
+   "palabra": "pasillo",
+   "inicio": 1.907,
+   "dur": 0.32
+  },
+  {
+   "palabra": "con",
+   "inicio": 2.227,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.407,
+   "dur": 0.08
+  },
+  {
+   "palabra": "linterna.",
+   "inicio": 2.487,
+   "dur": 0.44
+  },
+  {
+   "palabra": "No",
+   "inicio": 3.514,
+   "dur": 0.14
+  },
+  {
+   "palabra": "había",
+   "inicio": 3.654,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 3.854,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 4.835,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.015,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.135,
+   "dur": 0.16
+  },
+  {
+   "palabra": "app,",
+   "inicio": 5.295,
+   "dur": 0.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 5.895,
+   "dur": 0.28
+  },
+  {
+   "palabra": "prendió",
+   "inicio": 6.175,
+   "dur": 0.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.575,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sensor",
+   "inicio": 6.675,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.015,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mi",
+   "inicio": 7.215,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 7.315,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 8.224,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yo",
+   "inicio": 8.384,
+   "dur": 0.16
+  },
+  {
+   "palabra": "ya",
+   "inicio": 8.544,
+   "dur": 0.12
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.664,
+   "dur": 0.1
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 8.764,
+   "dur": 0.2
+  },
+  {
+   "palabra": "ahí.",
+   "inicio": 8.964,
+   "dur": 0.24
+  }
+ ]
+}
