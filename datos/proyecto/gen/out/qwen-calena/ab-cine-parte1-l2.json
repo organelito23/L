@@ -1,0 +1,297 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Entré a la última función del cine, y la sala estaba vacía. Pero en la fila de atrás, alguien se reía en las partes que no daban risa. Y de repente, la película se pausó sola. ¿Me volteo a mirar, o salgo de la sala sin mirar? Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Entré",
+   "inicio": 0.0,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.44,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.54,
+   "dur": 0.1
+  },
+  {
+   "palabra": "última",
+   "inicio": 0.64,
+   "dur": 0.28
+  },
+  {
+   "palabra": "función",
+   "inicio": 0.92,
+   "dur": 0.38
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.3,
+   "dur": 0.26
+  },
+  {
+   "palabra": "cine,",
+   "inicio": 1.56,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.14,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.4,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sala",
+   "inicio": 2.52,
+   "dur": 0.24
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 2.76,
+   "dur": 0.3
+  },
+  {
+   "palabra": "vacía.",
+   "inicio": 3.06,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 4.17,
+   "dur": 0.096
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.277,
+   "dur": 0.096
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.48,
+   "dur": 0.06
+  },
+  {
+   "palabra": "fila",
+   "inicio": 4.48,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.88,
+   "dur": 0.06
+  },
+  {
+   "palabra": "atrás,",
+   "inicio": 4.94,
+   "dur": 0.32
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 5.58,
+   "dur": 0.54
+  },
+  {
+   "palabra": "se",
+   "inicio": 6.12,
+   "dur": 0.22
+  },
+  {
+   "palabra": "reía",
+   "inicio": 6.34,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.7,
+   "dur": 0.1
+  },
+  {
+   "palabra": "las",
+   "inicio": 6.8,
+   "dur": 0.1
+  },
+  {
+   "palabra": "partes",
+   "inicio": 6.9,
+   "dur": 0.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.26,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 7.46,
+   "dur": 0.2
+  },
+  {
+   "palabra": "daban",
+   "inicio": 7.66,
+   "dur": 0.24
+  },
+  {
+   "palabra": "risa.",
+   "inicio": 7.9,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Y",
+   "inicio": 8.826,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.986,
+   "dur": 0.12
+  },
+  {
+   "palabra": "repente,",
+   "inicio": 9.106,
+   "dur": 0.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.066,
+   "dur": 0.18
+  },
+  {
+   "palabra": "película",
+   "inicio": 10.246,
+   "dur": 0.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.606,
+   "dur": 0.24
+  },
+  {
+   "palabra": "pausó",
+   "inicio": 10.846,
+   "dur": 0.42
+  },
+  {
+   "palabra": "sola.",
+   "inicio": 11.266,
+   "dur": 0.28
+  },
+  {
+   "palabra": "¿Me",
+   "inicio": 12.203,
+   "dur": 0.12
+  },
+  {
+   "palabra": "volteo",
+   "inicio": 12.323,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.743,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mirar,",
+   "inicio": 12.843,
+   "dur": 0.62
+  },
+  {
+   "palabra": "o",
+   "inicio": 13.463,
+   "dur": 0.16
+  },
+  {
+   "palabra": "salgo",
+   "inicio": 13.623,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.003,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.123,
+   "dur": 0.1
+  },
+  {
+   "palabra": "sala",
+   "inicio": 14.223,
+   "dur": 0.3
+  },
+  {
+   "palabra": "sin",
+   "inicio": 14.523,
+   "dur": 0.22
+  },
+  {
+   "palabra": "mirar?",
+   "inicio": 14.743,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 15.679,
+   "dur": 0.5
+  },
+  {
+   "palabra": "A",
+   "inicio": 16.179,
+   "dur": 0.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 16.739,
+   "dur": 0.18
+  },
+  {
+   "palabra": "B.",
+   "inicio": 16.919,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 17.805,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.965,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 18.125,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 18.465,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.785,
+   "dur": 0.16
+  },
+  {
+   "palabra": "parte",
+   "inicio": 18.945,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 19.185,
+   "dur": 0.26
+  }
+ ]
+}
