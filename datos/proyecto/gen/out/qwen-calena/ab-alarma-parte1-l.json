@@ -1,0 +1,302 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Antes de dormir, activé la alarma de la casa. A las tres, me llegó una notificación: movimiento en la sala. Abrí la cámara, y no había nadie. Pero los sensores se seguían prendiendo, uno por uno, hacia mi cuarto. ¿Cierro la puerta con llave, o salgo a ver? Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Antes",
+   "inicio": 0.0,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.24,
+   "dur": 0.18
+  },
+  {
+   "palabra": "dormir,",
+   "inicio": 0.42,
+   "dur": 0.32
+  },
+  {
+   "palabra": "activé",
+   "inicio": 1.44,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.82,
+   "dur": 0.1
+  },
+  {
+   "palabra": "alarma",
+   "inicio": 1.92,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.32,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.42,
+   "dur": 0.1
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 2.52,
+   "dur": 0.24
+  },
+  {
+   "palabra": "A",
+   "inicio": 3.468,
+   "dur": 0.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 3.588,
+   "dur": 0.14
+  },
+  {
+   "palabra": "tres,",
+   "inicio": 3.728,
+   "dur": 0.28
+  },
+  {
+   "palabra": "me",
+   "inicio": 4.328,
+   "dur": 0.06
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 4.388,
+   "dur": 0.26
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.648,
+   "dur": 0.18
+  },
+  {
+   "palabra": "notificación:",
+   "inicio": 4.828,
+   "dur": 0.62
+  },
+  {
+   "palabra": "movimiento",
+   "inicio": 6.008,
+   "dur": 0.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.408,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.808,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sala.",
+   "inicio": 6.888,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Abrí",
+   "inicio": 7.758,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.098,
+   "dur": 0.06
+  },
+  {
+   "palabra": "cámara,",
+   "inicio": 8.158,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.838,
+   "dur": 0.14
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.978,
+   "dur": 0.12
+  },
+  {
+   "palabra": "había",
+   "inicio": 9.098,
+   "dur": 0.18
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 9.278,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 10.186,
+   "dur": 0.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 10.346,
+   "dur": 0.18
+  },
+  {
+   "palabra": "sensores",
+   "inicio": 10.526,
+   "dur": 0.5
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.026,
+   "dur": 0.16
+  },
+  {
+   "palabra": "seguían",
+   "inicio": 11.186,
+   "dur": 0.36
+  },
+  {
+   "palabra": "prendiendo,",
+   "inicio": 11.545,
+   "dur": 0.66
+  },
+  {
+   "palabra": "uno",
+   "inicio": 12.545,
+   "dur": 0.3
+  },
+  {
+   "palabra": "por",
+   "inicio": 12.846,
+   "dur": 0.22
+  },
+  {
+   "palabra": "uno,",
+   "inicio": 13.066,
+   "dur": 0.28
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 13.566,
+   "dur": 0.18
+  },
+  {
+   "palabra": "mi",
+   "inicio": 13.746,
+   "dur": 0.2
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 13.946,
+   "dur": 0.26
+  },
+  {
+   "palabra": "¿Cierro",
+   "inicio": 14.959,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.359,
+   "dur": 0.08
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 15.439,
+   "dur": 0.2
+  },
+  {
+   "palabra": "con",
+   "inicio": 15.639,
+   "dur": 0.26
+  },
+  {
+   "palabra": "llave,",
+   "inicio": 15.899,
+   "dur": 0.4
+  },
+  {
+   "palabra": "o",
+   "inicio": 16.599,
+   "dur": 0.06
+  },
+  {
+   "palabra": "salgo",
+   "inicio": 16.639,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.019,
+   "dur": 0.08
+  },
+  {
+   "palabra": "ver?",
+   "inicio": 17.099,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 17.892,
+   "dur": 0.42
+  },
+  {
+   "palabra": "A",
+   "inicio": 18.312,
+   "dur": 0.32
+  },
+  {
+   "palabra": "o",
+   "inicio": 18.632,
+   "dur": 0.2
+  },
+  {
+   "palabra": "B.",
+   "inicio": 18.832,
+   "dur": 0.16
+  },
+  {
+   "palabra": "La",
+   "inicio": 19.944,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.104,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 20.264,
+   "dur": 0.32
+  },
+  {
+   "palabra": "es",
+   "inicio": 20.584,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.824,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parte",
+   "inicio": 20.944,
+   "dur": 0.26
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 21.204,
+   "dur": 0.3
+  }
+ ]
+}
