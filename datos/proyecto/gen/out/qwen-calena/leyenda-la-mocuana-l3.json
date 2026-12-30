@@ -1,0 +1,472 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "En Sébaco, Nicaragua, cuentan que de noche se aparece la Mocuana. Era la hija de un cacique, y era la única que sabía dónde estaba el oro de su papá. Se enamoró de un español, y le dio el tesoro para escaparse juntos. Pero él la encerró en una cueva, y se fue con el oro. Ella se escapó por atrás, pero se volvió loca. Ahora, de noche, se aparece con el pelo largo, y te invita a seguirla a su cueva. Y el que la sigue, no vuelve. Vos, la seguirías? Contame.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0.0,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Sébaco,",
+   "inicio": 0.18,
+   "dur": 0.48
+  },
+  {
+   "palabra": "Nicaragua,",
+   "inicio": 1.0,
+   "dur": 0.6
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 2.04,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.44,
+   "dur": 0.14
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.58,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noche",
+   "inicio": 2.7,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.94,
+   "dur": 0.2
+  },
+  {
+   "palabra": "aparece",
+   "inicio": 3.14,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.48,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Mocuana.",
+   "inicio": 3.68,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Era",
+   "inicio": 4.683,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.923,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hija",
+   "inicio": 5.083,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.443,
+   "dur": 0.1
+  },
+  {
+   "palabra": "un",
+   "inicio": 5.543,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cacique,",
+   "inicio": 5.663,
+   "dur": 0.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.523,
+   "dur": 0.36
+  },
+  {
+   "palabra": "era",
+   "inicio": 6.883,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.043,
+   "dur": 0.14
+  },
+  {
+   "palabra": "única",
+   "inicio": 7.183,
+   "dur": 0.3
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.483,
+   "dur": 0.24
+  },
+  {
+   "palabra": "sabía",
+   "inicio": 7.723,
+   "dur": 0.4
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 8.123,
+   "dur": 0.26
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 8.383,
+   "dur": 0.42
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.803,
+   "dur": 0.18
+  },
+  {
+   "palabra": "oro",
+   "inicio": 8.983,
+   "dur": 0.18
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.163,
+   "dur": 0.18
+  },
+  {
+   "palabra": "su",
+   "inicio": 9.343,
+   "dur": 0.12
+  },
+  {
+   "palabra": "papá.",
+   "inicio": 9.463,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Se",
+   "inicio": 10.347,
+   "dur": 0.2
+  },
+  {
+   "palabra": "enamoró",
+   "inicio": 10.547,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.007,
+   "dur": 0.08
+  },
+  {
+   "palabra": "un",
+   "inicio": 11.087,
+   "dur": 0.1
+  },
+  {
+   "palabra": "español,",
+   "inicio": 11.187,
+   "dur": 0.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.007,
+   "dur": 0.22
+  },
+  {
+   "palabra": "le",
+   "inicio": 12.227,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dio",
+   "inicio": 12.327,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.467,
+   "dur": 0.08
+  },
+  {
+   "palabra": "tesoro",
+   "inicio": 12.547,
+   "dur": 0.36
+  },
+  {
+   "palabra": "para",
+   "inicio": 12.907,
+   "dur": 0.18
+  },
+  {
+   "palabra": "escaparse",
+   "inicio": 13.087,
+   "dur": 0.54
+  },
+  {
+   "palabra": "juntos.",
+   "inicio": 13.627,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 14.664,
+   "dur": 0.22
+  },
+  {
+   "palabra": "él",
+   "inicio": 14.884,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.144,
+   "dur": 0.08
+  },
+  {
+   "palabra": "encerró",
+   "inicio": 15.224,
+   "dur": 0.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.664,
+   "dur": 0.1
+  },
+  {
+   "palabra": "una",
+   "inicio": 15.764,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cueva,",
+   "inicio": 15.904,
+   "dur": 0.7
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.604,
+   "dur": 0.26
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.864,
+   "dur": 0.12
+  },
+  {
+   "palabra": "fue",
+   "inicio": 16.984,
+   "dur": 0.16
+  },
+  {
+   "palabra": "con",
+   "inicio": 17.144,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.324,
+   "dur": 0.14
+  },
+  {
+   "palabra": "oro.",
+   "inicio": 17.464,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Ella",
+   "inicio": 18.248,
+   "dur": 0.3
+  },
+  {
+   "palabra": "se",
+   "inicio": 18.548,
+   "dur": 0.18
+  },
+  {
+   "palabra": "escapó",
+   "inicio": 18.728,
+   "dur": 0.4
+  },
+  {
+   "palabra": "por",
+   "inicio": 19.128,
+   "dur": 0.18
+  },
+  {
+   "palabra": "atrás,",
+   "inicio": 19.308,
+   "dur": 0.28
+  },
+  {
+   "palabra": "pero",
+   "inicio": 20.008,
+   "dur": 0.08
+  },
+  {
+   "palabra": "se",
+   "inicio": 20.088,
+   "dur": 0.14
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 20.228,
+   "dur": 0.32
+  },
+  {
+   "palabra": "loca.",
+   "inicio": 20.548,
+   "dur": 0.22
+  },
+  {
+   "palabra": "Ahora,",
+   "inicio": 21.448,
+   "dur": 0.42
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.108,
+   "dur": 0.06
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 22.168,
+   "dur": 0.3
+  },
+  {
+   "palabra": "se",
+   "inicio": 22.748,
+   "dur": 0.12
+  },
+  {
+   "palabra": "aparece",
+   "inicio": 22.868,
+   "dur": 0.34
+  },
+  {
+   "palabra": "con",
+   "inicio": 23.208,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.428,
+   "dur": 0.12
+  },
+  {
+   "palabra": "pelo",
+   "inicio": 23.548,
+   "dur": 0.18
+  },
+  {
+   "palabra": "largo,",
+   "inicio": 23.728,
+   "dur": 0.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.368,
+   "dur": 0.26
+  },
+  {
+   "palabra": "te",
+   "inicio": 24.628,
+   "dur": 0.1
+  },
+  {
+   "palabra": "invita",
+   "inicio": 24.728,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.048,
+   "dur": 0.1
+  },
+  {
+   "palabra": "seguirla",
+   "inicio": 25.148,
+   "dur": 0.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.588,
+   "dur": 0.06
+  },
+  {
+   "palabra": "su",
+   "inicio": 25.628,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cueva.",
+   "inicio": 25.728,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Y",
+   "inicio": 26.64,
+   "dur": 0.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.84,
+   "dur": 0.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.96,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.08,
+   "dur": 0.12
+  },
+  {
+   "palabra": "sigue,",
+   "inicio": 27.2,
+   "dur": 0.28
+  },
+  {
+   "palabra": "no",
+   "inicio": 27.92,
+   "dur": 0.12
+  },
+  {
+   "palabra": "vuelve.",
+   "inicio": 28.04,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 28.98,
+   "dur": 0.38
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.62,
+   "dur": 0.06
+  },
+  {
+   "palabra": "seguirías?",
+   "inicio": 29.68,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 30.842,
+   "dur": 0.42
+  }
+ ]
+}
