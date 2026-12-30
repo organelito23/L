@@ -1,0 +1,447 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si estás en el sur de Chile, de noche, y escuchás un canto que dice tue, tue, tue, no salgás a mirar. Puede ser el Chonchón. Dicen que es la cabeza de un brujo mapuche. El brujo se unta un ungüento en el cuello, y la cabeza se le despega del cuerpo. Las orejas le crecen, y las usa como alas. Y así sale a volar por la noche, cantando tue, tue. Dicen que cuando lo escuchás, es porque viene una mala noticia. Vos, saldrías a mirar? Contame.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.16
+  },
+  {
+   "palabra": "estás",
+   "inicio": 0.16,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.46,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.64,
+   "dur": 0.08
+  },
+  {
+   "palabra": "sur",
+   "inicio": 0.72,
+   "dur": 0.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.88,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Chile,",
+   "inicio": 1.02,
+   "dur": 0.3
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.68,
+   "dur": 0.1
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 1.78,
+   "dur": 0.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.58,
+   "dur": 0.06
+  },
+  {
+   "palabra": "escuchás",
+   "inicio": 2.64,
+   "dur": 0.4
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.04,
+   "dur": 0.14
+  },
+  {
+   "palabra": "canto",
+   "inicio": 3.18,
+   "dur": 0.34
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.52,
+   "dur": 0.1
+  },
+  {
+   "palabra": "dice",
+   "inicio": 3.62,
+   "dur": 0.24
+  },
+  {
+   "palabra": "tue,",
+   "inicio": 3.86,
+   "dur": 0.34
+  },
+  {
+   "palabra": "tue,",
+   "inicio": 4.3,
+   "dur": 0.26
+  },
+  {
+   "palabra": "tue,",
+   "inicio": 4.68,
+   "dur": 0.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.38,
+   "dur": 0.12
+  },
+  {
+   "palabra": "salgás",
+   "inicio": 5.5,
+   "dur": 0.42
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.92,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mirar.",
+   "inicio": 6.02,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Puede",
+   "inicio": 6.857,
+   "dur": 0.24
+  },
+  {
+   "palabra": "ser",
+   "inicio": 7.097,
+   "dur": 0.18
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.276,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Chonchón.",
+   "inicio": 7.437,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 8.456,
+   "dur": 0.46
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.916,
+   "dur": 0.14
+  },
+  {
+   "palabra": "es",
+   "inicio": 9.056,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.176,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cabeza",
+   "inicio": 9.296,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.616,
+   "dur": 0.18
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.796,
+   "dur": 0.14
+  },
+  {
+   "palabra": "brujo",
+   "inicio": 9.936,
+   "dur": 0.36
+  },
+  {
+   "palabra": "mapuche.",
+   "inicio": 10.296,
+   "dur": 0.4
+  },
+  {
+   "palabra": "El",
+   "inicio": 11.253,
+   "dur": 0.16
+  },
+  {
+   "palabra": "brujo",
+   "inicio": 11.413,
+   "dur": 0.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.773,
+   "dur": 0.1
+  },
+  {
+   "palabra": "unta",
+   "inicio": 11.873,
+   "dur": 0.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.153,
+   "dur": 0.12
+  },
+  {
+   "palabra": "ungüento",
+   "inicio": 12.273,
+   "dur": 0.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.633,
+   "dur": 0.1
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.733,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuello,",
+   "inicio": 12.853,
+   "dur": 0.42
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.433,
+   "dur": 0.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.713,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cabeza",
+   "inicio": 13.813,
+   "dur": 0.34
+  },
+  {
+   "palabra": "se",
+   "inicio": 14.153,
+   "dur": 0.2
+  },
+  {
+   "palabra": "le",
+   "inicio": 14.353,
+   "dur": 0.1
+  },
+  {
+   "palabra": "despega",
+   "inicio": 14.453,
+   "dur": 0.42
+  },
+  {
+   "palabra": "del",
+   "inicio": 14.873,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuerpo.",
+   "inicio": 14.993,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Las",
+   "inicio": 15.856,
+   "dur": 0.16
+  },
+  {
+   "palabra": "orejas",
+   "inicio": 16.016,
+   "dur": 0.36
+  },
+  {
+   "palabra": "le",
+   "inicio": 16.376,
+   "dur": 0.18
+  },
+  {
+   "palabra": "crecen,",
+   "inicio": 16.556,
+   "dur": 0.38
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.296,
+   "dur": 0.1
+  },
+  {
+   "palabra": "las",
+   "inicio": 17.396,
+   "dur": 0.16
+  },
+  {
+   "palabra": "usa",
+   "inicio": 17.556,
+   "dur": 0.2
+  },
+  {
+   "palabra": "como",
+   "inicio": 17.756,
+   "dur": 0.26
+  },
+  {
+   "palabra": "alas.",
+   "inicio": 18.016,
+   "dur": 0.36
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.964,
+   "dur": 0.38
+  },
+  {
+   "palabra": "así",
+   "inicio": 19.344,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sale",
+   "inicio": 19.544,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.844,
+   "dur": 0.08
+  },
+  {
+   "palabra": "volar",
+   "inicio": 19.924,
+   "dur": 0.34
+  },
+  {
+   "palabra": "por",
+   "inicio": 20.264,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.384,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 20.504,
+   "dur": 0.28
+  },
+  {
+   "palabra": "cantando",
+   "inicio": 21.164,
+   "dur": 0.52
+  },
+  {
+   "palabra": "tue,",
+   "inicio": 21.684,
+   "dur": 0.32
+  },
+  {
+   "palabra": "tue.",
+   "inicio": 22.124,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 23.02,
+   "dur": 0.42
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.44,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 23.56,
+   "dur": 0.22
+  },
+  {
+   "palabra": "lo",
+   "inicio": 23.78,
+   "dur": 0.18
+  },
+  {
+   "palabra": "escuchás,",
+   "inicio": 23.96,
+   "dur": 0.52
+  },
+  {
+   "palabra": "es",
+   "inicio": 24.7,
+   "dur": 0.28
+  },
+  {
+   "palabra": "porque",
+   "inicio": 24.98,
+   "dur": 0.22
+  },
+  {
+   "palabra": "viene",
+   "inicio": 25.2,
+   "dur": 0.3
+  },
+  {
+   "palabra": "una",
+   "inicio": 25.5,
+   "dur": 0.16
+  },
+  {
+   "palabra": "mala",
+   "inicio": 25.66,
+   "dur": 0.2
+  },
+  {
+   "palabra": "noticia.",
+   "inicio": 25.86,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 27.006,
+   "dur": 0.48
+  },
+  {
+   "palabra": "saldrías",
+   "inicio": 27.886,
+   "dur": 0.54
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.426,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mirar?",
+   "inicio": 28.546,
+   "dur": 0.32
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 29.446,
+   "dur": 0.42
+  }
+ ]
+}
