@@ -1,1 +1,1 @@
-qwen-calena: ab-audio-parte2b-l2
+qwen-calena: leyenda-el-sisimite-l
