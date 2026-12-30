@@ -1,0 +1,382 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Si vas a caballo de noche por un camino de Costa Rica, y una muchacha muy bonita te pide que la llevés, pensalo dos veces. Ella se sube atrás, y al rato sentís un olor feo, y escuchás un resoplido. Cuando volteás, ya no es una muchacha. Es la Cegua, con cabeza de caballo podrida, y ojos de fuego. Dicen que busca a los mujeriegos que vuelven tarde de la cantina. Vos, la llevarías? Contame.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vas",
+   "inicio": 0.22,
+   "dur": 0.18
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.4,
+   "dur": 0.1
+  },
+  {
+   "palabra": "caballo",
+   "inicio": 0.5,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.82,
+   "dur": 0.12
+  },
+  {
+   "palabra": "noche",
+   "inicio": 0.94,
+   "dur": 0.24
+  },
+  {
+   "palabra": "por",
+   "inicio": 1.18,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.42,
+   "dur": 0.12
+  },
+  {
+   "palabra": "camino",
+   "inicio": 1.54,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.78,
+   "dur": 0.16
+  },
+  {
+   "palabra": "Costa",
+   "inicio": 1.94,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Rica,",
+   "inicio": 2.18,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.0,
+   "dur": 0.4
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.4,
+   "dur": 0.16
+  },
+  {
+   "palabra": "muchacha",
+   "inicio": 3.56,
+   "dur": 0.36
+  },
+  {
+   "palabra": "muy",
+   "inicio": 3.92,
+   "dur": 0.24
+  },
+  {
+   "palabra": "bonita",
+   "inicio": 4.16,
+   "dur": 0.4
+  },
+  {
+   "palabra": "te",
+   "inicio": 4.56,
+   "dur": 0.18
+  },
+  {
+   "palabra": "pide",
+   "inicio": 4.74,
+   "dur": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.98,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.08,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llevés,",
+   "inicio": 5.2,
+   "dur": 0.36
+  },
+  {
+   "palabra": "pensalo",
+   "inicio": 5.9,
+   "dur": 0.44
+  },
+  {
+   "palabra": "dos",
+   "inicio": 6.34,
+   "dur": 0.22
+  },
+  {
+   "palabra": "veces.",
+   "inicio": 6.56,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Ella",
+   "inicio": 7.707,
+   "dur": 0.26
+  },
+  {
+   "palabra": "se",
+   "inicio": 7.967,
+   "dur": 0.2
+  },
+  {
+   "palabra": "sube",
+   "inicio": 8.167,
+   "dur": 0.28
+  },
+  {
+   "palabra": "atrás,",
+   "inicio": 8.447,
+   "dur": 0.34
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.447,
+   "dur": 0.06
+  },
+  {
+   "palabra": "al",
+   "inicio": 9.507,
+   "dur": 0.12
+  },
+  {
+   "palabra": "rato",
+   "inicio": 9.627,
+   "dur": 0.34
+  },
+  {
+   "palabra": "sentís",
+   "inicio": 9.967,
+   "dur": 0.5
+  },
+  {
+   "palabra": "un",
+   "inicio": 10.467,
+   "dur": 0.14
+  },
+  {
+   "palabra": "olor",
+   "inicio": 10.607,
+   "dur": 0.28
+  },
+  {
+   "palabra": "feo,",
+   "inicio": 10.887,
+   "dur": 0.72
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.607,
+   "dur": 0.22
+  },
+  {
+   "palabra": "escuchás",
+   "inicio": 11.827,
+   "dur": 0.54
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.367,
+   "dur": 0.24
+  },
+  {
+   "palabra": "resoplido.",
+   "inicio": 12.607,
+   "dur": 0.68
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 13.877,
+   "dur": 0.16
+  },
+  {
+   "palabra": "volteás,",
+   "inicio": 14.037,
+   "dur": 0.64
+  },
+  {
+   "palabra": "ya",
+   "inicio": 14.997,
+   "dur": 0.32
+  },
+  {
+   "palabra": "no",
+   "inicio": 15.317,
+   "dur": 0.12
+  },
+  {
+   "palabra": "es",
+   "inicio": 15.437,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 15.557,
+   "dur": 0.12
+  },
+  {
+   "palabra": "muchacha.",
+   "inicio": 15.677,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Es",
+   "inicio": 16.732,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.892,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Cegua,",
+   "inicio": 17.032,
+   "dur": 0.48
+  },
+  {
+   "palabra": "con",
+   "inicio": 17.652,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cabeza",
+   "inicio": 17.832,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.172,
+   "dur": 0.16
+  },
+  {
+   "palabra": "caballo",
+   "inicio": 18.332,
+   "dur": 0.4
+  },
+  {
+   "palabra": "podrida,",
+   "inicio": 18.732,
+   "dur": 0.66
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.812,
+   "dur": 0.06
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 19.872,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.092,
+   "dur": 0.2
+  },
+  {
+   "palabra": "fuego.",
+   "inicio": 20.292,
+   "dur": 0.18
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 21.184,
+   "dur": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.584,
+   "dur": 0.12
+  },
+  {
+   "palabra": "busca",
+   "inicio": 21.704,
+   "dur": 0.3
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.004,
+   "dur": 0.18
+  },
+  {
+   "palabra": "los",
+   "inicio": 22.184,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mujeriegos",
+   "inicio": 22.264,
+   "dur": 0.64
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.904,
+   "dur": 0.18
+  },
+  {
+   "palabra": "vuelven",
+   "inicio": 23.084,
+   "dur": 0.34
+  },
+  {
+   "palabra": "tarde",
+   "inicio": 23.424,
+   "dur": 0.38
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.804,
+   "dur": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.964,
+   "dur": 0.14
+  },
+  {
+   "palabra": "cantina.",
+   "inicio": 24.104,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Vos,",
+   "inicio": 25.212,
+   "dur": 0.42
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.872,
+   "dur": 0.08
+  },
+  {
+   "palabra": "llevarías?",
+   "inicio": 25.952,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Contame.",
+   "inicio": 27.081,
+   "dur": 0.42
+  }
+ ]
+}
