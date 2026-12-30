@@ -1,0 +1,327 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. No me volteé. La mano se quedó en mi hombro toda la noche. Pesada y fría, como de piedra. Yo no me moví. A las seis amaneció, y la mano se soltó. Cuando por fin me volteé, no había nadie. Solo una estatua nueva detrás de mí, con la mano levantada. Y en la placa de abajo decía, el otro vigilante.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.3
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.3,
+   "dur": 0.1
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.4,
+   "dur": 0.14
+  },
+  {
+   "palabra": "No",
+   "inicio": 1.122,
+   "dur": 0.16
+  },
+  {
+   "palabra": "me",
+   "inicio": 1.282,
+   "dur": 0.12
+  },
+  {
+   "palabra": "volteé.",
+   "inicio": 1.402,
+   "dur": 0.42
+  },
+  {
+   "palabra": "La",
+   "inicio": 2.411,
+   "dur": 0.14
+  },
+  {
+   "palabra": "mano",
+   "inicio": 2.551,
+   "dur": 0.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.791,
+   "dur": 0.14
+  },
+  {
+   "palabra": "quedó",
+   "inicio": 2.931,
+   "dur": 0.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.171,
+   "dur": 0.08
+  },
+  {
+   "palabra": "mi",
+   "inicio": 3.251,
+   "dur": 0.12
+  },
+  {
+   "palabra": "hombro",
+   "inicio": 3.371,
+   "dur": 0.32
+  },
+  {
+   "palabra": "toda",
+   "inicio": 3.691,
+   "dur": 0.26
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.951,
+   "dur": 0.24
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 4.191,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Pesada",
+   "inicio": 5.116,
+   "dur": 0.46
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.576,
+   "dur": 0.14
+  },
+  {
+   "palabra": "fría,",
+   "inicio": 5.716,
+   "dur": 0.4
+  },
+  {
+   "palabra": "como",
+   "inicio": 6.636,
+   "dur": 0.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.716,
+   "dur": 0.14
+  },
+  {
+   "palabra": "piedra.",
+   "inicio": 6.856,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Yo",
+   "inicio": 7.735,
+   "dur": 0.26
+  },
+  {
+   "palabra": "no",
+   "inicio": 7.995,
+   "dur": 0.14
+  },
+  {
+   "palabra": "me",
+   "inicio": 8.135,
+   "dur": 0.12
+  },
+  {
+   "palabra": "moví.",
+   "inicio": 8.255,
+   "dur": 0.34
+  },
+  {
+   "palabra": "A",
+   "inicio": 9.165,
+   "dur": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 9.325,
+   "dur": 0.14
+  },
+  {
+   "palabra": "seis",
+   "inicio": 9.465,
+   "dur": 0.28
+  },
+  {
+   "palabra": "amaneció,",
+   "inicio": 9.745,
+   "dur": 0.62
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.585,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.605,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mano",
+   "inicio": 10.705,
+   "dur": 0.26
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.965,
+   "dur": 0.16
+  },
+  {
+   "palabra": "soltó.",
+   "inicio": 11.125,
+   "dur": 0.38
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 12.109,
+   "dur": 0.22
+  },
+  {
+   "palabra": "por",
+   "inicio": 12.329,
+   "dur": 0.24
+  },
+  {
+   "palabra": "fin",
+   "inicio": 12.569,
+   "dur": 0.2
+  },
+  {
+   "palabra": "me",
+   "inicio": 12.769,
+   "dur": 0.16
+  },
+  {
+   "palabra": "volteé,",
+   "inicio": 12.929,
+   "dur": 0.48
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.469,
+   "dur": 0.12
+  },
+  {
+   "palabra": "había",
+   "inicio": 13.589,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nadie.",
+   "inicio": 13.789,
+   "dur": 0.34
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 14.801,
+   "dur": 0.38
+  },
+  {
+   "palabra": "una",
+   "inicio": 15.181,
+   "dur": 0.24
+  },
+  {
+   "palabra": "estatua",
+   "inicio": 15.421,
+   "dur": 0.48
+  },
+  {
+   "palabra": "nueva",
+   "inicio": 15.901,
+   "dur": 0.24
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 16.141,
+   "dur": 0.46
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.601,
+   "dur": 0.1
+  },
+  {
+   "palabra": "mí,",
+   "inicio": 16.701,
+   "dur": 0.18
+  },
+  {
+   "palabra": "con",
+   "inicio": 17.261,
+   "dur": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.501,
+   "dur": 0.12
+  },
+  {
+   "palabra": "mano",
+   "inicio": 17.621,
+   "dur": 0.24
+  },
+  {
+   "palabra": "levantada.",
+   "inicio": 17.861,
+   "dur": 0.58
+  },
+  {
+   "palabra": "Y",
+   "inicio": 19.048,
+   "dur": 0.18
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.228,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.348,
+   "dur": 0.12
+  },
+  {
+   "palabra": "placa",
+   "inicio": 19.469,
+   "dur": 0.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.788,
+   "dur": 0.12
+  },
+  {
+   "palabra": "abajo",
+   "inicio": 19.908,
+   "dur": 0.32
+  },
+  {
+   "palabra": "decía,",
+   "inicio": 20.228,
+   "dur": 0.46
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.248,
+   "dur": 0.24
+  },
+  {
+   "palabra": "otro",
+   "inicio": 21.489,
+   "dur": 0.22
+  },
+  {
+   "palabra": "vigilante.",
+   "inicio": 21.708,
+   "dur": 0.62
+  }
+ ]
+}
