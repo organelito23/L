@@ -1,1 +1,1 @@
-qwen-calena: ab-parlante-parte1-l2
+qwen-calena: ab-parlante-parte2a-l
