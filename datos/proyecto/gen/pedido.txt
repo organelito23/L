@@ -1,1 +1,1 @@
-qwen-calena: leyenda-hojarasquin-l
+qwen-calena: ab-hotel-parte1-l
