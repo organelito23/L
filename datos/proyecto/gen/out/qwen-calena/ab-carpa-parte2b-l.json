@@ -1,0 +1,282 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la B. Me quedé callado. La voz de Mateo siguió afuera, cada vez más bajito. Salí, salí, salí. Y el cierre de la carpa empezó a bajar solo. Hasta abajo. Y por la rendija, vi que la voz no venía de una persona. Venía de algo muy alto, agachado, con la cara de Mateo.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.34
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.34,
+   "dur": 0.12
+  },
+  {
+   "palabra": "B.",
+   "inicio": 0.46,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Me",
+   "inicio": 1.163,
+   "dur": 0.12
+  },
+  {
+   "palabra": "quedé",
+   "inicio": 1.283,
+   "dur": 0.24
+  },
+  {
+   "palabra": "callado.",
+   "inicio": 1.523,
+   "dur": 0.36
+  },
+  {
+   "palabra": "La",
+   "inicio": 2.519,
+   "dur": 0.16
+  },
+  {
+   "palabra": "voz",
+   "inicio": 2.679,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.899,
+   "dur": 0.12
+  },
+  {
+   "palabra": "Mateo",
+   "inicio": 3.019,
+   "dur": 0.38
+  },
+  {
+   "palabra": "siguió",
+   "inicio": 3.399,
+   "dur": 0.32
+  },
+  {
+   "palabra": "afuera,",
+   "inicio": 3.719,
+   "dur": 0.4
+  },
+  {
+   "palabra": "cada",
+   "inicio": 4.559,
+   "dur": 0.26
+  },
+  {
+   "palabra": "vez",
+   "inicio": 4.819,
+   "dur": 0.22
+  },
+  {
+   "palabra": "más",
+   "inicio": 5.039,
+   "dur": 0.18
+  },
+  {
+   "palabra": "bajito.",
+   "inicio": 5.219,
+   "dur": 0.42
+  },
+  {
+   "palabra": "Salí,",
+   "inicio": 6.277,
+   "dur": 0.44
+  },
+  {
+   "palabra": "salí,",
+   "inicio": 6.797,
+   "dur": 0.34
+  },
+  {
+   "palabra": "salí.",
+   "inicio": 7.197,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 8.035,
+   "dur": 0.14
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.175,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cierre",
+   "inicio": 8.295,
+   "dur": 0.34
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.635,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.695,
+   "dur": 0.12
+  },
+  {
+   "palabra": "carpa",
+   "inicio": 8.815,
+   "dur": 0.34
+  },
+  {
+   "palabra": "empezó",
+   "inicio": 9.155,
+   "dur": 0.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.675,
+   "dur": 0.06
+  },
+  {
+   "palabra": "bajar",
+   "inicio": 9.715,
+   "dur": 0.36
+  },
+  {
+   "palabra": "solo.",
+   "inicio": 10.075,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Hasta",
+   "inicio": 10.907,
+   "dur": 0.28
+  },
+  {
+   "palabra": "abajo.",
+   "inicio": 11.187,
+   "dur": 0.26
+  },
+  {
+   "palabra": "Y",
+   "inicio": 12.053,
+   "dur": 0.14
+  },
+  {
+   "palabra": "por",
+   "inicio": 12.193,
+   "dur": 0.18
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.373,
+   "dur": 0.14
+  },
+  {
+   "palabra": "rendija,",
+   "inicio": 12.513,
+   "dur": 0.5
+  },
+  {
+   "palabra": "vi",
+   "inicio": 13.333,
+   "dur": 0.26
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.593,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.713,
+   "dur": 0.1
+  },
+  {
+   "palabra": "voz",
+   "inicio": 13.813,
+   "dur": 0.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 14.013,
+   "dur": 0.18
+  },
+  {
+   "palabra": "venía",
+   "inicio": 14.193,
+   "dur": 0.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.553,
+   "dur": 0.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 14.673,
+   "dur": 0.14
+  },
+  {
+   "palabra": "persona.",
+   "inicio": 14.813,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Venía",
+   "inicio": 15.909,
+   "dur": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.309,
+   "dur": 0.1
+  },
+  {
+   "palabra": "algo",
+   "inicio": 16.409,
+   "dur": 0.2
+  },
+  {
+   "palabra": "muy",
+   "inicio": 16.609,
+   "dur": 0.22
+  },
+  {
+   "palabra": "alto,",
+   "inicio": 16.829,
+   "dur": 0.34
+  },
+  {
+   "palabra": "agachado,",
+   "inicio": 17.489,
+   "dur": 0.48
+  },
+  {
+   "palabra": "con",
+   "inicio": 18.449,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.549,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cara",
+   "inicio": 18.649,
+   "dur": 0.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.849,
+   "dur": 0.14
+  },
+  {
+   "palabra": "Mateo.",
+   "inicio": 18.989,
+   "dur": 0.4
+  }
+ ]
+}
