@@ -1,0 +1,117 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Cerré la puerta con llave. Los sensores se apagaron. Silencio. Y entonces, la app dijo: movimiento en tu cuarto.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Cerré",
+   "inicio": 1.281,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.601,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 1.701,
+   "dur": 0.2
+  },
+  {
+   "palabra": "con",
+   "inicio": 1.901,
+   "dur": 0.26
+  },
+  {
+   "palabra": "llave.",
+   "inicio": 2.161,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Los",
+   "inicio": 3.02,
+   "dur": 0.16
+  },
+  {
+   "palabra": "sensores",
+   "inicio": 3.18,
+   "dur": 0.48
+  },
+  {
+   "palabra": "se",
+   "inicio": 3.66,
+   "dur": 0.16
+  },
+  {
+   "palabra": "apagaron.",
+   "inicio": 3.82,
+   "dur": 0.44
+  },
+  {
+   "palabra": "Silencio.",
+   "inicio": 4.897,
+   "dur": 0.52
+  },
+  {
+   "palabra": "Y",
+   "inicio": 6.011,
+   "dur": 0.16
+  },
+  {
+   "palabra": "entonces,",
+   "inicio": 6.171,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.951,
+   "dur": 0.26
+  },
+  {
+   "palabra": "app",
+   "inicio": 7.211,
+   "dur": 0.28
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 7.491,
+   "dur": 0.3
+  },
+  {
+   "palabra": "movimiento",
+   "inicio": 8.151,
+   "dur": 0.42
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.571,
+   "dur": 0.38
+  },
+  {
+   "palabra": "tu",
+   "inicio": 8.951,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cuarto.",
+   "inicio": 9.051,
+   "dur": 0.24
+  }
+ ]
+}
