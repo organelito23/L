@@ -1,1 +1,1 @@
-qwen-calena: ab-parlante-parte2b-l
+qwen-calena: leyenda-hojarasquin-l
