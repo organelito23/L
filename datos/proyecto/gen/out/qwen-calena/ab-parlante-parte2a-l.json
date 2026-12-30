@@ -1,0 +1,137 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Ganó la A. Fui a coordinación. No había nadie, pero el micrófono estaba prendido. Y el parlante dijo: gracias por venir. Ya puede cerrar la puerta.",
+ "palabras": [
+  {
+   "palabra": "Ganó",
+   "inicio": 0.0,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.32,
+   "dur": 0.12
+  },
+  {
+   "palabra": "A.",
+   "inicio": 0.44,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Fui",
+   "inicio": 1.281,
+   "dur": 0.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.601,
+   "dur": 0.1
+  },
+  {
+   "palabra": "coordinación.",
+   "inicio": 1.701,
+   "dur": 0.52
+  },
+  {
+   "palabra": "No",
+   "inicio": 2.803,
+   "dur": 0.2
+  },
+  {
+   "palabra": "había",
+   "inicio": 3.003,
+   "dur": 0.2
+  },
+  {
+   "palabra": "nadie,",
+   "inicio": 3.203,
+   "dur": 0.38
+  },
+  {
+   "palabra": "pero",
+   "inicio": 3.863,
+   "dur": 0.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.023,
+   "dur": 0.12
+  },
+  {
+   "palabra": "micrófono",
+   "inicio": 4.143,
+   "dur": 0.5
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 4.643,
+   "dur": 0.28
+  },
+  {
+   "palabra": "prendido.",
+   "inicio": 4.923,
+   "dur": 0.54
+  },
+  {
+   "palabra": "Y",
+   "inicio": 6.007,
+   "dur": 0.22
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.227,
+   "dur": 0.12
+  },
+  {
+   "palabra": "parlante",
+   "inicio": 6.347,
+   "dur": 0.44
+  },
+  {
+   "palabra": "dijo:",
+   "inicio": 6.787,
+   "dur": 0.32
+  },
+  {
+   "palabra": "gracias",
+   "inicio": 7.107,
+   "dur": 0.92
+  },
+  {
+   "palabra": "por",
+   "inicio": 8.027,
+   "dur": 0.34
+  },
+  {
+   "palabra": "venir.",
+   "inicio": 8.367,
+   "dur": 0.24
+  },
+  {
+   "palabra": "Ya",
+   "inicio": 9.191,
+   "dur": 0.18
+  },
+  {
+   "palabra": "puede",
+   "inicio": 9.371,
+   "dur": 0.24
+  },
+  {
+   "palabra": "cerrar",
+   "inicio": 9.611,
+   "dur": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.011,
+   "dur": 0.1
+  },
+  {
+   "palabra": "puerta.",
+   "inicio": 10.111,
+   "dur": 0.18
+  }
+ ]
+}
