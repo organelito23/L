@@ -1,0 +1,352 @@
+{
+ "motor": "qwen-calena",
+ "semilla": 11,
+ "texto": "Anoche me llegó un audio de WhatsApp, desde mi propio número. Lo puse. Era mi voz, susurrando. No salgás del cuarto, hay alguien en la cocina. El audio era de hace cinco minutos. Pero yo llevaba una hora dormido. Y en ese momento, escuché un ruido en la cocina. Salgo a la cocina, o le respondo al audio. Comentá A o B. La que gane es la parte dos.",
+ "palabras": [
+  {
+   "palabra": "Anoche",
+   "inicio": 0.0,
+   "dur": 0.44
+  },
+  {
+   "palabra": "me",
+   "inicio": 0.44,
+   "dur": 0.12
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 0.56,
+   "dur": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "audio",
+   "inicio": 1.08,
+   "dur": 0.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.32,
+   "dur": 0.14
+  },
+  {
+   "palabra": "WhatsApp,",
+   "inicio": 1.46,
+   "dur": 0.42
+  },
+  {
+   "palabra": "desde",
+   "inicio": 2.16,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mi",
+   "inicio": 2.36,
+   "dur": 0.24
+  },
+  {
+   "palabra": "propio",
+   "inicio": 2.6,
+   "dur": 0.2
+  },
+  {
+   "palabra": "número.",
+   "inicio": 2.8,
+   "dur": 0.28
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 3.744,
+   "dur": 0.16
+  },
+  {
+   "palabra": "puse.",
+   "inicio": 3.904,
+   "dur": 0.3
+  },
+  {
+   "palabra": "Era",
+   "inicio": 4.766,
+   "dur": 0.2
+  },
+  {
+   "palabra": "mi",
+   "inicio": 4.966,
+   "dur": 0.18
+  },
+  {
+   "palabra": "voz,",
+   "inicio": 5.146,
+   "dur": 0.38
+  },
+  {
+   "palabra": "susurrando.",
+   "inicio": 5.926,
+   "dur": 0.6
+  },
+  {
+   "palabra": "No",
+   "inicio": 7.187,
+   "dur": 0.18
+  },
+  {
+   "palabra": "salgás",
+   "inicio": 7.367,
+   "dur": 0.36
+  },
+  {
+   "palabra": "del",
+   "inicio": 7.727,
+   "dur": 0.12
+  },
+  {
+   "palabra": "cuarto,",
+   "inicio": 7.847,
+   "dur": 0.34
+  },
+  {
+   "palabra": "hay",
+   "inicio": 8.547,
+   "dur": 0.12
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 8.667,
+   "dur": 0.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.947,
+   "dur": 0.1
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.047,
+   "dur": 0.1
+  },
+  {
+   "palabra": "cocina.",
+   "inicio": 9.147,
+   "dur": 0.4
+  },
+  {
+   "palabra": "El",
+   "inicio": 10.138,
+   "dur": 0.16
+  },
+  {
+   "palabra": "audio",
+   "inicio": 10.298,
+   "dur": 0.26
+  },
+  {
+   "palabra": "era",
+   "inicio": 10.558,
+   "dur": 0.22
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.778,
+   "dur": 0.16
+  },
+  {
+   "palabra": "hace",
+   "inicio": 10.938,
+   "dur": 0.18
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 11.118,
+   "dur": 0.38
+  },
+  {
+   "palabra": "minutos.",
+   "inicio": 11.498,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 12.623,
+   "dur": 0.16
+  },
+  {
+   "palabra": "yo",
+   "inicio": 12.783,
+   "dur": 0.16
+  },
+  {
+   "palabra": "llevaba",
+   "inicio": 12.943,
+   "dur": 0.34
+  },
+  {
+   "palabra": "una",
+   "inicio": 13.283,
+   "dur": 0.24
+  },
+  {
+   "palabra": "hora",
+   "inicio": 13.523,
+   "dur": 0.22
+  },
+  {
+   "palabra": "dormido.",
+   "inicio": 13.743,
+   "dur": 0.46
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.733,
+   "dur": 0.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.933,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ese",
+   "inicio": 15.033,
+   "dur": 0.16
+  },
+  {
+   "palabra": "momento,",
+   "inicio": 15.193,
+   "dur": 0.44
+  },
+  {
+   "palabra": "escuché",
+   "inicio": 15.913,
+   "dur": 0.52
+  },
+  {
+   "palabra": "un",
+   "inicio": 16.433,
+   "dur": 0.1
+  },
+  {
+   "palabra": "ruido",
+   "inicio": 16.533,
+   "dur": 0.3
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.833,
+   "dur": 0.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.953,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cocina.",
+   "inicio": 17.033,
+   "dur": 0.4
+  },
+  {
+   "palabra": "Salgo",
+   "inicio": 18.023,
+   "dur": 0.38
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.403,
+   "dur": 0.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.463,
+   "dur": 0.08
+  },
+  {
+   "palabra": "cocina,",
+   "inicio": 18.543,
+   "dur": 1.08
+  },
+  {
+   "palabra": "o",
+   "inicio": 19.763,
+   "dur": 0.06
+  },
+  {
+   "palabra": "le",
+   "inicio": 19.803,
+   "dur": 0.12
+  },
+  {
+   "palabra": "respondo",
+   "inicio": 19.923,
+   "dur": 0.5
+  },
+  {
+   "palabra": "al",
+   "inicio": 20.423,
+   "dur": 0.1
+  },
+  {
+   "palabra": "audio.",
+   "inicio": 20.523,
+   "dur": 0.2
+  },
+  {
+   "palabra": "Comentá",
+   "inicio": 21.419,
+   "dur": 0.5
+  },
+  {
+   "palabra": "A",
+   "inicio": 21.919,
+   "dur": 0.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 22.479,
+   "dur": 0.18
+  },
+  {
+   "palabra": "B.",
+   "inicio": 22.659,
+   "dur": 0.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 23.544,
+   "dur": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.704,
+   "dur": 0.16
+  },
+  {
+   "palabra": "gane",
+   "inicio": 23.864,
+   "dur": 0.34
+  },
+  {
+   "palabra": "es",
+   "inicio": 24.204,
+   "dur": 0.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.524,
+   "dur": 0.16
+  },
+  {
+   "palabra": "parte",
+   "inicio": 24.684,
+   "dur": 0.24
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 24.924,
+   "dur": 0.26
+  }
+ ]
+}
